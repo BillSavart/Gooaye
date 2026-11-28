@@ -1,0 +1,7254 @@
+{
+  "title": "EP6 |(ಥ_ಥ)",
+  "slug": "EP6_2020-03-06",
+  "published": "2020-03-06",
+  "published_raw": "Fri, 06 Mar 2020 11:40:33 GMT",
+  "duration": "24:09",
+  "audio_url": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/abe71da9-8b06-417f-849e-a26f429821b2/rssFileVip.mp3?timestamp=1689439404897",
+  "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/abe71da9-8b06-417f-849e-a26f429821b2",
+  "guid": "abe71da9-8b06-417f-849e-a26f429821b2",
+  "backend": "faster-whisper",
+  "model": "large-v3",
+  "beam_size": 5,
+  "vad_filter": true,
+  "audio_filter": "none",
+  "language": "zh",
+  "condition_on_previous_text": true,
+  "word_timestamps": true,
+  "elapsed_seconds": 162.79,
+  "generated_at": "2026-11-27T17:44:58.327617+00:00",
+  "initial_prompt": "歡迎收聽股癌，我是謝孟恭。以下是台灣財經 Podcast《Gooaye 股癌》節目逐字稿，使用台灣正體中文與全形標點符號。常見詞彙：新冠疫情、聯準會 Fed、QE、美債殖利率、台積電、聯發科、長榮、陽明、萬海、航運、Tesla、電動車、蘋果、5G、ABF 載板、晶圓代工、面板、法說會、毛利率、EPS、本益比、殖利率、CPI。",
+  "hotwords": "",
+  "context_watch_terms": [
+    {
+      "suspect": "廣大",
+      "candidate": "廣達",
+      "note": "語境為 AI 伺服器/代工廠（如搭配鴻海、緯創、技嘉）時多為「廣達」；形容範圍面積則為「廣大」"
+    },
+    {
+      "suspect": "紅海",
+      "candidate": "鴻海",
+      "note": "語境為伺服器代工/GB200/電子五哥時為「鴻海」；地緣政治紅海航運則為「紅海」"
+    },
+    {
+      "suspect": "奇宏",
+      "candidate": "奇鋐",
+      "note": "散熱族群（搭配雙鴻、健策）語境多為「奇鋐」"
+    },
+    {
+      "suspect": "雙紅",
+      "candidate": "雙鴻",
+      "note": "散熱模組族群語境多為「雙鴻」"
+    },
+    {
+      "suspect": "細光子",
+      "candidate": "矽光子",
+      "note": "CPO / 光通訊族群語境多為「矽光子」"
+    },
+    {
+      "suspect": "致茂",
+      "candidate": "致茂 / 智邦 / 智原",
+      "note": "半導體測試設備為致茂、網通交換器為智邦、ASIC IP 為智原，需依上下文確認"
+    },
+    {
+      "suspect": "事心",
+      "candidate": "世芯",
+      "note": "ASIC 設計服務（世芯-KY）語境多為「世芯」"
+    },
+    {
+      "suspect": "創意",
+      "candidate": "創意",
+      "note": "需區分一般名詞「創意」與台積電轉投資 ASIC 廠「創意 (3443)」"
+    },
+    {
+      "suspect": "深耕區",
+      "candidate": "申根區",
+      "note": "歐洲旅遊或邊境移動語境多為「申根區 (Schengen Area)」"
+    },
+    {
+      "suspect": "卸貨",
+      "candidate": "現貨",
+      "note": "記憶體、報價或大宗商品語境多為「現貨價格」"
+    },
+    {
+      "suspect": "合幣",
+      "candidate": "合併",
+      "note": "企業併購語境多為「合併」"
+    }
+  ],
+  "low_confidence_segments": [
+    {
+      "timestamp": "00:00",
+      "start": 0.24,
+      "end": 7.92,
+      "text": "歡迎收聽股癌的第6集線上節目 Podcast。現在的時間是3月6號的下午5點半。",
+      "avg_logprob": -0.137,
+      "min_word_prob": 0.007,
+      "low_confidence_words": [
+        {
+          "word": "歡迎",
+          "start": 0.24,
+          "prob": 0.007
+        },
+        {
+          "word": "6",
+          "start": 1.58,
+          "prob": 0.068
+        },
+        {
+          "word": "Podcast。",
+          "start": 2.82,
+          "prob": 0.056
+        }
+      ]
+    },
+    {
+      "timestamp": "00:28",
+      "start": 28.37,
+      "end": 35.79,
+      "text": "那我就覺得很奇怪，因為我這個人做事情一向都是直上的，電腦就是最貴的儲下去，麥克風最貴的買下去。",
+      "avg_logprob": -0.085,
+      "min_word_prob": 0.061,
+      "low_confidence_words": [
+        {
+          "word": "覺得",
+          "start": 29.23,
+          "prob": 0.061
+        }
+      ]
+    },
+    {
+      "timestamp": "00:58",
+      "start": 58.79,
+      "end": 67.09,
+      "text": "好，總之他就協助我瞭解一下到底發生了什麼狀況，他還才剛起床，因為我凌晨5、6點敲他，他剛起床就幫我解決這件問題。",
+      "avg_logprob": -0.215,
+      "min_word_prob": 0.177,
+      "low_confidence_words": [
+        {
+          "word": "總",
+          "start": 59.05,
+          "prob": 0.177
+        }
+      ]
+    },
+    {
+      "timestamp": "01:07",
+      "start": 67.31,
+      "end": 77.41,
+      "text": "那他就先問我的型號是什麼，問完之後他就去網路上開始去找一些，說到底是，比如說是不是機器有問題啊、麥克風有問題啊，還是說是我們的Plugins用錯了呢？",
+      "avg_logprob": -0.215,
+      "min_word_prob": 0.247,
+      "low_confidence_words": [
+        {
+          "word": "說",
+          "start": 71.89,
+          "prob": 0.247
+        }
+      ]
+    },
+    {
+      "timestamp": "01:28",
+      "start": 88.44,
+      "end": 93.18,
+      "text": "一般他是可以收兩面的，那一面就是還是要收一些環境音，因為可能有些人要自彈自唱，",
+      "avg_logprob": -0.163,
+      "min_word_prob": 0.007,
+      "low_confidence_words": [
+        {
+          "word": "兩",
+          "start": 89.06,
+          "prob": 0.007
+        }
+      ]
+    },
+    {
+      "timestamp": "01:42",
+      "start": 102.82,
+      "end": 109.26,
+      "text": "然後害我還在那邊研究超久，那還勞煩了我們古來的聽眾幫我們想辦法啊，要開Compressor啊什麼的。",
+      "avg_logprob": -0.163,
+      "min_word_prob": 0.15,
+      "low_confidence_words": [
+        {
+          "word": "C",
+          "start": 108.24,
+          "prob": 0.15
+        }
+      ]
+    },
+    {
+      "timestamp": "01:57",
+      "start": 117.18,
+      "end": 118.42,
+      "text": "其實那時候蠻想要自我解釋的，",
+      "avg_logprob": -0.163,
+      "min_word_prob": 0.048,
+      "low_confidence_words": [
+        {
+          "word": "解",
+          "start": 118.42,
+          "prob": 0.048
+        }
+      ]
+    },
+    {
+      "timestamp": "01:58",
+      "start": 118.42,
+      "end": 121.78,
+      "text": "因為我已經有很多聊斷的，但是最後還是決定先把節目錄完再說。",
+      "avg_logprob": -0.232,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "因為",
+          "start": 118.42,
+          "prob": 0.0
+        },
+        {
+          "word": "我",
+          "start": 118.42,
+          "prob": 0.209
+        },
+        {
+          "word": "已經",
+          "start": 118.42,
+          "prob": 0.012
+        },
+        {
+          "word": "有",
+          "start": 118.42,
+          "prob": 0.07
+        }
+      ]
+    },
+    {
+      "timestamp": "02:05",
+      "start": 125.46,
+      "end": 127.94,
+      "text": "林口的成吉思汗旗艦館。",
+      "avg_logprob": -0.232,
+      "min_word_prob": 0.181,
+      "low_confidence_words": [
+        {
+          "word": "成",
+          "start": 126.4,
+          "prob": 0.181
+        }
+      ]
+    },
+    {
+      "timestamp": "02:27",
+      "start": 147.64,
+      "end": 148.4,
+      "text": "我再留言一下，",
+      "avg_logprob": -0.232,
+      "min_word_prob": 0.24,
+      "low_confidence_words": [
+        {
+          "word": "我",
+          "start": 147.64,
+          "prob": 0.24
+        }
+      ]
+    },
+    {
+      "timestamp": "02:28",
+      "start": 148.42,
+      "end": 149.84,
+      "text": "我看到有朋友提到說，",
+      "avg_logprob": -0.142,
+      "min_word_prob": 0.004,
+      "low_confidence_words": [
+        {
+          "word": "我",
+          "start": 148.42,
+          "prob": 0.024
+        },
+        {
+          "word": "說,",
+          "start": 149.52,
+          "prob": 0.004
+        }
+      ]
+    },
+    {
+      "timestamp": "02:53",
+      "start": 173.4,
+      "end": 174.12,
+      "text": "他們的",
+      "avg_logprob": -0.142,
+      "min_word_prob": 0.131,
+      "low_confidence_words": [
+        {
+          "word": "他們",
+          "start": 173.4,
+          "prob": 0.131
+        }
+      ]
+    },
+    {
+      "timestamp": "02:54",
+      "start": 174.12,
+      "end": 178.08,
+      "text": "他們的自信，他們的悲觀，全部都融合在一起，就是市場的走勢。",
+      "avg_logprob": -0.142,
+      "min_word_prob": 0.024,
+      "low_confidence_words": [
+        {
+          "word": "他們",
+          "start": 174.12,
+          "prob": 0.024
+        }
+      ]
+    },
+    {
+      "timestamp": "02:58",
+      "start": 178.42,
+      "end": 179.82,
+      "text": "市場的走勢永遠都是對的。",
+      "avg_logprob": -0.125,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "場",
+          "start": 178.42,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "timestamp": "03:09",
+      "start": 189.6,
+      "end": 191.24,
+      "text": "美國的橄欖素上升，",
+      "avg_logprob": -0.125,
+      "min_word_prob": 0.248,
+      "low_confidence_words": [
+        {
+          "word": "素",
+          "start": 190.6,
+          "prob": 0.248
+        }
+      ]
+    },
+    {
+      "timestamp": "03:28",
+      "start": 208.42,
+      "end": 210.52,
+      "text": "所以可能很多人會想說，那股癌你是不是",
+      "avg_logprob": -0.142,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "會",
+          "start": 209.12,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "timestamp": "03:54",
+      "start": 234.08,
+      "end": 238.34,
+      "text": "你也會在很多的論壇或是說討論區裡面看到有些人講說，",
+      "avg_logprob": -0.142,
+      "min_word_prob": 0.098,
+      "low_confidence_words": [
+        {
+          "word": "或",
+          "start": 236.36,
+          "prob": 0.098
+        }
+      ]
+    },
+    {
+      "timestamp": "03:58",
+      "start": 238.36,
+      "end": 238.4,
+      "text": "你也會在很多的論壇或是說討論區裡面看到有些人講說，",
+      "avg_logprob": -0.142,
+      "min_word_prob": 0.008,
+      "low_confidence_words": [
+        {
+          "word": "你",
+          "start": 238.36,
+          "prob": 0.008
+        }
+      ]
+    },
+    {
+      "timestamp": "03:58",
+      "start": 238.42,
+      "end": 240.62,
+      "text": "他在等台股3900點。",
+      "avg_logprob": -0.112,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "點。",
+          "start": 240.26,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "timestamp": "04:00",
+      "start": 240.8,
+      "end": 242.68,
+      "text": "那他就這樣一等就等了好幾年。",
+      "avg_logprob": -0.112,
+      "min_word_prob": 0.032,
+      "low_confidence_words": [
+        {
+          "word": "這樣",
+          "start": 241.4,
+          "prob": 0.032
+        }
+      ]
+    },
+    {
+      "timestamp": "04:07",
+      "start": 247.6,
+      "end": 249.68,
+      "text": "應該說賭場天天都在開。",
+      "avg_logprob": -0.112,
+      "min_word_prob": 0.19,
+      "low_confidence_words": [
+        {
+          "word": "說",
+          "start": 247.96,
+          "prob": 0.19
+        }
+      ]
+    },
+    {
+      "timestamp": "04:26",
+      "start": 266.44,
+      "end": 268.6,
+      "text": "景氣的寒冬，難不成你就收錢。",
+      "avg_logprob": -0.112,
+      "min_word_prob": 0.03,
+      "low_confidence_words": [
+        {
+          "word": "錢。",
+          "start": 268.52,
+          "prob": 0.03
+        }
+      ]
+    },
+    {
+      "timestamp": "04:28",
+      "start": 268.6,
+      "end": 269.24,
+      "text": "你收掉不做了嗎？",
+      "avg_logprob": -0.172,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "你",
+          "start": 268.6,
+          "prob": 0.006
+        },
+        {
+          "word": "收",
+          "start": 268.6,
+          "prob": 0.0
+        },
+        {
+          "word": "嗎?",
+          "start": 269.1,
+          "prob": 0.008
+        }
+      ]
+    },
+    {
+      "timestamp": "04:58",
+      "start": 298.38,
+      "end": 299.82,
+      "text": "其實壞消息都要一直在出來。",
+      "avg_logprob": -0.101,
+      "min_word_prob": 0.004,
+      "low_confidence_words": [
+        {
+          "word": "其實",
+          "start": 298.38,
+          "prob": 0.004
+        }
+      ]
+    },
+    {
+      "timestamp": "05:28",
+      "start": 328.68,
+      "end": 332.3,
+      "text": "以指數來看的話更誇張。我認為指數往往",
+      "avg_logprob": -0.117,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "數",
+          "start": 329.32,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "05:58",
+      "start": 358.68,
+      "end": 362.72,
+      "text": "大盤一向是優於所有的新聞和消息之前。",
+      "avg_logprob": -0.139,
+      "min_word_prob": 0.193,
+      "low_confidence_words": [
+        {
+          "word": "於",
+          "start": 360.22,
+          "prob": 0.193
+        }
+      ]
+    },
+    {
+      "timestamp": "06:27",
+      "start": 387.68,
+      "end": 388.68,
+      "text": "首先我們就先以",
+      "avg_logprob": -0.139,
+      "min_word_prob": 0.13,
+      "low_confidence_words": [
+        {
+          "word": "以",
+          "start": 388.54,
+          "prob": 0.13
+        }
+      ]
+    },
+    {
+      "timestamp": "06:28",
+      "start": 388.72,
+      "end": 391.52,
+      "text": "今天發生的台中的雅都勵志",
+      "avg_logprob": -0.185,
+      "min_word_prob": 0.007,
+      "low_confidence_words": [
+        {
+          "word": "發",
+          "start": 388.96,
+          "prob": 0.007
+        }
+      ]
+    },
+    {
+      "timestamp": "06:35",
+      "start": 395.4,
+      "end": 396.7,
+      "text": "倒閉了",
+      "avg_logprob": -0.185,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "倒",
+          "start": 395.4,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "06:51",
+      "start": 411.98,
+      "end": 418.7,
+      "text": "那不要說其他城市啦，因為台北已經是觀光客最會來的地方了，其他人大概只能吃血血的",
+      "avg_logprob": -0.185,
+      "min_word_prob": 0.138,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 418.7,
+          "prob": 0.138
+        }
+      ]
+    },
+    {
+      "timestamp": "06:59",
+      "start": 419.3,
+      "end": 423.0,
+      "text": "所以台北都掉了一半的客人，那其他地方應該就是沒了",
+      "avg_logprob": -0.16,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "應該",
+          "start": 422.2,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "timestamp": "07:25",
+      "start": 445.37,
+      "end": 450.01,
+      "text": "像最近如果你是那種偶爾喜歡去住個飯店，吃個buffet的朋友呢",
+      "avg_logprob": -0.116,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "種",
+          "start": 446.53,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "timestamp": "07:55",
+      "start": 475.37,
+      "end": 477.95,
+      "text": "那但是市場下在擔心的東西是什麼類",
+      "avg_logprob": -0.134,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "場",
+          "start": 476.25,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "timestamp": "08:25",
+      "start": 505.85,
+      "end": 509.57,
+      "text": "他可能收入就是月光族，他一個月拿多少錢他就花多少錢",
+      "avg_logprob": -0.122,
+      "min_word_prob": 0.003,
+      "low_confidence_words": [
+        {
+          "word": "一個",
+          "start": 507.83,
+          "prob": 0.003
+        }
+      ]
+    },
+    {
+      "timestamp": "08:55",
+      "start": 535.94,
+      "end": 538.58,
+      "text": "經濟的風暴就可能會變成一個大問題",
+      "avg_logprob": -0.106,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "經",
+          "start": 535.94,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "09:21",
+      "start": 561.63,
+      "end": 566.03,
+      "text": "雖然目前大家認為不太可能但是如果歐美的政府在疫情中",
+      "avg_logprob": -0.106,
+      "min_word_prob": 0.085,
+      "low_confidence_words": [
+        {
+          "word": "中",
+          "start": 565.85,
+          "prob": 0.085
+        }
+      ]
+    },
+    {
+      "timestamp": "09:26",
+      "start": 566.05,
+      "end": 567.19,
+      "text": "真的大爆發之後",
+      "avg_logprob": -0.082,
+      "min_word_prob": 0.006,
+      "low_confidence_words": [
+        {
+          "word": "真的",
+          "start": 566.05,
+          "prob": 0.129
+        },
+        {
+          "word": "發",
+          "start": 566.57,
+          "prob": 0.006
+        }
+      ]
+    },
+    {
+      "timestamp": "09:49",
+      "start": 589.25,
+      "end": 591.57,
+      "text": "橋水的Radar流的說法呢",
+      "avg_logprob": -0.082,
+      "min_word_prob": 0.239,
+      "low_confidence_words": [
+        {
+          "word": "Rad",
+          "start": 590.23,
+          "prob": 0.239
+        }
+      ]
+    },
+    {
+      "timestamp": "09:55",
+      "start": 595.79,
+      "end": 600.19,
+      "text": "那如果疫情有被控制住的話呢其實可能最慘的就是第1劑而已啦",
+      "avg_logprob": -0.108,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "的話",
+          "start": 597.51,
+          "prob": 0.001
+        },
+        {
+          "word": "第",
+          "start": 599.21,
+          "prob": 0.009
+        }
+      ]
+    },
+    {
+      "timestamp": "10:26",
+      "start": 626.61,
+      "end": 629.33,
+      "text": "為期不短的空頭循環裡面",
+      "avg_logprob": -0.11,
+      "min_word_prob": 0.01,
+      "low_confidence_words": [
+        {
+          "word": "為",
+          "start": 626.61,
+          "prob": 0.01
+        }
+      ]
+    },
+    {
+      "timestamp": "10:43",
+      "start": 643.66,
+      "end": 649.44,
+      "text": "那以過往的經驗來講其實空頭存在不會太久了那了不起可能就一兩年",
+      "avg_logprob": -0.11,
+      "min_word_prob": 0.149,
+      "low_confidence_words": [
+        {
+          "word": "了",
+          "start": 647.62,
+          "prob": 0.149
+        }
+      ]
+    },
+    {
+      "timestamp": "10:56",
+      "start": 656.27,
+      "end": 659.97,
+      "text": "這些人如果看到說人類要因此滅亡了我覺得那個都是想太多了",
+      "avg_logprob": -0.13,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "這些",
+          "start": 656.27,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "timestamp": "11:30",
+      "start": 690.21,
+      "end": 696.11,
+      "text": "四窮五絕六上吊嘛股市有這樣的說法因為四五六月的時候可能營收開出來比較不好看",
+      "avg_logprob": -0.119,
+      "min_word_prob": 0.185,
+      "low_confidence_words": [
+        {
+          "word": "嘛",
+          "start": 691.79,
+          "prob": 0.185
+        }
+      ]
+    },
+    {
+      "timestamp": "11:56",
+      "start": 716.27,
+      "end": 716.73,
+      "text": "代工",
+      "avg_logprob": -0.1,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "代",
+          "start": 716.27,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "timestamp": "11:56",
+      "start": 716.73,
+      "end": 721.23,
+      "text": "那他們應該對於市場的敏感度會比我們一般的還要高的很多",
+      "avg_logprob": -0.1,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "他們",
+          "start": 717.21,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "timestamp": "12:01",
+      "start": 721.23,
+      "end": 723.53,
+      "text": "那我們也可以從Ray Dalio的看法跟",
+      "avg_logprob": -0.1,
+      "min_word_prob": 0.161,
+      "low_confidence_words": [
+        {
+          "word": "Ray",
+          "start": 722.31,
+          "prob": 0.161
+        }
+      ]
+    },
+    {
+      "timestamp": "12:23",
+      "start": 743.63,
+      "end": 746.97,
+      "text": "那中國的部分的目前5G的建制反而是加速",
+      "avg_logprob": -0.1,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 744.79,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "12:27",
+      "start": 747.43,
+      "end": 753.29,
+      "text": "在台股的供應鏈上呢你也可以看到提供中國基地臺散熱的太碩或是說提供他們",
+      "avg_logprob": -0.163,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "應",
+          "start": 748.35,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "12:42",
+      "start": 762.81,
+      "end": 763.51,
+      "text": "是抽雲產物",
+      "avg_logprob": -0.163,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "是",
+          "start": 762.81,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "timestamp": "12:50",
+      "start": 770.53,
+      "end": 774.39,
+      "text": "通殺的盤基本上不管你是高手還低手你都是一起下去",
+      "avg_logprob": -0.163,
+      "min_word_prob": 0.099,
+      "low_confidence_words": [
+        {
+          "word": "通",
+          "start": 770.53,
+          "prob": 0.099
+        }
+      ]
+    },
+    {
+      "timestamp": "12:57",
+      "start": 777.05,
+      "end": 777.57,
+      "text": "表現的話",
+      "avg_logprob": -0.146,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "表",
+          "start": 777.05,
+          "prob": 0.0
+        },
+        {
+          "word": "現",
+          "start": 777.05,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "timestamp": "12:59",
+      "start": 779.53,
+      "end": 782.43,
+      "text": "那我們也提過說如果你的選股能力是有一",
+      "avg_logprob": -0.146,
+      "min_word_prob": 0.072,
+      "low_confidence_words": [
+        {
+          "word": "有一",
+          "start": 782.19,
+          "prob": 0.072
+        }
+      ]
+    },
+    {
+      "timestamp": "13:08",
+      "start": 788.07,
+      "end": 790.41,
+      "text": "反正不會選股的你就買ETF",
+      "avg_logprob": -0.146,
+      "min_word_prob": 0.126,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 789.41,
+          "prob": 0.126
+        }
+      ]
+    },
+    {
+      "timestamp": "13:10",
+      "start": 790.41,
+      "end": 792.09,
+      "text": "這樣是比較輕鬆的",
+      "avg_logprob": -0.146,
+      "min_word_prob": 0.053,
+      "low_confidence_words": [
+        {
+          "word": "這樣",
+          "start": 790.41,
+          "prob": 0.053
+        }
+      ]
+    },
+    {
+      "timestamp": "13:19",
+      "start": 799.91,
+      "end": 804.21,
+      "text": "這本書呢是在討論decision making就是如何做決定的書啦",
+      "avg_logprob": -0.146,
+      "min_word_prob": 0.242,
+      "low_confidence_words": [
+        {
+          "word": "de",
+          "start": 801.69,
+          "prob": 0.242
+        }
+      ]
+    },
+    {
+      "timestamp": "13:27",
+      "start": 807.05,
+      "end": 812.17,
+      "text": "一個專家在任何的領域呢都會比新手來的更有優勢",
+      "avg_logprob": -0.115,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "一個",
+          "start": 807.05,
+          "prob": 0.001
+        },
+        {
+          "word": "呢",
+          "start": 809.03,
+          "prob": 0.143
+        }
+      ]
+    },
+    {
+      "timestamp": "13:46",
+      "start": 826.32,
+      "end": 827.07,
+      "text": "Howard Marks",
+      "avg_logprob": -0.115,
+      "min_word_prob": 0.185,
+      "low_confidence_words": [
+        {
+          "word": "Mark",
+          "start": 826.71,
+          "prob": 0.185
+        }
+      ]
+    },
+    {
+      "timestamp": "13:47",
+      "start": 827.07,
+      "end": 829.13,
+      "text": "引用這個說法來強調說",
+      "avg_logprob": -0.115,
+      "min_word_prob": 0.053,
+      "low_confidence_words": [
+        {
+          "word": "引",
+          "start": 827.07,
+          "prob": 0.053
+        },
+        {
+          "word": "來",
+          "start": 828.23,
+          "prob": 0.095
+        }
+      ]
+    },
+    {
+      "timestamp": "13:58",
+      "start": 838.03,
+      "end": 838.87,
+      "text": "他的猜測而已",
+      "avg_logprob": -0.165,
+      "min_word_prob": 0.077,
+      "low_confidence_words": [
+        {
+          "word": "他的",
+          "start": 838.03,
+          "prob": 0.077
+        }
+      ]
+    },
+    {
+      "timestamp": "13:59",
+      "start": 839.67,
+      "end": 843.62,
+      "text": "好下一段呢他說很多人呢會來問他一些意見",
+      "avg_logprob": -0.165,
+      "min_word_prob": 0.2,
+      "low_confidence_words": [
+        {
+          "word": "他說",
+          "start": 840.68,
+          "prob": 0.2
+        }
+      ]
+    },
+    {
+      "timestamp": "14:16",
+      "start": 856.36,
+      "end": 860.36,
+      "text": "People ask me for my opinion because they think I'm intelligent",
+      "avg_logprob": -0.165,
+      "min_word_prob": 0.102,
+      "low_confidence_words": [
+        {
+          "word": "People",
+          "start": 856.36,
+          "prob": 0.102
+        }
+      ]
+    },
+    {
+      "timestamp": "14:20",
+      "start": 860.36,
+      "end": 861.54,
+      "text": "算了直接翻過去他說",
+      "avg_logprob": -0.165,
+      "min_word_prob": 0.164,
+      "low_confidence_words": [
+        {
+          "word": "直接",
+          "start": 860.78,
+          "prob": 0.164
+        }
+      ]
+    },
+    {
+      "timestamp": "14:28",
+      "start": 868.02,
+      "end": 872.62,
+      "text": "或者是說認為我因為我活得夠久我已經活過很多歷史了所以我應該要知道",
+      "avg_logprob": -0.117,
+      "min_word_prob": 0.003,
+      "low_confidence_words": [
+        {
+          "word": "說",
+          "start": 868.4,
+          "prob": 0.003
+        }
+      ]
+    },
+    {
+      "timestamp": "14:58",
+      "start": 898.49,
+      "end": 900.13,
+      "text": "非科學家所講的話",
+      "avg_logprob": -0.064,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "學",
+          "start": 898.99,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "timestamp": "15:23",
+      "start": 923.55,
+      "end": 926.77,
+      "text": "這一部分的會對於世界造成重大的影響",
+      "avg_logprob": -0.064,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 924.15,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "15:28",
+      "start": 928.97,
+      "end": 931.57,
+      "text": "關於供應鏈這部分的影響是最重大的",
+      "avg_logprob": -0.085,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "關",
+          "start": 928.97,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "timestamp": "15:38",
+      "start": 938.8,
+      "end": 941.1,
+      "text": "即便呢我們目前假設要換",
+      "avg_logprob": -0.085,
+      "min_word_prob": 0.229,
+      "low_confidence_words": [
+        {
+          "word": "呢",
+          "start": 939.68,
+          "prob": 0.229
+        }
+      ]
+    },
+    {
+      "timestamp": "15:59",
+      "start": 959.69,
+      "end": 959.77,
+      "text": "2.1%",
+      "avg_logprob": -0.141,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "2.",
+          "start": 959.69,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "15:59",
+      "start": 959.77,
+      "end": 964.11,
+      "text": "相較於2019第四季的2.1%是大幅的下降",
+      "avg_logprob": -0.141,
+      "min_word_prob": 0.003,
+      "low_confidence_words": [
+        {
+          "word": "相",
+          "start": 959.77,
+          "prob": 0.097
+        },
+        {
+          "word": "較",
+          "start": 960.25,
+          "prob": 0.003
+        }
+      ]
+    },
+    {
+      "timestamp": "16:04",
+      "start": 964.11,
+      "end": 969.13,
+      "text": "那其中的有0.5%是因為武漢肺炎所造成的",
+      "avg_logprob": -0.141,
+      "min_word_prob": 0.016,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 965.05,
+          "prob": 0.016
+        }
+      ]
+    },
+    {
+      "timestamp": "16:30",
+      "start": 990.36,
+      "end": 991.08,
+      "text": "For most people",
+      "avg_logprob": -0.113,
+      "min_word_prob": 0.223,
+      "low_confidence_words": [
+        {
+          "word": "For",
+          "start": 990.36,
+          "prob": 0.223
+        }
+      ]
+    },
+    {
+      "timestamp": "16:31",
+      "start": 991.08,
+      "end": 995.42,
+      "text": "對大多數人來說呢現在大家都很容易的可以講出說",
+      "avg_logprob": -0.113,
+      "min_word_prob": 0.013,
+      "low_confidence_words": [
+        {
+          "word": "對",
+          "start": 991.08,
+          "prob": 0.013
+        }
+      ]
+    },
+    {
+      "timestamp": "16:35",
+      "start": 995.7,
+      "end": 997.86,
+      "text": "這個病毒是很危險的",
+      "avg_logprob": -0.113,
+      "min_word_prob": 0.096,
+      "low_confidence_words": [
+        {
+          "word": "這個",
+          "start": 995.7,
+          "prob": 0.096
+        }
+      ]
+    },
+    {
+      "timestamp": "16:38",
+      "start": 998.5,
+      "end": 1001.18,
+      "text": "他對於經濟會有負面的衝擊",
+      "avg_logprob": -0.113,
+      "min_word_prob": 0.137,
+      "low_confidence_words": [
+        {
+          "word": "他",
+          "start": 998.5,
+          "prob": 0.137
+        }
+      ]
+    },
+    {
+      "timestamp": "17:22",
+      "start": 1042.83,
+      "end": 1045.57,
+      "text": "看法或是事情大部分的是在",
+      "avg_logprob": -0.119,
+      "min_word_prob": 0.004,
+      "low_confidence_words": [
+        {
+          "word": "的是",
+          "start": 1044.99,
+          "prob": 0.004
+        }
+      ]
+    },
+    {
+      "timestamp": "17:25",
+      "start": 1045.57,
+      "end": 1047.17,
+      "text": "Pretty good跟Not so hot",
+      "avg_logprob": -0.119,
+      "min_word_prob": 0.167,
+      "low_confidence_words": [
+        {
+          "word": "P",
+          "start": 1045.57,
+          "prob": 0.167
+        }
+      ]
+    },
+    {
+      "timestamp": "17:30",
+      "start": 1050.91,
+      "end": 1052.49,
+      "text": "投資的世界裡面",
+      "avg_logprob": -0.069,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "資",
+          "start": 1051.47,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "timestamp": "17:38",
+      "start": 1058.44,
+      "end": 1063.44,
+      "text": "也就是說在投資的世界裡面的大家的看法一般來說會傾向於極端",
+      "avg_logprob": -0.069,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 1060.54,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "timestamp": "17:47",
+      "start": 1067.03,
+      "end": 1071.09,
+      "text": "在一個多月前的大家都認為整個宏觀的世界看起來是不錯的",
+      "avg_logprob": -0.069,
+      "min_word_prob": 0.157,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 1068.07,
+          "prob": 0.157
+        }
+      ]
+    },
+    {
+      "timestamp": "18:01",
+      "start": 1081.18,
+      "end": 1083.2,
+      "text": "於是在這裡就有幾個重要的課題",
+      "avg_logprob": -0.097,
+      "min_word_prob": 0.008,
+      "low_confidence_words": [
+        {
+          "word": "於",
+          "start": 1081.18,
+          "prob": 0.008
+        }
+      ]
+    },
+    {
+      "timestamp": "18:23",
+      "start": 1103.31,
+      "end": 1106.73,
+      "text": "當他碰上一個非常樂觀的市場",
+      "avg_logprob": -0.097,
+      "min_word_prob": 0.192,
+      "low_confidence_words": [
+        {
+          "word": "他",
+          "start": 1103.87,
+          "prob": 0.192
+        }
+      ]
+    },
+    {
+      "timestamp": "18:26",
+      "start": 1106.73,
+      "end": 1111.95,
+      "text": "接著說有些人拿新型的冠狀病毒來跟911當時的市場反應來做表演",
+      "avg_logprob": -0.097,
+      "min_word_prob": 0.065,
+      "low_confidence_words": [
+        {
+          "word": "表",
+          "start": 1111.85,
+          "prob": 0.065
+        }
+      ]
+    },
+    {
+      "timestamp": "18:31",
+      "start": 1111.97,
+      "end": 1112.01,
+      "text": "就比較",
+      "avg_logprob": -0.124,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "就",
+          "start": 1111.97,
+          "prob": 0.0
+        },
+        {
+          "word": "比較",
+          "start": 1111.97,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "timestamp": "18:47",
+      "start": 1127.41,
+      "end": 1129.53,
+      "text": "比方說Amazon跟Alphabet",
+      "avg_logprob": -0.124,
+      "min_word_prob": 0.178,
+      "low_confidence_words": [
+        {
+          "word": "Am",
+          "start": 1128.21,
+          "prob": 0.178
+        }
+      ]
+    },
+    {
+      "timestamp": "18:51",
+      "start": 1131.23,
+      "end": 1133.79,
+      "text": "他們的其實都跟著整體的市場",
+      "avg_logprob": -0.124,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 1131.93,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "timestamp": "19:00",
+      "start": 1140.03,
+      "end": 1141.95,
+      "text": "以亞馬遜來說呢他是做網路用的",
+      "avg_logprob": -0.124,
+      "min_word_prob": 0.065,
+      "low_confidence_words": [
+        {
+          "word": "用",
+          "start": 1141.85,
+          "prob": 0.065
+        }
+      ]
+    },
+    {
+      "timestamp": "19:01",
+      "start": 1141.97,
+      "end": 1142.79,
+      "text": "跟電商跟",
+      "avg_logprob": -0.148,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "跟",
+          "start": 1141.97,
+          "prob": 0.006
+        },
+        {
+          "word": "電",
+          "start": 1142.09,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "timestamp": "19:32",
+      "start": 1172.08,
+      "end": 1173.14,
+      "text": "10年期的美國國債",
+      "avg_logprob": -0.09,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "10",
+          "start": 1172.08,
+          "prob": 0.053
+        },
+        {
+          "word": "美國",
+          "start": 1172.44,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "19:56",
+      "start": 1196.62,
+      "end": 1201.7,
+      "text": "他告訴大家說毫無疑問冠狀病毒絕對是現在市場上的一個大問題",
+      "avg_logprob": -0.09,
+      "min_word_prob": 0.129,
+      "low_confidence_words": [
+        {
+          "word": "告訴",
+          "start": 1196.84,
+          "prob": 0.129
+        }
+      ]
+    },
+    {
+      "timestamp": "20:03",
+      "start": 1203.02,
+      "end": 1203.96,
+      "text": "反應很嚴重",
+      "avg_logprob": -0.094,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "應",
+          "start": 1203.18,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "20:34",
+      "start": 1234.14,
+      "end": 1235.02,
+      "text": "保持樂觀",
+      "avg_logprob": -0.124,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "樂",
+          "start": 1234.6,
+          "prob": 0.001
+        },
+        {
+          "word": "觀",
+          "start": 1234.76,
+          "prob": 0.045
+        }
+      ]
+    },
+    {
+      "timestamp": "20:49",
+      "start": 1249.24,
+      "end": 1255.18,
+      "text": "以往的觀念呢降息一般市場會慶祝但這是一次降兩碼市場反而沒有慶祝",
+      "avg_logprob": -0.124,
+      "min_word_prob": 0.145,
+      "low_confidence_words": [
+        {
+          "word": "呢",
+          "start": 1250.78,
+          "prob": 0.145
+        }
+      ]
+    },
+    {
+      "timestamp": "21:03",
+      "start": 1263.02,
+      "end": 1263.84,
+      "text": "這麼大的動作",
+      "avg_logprob": -0.098,
+      "min_word_prob": 0.009,
+      "low_confidence_words": [
+        {
+          "word": "這麼",
+          "start": 1263.02,
+          "prob": 0.009
+        }
+      ]
+    },
+    {
+      "timestamp": "21:03",
+      "start": 1263.84,
+      "end": 1268.38,
+      "text": "那現在有另外一個憂慮就是說會不會三月的例會又再降息",
+      "avg_logprob": -0.098,
+      "min_word_prob": 0.155,
+      "low_confidence_words": [
+        {
+          "word": "例",
+          "start": 1267.12,
+          "prob": 0.155
+        }
+      ]
+    },
+    {
+      "timestamp": "21:15",
+      "start": 1275.12,
+      "end": 1278.36,
+      "text": "非常重要的是因為現在全世界利率都偏低",
+      "avg_logprob": -0.098,
+      "min_word_prob": 0.18,
+      "low_confidence_words": [
+        {
+          "word": "利",
+          "start": 1277.44,
+          "prob": 0.18
+        }
+      ]
+    },
+    {
+      "timestamp": "21:33",
+      "start": 1293.02,
+      "end": 1294.12,
+      "text": "我們剩100點夠嗎",
+      "avg_logprob": -0.113,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "我們",
+          "start": 1293.02,
+          "prob": 0.002
+        },
+        {
+          "word": "100",
+          "start": 1293.32,
+          "prob": 0.234
+        }
+      ]
+    },
+    {
+      "timestamp": "21:50",
+      "start": 1310.23,
+      "end": 1317.0,
+      "text": "不過當然了我們不知道未來還會有什麼樣的負面事件所以我們當然不可以現在就把所有的",
+      "avg_logprob": -0.113,
+      "min_word_prob": 0.06,
+      "low_confidence_words": [
+        {
+          "word": "了",
+          "start": 1311.26,
+          "prob": 0.06
+        }
+      ]
+    },
+    {
+      "timestamp": "22:03",
+      "start": 1323.56,
+      "end": 1324.26,
+      "text": "會在哪時候",
+      "avg_logprob": -0.104,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "會",
+          "start": 1323.56,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "timestamp": "22:18",
+      "start": 1338.01,
+      "end": 1339.81,
+      "text": "他也可能會繼續的下跌",
+      "avg_logprob": -0.104,
+      "min_word_prob": 0.233,
+      "low_confidence_words": [
+        {
+          "word": "他",
+          "start": 1338.01,
+          "prob": 0.233
+        }
+      ]
+    },
+    {
+      "timestamp": "22:33",
+      "start": 1353.57,
+      "end": 1355.57,
+      "text": "因為沒有人可以告訴你什麼時候可以買",
+      "avg_logprob": -0.137,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "因為",
+          "start": 1353.57,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "timestamp": "23:03",
+      "start": 1383.61,
+      "end": 1385.03,
+      "text": "投資市場的馬手",
+      "avg_logprob": -0.134,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "資",
+          "start": 1383.77,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "timestamp": "23:25",
+      "start": 1405.71,
+      "end": 1408.27,
+      "text": "分鐘目前看起來好就23分鐘就好",
+      "avg_logprob": -0.134,
+      "min_word_prob": 0.219,
+      "low_confidence_words": [
+        {
+          "word": "好",
+          "start": 1406.91,
+          "prob": 0.219
+        }
+      ]
+    },
+    {
+      "timestamp": "23:28",
+      "start": 1408.27,
+      "end": 1413.55,
+      "text": "那如果有什麼樣的意見或是有想要討論的呢都歡迎留言那我們現在也看",
+      "avg_logprob": -0.134,
+      "min_word_prob": 0.093,
+      "low_confidence_words": [
+        {
+          "word": "那我們",
+          "start": 1412.21,
+          "prob": 0.093
+        }
+      ]
+    },
+    {
+      "timestamp": "23:33",
+      "start": 1413.61,
+      "end": 1414.41,
+      "text": "開了telegram",
+      "avg_logprob": -0.123,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "開",
+          "start": 1413.61,
+          "prob": 0.005
+        },
+        {
+          "word": "te",
+          "start": 1413.87,
+          "prob": 0.211
+        }
+      ]
+    },
+    {
+      "timestamp": "24:03",
+      "start": 1443.61,
+      "end": 1447.73,
+      "text": "說法給更多人聽到那這個對我來說是很大的肯定謝謝大家",
+      "avg_logprob": -0.145,
+      "min_word_prob": 0.087,
+      "low_confidence_words": [
+        {
+          "word": "說",
+          "start": 1443.61,
+          "prob": 0.087
+        }
+      ]
+    }
+  ],
+  "text": "歡迎收聽股癌的第6集線上節目 Podcast。現在的時間是3月6號的下午5點半。\n那如果我們的忠實觀眾呢，或是有聽過我們前面幾集的朋友，應該會發現這一集的聲音怎麼突然變得這麼好聽、這麼清楚。\n那是因為我們終於把事情給做對了。\n是這樣子喔，前面幾集的聲音聽起來很像包巾，好像有包皮遮住的感覺。\n迴音很大，那又不太清楚，好像被矇住的感覺。\n那我就覺得很奇怪，因為我這個人做事情一向都是直上的，電腦就是最貴的儲下去，麥克風最貴的買下去。\n所以設備都用很好的狀況之下，為什麼聲音會很差勒？\n於是就找上了在高雄開攝影棚跟錄音室的朋友。\n那這位朋友呢，他叫李小天，他是一個很不錯的人，所以大家如果需要婚紗攝影啊、婚色啊，還是說什麼攝影棚拍啊之類的，都可以找他。\n你找李小天工作室，在Google上面第一個搜尋結果，Teddy開頭的就是他。\n好，總之他就協助我瞭解一下到底發生了什麼狀況，他還才剛起床，因為我凌晨5、6點敲他，他剛起床就幫我解決這件問題。\n那他就先問我的型號是什麼，問完之後他就去網路上開始去找一些，說到底是，比如說是不是機器有問題啊、麥克風有問題啊，還是說是我們的Plugins用錯了呢？\n那他最後面找了一個老外開箱的影片，就丟回來給我，就說你是不是把麥克風用反了？\n因為這個老外在開箱麥克風的時候呢，\n一般他是可以收兩面的，那一面就是還是要收一些環境音，因為可能有些人要自彈自唱，\n那你的樂器的聲音還是要被收進去，那另外一面就是直接收你聲音的部分。\n所以我一直以來都是在對著收環境音的那一面講話。\n然後害我還在那邊研究超久，那還勞煩了我們古來的聽眾幫我們想辦法啊，要開Compressor啊什麼的。\n結果其實根本就是麥克風用錯。\n所以他問我說是不是用錯邊的時候呢，我看了一下，是。\n我就回他說，請問你手邊有沒有銅菌繩？\n其實那時候蠻想要自我解釋的，\n因為我已經有很多聊斷的，但是最後還是決定先把節目錄完再說。\n昨天晚上大概12點一點的時候跑去健身房運動，\n林口的成吉思汗旗艦館。\n那我蠻驚訝的，昨天其實蠻冷的，濕度，\n濕度又高，然後\n很適合待在家裡的天氣，可是健身房裡面還蠻多人的。\n就突然覺得說，哇，台灣要富強了。\n可是呢，另外一方面，看著手機裡面的道瓊指數呢，來了一個華爾街式的躁鬱。\n每天都是將近千點往上往下跳。\n我再留言一下，\n我看到有朋友提到說，\n劇烈的行情震盪，一般來說就是崩盤的前兆。\n我只能說這個算對了一半，他不是說劇烈震盪就一定會崩盤。\n劇烈震盪之後呢，往上走的也有。\n那當然說，\n要去評估行情的走勢呢，有太多太多的原因的。\n以市場來講呢，他就是幾萬幾千人，\n幾千萬人的\n他們的\n他們的自信，他們的悲觀，全部都融合在一起，就是市場的走勢。\n所以，\n市場的走勢永遠都是對的。\n那但是呢，即便你現在去看空世界的股市的話，\n時間點也非常重要。如果我們前幾天講的，\n你在看到壞消息，中國PMI開出來很差，\n美國的橄欖素上升，\n你在這些時間點，新聞開出來的週末去放空台股，基本上都是被尬的。\n那以美股的狀況來看也是，如果你今天覺得他不好，可是你進去放空他，那你也要注意一天就被\n深龍泉1000點的可能性。\n那因為我沒有跟著這些末日博士跟空頭一起唱空，\n所以可能很多人會想說，那股癌你是不是\n偏多在看待目前的市場。\n其實也不是這樣，我認為他只是一個觀唸的問題。\n不知道你有沒有那種朋友，你每次找他做事情，他就跟你講說很累很麻煩不要。\n那如果說找他創業，他就跟你講說失敗怎麼辦，借錢會負債。\n那你這種人呢，一般你跟他講說，那我們去投資股票，他就告訴你說股票很危險，賠了會斷頭。\n反正總是會有一派的人會告訴你說，這個不行那個不行。\n你也會在很多的論壇或是說討論區裡面看到有些人講說，\n你也會在很多的論壇或是說討論區裡面看到有些人講說，\n他在等台股3900點。\n那他就這樣一等就等了好幾年。\n所以等到後來他都老了，小孩都生出來了，都當主婦了，還是沒有進市場。\n應該說賭場天天都在開。\n那當然我們可以找到說\n相對的可能有比較大的獲利期待值的時候去進場。\n那以目前來講說，當然就是不適合進場。\n但是不代表\n目前不適合進場，我們就不再關注這個市場了吧。\n就好像說你今天做生意，如果你碰到\n景氣的寒冬，難不成你就收錢。\n你收掉不做了嗎？\n所以我們的做法就只是說，在這樣子大家都不看好前景，跟未來堪慮的狀況之下，\n我們還是得持續的去觀察產業的發展，\n趨勢的發展，營收的發展。\n那才可以在\n時機不錯的時候進場佈局。\n那可能很多人會想說，你就等武漢肺炎整個結束掉，你再進場就好了。\n那這個可能就是你不夠瞭解股市。如果你回測，就拿最近的事件貿易戰來講好了。\n你看貿易戰的開始反彈的時候，\n其實壞消息都要一直在出來。\n總之只要一個利空已經開的差不多了，之後就是等市場去把恐慌消化掉而已。\n在大部分的時間，應該說絕大部分的時間裡面，市場都是走在所有的消息之前。\n因為總是有人會比你早知道，總是有人會先去佈局，總是有人會先因為他的買進而拉抬到股價，那就有人去追價。\n所以很多時候我們都會看到說，\n比方說營收開出來很漂亮，\n但是股價早就已經先漲了。\n以指數來看的話更誇張。我認為指數往往\n都是在好消息震憾的時候，\n反而走到了一個高點。\n那\n個股的話，你還有可能在法人青睞之前，\n比方說你去摸一些比較冷門公司的年報，法人沒有在關注的公司，但是你在年報裡面發現一些蛛絲馬跡，你挖到了寶。\n你走在市場的前面，這是有可能的。但是以\n很多人都在關注，並且是以許多大權值股所構成的大盤來說，我認為\n大盤一向是優於所有的新聞和消息之前。\n那最多就是因為一些短暫的消息，可能會讓它震盪的更劇烈。但是大致的趨勢上，市場會先決定\n到底走勢會怎麼樣。\n那隨後你就會看到許多的新聞來跟上說明。\n那因為我們平常都在講好消息，所以決定今天來跟大家仔細的當一天的末日博士。\n我們來把所有的壞消息攤開來看，看到底最慘可以到怎麼樣。\n首先我們就先以\n今天發生的台中的雅都勵志\n在台中最高樓本來很有噱頭的一個\n飯店\n倒閉了\n裁掉了200多名的員工\n那這個飯店其實他開的是三年裡面，只有一年獲利啦\n那這就跟我們之前錄影裡面講到的，我在OTA工作的朋友呢\n他跟我透露說目前\n以台北來講\n那不要說其他城市啦，因為台北已經是觀光客最會來的地方了，其他人大概只能吃血血的\n所以台北都掉了一半的客人，那其他地方應該就是沒了\n那以台北來說呢，掉了一半的客人我們也分析過，他其實不是代表大家一起少一半的客人\n他其實是代表說\n有競爭力的他會把\n就是所謂的贏家啦，他贏者全拿，把全部都拿走\n那你弱的不代表你可能是個\n爛旅館，或是說沒有品質，你就只是你在競爭力上輸這些人，那沒辦法，在這種時候你就優先被淘汰\n像最近如果你是那種偶爾喜歡去住個飯店，吃個buffet的朋友呢\n你可以趁現在去台北市的\n五星飯店都可以去查看看，其實很多殺到兩三千塊的都有了\n那這種價格在一般的成平時期根本是不可能看到的\n這也代表旅宿業很嚴峻的狀況已經反映出來\n那這種疫情的緊縮呢，目前在旅宿跟航空業當然大家都不用說，這非常非常的明顯，我們也講過好幾次了\n那但是市場下在擔心的東西是什麼類\n是說消費性電子產品，或是說其他的服務業會不會也跟著\n有這樣子的消費的緊縮產生\n那\n很多人可能會想說不會吧，反正\n生病我在家我一樣可以買手機啊，我一樣可以叫網拍啊，哪有差\n那我只能講說這些人很幸運，因為你們應該是平常有在儲蓄才會有這種想法\n要記得大部分的人是沒有儲蓄的\n那因為疫情被衝擊到工作的人的話就更慘了\n他可能收入就是月光族，他一個月拿多少錢他就花多少錢\n當他拿不到錢的時候那怎麼辦\n房貸車貸還有分期付款的壓力全部都會接踵而來\n那以中國的狀況來講呢，因為目前停工在中國沒有錢領的人是一大堆\n那這些沒有存款的人他們基本上都是前景堪慮啦\n那現在\n病毒已經發展到歐美去了，那大家更知道歐美他們是眾所皆知的非常不喜歡存錢的地方\n不喜歡存錢呢在這樣子的\n經濟的風暴就可能會變成一個大問題\n比方說如果歐美的企業因為景氣衰退或者是因為中國那邊的供應鏈拿不到貨導致他們沒有辦法生產\n必須去採取預防性裁員\n或者是無薪假\n那這樣子的狀況發生的時候這些完全沒有存款的人\n首當其衝\n他們可能就會面臨破產\n的風險\n那或者是\n雖然目前大家認為不太可能但是如果歐美的政府在疫情中\n真的大爆發之後\n必須要採取更激進的社區隔離手法的話\n這些都會對於歐美的消費市場造成非常大的衝擊\n那本來就已經進入寒冬的製造業在外加\n沒有了\n消費\n就會變成真的是非常的慘\n所以說鴻海和我們前幾天提到的\n橋水的Radar流的說法呢\n他們其實都是比較著重於說疫情必須要被控制住\n那如果疫情有被控制住的話呢其實可能最慘的就是第1劑而已啦\n就是現在第1劑因為封城因為停工\n導致的這個供應鏈的斷電呢跟\n經濟的衰退的疑雲呢可能可以在第2第3第4劑的時候加倍奉還給補回來\n這個是最好的劇本\n那最壞的劇本就是疫情持續的發展\n各國也跟著停工\n導致全球性的經濟衰退\n如果是這樣的話那我們可能就會進入\n為期不短的空頭循環裡面\n那如果真的進入空頭循環裡面的話呢基本上買什麼東西都沒有用啦\n就會建議說持有現金為王\n慢慢的等到空頭走掉之後呢\n再重新的回來佈局\n那以過往的經驗來講其實空頭存在不會太久了那了不起可能就一兩年\n那即便現在大家講說目前的泡泡真的很大\n好那可能就再多個幾年吧\n這些人如果看到說人類要因此滅亡了我覺得那個都是想太多了\n那以上個人的閒話家常閒聊就到這邊我們接下來就是回到\n我們答應大家要聊一下\nOctree Capital 像素資本的Howard Marks\n也就是很多人推崇的價值投資的大師\n他對於市場怎麼看\n我們在上一集的時候呢曾經分享過\nBridgewater喬水的Ray Dalio的看法\n那他的看法其實跟鴻海我認為算是不謀\n反正就是鴻海的目前講法是說以前是\n四窮五絕六上吊嘛股市有這樣的說法因為四五六月的時候可能營收開出來比較不好看\n訂單比較少\n那他講說呢\n現在的\n狀況應該是\n二絕三窮\n也就是二是最慘啦\n這個是鴻海的看法\n那他們的營收也創了好幾年來的新低\n所以現在大家就很好奇講說\n那到底呢\n風向會怎麼走以鴻海的角度來看他們是全球最大的\n代工\n那他們應該對於市場的敏感度會比我們一般的還要高的很多\n那我們也可以從Ray Dalio的看法跟\n鴻海的法術會的\n說法上的重疊呢\n就是認為說他們其實\n心中的樂觀劇本\n是認為\n在\n2月3月之後呢\n我們所掉的單會在\n天氣熱起來可能疫情開始消失的時候就會追回來因為需求還存在\n那中國的部分的目前5G的建制反而是加速\n在台股的供應鏈上呢你也可以看到提供中國基地臺散熱的太碩或是說提供他們\nPCB的金像電\n等等\n反正只要跟伺服器網通搭上關係的目前都還表現的算可以即便市場目前是\n是抽雲產物\n他們還算是撐在那甚至繼續的上漲\n這其實是我比較喜歡的市場行進的模式\n通殺的盤基本上不管你是高手還低手你都是一起下去\n但是如果說是個股可以帶開\n表現的話\n那考驗的就是你的選股能力\n那我們也提過說如果你的選股能力是有一\n疑慮的話\n你可能可以在這一次好好的檢視一下或許你適合的是買ETF\n反正不會選股的你就買ETF\n這樣是比較輕鬆的\n接著我們就來看Howard Marks的Memo說了什麼\n他一開始先引用Annie Dukes的一本書叫做Thinking in Bets\n這本書呢是在討論decision making就是如何做決定的書啦\n那他的\n引用的這段話是這樣說的\n一個專家在任何的領域呢都會比新手來的更有優勢\n但是呢不管你是老鳥還是新手\n你都沒有辦法知道下一個翻轉的點會長什麼樣子\n所以呢只是老鳥會有一個\n更容易猜中的機率而已\nHoward Marks\n引用這個說法來強調說\n他說的任何關於\nCoronavirus就是冠狀病毒的事情呢\n都只是Nothing but a guess\n也只是他\n他的猜測而已\n好下一段呢他說很多人呢會來問他一些意見\n比方說呢有中國的朋友問他說\n對於中國的未來你怎麼看\n他就回說你住在那我又不住在那你怎麼會問我\n這個段落呢他就下了一個總結\n他說\nPeople ask me for my opinion because they think I'm intelligent\n算了直接翻過去他說\n人們呢會來問我意見因為他們覺得我很聰明\n認為說我是一個成功的投資者\n或者是說認為我因為我活得夠久我已經活過很多歷史了所以我應該要知道\n他說呢但是呢\n這些東西都不應該跟各類主題的專業知識\n有所混淆\n也就是說他是強調說你要相信專業啦\n所以說目前來說呢他認為\n並沒有足夠的數據\n來把對於冠狀病毒的推論\n變為事實\n那目前呢所有只要是\n非科學家所講的話\n大部分都只是猜測而已\n那我們就直接跳到他講到經濟衝擊的這一段\n他說呢顯然由於工廠的關閉中國的經濟目前出現嚴重的收縮\n亞洲的零售支出下降\n減少了往返亞洲的旅行航班\n以及關閉了一個世界重要的供應鏈也就是中國\n這一部分的會對於世界造成重大的影響\n那緊接著呢他說\n關於供應鏈這部分的影響是最重大的\n因為一個小小的中國製零件就可以癱瘓\n一個大型的器材或設備\n那\n即便呢我們目前假設要換\n別的供應的來源的話也會是一個挑戰\n因為他需要更多的時間\n而且也沒有任何的保證說我們新選的這個地點會不會未來也中標\n未來也開始有武漢疫情的爆發\n數據的預測方面呢S&P Global目前預測美國的第一季的經濟成長會是一\n2.1%\n相較於2019第四季的2.1%是大幅的下降\n那其中的有0.5%是因為武漢肺炎所造成的\n但是呢如果以全年的角度來看影響應該是還好\n那可能就只是\n很小部分的\n成長會受到影響而已\n但是呢這份報告的預測呢是基於\n這個武漢疫情的影響是只有在海外而沒有在海內啦\n這個是Wall Street Journal\n3月2號所發布的\nFor most people\n對大多數人來說呢現在大家都很容易的可以講出說\nA\n這個病毒是很危險的\nB\n他對於經濟會有負面的衝擊\nC\n他目前造成了重大的影響\nD\n我們並不知道\n還會跌多久\nE\n我們應該要\n把持股或是說手上的現貨賣光光來避免未來的大屠殺\n他說上述的這五點呢\n並沒有告訴我們\n賣出\n是一個\n必須而且是\n對的事情\n上述的這些陳述呢都只是\n一個很消極的表態而已\n而我們也沒有辦法去判斷說這樣子的消極是正確的是不足的還是是超過的\n他在2016年1月呢曾經寫過說\n在真實世界呢\n看法或是事情大部分的是在\nPretty good跟Not so hot\n也就是不好不壞之間跳動\n但是呢\n在\n投資的世界裡面\n這些看法往往是在\n完美無瑕\n跟毫無希望之間跳動\n也就是說在投資的世界裡面的大家的看法一般來說會傾向於極端\n要嘛就是極度的看好要嘛就是極度的看壞\n在一個多月前的大家都認為整個宏觀的世界看起來是不錯的\n他們沒有辦法去想到會有這樣子的負面催化劑的存在\n但是呢現在這個無法想像的負面催化劑已經在這裡了而且是非常的可怕\n於是在這裡就有幾個重要的課題\n第一個呢\n會造成衰退或者是修正的負面催化劑並不是每一次都是可以預見的\n第二個\n這些負面的催化劑可能就是憑空出來的\n就像病毒一樣\n第三\n這種負面催化劑所帶來的負面影響\n將會變得更大\n當他碰上一個非常樂觀的市場\n接著說有些人拿新型的冠狀病毒來跟911當時的市場反應來做表演\n就比較\n不過呢911是一日的事情\n所以他沒有辦法\n跟新型冠狀病毒用同樣的模組去分析\n那第二個呢\n是很多人在講說目前股市的\n大跌下殺是沒有在區分哪一類股票的\n比方說Amazon跟Alphabet\n也就是Google的母公司\n他們的其實都跟著整體的市場\n跌了差不多的跌幅\n但是看起來他們並不依賴消費者上門來消費\n以亞馬遜來說呢他是做網路用的\n跟電商跟\n快遞到家\n所以他應該可以在這樣子的狀況呢\n他是獲利的才對\n下一點呢\n不只只是股票在上週受到打擊\n黃金也受到打擊\n黃金他其實本來應該是錯位時期\n避險的保護來源\n所以他無法想像為什麼會在這樣的狀況跟著股票同時的去修正\n接下來呢\n因為為了避險和安全極限\n一堆人跑去買\n10年期的美國國債\n拉高了價格並使收益率掉到了1.1%\n如果你仔細的想想這件事情\n這跟他之前在10月的報告\n所抱怨的負利率基本上沒有太大的差別\n除了極度的恐懼表現之外\n什麼樣的理由會讓\n一個人去買未來10年只保證你每年1.1%回報的商品呢\n他告訴大家說毫無疑問冠狀病毒絕對是現在市場上的一個大問題\n而且到目前為止\n反應很嚴重\n但是真正重要的是價格的變化是不是和基本面的惡化是成正比的\n最後聊一下財政的政策\n市場參與的人很多都認為降息和其他的刺激的措施比方說QE\n永遠是好事而且他們會有效\n但是因為這種疾病對於經濟的影響目前我們都不知道\n所以投資人到底是怎麼樣會對美聯儲以及中央銀行和國庫券他們對於病毒\n的\n抵抗的做法\n保持樂觀\n也就是說難道你可以用錢把病毒給淹死嗎\n他這一篇是寫在Fed降息兩碼之前\n所以我覺得他\n蠻有意思的他先提到了就是說\n降息真的對市場有效嗎至少從現在看來\n以往的觀念呢降息一般市場會慶祝但這是一次降兩碼市場反而沒有慶祝\n反而是認為說呢\n可能聯準會真正的看到了\n對於美國實力經濟的衝擊所以才必須要有\n這麼大的動作\n那現在有另外一個憂慮就是說會不會三月的例會又再降息\n那如果這個降息再一次的沒有辦法刺激到市場的時候會變得怎麼樣\n同時呢Howard Marks也提醒大家說\n非常重要的是因為現在全世界利率都偏低\n那當全世界利率都低的時候呢各國的中央銀行其實沒有太多可以刺激經濟的最佳工具\n也就是降息的空間\n如果我們現在把我們的150點\n他已經拿出50點\n這禮拜已經降了\n那剩下100點\n我們剩100點夠嗎\n如果現在有任何的衰退出現的話\nFed又能夠做什麼呢\n那最後面就是Howard Marks對於現在操作的看法\n到底要買要賣還是說繼續持有呢\n他是認為說你是可以買一點的因為現在東西就真的比較便宜嘛\n不過當然了我們不知道未來還會有什麼樣的負面事件所以我們當然不可以現在就把所有的\n現金花光\n我們要搞清楚的呢\n是從現在開始到最低點\n而且你不知道最低點\n會在哪時候\n這之間呢你要投資多少\n所以呢你在現在拿出一部分去買\n而可能因為你現在拿去買股票明天就往上走了\n所以你很高興說你有買了一點\n那如果說\n換個狀況來說呢\n他也可能會繼續的下跌\n但是呢再繼續下跌你也很慶幸說因為你只拿一部分來買所以\n你還有錢可以去買更多當然是你如果還有勇氣的話\n所以呢對於不知道未來會怎麼發展的人來說這其實就是生命的一部分嘛\n因為沒有人可以告訴你什麼時候可以買\n沒有人知道\n那以上就是Howard Marks他的memo的精華我把它揭露出來的\n我會再把連結附上就是他的原文連結如果大家有興趣的話可以去看他的全文\n那我昨天有調侃說投資大師包含\nRay Dalio跟Howard Marks其實他們都目前都沒有很明確的說出說到底\n市場會怎麼樣發展\n你可以說他們是謙遜啊\n我其實就是用比較調侃的角度講說這些人就是\n投資市場的馬手\n因為人家講馬手是瞻嘛馬手往哪裡看我們就往那個方向走\n可是如果今天當這些馬手都在低頭吃草他們都也不確定未來的走勢也沒有辦法去看好\n或是看壞的時候\n那一般的投資人該怎麼應對呢或許就要採取更保守的方法\n那因為這一集的資訊量有一點太多所以我們這集就錄23\n分鐘目前看起來好就23分鐘就好\n那如果有什麼樣的意見或是有想要討論的呢都歡迎留言那我們現在也看\n開了telegram\ntelegram裡面呢有channel跟group\n就是\n頻道跟\n群組\n對這兩種\n那頻道呢基本上我會在上面推播最新的消息以及一些看法比較短篇的看法\n那群組呢我是希望開立起來讓大家可以在裡面自由的討論那我不會在裡面代討論就只是\n如果說比如說對於我們頻道的\n一些說法呢有需要討論的話可以在群組裡面直接跟大家討論\n那也麻煩大家按讚追蹤那如果可以的話分享出去\n把我們的\n說法給更多人聽到那這個對我來說是很大的肯定謝謝大家",
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 7.92,
+      "timestamp": "00:00",
+      "text": "歡迎收聽股癌的第6集線上節目 Podcast。現在的時間是3月6號的下午5點半。",
+      "raw_text": "歡迎收聽股癌的第6集線上節目 Podcast。現在的時間是3月6號的下午5點半。",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.305,
+      "min_word_prob": 0.007,
+      "low_confidence_words": [
+        {
+          "word": "歡迎",
+          "start": 0.24,
+          "prob": 0.007
+        },
+        {
+          "word": "6",
+          "start": 1.58,
+          "prob": 0.068
+        },
+        {
+          "word": "Podcast。",
+          "start": 2.82,
+          "prob": 0.056
+        }
+      ]
+    },
+    {
+      "start": 8.65,
+      "end": 17.57,
+      "timestamp": "00:08",
+      "text": "那如果我們的忠實觀眾呢，或是有聽過我們前面幾集的朋友，應該會發現這一集的聲音怎麼突然變得這麼好聽、這麼清楚。",
+      "raw_text": "那如果我們的忠實觀眾呢,或是有聽過我們前面幾集的朋友,應該會發現這一集的聲音怎麼突然變得這麼好聽、這麼清楚。",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.305,
+      "min_word_prob": 0.847
+    },
+    {
+      "start": 17.99,
+      "end": 20.03,
+      "timestamp": "00:17",
+      "text": "那是因為我們終於把事情給做對了。",
+      "raw_text": "那是因為我們終於把事情給做對了。",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.305,
+      "min_word_prob": 0.95
+    },
+    {
+      "start": 20.29,
+      "end": 24.77,
+      "timestamp": "00:20",
+      "text": "是這樣子喔，前面幾集的聲音聽起來很像包巾，好像有包皮遮住的感覺。",
+      "raw_text": "是這樣子喔,前面幾集的聲音聽起來很像包巾,好像有包皮遮住的感覺。",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.305,
+      "min_word_prob": 0.45
+    },
+    {
+      "start": 25.23,
+      "end": 28.37,
+      "timestamp": "00:25",
+      "text": "迴音很大，那又不太清楚，好像被矇住的感覺。",
+      "raw_text": "回音很大,那又不太清楚,好像被蒙住的感覺。",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.305,
+      "min_word_prob": 0.625
+    },
+    {
+      "start": 28.37,
+      "end": 35.79,
+      "timestamp": "00:28",
+      "text": "那我就覺得很奇怪，因為我這個人做事情一向都是直上的，電腦就是最貴的儲下去，麥克風最貴的買下去。",
+      "raw_text": "那我就覺得很奇怪,因為我這個人做事情一向都是直上的,電腦就是最貴的儲下去,麥克風最貴的買下去。",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.883,
+      "min_word_prob": 0.061,
+      "low_confidence_words": [
+        {
+          "word": "覺得",
+          "start": 29.23,
+          "prob": 0.061
+        }
+      ]
+    },
+    {
+      "start": 36.13,
+      "end": 39.15,
+      "timestamp": "00:36",
+      "text": "所以設備都用很好的狀況之下，為什麼聲音會很差勒？",
+      "raw_text": "所以設備都用很好的狀況之下,為什麼聲音會很差勒?",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.883,
+      "min_word_prob": 0.745
+    },
+    {
+      "start": 39.25,
+      "end": 42.81,
+      "timestamp": "00:39",
+      "text": "於是就找上了在高雄開攝影棚跟錄音室的朋友。",
+      "raw_text": "於是就找上了在高雄開攝影棚跟錄音室的朋友。",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.883,
+      "min_word_prob": 0.882
+    },
+    {
+      "start": 43.15,
+      "end": 53.29,
+      "timestamp": "00:43",
+      "text": "那這位朋友呢，他叫李小天，他是一個很不錯的人，所以大家如果需要婚紗攝影啊、婚色啊，還是說什麼攝影棚拍啊之類的，都可以找他。",
+      "raw_text": "那這位朋友呢,他叫李小天,他是一個很不錯的人,所以大家如果需要婚紗攝影啊、婚色啊,還是說什麼攝影棚拍啊之類的,都可以找他。",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.883,
+      "min_word_prob": 0.527
+    },
+    {
+      "start": 53.47,
+      "end": 58.27,
+      "timestamp": "00:53",
+      "text": "你找李小天工作室，在Google上面第一個搜尋結果，Teddy開頭的就是他。",
+      "raw_text": "你找李小天工作室,在Google上面第一個搜尋結果,Teddy開頭的就是他。",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.883,
+      "min_word_prob": 0.819
+    },
+    {
+      "start": 58.79,
+      "end": 67.09,
+      "timestamp": "00:58",
+      "text": "好，總之他就協助我瞭解一下到底發生了什麼狀況，他還才剛起床，因為我凌晨5、6點敲他，他剛起床就幫我解決這件問題。",
+      "raw_text": "好,總之他就協助我了解一下到底發生了什麼狀況,他還才剛起床,因為我凌晨5、6點敲他,他剛起床就幫我解決這件問題。",
+      "avg_logprob": -0.215,
+      "no_speech_prob": 0.203,
+      "min_word_prob": 0.177,
+      "low_confidence_words": [
+        {
+          "word": "總",
+          "start": 59.05,
+          "prob": 0.177
+        }
+      ]
+    },
+    {
+      "start": 67.31,
+      "end": 77.41,
+      "timestamp": "01:07",
+      "text": "那他就先問我的型號是什麼，問完之後他就去網路上開始去找一些，說到底是，比如說是不是機器有問題啊、麥克風有問題啊，還是說是我們的Plugins用錯了呢？",
+      "raw_text": "那他就先問我的型號是什麼,問完之後他就去網路上開始去找一些,說到底是,比如說是不是機器有問題啊、麥克風有問題啊,還是說是我們的Plugins用錯了呢?",
+      "avg_logprob": -0.215,
+      "no_speech_prob": 0.203,
+      "min_word_prob": 0.247,
+      "low_confidence_words": [
+        {
+          "word": "說",
+          "start": 71.89,
+          "prob": 0.247
+        }
+      ]
+    },
+    {
+      "start": 77.77,
+      "end": 84.49,
+      "timestamp": "01:17",
+      "text": "那他最後面找了一個老外開箱的影片，就丟回來給我，就說你是不是把麥克風用反了？",
+      "raw_text": "那他最後面找了一個老外開箱的影片,就丟回來給我,就說你是不是把麥克風用反了?",
+      "avg_logprob": -0.215,
+      "no_speech_prob": 0.203,
+      "min_word_prob": 0.632
+    },
+    {
+      "start": 85.1,
+      "end": 87.52,
+      "timestamp": "01:25",
+      "text": "因為這個老外在開箱麥克風的時候呢，",
+      "raw_text": "因為這個老外在開箱麥克風的時候呢,",
+      "avg_logprob": -0.215,
+      "no_speech_prob": 0.203,
+      "min_word_prob": 0.87
+    },
+    {
+      "start": 88.44,
+      "end": 93.18,
+      "timestamp": "01:28",
+      "text": "一般他是可以收兩面的，那一面就是還是要收一些環境音，因為可能有些人要自彈自唱，",
+      "raw_text": "一般他是可以收兩面的,那一面就是還是要收一些環境音,因為可能有些人要自彈自唱,",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.022,
+      "min_word_prob": 0.007,
+      "low_confidence_words": [
+        {
+          "word": "兩",
+          "start": 89.06,
+          "prob": 0.007
+        }
+      ]
+    },
+    {
+      "start": 93.54,
+      "end": 98.08,
+      "timestamp": "01:33",
+      "text": "那你的樂器的聲音還是要被收進去，那另外一面就是直接收你聲音的部分。",
+      "raw_text": "那你的樂器的聲音還是要被收進去,那另外一面就是直接收你聲音的部分。",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.022,
+      "min_word_prob": 0.97
+    },
+    {
+      "start": 98.44,
+      "end": 102.5,
+      "timestamp": "01:38",
+      "text": "所以我一直以來都是在對著收環境音的那一面講話。",
+      "raw_text": "所以我一直以來都是在對著收環境音的那一面講話。",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.022,
+      "min_word_prob": 0.971
+    },
+    {
+      "start": 102.82,
+      "end": 109.26,
+      "timestamp": "01:42",
+      "text": "然後害我還在那邊研究超久，那還勞煩了我們古來的聽眾幫我們想辦法啊，要開Compressor啊什麼的。",
+      "raw_text": "然後害我還在那邊研究超久,那還勞煩了我們古來的聽眾幫我們想辦法啊,要開Compressor啊什麼的。",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.022,
+      "min_word_prob": 0.15,
+      "low_confidence_words": [
+        {
+          "word": "C",
+          "start": 108.24,
+          "prob": 0.15
+        }
+      ]
+    },
+    {
+      "start": 109.48,
+      "end": 111.32,
+      "timestamp": "01:49",
+      "text": "結果其實根本就是麥克風用錯。",
+      "raw_text": "結果其實根本就是麥克風用錯。",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.022,
+      "min_word_prob": 0.994
+    },
+    {
+      "start": 111.48,
+      "end": 114.72,
+      "timestamp": "01:51",
+      "text": "所以他問我說是不是用錯邊的時候呢，我看了一下，是。",
+      "raw_text": "所以他問我說是不是用錯邊的時候呢,我看了一下,是。",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.022,
+      "min_word_prob": 0.9
+    },
+    {
+      "start": 114.88,
+      "end": 116.98,
+      "timestamp": "01:54",
+      "text": "我就回他說，請問你手邊有沒有銅菌繩？",
+      "raw_text": "我就回他說,請問你手邊有沒有銅菌繩?",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.022,
+      "min_word_prob": 0.59
+    },
+    {
+      "start": 117.18,
+      "end": 118.42,
+      "timestamp": "01:57",
+      "text": "其實那時候蠻想要自我解釋的，",
+      "raw_text": "其實那時候蠻想要自我解釋的,",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.022,
+      "min_word_prob": 0.048,
+      "low_confidence_words": [
+        {
+          "word": "解",
+          "start": 118.42,
+          "prob": 0.048
+        }
+      ]
+    },
+    {
+      "start": 118.42,
+      "end": 121.78,
+      "timestamp": "01:58",
+      "text": "因為我已經有很多聊斷的，但是最後還是決定先把節目錄完再說。",
+      "raw_text": "因為我已經有很多聊斷的,但是最後還是決定先把節目錄完再說。",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "因為",
+          "start": 118.42,
+          "prob": 0.0
+        },
+        {
+          "word": "我",
+          "start": 118.42,
+          "prob": 0.209
+        },
+        {
+          "word": "已經",
+          "start": 118.42,
+          "prob": 0.012
+        },
+        {
+          "word": "有",
+          "start": 118.42,
+          "prob": 0.07
+        }
+      ]
+    },
+    {
+      "start": 122.0,
+      "end": 125.32,
+      "timestamp": "02:02",
+      "text": "昨天晚上大概12點一點的時候跑去健身房運動，",
+      "raw_text": "昨天晚上大概12點一點的時候跑去健身房運動,",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.608
+    },
+    {
+      "start": 125.46,
+      "end": 127.94,
+      "timestamp": "02:05",
+      "text": "林口的成吉思汗旗艦館。",
+      "raw_text": "林口的成吉思汗旗艦館。",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.181,
+      "low_confidence_words": [
+        {
+          "word": "成",
+          "start": 126.4,
+          "prob": 0.181
+        }
+      ]
+    },
+    {
+      "start": 128.16,
+      "end": 131.02,
+      "timestamp": "02:08",
+      "text": "那我蠻驚訝的，昨天其實蠻冷的，濕度，",
+      "raw_text": "那我蠻驚訝的,昨天其實蠻冷的,濕度,",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.438
+    },
+    {
+      "start": 131.08,
+      "end": 132.78,
+      "timestamp": "02:11",
+      "text": "濕度又高，然後",
+      "raw_text": "濕度又高,然後",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.841
+    },
+    {
+      "start": 132.78,
+      "end": 136.54,
+      "timestamp": "02:12",
+      "text": "很適合待在家裡的天氣，可是健身房裡面還蠻多人的。",
+      "raw_text": "很適合待在家裡的天氣,可是健身房裡面還蠻多人的。",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.807
+    },
+    {
+      "start": 136.78,
+      "end": 138.84,
+      "timestamp": "02:16",
+      "text": "就突然覺得說，哇，台灣要富強了。",
+      "raw_text": "就突然覺得說,哇,台灣要富強了。",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.93
+    },
+    {
+      "start": 139.14,
+      "end": 144.16,
+      "timestamp": "02:19",
+      "text": "可是呢，另外一方面，看著手機裡面的道瓊指數呢，來了一個華爾街式的躁鬱。",
+      "raw_text": "可是呢,另外一方面,看著手機裡面的道瓊指數呢,來了一個華爾街式的躁鬱。",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.511
+    },
+    {
+      "start": 144.28,
+      "end": 147.38,
+      "timestamp": "02:24",
+      "text": "每天都是將近千點往上往下跳。",
+      "raw_text": "每天都是將近千點往上往下跳。",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.579
+    },
+    {
+      "start": 147.64,
+      "end": 148.4,
+      "timestamp": "02:27",
+      "text": "我再留言一下，",
+      "raw_text": "我再留言一下,",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.057,
+      "min_word_prob": 0.24,
+      "low_confidence_words": [
+        {
+          "word": "我",
+          "start": 147.64,
+          "prob": 0.24
+        }
+      ]
+    },
+    {
+      "start": 148.42,
+      "end": 149.84,
+      "timestamp": "02:28",
+      "text": "我看到有朋友提到說，",
+      "raw_text": "我看到有朋友提到說,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.004,
+      "low_confidence_words": [
+        {
+          "word": "我",
+          "start": 148.42,
+          "prob": 0.024
+        },
+        {
+          "word": "說,",
+          "start": 149.52,
+          "prob": 0.004
+        }
+      ]
+    },
+    {
+      "start": 150.28,
+      "end": 153.82,
+      "timestamp": "02:30",
+      "text": "劇烈的行情震盪，一般來說就是崩盤的前兆。",
+      "raw_text": "劇烈的行情震盪,一般來說就是崩盤的前兆。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.908
+    },
+    {
+      "start": 153.98,
+      "end": 158.52,
+      "timestamp": "02:33",
+      "text": "我只能說這個算對了一半，他不是說劇烈震盪就一定會崩盤。",
+      "raw_text": "我只能說這個算對了一半,他不是說劇烈震盪就一定會崩盤。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.57
+    },
+    {
+      "start": 158.98,
+      "end": 161.92,
+      "timestamp": "02:38",
+      "text": "劇烈震盪之後呢，往上走的也有。",
+      "raw_text": "劇烈震盪之後呢,往上走的也有。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.561
+    },
+    {
+      "start": 162.18,
+      "end": 162.84,
+      "timestamp": "02:42",
+      "text": "那當然說，",
+      "raw_text": "那當然說,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.994
+    },
+    {
+      "start": 163.54,
+      "end": 167.76,
+      "timestamp": "02:43",
+      "text": "要去評估行情的走勢呢，有太多太多的原因的。",
+      "raw_text": "要去評估行情的走勢呢,有太多太多的原因的。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.901
+    },
+    {
+      "start": 167.86,
+      "end": 170.68,
+      "timestamp": "02:47",
+      "text": "以市場來講呢，他就是幾萬幾千人，",
+      "raw_text": "以市場來講呢,他就是幾萬幾千人,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.737
+    },
+    {
+      "start": 171.08,
+      "end": 172.56,
+      "timestamp": "02:51",
+      "text": "幾千萬人的",
+      "raw_text": "幾千萬人的",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.988
+    },
+    {
+      "start": 173.4,
+      "end": 174.12,
+      "timestamp": "02:53",
+      "text": "他們的",
+      "raw_text": "他們的",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.131,
+      "low_confidence_words": [
+        {
+          "word": "他們",
+          "start": 173.4,
+          "prob": 0.131
+        }
+      ]
+    },
+    {
+      "start": 174.12,
+      "end": 178.08,
+      "timestamp": "02:54",
+      "text": "他們的自信，他們的悲觀，全部都融合在一起，就是市場的走勢。",
+      "raw_text": "他們的自信,他們的悲觀,全部都融合在一起,就是市場的走勢。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.024,
+      "low_confidence_words": [
+        {
+          "word": "他們",
+          "start": 174.12,
+          "prob": 0.024
+        }
+      ]
+    },
+    {
+      "start": 178.18,
+      "end": 178.28,
+      "timestamp": "02:58",
+      "text": "所以，",
+      "raw_text": "所以,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.032,
+      "min_word_prob": 0.991
+    },
+    {
+      "start": 178.42,
+      "end": 179.82,
+      "timestamp": "02:58",
+      "text": "市場的走勢永遠都是對的。",
+      "raw_text": "市場的走勢永遠都是對的。",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "場",
+          "start": 178.42,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "start": 180.06,
+      "end": 183.38,
+      "timestamp": "03:00",
+      "text": "那但是呢，即便你現在去看空世界的股市的話，",
+      "raw_text": "那但是呢,即便你現在去看空世界的股市的話,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.629
+    },
+    {
+      "start": 183.62,
+      "end": 186.06,
+      "timestamp": "03:03",
+      "text": "時間點也非常重要。如果我們前幾天講的，",
+      "raw_text": "時間點也非常重要。如果我們前幾天講的,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.989
+    },
+    {
+      "start": 186.18,
+      "end": 189.42,
+      "timestamp": "03:06",
+      "text": "你在看到壞消息，中國PMI開出來很差，",
+      "raw_text": "你在看到壞消息,中國PMI開出來很差,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.863
+    },
+    {
+      "start": 189.6,
+      "end": 191.24,
+      "timestamp": "03:09",
+      "text": "美國的橄欖素上升，",
+      "raw_text": "美國的橄欖素上升,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.248,
+      "low_confidence_words": [
+        {
+          "word": "素",
+          "start": 190.6,
+          "prob": 0.248
+        }
+      ]
+    },
+    {
+      "start": 191.6,
+      "end": 195.98,
+      "timestamp": "03:11",
+      "text": "你在這些時間點，新聞開出來的週末去放空台股，基本上都是被尬的。",
+      "raw_text": "你在這些時間點,新聞開出來的週末去放空台股,基本上都是被尬的。",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.748
+    },
+    {
+      "start": 196.32,
+      "end": 202.2,
+      "timestamp": "03:16",
+      "text": "那以美股的狀況來看也是，如果你今天覺得他不好，可是你進去放空他，那你也要注意一天就被",
+      "raw_text": "那以美股的狀況來看也是,如果你今天覺得他不好,可是你進去放空他,那你也要注意一天就被",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.345
+    },
+    {
+      "start": 202.2,
+      "end": 204.22,
+      "timestamp": "03:22",
+      "text": "深龍泉1000點的可能性。",
+      "raw_text": "深龍泉1000點的可能性。",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.345
+    },
+    {
+      "start": 204.44,
+      "end": 208.2,
+      "timestamp": "03:24",
+      "text": "那因為我沒有跟著這些末日博士跟空頭一起唱空，",
+      "raw_text": "那因為我沒有跟著這些末日博士跟空頭一起唱空,",
+      "avg_logprob": -0.125,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.686
+    },
+    {
+      "start": 208.42,
+      "end": 210.52,
+      "timestamp": "03:28",
+      "text": "所以可能很多人會想說，那股癌你是不是",
+      "raw_text": "所以可能很多人會想說,那股癌你是不是",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "會",
+          "start": 209.12,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "start": 211.3,
+      "end": 213.24,
+      "timestamp": "03:31",
+      "text": "偏多在看待目前的市場。",
+      "raw_text": "偏多在看待目前的市場。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.966
+    },
+    {
+      "start": 213.56,
+      "end": 216.6,
+      "timestamp": "03:33",
+      "text": "其實也不是這樣，我認為他只是一個觀唸的問題。",
+      "raw_text": "其實也不是這樣,我認為他只是一個觀念的問題。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.304
+    },
+    {
+      "start": 217.06,
+      "end": 221.0,
+      "timestamp": "03:37",
+      "text": "不知道你有沒有那種朋友，你每次找他做事情，他就跟你講說很累很麻煩不要。",
+      "raw_text": "不知道你有沒有那種朋友,你每次找他做事情,他就跟你講說很累很麻煩不要。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.569
+    },
+    {
+      "start": 221.34,
+      "end": 225.04,
+      "timestamp": "03:41",
+      "text": "那如果說找他創業，他就跟你講說失敗怎麼辦，借錢會負債。",
+      "raw_text": "那如果說找他創業,他就跟你講說失敗怎麼辦,借錢會負債。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.952
+    },
+    {
+      "start": 225.22,
+      "end": 230.28,
+      "timestamp": "03:45",
+      "text": "那你這種人呢，一般你跟他講說，那我們去投資股票，他就告訴你說股票很危險，賠了會斷頭。",
+      "raw_text": "那你這種人呢,一般你跟他講說,那我們去投資股票,他就告訴你說股票很危險,賠了會斷頭。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.558
+    },
+    {
+      "start": 230.46,
+      "end": 233.76,
+      "timestamp": "03:50",
+      "text": "反正總是會有一派的人會告訴你說，這個不行那個不行。",
+      "raw_text": "反正總是會有一派的人會告訴你說,這個不行那個不行。",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.253
+    },
+    {
+      "start": 234.08,
+      "end": 238.34,
+      "timestamp": "03:54",
+      "text": "你也會在很多的論壇或是說討論區裡面看到有些人講說，",
+      "raw_text": "你也會在很多的論壇或是說討論區裡面看到有些人講說,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.098,
+      "low_confidence_words": [
+        {
+          "word": "或",
+          "start": 236.36,
+          "prob": 0.098
+        }
+      ]
+    },
+    {
+      "start": 238.36,
+      "end": 238.4,
+      "timestamp": "03:58",
+      "text": "你也會在很多的論壇或是說討論區裡面看到有些人講說，",
+      "raw_text": "你也會在很多的論壇或是說討論區裡面看到有些人講說,",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.008,
+      "low_confidence_words": [
+        {
+          "word": "你",
+          "start": 238.36,
+          "prob": 0.008
+        }
+      ]
+    },
+    {
+      "start": 238.42,
+      "end": 240.62,
+      "timestamp": "03:58",
+      "text": "他在等台股3900點。",
+      "raw_text": "他在等台股3900點。",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "點。",
+          "start": 240.26,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "start": 240.8,
+      "end": 242.68,
+      "timestamp": "04:00",
+      "text": "那他就這樣一等就等了好幾年。",
+      "raw_text": "那他就這樣一等就等了好幾年。",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.032,
+      "low_confidence_words": [
+        {
+          "word": "這樣",
+          "start": 241.4,
+          "prob": 0.032
+        }
+      ]
+    },
+    {
+      "start": 242.86,
+      "end": 247.16,
+      "timestamp": "04:02",
+      "text": "所以等到後來他都老了，小孩都生出來了，都當主婦了，還是沒有進市場。",
+      "raw_text": "所以等到後來他都老了,小孩都生出來了,都當主婦了,還是沒有進市場。",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.685
+    },
+    {
+      "start": 247.6,
+      "end": 249.68,
+      "timestamp": "04:07",
+      "text": "應該說賭場天天都在開。",
+      "raw_text": "應該說賭場天天都在開。",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.19,
+      "low_confidence_words": [
+        {
+          "word": "說",
+          "start": 247.96,
+          "prob": 0.19
+        }
+      ]
+    },
+    {
+      "start": 249.86,
+      "end": 251.28,
+      "timestamp": "04:09",
+      "text": "那當然我們可以找到說",
+      "raw_text": "那當然我們可以找到說",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.989
+    },
+    {
+      "start": 251.28,
+      "end": 255.72,
+      "timestamp": "04:11",
+      "text": "相對的可能有比較大的獲利期待值的時候去進場。",
+      "raw_text": "相對的可能有比較大的獲利期待值的時候去進場。",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.566
+    },
+    {
+      "start": 255.94,
+      "end": 258.3,
+      "timestamp": "04:15",
+      "text": "那以目前來講說，當然就是不適合進場。",
+      "raw_text": "那以目前來講說,當然就是不適合進場。",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.945
+    },
+    {
+      "start": 258.46,
+      "end": 259.46,
+      "timestamp": "04:18",
+      "text": "但是不代表",
+      "raw_text": "但是不代表",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 1.0
+    },
+    {
+      "start": 259.46,
+      "end": 262.44,
+      "timestamp": "04:19",
+      "text": "目前不適合進場，我們就不再關注這個市場了吧。",
+      "raw_text": "目前不適合進場,我們就不再關注這個市場了吧。",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.981
+    },
+    {
+      "start": 262.78,
+      "end": 265.06,
+      "timestamp": "04:22",
+      "text": "就好像說你今天做生意，如果你碰到",
+      "raw_text": "就好像說你今天做生意,如果你碰到",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.992
+    },
+    {
+      "start": 266.44,
+      "end": 268.6,
+      "timestamp": "04:26",
+      "text": "景氣的寒冬，難不成你就收錢。",
+      "raw_text": "景氣的寒冬,難不成你就收錢。",
+      "avg_logprob": -0.112,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.03,
+      "low_confidence_words": [
+        {
+          "word": "錢。",
+          "start": 268.52,
+          "prob": 0.03
+        }
+      ]
+    },
+    {
+      "start": 268.6,
+      "end": 269.24,
+      "timestamp": "04:28",
+      "text": "你收掉不做了嗎？",
+      "raw_text": "你收掉不做了嗎?",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "你",
+          "start": 268.6,
+          "prob": 0.006
+        },
+        {
+          "word": "收",
+          "start": 268.6,
+          "prob": 0.0
+        },
+        {
+          "word": "嗎?",
+          "start": 269.1,
+          "prob": 0.008
+        }
+      ]
+    },
+    {
+      "start": 269.6,
+      "end": 276.12,
+      "timestamp": "04:29",
+      "text": "所以我們的做法就只是說，在這樣子大家都不看好前景，跟未來堪慮的狀況之下，",
+      "raw_text": "所以我們的做法就只是說,在這樣子大家都不看好前景,跟未來堪慮的狀況之下,",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.538
+    },
+    {
+      "start": 276.16,
+      "end": 279.12,
+      "timestamp": "04:36",
+      "text": "我們還是得持續的去觀察產業的發展，",
+      "raw_text": "我們還是得持續的去觀察產業的發展,",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.772
+    },
+    {
+      "start": 279.24,
+      "end": 281.32,
+      "timestamp": "04:39",
+      "text": "趨勢的發展，營收的發展。",
+      "raw_text": "趨勢的發展,營收的發展。",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.996
+    },
+    {
+      "start": 281.44,
+      "end": 282.5,
+      "timestamp": "04:41",
+      "text": "那才可以在",
+      "raw_text": "那才可以在",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.858
+    },
+    {
+      "start": 282.5,
+      "end": 284.78,
+      "timestamp": "04:42",
+      "text": "時機不錯的時候進場佈局。",
+      "raw_text": "時機不錯的時候進場佈局。",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.758
+    },
+    {
+      "start": 285.18,
+      "end": 289.82,
+      "timestamp": "04:45",
+      "text": "那可能很多人會想說，你就等武漢肺炎整個結束掉，你再進場就好了。",
+      "raw_text": "那可能很多人會想說,你就等武漢肺炎整個結束掉,你再進場就好了。",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.469
+    },
+    {
+      "start": 290.04,
+      "end": 295.26,
+      "timestamp": "04:50",
+      "text": "那這個可能就是你不夠瞭解股市。如果你回測，就拿最近的事件貿易戰來講好了。",
+      "raw_text": "那這個可能就是你不夠了解股市。如果你回測,就拿最近的事件貿易戰來講好了。",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.838
+    },
+    {
+      "start": 296.0,
+      "end": 298.38,
+      "timestamp": "04:56",
+      "text": "你看貿易戰的開始反彈的時候，",
+      "raw_text": "你看貿易戰的開始反彈的時候,",
+      "avg_logprob": -0.172,
+      "no_speech_prob": 0.009,
+      "min_word_prob": 0.864
+    },
+    {
+      "start": 298.38,
+      "end": 299.82,
+      "timestamp": "04:58",
+      "text": "其實壞消息都要一直在出來。",
+      "raw_text": "其實壞消息都要一直在出來。",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.011,
+      "min_word_prob": 0.004,
+      "low_confidence_words": [
+        {
+          "word": "其實",
+          "start": 298.38,
+          "prob": 0.004
+        }
+      ]
+    },
+    {
+      "start": 299.98,
+      "end": 305.88,
+      "timestamp": "04:59",
+      "text": "總之只要一個利空已經開的差不多了，之後就是等市場去把恐慌消化掉而已。",
+      "raw_text": "總之只要一個利空已經開的差不多了,之後就是等市場去把恐慌消化掉而已。",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.011,
+      "min_word_prob": 0.542
+    },
+    {
+      "start": 306.57,
+      "end": 312.87,
+      "timestamp": "05:06",
+      "text": "在大部分的時間，應該說絕大部分的時間裡面，市場都是走在所有的消息之前。",
+      "raw_text": "在大部分的時間,應該說絕大部分的時間裡面,市場都是走在所有的消息之前。",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.011,
+      "min_word_prob": 0.766
+    },
+    {
+      "start": 313.17,
+      "end": 321.13,
+      "timestamp": "05:13",
+      "text": "因為總是有人會比你早知道，總是有人會先去佈局，總是有人會先因為他的買進而拉抬到股價，那就有人去追價。",
+      "raw_text": "因為總是有人會比你早知道,總是有人會先去佈局,總是有人會先因為他的買進而拉抬到股價,那就有人去追價。",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.011,
+      "min_word_prob": 0.837
+    },
+    {
+      "start": 321.51,
+      "end": 323.39,
+      "timestamp": "05:21",
+      "text": "所以很多時候我們都會看到說，",
+      "raw_text": "所以很多時候我們都會看到說,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.011,
+      "min_word_prob": 0.96
+    },
+    {
+      "start": 323.51,
+      "end": 325.79,
+      "timestamp": "05:23",
+      "text": "比方說營收開出來很漂亮，",
+      "raw_text": "比方說營收開出來很漂亮,",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.011,
+      "min_word_prob": 0.958
+    },
+    {
+      "start": 325.99,
+      "end": 328.13,
+      "timestamp": "05:25",
+      "text": "但是股價早就已經先漲了。",
+      "raw_text": "但是股價早就已經先漲了。",
+      "avg_logprob": -0.101,
+      "no_speech_prob": 0.011,
+      "min_word_prob": 0.995
+    },
+    {
+      "start": 328.68,
+      "end": 332.3,
+      "timestamp": "05:28",
+      "text": "以指數來看的話更誇張。我認為指數往往",
+      "raw_text": "以指數來看的話更誇張。我認為指數往往",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.016,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "數",
+          "start": 329.32,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 332.3,
+      "end": 335.4,
+      "timestamp": "05:32",
+      "text": "都是在好消息震憾的時候，",
+      "raw_text": "都是在好消息震憾的時候,",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.016,
+      "min_word_prob": 0.644
+    },
+    {
+      "start": 335.9,
+      "end": 337.58,
+      "timestamp": "05:35",
+      "text": "反而走到了一個高點。",
+      "raw_text": "反而走到了一個高點。",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.016,
+      "min_word_prob": 0.906
+    },
+    {
+      "start": 337.9,
+      "end": 338.3,
+      "timestamp": "05:37",
+      "text": "那",
+      "raw_text": "那",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.016,
+      "min_word_prob": 0.939
+    },
+    {
+      "start": 338.3,
+      "end": 341.92,
+      "timestamp": "05:38",
+      "text": "個股的話，你還有可能在法人青睞之前，",
+      "raw_text": "個股的話,你還有可能在法人青睞之前,",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.016,
+      "min_word_prob": 0.555
+    },
+    {
+      "start": 342.14,
+      "end": 350.64,
+      "timestamp": "05:42",
+      "text": "比方說你去摸一些比較冷門公司的年報，法人沒有在關注的公司，但是你在年報裡面發現一些蛛絲馬跡，你挖到了寶。",
+      "raw_text": "比方說你去摸一些比較冷門公司的年報,法人沒有在關注的公司,但是你在年報裡面發現一些蛛絲馬跡,你挖到了寶。",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.016,
+      "min_word_prob": 0.891
+    },
+    {
+      "start": 350.84,
+      "end": 353.6,
+      "timestamp": "05:50",
+      "text": "你走在市場的前面，這是有可能的。但是以",
+      "raw_text": "你走在市場的前面,這是有可能的。但是以",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.016,
+      "min_word_prob": 0.967
+    },
+    {
+      "start": 353.6,
+      "end": 358.66,
+      "timestamp": "05:53",
+      "text": "很多人都在關注，並且是以許多大權值股所構成的大盤來說，我認為",
+      "raw_text": "很多人都在關注,並且是以許多大權值股所構成的大盤來說,我認為",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.016,
+      "min_word_prob": 0.85
+    },
+    {
+      "start": 358.68,
+      "end": 362.72,
+      "timestamp": "05:58",
+      "text": "大盤一向是優於所有的新聞和消息之前。",
+      "raw_text": "大盤一向是優於所有的新聞和消息之前。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.193,
+      "low_confidence_words": [
+        {
+          "word": "於",
+          "start": 360.22,
+          "prob": 0.193
+        }
+      ]
+    },
+    {
+      "start": 362.88,
+      "end": 371.22,
+      "timestamp": "06:02",
+      "text": "那最多就是因為一些短暫的消息，可能會讓它震盪的更劇烈。但是大致的趨勢上，市場會先決定",
+      "raw_text": "那最多就是因為一些短暫的消息,可能會讓它震盪的更劇烈。但是大致的趨勢上,市場會先決定",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.491
+    },
+    {
+      "start": 371.22,
+      "end": 372.48,
+      "timestamp": "06:11",
+      "text": "到底走勢會怎麼樣。",
+      "raw_text": "到底走勢會怎麼樣。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.694
+    },
+    {
+      "start": 372.94,
+      "end": 376.36,
+      "timestamp": "06:12",
+      "text": "那隨後你就會看到許多的新聞來跟上說明。",
+      "raw_text": "那隨後你就會看到許多的新聞來跟上說明。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.948
+    },
+    {
+      "start": 376.98,
+      "end": 383.54,
+      "timestamp": "06:16",
+      "text": "那因為我們平常都在講好消息，所以決定今天來跟大家仔細的當一天的末日博士。",
+      "raw_text": "那因為我們平常都在講好消息,所以決定今天來跟大家仔細的當一天的末日博士。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.817
+    },
+    {
+      "start": 383.62,
+      "end": 387.26,
+      "timestamp": "06:23",
+      "text": "我們來把所有的壞消息攤開來看，看到底最慘可以到怎麼樣。",
+      "raw_text": "我們來把所有的壞消息攤開來看,看到底最慘可以到怎麼樣。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.799
+    },
+    {
+      "start": 387.68,
+      "end": 388.68,
+      "timestamp": "06:27",
+      "text": "首先我們就先以",
+      "raw_text": "首先我們就先以",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.012,
+      "min_word_prob": 0.13,
+      "low_confidence_words": [
+        {
+          "word": "以",
+          "start": 388.54,
+          "prob": 0.13
+        }
+      ]
+    },
+    {
+      "start": 388.72,
+      "end": 391.52,
+      "timestamp": "06:28",
+      "text": "今天發生的台中的雅都勵志",
+      "raw_text": "今天發生的台中的雅都勵志",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.007,
+      "low_confidence_words": [
+        {
+          "word": "發",
+          "start": 388.96,
+          "prob": 0.007
+        }
+      ]
+    },
+    {
+      "start": 391.52,
+      "end": 394.54,
+      "timestamp": "06:31",
+      "text": "在台中最高樓本來很有噱頭的一個",
+      "raw_text": "在台中最高樓本來很有噱頭的一個",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.968
+    },
+    {
+      "start": 394.54,
+      "end": 395.4,
+      "timestamp": "06:34",
+      "text": "飯店",
+      "raw_text": "飯店",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.996
+    },
+    {
+      "start": 395.4,
+      "end": 396.7,
+      "timestamp": "06:35",
+      "text": "倒閉了",
+      "raw_text": "倒閉了",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "倒",
+          "start": 395.4,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 396.7,
+      "end": 399.74,
+      "timestamp": "06:36",
+      "text": "裁掉了200多名的員工",
+      "raw_text": "裁掉了200多名的員工",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.744
+    },
+    {
+      "start": 399.74,
+      "end": 403.94,
+      "timestamp": "06:39",
+      "text": "那這個飯店其實他開的是三年裡面，只有一年獲利啦",
+      "raw_text": "那這個飯店其實他開的是三年裡面,只有一年獲利啦",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.284
+    },
+    {
+      "start": 403.94,
+      "end": 408.34,
+      "timestamp": "06:43",
+      "text": "那這就跟我們之前錄影裡面講到的，我在OTA工作的朋友呢",
+      "raw_text": "那這就跟我們之前錄影裡面講到的,我在OTA工作的朋友呢",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.558
+    },
+    {
+      "start": 408.34,
+      "end": 410.22,
+      "timestamp": "06:48",
+      "text": "他跟我透露說目前",
+      "raw_text": "他跟我透露說目前",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.636
+    },
+    {
+      "start": 410.7,
+      "end": 411.98,
+      "timestamp": "06:50",
+      "text": "以台北來講",
+      "raw_text": "以台北來講",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.903
+    },
+    {
+      "start": 411.98,
+      "end": 418.7,
+      "timestamp": "06:51",
+      "text": "那不要說其他城市啦，因為台北已經是觀光客最會來的地方了，其他人大概只能吃血血的",
+      "raw_text": "那不要說其他城市啦,因為台北已經是觀光客最會來的地方了,其他人大概只能吃血血的",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.024,
+      "min_word_prob": 0.138,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 418.7,
+          "prob": 0.138
+        }
+      ]
+    },
+    {
+      "start": 419.3,
+      "end": 423.0,
+      "timestamp": "06:59",
+      "text": "所以台北都掉了一半的客人，那其他地方應該就是沒了",
+      "raw_text": "所以台北都掉了一半的客人,那其他地方應該就是沒了",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "應該",
+          "start": 422.2,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "start": 423.47,
+      "end": 429.98,
+      "timestamp": "07:03",
+      "text": "那以台北來說呢，掉了一半的客人我們也分析過，他其實不是代表大家一起少一半的客人",
+      "raw_text": "那以台北來說呢,掉了一半的客人我們也分析過,他其實不是代表大家一起少一半的客人",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.339
+    },
+    {
+      "start": 429.98,
+      "end": 431.3,
+      "timestamp": "07:09",
+      "text": "他其實是代表說",
+      "raw_text": "他其實是代表說",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.727
+    },
+    {
+      "start": 431.3,
+      "end": 433.0,
+      "timestamp": "07:11",
+      "text": "有競爭力的他會把",
+      "raw_text": "有競爭力的他會把",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.604
+    },
+    {
+      "start": 433.54,
+      "end": 436.68,
+      "timestamp": "07:13",
+      "text": "就是所謂的贏家啦，他贏者全拿，把全部都拿走",
+      "raw_text": "就是所謂的贏家啦,他贏者全拿,把全部都拿走",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.374
+    },
+    {
+      "start": 436.68,
+      "end": 438.98,
+      "timestamp": "07:16",
+      "text": "那你弱的不代表你可能是個",
+      "raw_text": "那你弱的不代表你可能是個",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.793
+    },
+    {
+      "start": 438.98,
+      "end": 445.37,
+      "timestamp": "07:18",
+      "text": "爛旅館，或是說沒有品質，你就只是你在競爭力上輸這些人，那沒辦法，在這種時候你就優先被淘汰",
+      "raw_text": "爛旅館,或是說沒有品質,你就只是你在競爭力上輸這些人,那沒辦法,在這種時候你就優先被淘汰",
+      "avg_logprob": -0.16,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.572
+    },
+    {
+      "start": 445.37,
+      "end": 450.01,
+      "timestamp": "07:25",
+      "text": "像最近如果你是那種偶爾喜歡去住個飯店，吃個buffet的朋友呢",
+      "raw_text": "像最近如果你是那種偶爾喜歡去住個飯店,吃個buffet的朋友呢",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "種",
+          "start": 446.53,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "start": 450.01,
+      "end": 453.07,
+      "timestamp": "07:30",
+      "text": "你可以趁現在去台北市的",
+      "raw_text": "你可以趁現在去台北市的",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.331
+    },
+    {
+      "start": 453.69,
+      "end": 459.31,
+      "timestamp": "07:33",
+      "text": "五星飯店都可以去查看看，其實很多殺到兩三千塊的都有了",
+      "raw_text": "五星飯店都可以去查看看,其實很多殺到兩三千塊的都有了",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.897
+    },
+    {
+      "start": 459.31,
+      "end": 463.33,
+      "timestamp": "07:39",
+      "text": "那這種價格在一般的成平時期根本是不可能看到的",
+      "raw_text": "那這種價格在一般的成平時期根本是不可能看到的",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.288
+    },
+    {
+      "start": 463.33,
+      "end": 467.41,
+      "timestamp": "07:43",
+      "text": "這也代表旅宿業很嚴峻的狀況已經反映出來",
+      "raw_text": "這也代表旅宿業很嚴峻的狀況已經反映出來",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.752
+    },
+    {
+      "start": 467.41,
+      "end": 475.05,
+      "timestamp": "07:47",
+      "text": "那這種疫情的緊縮呢，目前在旅宿跟航空業當然大家都不用說，這非常非常的明顯，我們也講過好幾次了",
+      "raw_text": "那這種疫情的緊縮呢,目前在旅宿跟航空業當然大家都不用說,這非常非常的明顯,我們也講過好幾次了",
+      "avg_logprob": -0.116,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.55
+    },
+    {
+      "start": 475.37,
+      "end": 477.95,
+      "timestamp": "07:55",
+      "text": "那但是市場下在擔心的東西是什麼類",
+      "raw_text": "那但是市場下在擔心的東西是什麼類",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "場",
+          "start": 476.25,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "start": 477.95,
+      "end": 482.39,
+      "timestamp": "07:57",
+      "text": "是說消費性電子產品，或是說其他的服務業會不會也跟著",
+      "raw_text": "是說消費性電子產品,或是說其他的服務業會不會也跟著",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.313
+    },
+    {
+      "start": 482.39,
+      "end": 485.13,
+      "timestamp": "08:02",
+      "text": "有這樣子的消費的緊縮產生",
+      "raw_text": "有這樣子的消費的緊縮產生",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.925
+    },
+    {
+      "start": 485.13,
+      "end": 485.89,
+      "timestamp": "08:05",
+      "text": "那",
+      "raw_text": "那",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.625
+    },
+    {
+      "start": 486.35,
+      "end": 488.47,
+      "timestamp": "08:06",
+      "text": "很多人可能會想說不會吧，反正",
+      "raw_text": "很多人可能會想說不會吧,反正",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.557
+    },
+    {
+      "start": 489.05,
+      "end": 493.37,
+      "timestamp": "08:09",
+      "text": "生病我在家我一樣可以買手機啊，我一樣可以叫網拍啊，哪有差",
+      "raw_text": "生病我在家我一樣可以買手機啊,我一樣可以叫網拍啊,哪有差",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.684
+    },
+    {
+      "start": 493.37,
+      "end": 498.49,
+      "timestamp": "08:13",
+      "text": "那我只能講說這些人很幸運，因為你們應該是平常有在儲蓄才會有這種想法",
+      "raw_text": "那我只能講說這些人很幸運,因為你們應該是平常有在儲蓄才會有這種想法",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.253
+    },
+    {
+      "start": 498.99,
+      "end": 501.83,
+      "timestamp": "08:18",
+      "text": "要記得大部分的人是沒有儲蓄的",
+      "raw_text": "要記得大部分的人是沒有儲蓄的",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.884
+    },
+    {
+      "start": 501.83,
+      "end": 505.43,
+      "timestamp": "08:21",
+      "text": "那因為疫情被衝擊到工作的人的話就更慘了",
+      "raw_text": "那因為疫情被衝擊到工作的人的話就更慘了",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.006,
+      "min_word_prob": 0.495
+    },
+    {
+      "start": 505.85,
+      "end": 509.57,
+      "timestamp": "08:25",
+      "text": "他可能收入就是月光族，他一個月拿多少錢他就花多少錢",
+      "raw_text": "他可能收入就是月光族,他一個月拿多少錢他就花多少錢",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.003,
+      "low_confidence_words": [
+        {
+          "word": "一個",
+          "start": 507.83,
+          "prob": 0.003
+        }
+      ]
+    },
+    {
+      "start": 509.57,
+      "end": 511.39,
+      "timestamp": "08:29",
+      "text": "當他拿不到錢的時候那怎麼辦",
+      "raw_text": "當他拿不到錢的時候那怎麼辦",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.278
+    },
+    {
+      "start": 511.39,
+      "end": 515.47,
+      "timestamp": "08:31",
+      "text": "房貸車貸還有分期付款的壓力全部都會接踵而來",
+      "raw_text": "房貸車貸還有分期付款的壓力全部都會接踵而來",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.495
+    },
+    {
+      "start": 515.47,
+      "end": 520.71,
+      "timestamp": "08:35",
+      "text": "那以中國的狀況來講呢，因為目前停工在中國沒有錢領的人是一大堆",
+      "raw_text": "那以中國的狀況來講呢,因為目前停工在中國沒有錢領的人是一大堆",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.64
+    },
+    {
+      "start": 521.69,
+      "end": 524.51,
+      "timestamp": "08:41",
+      "text": "那這些沒有存款的人他們基本上都是前景堪慮啦",
+      "raw_text": "那這些沒有存款的人他們基本上都是前景堪慮啦",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.418
+    },
+    {
+      "start": 524.51,
+      "end": 525.17,
+      "timestamp": "08:44",
+      "text": "那現在",
+      "raw_text": "那現在",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.876
+    },
+    {
+      "start": 525.83,
+      "end": 532.55,
+      "timestamp": "08:45",
+      "text": "病毒已經發展到歐美去了，那大家更知道歐美他們是眾所皆知的非常不喜歡存錢的地方",
+      "raw_text": "病毒已經發展到歐美去了,那大家更知道歐美他們是眾所皆知的非常不喜歡存錢的地方",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.819
+    },
+    {
+      "start": 533.11,
+      "end": 535.15,
+      "timestamp": "08:53",
+      "text": "不喜歡存錢呢在這樣子的",
+      "raw_text": "不喜歡存錢呢在這樣子的",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.543
+    },
+    {
+      "start": 535.94,
+      "end": 538.58,
+      "timestamp": "08:55",
+      "text": "經濟的風暴就可能會變成一個大問題",
+      "raw_text": "經濟的風暴就可能會變成一個大問題",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "經",
+          "start": 535.94,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 538.58,
+      "end": 547.68,
+      "timestamp": "08:58",
+      "text": "比方說如果歐美的企業因為景氣衰退或者是因為中國那邊的供應鏈拿不到貨導致他們沒有辦法生產",
+      "raw_text": "比方說如果歐美的企業因為景氣衰退或者是因為中國那邊的供應鏈拿不到貨導致他們沒有辦法生產",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.982
+    },
+    {
+      "start": 547.68,
+      "end": 550.22,
+      "timestamp": "09:07",
+      "text": "必須去採取預防性裁員",
+      "raw_text": "必須去採取預防性裁員",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.967
+    },
+    {
+      "start": 550.7,
+      "end": 552.04,
+      "timestamp": "09:10",
+      "text": "或者是無薪假",
+      "raw_text": "或者是無薪假",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.972
+    },
+    {
+      "start": 552.5,
+      "end": 555.44,
+      "timestamp": "09:12",
+      "text": "那這樣子的狀況發生的時候這些完全沒有存款的人",
+      "raw_text": "那這樣子的狀況發生的時候這些完全沒有存款的人",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.957
+    },
+    {
+      "start": 555.44,
+      "end": 556.72,
+      "timestamp": "09:15",
+      "text": "首當其衝",
+      "raw_text": "首當其衝",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.958
+    },
+    {
+      "start": 557.41,
+      "end": 558.97,
+      "timestamp": "09:17",
+      "text": "他們可能就會面臨破產",
+      "raw_text": "他們可能就會面臨破產",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.902
+    },
+    {
+      "start": 558.97,
+      "end": 560.11,
+      "timestamp": "09:18",
+      "text": "的風險",
+      "raw_text": "的風險",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.999
+    },
+    {
+      "start": 560.59,
+      "end": 561.63,
+      "timestamp": "09:20",
+      "text": "那或者是",
+      "raw_text": "那或者是",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.841
+    },
+    {
+      "start": 561.63,
+      "end": 566.03,
+      "timestamp": "09:21",
+      "text": "雖然目前大家認為不太可能但是如果歐美的政府在疫情中",
+      "raw_text": "雖然目前大家認為不太可能但是如果歐美的政府在疫情中",
+      "avg_logprob": -0.106,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.085,
+      "low_confidence_words": [
+        {
+          "word": "中",
+          "start": 565.85,
+          "prob": 0.085
+        }
+      ]
+    },
+    {
+      "start": 566.05,
+      "end": 567.19,
+      "timestamp": "09:26",
+      "text": "真的大爆發之後",
+      "raw_text": "真的大爆發之後",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.006,
+      "low_confidence_words": [
+        {
+          "word": "真的",
+          "start": 566.05,
+          "prob": 0.129
+        },
+        {
+          "word": "發",
+          "start": 566.57,
+          "prob": 0.006
+        }
+      ]
+    },
+    {
+      "start": 567.19,
+      "end": 571.29,
+      "timestamp": "09:27",
+      "text": "必須要採取更激進的社區隔離手法的話",
+      "raw_text": "必須要採取更激進的社區隔離手法的話",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.798
+    },
+    {
+      "start": 571.29,
+      "end": 576.57,
+      "timestamp": "09:31",
+      "text": "這些都會對於歐美的消費市場造成非常大的衝擊",
+      "raw_text": "這些都會對於歐美的消費市場造成非常大的衝擊",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.909
+    },
+    {
+      "start": 576.57,
+      "end": 580.51,
+      "timestamp": "09:36",
+      "text": "那本來就已經進入寒冬的製造業在外加",
+      "raw_text": "那本來就已經進入寒冬的製造業在外加",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.754
+    },
+    {
+      "start": 580.89,
+      "end": 581.55,
+      "timestamp": "09:40",
+      "text": "沒有了",
+      "raw_text": "沒有了",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.837
+    },
+    {
+      "start": 581.91,
+      "end": 582.49,
+      "timestamp": "09:41",
+      "text": "消費",
+      "raw_text": "消費",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.998
+    },
+    {
+      "start": 583.25,
+      "end": 585.19,
+      "timestamp": "09:43",
+      "text": "就會變成真的是非常的慘",
+      "raw_text": "就會變成真的是非常的慘",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.971
+    },
+    {
+      "start": 585.19,
+      "end": 588.67,
+      "timestamp": "09:45",
+      "text": "所以說鴻海和我們前幾天提到的",
+      "raw_text": "所以說鴻海和我們前幾天提到的",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.937
+    },
+    {
+      "start": 589.25,
+      "end": 591.57,
+      "timestamp": "09:49",
+      "text": "橋水的Radar流的說法呢",
+      "raw_text": "橋水的Radar流的說法呢",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.239,
+      "low_confidence_words": [
+        {
+          "word": "Rad",
+          "start": 590.23,
+          "prob": 0.239
+        }
+      ]
+    },
+    {
+      "start": 591.57,
+      "end": 595.79,
+      "timestamp": "09:51",
+      "text": "他們其實都是比較著重於說疫情必須要被控制住",
+      "raw_text": "他們其實都是比較著重於說疫情必須要被控制住",
+      "avg_logprob": -0.082,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.94
+    },
+    {
+      "start": 595.79,
+      "end": 600.19,
+      "timestamp": "09:55",
+      "text": "那如果疫情有被控制住的話呢其實可能最慘的就是第1劑而已啦",
+      "raw_text": "那如果疫情有被控制住的話呢其實可能最慘的就是第1劑而已啦",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "的話",
+          "start": 597.51,
+          "prob": 0.001
+        },
+        {
+          "word": "第",
+          "start": 599.21,
+          "prob": 0.009
+        }
+      ]
+    },
+    {
+      "start": 600.19,
+      "end": 603.55,
+      "timestamp": "10:00",
+      "text": "就是現在第1劑因為封城因為停工",
+      "raw_text": "就是現在第1劑因為封城因為停工",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.691
+    },
+    {
+      "start": 603.55,
+      "end": 606.85,
+      "timestamp": "10:03",
+      "text": "導致的這個供應鏈的斷電呢跟",
+      "raw_text": "導致的這個供應鏈的斷電呢跟",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.319
+    },
+    {
+      "start": 606.85,
+      "end": 613.63,
+      "timestamp": "10:06",
+      "text": "經濟的衰退的疑雲呢可能可以在第2第3第4劑的時候加倍奉還給補回來",
+      "raw_text": "經濟的衰退的疑雲呢可能可以在第2第3第4劑的時候加倍奉還給補回來",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.592
+    },
+    {
+      "start": 614.11,
+      "end": 615.33,
+      "timestamp": "10:14",
+      "text": "這個是最好的劇本",
+      "raw_text": "這個是最好的劇本",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.975
+    },
+    {
+      "start": 615.33,
+      "end": 618.19,
+      "timestamp": "10:15",
+      "text": "那最壞的劇本就是疫情持續的發展",
+      "raw_text": "那最壞的劇本就是疫情持續的發展",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.993
+    },
+    {
+      "start": 618.19,
+      "end": 619.81,
+      "timestamp": "10:18",
+      "text": "各國也跟著停工",
+      "raw_text": "各國也跟著停工",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.968
+    },
+    {
+      "start": 619.81,
+      "end": 622.79,
+      "timestamp": "10:19",
+      "text": "導致全球性的經濟衰退",
+      "raw_text": "導致全球性的經濟衰退",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.998
+    },
+    {
+      "start": 623.25,
+      "end": 625.43,
+      "timestamp": "10:23",
+      "text": "如果是這樣的話那我們可能就會進入",
+      "raw_text": "如果是這樣的話那我們可能就會進入",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.787
+    },
+    {
+      "start": 626.61,
+      "end": 629.33,
+      "timestamp": "10:26",
+      "text": "為期不短的空頭循環裡面",
+      "raw_text": "為期不短的空頭循環裡面",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.01,
+      "low_confidence_words": [
+        {
+          "word": "為",
+          "start": 626.61,
+          "prob": 0.01
+        }
+      ]
+    },
+    {
+      "start": 630.12,
+      "end": 635.2,
+      "timestamp": "10:30",
+      "text": "那如果真的進入空頭循環裡面的話呢基本上買什麼東西都沒有用啦",
+      "raw_text": "那如果真的進入空頭循環裡面的話呢基本上買什麼東西都沒有用啦",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.752
+    },
+    {
+      "start": 635.2,
+      "end": 638.06,
+      "timestamp": "10:35",
+      "text": "就會建議說持有現金為王",
+      "raw_text": "就會建議說持有現金為王",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.934
+    },
+    {
+      "start": 638.06,
+      "end": 641.1,
+      "timestamp": "10:38",
+      "text": "慢慢的等到空頭走掉之後呢",
+      "raw_text": "慢慢的等到空頭走掉之後呢",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.924
+    },
+    {
+      "start": 641.76,
+      "end": 643.66,
+      "timestamp": "10:41",
+      "text": "再重新的回來佈局",
+      "raw_text": "再重新的回來佈局",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.775
+    },
+    {
+      "start": 643.66,
+      "end": 649.44,
+      "timestamp": "10:43",
+      "text": "那以過往的經驗來講其實空頭存在不會太久了那了不起可能就一兩年",
+      "raw_text": "那以過往的經驗來講其實空頭存在不會太久了那了不起可能就一兩年",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.149,
+      "low_confidence_words": [
+        {
+          "word": "了",
+          "start": 647.62,
+          "prob": 0.149
+        }
+      ]
+    },
+    {
+      "start": 649.78,
+      "end": 652.86,
+      "timestamp": "10:49",
+      "text": "那即便現在大家講說目前的泡泡真的很大",
+      "raw_text": "那即便現在大家講說目前的泡泡真的很大",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.525
+    },
+    {
+      "start": 653.51,
+      "end": 655.43,
+      "timestamp": "10:53",
+      "text": "好那可能就再多個幾年吧",
+      "raw_text": "好那可能就再多個幾年吧",
+      "avg_logprob": -0.11,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.789
+    },
+    {
+      "start": 656.27,
+      "end": 659.97,
+      "timestamp": "10:56",
+      "text": "這些人如果看到說人類要因此滅亡了我覺得那個都是想太多了",
+      "raw_text": "這些人如果看到說人類要因此滅亡了我覺得那個都是想太多了",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "這些",
+          "start": 656.27,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "start": 659.97,
+      "end": 665.07,
+      "timestamp": "10:59",
+      "text": "那以上個人的閒話家常閒聊就到這邊我們接下來就是回到",
+      "raw_text": "那以上個人的閒話家常閒聊就到這邊我們接下來就是回到",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.643
+    },
+    {
+      "start": 665.07,
+      "end": 667.55,
+      "timestamp": "11:05",
+      "text": "我們答應大家要聊一下",
+      "raw_text": "我們答應大家要聊一下",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.992
+    },
+    {
+      "start": 667.55,
+      "end": 671.45,
+      "timestamp": "11:07",
+      "text": "Octree Capital 像素資本的Howard Marks",
+      "raw_text": "Octree Capital 像素資本的Howard Marks",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.746
+    },
+    {
+      "start": 671.45,
+      "end": 675.43,
+      "timestamp": "11:11",
+      "text": "也就是很多人推崇的價值投資的大師",
+      "raw_text": "也就是很多人推崇的價值投資的大師",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.983
+    },
+    {
+      "start": 675.85,
+      "end": 677.13,
+      "timestamp": "11:15",
+      "text": "他對於市場怎麼看",
+      "raw_text": "他對於市場怎麼看",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.986
+    },
+    {
+      "start": 677.13,
+      "end": 679.75,
+      "timestamp": "11:17",
+      "text": "我們在上一集的時候呢曾經分享過",
+      "raw_text": "我們在上一集的時候呢曾經分享過",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.443
+    },
+    {
+      "start": 679.75,
+      "end": 683.25,
+      "timestamp": "11:19",
+      "text": "Bridgewater喬水的Ray Dalio的看法",
+      "raw_text": "Bridgewater喬水的Ray Dalio的看法",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.547
+    },
+    {
+      "start": 683.25,
+      "end": 686.17,
+      "timestamp": "11:23",
+      "text": "那他的看法其實跟鴻海我認為算是不謀",
+      "raw_text": "那他的看法其實跟鴻海我認為算是不謀",
+      "avg_logprob": -0.13,
+      "no_speech_prob": 0.004,
+      "min_word_prob": 0.949
+    },
+    {
+      "start": 686.59,
+      "end": 689.79,
+      "timestamp": "11:26",
+      "text": "反正就是鴻海的目前講法是說以前是",
+      "raw_text": "反正就是鴻海的目前講法是說以前是",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.494
+    },
+    {
+      "start": 690.21,
+      "end": 696.11,
+      "timestamp": "11:30",
+      "text": "四窮五絕六上吊嘛股市有這樣的說法因為四五六月的時候可能營收開出來比較不好看",
+      "raw_text": "四窮五絕六上吊嘛股市有這樣的說法因為四五六月的時候可能營收開出來比較不好看",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.185,
+      "low_confidence_words": [
+        {
+          "word": "嘛",
+          "start": 691.79,
+          "prob": 0.185
+        }
+      ]
+    },
+    {
+      "start": 696.11,
+      "end": 696.93,
+      "timestamp": "11:36",
+      "text": "訂單比較少",
+      "raw_text": "訂單比較少",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.954
+    },
+    {
+      "start": 696.93,
+      "end": 698.45,
+      "timestamp": "11:36",
+      "text": "那他講說呢",
+      "raw_text": "那他講說呢",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.938
+    },
+    {
+      "start": 698.45,
+      "end": 699.35,
+      "timestamp": "11:38",
+      "text": "現在的",
+      "raw_text": "現在的",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.992
+    },
+    {
+      "start": 699.35,
+      "end": 700.63,
+      "timestamp": "11:39",
+      "text": "狀況應該是",
+      "raw_text": "狀況應該是",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.999
+    },
+    {
+      "start": 700.63,
+      "end": 702.15,
+      "timestamp": "11:40",
+      "text": "二絕三窮",
+      "raw_text": "二絕三窮",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.983
+    },
+    {
+      "start": 702.15,
+      "end": 703.49,
+      "timestamp": "11:42",
+      "text": "也就是二是最慘啦",
+      "raw_text": "也就是二是最慘啦",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.721
+    },
+    {
+      "start": 703.49,
+      "end": 705.29,
+      "timestamp": "11:43",
+      "text": "這個是鴻海的看法",
+      "raw_text": "這個是鴻海的看法",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.581
+    },
+    {
+      "start": 705.29,
+      "end": 708.27,
+      "timestamp": "11:45",
+      "text": "那他們的營收也創了好幾年來的新低",
+      "raw_text": "那他們的營收也創了好幾年來的新低",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.984
+    },
+    {
+      "start": 708.78,
+      "end": 710.89,
+      "timestamp": "11:48",
+      "text": "所以現在大家就很好奇講說",
+      "raw_text": "所以現在大家就很好奇講說",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.972
+    },
+    {
+      "start": 710.89,
+      "end": 712.09,
+      "timestamp": "11:50",
+      "text": "那到底呢",
+      "raw_text": "那到底呢",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.996
+    },
+    {
+      "start": 712.48,
+      "end": 716.25,
+      "timestamp": "11:52",
+      "text": "風向會怎麼走以鴻海的角度來看他們是全球最大的",
+      "raw_text": "風向會怎麼走以鴻海的角度來看他們是全球最大的",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.832
+    },
+    {
+      "start": 716.27,
+      "end": 716.73,
+      "timestamp": "11:56",
+      "text": "代工",
+      "raw_text": "代工",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "代",
+          "start": 716.27,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "start": 716.73,
+      "end": 721.23,
+      "timestamp": "11:56",
+      "text": "那他們應該對於市場的敏感度會比我們一般的還要高的很多",
+      "raw_text": "那他們應該對於市場的敏感度會比我們一般的還要高的很多",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "他們",
+          "start": 717.21,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "start": 721.23,
+      "end": 723.53,
+      "timestamp": "12:01",
+      "text": "那我們也可以從Ray Dalio的看法跟",
+      "raw_text": "那我們也可以從Ray Dalio的看法跟",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.161,
+      "low_confidence_words": [
+        {
+          "word": "Ray",
+          "start": 722.31,
+          "prob": 0.161
+        }
+      ]
+    },
+    {
+      "start": 723.53,
+      "end": 725.33,
+      "timestamp": "12:03",
+      "text": "鴻海的法術會的",
+      "raw_text": "鴻海的法術會的",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.744
+    },
+    {
+      "start": 725.33,
+      "end": 727.29,
+      "timestamp": "12:05",
+      "text": "說法上的重疊呢",
+      "raw_text": "說法上的重疊呢",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.386
+    },
+    {
+      "start": 727.29,
+      "end": 728.71,
+      "timestamp": "12:07",
+      "text": "就是認為說他們其實",
+      "raw_text": "就是認為說他們其實",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.96
+    },
+    {
+      "start": 729.17,
+      "end": 730.59,
+      "timestamp": "12:09",
+      "text": "心中的樂觀劇本",
+      "raw_text": "心中的樂觀劇本",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.94
+    },
+    {
+      "start": 730.59,
+      "end": 731.37,
+      "timestamp": "12:10",
+      "text": "是認為",
+      "raw_text": "是認為",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.995
+    },
+    {
+      "start": 732.63,
+      "end": 733.03,
+      "timestamp": "12:12",
+      "text": "在",
+      "raw_text": "在",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.956
+    },
+    {
+      "start": 733.57,
+      "end": 735.21,
+      "timestamp": "12:13",
+      "text": "2月3月之後呢",
+      "raw_text": "2月3月之後呢",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.574
+    },
+    {
+      "start": 735.67,
+      "end": 737.47,
+      "timestamp": "12:15",
+      "text": "我們所掉的單會在",
+      "raw_text": "我們所掉的單會在",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.509
+    },
+    {
+      "start": 738.37,
+      "end": 742.75,
+      "timestamp": "12:18",
+      "text": "天氣熱起來可能疫情開始消失的時候就會追回來因為需求還存在",
+      "raw_text": "天氣熱起來可能疫情開始消失的時候就會追回來因為需求還存在",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.956
+    },
+    {
+      "start": 743.63,
+      "end": 746.97,
+      "timestamp": "12:23",
+      "text": "那中國的部分的目前5G的建制反而是加速",
+      "raw_text": "那中國的部分的目前5G的建制反而是加速",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 744.79,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 747.43,
+      "end": 753.29,
+      "timestamp": "12:27",
+      "text": "在台股的供應鏈上呢你也可以看到提供中國基地臺散熱的太碩或是說提供他們",
+      "raw_text": "在台股的供應鏈上呢你也可以看到提供中國基地台散熱的太碩或是說提供他們",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "應",
+          "start": 748.35,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 753.29,
+      "end": 755.07,
+      "timestamp": "12:33",
+      "text": "PCB的金像電",
+      "raw_text": "PCB的金像電",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.887
+    },
+    {
+      "start": 755.07,
+      "end": 755.71,
+      "timestamp": "12:35",
+      "text": "等等",
+      "raw_text": "等等",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.974
+    },
+    {
+      "start": 756.21,
+      "end": 762.81,
+      "timestamp": "12:36",
+      "text": "反正只要跟伺服器網通搭上關係的目前都還表現的算可以即便市場目前是",
+      "raw_text": "反正只要跟伺服器網通搭上關係的目前都還表現的算可以即便市場目前是",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.66
+    },
+    {
+      "start": 762.81,
+      "end": 763.51,
+      "timestamp": "12:42",
+      "text": "是抽雲產物",
+      "raw_text": "是抽雲產物",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "是",
+          "start": 762.81,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "start": 763.51,
+      "end": 766.39,
+      "timestamp": "12:43",
+      "text": "他們還算是撐在那甚至繼續的上漲",
+      "raw_text": "他們還算是撐在那甚至繼續的上漲",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.723
+    },
+    {
+      "start": 766.39,
+      "end": 770.03,
+      "timestamp": "12:46",
+      "text": "這其實是我比較喜歡的市場行進的模式",
+      "raw_text": "這其實是我比較喜歡的市場行進的模式",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.727
+    },
+    {
+      "start": 770.53,
+      "end": 774.39,
+      "timestamp": "12:50",
+      "text": "通殺的盤基本上不管你是高手還低手你都是一起下去",
+      "raw_text": "通殺的盤基本上不管你是高手還低手你都是一起下去",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.099,
+      "low_confidence_words": [
+        {
+          "word": "通",
+          "start": 770.53,
+          "prob": 0.099
+        }
+      ]
+    },
+    {
+      "start": 774.95,
+      "end": 776.91,
+      "timestamp": "12:54",
+      "text": "但是如果說是個股可以帶開",
+      "raw_text": "但是如果說是個股可以帶開",
+      "avg_logprob": -0.163,
+      "no_speech_prob": 0.021,
+      "min_word_prob": 0.835
+    },
+    {
+      "start": 777.05,
+      "end": 777.57,
+      "timestamp": "12:57",
+      "text": "表現的話",
+      "raw_text": "表現的話",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "表",
+          "start": 777.05,
+          "prob": 0.0
+        },
+        {
+          "word": "現",
+          "start": 777.05,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "start": 777.57,
+      "end": 779.53,
+      "timestamp": "12:57",
+      "text": "那考驗的就是你的選股能力",
+      "raw_text": "那考驗的就是你的選股能力",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.786
+    },
+    {
+      "start": 779.53,
+      "end": 782.43,
+      "timestamp": "12:59",
+      "text": "那我們也提過說如果你的選股能力是有一",
+      "raw_text": "那我們也提過說如果你的選股能力是有一",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.072,
+      "low_confidence_words": [
+        {
+          "word": "有一",
+          "start": 782.19,
+          "prob": 0.072
+        }
+      ]
+    },
+    {
+      "start": 782.43,
+      "end": 783.53,
+      "timestamp": "13:02",
+      "text": "疑慮的話",
+      "raw_text": "疑慮的話",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.5
+    },
+    {
+      "start": 783.53,
+      "end": 788.07,
+      "timestamp": "13:03",
+      "text": "你可能可以在這一次好好的檢視一下或許你適合的是買ETF",
+      "raw_text": "你可能可以在這一次好好的檢視一下或許你適合的是買ETF",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.682
+    },
+    {
+      "start": 788.07,
+      "end": 790.41,
+      "timestamp": "13:08",
+      "text": "反正不會選股的你就買ETF",
+      "raw_text": "反正不會選股的你就買ETF",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.126,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 789.41,
+          "prob": 0.126
+        }
+      ]
+    },
+    {
+      "start": 790.41,
+      "end": 792.09,
+      "timestamp": "13:10",
+      "text": "這樣是比較輕鬆的",
+      "raw_text": "這樣是比較輕鬆的",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.053,
+      "low_confidence_words": [
+        {
+          "word": "這樣",
+          "start": 790.41,
+          "prob": 0.053
+        }
+      ]
+    },
+    {
+      "start": 792.55,
+      "end": 795.25,
+      "timestamp": "13:12",
+      "text": "接著我們就來看Howard Marks的Memo說了什麼",
+      "raw_text": "接著我們就來看Howard Marks的Memo說了什麼",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.465
+    },
+    {
+      "start": 795.25,
+      "end": 799.51,
+      "timestamp": "13:15",
+      "text": "他一開始先引用Annie Dukes的一本書叫做Thinking in Bets",
+      "raw_text": "他一開始先引用Annie Dukes的一本書叫做Thinking in Bets",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.76
+    },
+    {
+      "start": 799.91,
+      "end": 804.21,
+      "timestamp": "13:19",
+      "text": "這本書呢是在討論decision making就是如何做決定的書啦",
+      "raw_text": "這本書呢是在討論decision making就是如何做決定的書啦",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.242,
+      "low_confidence_words": [
+        {
+          "word": "de",
+          "start": 801.69,
+          "prob": 0.242
+        }
+      ]
+    },
+    {
+      "start": 804.21,
+      "end": 805.01,
+      "timestamp": "13:24",
+      "text": "那他的",
+      "raw_text": "那他的",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.846
+    },
+    {
+      "start": 805.01,
+      "end": 806.79,
+      "timestamp": "13:25",
+      "text": "引用的這段話是這樣說的",
+      "raw_text": "引用的這段話是這樣說的",
+      "avg_logprob": -0.146,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.759
+    },
+    {
+      "start": 807.05,
+      "end": 812.17,
+      "timestamp": "13:27",
+      "text": "一個專家在任何的領域呢都會比新手來的更有優勢",
+      "raw_text": "一個專家在任何的領域呢都會比新手來的更有優勢",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "一個",
+          "start": 807.05,
+          "prob": 0.001
+        },
+        {
+          "word": "呢",
+          "start": 809.03,
+          "prob": 0.143
+        }
+      ]
+    },
+    {
+      "start": 812.84,
+      "end": 815.43,
+      "timestamp": "13:32",
+      "text": "但是呢不管你是老鳥還是新手",
+      "raw_text": "但是呢不管你是老鳥還是新手",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.891
+    },
+    {
+      "start": 815.43,
+      "end": 820.11,
+      "timestamp": "13:35",
+      "text": "你都沒有辦法知道下一個翻轉的點會長什麼樣子",
+      "raw_text": "你都沒有辦法知道下一個翻轉的點會長什麼樣子",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.986
+    },
+    {
+      "start": 820.98,
+      "end": 822.8,
+      "timestamp": "13:40",
+      "text": "所以呢只是老鳥會有一個",
+      "raw_text": "所以呢只是老鳥會有一個",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.937
+    },
+    {
+      "start": 822.8,
+      "end": 825.2,
+      "timestamp": "13:42",
+      "text": "更容易猜中的機率而已",
+      "raw_text": "更容易猜中的機率而已",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.968
+    },
+    {
+      "start": 826.32,
+      "end": 827.07,
+      "timestamp": "13:46",
+      "text": "Howard Marks",
+      "raw_text": "Howard Marks",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.185,
+      "low_confidence_words": [
+        {
+          "word": "Mark",
+          "start": 826.71,
+          "prob": 0.185
+        }
+      ]
+    },
+    {
+      "start": 827.07,
+      "end": 829.13,
+      "timestamp": "13:47",
+      "text": "引用這個說法來強調說",
+      "raw_text": "引用這個說法來強調說",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.053,
+      "low_confidence_words": [
+        {
+          "word": "引",
+          "start": 827.07,
+          "prob": 0.053
+        },
+        {
+          "word": "來",
+          "start": 828.23,
+          "prob": 0.095
+        }
+      ]
+    },
+    {
+      "start": 829.13,
+      "end": 831.21,
+      "timestamp": "13:49",
+      "text": "他說的任何關於",
+      "raw_text": "他說的任何關於",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.964
+    },
+    {
+      "start": 831.21,
+      "end": 834.61,
+      "timestamp": "13:51",
+      "text": "Coronavirus就是冠狀病毒的事情呢",
+      "raw_text": "Coronavirus就是冠狀病毒的事情呢",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.37
+    },
+    {
+      "start": 834.61,
+      "end": 837.05,
+      "timestamp": "13:54",
+      "text": "都只是Nothing but a guess",
+      "raw_text": "都只是Nothing but a guess",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.869
+    },
+    {
+      "start": 837.05,
+      "end": 837.97,
+      "timestamp": "13:57",
+      "text": "也只是他",
+      "raw_text": "也只是他",
+      "avg_logprob": -0.115,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.828
+    },
+    {
+      "start": 838.03,
+      "end": 838.87,
+      "timestamp": "13:58",
+      "text": "他的猜測而已",
+      "raw_text": "他的猜測而已",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.077,
+      "low_confidence_words": [
+        {
+          "word": "他的",
+          "start": 838.03,
+          "prob": 0.077
+        }
+      ]
+    },
+    {
+      "start": 839.67,
+      "end": 843.62,
+      "timestamp": "13:59",
+      "text": "好下一段呢他說很多人呢會來問他一些意見",
+      "raw_text": "好下一段呢他說很多人呢會來問他一些意見",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.2,
+      "low_confidence_words": [
+        {
+          "word": "他說",
+          "start": 840.68,
+          "prob": 0.2
+        }
+      ]
+    },
+    {
+      "start": 843.62,
+      "end": 846.22,
+      "timestamp": "14:03",
+      "text": "比方說呢有中國的朋友問他說",
+      "raw_text": "比方說呢有中國的朋友問他說",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.989
+    },
+    {
+      "start": 846.7,
+      "end": 848.72,
+      "timestamp": "14:06",
+      "text": "對於中國的未來你怎麼看",
+      "raw_text": "對於中國的未來你怎麼看",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.988
+    },
+    {
+      "start": 848.72,
+      "end": 852.7,
+      "timestamp": "14:08",
+      "text": "他就回說你住在那我又不住在那你怎麼會問我",
+      "raw_text": "他就回說你住在那我又不住在那你怎麼會問我",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.517
+    },
+    {
+      "start": 852.7,
+      "end": 854.88,
+      "timestamp": "14:12",
+      "text": "這個段落呢他就下了一個總結",
+      "raw_text": "這個段落呢他就下了一個總結",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.43
+    },
+    {
+      "start": 855.56,
+      "end": 855.8,
+      "timestamp": "14:15",
+      "text": "他說",
+      "raw_text": "他說",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.964
+    },
+    {
+      "start": 856.36,
+      "end": 860.36,
+      "timestamp": "14:16",
+      "text": "People ask me for my opinion because they think I'm intelligent",
+      "raw_text": "People ask me for my opinion because they think I'm intelligent",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.102,
+      "low_confidence_words": [
+        {
+          "word": "People",
+          "start": 856.36,
+          "prob": 0.102
+        }
+      ]
+    },
+    {
+      "start": 860.36,
+      "end": 861.54,
+      "timestamp": "14:20",
+      "text": "算了直接翻過去他說",
+      "raw_text": "算了直接翻過去他說",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.164,
+      "low_confidence_words": [
+        {
+          "word": "直接",
+          "start": 860.78,
+          "prob": 0.164
+        }
+      ]
+    },
+    {
+      "start": 861.54,
+      "end": 865.2,
+      "timestamp": "14:21",
+      "text": "人們呢會來問我意見因為他們覺得我很聰明",
+      "raw_text": "人們呢會來問我意見因為他們覺得我很聰明",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.989
+    },
+    {
+      "start": 865.71,
+      "end": 867.66,
+      "timestamp": "14:25",
+      "text": "認為說我是一個成功的投資者",
+      "raw_text": "認為說我是一個成功的投資者",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.963
+    },
+    {
+      "start": 868.02,
+      "end": 872.62,
+      "timestamp": "14:28",
+      "text": "或者是說認為我因為我活得夠久我已經活過很多歷史了所以我應該要知道",
+      "raw_text": "或者是說認為我因為我活得夠久我已經活過很多歷史了所以我應該要知道",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.003,
+      "low_confidence_words": [
+        {
+          "word": "說",
+          "start": 868.4,
+          "prob": 0.003
+        }
+      ]
+    },
+    {
+      "start": 873.06,
+      "end": 874.36,
+      "timestamp": "14:33",
+      "text": "他說呢但是呢",
+      "raw_text": "他說呢但是呢",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.306
+    },
+    {
+      "start": 874.88,
+      "end": 879.54,
+      "timestamp": "14:34",
+      "text": "這些東西都不應該跟各類主題的專業知識",
+      "raw_text": "這些東西都不應該跟各類主題的專業知識",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.952
+    },
+    {
+      "start": 879.54,
+      "end": 880.94,
+      "timestamp": "14:39",
+      "text": "有所混淆",
+      "raw_text": "有所混淆",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.993
+    },
+    {
+      "start": 881.5,
+      "end": 884.46,
+      "timestamp": "14:41",
+      "text": "也就是說他是強調說你要相信專業啦",
+      "raw_text": "也就是說他是強調說你要相信專業啦",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.82
+    },
+    {
+      "start": 885.13,
+      "end": 887.17,
+      "timestamp": "14:45",
+      "text": "所以說目前來說呢他認為",
+      "raw_text": "所以說目前來說呢他認為",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.988
+    },
+    {
+      "start": 887.67,
+      "end": 889.97,
+      "timestamp": "14:47",
+      "text": "並沒有足夠的數據",
+      "raw_text": "並沒有足夠的數據",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.976
+    },
+    {
+      "start": 890.85,
+      "end": 894.07,
+      "timestamp": "14:50",
+      "text": "來把對於冠狀病毒的推論",
+      "raw_text": "來把對於冠狀病毒的推論",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.966
+    },
+    {
+      "start": 894.51,
+      "end": 895.63,
+      "timestamp": "14:54",
+      "text": "變為事實",
+      "raw_text": "變為事實",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.8
+    },
+    {
+      "start": 896.57,
+      "end": 898.31,
+      "timestamp": "14:56",
+      "text": "那目前呢所有只要是",
+      "raw_text": "那目前呢所有只要是",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.885
+    },
+    {
+      "start": 898.49,
+      "end": 900.13,
+      "timestamp": "14:58",
+      "text": "非科學家所講的話",
+      "raw_text": "非科學家所講的話",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "學",
+          "start": 898.99,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "start": 900.13,
+      "end": 902.55,
+      "timestamp": "15:00",
+      "text": "大部分都只是猜測而已",
+      "raw_text": "大部分都只是猜測而已",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.953
+    },
+    {
+      "start": 903.19,
+      "end": 905.93,
+      "timestamp": "15:03",
+      "text": "那我們就直接跳到他講到經濟衝擊的這一段",
+      "raw_text": "那我們就直接跳到他講到經濟衝擊的這一段",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.937
+    },
+    {
+      "start": 906.35,
+      "end": 912.11,
+      "timestamp": "15:06",
+      "text": "他說呢顯然由於工廠的關閉中國的經濟目前出現嚴重的收縮",
+      "raw_text": "他說呢顯然由於工廠的關閉中國的經濟目前出現嚴重的收縮",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.471
+    },
+    {
+      "start": 912.67,
+      "end": 914.83,
+      "timestamp": "15:12",
+      "text": "亞洲的零售支出下降",
+      "raw_text": "亞洲的零售支出下降",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.99
+    },
+    {
+      "start": 915.71,
+      "end": 918.15,
+      "timestamp": "15:15",
+      "text": "減少了往返亞洲的旅行航班",
+      "raw_text": "減少了往返亞洲的旅行航班",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.988
+    },
+    {
+      "start": 918.15,
+      "end": 922.89,
+      "timestamp": "15:18",
+      "text": "以及關閉了一個世界重要的供應鏈也就是中國",
+      "raw_text": "以及關閉了一個世界重要的供應鏈也就是中國",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.966
+    },
+    {
+      "start": 923.55,
+      "end": 926.77,
+      "timestamp": "15:23",
+      "text": "這一部分的會對於世界造成重大的影響",
+      "raw_text": "這一部分的會對於世界造成重大的影響",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 924.15,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 926.77,
+      "end": 928.45,
+      "timestamp": "15:26",
+      "text": "那緊接著呢他說",
+      "raw_text": "那緊接著呢他說",
+      "avg_logprob": -0.064,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.878
+    },
+    {
+      "start": 928.97,
+      "end": 931.57,
+      "timestamp": "15:28",
+      "text": "關於供應鏈這部分的影響是最重大的",
+      "raw_text": "關於供應鏈這部分的影響是最重大的",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "關",
+          "start": 928.97,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "start": 932.16,
+      "end": 935.58,
+      "timestamp": "15:32",
+      "text": "因為一個小小的中國製零件就可以癱瘓",
+      "raw_text": "因為一個小小的中國製零件就可以癱瘓",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.767
+    },
+    {
+      "start": 935.58,
+      "end": 937.86,
+      "timestamp": "15:35",
+      "text": "一個大型的器材或設備",
+      "raw_text": "一個大型的器材或設備",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.971
+    },
+    {
+      "start": 938.6,
+      "end": 938.8,
+      "timestamp": "15:38",
+      "text": "那",
+      "raw_text": "那",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.53
+    },
+    {
+      "start": 938.8,
+      "end": 941.1,
+      "timestamp": "15:38",
+      "text": "即便呢我們目前假設要換",
+      "raw_text": "即便呢我們目前假設要換",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.229,
+      "low_confidence_words": [
+        {
+          "word": "呢",
+          "start": 939.68,
+          "prob": 0.229
+        }
+      ]
+    },
+    {
+      "start": 941.1,
+      "end": 944.0,
+      "timestamp": "15:41",
+      "text": "別的供應的來源的話也會是一個挑戰",
+      "raw_text": "別的供應的來源的話也會是一個挑戰",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.868
+    },
+    {
+      "start": 944.0,
+      "end": 945.46,
+      "timestamp": "15:44",
+      "text": "因為他需要更多的時間",
+      "raw_text": "因為他需要更多的時間",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.312
+    },
+    {
+      "start": 945.46,
+      "end": 950.34,
+      "timestamp": "15:45",
+      "text": "而且也沒有任何的保證說我們新選的這個地點會不會未來也中標",
+      "raw_text": "而且也沒有任何的保證說我們新選的這個地點會不會未來也中標",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.539
+    },
+    {
+      "start": 950.34,
+      "end": 952.56,
+      "timestamp": "15:50",
+      "text": "未來也開始有武漢疫情的爆發",
+      "raw_text": "未來也開始有武漢疫情的爆發",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.973
+    },
+    {
+      "start": 953.57,
+      "end": 959.43,
+      "timestamp": "15:53",
+      "text": "數據的預測方面呢S&P Global目前預測美國的第一季的經濟成長會是一",
+      "raw_text": "數據的預測方面呢S&P Global目前預測美國的第一季的經濟成長會是一",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.261
+    },
+    {
+      "start": 959.69,
+      "end": 959.77,
+      "timestamp": "15:59",
+      "text": "2.1%",
+      "raw_text": "2.1%",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "2.",
+          "start": 959.69,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 959.77,
+      "end": 964.11,
+      "timestamp": "15:59",
+      "text": "相較於2019第四季的2.1%是大幅的下降",
+      "raw_text": "相較於2019第四季的2.1%是大幅的下降",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.003,
+      "low_confidence_words": [
+        {
+          "word": "相",
+          "start": 959.77,
+          "prob": 0.097
+        },
+        {
+          "word": "較",
+          "start": 960.25,
+          "prob": 0.003
+        }
+      ]
+    },
+    {
+      "start": 964.11,
+      "end": 969.13,
+      "timestamp": "16:04",
+      "text": "那其中的有0.5%是因為武漢肺炎所造成的",
+      "raw_text": "那其中的有0.5%是因為武漢肺炎所造成的",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.016,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 965.05,
+          "prob": 0.016
+        }
+      ]
+    },
+    {
+      "start": 969.13,
+      "end": 973.53,
+      "timestamp": "16:09",
+      "text": "但是呢如果以全年的角度來看影響應該是還好",
+      "raw_text": "但是呢如果以全年的角度來看影響應該是還好",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.598
+    },
+    {
+      "start": 973.53,
+      "end": 975.03,
+      "timestamp": "16:13",
+      "text": "那可能就只是",
+      "raw_text": "那可能就只是",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.382
+    },
+    {
+      "start": 975.03,
+      "end": 976.57,
+      "timestamp": "16:15",
+      "text": "很小部分的",
+      "raw_text": "很小部分的",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.978
+    },
+    {
+      "start": 976.57,
+      "end": 978.33,
+      "timestamp": "16:16",
+      "text": "成長會受到影響而已",
+      "raw_text": "成長會受到影響而已",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.958
+    },
+    {
+      "start": 978.33,
+      "end": 982.01,
+      "timestamp": "16:18",
+      "text": "但是呢這份報告的預測呢是基於",
+      "raw_text": "但是呢這份報告的預測呢是基於",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.562
+    },
+    {
+      "start": 982.01,
+      "end": 986.29,
+      "timestamp": "16:22",
+      "text": "這個武漢疫情的影響是只有在海外而沒有在海內啦",
+      "raw_text": "這個武漢疫情的影響是只有在海外而沒有在海內啦",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.627
+    },
+    {
+      "start": 986.29,
+      "end": 987.79,
+      "timestamp": "16:26",
+      "text": "這個是Wall Street Journal",
+      "raw_text": "這個是Wall Street Journal",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.585
+    },
+    {
+      "start": 987.79,
+      "end": 989.43,
+      "timestamp": "16:27",
+      "text": "3月2號所發布的",
+      "raw_text": "3月2號所發布的",
+      "avg_logprob": -0.141,
+      "no_speech_prob": 0.02,
+      "min_word_prob": 0.73
+    },
+    {
+      "start": 990.36,
+      "end": 991.08,
+      "timestamp": "16:30",
+      "text": "For most people",
+      "raw_text": "For most people",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.223,
+      "low_confidence_words": [
+        {
+          "word": "For",
+          "start": 990.36,
+          "prob": 0.223
+        }
+      ]
+    },
+    {
+      "start": 991.08,
+      "end": 995.42,
+      "timestamp": "16:31",
+      "text": "對大多數人來說呢現在大家都很容易的可以講出說",
+      "raw_text": "對大多數人來說呢現在大家都很容易的可以講出說",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.013,
+      "low_confidence_words": [
+        {
+          "word": "對",
+          "start": 991.08,
+          "prob": 0.013
+        }
+      ]
+    },
+    {
+      "start": 995.42,
+      "end": 995.7,
+      "timestamp": "16:35",
+      "text": "A",
+      "raw_text": "A",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.982
+    },
+    {
+      "start": 995.7,
+      "end": 997.86,
+      "timestamp": "16:35",
+      "text": "這個病毒是很危險的",
+      "raw_text": "這個病毒是很危險的",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.096,
+      "low_confidence_words": [
+        {
+          "word": "這個",
+          "start": 995.7,
+          "prob": 0.096
+        }
+      ]
+    },
+    {
+      "start": 997.86,
+      "end": 998.5,
+      "timestamp": "16:37",
+      "text": "B",
+      "raw_text": "B",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.999
+    },
+    {
+      "start": 998.5,
+      "end": 1001.18,
+      "timestamp": "16:38",
+      "text": "他對於經濟會有負面的衝擊",
+      "raw_text": "他對於經濟會有負面的衝擊",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.137,
+      "low_confidence_words": [
+        {
+          "word": "他",
+          "start": 998.5,
+          "prob": 0.137
+        }
+      ]
+    },
+    {
+      "start": 1001.18,
+      "end": 1001.86,
+      "timestamp": "16:41",
+      "text": "C",
+      "raw_text": "C",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.998
+    },
+    {
+      "start": 1001.86,
+      "end": 1005.3,
+      "timestamp": "16:41",
+      "text": "他目前造成了重大的影響",
+      "raw_text": "他目前造成了重大的影響",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.919
+    },
+    {
+      "start": 1005.3,
+      "end": 1005.86,
+      "timestamp": "16:45",
+      "text": "D",
+      "raw_text": "D",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.996
+    },
+    {
+      "start": 1005.86,
+      "end": 1007.58,
+      "timestamp": "16:45",
+      "text": "我們並不知道",
+      "raw_text": "我們並不知道",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.991
+    },
+    {
+      "start": 1008.16,
+      "end": 1009.26,
+      "timestamp": "16:48",
+      "text": "還會跌多久",
+      "raw_text": "還會跌多久",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.959
+    },
+    {
+      "start": 1009.74,
+      "end": 1009.98,
+      "timestamp": "16:49",
+      "text": "E",
+      "raw_text": "E",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.524
+    },
+    {
+      "start": 1010.5,
+      "end": 1011.38,
+      "timestamp": "16:50",
+      "text": "我們應該要",
+      "raw_text": "我們應該要",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.992
+    },
+    {
+      "start": 1011.38,
+      "end": 1016.14,
+      "timestamp": "16:51",
+      "text": "把持股或是說手上的現貨賣光光來避免未來的大屠殺",
+      "raw_text": "把持股或是說手上的現貨賣光光來避免未來的大屠殺",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.805
+    },
+    {
+      "start": 1016.87,
+      "end": 1018.79,
+      "timestamp": "16:56",
+      "text": "他說上述的這五點呢",
+      "raw_text": "他說上述的這五點呢",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.933
+    },
+    {
+      "start": 1019.23,
+      "end": 1020.51,
+      "timestamp": "16:59",
+      "text": "並沒有告訴我們",
+      "raw_text": "並沒有告訴我們",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.04,
+      "min_word_prob": 0.745
+    },
+    {
+      "start": 1020.53,
+      "end": 1021.79,
+      "timestamp": "17:00",
+      "text": "賣出",
+      "raw_text": "賣出",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.499
+    },
+    {
+      "start": 1022.25,
+      "end": 1022.77,
+      "timestamp": "17:02",
+      "text": "是一個",
+      "raw_text": "是一個",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.694
+    },
+    {
+      "start": 1023.13,
+      "end": 1024.29,
+      "timestamp": "17:03",
+      "text": "必須而且是",
+      "raw_text": "必須而且是",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.838
+    },
+    {
+      "start": 1024.29,
+      "end": 1025.19,
+      "timestamp": "17:04",
+      "text": "對的事情",
+      "raw_text": "對的事情",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.995
+    },
+    {
+      "start": 1026.05,
+      "end": 1028.01,
+      "timestamp": "17:06",
+      "text": "上述的這些陳述呢都只是",
+      "raw_text": "上述的這些陳述呢都只是",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.607
+    },
+    {
+      "start": 1028.59,
+      "end": 1030.77,
+      "timestamp": "17:08",
+      "text": "一個很消極的表態而已",
+      "raw_text": "一個很消極的表態而已",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.987
+    },
+    {
+      "start": 1030.77,
+      "end": 1037.67,
+      "timestamp": "17:10",
+      "text": "而我們也沒有辦法去判斷說這樣子的消極是正確的是不足的還是是超過的",
+      "raw_text": "而我們也沒有辦法去判斷說這樣子的消極是正確的是不足的還是是超過的",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.876
+    },
+    {
+      "start": 1037.67,
+      "end": 1041.21,
+      "timestamp": "17:17",
+      "text": "他在2016年1月呢曾經寫過說",
+      "raw_text": "他在2016年1月呢曾經寫過說",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.969
+    },
+    {
+      "start": 1041.21,
+      "end": 1042.83,
+      "timestamp": "17:21",
+      "text": "在真實世界呢",
+      "raw_text": "在真實世界呢",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.997
+    },
+    {
+      "start": 1042.83,
+      "end": 1045.57,
+      "timestamp": "17:22",
+      "text": "看法或是事情大部分的是在",
+      "raw_text": "看法或是事情大部分的是在",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.004,
+      "low_confidence_words": [
+        {
+          "word": "的是",
+          "start": 1044.99,
+          "prob": 0.004
+        }
+      ]
+    },
+    {
+      "start": 1045.57,
+      "end": 1047.17,
+      "timestamp": "17:25",
+      "text": "Pretty good跟Not so hot",
+      "raw_text": "Pretty good跟Not so hot",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.167,
+      "low_confidence_words": [
+        {
+          "word": "P",
+          "start": 1045.57,
+          "prob": 0.167
+        }
+      ]
+    },
+    {
+      "start": 1047.17,
+      "end": 1049.43,
+      "timestamp": "17:27",
+      "text": "也就是不好不壞之間跳動",
+      "raw_text": "也就是不好不壞之間跳動",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.913
+    },
+    {
+      "start": 1049.89,
+      "end": 1050.47,
+      "timestamp": "17:29",
+      "text": "但是呢",
+      "raw_text": "但是呢",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.007,
+      "min_word_prob": 0.997
+    },
+    {
+      "start": 1050.81,
+      "end": 1050.91,
+      "timestamp": "17:30",
+      "text": "在",
+      "raw_text": "在",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.985
+    },
+    {
+      "start": 1050.91,
+      "end": 1052.49,
+      "timestamp": "17:30",
+      "text": "投資的世界裡面",
+      "raw_text": "投資的世界裡面",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "資",
+          "start": 1051.47,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "start": 1052.49,
+      "end": 1054.7,
+      "timestamp": "17:32",
+      "text": "這些看法往往是在",
+      "raw_text": "這些看法往往是在",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.719
+    },
+    {
+      "start": 1055.26,
+      "end": 1056.26,
+      "timestamp": "17:35",
+      "text": "完美無瑕",
+      "raw_text": "完美無瑕",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.965
+    },
+    {
+      "start": 1056.26,
+      "end": 1058.44,
+      "timestamp": "17:36",
+      "text": "跟毫無希望之間跳動",
+      "raw_text": "跟毫無希望之間跳動",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.964
+    },
+    {
+      "start": 1058.44,
+      "end": 1063.44,
+      "timestamp": "17:38",
+      "text": "也就是說在投資的世界裡面的大家的看法一般來說會傾向於極端",
+      "raw_text": "也就是說在投資的世界裡面的大家的看法一般來說會傾向於極端",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 1060.54,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "start": 1063.44,
+      "end": 1066.54,
+      "timestamp": "17:43",
+      "text": "要嘛就是極度的看好要嘛就是極度的看壞",
+      "raw_text": "要嘛就是極度的看好要嘛就是極度的看壞",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.703
+    },
+    {
+      "start": 1067.03,
+      "end": 1071.09,
+      "timestamp": "17:47",
+      "text": "在一個多月前的大家都認為整個宏觀的世界看起來是不錯的",
+      "raw_text": "在一個多月前的大家都認為整個宏觀的世界看起來是不錯的",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.157,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 1068.07,
+          "prob": 0.157
+        }
+      ]
+    },
+    {
+      "start": 1071.09,
+      "end": 1074.77,
+      "timestamp": "17:51",
+      "text": "他們沒有辦法去想到會有這樣子的負面催化劑的存在",
+      "raw_text": "他們沒有辦法去想到會有這樣子的負面催化劑的存在",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.937
+    },
+    {
+      "start": 1074.77,
+      "end": 1080.41,
+      "timestamp": "17:54",
+      "text": "但是呢現在這個無法想像的負面催化劑已經在這裡了而且是非常的可怕",
+      "raw_text": "但是呢現在這個無法想像的負面催化劑已經在這裡了而且是非常的可怕",
+      "avg_logprob": -0.069,
+      "no_speech_prob": 0.001,
+      "min_word_prob": 0.542
+    },
+    {
+      "start": 1081.18,
+      "end": 1083.2,
+      "timestamp": "18:01",
+      "text": "於是在這裡就有幾個重要的課題",
+      "raw_text": "於是在這裡就有幾個重要的課題",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.008,
+      "low_confidence_words": [
+        {
+          "word": "於",
+          "start": 1081.18,
+          "prob": 0.008
+        }
+      ]
+    },
+    {
+      "start": 1083.66,
+      "end": 1084.12,
+      "timestamp": "18:03",
+      "text": "第一個呢",
+      "raw_text": "第一個呢",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.472
+    },
+    {
+      "start": 1084.12,
+      "end": 1090.42,
+      "timestamp": "18:04",
+      "text": "會造成衰退或者是修正的負面催化劑並不是每一次都是可以預見的",
+      "raw_text": "會造成衰退或者是修正的負面催化劑並不是每一次都是可以預見的",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.721
+    },
+    {
+      "start": 1090.69,
+      "end": 1091.53,
+      "timestamp": "18:10",
+      "text": "第二個",
+      "raw_text": "第二個",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.968
+    },
+    {
+      "start": 1092.33,
+      "end": 1095.39,
+      "timestamp": "18:12",
+      "text": "這些負面的催化劑可能就是憑空出來的",
+      "raw_text": "這些負面的催化劑可能就是憑空出來的",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.526
+    },
+    {
+      "start": 1095.39,
+      "end": 1096.57,
+      "timestamp": "18:15",
+      "text": "就像病毒一樣",
+      "raw_text": "就像病毒一樣",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.98
+    },
+    {
+      "start": 1097.33,
+      "end": 1097.65,
+      "timestamp": "18:17",
+      "text": "第三",
+      "raw_text": "第三",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.998
+    },
+    {
+      "start": 1098.27,
+      "end": 1101.35,
+      "timestamp": "18:18",
+      "text": "這種負面催化劑所帶來的負面影響",
+      "raw_text": "這種負面催化劑所帶來的負面影響",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.979
+    },
+    {
+      "start": 1101.35,
+      "end": 1103.31,
+      "timestamp": "18:21",
+      "text": "將會變得更大",
+      "raw_text": "將會變得更大",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.991
+    },
+    {
+      "start": 1103.31,
+      "end": 1106.73,
+      "timestamp": "18:23",
+      "text": "當他碰上一個非常樂觀的市場",
+      "raw_text": "當他碰上一個非常樂觀的市場",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.192,
+      "low_confidence_words": [
+        {
+          "word": "他",
+          "start": 1103.87,
+          "prob": 0.192
+        }
+      ]
+    },
+    {
+      "start": 1106.73,
+      "end": 1111.95,
+      "timestamp": "18:26",
+      "text": "接著說有些人拿新型的冠狀病毒來跟911當時的市場反應來做表演",
+      "raw_text": "接著說有些人拿新型的冠狀病毒來跟911當時的市場反應來做表演",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.065,
+      "low_confidence_words": [
+        {
+          "word": "表",
+          "start": 1111.85,
+          "prob": 0.065
+        }
+      ]
+    },
+    {
+      "start": 1111.97,
+      "end": 1112.01,
+      "timestamp": "18:31",
+      "text": "就比較",
+      "raw_text": "就比較",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "就",
+          "start": 1111.97,
+          "prob": 0.0
+        },
+        {
+          "word": "比較",
+          "start": 1111.97,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "start": 1112.55,
+      "end": 1114.61,
+      "timestamp": "18:32",
+      "text": "不過呢911是一日的事情",
+      "raw_text": "不過呢911是一日的事情",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.27
+    },
+    {
+      "start": 1114.61,
+      "end": 1116.27,
+      "timestamp": "18:34",
+      "text": "所以他沒有辦法",
+      "raw_text": "所以他沒有辦法",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.787
+    },
+    {
+      "start": 1116.79,
+      "end": 1119.61,
+      "timestamp": "18:36",
+      "text": "跟新型冠狀病毒用同樣的模組去分析",
+      "raw_text": "跟新型冠狀病毒用同樣的模組去分析",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.875
+    },
+    {
+      "start": 1119.61,
+      "end": 1121.01,
+      "timestamp": "18:39",
+      "text": "那第二個呢",
+      "raw_text": "那第二個呢",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.97
+    },
+    {
+      "start": 1121.01,
+      "end": 1123.99,
+      "timestamp": "18:41",
+      "text": "是很多人在講說目前股市的",
+      "raw_text": "是很多人在講說目前股市的",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.997
+    },
+    {
+      "start": 1124.37,
+      "end": 1127.41,
+      "timestamp": "18:44",
+      "text": "大跌下殺是沒有在區分哪一類股票的",
+      "raw_text": "大跌下殺是沒有在區分哪一類股票的",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.931
+    },
+    {
+      "start": 1127.41,
+      "end": 1129.53,
+      "timestamp": "18:47",
+      "text": "比方說Amazon跟Alphabet",
+      "raw_text": "比方說Amazon跟Alphabet",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.178,
+      "low_confidence_words": [
+        {
+          "word": "Am",
+          "start": 1128.21,
+          "prob": 0.178
+        }
+      ]
+    },
+    {
+      "start": 1129.53,
+      "end": 1131.23,
+      "timestamp": "18:49",
+      "text": "也就是Google的母公司",
+      "raw_text": "也就是Google的母公司",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.978
+    },
+    {
+      "start": 1131.23,
+      "end": 1133.79,
+      "timestamp": "18:51",
+      "text": "他們的其實都跟著整體的市場",
+      "raw_text": "他們的其實都跟著整體的市場",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "的",
+          "start": 1131.93,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "start": 1133.79,
+      "end": 1135.45,
+      "timestamp": "18:53",
+      "text": "跌了差不多的跌幅",
+      "raw_text": "跌了差不多的跌幅",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.986
+    },
+    {
+      "start": 1135.45,
+      "end": 1139.55,
+      "timestamp": "18:55",
+      "text": "但是看起來他們並不依賴消費者上門來消費",
+      "raw_text": "但是看起來他們並不依賴消費者上門來消費",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.978
+    },
+    {
+      "start": 1140.03,
+      "end": 1141.95,
+      "timestamp": "19:00",
+      "text": "以亞馬遜來說呢他是做網路用的",
+      "raw_text": "以亞馬遜來說呢他是做網路用的",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.005,
+      "min_word_prob": 0.065,
+      "low_confidence_words": [
+        {
+          "word": "用",
+          "start": 1141.85,
+          "prob": 0.065
+        }
+      ]
+    },
+    {
+      "start": 1141.97,
+      "end": 1142.79,
+      "timestamp": "19:01",
+      "text": "跟電商跟",
+      "raw_text": "跟電商跟",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "跟",
+          "start": 1141.97,
+          "prob": 0.006
+        },
+        {
+          "word": "電",
+          "start": 1142.09,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "start": 1142.79,
+      "end": 1144.01,
+      "timestamp": "19:02",
+      "text": "快遞到家",
+      "raw_text": "快遞到家",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.988
+    },
+    {
+      "start": 1144.51,
+      "end": 1146.97,
+      "timestamp": "19:04",
+      "text": "所以他應該可以在這樣子的狀況呢",
+      "raw_text": "所以他應該可以在這樣子的狀況呢",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.515
+    },
+    {
+      "start": 1146.97,
+      "end": 1148.45,
+      "timestamp": "19:06",
+      "text": "他是獲利的才對",
+      "raw_text": "他是獲利的才對",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.974
+    },
+    {
+      "start": 1149.14,
+      "end": 1149.88,
+      "timestamp": "19:09",
+      "text": "下一點呢",
+      "raw_text": "下一點呢",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.813
+    },
+    {
+      "start": 1149.88,
+      "end": 1152.98,
+      "timestamp": "19:09",
+      "text": "不只只是股票在上週受到打擊",
+      "raw_text": "不只只是股票在上週受到打擊",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.503
+    },
+    {
+      "start": 1152.98,
+      "end": 1154.54,
+      "timestamp": "19:12",
+      "text": "黃金也受到打擊",
+      "raw_text": "黃金也受到打擊",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.993
+    },
+    {
+      "start": 1154.94,
+      "end": 1157.92,
+      "timestamp": "19:14",
+      "text": "黃金他其實本來應該是錯位時期",
+      "raw_text": "黃金他其實本來應該是錯位時期",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.896
+    },
+    {
+      "start": 1157.92,
+      "end": 1160.2,
+      "timestamp": "19:17",
+      "text": "避險的保護來源",
+      "raw_text": "避險的保護來源",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.977
+    },
+    {
+      "start": 1160.68,
+      "end": 1166.0,
+      "timestamp": "19:20",
+      "text": "所以他無法想像為什麼會在這樣的狀況跟著股票同時的去修正",
+      "raw_text": "所以他無法想像為什麼會在這樣的狀況跟著股票同時的去修正",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.826
+    },
+    {
+      "start": 1166.64,
+      "end": 1167.48,
+      "timestamp": "19:26",
+      "text": "接下來呢",
+      "raw_text": "接下來呢",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.987
+    },
+    {
+      "start": 1167.48,
+      "end": 1170.08,
+      "timestamp": "19:27",
+      "text": "因為為了避險和安全極限",
+      "raw_text": "因為為了避險和安全極限",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.491
+    },
+    {
+      "start": 1170.08,
+      "end": 1171.72,
+      "timestamp": "19:30",
+      "text": "一堆人跑去買",
+      "raw_text": "一堆人跑去買",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.985
+    },
+    {
+      "start": 1172.08,
+      "end": 1173.14,
+      "timestamp": "19:32",
+      "text": "10年期的美國國債",
+      "raw_text": "10年期的美國國債",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "10",
+          "start": 1172.08,
+          "prob": 0.053
+        },
+        {
+          "word": "美國",
+          "start": 1172.44,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 1173.14,
+      "end": 1177.1,
+      "timestamp": "19:33",
+      "text": "拉高了價格並使收益率掉到了1.1%",
+      "raw_text": "拉高了價格並使收益率掉到了1.1%",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.776
+    },
+    {
+      "start": 1177.66,
+      "end": 1179.52,
+      "timestamp": "19:37",
+      "text": "如果你仔細的想想這件事情",
+      "raw_text": "如果你仔細的想想這件事情",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.4
+    },
+    {
+      "start": 1179.52,
+      "end": 1182.2,
+      "timestamp": "19:39",
+      "text": "這跟他之前在10月的報告",
+      "raw_text": "這跟他之前在10月的報告",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.844
+    },
+    {
+      "start": 1182.2,
+      "end": 1185.34,
+      "timestamp": "19:42",
+      "text": "所抱怨的負利率基本上沒有太大的差別",
+      "raw_text": "所抱怨的負利率基本上沒有太大的差別",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.924
+    },
+    {
+      "start": 1185.34,
+      "end": 1188.69,
+      "timestamp": "19:45",
+      "text": "除了極度的恐懼表現之外",
+      "raw_text": "除了極度的恐懼表現之外",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.963
+    },
+    {
+      "start": 1189.52,
+      "end": 1190.82,
+      "timestamp": "19:49",
+      "text": "什麼樣的理由會讓",
+      "raw_text": "什麼樣的理由會讓",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.96
+    },
+    {
+      "start": 1190.82,
+      "end": 1196.28,
+      "timestamp": "19:50",
+      "text": "一個人去買未來10年只保證你每年1.1%回報的商品呢",
+      "raw_text": "一個人去買未來10年只保證你每年1.1%回報的商品呢",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.955
+    },
+    {
+      "start": 1196.62,
+      "end": 1201.7,
+      "timestamp": "19:56",
+      "text": "他告訴大家說毫無疑問冠狀病毒絕對是現在市場上的一個大問題",
+      "raw_text": "他告訴大家說毫無疑問冠狀病毒絕對是現在市場上的一個大問題",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.129,
+      "low_confidence_words": [
+        {
+          "word": "告訴",
+          "start": 1196.84,
+          "prob": 0.129
+        }
+      ]
+    },
+    {
+      "start": 1202.08,
+      "end": 1203.0,
+      "timestamp": "20:02",
+      "text": "而且到目前為止",
+      "raw_text": "而且到目前為止",
+      "avg_logprob": -0.09,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.976
+    },
+    {
+      "start": 1203.02,
+      "end": 1203.96,
+      "timestamp": "20:03",
+      "text": "反應很嚴重",
+      "raw_text": "反應很嚴重",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "應",
+          "start": 1203.18,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 1204.42,
+      "end": 1210.8,
+      "timestamp": "20:04",
+      "text": "但是真正重要的是價格的變化是不是和基本面的惡化是成正比的",
+      "raw_text": "但是真正重要的是價格的變化是不是和基本面的惡化是成正比的",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.936
+    },
+    {
+      "start": 1210.8,
+      "end": 1212.98,
+      "timestamp": "20:10",
+      "text": "最後聊一下財政的政策",
+      "raw_text": "最後聊一下財政的政策",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.988
+    },
+    {
+      "start": 1213.4,
+      "end": 1218.84,
+      "timestamp": "20:13",
+      "text": "市場參與的人很多都認為降息和其他的刺激的措施比方說QE",
+      "raw_text": "市場參與的人很多都認為降息和其他的刺激的措施比方說QE",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.482
+    },
+    {
+      "start": 1218.84,
+      "end": 1221.26,
+      "timestamp": "20:18",
+      "text": "永遠是好事而且他們會有效",
+      "raw_text": "永遠是好事而且他們會有效",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.618
+    },
+    {
+      "start": 1221.88,
+      "end": 1225.62,
+      "timestamp": "20:21",
+      "text": "但是因為這種疾病對於經濟的影響目前我們都不知道",
+      "raw_text": "但是因為這種疾病對於經濟的影響目前我們都不知道",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.99
+    },
+    {
+      "start": 1225.62,
+      "end": 1232.38,
+      "timestamp": "20:25",
+      "text": "所以投資人到底是怎麼樣會對美聯儲以及中央銀行和國庫券他們對於病毒",
+      "raw_text": "所以投資人到底是怎麼樣會對美聯儲以及中央銀行和國庫券他們對於病毒",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.876
+    },
+    {
+      "start": 1232.38,
+      "end": 1232.58,
+      "timestamp": "20:32",
+      "text": "的",
+      "raw_text": "的",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.999
+    },
+    {
+      "start": 1233.02,
+      "end": 1233.66,
+      "timestamp": "20:33",
+      "text": "抵抗的做法",
+      "raw_text": "抵抗的做法",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.351
+    },
+    {
+      "start": 1234.14,
+      "end": 1235.02,
+      "timestamp": "20:34",
+      "text": "保持樂觀",
+      "raw_text": "保持樂觀",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.001,
+      "low_confidence_words": [
+        {
+          "word": "樂",
+          "start": 1234.6,
+          "prob": 0.001
+        },
+        {
+          "word": "觀",
+          "start": 1234.76,
+          "prob": 0.045
+        }
+      ]
+    },
+    {
+      "start": 1235.02,
+      "end": 1238.26,
+      "timestamp": "20:35",
+      "text": "也就是說難道你可以用錢把病毒給淹死嗎",
+      "raw_text": "也就是說難道你可以用錢把病毒給淹死嗎",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.49
+    },
+    {
+      "start": 1238.26,
+      "end": 1241.48,
+      "timestamp": "20:38",
+      "text": "他這一篇是寫在Fed降息兩碼之前",
+      "raw_text": "他這一篇是寫在Fed降息兩碼之前",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.758
+    },
+    {
+      "start": 1241.48,
+      "end": 1242.64,
+      "timestamp": "20:41",
+      "text": "所以我覺得他",
+      "raw_text": "所以我覺得他",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.97
+    },
+    {
+      "start": 1243.12,
+      "end": 1245.26,
+      "timestamp": "20:43",
+      "text": "蠻有意思的他先提到了就是說",
+      "raw_text": "蠻有意思的他先提到了就是說",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.867
+    },
+    {
+      "start": 1245.66,
+      "end": 1249.24,
+      "timestamp": "20:45",
+      "text": "降息真的對市場有效嗎至少從現在看來",
+      "raw_text": "降息真的對市場有效嗎至少從現在看來",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.714
+    },
+    {
+      "start": 1249.24,
+      "end": 1255.18,
+      "timestamp": "20:49",
+      "text": "以往的觀念呢降息一般市場會慶祝但這是一次降兩碼市場反而沒有慶祝",
+      "raw_text": "以往的觀念呢降息一般市場會慶祝但這是一次降兩碼市場反而沒有慶祝",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.145,
+      "low_confidence_words": [
+        {
+          "word": "呢",
+          "start": 1250.78,
+          "prob": 0.145
+        }
+      ]
+    },
+    {
+      "start": 1255.18,
+      "end": 1256.52,
+      "timestamp": "20:55",
+      "text": "反而是認為說呢",
+      "raw_text": "反而是認為說呢",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.753
+    },
+    {
+      "start": 1256.52,
+      "end": 1259.28,
+      "timestamp": "20:56",
+      "text": "可能聯準會真正的看到了",
+      "raw_text": "可能聯準會真正的看到了",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.774
+    },
+    {
+      "start": 1259.28,
+      "end": 1262.88,
+      "timestamp": "20:59",
+      "text": "對於美國實力經濟的衝擊所以才必須要有",
+      "raw_text": "對於美國實力經濟的衝擊所以才必須要有",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.593
+    },
+    {
+      "start": 1263.02,
+      "end": 1263.84,
+      "timestamp": "21:03",
+      "text": "這麼大的動作",
+      "raw_text": "這麼大的動作",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.009,
+      "low_confidence_words": [
+        {
+          "word": "這麼",
+          "start": 1263.02,
+          "prob": 0.009
+        }
+      ]
+    },
+    {
+      "start": 1263.84,
+      "end": 1268.38,
+      "timestamp": "21:03",
+      "text": "那現在有另外一個憂慮就是說會不會三月的例會又再降息",
+      "raw_text": "那現在有另外一個憂慮就是說會不會三月的例會又再降息",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.155,
+      "low_confidence_words": [
+        {
+          "word": "例",
+          "start": 1267.12,
+          "prob": 0.155
+        }
+      ]
+    },
+    {
+      "start": 1268.38,
+      "end": 1272.64,
+      "timestamp": "21:08",
+      "text": "那如果這個降息再一次的沒有辦法刺激到市場的時候會變得怎麼樣",
+      "raw_text": "那如果這個降息再一次的沒有辦法刺激到市場的時候會變得怎麼樣",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.948
+    },
+    {
+      "start": 1273.16,
+      "end": 1275.12,
+      "timestamp": "21:13",
+      "text": "同時呢Howard Marks也提醒大家說",
+      "raw_text": "同時呢Howard Marks也提醒大家說",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.816
+    },
+    {
+      "start": 1275.12,
+      "end": 1278.36,
+      "timestamp": "21:15",
+      "text": "非常重要的是因為現在全世界利率都偏低",
+      "raw_text": "非常重要的是因為現在全世界利率都偏低",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.18,
+      "low_confidence_words": [
+        {
+          "word": "利",
+          "start": 1277.44,
+          "prob": 0.18
+        }
+      ]
+    },
+    {
+      "start": 1278.76,
+      "end": 1285.26,
+      "timestamp": "21:18",
+      "text": "那當全世界利率都低的時候呢各國的中央銀行其實沒有太多可以刺激經濟的最佳工具",
+      "raw_text": "那當全世界利率都低的時候呢各國的中央銀行其實沒有太多可以刺激經濟的最佳工具",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.795
+    },
+    {
+      "start": 1285.26,
+      "end": 1286.54,
+      "timestamp": "21:25",
+      "text": "也就是降息的空間",
+      "raw_text": "也就是降息的空間",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.999
+    },
+    {
+      "start": 1287.04,
+      "end": 1289.22,
+      "timestamp": "21:27",
+      "text": "如果我們現在把我們的150點",
+      "raw_text": "如果我們現在把我們的150點",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.868
+    },
+    {
+      "start": 1289.22,
+      "end": 1290.62,
+      "timestamp": "21:29",
+      "text": "他已經拿出50點",
+      "raw_text": "他已經拿出50點",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.667
+    },
+    {
+      "start": 1290.62,
+      "end": 1291.82,
+      "timestamp": "21:30",
+      "text": "這禮拜已經降了",
+      "raw_text": "這禮拜已經降了",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.944
+    },
+    {
+      "start": 1291.82,
+      "end": 1293.0,
+      "timestamp": "21:31",
+      "text": "那剩下100點",
+      "raw_text": "那剩下100點",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.35
+    },
+    {
+      "start": 1293.02,
+      "end": 1294.12,
+      "timestamp": "21:33",
+      "text": "我們剩100點夠嗎",
+      "raw_text": "我們剩100點夠嗎",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "我們",
+          "start": 1293.02,
+          "prob": 0.002
+        },
+        {
+          "word": "100",
+          "start": 1293.32,
+          "prob": 0.234
+        }
+      ]
+    },
+    {
+      "start": 1294.12,
+      "end": 1297.32,
+      "timestamp": "21:34",
+      "text": "如果現在有任何的衰退出現的話",
+      "raw_text": "如果現在有任何的衰退出現的話",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.625
+    },
+    {
+      "start": 1298.32,
+      "end": 1299.72,
+      "timestamp": "21:38",
+      "text": "Fed又能夠做什麼呢",
+      "raw_text": "Fed又能夠做什麼呢",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.757
+    },
+    {
+      "start": 1299.72,
+      "end": 1303.04,
+      "timestamp": "21:39",
+      "text": "那最後面就是Howard Marks對於現在操作的看法",
+      "raw_text": "那最後面就是Howard Marks對於現在操作的看法",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.635
+    },
+    {
+      "start": 1303.73,
+      "end": 1306.11,
+      "timestamp": "21:43",
+      "text": "到底要買要賣還是說繼續持有呢",
+      "raw_text": "到底要買要賣還是說繼續持有呢",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.772
+    },
+    {
+      "start": 1306.11,
+      "end": 1310.23,
+      "timestamp": "21:46",
+      "text": "他是認為說你是可以買一點的因為現在東西就真的比較便宜嘛",
+      "raw_text": "他是認為說你是可以買一點的因為現在東西就真的比較便宜嘛",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.552
+    },
+    {
+      "start": 1310.23,
+      "end": 1317.0,
+      "timestamp": "21:50",
+      "text": "不過當然了我們不知道未來還會有什麼樣的負面事件所以我們當然不可以現在就把所有的",
+      "raw_text": "不過當然了我們不知道未來還會有什麼樣的負面事件所以我們當然不可以現在就把所有的",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.06,
+      "low_confidence_words": [
+        {
+          "word": "了",
+          "start": 1311.26,
+          "prob": 0.06
+        }
+      ]
+    },
+    {
+      "start": 1317.0,
+      "end": 1317.98,
+      "timestamp": "21:57",
+      "text": "現金花光",
+      "raw_text": "現金花光",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.977
+    },
+    {
+      "start": 1318.42,
+      "end": 1319.86,
+      "timestamp": "21:58",
+      "text": "我們要搞清楚的呢",
+      "raw_text": "我們要搞清楚的呢",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.807
+    },
+    {
+      "start": 1319.86,
+      "end": 1322.24,
+      "timestamp": "21:59",
+      "text": "是從現在開始到最低點",
+      "raw_text": "是從現在開始到最低點",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.993
+    },
+    {
+      "start": 1322.24,
+      "end": 1323.54,
+      "timestamp": "22:02",
+      "text": "而且你不知道最低點",
+      "raw_text": "而且你不知道最低點",
+      "avg_logprob": -0.113,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.984
+    },
+    {
+      "start": 1323.56,
+      "end": 1324.26,
+      "timestamp": "22:03",
+      "text": "會在哪時候",
+      "raw_text": "會在哪時候",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.002,
+      "low_confidence_words": [
+        {
+          "word": "會",
+          "start": 1323.56,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "start": 1324.26,
+      "end": 1326.28,
+      "timestamp": "22:04",
+      "text": "這之間呢你要投資多少",
+      "raw_text": "這之間呢你要投資多少",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.763
+    },
+    {
+      "start": 1326.82,
+      "end": 1329.48,
+      "timestamp": "22:06",
+      "text": "所以呢你在現在拿出一部分去買",
+      "raw_text": "所以呢你在現在拿出一部分去買",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.903
+    },
+    {
+      "start": 1330.07,
+      "end": 1333.41,
+      "timestamp": "22:10",
+      "text": "而可能因為你現在拿去買股票明天就往上走了",
+      "raw_text": "而可能因為你現在拿去買股票明天就往上走了",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.994
+    },
+    {
+      "start": 1333.41,
+      "end": 1335.37,
+      "timestamp": "22:13",
+      "text": "所以你很高興說你有買了一點",
+      "raw_text": "所以你很高興說你有買了一點",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.542
+    },
+    {
+      "start": 1335.37,
+      "end": 1336.49,
+      "timestamp": "22:15",
+      "text": "那如果說",
+      "raw_text": "那如果說",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.998
+    },
+    {
+      "start": 1336.49,
+      "end": 1338.01,
+      "timestamp": "22:16",
+      "text": "換個狀況來說呢",
+      "raw_text": "換個狀況來說呢",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.983
+    },
+    {
+      "start": 1338.01,
+      "end": 1339.81,
+      "timestamp": "22:18",
+      "text": "他也可能會繼續的下跌",
+      "raw_text": "他也可能會繼續的下跌",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.233,
+      "low_confidence_words": [
+        {
+          "word": "他",
+          "start": 1338.01,
+          "prob": 0.233
+        }
+      ]
+    },
+    {
+      "start": 1339.81,
+      "end": 1343.79,
+      "timestamp": "22:19",
+      "text": "但是呢再繼續下跌你也很慶幸說因為你只拿一部分來買所以",
+      "raw_text": "但是呢再繼續下跌你也很慶幸說因為你只拿一部分來買所以",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.603
+    },
+    {
+      "start": 1343.79,
+      "end": 1347.89,
+      "timestamp": "22:23",
+      "text": "你還有錢可以去買更多當然是你如果還有勇氣的話",
+      "raw_text": "你還有錢可以去買更多當然是你如果還有勇氣的話",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.88
+    },
+    {
+      "start": 1348.41,
+      "end": 1353.17,
+      "timestamp": "22:28",
+      "text": "所以呢對於不知道未來會怎麼發展的人來說這其實就是生命的一部分嘛",
+      "raw_text": "所以呢對於不知道未來會怎麼發展的人來說這其實就是生命的一部分嘛",
+      "avg_logprob": -0.104,
+      "no_speech_prob": 0.002,
+      "min_word_prob": 0.969
+    },
+    {
+      "start": 1353.57,
+      "end": 1355.57,
+      "timestamp": "22:33",
+      "text": "因為沒有人可以告訴你什麼時候可以買",
+      "raw_text": "因為沒有人可以告訴你什麼時候可以買",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "因為",
+          "start": 1353.57,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "start": 1355.57,
+      "end": 1356.27,
+      "timestamp": "22:35",
+      "text": "沒有人知道",
+      "raw_text": "沒有人知道",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.807
+    },
+    {
+      "start": 1356.89,
+      "end": 1361.11,
+      "timestamp": "22:36",
+      "text": "那以上就是Howard Marks他的memo的精華我把它揭露出來的",
+      "raw_text": "那以上就是Howard Marks他的memo的精華我把它揭露出來的",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.38
+    },
+    {
+      "start": 1361.63,
+      "end": 1367.33,
+      "timestamp": "22:41",
+      "text": "我會再把連結附上就是他的原文連結如果大家有興趣的話可以去看他的全文",
+      "raw_text": "我會再把連結附上就是他的原文連結如果大家有興趣的話可以去看他的全文",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.883
+    },
+    {
+      "start": 1367.89,
+      "end": 1370.69,
+      "timestamp": "22:47",
+      "text": "那我昨天有調侃說投資大師包含",
+      "raw_text": "那我昨天有調侃說投資大師包含",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.887
+    },
+    {
+      "start": 1371.27,
+      "end": 1375.33,
+      "timestamp": "22:51",
+      "text": "Ray Dalio跟Howard Marks其實他們都目前都沒有很明確的說出說到底",
+      "raw_text": "Ray Dalio跟Howard Marks其實他們都目前都沒有很明確的說出說到底",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.562
+    },
+    {
+      "start": 1376.27,
+      "end": 1377.75,
+      "timestamp": "22:56",
+      "text": "市場會怎麼樣發展",
+      "raw_text": "市場會怎麼樣發展",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.33
+    },
+    {
+      "start": 1377.75,
+      "end": 1379.33,
+      "timestamp": "22:57",
+      "text": "你可以說他們是謙遜啊",
+      "raw_text": "你可以說他們是謙遜啊",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.758
+    },
+    {
+      "start": 1379.93,
+      "end": 1383.33,
+      "timestamp": "22:59",
+      "text": "我其實就是用比較調侃的角度講說這些人就是",
+      "raw_text": "我其實就是用比較調侃的角度講說這些人就是",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.555
+    },
+    {
+      "start": 1383.61,
+      "end": 1385.03,
+      "timestamp": "23:03",
+      "text": "投資市場的馬手",
+      "raw_text": "投資市場的馬手",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.0,
+      "low_confidence_words": [
+        {
+          "word": "資",
+          "start": 1383.77,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "start": 1385.03,
+      "end": 1389.11,
+      "timestamp": "23:05",
+      "text": "因為人家講馬手是瞻嘛馬手往哪裡看我們就往那個方向走",
+      "raw_text": "因為人家講馬手是瞻嘛馬手往哪裡看我們就往那個方向走",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.26
+    },
+    {
+      "start": 1389.11,
+      "end": 1395.55,
+      "timestamp": "23:09",
+      "text": "可是如果今天當這些馬手都在低頭吃草他們都也不確定未來的走勢也沒有辦法去看好",
+      "raw_text": "可是如果今天當這些馬手都在低頭吃草他們都也不確定未來的走勢也沒有辦法去看好",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.974
+    },
+    {
+      "start": 1395.55,
+      "end": 1396.35,
+      "timestamp": "23:15",
+      "text": "或是看壞的時候",
+      "raw_text": "或是看壞的時候",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.989
+    },
+    {
+      "start": 1396.35,
+      "end": 1400.83,
+      "timestamp": "23:16",
+      "text": "那一般的投資人該怎麼應對呢或許就要採取更保守的方法",
+      "raw_text": "那一般的投資人該怎麼應對呢或許就要採取更保守的方法",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.944
+    },
+    {
+      "start": 1400.83,
+      "end": 1405.13,
+      "timestamp": "23:20",
+      "text": "那因為這一集的資訊量有一點太多所以我們這集就錄23",
+      "raw_text": "那因為這一集的資訊量有一點太多所以我們這集就錄23",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.816
+    },
+    {
+      "start": 1405.71,
+      "end": 1408.27,
+      "timestamp": "23:25",
+      "text": "分鐘目前看起來好就23分鐘就好",
+      "raw_text": "分鐘目前看起來好就23分鐘就好",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.219,
+      "low_confidence_words": [
+        {
+          "word": "好",
+          "start": 1406.91,
+          "prob": 0.219
+        }
+      ]
+    },
+    {
+      "start": 1408.27,
+      "end": 1413.55,
+      "timestamp": "23:28",
+      "text": "那如果有什麼樣的意見或是有想要討論的呢都歡迎留言那我們現在也看",
+      "raw_text": "那如果有什麼樣的意見或是有想要討論的呢都歡迎留言那我們現在也看",
+      "avg_logprob": -0.134,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.093,
+      "low_confidence_words": [
+        {
+          "word": "那我們",
+          "start": 1412.21,
+          "prob": 0.093
+        }
+      ]
+    },
+    {
+      "start": 1413.61,
+      "end": 1414.41,
+      "timestamp": "23:33",
+      "text": "開了telegram",
+      "raw_text": "開了telegram",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.005,
+      "low_confidence_words": [
+        {
+          "word": "開",
+          "start": 1413.61,
+          "prob": 0.005
+        },
+        {
+          "word": "te",
+          "start": 1413.87,
+          "prob": 0.211
+        }
+      ]
+    },
+    {
+      "start": 1414.41,
+      "end": 1416.69,
+      "timestamp": "23:34",
+      "text": "telegram裡面呢有channel跟group",
+      "raw_text": "telegram裡面呢有channel跟group",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.375
+    },
+    {
+      "start": 1417.21,
+      "end": 1417.53,
+      "timestamp": "23:37",
+      "text": "就是",
+      "raw_text": "就是",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.894
+    },
+    {
+      "start": 1417.95,
+      "end": 1418.73,
+      "timestamp": "23:37",
+      "text": "頻道跟",
+      "raw_text": "頻道跟",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.989
+    },
+    {
+      "start": 1419.23,
+      "end": 1419.85,
+      "timestamp": "23:39",
+      "text": "群組",
+      "raw_text": "群組",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.981
+    },
+    {
+      "start": 1419.85,
+      "end": 1420.79,
+      "timestamp": "23:39",
+      "text": "對這兩種",
+      "raw_text": "對這兩種",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.578
+    },
+    {
+      "start": 1420.79,
+      "end": 1426.01,
+      "timestamp": "23:40",
+      "text": "那頻道呢基本上我會在上面推播最新的消息以及一些看法比較短篇的看法",
+      "raw_text": "那頻道呢基本上我會在上面推播最新的消息以及一些看法比較短篇的看法",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.921
+    },
+    {
+      "start": 1426.01,
+      "end": 1431.51,
+      "timestamp": "23:46",
+      "text": "那群組呢我是希望開立起來讓大家可以在裡面自由的討論那我不會在裡面代討論就只是",
+      "raw_text": "那群組呢我是希望開立起來讓大家可以在裡面自由的討論那我不會在裡面代討論就只是",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.494
+    },
+    {
+      "start": 1431.93,
+      "end": 1433.97,
+      "timestamp": "23:51",
+      "text": "如果說比如說對於我們頻道的",
+      "raw_text": "如果說比如說對於我們頻道的",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.622
+    },
+    {
+      "start": 1433.97,
+      "end": 1438.31,
+      "timestamp": "23:53",
+      "text": "一些說法呢有需要討論的話可以在群組裡面直接跟大家討論",
+      "raw_text": "一些說法呢有需要討論的話可以在群組裡面直接跟大家討論",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.961
+    },
+    {
+      "start": 1438.31,
+      "end": 1442.61,
+      "timestamp": "23:58",
+      "text": "那也麻煩大家按讚追蹤那如果可以的話分享出去",
+      "raw_text": "那也麻煩大家按讚追蹤那如果可以的話分享出去",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.954
+    },
+    {
+      "start": 1442.61,
+      "end": 1443.49,
+      "timestamp": "24:02",
+      "text": "把我們的",
+      "raw_text": "把我們的",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.01,
+      "min_word_prob": 0.907
+    },
+    {
+      "start": 1443.61,
+      "end": 1447.73,
+      "timestamp": "24:03",
+      "text": "說法給更多人聽到那這個對我來說是很大的肯定謝謝大家",
+      "raw_text": "說法給更多人聽到那這個對我來說是很大的肯定謝謝大家",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.003,
+      "min_word_prob": 0.087,
+      "low_confidence_words": [
+        {
+          "word": "說",
+          "start": 1443.61,
+          "prob": 0.087
+        }
+      ]
+    }
+  ]
+}

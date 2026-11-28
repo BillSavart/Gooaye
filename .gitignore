@@ -223,9 +223,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Gooaye project artifacts
-data/audio/*.mp3
-data/audio/*.m4a
-data/audio/*.wav
-data/audio/*.part
+data/audio/
 data/logs/
 .DS_Store

@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import email.utils
+import json
+import os
 import re
 import time
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass
-import json
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -17,9 +18,13 @@ import requests
 
 from src.config import (
     AUDIO_DIR,
+    DEFAULT_CONNECT_TIMEOUT,
+    DEFAULT_DOWNLOAD_RETRIES,
+    DEFAULT_READ_TIMEOUT,
     DEFAULT_REQUEST_TIMEOUT,
     DOWNLOAD_CHUNK_SIZE,
     MANIFEST_PATH,
+    MIN_VALID_AUDIO_BYTES,
     RSS_FEED_URL,
 )
 
@@ -27,6 +32,7 @@ PODCAST_NS = "https://podcastindex.org/namespace/1.0"
 _EP_PATTERN = re.compile(r"\b(ep\s*\d+(?:\.\d+)?)\b", re.IGNORECASE)
 _EP_EXACT_QUERY = re.compile(r"^(?:ep\s*)?(\d+(?:\.\d+)?)$", re.IGNORECASE)
 _KEEP_SLUG_CHARS = re.compile(r"[^0-9A-Za-z\u4e00-\u9fff\u3400-\u4dbf_-]+")
+_RETRYABLE_STATUS_CODES = {408, 425, 429, 500, 502, 503, 504}
 
 
 @dataclass(frozen=True)
@@ -44,6 +50,34 @@ class Episode:
     expected_size_bytes: int | None = None
     transcript_url: str | None = None
     transcript_type: str | None = None
+
+
+def _normalize_timeout(timeout: int | float | tuple[float, float]) -> tuple[float, float]:
+    """Convert scalar timeout into (connect_timeout, read_timeout) tuple."""
+    if isinstance(timeout, tuple):
+        return (float(timeout[0]), float(timeout[1]))
+    val = float(timeout)
+    return (min(float(DEFAULT_CONNECT_TIMEOUT), val), max(val, float(DEFAULT_READ_TIMEOUT)))
+
+
+def _valid_size_bytes(raw: Any) -> int | None:
+    """Return byte length if it is a plausible audio file size, else None."""
+    if raw is None:
+        return None
+    text = str(raw).strip()
+    if text.isdigit():
+        val = int(text)
+        if val >= MIN_VALID_AUDIO_BYTES:
+            return val
+    return None
+
+
+def _should_retry_exception(exc: Exception) -> bool:
+    """Determine whether an HTTP/IO error is transient and safe to retry."""
+    if isinstance(exc, requests.HTTPError):
+        resp = exc.response
+        return resp is not None and resp.status_code in _RETRYABLE_STATUS_CODES
+    return isinstance(exc, (requests.RequestException, OSError))
 
 
 def parse_published_date(entry: Any) -> str:
@@ -131,15 +165,11 @@ def _extract_audio_enclosure(entry: Any) -> tuple[str, int | None]:
         href = (enc.get("href") or enc.get("url") or "").strip()
         enc_type = (enc.get("type") or "").lower()
         if href and (enc_type.startswith("audio/") or href.lower().endswith((".mp3", ".m4a", ".wav"))):
-            length_raw = enc.get("length")
-            size = int(length_raw) if str(length_raw).isdigit() and int(length_raw) > 0 else None
-            return href, size
+            return href, _valid_size_bytes(enc.get("length"))
 
     for link in entry.get("links") or []:
         if link.get("rel") == "enclosure" and link.get("href"):
-            length_raw = link.get("length")
-            size = int(length_raw) if str(length_raw).isdigit() and int(length_raw) > 0 else None
-            return link["href"].strip(), size
+            return link["href"].strip(), _valid_size_bytes(link.get("length"))
 
     return "", None
 
@@ -199,15 +229,26 @@ def parse_feed_bytes(xml_bytes: bytes) -> list[Episode]:
 def fetch_episodes(
     feed_url: str = RSS_FEED_URL,
     limit: int | None = None,
-    timeout: int = DEFAULT_REQUEST_TIMEOUT,
+    timeout: int | tuple[float, float] = DEFAULT_REQUEST_TIMEOUT,
+    retries: int = DEFAULT_DOWNLOAD_RETRIES,
 ) -> list[Episode]:
-    """Fetch and parse the SoundOn RSS feed into Episode metadata."""
-    resp = requests.get(feed_url, timeout=timeout)
-    resp.raise_for_status()
-    episodes = parse_feed_bytes(resp.content)
-    if limit is not None and limit >= 0:
-        return episodes[:limit]
-    return episodes
+    """Fetch and parse the SoundOn RSS feed into Episode metadata with retries."""
+    req_timeout = _normalize_timeout(timeout)
+    last_exc: Exception | None = None
+    for attempt in range(max(1, retries)):
+        try:
+            resp = requests.get(feed_url, timeout=req_timeout)
+            resp.raise_for_status()
+            episodes = parse_feed_bytes(resp.content)
+            if limit is not None and limit >= 0:
+                return episodes[:limit]
+            return episodes
+        except Exception as exc:
+            last_exc = exc
+            if attempt + 1 >= max(1, retries) or not _should_retry_exception(exc):
+                raise
+            time.sleep(min(2**attempt, 16))
+    raise last_exc  # pragma: no cover
 
 
 def extract_episode_number(title: str) -> float | None:
@@ -242,13 +283,15 @@ def save_episodes_manifest(
     episodes: list[Episode],
     path: Path = MANIFEST_PATH,
 ) -> Path:
-    """Persist episode metadata list to JSON for offline indexing and website builds."""
+    """Persist episode metadata list atomically to JSON for offline indexing and website builds."""
     path.parent.mkdir(parents=True, exist_ok=True)
     payload = [asdict(ep) for ep in episodes]
-    path.write_text(
+    tmp_path = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+    tmp_path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    os.replace(tmp_path, path)
     return path
 
 
@@ -257,7 +300,12 @@ def load_episodes_manifest(path: Path = MANIFEST_PATH) -> list[Episode]:
     if not path.exists():
         return []
     raw_items = json.loads(path.read_text(encoding="utf-8"))
-    return [Episode(**item) for item in raw_items]
+    episodes: list[Episode] = []
+    for item in raw_items:
+        cleaned = dict(item)
+        cleaned["expected_size_bytes"] = _valid_size_bytes(cleaned.get("expected_size_bytes"))
+        episodes.append(Episode(**cleaned))
+    return episodes
 
 
 def filter_episodes_by_keyword(episodes: list[Episode], keyword: str) -> list[Episode]:
@@ -311,26 +359,30 @@ def _infer_audio_extension(audio_url: str) -> str:
     return ".mp3"
 
 
-def _fetch_remote_content_length(url: str, timeout: int) -> int | None:
+def _fetch_remote_content_length(
+    url: str,
+    timeout: int | tuple[float, float],
+    session: requests.Session | None = None,
+) -> int | None:
     """Try HTTP HEAD to retrieve Content-Length without downloading the body."""
+    client = session or requests
     try:
-        head_resp = requests.head(url, allow_redirects=True, timeout=timeout)
+        head_resp = client.head(url, allow_redirects=True, timeout=_normalize_timeout(timeout))
         head_resp.raise_for_status()
-        cl = head_resp.headers.get("Content-Length")
-        if cl and cl.isdigit() and int(cl) > 0:
-            return int(cl)
+        return _valid_size_bytes(head_resp.headers.get("Content-Length"))
     except requests.RequestException:
         return None
-    return None
 
 
 def download_episode_audio(
     episode: Episode,
     output_dir: Path = AUDIO_DIR,
-    timeout: int = DEFAULT_REQUEST_TIMEOUT,
+    timeout: int | tuple[float, float] = DEFAULT_REQUEST_TIMEOUT,
     force: bool = False,
+    retries: int = DEFAULT_DOWNLOAD_RETRIES,
+    session: requests.Session | None = None,
 ) -> tuple[Path, bool]:
-    """Stream-download an episode's audio file idempotently.
+    """Stream-download an episode's audio file idempotently with integrity checks and retries.
 
     Returns:
         (audio_path, skipped): skipped is True when an existing file matches
@@ -339,38 +391,75 @@ def download_episode_audio(
     output_dir.mkdir(parents=True, exist_ok=True)
     ext = _infer_audio_extension(episode.audio_url)
     dest_path = output_dir / f"{episode.slug}{ext}"
+    req_timeout = _normalize_timeout(timeout)
 
-    expected_size = episode.expected_size_bytes
+    expected_size = _valid_size_bytes(episode.expected_size_bytes)
     if dest_path.exists() and not force:
         local_size = dest_path.stat().st_size
-        remote_size = _fetch_remote_content_length(episode.audio_url, timeout=timeout)
-        reference_size = remote_size or expected_size
-        if reference_size and local_size == reference_size:
-            return dest_path, True
-        if not reference_size and local_size > 0:
-            return dest_path, True
+        if local_size >= MIN_VALID_AUDIO_BYTES:
+            remote_size = _fetch_remote_content_length(
+                episode.audio_url, timeout=req_timeout, session=session
+            )
+            reference_size = remote_size or expected_size
+            if reference_size and local_size == reference_size:
+                return dest_path, True
+            if not reference_size:
+                return dest_path, True
 
-    part_path = output_dir / f"{episode.slug}{ext}.part"
-    with requests.get(episode.audio_url, stream=True, timeout=timeout) as resp:
-        resp.raise_for_status()
-        cl = resp.headers.get("Content-Length")
-        remote_size = int(cl) if cl and cl.isdigit() and int(cl) > 0 else expected_size
-        if dest_path.exists() and not force and remote_size and dest_path.stat().st_size == remote_size:
-            return dest_path, True
+    part_path = output_dir / f"{episode.slug}{ext}.{os.getpid()}.part"
+    client = session or requests
+    last_exc: Exception | None = None
 
-        with part_path.open("wb") as f:
-            for chunk in resp.iter_content(chunk_size=DOWNLOAD_CHUNK_SIZE):
-                if chunk:
-                    f.write(chunk)
+    for attempt in range(max(1, retries)):
+        try:
+            with client.get(episode.audio_url, stream=True, timeout=req_timeout) as resp:
+                resp.raise_for_status()
+                remote_size = _valid_size_bytes(resp.headers.get("Content-Length")) or expected_size
+                if (
+                    dest_path.exists()
+                    and not force
+                    and remote_size
+                    and dest_path.stat().st_size == remote_size
+                ):
+                    return dest_path, True
 
-    part_path.replace(dest_path)
-    return dest_path, False
+                bytes_written = 0
+                with part_path.open("wb") as f:
+                    for chunk in resp.iter_content(chunk_size=DOWNLOAD_CHUNK_SIZE):
+                        if chunk:
+                            f.write(chunk)
+                            bytes_written += len(chunk)
+
+                if bytes_written < MIN_VALID_AUDIO_BYTES:
+                    raise IOError(
+                        f"Downloaded audio too small ({bytes_written} bytes) for {episode.slug}"
+                    )
+                if remote_size and bytes_written != remote_size:
+                    raise IOError(
+                        f"Incomplete download for {episode.slug}: "
+                        f"wrote {bytes_written} of {remote_size} bytes"
+                    )
+
+            part_path.replace(dest_path)
+            return dest_path, False
+        except Exception as exc:
+            last_exc = exc
+            if part_path.exists():
+                try:
+                    part_path.unlink()
+                except OSError:
+                    pass
+            if attempt + 1 >= max(1, retries) or not _should_retry_exception(exc):
+                raise
+            time.sleep(min(2**attempt, 16))
+
+    raise last_exc  # pragma: no cover
 
 
 def download_rss_transcript(
     episode: Episode,
     output_dir: Path,
-    timeout: int = DEFAULT_REQUEST_TIMEOUT,
+    timeout: int | tuple[float, float] = DEFAULT_REQUEST_TIMEOUT,
 ) -> Path | None:
     """Download <podcast:transcript> if present in the RSS entry."""
     if not episode.transcript_url:
@@ -378,7 +467,7 @@ def download_rss_transcript(
     output_dir.mkdir(parents=True, exist_ok=True)
     ext = Path(urlparse(episode.transcript_url).path).suffix or ".txt"
     dest_path = output_dir / f"{episode.slug}_rss_transcript{ext}"
-    resp = requests.get(episode.transcript_url, timeout=timeout)
+    resp = requests.get(episode.transcript_url, timeout=_normalize_timeout(timeout))
     resp.raise_for_status()
     dest_path.write_bytes(resp.content)
     return dest_path
