@@ -301,6 +301,24 @@ def test_assess_transcript_quality_detects_truncation_and_loops(tmp_path: Path) 
     assert q_loop.ok is False
     assert any("重複幻覺" in w for w in q_loop.warnings)
 
+    bad_gap = tmp_path / "gap.json"
+    bad_gap.write_text(
+        json.dumps(
+            {
+                "duration": "10:00",
+                "segments": [
+                    {"start": 0.0, "end": 60.0, "text": "正常開場語音" * 30},
+                    {"start": 180.0, "end": 599.0, "text": "中間漏掉兩分鐘後的語音" * 80},
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    q_gap = assess_transcript_quality(bad_gap)
+    assert q_gap.ok is False
+    assert q_gap.max_gap_seconds == 120.0
+    assert any("單次異常長空白間隔" in w for w in q_gap.warnings)
+
 
 def test_download_episode_audio_retries_incomplete_stream(tmp_path: Path) -> None:
     ep = Episode(

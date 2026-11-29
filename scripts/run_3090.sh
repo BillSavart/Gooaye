@@ -24,7 +24,7 @@ echo "可隨時按 Ctrl+C 安全中斷，下次重跑會自動續傳跳過已完
 HAS_MODE=0
 for arg in "$@"; do
   case "$arg" in
-    --all|--range|--ep|--latest|--oldest|--list|--manifest-only|--audit)
+    --all|--range|--ep|--latest|--oldest|--list|--manifest-only|--audit|--repair-warnings)
       HAS_MODE=1
       break
       ;;

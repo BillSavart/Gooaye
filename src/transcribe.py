@@ -37,6 +37,7 @@ from src.config import (
     LOW_CONFIDENCE_WORD_PROB,
     MAX_CONSECUTIVE_DUPLICATE_SEGMENTS,
     MAX_LONG_SPEECH_GAPS,
+    MAX_SINGLE_SPEECH_GAP_SECONDS,
     MAX_UNEXPLAINED_SPEECH_GAP_SECONDS,
     MIN_CHARS_PER_MINUTE,
     MIN_DURATION_COVERAGE_RATIO,
@@ -78,6 +79,7 @@ class TranscriptQualityReport:
     max_consecutive_duplicates: int
     low_confidence_count: int
     warnings: list[str]
+    max_gap_seconds: float = 0.0
 
 
 def load_glossary(path: Path = GLOSSARY_PATH) -> Glossary:
@@ -948,13 +950,20 @@ def assess_transcript_quality(
         warnings.append(f"偵測到連續重複幻覺段落（連續 {max_dups} 段相同）")
 
     long_gaps = 0
+    max_gap = 0.0
     for idx in range(1, len(segments)):
         gap = float(segments[idx].get("start", 0.0)) - float(segments[idx - 1].get("end", 0.0))
+        if gap > max_gap:
+            max_gap = gap
         if gap >= MAX_UNEXPLAINED_SPEECH_GAP_SECONDS:
             long_gaps += 1
     if expected_dur >= 300 and long_gaps >= MAX_LONG_SPEECH_GAPS:
         warnings.append(
             f"偵測到 {long_gaps} 處異常長空白間隔（>= {MAX_UNEXPLAINED_SPEECH_GAP_SECONDS:.0f}s），疑有語音漏段"
+        )
+    if expected_dur >= 300 and max_gap >= MAX_SINGLE_SPEECH_GAP_SECONDS:
+        warnings.append(
+            f"偵測到單次異常長空白間隔（{max_gap:.1f}s >= {MAX_SINGLE_SPEECH_GAP_SECONDS:.0f}s），疑有語音漏段"
         )
 
     low_conf = data.get("low_confidence_segments") or []
@@ -969,6 +978,7 @@ def assess_transcript_quality(
         max_consecutive_duplicates=max_dups,
         low_confidence_count=len(low_conf),
         warnings=warnings,
+        max_gap_seconds=round(max_gap, 1),
     )
 
 

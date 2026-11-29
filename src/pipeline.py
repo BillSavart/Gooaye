@@ -102,6 +102,11 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="稽核所有集數的轉錄完成度、音檔留存與品質警告",
     )
+    mode.add_argument(
+        "--repair-warnings",
+        action="store_true",
+        help="自動重新轉錄所有 --audit 品質警告集數（關閉前文依賴與靜音跳段並強制覆寫）",
+    )
 
     parser.add_argument(
         "--backend",
@@ -170,6 +175,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--no-word-timestamps",
         action="store_true",
         help="關閉字詞級對齊、詞級低信心標註與靜音幻覺跳過",
+    )
+    parser.add_argument(
+        "--no-hallucination-skip",
+        action="store_true",
+        help="關閉 hallucination_silence_threshold（保留字詞時間戳記但避免誤判跳過 30 秒視窗）",
     )
     parser.add_argument(
         "--delete-audio",
@@ -327,6 +337,7 @@ def _worker_transcribe_task(task: dict[str, Any]) -> dict[str, Any]:
             backend=task["backend"],
             condition_on_previous_text=task["condition_on_previous_text"],
             word_timestamps=task["word_timestamps"],
+            hallucination_silence_threshold=task["hallucination_silence_threshold"],
             beam_size=task["beam_size"],
             vad_filter=task["vad_filter"],
             preprocess_audio=task["preprocess_audio"],
@@ -394,6 +405,7 @@ def process_episodes(
     backend: str = "auto",
     condition_on_previous_text: bool = True,
     word_timestamps: bool = True,
+    hallucination_silence_threshold: float | None = 2.0,
     beam_size: int = FASTER_WHISPER_DEFAULT_BEAM_SIZE,
     vad_filter: bool = True,
     preprocess_audio: bool = True,
@@ -494,6 +506,7 @@ def process_episodes(
             "backend": resolved_backend,
             "condition_on_previous_text": condition_on_previous_text,
             "word_timestamps": word_timestamps,
+            "hallucination_silence_threshold": hallucination_silence_threshold,
             "beam_size": beam_size,
             "vad_filter": vad_filter,
             "preprocess_audio": preprocess_audio,
@@ -686,6 +699,22 @@ def main(argv: Sequence[str] | None = None) -> int:
             return 1
     elif args.all:
         targets = all_episodes if args.newest_first else list(reversed(all_episodes))
+    elif args.repair_warnings:
+        ordered = all_episodes if args.newest_first else list(reversed(all_episodes))
+        targets = []
+        for ep in ordered:
+            md_p = TRANSCRIPTS_DIR / f"{ep.slug}.md"
+            js_p = TRANSCRIPTS_DIR / f"{ep.slug}.json"
+            if verify_transcript_outputs(md_p, js_p):
+                q = assess_transcript_quality(js_p, parse_duration_seconds(ep.duration))
+                if not q.ok:
+                    targets.append(ep)
+        if not targets:
+            print("[Repair] 所有已完成集數皆通過品質稽核，無需修復。")
+            return 0
+        print(f"[Repair] 偵測到 {len(targets)} 集品質警告，將關閉前文依賴與靜音跳段強制重跑：")
+        for ep in targets:
+            print(f"  - {ep.slug} ({ep.duration})")
     elif args.ep is not None:
         matches = filter_episodes_by_keyword(all_episodes, args.ep)
         if not matches:
@@ -695,12 +724,19 @@ def main(argv: Sequence[str] | None = None) -> int:
     else:
         return 0
 
+    cond_prev = False if args.repair_warnings else (not args.no_condition_on_prev)
+    hst: float | None = (
+        None if (args.repair_warnings or args.no_hallucination_skip) else 2.0
+    )
+    force_flag = True if args.repair_warnings else args.force
+
     return process_episodes(
         episodes=targets,
         model=args.model,
         backend=args.backend,
-        condition_on_previous_text=not args.no_condition_on_prev,
+        condition_on_previous_text=cond_prev,
         word_timestamps=not args.no_word_timestamps,
+        hallucination_silence_threshold=hst,
         beam_size=args.beam_size,
         vad_filter=not args.no_vad,
         preprocess_audio=not args.no_audio_preprocess,
@@ -709,7 +745,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         compute_type=args.compute_type,
         workers=args.workers,
         prefetch=args.prefetch,
-        force=args.force,
+        force=force_flag,
         force_download=args.force_download,
         delete_audio=args.delete_audio,
         fail_fast=args.fail_fast,
