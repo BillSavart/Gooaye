@@ -28,6 +28,7 @@ DEFAULT_ANALYZE_TIMEOUT = 300
 DEFAULT_ANALYZE_RETRIES = 4
 _RETRYABLE_STATUS_CODES = {408, 425, 429, 500, 502, 503, 504}
 _EP_EXACT_QUERY = re.compile(r"^(?:ep\s*)?(\d+(?:\.\d+)?)$", re.IGNORECASE)
+_BARE_TS_RE = re.compile(r"(?<!\[)\b(\d{1,3}):(\d{2})\b(?!\])")
 
 SYSTEM_PROMPT = """你是一位專業的台美股財經分析編輯，正在整理台灣知名財經 Podcast《Gooaye 股癌》（主持人：謝孟恭）的逐字稿。
 請嚴格遵守以下原則：
@@ -95,6 +96,16 @@ def escape_md_table_cell(value: Any) -> str:
     text = re.sub(r"\r?\n+", " ", text)
     # Escape unescaped pipes without double-escaping already-escaped ones
     text = re.sub(r"(?<!\\)\|", r"\\|", text)
+    return text
+
+
+def normalize_bracketed_timestamps(value: Any) -> str:
+    """Ensure mm:ss timestamps are wrapped in [mm:ss] so build_web turns them into jump buttons."""
+    text = str(value if value is not None else "").strip()
+    if not text:
+        return ""
+    text = _BARE_TS_RE.sub(lambda m: f"[{int(m.group(1)):02d}:{m.group(2)}]", text)
+    text = re.sub(r"\]\s*[-–—~～]\s*\[", "] - [", text)
     return text
 
 
@@ -354,7 +365,7 @@ def render_report_markdown(
     for sec in analysis.get("sections", []):
         lines.append(
             f"| {escape_md_table_cell(sec.get('kind', ''))} "
-            f"| {escape_md_table_cell(sec.get('time_range', ''))} "
+            f"| {escape_md_table_cell(normalize_bracketed_timestamps(sec.get('time_range', '')))} "
             f"| {escape_md_table_cell(sec.get('summary', ''))} "
             f"| {escape_md_table_cell(sec.get('note', ''))} |"
         )
@@ -362,7 +373,7 @@ def render_report_markdown(
     lines.extend(["", "---", "", "## 3. 總經、政策與大盤觀點", ""])
     for mv in analysis.get("macro_views", []):
         lines.append(
-            f"- **{str(mv.get('title', '')).strip()}** {str(mv.get('time_range', '')).strip()}："
+            f"- **{str(mv.get('title', '')).strip()}** {normalize_bracketed_timestamps(mv.get('time_range', ''))}："
             f"{str(mv.get('summary', '')).strip()}"
         )
 
@@ -382,14 +393,17 @@ def render_report_markdown(
             f"| {escape_md_table_cell(item.get('name', ''))} "
             f"| {escape_md_table_cell(item.get('logic', ''))} "
             f"| {escape_md_table_cell(item.get('stance', ''))} "
-            f"| {escape_md_table_cell(item.get('timestamps', ''))} |"
+            f"| {escape_md_table_cell(normalize_bracketed_timestamps(item.get('timestamps', '')))} |"
         )
 
     lines.extend(["", "---", "", "## 5. QA 聽眾問答重點", ""])
     qa_items = analysis.get("qa_items", [])
     if qa_items:
         for idx, qa in enumerate(qa_items, start=1):
-            lines.append(f"{idx}. **{str(qa.get('topic', '')).strip()}** {str(qa.get('time_range', '')).strip()}")
+            lines.append(
+                f"{idx}. **{str(qa.get('topic', '')).strip()}** "
+                f"{normalize_bracketed_timestamps(qa.get('time_range', ''))}"
+            )
             lines.append(f"   - {str(qa.get('summary', '')).strip()}")
     else:
         lines.append("- 本集無聽眾 QA 問答環節。")
@@ -405,7 +419,7 @@ def render_report_markdown(
         )
         for rt in review_terms:
             lines.append(
-                f"| {escape_md_table_cell(rt.get('timestamp', ''))} "
+                f"| {escape_md_table_cell(normalize_bracketed_timestamps(rt.get('timestamp', '')))} "
                 f"| {escape_md_table_cell(rt.get('raw_term', ''))} "
                 f"| {escape_md_table_cell(rt.get('suspected_term', ''))} "
                 f"| {escape_md_table_cell(rt.get('note', ''))} |"
