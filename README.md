@@ -44,3 +44,10 @@ export GEMINI_API_KEY="your-key"
 ```bash
 .venv/bin/python -m src.build_web --serve --port 8080
 ```
+
+### 6. 部署至 GitHub Pages
+`site/` 是建置產物（已列入 `.gitignore`），不需提交。推送到 `main` 時若 `data/transcripts/`、`data/reports/`、`data/episodes_manifest.json` 或 `src/` 有變動，`.github/workflows/deploy-pages.yml` 會自動以 `requirements-web.txt` 的輕量依賴重新編譯網站並發佈；也可在 GitHub Actions 頁面手動執行（workflow_dispatch）。
+
+首次設定：Repo → Settings → Pages → Build and deployment → Source 選擇 **GitHub Actions**。
+
+網站網址：<https://billsavart.github.io/Gooaye/>

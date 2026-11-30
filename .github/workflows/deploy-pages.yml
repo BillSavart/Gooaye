@@ -1,0 +1,57 @@
+name: Deploy site to GitHub Pages
+
+# 從已納入版控的逐字稿／報告資料重新編譯 site/ 並發佈到 GitHub Pages。
+# site/ 為建置產物（已列入 .gitignore），不需手動提交。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/transcripts/**"
+      - "data/reports/**"
+      - "data/episodes_manifest.json"
+      - "src/**"
+      - "requirements-web.txt"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-web.txt
+
+      # 建站只需 opencc / feedparser / requests；不安裝 GPU 轉錄相關套件
+      - name: Install web build dependencies
+        run: pip install -r requirements-web.txt
+
+      - name: Build static site
+        run: python -m src.build_web
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
