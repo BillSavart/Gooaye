@@ -398,6 +398,27 @@ def test_analyze_exact_ep_filter_and_table_escaping() -> None:
     assert r"| **集數標題** | EP717 \| 🦪 |" in md
     assert r"| 正片 \| 核心 | [10:00] - [20:00] | 第一行 第二行 | 必看 |" in md
 
+    md_multi = render_report_markdown(
+        {"title": "EP100", "slug": "EP100", "published": "2020-12-26", "duration": "40:00", "model": "large-v3"},
+        {
+            "one_liner": "測試多區間時間戳正規化",
+            "tags": [],
+            "sections": [],
+            "macro_views": [],
+            "tickers_and_sectors": [
+                {
+                    "name": "測試標的",
+                    "logic": "脈絡",
+                    "stance": "中性",
+                    "timestamps": "[23:05-23:30, 28:40-29:00]",
+                }
+            ],
+            "qa_items": [],
+            "review_terms": [],
+        },
+    )
+    assert "| [23:05] - [23:30], [28:40] - [29:00] |" in md_multi
+
 
 def test_verify_transcript_outputs_and_build_site_fulltext(tmp_path: Path) -> None:
     tx_dir = tmp_path / "transcripts"
@@ -446,6 +467,11 @@ def test_verify_transcript_outputs_and_build_site_fulltext(tmp_path: Path) -> No
     range_fragment = markdown_to_html("測試 [00:00-01:17] 跳轉")
     assert 'data-jump-sec="0"' in range_fragment
     assert 'data-jump-sec="77"' in range_fragment
+    list_fragment = markdown_to_html("測試 [08:10, 41:45] 與 [01:00-02:00, 03:00-04:00]")
+    assert 'data-jump-sec="490"' in list_fragment
+    assert 'data-jump-sec="2505"' in list_fragment
+    assert 'data-jump-sec="60"' in list_fragment
+    assert 'data-jump-sec="240"' in list_fragment
 
     manifest_path.write_text(
         json.dumps(

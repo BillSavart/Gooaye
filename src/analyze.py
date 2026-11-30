@@ -28,7 +28,10 @@ DEFAULT_ANALYZE_TIMEOUT = 300
 DEFAULT_ANALYZE_RETRIES = 4
 _RETRYABLE_STATUS_CODES = {408, 425, 429, 500, 502, 503, 504}
 _EP_EXACT_QUERY = re.compile(r"^(?:ep\s*)?(\d+(?:\.\d+)?)$", re.IGNORECASE)
-_BARE_TS_RE = re.compile(r"(?<!\[)\b(\d{1,3}):(\d{2})\b(?!\])")
+_TS_TOKEN_RE = re.compile(r"\b(\d{1,3}):([0-5]\d)\b")
+_BRACKETED_TS_GROUP_RE = re.compile(
+    r"\[\s*(\d{1,3}:[0-5]\d(?:\s*(?:[-–—~～至]|[,，、/])\s*\[?\s*\d{1,3}:[0-5]\d\s*\]?)*)\s*\]"
+)
 
 SYSTEM_PROMPT = """你是一位專業的台美股財經分析編輯，正在整理台灣知名財經 Podcast《Gooaye 股癌》（主持人：謝孟恭）的逐字稿。
 請嚴格遵守以下原則：
@@ -100,12 +103,18 @@ def escape_md_table_cell(value: Any) -> str:
 
 
 def normalize_bracketed_timestamps(value: Any) -> str:
-    """Ensure mm:ss timestamps are wrapped in [mm:ss] so build_web turns them into jump buttons."""
+    """Ensure all mm:ss timestamps are cleanly wrapped in [mm:ss] without malformed nested brackets."""
     text = str(value if value is not None else "").strip()
     if not text:
         return ""
-    text = _BARE_TS_RE.sub(lambda m: f"[{int(m.group(1)):02d}:{m.group(2)}]", text)
-    text = re.sub(r"\]\s*[-–—~～]\s*\[", "] - [", text)
+    text = _BRACKETED_TS_GROUP_RE.sub(
+        lambda m: m.group(1).replace("[", "").replace("]", ""),
+        text,
+    )
+    text = re.sub(r"\[\s*(\d{1,3}:[0-5]\d)\s*\]", r"\1", text)
+    text = _TS_TOKEN_RE.sub(lambda m: f"[{int(m.group(1)):02d}:{m.group(2)}]", text)
+    text = re.sub(r"\]\s*[-–—~～至]\s*\[", "] - [", text)
+    text = re.sub(r"\]\s*[,，、/]\s*\[", "], [", text)
     return text
 
 

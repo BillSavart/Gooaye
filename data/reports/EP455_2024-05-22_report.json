@@ -1,0 +1,301 @@
+{
+  "macro_views": [
+    {
+      "summary": "微軟定義 40 TOPS 以上 NPU 為 AI PC，並透過小畫家 Cocreator、Recall 與遊戲助手等日常應用點燃消費端換機想像。預期整體 PC 產業將走向價量齊揚（出貨量最差呈現 L 型復甦往上，硬體升級推升 ASP 與組裝廠 markup），真正放量高潮在 2025 年全年。針對 IDC 預估，主持人認為 2024 年 AI PC 佔比 20% 偏高（應計入中高階顯卡機種），但完全認同 2027 年 60% 的預估，因 NPU 未來將如 5G 般成為標配。",
+      "time_range": "11:03-16:17, 23:20-27:22",
+      "title": "AI PC 帶動 PC 產業價量齊揚與 Edge Device 長線發酵"
+    },
+    {
+      "summary": "高通 Snapdragon X Elite 搶下 40+ TOPS NPU 首發（今年估出貨約 160~180 萬顆屬測試性質，若市場反應佳明年有望翻三至四倍進入大生產），同時考驗微軟 Prism 模擬器對 Windows on ARM 的軟體優化。即使初期市場實際體驗反應普通，仍視為正向循環的起點；且對高通與「聯發科＋NVIDIA」而言，若成功切入筆電與車載新跑道，有機會擺脫過去手機與 Wi-Fi 紅海競爭的十幾倍低本益比限制，迎來評價上修空間。",
+      "time_range": "16:17-21:27, 24:55-26:50",
+      "title": "Windows on ARM 契機與高通、聯發科本益比上修潛力"
+    },
+    {
+      "summary": "破除「看好 Windows on ARM 就代表看壞 x86」的零和思維。後續 Intel（Lunar Lake、Arrow Lake）、AMD（Strix Point、Strix Halo）與 Apple M4 等重量級選手都將加入 40 TOPS 以上的 AI PC 戰局，尤其消費性筆電屬 Intel 主場之一，多方競爭可讓 Edge AI 題材熱度一波接一波延續。",
+      "time_range": "21:27-23:20, 27:00-27:10",
+      "title": "x86 與 Apple 強敵接棒，破除零和思維"
+    },
+    {
+      "summary": "指出目前全球供應鏈限制較 2018 年更加嚴格，已走向整條紅色供應鏈排除（舉中東沙烏地阿拉伯部分機構亦受終端客戶為中國的限制為例），使台灣科技業過去幾年受惠轉單效應。同時強調節目不站政治立場，無論誰執政或面對何種政策環境，投資人都應預先排練多空對應劇本，將重心放在市場操作。",
+      "time_range": "32:16-37:28",
+      "title": "去紅供應鏈下的轉單效應與投資人去政治化應對心態"
+    },
+    {
+      "summary": "針對年輕時開兩倍槓桿的「生命週期投資法」，認同其概念但強調市場大幅修正時極易造成投資人情緒崩潰。建議唯有在具備房地產或本業生意等外部現金流可隨時補錢的情況下才適合採用；若僅靠股票部位且將總資產直接投入，則屬於高風險「深水區」操作，需審慎評估。",
+      "time_range": "48:43-52:16",
+      "title": "生命週期槓桿投資法的風險邊界與資產配置條件"
+    }
+  ],
+  "one_liner": "從微軟 Copilot+ PC 引爆 Edge AI 與 Windows on ARM 換機想像談起，剖析高通、聯發科、Intel 與 AMD 的 AI PC 競局，並於 QA 解答 13F 選擇權解讀、CoWoS 設備研究方法及生命週期槓桿投資風險。",
+  "qa_items": [
+    {
+      "summary": "解答為何 13F 顯示買進 15% 倉位的 IWM Call Option 不代表會因跌價而虧損 15% 部位：13F 看不到空倉（可能多空並做避險），且顯示金額為選擇權「合約價值（約當部位）」而非實際投入的權利金（如解讀 Michael Burry 13F 亦同），實際權利金僅佔極小比例。",
+      "time_range": "27:25-28:54",
+      "topic": "13F 報告與選擇權部位解讀（Druckenmiller 買進 IWM Call Option）"
+    },
+    {
+      "summary": "說明台灣多數看盤 APP 或網站未顯示美股盤前盤後報價，是因為無法直接提供交易或需另購加值服務；若欲取得即時準確的盤前盤後報價並參與交易，直接開立海外券商帳戶是最佳選擇。",
+      "time_range": "28:54-29:37",
+      "topic": "美股盤前與盤後報價查詢及交易管道"
+    },
+    {
+      "summary": "表示目前仍使用 XQ（部分券商如富邦即內建 XQ），並搭配三竹新式 APP 與富途牛牛輔助。針對軟體爬蟲或年報查不到 6187 萬潤 CoWoS 業務的問題，指出因公司未必完整申報所有業務，最準確方式是直接聽法說會並累積產業認知；同時提及萬潤與辛耘、弘塑皆屬 CoWoS 設備概念股，後兩者純度相對較高。",
+      "time_range": "29:37-31:40",
+      "topic": "看盤軟體使用與查詢公司隱藏業務（6187 萬潤與 CoWoS）"
+    },
+    {
+      "summary": "重申政治題每日以一題為限。認同台灣近年在對中戒心與嚴格的去紅供應鏈限制下受惠轉單，竹科工程師亦清楚供應鏈規範，政治立場差異多源於對候選人的認知不同。強調投資人不該被政治情緒左右，不論哪一陣營執政，都應預先規劃多空劇本並專注於股市操作。",
+      "time_range": "31:57-37:28",
+      "topic": "竹科轉單受惠與政治立場討論（政治題規範說明）"
+    },
+    {
+      "summary": "回應聽友動畫《失憶投捕》與片頭曲《Lilac》推薦，分享愛犬「秋口」太聰明帶來的趣事與困擾；並透露接下來半年公開活動預計只有 Computex，受熟識參展廠商邀請將前往展覽館及周邊飯店、信義區大樓私展看展。",
+      "time_range": "37:37-41:50",
+      "topic": "動漫推薦、寵物日常與 Computex 公開行程預告"
+    },
+    {
+      "summary": "針對獲得教育部補助進入種子輪、卻在畢業前猶豫是否退出的學生團隊，給出「相信內心聲音」的建議：既然想離開就別受他人意見牽制，將決策權與成敗責任留在自己身上才能持續修正；同時主動表示可將 Pitch Deck 寄給自己協助評估並提供意見。",
+      "time_range": "41:50-44:05",
+      "topic": "應屆畢業生創業種子輪的去留抉擇"
+    },
+    {
+      "summary": "高度認同聽友對前集八年戀情聽眾的建議：不應以「可以改變對方」的名義築起愛的監獄，強行遷就只會讓不快樂延續。此外並處理數則聽眾生日祝福與健康求救留言。",
+      "time_range": "44:05-46:42",
+      "topic": "感情建議回應與聽眾點播祝福"
+    },
+    {
+      "summary": "補充在 Google、YouTube、新聞與法說會之後的進階研究管道：1) 查閱各券商研究報告；2) 與股票同好交流（避免詐騙群組）；3) 致電或寫信給公司投資人關係（IR）窗口，表明自身理解與持股後提問；4) 法說會後就近向管理層請教細節；5) 交叉比對同業及上下游說法與數字以驗證可信度。",
+      "time_range": "46:42-48:43",
+      "topic": "研究不熟悉個股的進階方法與資訊驗證"
+    },
+    {
+      "summary": "澄清自身操作與生命週期投資法（年輕時維持 200% 槓桿）有很大差距。比較 0050 正二（無追繳風險、惟單邊下跌與盤整具每日再平衡耗損，如 SOXL 相較 SOXX 跌深後極難爬回）與兩倍台指期（費用較低且較無脫鉤問題、但有追繳保證金風險），提醒槓桿在修正期極易導致心態崩潰，有房產或本業現金流撐腰者較適合，純股票資產全押則屬高風險深水區。",
+      "time_range": "48:43-52:16",
+      "topic": "生命週期投資法（200% 槓桿）實作工具比較與風險評估"
+    }
+  ],
+  "review_terms": [
+    {
+      "note": "OpenAI 多模態新模型，節目於前一集剛介紹，ASR 將英文 o 誤辨為數字 0。",
+      "raw_term": "GPT-40",
+      "suspected_term": "GPT-4o",
+      "timestamp": "11:32"
+    },
+    {
+      "note": "微軟 Copilot+ PC 發表之螢幕畫面記憶與回溯功能，ASR 誤辨為 Recode。",
+      "raw_term": "Recode",
+      "suspected_term": "Recall",
+      "timestamp": "11:51"
+    },
+    {
+      "note": "語境為 Minecraft 遊戲中的 AI 語音助手，ASR 誤辨為同音字「火技」。",
+      "raw_term": "火技",
+      "suspected_term": "夥伴 / 伙計",
+      "timestamp": "14:00"
+    },
+    {
+      "note": "高通首發 Copilot+ PC 處理器型號，於 [16:17] 辨識為 XELITE、[19:00] 辨識為 X1D。",
+      "raw_term": "XELITE / X1D",
+      "suspected_term": "Snapdragon X Elite",
+      "timestamp": "16:17"
+    },
+    {
+      "note": "AMD 筆電處理器代號，後段 [22:07] 已正確辨識為 Strix Point。",
+      "raw_term": "StreakPoint / Hogpoint",
+      "suspected_term": "Strix Point / Hawk Point",
+      "timestamp": "16:40"
+    },
+    {
+      "note": "Intel 新世代筆電與桌機處理器代號。",
+      "raw_term": "Luna Lake / Aerolake",
+      "suspected_term": "Lunar Lake / Arrow Lake",
+      "timestamp": "16:43"
+    },
+    {
+      "note": "微軟 Windows on ARM 模擬器名稱，後段 [20:57] 已正確辨識為 Prism。",
+      "raw_term": "Prison",
+      "suspected_term": "Prism",
+      "timestamp": "17:27"
+    },
+    {
+      "note": "語境為手機市場飽和與殺價競爭，非指鴻海公司。",
+      "raw_term": "鴻海市場",
+      "suspected_term": "紅海市場",
+      "timestamp": "21:19"
+    },
+    {
+      "note": "ASR 低信心詞彙提示（PR/ation），語境為十幾倍本益比評價，後段 [26:37] 辨識為 P Ratio。",
+      "raw_term": "PRation / P Ratio",
+      "suspected_term": "P/E Ratio",
+      "timestamp": "21:23"
+    },
+    {
+      "note": "微軟定義 AI PC 的 NPU 算力門檻（TOPS），前段 [11:18] 與後段 [23:57] 為 Tops。",
+      "raw_term": "40TB以上",
+      "suspected_term": "40 TOPS 以上",
+      "timestamp": "22:13"
+    },
+    {
+      "note": "美國知名投資人 Stanley Druckenmiller，於 13F 部位討論中提及。",
+      "raw_term": "Dragon Miller",
+      "suspected_term": "Druckenmiller",
+      "timestamp": "27:25"
+    },
+    {
+      "note": "羅素 2000 ETF 買權（Call Option），ASR 將 Call 誤辨為 Co-。",
+      "raw_term": "IWM Co-Option",
+      "suspected_term": "IWM Call Option",
+      "timestamp": "27:31"
+    },
+    {
+      "note": "台灣看盤軟體資訊商「三竹資訊」。",
+      "raw_term": "三足",
+      "suspected_term": "三竹",
+      "timestamp": "30:08"
+    },
+    {
+      "note": "台積電先進封裝技術 CoWoS，搭配萬潤 6187 設備討論。",
+      "raw_term": "COOLS / COAS",
+      "suspected_term": "CoWoS",
+      "timestamp": "30:57"
+    },
+    {
+      "note": "台股 CoWoS 設備概念股，ASR 同音誤辨。",
+      "raw_term": "星雲、紅樹",
+      "suspected_term": "辛耘、弘塑",
+      "timestamp": "31:00"
+    },
+    {
+      "note": "談及白色政黨選舉多空劇本玩笑，語境疑似指「新光金 (2888)」，建議人工回聽確認。",
+      "raw_term": "星光晶",
+      "suspected_term": "新光金",
+      "timestamp": "35:29"
+    },
+    {
+      "note": "本季棒球搞笑動畫《失憶投捕》，「掛號」為「括號」之同音誤辨。",
+      "raw_term": "掛號失憶頭譜",
+      "suspected_term": "（失憶投捕）",
+      "timestamp": "37:45"
+    },
+    {
+      "note": "語境為開證券戶後查閱券商對個股的報告，原音疑似「研究報告」或「個股報告」，建議回聽確認。",
+      "raw_term": "消費報告",
+      "suspected_term": "研究報告 / 券商報告",
+      "timestamp": "47:15"
+    },
+    {
+      "note": "聽眾提及年輕時開兩倍槓桿的生命週期投資法，ASR 辨識為「200 slash 83」，不確定原念法為 200% 或特定書名/文章代稱，需人工確認。",
+      "raw_term": "200 slash 83",
+      "suspected_term": "200% / 生命週期投資法相關數值",
+      "timestamp": "48:50"
+    },
+    {
+      "note": "台指期跌深面臨保證金追繳之英文術語。",
+      "raw_term": "margin close",
+      "suspected_term": "margin call",
+      "timestamp": "49:50"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "業配",
+      "note": "Ringo 磁吸太空瓶（自帶磁吸上蓋腳架、710ml、嘖嘖早鳥優惠）",
+      "summary": "開場介紹贊助商 Ringo 磁吸太空瓶的磁吸腳架功能、保冰保熱規格與使用情境。",
+      "time_range": "00:00-01:17"
+    },
+    {
+      "kind": "閒聊",
+      "note": "領養狗狗分流保姆照顧與更正義大利流浪狗撲殺說法",
+      "summary": "分享太太再度撿回四隻流浪狗與送養進度（剩三隻），重申以「金錢戰術」兼顧工作機會成本並交由林口保姆照顧；同時更正上集稱義大利仍撲殺流浪狗的誤會，說明當地已轉為絕育與收容政策。",
+      "time_range": "01:17-05:54"
+    },
+    {
+      "kind": "閒聊",
+      "note": "職場宮鬥壓力對比全職投資壓力、換位思考修煉",
+      "summary": "與業界友人聚餐得知上班族在工作表現之外仍須應付人際算計與「宮鬥」，進而更珍惜全職交易雖高壓但可透過自身表現消化的特性；並分享近期學著站在別人角度體諒他人、減少路怒與情緒內耗的心得。",
+      "time_range": "05:54-11:03"
+    },
+    {
+      "kind": "市場主軸",
+      "note": "微軟 Copilot+ PC、Windows on ARM、高通、聯發科、x86 陣營與 Edge AI 趨勢",
+      "summary": "解析微軟 Copilot+ PC 發表會規格與日常 AI 應用，論述 PC 產業價量齊揚與 Edge Device 長線趨勢；深入比較高通 X Elite 首發表現、聯發科與 NVIDIA 合作後市及評價重估機會，並指出 Intel、AMD 與 Apple M4 後續接棒讓題材熱度得以延續。",
+      "time_range": "11:03-27:22"
+    },
+    {
+      "kind": "QA問答",
+      "note": "涵蓋 13F 選擇權、美股盤前盤後、CoWoS 設備研究、政治應對、創業建議與槓桿投資法",
+      "summary": "回覆 16 則聽眾留言，重點解答 13F 約當部位誤區、海外券商與看盤軟體選擇、萬潤等 CoWoS 概念股研究管道、去紅供應鏈與去政治化投資心態、大學生創業抉擇，以及 200% 生命週期投資法的工具比較與風險警訊。",
+      "time_range": "27:22-52:16"
+    }
+  ],
+  "tags": [
+    "AI PC",
+    "Windows on ARM",
+    "高通",
+    "聯發科",
+    "Edge AI",
+    "部位管理"
+  ],
+  "tickers_and_sectors": [
+    {
+      "logic": "制定 40 TOPS NPU 的 Copilot+ PC 規格，整合 GPT-4o、Recall 與小畫家 Cocreator 等日常功能，成功點燃 Edge AI 換機想像；自身佔高通首發晶片約一半出貨量，並透過 Prism 模擬器投入 Windows on ARM 軟體優化。",
+      "name": "微軟 (Microsoft)",
+      "stance": "偏多／正面肯定",
+      "timestamps": "11:03-14:46, 17:11-17:38, 19:20-19:35, 23:20-23:45"
+    },
+    {
+      "logic": "卡位最佳時間點搶下 40+ TOPS NPU 首發（今年估供貨 160~180 萬顆屬測試性質，若表現佳明年可翻三至四倍以上放量）。即使股價創高仍有可能是新起點，若結合 Windows on ARM 與車載市場打開新跑道，有機會上修過去十幾倍的本益比評價。",
+      "name": "高通 (Qualcomm / Snapdragon X Elite)",
+      "stance": "正面觀察／具重估潛力",
+      "timestamps": "16:17-20:10, 21:15-21:27, 24:55-26:50"
+    },
+    {
+      "logic": "雙方合作的 Windows on ARM 筆電預期不會在本次 Computex 亮相，最快今年 Q4 至明年 CES（最慢明年 Computex）登場。聯發科將筆電與車載視為同產品線延伸，若成功切入新市場跑道，可望擺脫手機與 Wi-Fi 紅海殺價競爭，帶動本益比上修。",
+      "name": "聯發科 (MTK) & 輝達 (NVIDIA)",
+      "stance": "正面期待",
+      "timestamps": "20:10-21:27, 26:05-26:50"
+    },
+    {
+      "logic": "x86 陣營並非弱者，Intel 後續將推 Lunar Lake（台積電代工）與 Arrow Lake，AMD 將推 Strix Point 與 Strix Halo，皆符合 40 TOPS 以上 AI PC 定義；消費性筆電屬 Intel 傳統主場之一，後續表現為觀察重點。",
+      "name": "Intel & AMD",
+      "stance": "中性偏多／重點觀察",
+      "timestamps": "16:35-16:50, 21:27-23:20, 27:00-27:10"
+    },
+    {
+      "logic": "微軟宣稱 Copilot+ PC 效能超越 MacBook Air M3 約 58%，但 Apple 後續亦有強力的 ARM 架構 M4 晶片接棒加入筆電與 Mac 戰局。",
+      "name": "Apple (M3 / M4)",
+      "stance": "中性觀察",
+      "timestamps": "13:34-13:45, 16:45-16:50, 20:00-20:08, 23:05-23:12"
+    },
+    {
+      "logic": "AI PC 帶動 ASP 上升與組裝廠 markup 提高；節目當天盤中代工廠仁寶、品牌廠技嘉與華碩及 PMIC 族群皆有初步表態（屬第一根，觀察延續性）。高通首發筆電則由戴爾（4~5 台）、HP（約 2 台）、Lenovo（約 2 台）領銜。",
+      "name": "PC 代工／品牌／PMIC 族群（仁寶、技嘉、華碩、戴爾、HP、Lenovo）",
+      "stance": "偏多／觀察延續性",
+      "timestamps": "15:30-16:17, 18:55-19:30"
+    },
+    {
+      "logic": "Intel 後續推出的高階筆電晶片 Lunar Lake 亦由台積電代工生產。",
+      "name": "台積電 (TSMC)",
+      "stance": "客觀提及",
+      "timestamps": "21:55-21:59"
+    },
+    {
+      "logic": "回應聽眾詢問 6187 萬潤在看盤軟體查不到 CoWoS 業務，說明萬潤與辛耘、弘塑皆屬 CoWoS 設備概念股（辛耘與弘塑純度較高），因軟體與年報未必完整揭露新業務，建議透過法說會確認各廠佔比。",
+      "name": "CoWoS 設備族群（萬潤 6187、辛耘、弘塑）",
+      "stance": "客觀討論／研究案例",
+      "timestamps": "29:50-31:40"
+    },
+    {
+      "logic": "說明兩者皆可達成 200% 槓桿，0050 正二無追繳風險但單邊下跌與震盪時具每日再平衡耗損（以三倍費半 SOXL 相較本體 SOXX 跌深難爬回為例）；台指期費用低、較無脫鉤問題，但有保證金追繳風險。",
+      "name": "0050正二 / 台指期 / SOXL vs. SOXX",
+      "stance": "中性客觀分析（工具比較）",
+      "timestamps": "48:43-51:30"
+    },
+    {
+      "logic": "釐清 13F 顯示的 15% IWM Call Option 部位是「合約價值（約當部位）」而非投入的權利金，且 13F 不揭露空倉，不宜直接解讀為重壓全數資金。",
+      "name": "IWM Call Option (Druckenmiller 13F)",
+      "stance": "客觀解釋機制",
+      "timestamps": "27:25-28:54"
+    }
+  ]
+}

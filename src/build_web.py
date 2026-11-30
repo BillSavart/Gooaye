@@ -19,7 +19,12 @@ from src.config import MANIFEST_PATH, REPORTS_DIR, SITE_DIR, TRANSCRIPTS_DIR
 from src.fetch_rss import Episode, extract_episode_number, load_episodes_manifest
 from src.transcribe import group_segments_into_paragraphs
 
-_TS_PATTERN = re.compile(r"\[(\d{1,3}):([0-5]\d)(?:\s*[-–—~～至]\s*(\d{1,3}):([0-5]\d))?\]")
+_TS_PATTERN = re.compile(
+    r"\[(\d{1,3}:[0-5]\d(?:\s*(?:[-–—~～至]|[,，、/])\s*\d{1,3}:[0-5]\d)*)\]"
+)
+_TS_SINGLE_RE = re.compile(r"(\d{1,3}):([0-5]\d)")
+_TS_RANGE_SEP_RE = re.compile(r"\s*[-–—~～至]\s*")
+_TS_LIST_SEP_RE = re.compile(r"\s*[,，、/]\s*")
 _INLINE_CODE_RE = re.compile(r"`([^`]+)`")
 _BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 _LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
@@ -78,7 +83,7 @@ def _safe_href(raw_url: str) -> str:
 
 
 def inject_timestamp_buttons(escaped_html: str) -> str:
-    """Render individual timestamps and bracketed ranges as transcript jump buttons."""
+    """Render individual timestamps, ranges, and lists in brackets as transcript jump buttons."""
     def button(mm: str, ss: str) -> str:
         secs = timestamp_to_seconds(mm, ss)
         label = f"{int(mm):02d}:{ss}"
@@ -88,11 +93,10 @@ def inject_timestamp_buttons(escaped_html: str) -> str:
         )
 
     def replace(match: re.Match[str]) -> str:
-        start_mm, start_ss, end_mm, end_ss = match.groups()
-        start = button(start_mm, start_ss)
-        if end_mm is None:
-            return start
-        return f"{start} – {button(end_mm, end_ss)}"
+        inner = match.group(1)
+        rendered = _TS_RANGE_SEP_RE.sub(" – ", inner)
+        rendered = _TS_LIST_SEP_RE.sub(", ", rendered)
+        return _TS_SINGLE_RE.sub(lambda m: button(m.group(1), m.group(2)), rendered)
 
     return _TS_PATTERN.sub(replace, escaped_html)
 
