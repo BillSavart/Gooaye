@@ -443,6 +443,9 @@ def test_verify_transcript_outputs_and_build_site_fulltext(tmp_path: Path) -> No
     )
     html_fragment = markdown_to_html("測試 [17:46] 跳轉")
     assert 'data-jump-sec="1066"' in html_fragment
+    range_fragment = markdown_to_html("測試 [00:00-01:17] 跳轉")
+    assert 'data-jump-sec="0"' in range_fragment
+    assert 'data-jump-sec="77"' in range_fragment
 
     manifest_path.write_text(
         json.dumps(

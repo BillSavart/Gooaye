@@ -16,14 +16,15 @@ from typing import Any, Sequence
 from urllib.parse import quote
 
 from src.config import MANIFEST_PATH, REPORTS_DIR, SITE_DIR, TRANSCRIPTS_DIR
-from src.fetch_rss import Episode, extract_episode_number, load_episodes_manifest, parse_duration_seconds
+from src.fetch_rss import Episode, extract_episode_number, load_episodes_manifest
 from src.transcribe import group_segments_into_paragraphs
 
-_TS_PATTERN = re.compile(r"\[(\d{2,3}):(\d{2})\]")
+_TS_PATTERN = re.compile(r"\[(\d{1,3}):([0-5]\d)(?:\s*[-–—~～至]\s*(\d{1,3}):([0-5]\d))?\]")
 _INLINE_CODE_RE = re.compile(r"`([^`]+)`")
 _BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 _LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 _UNESCAPED_PIPE_RE = re.compile(r"(?<!\\)\|")
+SITE_NAME = "股癌逐字稿&筆記"
 
 # Era-spanning curated topic categories (2020 - 2026+)
 TOPIC_KEYWORDS: dict[str, tuple[str, ...]] = {
@@ -77,16 +78,23 @@ def _safe_href(raw_url: str) -> str:
 
 
 def inject_timestamp_buttons(escaped_html: str) -> str:
-    """Replace [mm:ss] markers with in-page transcript-jump buttons (no audio streaming)."""
-    def _repl(match: re.Match[str]) -> str:
-        mm, ss = match.group(1), match.group(2)
+    """Render individual timestamps and bracketed ranges as transcript jump buttons."""
+    def button(mm: str, ss: str) -> str:
         secs = timestamp_to_seconds(mm, ss)
+        label = f"{int(mm):02d}:{ss}"
         return (
             f'<button type="button" class="ts-btn" data-jump-sec="{secs}" '
-            f'title="跳至逐字稿 {mm}:{ss} 附近">⏱ {mm}:{ss}</button>'
+            f'title="跳至逐字稿 {label} 附近">{label}</button>'
         )
 
-    return _TS_PATTERN.sub(_repl, escaped_html)
+    def replace(match: re.Match[str]) -> str:
+        start_mm, start_ss, end_mm, end_ss = match.groups()
+        start = button(start_mm, start_ss)
+        if end_mm is None:
+            return start
+        return f"{start} – {button(end_mm, end_ss)}"
+
+    return _TS_PATTERN.sub(replace, escaped_html)
 
 
 def render_inline_markdown(text: str) -> str:
@@ -179,9 +187,9 @@ def markdown_to_html(md_text: str) -> str:
             while i < n and lines[i].strip().startswith("|"):
                 rows.append(_split_md_table_row(lines[i]))
                 i += 1
-            table_html = ['<div class="table-wrap"><table><thead><tr>']
+            table_html = ['<div class="table-wrap" tabindex="0" aria-label="報告表格"><table><thead><tr>']
             for h_cell in headers:
-                table_html.append(f"<th>{render_inline_markdown(h_cell)}</th>")
+                table_html.append(f'<th scope="col">{render_inline_markdown(h_cell)}</th>')
             table_html.append("</tr></thead><tbody>")
             for row in rows:
                 table_html.append("<tr>")
@@ -278,6 +286,24 @@ def infer_topic_tags(text: str, explicit_tags: list[str] | None = None) -> list[
     return tags[:8]
 
 
+def _render_header(home_href: str) -> str:
+    return f"""<a class="skip-link" href="#main-content">跳至主內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="{home_href}">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        {html.escape(SITE_NAME)}
+      </a>
+      <button type="button" id="theme-toggle" class="theme-btn">
+        <span class="theme-icon" aria-hidden="true"></span><span class="theme-label">深色模式</span>
+      </button>
+    </div>
+  </header>
+  <button type="button" id="back-to-top" class="back-to-top" hidden>
+    <span aria-hidden="true">↑</span> 回到頂端
+  </button>"""
+
+
 def _render_episode_html(
     ep: SiteEpisode,
     report_html: str,
@@ -287,14 +313,16 @@ def _render_episode_html(
 ) -> str:
     """Render a standalone episode detail HTML page."""
     nav_prev = (
-        f'<a class="nav-btn" href="{quote(prev_ep.slug)}.html">← {html.escape(prev_ep.title)}</a>'
+        f'<a class="nav-btn" href="{quote(prev_ep.slug)}.html">'
+        f'<span>← 上一集</span><strong>{html.escape(prev_ep.title)}</strong></a>'
         if prev_ep and prev_ep.has_transcript
-        else '<span class="nav-btn disabled">已是最早集數</span>'
+        else '<span class="nav-btn disabled"><span>上一集</span>已是最早集數</span>'
     )
     nav_next = (
-        f'<a class="nav-btn" href="{quote(next_ep.slug)}.html">{html.escape(next_ep.title)} →</a>'
+        f'<a class="nav-btn" href="{quote(next_ep.slug)}.html">'
+        f'<span>下一集 →</span><strong>{html.escape(next_ep.title)}</strong></a>'
         if next_ep and next_ep.has_transcript
-        else '<span class="nav-btn disabled">已是最新收錄</span>'
+        else '<span class="nav-btn disabled"><span>下一集</span>已是最新收錄</span>'
     )
 
     tags_html = "".join(f'<span class="tag">{html.escape(t)}</span>' for t in ep.tags)
@@ -313,66 +341,74 @@ def _render_episode_html(
 
     if report_html:
         report_section = report_html
-        default_report_active = " active"
-        default_tx_active = ""
     else:
         report_section = (
             '<div class="empty-callout">'
-            "<p>此集已完成高精度逐字稿轉錄，尚未生成 AI 財經重點整理報告。</p>"
-            '<p>可先切換至「完整逐字稿」分頁閱讀與搜尋，或執行 <code>.venv/bin/python -m src.analyze --ep '
-            f'"{html.escape(ep.slug)}"</code> 生成重點報告。</p>'
+            '<p>這集的財經報告尚未收錄。</p>'
+            '<button type="button" class="inline-tab-link" data-switch-tab="transcript">閱讀逐字稿</button>'
             "</div>"
         )
-        default_report_active = ""
-        default_tx_active = " active"
+
+    has_report = bool(report_html)
+    default_report_active = " active" if has_report else ""
+    default_tx_active = "" if has_report else " active"
 
     return f"""<!doctype html>
 <html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{html.escape(ep.title)} — 《Gooaye 股癌》逐字稿資料庫</title>
+  <title>{html.escape(ep.title)} — {html.escape(SITE_NAME)}</title>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html">← 回到《股癌》全集總覽</a>
-      <button type="button" id="theme-toggle" class="theme-btn">切換深色/淺色</button>
-    </div>
-  </header>
+  {_render_header('../index.html')}
 
-  <main class="container episode-page">
+  <main class="container episode-page" id="main-content" tabindex="-1">
     <section class="ep-hero">
       <div class="ep-meta">
-        <span>{html.escape(ep.published)}</span>
-        <span>時長 {html.escape(ep.duration)}</span>
-        <span>{'已有重點報告' if ep.has_report else '僅逐字稿'}</span>
+        <time datetime="{html.escape(ep.published)}">{html.escape(ep.published)}</time>
+        <span>{html.escape(ep.duration)}</span>
+        <span class="badge {'badge-report' if has_report else 'badge-tx'}">{'已有分析報告' if has_report else '逐字稿'}</span>
       </div>
       <h1>{html.escape(ep.title)}</h1>
       <div class="tag-row">{tags_html}</div>
     </section>
 
-    <div class="tabs">
-      <button type="button" class="tab-btn{default_report_active}" data-tab="report">財經重點整理</button>
-      <button type="button" class="tab-btn{default_tx_active}" data-tab="transcript">完整逐字稿（{len(paragraphs)} 段）</button>
+    <div class="tabs" role="group" aria-label="閱讀模式">
+      <button type="button" class="tab-btn{default_report_active}" id="show-report" data-tab="report"
+        aria-controls="tab-report" aria-pressed="{str(has_report).lower()}">財經報告</button>
+      <button type="button" class="tab-btn{default_tx_active}" id="show-transcript" data-tab="transcript"
+        aria-controls="tab-transcript" aria-pressed="{str(not has_report).lower()}">逐字稿 <span>{len(paragraphs)} 段</span></button>
     </div>
 
-    <section id="tab-report" class="tab-panel{default_report_active} report-body">
-      {report_section}
+    <section id="tab-report" class="tab-panel{default_report_active}" aria-labelledby="show-report">
+      <div class="report-layout">
+        <nav class="report-outline" aria-label="報告目錄" hidden>
+          <p>報告目錄</p>
+          <ul></ul>
+        </nav>
+        <article class="reader-panel report-body">
+          {report_section}
+        </article>
+      </div>
     </section>
 
-    <section id="tab-transcript" class="tab-panel{default_tx_active}">
+    <section id="tab-transcript" class="tab-panel reader-panel transcript-panel{default_tx_active}"
+      aria-labelledby="show-transcript">
       <div class="tx-filter-bar">
-        <input type="search" id="tx-search" placeholder="在此集逐字稿內搜尋關鍵字（支援空白分隔多詞，例如：台積電 CoWoS）...">
-        <span id="tx-match-count"></span>
+        <div class="search-field">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input type="search" id="tx-search" aria-label="搜尋本集逐字稿" placeholder="搜尋本集逐字稿">
+        </div>
+        <span id="tx-match-count" role="status"></span>
       </div>
       <div class="transcript-body">
         {transcript_html}
       </div>
     </section>
 
-    <nav class="ep-nav">
+    <nav class="ep-nav" aria-label="切換集數">
       {nav_prev}
       {nav_next}
     </nav>
@@ -385,596 +421,11 @@ def _render_episode_html(
 
 
 def _write_static_assets(assets_dir: Path) -> None:
-    """Write CSS and JS assets (including lazy year-chunk full-text search) for the static site."""
+    """Copy the shared browser assets into the static site."""
     assets_dir.mkdir(parents=True, exist_ok=True)
-    css = """
-:root {
-  --bg: #0f1419;
-  --surface: #182028;
-  --surface-2: #202a35;
-  --border: #2c3846;
-  --text: #e7edf3;
-  --muted: #93a4b7;
-  --accent: #38bdf8;
-  --accent-soft: rgba(56, 189, 248, 0.14);
-  --green: #34d399;
-  --amber: #fbbf24;
-}
-html[data-theme="light"] {
-  --bg: #f6f8fb;
-  --surface: #ffffff;
-  --surface-2: #eef2f6;
-  --border: #d8e0ea;
-  --text: #18222f;
-  --muted: #5a6a7d;
-  --accent: #0284c7;
-  --accent-soft: rgba(2, 132, 199, 0.1);
-  --green: #059669;
-  --amber: #d97706;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.75;
-}
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
-.container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-.site-header {
-  position: sticky; top: 0; z-index: 30;
-  background: var(--surface); border-bottom: 1px solid var(--border);
-  backdrop-filter: blur(8px);
-}
-.header-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  min-height: 58px; gap: 12px;
-}
-.brand { font-weight: 700; font-size: 1.05rem; color: var(--text); }
-.theme-btn, .speed-btn, .tab-btn, .ts-btn, .filter-chip, .load-more-btn, .inline-tab-link {
-  cursor: pointer; border: 1px solid var(--border);
-  background: var(--surface-2); color: var(--text);
-  border-radius: 8px; padding: 5px 11px; font-size: 0.86rem;
-}
-.inline-tab-link { color: var(--accent); background: var(--accent-soft); border-color: transparent; padding: 2px 8px; }
-.inline-tab-link:hover { border-color: var(--accent); }
-.hero { padding: 28px 0 18px; }
-.hero h1 { margin: 0 0 8px; font-size: 1.85rem; }
-.hero p { margin: 0; color: var(--muted); }
-.stats-grid {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-  gap: 12px; margin: 20px 0;
-}
-.stat-card {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: 12px; padding: 14px 16px;
-}
-.stat-label { font-size: 0.82rem; color: var(--muted); }
-.stat-value { font-size: 1.4rem; font-weight: 700; margin-top: 2px; }
-.controls-panel {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: 12px; padding: 16px; margin-bottom: 20px;
-}
-.search-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
-.search-row input, .search-row select, .tx-filter-bar input {
-  background: var(--bg); color: var(--text);
-  border: 1px solid var(--border); border-radius: 8px;
-  padding: 10px 12px; font-size: 0.95rem;
-}
-.search-row input { flex: 1; min-width: 240px; }
-.search-hint { font-size: 0.82rem; color: var(--muted); margin: 0 0 10px; }
-.chip-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-.filter-chip.active, .tab-btn.active, .speed-btn.active {
-  background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600;
-}
-.episodes-grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-  gap: 14px; padding-bottom: 24px;
-}
-.ep-card {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px;
-}
-.ep-card.pending { opacity: 0.62; }
-.ep-card-top { display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--muted); }
-.badge { padding: 2px 8px; border-radius: 999px; font-size: 0.76rem; font-weight: 600; }
-.badge-report { background: rgba(52, 211, 153, 0.16); color: var(--green); }
-.badge-tx { background: var(--accent-soft); color: var(--accent); }
-.badge-wait { background: var(--surface-2); color: var(--muted); }
-.ep-title { font-size: 1.08rem; font-weight: 700; margin: 0; }
-.ep-summary { font-size: 0.9rem; color: var(--muted); margin: 0; }
-.hit-list {
-  display: flex; flex-direction: column; gap: 6px;
-  border-top: 1px dashed var(--border); padding-top: 8px; margin-top: 2px;
-}
-.hit-item {
-  font-size: 0.84rem; line-height: 1.55; color: var(--text);
-  background: var(--surface-2); border-radius: 8px; padding: 6px 9px;
-}
-.hit-link {
-  font-family: ui-monospace, monospace; font-size: 0.78rem;
-  margin-right: 6px; font-weight: 600;
-}
-.pagination-bar {
-  display: flex; justify-content: center; gap: 12px; align-items: center;
-  padding: 8px 0 48px;
-}
-.load-more-btn { padding: 9px 18px; font-size: 0.92rem; font-weight: 600; }
-.load-more-btn:hover { border-color: var(--accent); color: var(--accent); }
-.tag-row { display: flex; gap: 6px; flex-wrap: wrap; }
-.tag {
-  font-size: 0.76rem; padding: 2px 8px; border-radius: 6px;
-  background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
-}
-.episode-page { padding: 24px 0 60px; }
-.ep-hero h1 { margin: 8px 0 12px; font-size: 1.65rem; }
-.ep-meta { display: flex; gap: 14px; color: var(--muted); font-size: 0.9rem; flex-wrap: wrap; }
-.audio-bar {
-  margin-top: 16px; background: var(--surface); border: 1px solid var(--border);
-  border-radius: 12px; padding: 12px 14px;
-}
-.audio-bar-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
-.audio-label { font-size: 0.85rem; color: var(--muted); }
-.audio-bar audio { width: 100%; height: 38px; }
-.tabs { display: flex; gap: 10px; margin: 20px 0 16px; }
-.tab-panel { display: none; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
-.tab-panel.active { display: block; }
-.summary-callout {
-  margin: 0 0 18px; padding: 14px 16px; border-left: 4px solid var(--accent);
-  background: var(--accent-soft); border-radius: 0 8px 8px 0;
-}
-.table-wrap { overflow-x: auto; margin: 14px 0; }
-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
-th, td { border: 1px solid var(--border); padding: 9px 11px; text-align: left; vertical-align: top; }
-th { background: var(--surface-2); }
-.ts-btn, .ts-badge {
-  display: inline-flex; align-items: center; gap: 3px;
-  padding: 2px 7px; font-size: 0.8rem; font-family: ui-monospace, monospace;
-  color: var(--accent); background: var(--accent-soft); border-radius: 6px;
-  border: 1px solid transparent; text-decoration: none;
-}
-.ts-btn:hover, .ts-badge:hover { border-color: var(--accent); text-decoration: none; }
-.tx-filter-bar { display: flex; gap: 10px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
-.tx-filter-bar input { flex: 1; min-width: 240px; }
-.tx-para { margin: 0 0 16px; padding: 4px 6px; border-radius: 6px; }
-.tx-para.hidden { display: none; }
-.tx-para.target-highlight { background: var(--accent-soft); outline: 1px solid var(--accent); }
-mark { background: rgba(251, 191, 36, 0.35); color: inherit; padding: 0 2px; border-radius: 3px; }
-.ep-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
-.nav-btn {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: 10px; padding: 10px 14px; font-size: 0.9rem;
-}
-.nav-btn.disabled { opacity: 0.45; pointer-events: none; color: var(--muted); }
-.empty-callout { padding: 16px; background: var(--surface-2); border-radius: 10px; }
-""".strip()
-
-    js = """
-(() => {
-  const root = document.documentElement;
-  const savedTheme = localStorage.getItem("gooaye-theme");
-  if (savedTheme) root.setAttribute("data-theme", savedTheme);
-
-  const themeBtn = document.getElementById("theme-toggle");
-  if (themeBtn) {
-    themeBtn.addEventListener("click", () => {
-      const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-      root.setAttribute("data-theme", next);
-      localStorage.setItem("gooaye-theme", next);
-    });
-  }
-
-  function escHtml(s) {
-    return String(s || "").replace(/[&<>"]/g, (c) => (
-      { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]
-    ));
-  }
-
-  function escapeRegex(s) {
-    return s.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&");
-  }
-
-  // Safely highlight raw text BEFORE HTML escaping so entities like &amp; are never corrupted.
-  function highlightTerms(rawText, terms) {
-    if (!terms || !terms.length) return escHtml(rawText);
-    const pattern = terms.map(escapeRegex).filter(Boolean).join("|");
-    if (!pattern) return escHtml(rawText);
-    const re = new RegExp(pattern, "gi");
-    let out = "";
-    let lastIdx = 0;
-    let match;
-    while ((match = re.exec(rawText)) !== null) {
-      if (match.index > lastIdx) {
-        out += escHtml(rawText.slice(lastIdx, match.index));
-      }
-      out += `<mark>${escHtml(match[0])}</mark>`;
-      lastIdx = re.lastIndex;
-      if (match[0].length === 0) re.lastIndex += 1;
-    }
-    if (lastIdx < rawText.length) {
-      out += escHtml(rawText.slice(lastIdx));
-    }
-    return out;
-  }
-
-  function formatSec(sec) {
-    const s = Math.max(0, Math.floor(sec));
-    const m = Math.floor(s / 60);
-    const r = s % 60;
-    return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
-  }
-
-  function parseTerms(q) {
-    return q.trim().split(/\\s+/).map((t) => t.trim()).filter(Boolean);
-  }
-
-  function activateTab(target) {
-    document.querySelectorAll(".tab-btn").forEach((b) => {
-      b.classList.toggle("active", b.dataset.tab === target);
-    });
-    document.querySelectorAll(".tab-panel").forEach((p) => {
-      p.classList.toggle("active", p.id === `tab-${target}`);
-    });
-  }
-
-  function jumpToTranscriptSec(targetSec) {
-    if (!Number.isFinite(targetSec) || targetSec < 0) return;
-    activateTab("transcript");
-    const paras = Array.from(document.querySelectorAll(".tx-para"));
-    let bestPara = null;
-    let bestDiff = Infinity;
-    paras.forEach((p) => {
-      p.classList.remove("target-highlight");
-      if (p.classList.contains("hidden")) return;
-      const pSec = parseInt(p.dataset.sec || "0", 10);
-      const diff = Math.abs(pSec - targetSec);
-      if (diff < bestDiff) {
-        bestDiff = diff;
-        bestPara = p;
-      }
-    });
-    if (bestPara) {
-      bestPara.classList.add("target-highlight");
-      bestPara.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-  }
-
-  document.querySelectorAll(".tab-btn").forEach((btn) => {
-    btn.addEventListener("click", () => activateTab(btn.dataset.tab));
-  });
-
-  document.addEventListener("click", (e) => {
-    const tabBtn = e.target.closest("[data-switch-tab]");
-    if (tabBtn) {
-      activateTab(tabBtn.dataset.switchTab);
-      return;
-    }
-    const tsBtn = e.target.closest("[data-jump-sec]");
-    if (tsBtn) {
-      const sec = parseInt(tsBtn.dataset.jumpSec || "0", 10);
-      jumpToTranscriptSec(sec);
-    }
-  });
-
-  // Episode page: in-page transcript filter + deep-link (?t=sec&q=query)
-  const txSearch = document.getElementById("tx-search");
-  const txCount = document.getElementById("tx-match-count");
-  if (txSearch) {
-    const paras = Array.from(document.querySelectorAll(".tx-para"));
-    paras.forEach((p) => {
-      const span = p.querySelector(".tx-text");
-      if (span) span.dataset.raw = span.textContent || "";
-    });
-
-    function runTxFilter() {
-      const terms = parseTerms(txSearch.value);
-      const termsLower = terms.map((t) => t.toLowerCase());
-      let hits = 0;
-      paras.forEach((p) => {
-        const span = p.querySelector(".tx-text");
-        if (!span) return;
-        const raw = span.dataset.raw || "";
-        if (!terms.length) {
-          p.classList.remove("hidden");
-          span.textContent = raw;
-          return;
-        }
-        const rawLower = raw.toLowerCase();
-        const matched = termsLower.every((t) => rawLower.includes(t));
-        if (!matched) {
-          p.classList.add("hidden");
-          span.textContent = raw;
-        } else {
-          p.classList.remove("hidden");
-          hits += 1;
-          span.innerHTML = highlightTerms(raw, terms);
-        }
-      });
-      if (txCount) txCount.textContent = terms.length ? `符合 ${hits} 個段落` : "";
-    }
-
-    txSearch.addEventListener("input", runTxFilter);
-
-    // Handle deep link from global full-text search
-    const params = new URLSearchParams(window.location.search);
-    const qParam = params.get("q");
-    const tParam = params.get("t");
-    if (qParam || tParam !== null) {
-      activateTab("transcript");
-      if (qParam) {
-        txSearch.value = qParam;
-        runTxFilter();
-      }
-      if (tParam !== null) {
-        const targetSec = parseInt(tParam, 10);
-        if (Number.isFinite(targetSec) && targetSec >= 0) {
-          jumpToTranscriptSec(targetSec);
-        }
-      }
-    }
-  }
-
-  // Index page: live filtering, pagination, and lazy year-chunk full-text search
-  const grid = document.getElementById("episodes-grid");
-  if (grid && window.__EP_INDEX__) {
-    const allItems = window.__EP_INDEX__;
-    const chunkFiles = window.__FT_CHUNKS__ || {};
-    window.__FT_DATA__ = window.__FT_DATA__ || {};
-    const loadedChunks = new Set();
-    const loadingPromises = new Map();
-
-    const searchInput = document.getElementById("global-search");
-    const statusFilter = document.getElementById("status-filter");
-    const yearFilter = document.getElementById("year-filter");
-    const sortSelect = document.getElementById("sort-order");
-    const resultInfo = document.getElementById("result-info");
-    const searchHint = document.getElementById("search-hint");
-    const paginationBar = document.getElementById("pagination-bar");
-    const PAGE_SIZE = 48;
-    let visibleLimit = PAGE_SIZE;
-    let activeTag = "";
-    let debounceTimer = null;
-
-    function loadChunk(yearKey) {
-      if (loadedChunks.has(yearKey)) return Promise.resolve();
-      const relSrc = chunkFiles[yearKey];
-      if (!relSrc) return Promise.resolve();
-      if (loadingPromises.has(yearKey)) return loadingPromises.get(yearKey);
-      const p = new Promise((resolve) => {
-        const s = document.createElement("script");
-        s.src = relSrc;
-        s.async = true;
-        s.onload = () => {
-          loadedChunks.add(yearKey);
-          resolve();
-        };
-        s.onerror = () => resolve();
-        document.body.appendChild(s);
-      });
-      loadingPromises.set(yearKey, p);
-      return p;
-    }
-
-    function ensureChunksLoaded(yearVal) {
-      const targetYears = yearVal === "all"
-        ? Object.keys(chunkFiles)
-        : (chunkFiles[yearVal] ? [yearVal] : []);
-      const pending = targetYears.filter((y) => !loadedChunks.has(y));
-      if (!pending.length) return Promise.resolve(false);
-      if (searchHint) {
-        searchHint.textContent = `正在載入全集逐字稿索引（${pending.length} 個年份分片）...`;
-      }
-      return Promise.all(pending.map(loadChunk)).then(() => true);
-    }
-
-    function makeSnippet(text, terms) {
-      const lower = text.toLowerCase();
-      let firstPos = -1;
-      for (const t of terms) {
-        const idx = lower.indexOf(t.toLowerCase());
-        if (idx !== -1 && (firstPos === -1 || idx < firstPos)) firstPos = idx;
-      }
-      const start = Math.max(0, firstPos - 28);
-      const end = Math.min(text.length, start + 118);
-      const prefix = start > 0 ? "…" : "";
-      const suffix = end < text.length ? "…" : "";
-      return prefix + highlightTerms(text.slice(start, end), terms) + suffix;
-    }
-
-    function findFulltextHits(slug, terms, termsLower) {
-      const entries = window.__FT_DATA__[slug];
-      if (!entries) return null;
-      const hits = [];
-      let allTextMatched = false;
-
-      // First try paragraph-level AND matches (most precise)
-      for (let i = 0; i < entries.length; i++) {
-        const [sec, txt] = entries[i];
-        const low = txt.toLowerCase();
-        if (termsLower.every((t) => low.includes(t))) {
-          hits.push({ sec, txt });
-          if (hits.length >= 3) break;
-        }
-      }
-      if (hits.length > 0) return hits;
-
-      // Fallback: episode-level AND across different paragraphs
-      if (termsLower.length > 1) {
-        const found = new Set();
-        const candidateHits = [];
-        for (let i = 0; i < entries.length; i++) {
-          const [sec, txt] = entries[i];
-          const low = txt.toLowerCase();
-          let hitHere = false;
-          for (const t of termsLower) {
-            if (low.includes(t)) {
-              found.add(t);
-              hitHere = true;
-            }
-          }
-          if (hitHere && candidateHits.length < 3) {
-            candidateHits.push({ sec, txt });
-          }
-        }
-        allTextMatched = found.size === termsLower.length;
-        if (allTextMatched) return candidateHits;
-      }
-      return [];
-    }
-
-    document.querySelectorAll(".filter-chip").forEach((chip) => {
-      chip.addEventListener("click", () => {
-        activeTag = chip.dataset.tag || "";
-        visibleLimit = PAGE_SIZE;
-        document.querySelectorAll(".filter-chip").forEach((c) => c.classList.toggle("active", c === chip));
-        render();
-      });
-    });
-
-    function render() {
-      const rawQ = (searchInput?.value || "").trim();
-      const terms = parseTerms(rawQ);
-      const termsLower = terms.map((t) => t.toLowerCase());
-      const status = statusFilter?.value || "transcribed";
-      const year = yearFilter?.value || "all";
-      const sortOrder = sortSelect?.value || "desc";
-
-      if (terms.length > 0) {
-        ensureChunksLoaded(year).then((didLoad) => {
-          if (didLoad) render();
-        });
-      }
-
-      const matchedRecords = [];
-      for (const item of allItems) {
-        if (status === "transcribed" && !item.has_transcript) continue;
-        if (status === "report" && !item.has_report) continue;
-        if (status === "pending" && item.has_transcript) continue;
-        if (year !== "all" && item.year !== year) continue;
-        if (activeTag && !(item.tags || []).includes(activeTag)) continue;
-
-        let ftHits = [];
-        if (terms.length > 0) {
-          const metaHay = `${item.title} ${item.published} ${item.summary} ${(item.tags || []).join(" ")} ${item.search_text}`.toLowerCase();
-          const metaMatch = termsLower.every((t) => metaHay.includes(t));
-          const ftResult = findFulltextHits(item.slug, terms, termsLower);
-          if (ftResult && ftResult.length > 0) {
-            ftHits = ftResult;
-          } else if (!metaMatch) {
-            continue;
-          }
-        }
-        matchedRecords.push({ item, ftHits });
-      }
-
-      matchedRecords.sort((a, b) => {
-        const na = a.item.ep_num ?? -1;
-        const nb = b.item.ep_num ?? -1;
-        return sortOrder === "asc" ? na - nb : nb - na;
-      });
-
-      if (resultInfo) {
-        resultInfo.textContent = `符合 ${matchedRecords.length} / ${allItems.length} 集`;
-      }
-      if (searchHint) {
-        const totalChunks = Object.keys(chunkFiles).length;
-        if (terms.length > 0 && loadedChunks.size > 0) {
-          searchHint.textContent = `已啟用全集逐字稿與報告全文搜尋（已載入 ${loadedChunks.size}/${totalChunks} 個年份分片；空白可分隔多關鍵字）`;
-        } else {
-          searchHint.textContent = "支援跨全集逐字稿與財經報告全文搜尋（輸入關鍵字自動載入年份全文索引，空白可分隔多詞）";
-        }
-      }
-
-      const displayList = matchedRecords.slice(0, visibleLimit);
-      grid.innerHTML = displayList.map(({ item, ftHits }) => {
-        const badge = item.has_report
-          ? '<span class="badge badge-report">逐字稿＋報告</span>'
-          : item.has_transcript
-            ? '<span class="badge badge-tx">已有逐字稿</span>'
-            : '<span class="badge badge-wait">待轉錄</span>';
-        const tagsHtml = (item.tags || []).map((t) => `<span class="tag">${escHtml(t)}</span>`).join("");
-        const epHref = `episodes/${encodeURIComponent(item.slug)}.html`;
-        const titleHtml = item.has_transcript
-          ? `<a href="${epHref}">${highlightTerms(item.title, terms)}</a>`
-          : `<span>${highlightTerms(item.title, terms)}</span>`;
-
-        let hitsHtml = "";
-        if (ftHits.length > 0 && item.has_transcript) {
-          const rows = ftHits.map((h) => {
-            const isReport = h.sec < 0;
-            const jumpHref = isReport
-              ? `${epHref}`
-              : `${epHref}?t=${h.sec}&q=${encodeURIComponent(rawQ)}`;
-            const badgeText = isReport ? "📄 報告" : `⏱ ${formatSec(h.sec)}`;
-            return (
-              `<div class="hit-item">` +
-              `<a class="hit-link" href="${jumpHref}">${badgeText}</a>` +
-              `${makeSnippet(h.txt, terms)}` +
-              `</div>`
-            );
-          }).join("");
-          hitsHtml = `<div class="hit-list">${rows}</div>`;
-        }
-
-        return `
-          <article class="ep-card ${item.has_transcript ? "" : "pending"}">
-            <div class="ep-card-top">
-              <span>${escHtml(item.published)} · ${escHtml(item.duration)}</span>
-              ${badge}
-            </div>
-            <h2 class="ep-title">${titleHtml}</h2>
-            ${item.summary ? `<p class="ep-summary">${highlightTerms(item.summary, terms)}</p>` : ""}
-            ${hitsHtml}
-            <div class="tag-row">${tagsHtml}</div>
-          </article>
-        `;
-      }).join("");
-
-      if (paginationBar) {
-        const remaining = matchedRecords.length - displayList.length;
-        if (remaining > 0) {
-          paginationBar.innerHTML = `
-            <button type="button" id="btn-load-more" class="load-more-btn">載入更多（尚餘 ${remaining} 集）</button>
-            <button type="button" id="btn-load-all" class="load-more-btn">一次顯示全部（${matchedRecords.length} 集）</button>
-          `;
-          document.getElementById("btn-load-more")?.addEventListener("click", () => {
-            visibleLimit += PAGE_SIZE;
-            render();
-          });
-          document.getElementById("btn-load-all")?.addEventListener("click", () => {
-            visibleLimit = matchedRecords.length;
-            render();
-          });
-        } else {
-          paginationBar.innerHTML = "";
-        }
-      }
-    }
-
-    if (searchInput) {
-      searchInput.addEventListener("input", () => {
-        visibleLimit = PAGE_SIZE;
-        clearTimeout(debounceTimer);
-        debounceTimer = setTimeout(render, 150);
-      });
-    }
-    [statusFilter, yearFilter, sortSelect].forEach((el) => {
-      if (el) {
-        el.addEventListener("change", () => {
-          visibleLimit = PAGE_SIZE;
-          render();
-        });
-      }
-    });
-    render();
-  }
-})();
-""".strip()
-
-    (assets_dir / "style.css").write_text(css + "\n", encoding="utf-8")
-    (assets_dir / "app.js").write_text(js + "\n", encoding="utf-8")
+    source_dir = Path(__file__).with_name("web_assets")
+    for name in ("style.css", "app.js"):
+        (assets_dir / name).write_bytes((source_dir / name).read_bytes())
 
 
 def _select_top_filter_chips(site_records: list[SiteEpisode]) -> list[str]:
@@ -1130,10 +581,6 @@ def build_site(
         (episodes_dir / f"{rec.slug}.html").write_text(page_html, encoding="utf-8")
 
     # Build index.html
-    total_count = len(site_records)
-    tx_count = sum(1 for r in site_records if r.has_transcript)
-    report_count = sum(1 for r in site_records if r.has_report)
-    total_hours = sum(parse_duration_seconds(r.duration) for r in site_records) / 3600.0
     years = sorted({r.year for r in site_records if r.year != "other"}, reverse=True)
     filter_chips = _select_top_filter_chips(site_records)
 
@@ -1156,9 +603,20 @@ def build_site(
     index_json = json.dumps(index_items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     ft_chunks_json = json.dumps(ft_chunk_manifest, ensure_ascii=False).replace("</", "<\\/")
     year_options = "\n".join(f'<option value="{y}">{y} 年</option>' for y in years)
-    tag_chips = "\n".join(
-        f'<button type="button" class="filter-chip" data-tag="{html.escape(t)}">{html.escape(t)}</button>'
-        for t in filter_chips
+    chip_by_tag = {
+        tag: (
+            f'<button type="button" class="filter-chip" aria-pressed="false" '
+            f'data-tag="{html.escape(tag)}">{html.escape(tag)}</button>'
+        )
+        for tag in filter_chips
+    }
+    tag_chips = "\n".join(chip for tag, chip in chip_by_tag.items() if tag in CURATED_TOPIC_ORDER)
+    extra_chips = "\n".join(chip for tag, chip in chip_by_tag.items() if tag not in CURATED_TOPIC_ORDER)
+    more_topics = (
+        '<details class="more-topics"><summary>更多主題</summary>'
+        f'<div class="chip-row">{extra_chips}</div></details>'
+        if extra_chips
+        else ""
     )
 
     index_html = f"""<!doctype html>
@@ -1166,70 +624,51 @@ def build_site(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>《Gooaye 股癌》全集逐字稿與財經筆記資料庫</title>
+  <title>{html.escape(SITE_NAME)}</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <span class="brand">《Gooaye 股癌》全集知識庫</span>
-      <button type="button" id="theme-toggle" class="theme-btn">切換深色/淺色</button>
-    </div>
-  </header>
+  {_render_header('index.html')}
 
-  <main class="container">
-    <section class="hero">
-      <h1>《Gooaye 股癌》逐字稿與財經重點整理</h1>
-      <p>RTX 3090 高精度逐字稿＋AI 財經重點整理＋全集全文搜尋與時間軸文字索引</p>
-
-      <div class="stats-grid">
-        <div class="stat-card">
-          <div class="stat-label">RSS 收錄集數</div>
-          <div class="stat-value">{total_count} 集</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-label">已完成逐字稿</div>
-          <div class="stat-value">{tx_count} 集</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-label">已完成重點報告</div>
-          <div class="stat-value">{report_count} 集</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-label">全系列總時長</div>
-          <div class="stat-value">{total_hours:.1f} 小時</div>
-        </div>
+  <main class="container home-page" id="main-content" tabindex="-1">
+    <section class="hero" aria-labelledby="search-heading">
+      <p class="hero-source">《股癌》節目資料庫</p>
+      <h1 id="search-heading">搜尋逐字稿與報告</h1>
+      <div class="search-field" role="search">
+        <span class="search-icon" aria-hidden="true"></span>
+        <input type="search" id="global-search" aria-label="搜尋逐字稿與報告" aria-describedby="search-hint"
+          placeholder="搜尋標的、主題或集數">
       </div>
+      <p id="search-hint" class="search-hint" role="status">以空白分隔多個關鍵字，例如「台積電 CoWoS」。</p>
     </section>
 
-    <section class="controls-panel">
-      <div class="search-row">
-        <input type="search" id="global-search" placeholder="全集全文搜尋（支援空白多詞，如：台積電 CoWoS、記憶體、申根區）...">
-        <select id="status-filter">
-          <option value="transcribed" selected>僅顯示已轉錄集數（{tx_count}）</option>
-          <option value="report">僅顯示已有重點報告（{report_count}）</option>
-          <option value="all">顯示全部集數（{total_count}）</option>
-          <option value="pending">尚未轉錄集數（{total_count - tx_count}）</option>
-        </select>
-        <select id="year-filter">
-          <option value="all">全部年份</option>
-          {year_options}
-        </select>
-        <select id="sort-order">
-          <option value="desc" selected>最新集數優先</option>
-          <option value="asc">從 EP1 開始瀏覽</option>
-        </select>
+    <section class="library" id="episodes" aria-labelledby="library-heading">
+      <div class="library-header">
+        <div class="library-title">
+          <h2 id="library-heading">集數列表</h2>
+          <span id="result-info" class="result-info" role="status"></span>
+        </div>
+        <div class="library-filters" role="group" aria-label="集數篩選與排序">
+          <select id="year-filter" aria-label="年份">
+            <option value="all">全部年份</option>
+            {year_options}
+          </select>
+          <select id="sort-order" aria-label="排序">
+            <option value="desc" selected>最新優先</option>
+            <option value="asc">最早優先</option>
+          </select>
+        </div>
       </div>
-      <p id="search-hint" class="search-hint">支援跨全集逐字稿與財經報告全文搜尋（輸入關鍵字自動載入年份全文索引，空白可分隔多詞）</p>
-      <div class="chip-row">
-        <button type="button" class="filter-chip active" data-tag="">全部主題</button>
-        {tag_chips}
-        <span id="result-info" style="margin-left:auto;color:var(--muted);font-size:0.85rem;"></span>
+      <div class="topic-filters" role="group" aria-label="依主題篩選">
+        <div class="chip-row primary-topics">
+          <button type="button" class="filter-chip active" data-tag="" aria-pressed="true">全部主題</button>
+          {tag_chips}
+        </div>
+        {more_topics}
       </div>
+      <div id="episodes-grid" class="episodes-grid"></div>
+      <div id="list-end" aria-hidden="true" hidden></div>
     </section>
-
-    <section id="episodes-grid" class="episodes-grid"></section>
-    <div id="pagination-bar" class="pagination-bar"></div>
   </main>
 
   <script>
