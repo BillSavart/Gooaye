@@ -72,36 +72,6 @@
       "timestamp": "00:52"
     },
     {
-      "note": "知名商業科技電子報《曼報 Pro》與創辦人 Manny，低信心提示亦標記 any(0.245)",
-      "raw_term": "Many / 慢報 Pro",
-      "suspected_term": "Manny / 曼報 Pro",
-      "timestamp": "01:15"
-    },
-    {
-      "note": "與 Facebook 並列之社群平台，應為 Meta 旗下 Threads",
-      "raw_term": "Fresh",
-      "suspected_term": "Threads",
-      "timestamp": "04:29"
-    },
-    {
-      "note": "用於快速研究與整理產業資訊的工具，疑為 Google NotebookLM",
-      "raw_term": "nobook.com",
-      "suspected_term": "NotebookLM",
-      "timestamp": "06:28"
-    },
-    {
-      "note": "國防科技公司 Anduril 創辦人姓名之多種 ASR 音譯誤聽",
-      "raw_term": "Palm Lockie / Pomelaki / 帕曼拉克",
-      "suspected_term": "Palmer Luckey",
-      "timestamp": "08:05"
-    },
-    {
-      "note": "國防科技公司 Anduril 誤聽，[16:04] 亦被標記為低信心詞 Andrew(0.038)",
-      "raw_term": "Andrew",
-      "suspected_term": "Anduril",
-      "timestamp": "10:03"
-    },
-    {
       "note": "提及十幾年前晶圓代工竊密賠償 8% 股份與巨額賠償金之廠商，依史實應為中芯國際；[22:10]「中性的安利是7奈米」製程世代亦建議回聽確認原話",
       "raw_term": "中興 / 中性",
       "suspected_term": "中芯 (SMIC)",
@@ -112,30 +82,6 @@
       "raw_term": "Pantheon",
       "suspected_term": "Palantir (PLTR)",
       "timestamp": "36:25"
-    },
-    {
-      "note": "美股資安軟體公司名稱連音誤聽",
-      "raw_term": "Crossstrike",
-      "suspected_term": "CrowdStrike (CRWD)",
-      "timestamp": "36:25"
-    },
-    {
-      "note": "與 BizLink（貿聯-KY）、Astera Labs 並列的高速傳輸/線材廠，應為 Credo Technology",
-      "raw_term": "Cradle",
-      "suspected_term": "Credo (CRDO)",
-      "timestamp": "36:44"
-    },
-    {
-      "note": "資料中心高速連接晶片廠 Astera Labs 少一音節之誤聽",
-      "raw_term": "Astra Labs",
-      "suspected_term": "Astera Labs (ALAB)",
-      "timestamp": "36:44"
-    },
-    {
-      "note": "與台積電、聯發科、鴻海並列分析指數架構，應為 Delta（台達電）",
-      "raw_term": "雕塔，臺大",
-      "suspected_term": "Delta / 台達電 (2308)",
-      "timestamp": "48:18"
     },
     {
       "note": "低信心詞提示「魔(0.0)、号(0.003)」，語境為聽眾吐槽先生聽留言比聽老婆講話認真，建議回聽確認原字詞",

@@ -111,48 +111,6 @@
   ],
   "review_terms": [
     {
-      "note": "NordVPN 威脅防護功能英文原文應為 Threat Protection。",
-      "raw_term": "Fret Protection",
-      "suspected_term": "Threat Protection",
-      "timestamp": "[00:13]"
-    },
-    {
-      "note": "低信心詞彙片段，語境為 AI 網站與軟體地區限制，應為「鎖區」。",
-      "raw_term": "所需的問題",
-      "suspected_term": "鎖區的問題",
-      "timestamp": "[00:27]"
-    },
-    {
-      "note": "指美國財政部長 Scott Bessent，後段 [11:19] 音譯為貝森特。",
-      "raw_term": "Besson",
-      "suspected_term": "Bessent（貝森特）",
-      "timestamp": "[10:42]"
-    },
-    {
-      "note": "低信心詞彙提示，指美國商務部長 Howard Lutnick。",
-      "raw_term": "Ludnick",
-      "suspected_term": "Lutnick（盧特尼克）",
-      "timestamp": "[11:22]"
-    },
-    {
-      "note": "矽谷著名創投家與作家 Paul Graham，下文引述其 X 貼文對支持者分類。",
-      "raw_term": "Polgram",
-      "suspected_term": "Paul Graham",
-      "timestamp": "[12:12]"
-    },
-    {
-      "note": "低信心詞彙提示，依 Paul Graham 原文與語境應為 bootlicker。",
-      "raw_term": "bullicker",
-      "suspected_term": "bootlicker",
-      "timestamp": "[12:32]"
-    },
-    {
-      "note": "低信心片段（[26:52]）後提及 Q3/Q4 數字下調，在半導體與 AI 供應鏈語境極可能為台積電先進封裝 CoWoS。",
-      "raw_term": "COAS",
-      "suspected_term": "CoWoS",
-      "timestamp": "[26:52]"
-    },
-    {
       "note": "低信心詞彙提示，聽眾帳號名稱（下方提問權力遊戲，可能為 Tyrion）。",
       "raw_term": "tyrian",
       "suspected_term": "Tyrion / Tyrian（聽眾 ID）",
@@ -165,28 +123,10 @@
       "timestamp": "[31:15]"
     },
     {
-      "note": "語境為槓桿型大盤 ETF（台股正2），同音誤辨為正惡。",
-      "raw_term": "正惡",
-      "suspected_term": "正2",
-      "timestamp": "[31:27]"
-    },
-    {
-      "note": "聽眾留言諧音梗，應指川普（或川投顧）。",
-      "raw_term": "穿頭褲",
-      "suspected_term": "川普 / 川投顧",
-      "timestamp": "[31:33]"
-    },
-    {
       "note": "聽眾同時提及「沒有臺政名牌的優勢」與「較差的學歷」，語意應為「私大（私立大學）」同音誤辨為「四大」，建議回聽確認。",
       "raw_term": "四大會計系 / 四大文組",
       "suspected_term": "私大會計系 / 私大文組",
       "timestamp": "[34:31]"
-    },
-    {
-      "note": "討論股債配置使用 BND 配息後續操作，語境極可能為「再平衡（rebalance）」。",
-      "raw_term": "債評",
-      "suspected_term": "再平衡",
-      "timestamp": "[39:25]"
     },
     {
       "note": "聽眾請主持人祝賀生日快樂之對象名稱，建議回聽確認字面。",

@@ -101,70 +101,10 @@
   ],
   "review_terms": [
     {
-      "note": "任天堂 Q2 營運獲利（以及 [09:16] 市場預期中值「721日元」），ASR 漏聽「億」字且單位應為日圓，需留意數值單位為 671 億日圓與 721 億日圓。",
-      "raw_term": "671日元",
-      "suspected_term": "671億日圓",
-      "timestamp": "[09:10]"
-    },
-    {
-      "note": "語境為任天堂新機供應鏈出貨預測數字，同段 [09:49]、[09:57] 皆辨識為 Forecast，此處疑為同音誤辨。",
-      "raw_term": "Focus",
-      "suspected_term": "Forecast",
-      "timestamp": "[12:18]"
-    },
-    {
-      "note": "指先前發布美超微（Supermicro）做空報告的知名放空機構。",
-      "raw_term": "Hindeman Research",
-      "suspected_term": "Hindenburg Research（興登堡研究）",
-      "timestamp": "[13:18]"
-    },
-    {
-      "note": "語境為評測 Intel Lunar Lake 並給予高度評價的知名科技評測頻道。",
-      "raw_term": "即刻玩",
-      "suspected_term": "極客灣（Geekerwan）",
-      "timestamp": "[17:40]"
-    },
-    {
-      "note": "語境為搭配記憶體模組與封裝的電源管理晶片，與 CKD 晶片並列。",
-      "raw_term": "Pimic",
-      "suspected_term": "PMIC（電源管理 IC）",
-      "timestamp": "[17:58]"
-    },
-    {
-      "note": "語境緊接「是瑞薩的東西」，ASR 將日商半導體廠 Renesas 誤辨為 Renaissance。",
-      "raw_term": "Renaissance",
-      "suspected_term": "Renesas（瑞薩電子）",
-      "timestamp": "[18:02]"
-    },
-    {
-      "note": "出現於 [19:03]、[19:58]、[20:20]（含低信心詞提示 br(0.0)），實際應指將記憶體封裝在晶片上的 Memory on Package 技術。",
-      "raw_term": "Membrane / Membrane Package",
-      "suspected_term": "Memory / Memory on Package",
-      "timestamp": "[19:03]"
-    },
-    {
-      "note": "語境為 OEM/ODM 自行採購記憶體所能賺取的加價利潤空間。",
-      "raw_term": "Markov",
-      "suspected_term": "Markup（加價空間）",
-      "timestamp": "[19:33]"
-    },
-    {
-      "note": "語境為高頻交易公司標下破紀錄紀念球新聞，實際得標公司名稱應為「優式資本」，紀念球應為「大谷翔平 50 轟紀念球」。",
-      "raw_term": "祥平的球 / 優勢資本",
-      "suspected_term": "大谷翔平 50 轟球 / 優式資本",
-      "timestamp": "[24:51]"
-    },
-    {
       "note": "低信心提示 Z(0.0)，為聽眾留言語系或拼音帳號名稱，需核對原始留言確認拼寫。",
       "raw_term": "Zhebei Rongzhi",
       "suspected_term": "聽眾留言帳號原文待確認",
       "timestamp": "[26:17]"
-    },
-    {
-      "note": "聽眾推薦之 Netflix 動畫影集台灣譯名確認。",
-      "raw_term": "凱洛的末日日常",
-      "suspected_term": "《凱洛與世界的末日》（Carol & The End of The World）",
-      "timestamp": "[27:57]"
     },
     {
       "note": "聽眾請求模仿聲音的對象，無法從上下文完全確認正確名稱或出處。",
@@ -177,12 +117,6 @@
       "raw_term": "Pitara",
       "suspected_term": "待確認（可能為特定武術、角色或口語名詞）",
       "timestamp": "[44:56]"
-    },
-    {
-      "note": "低信心提示 ino(0.006)，確認為量化投資風險調整後報酬指標拼寫。",
-      "raw_term": "sharp ratio / sortino ratio",
-      "suspected_term": "Sharpe Ratio / Sortino Ratio",
-      "timestamp": "[47:58]"
     }
   ],
   "sections": [

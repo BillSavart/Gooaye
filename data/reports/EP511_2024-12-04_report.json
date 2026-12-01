@@ -122,12 +122,6 @@
       "timestamp": "[00:13]"
     },
     {
-      "note": "指廣告攔截功能阻擋的廣告類型，疑似同音誤辨。",
-      "raw_term": "彈珠式廣告",
-      "suspected_term": "彈出式廣告",
-      "timestamp": "[00:20]"
-    },
-    {
       "note": "節目贊助專屬連結與優惠碼，「加整四個月」亦疑似「加贈四個月」之誤辨，建議確認官方拼寫。",
       "raw_term": "nordvpn.com.gooay1 / gooay1",
       "suspected_term": "nordvpn.com/gooaye / gooaye",
@@ -140,22 +134,10 @@
       "timestamp": "[03:35]"
     },
     {
-      "note": "描述好萊塢街頭摩托車炸街與特技動作，疑為台語「翹孤輪」或英語詞彙之誤辨。",
-      "raw_term": "derby / 抓狗類",
-      "suspected_term": "翹孤輪（機車特技）",
-      "timestamp": "[04:49]"
-    },
-    {
-      "note": "ASR 低信心片段；結合緊接提及的 Rodeo Drive，語境應為洛杉磯比佛利山莊。",
-      "raw_term": "Berryhill",
-      "suspected_term": "Beverly Hills（比佛利山莊）",
-      "timestamp": "[05:19]"
-    },
-    {
-      "note": "比佛利山莊著名高檔餐廳音譯誤差，應為名廚 Wolfgang Puck 旗下的 Spago。",
-      "raw_term": "Spargo",
-      "suspected_term": "Spago",
-      "timestamp": "[06:28]"
+      "note": "口播把這個詞與翹孤輪並列，實際用語待回聽。",
+      "raw_term": "derby",
+      "suspected_term": "機車特技用語（待回聽確認）",
+      "timestamp": "[04:58]"
     },
     {
       "note": "主委提及與 Spago 同條街、龍蝦義大利麵極好吃的餐廳，無法從上下文 100% 確定是 Avra、Il Pastaio 或其他比佛利山莊義式餐廳，建議回聽確認。",
@@ -182,34 +164,10 @@
       "timestamp": "[27:32]"
     },
     {
-      "note": "依「類似 Shazam 聽歌軟體」與美股軟體股語境，應為語音 AI 公司 SoundHound AI (SOUN)。",
-      "raw_term": "Soundown的AI",
-      "suspected_term": "SoundHound AI (SOUN)",
-      "timestamp": "[28:26]"
-    },
-    {
-      "note": "聽眾無厘頭留言中「發情奇異鳥」在聖誕樹下想尋找的對象，疑為同音誤辨。",
-      "raw_term": "硝瑛舞",
-      "suspected_term": "小鸚鵡",
-      "timestamp": "[31:00]"
-    },
-    {
       "note": "聽眾開頭問候語，語意不明且疑為 ASR 誤辨，無法從上下文確認原詞。",
       "raw_term": "職單喬文",
       "suspected_term": "主委家人 / 主委早安（聽眾問候語）",
       "timestamp": "[34:41]"
-    },
-    {
-      "note": "政大附近西西里義式餐廳，正確義大利文拼寫應為 Trattoria Il Sole。",
-      "raw_term": "Tratoria El Sole",
-      "suspected_term": "Trattoria Il Sole",
-      "timestamp": "[34:45]"
-    },
-    {
-      "note": "依代號 CRDO 與 AI 資料中心高速傳輸 I/O 晶片設計商語境，應為 Credo Technology 與 SerDes 技術。",
-      "raw_term": "Cradle / Cerdas",
-      "suspected_term": "Credo (CRDO) / SerDes",
-      "timestamp": "[37:06]"
     },
     {
       "note": "ASR 低信心片段；聽眾暱稱 ID，無法從上下文確認正確拼寫。",
@@ -224,22 +182,10 @@
       "timestamp": "[39:44]"
     },
     {
-      "note": "ASR 低信心片段；討論中國資本市場制度風險，依語境應為「人治社會」。",
-      "raw_term": "人質社會",
-      "suspected_term": "人治社會",
-      "timestamp": "[41:29]"
-    },
-    {
       "note": "聽眾形容女友的暱稱詞彙，可能為原名或「圓臉」、「水靈」之同音誤辨。",
       "raw_term": "圓鈴長腿安安寶貝",
       "suspected_term": "圓臉／水靈長腿安安寶貝",
       "timestamp": "[42:49]"
-    },
-    {
-      "note": "討論沒選股題材時用於承接大盤 Beta 的工具，與「加權部位」並列，依台灣期貨語境應為「台指期」。",
-      "raw_term": "胎子洗",
-      "suspected_term": "台指期",
-      "timestamp": "[45:57]"
     }
   ],
   "sections": [

@@ -141,76 +141,10 @@
   ],
   "review_terms": [
     {
-      "note": "NordVPN 功能名稱，ASR 誤聽為 Flat Protection，應為威脅防護 Threat Protection。",
-      "raw_term": "Flat Protection",
-      "suspected_term": "Threat Protection",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "人名誤聽，指幫輝達執行長黃仁勳製作氣球的師傅。",
-      "raw_term": "黃榮勳",
-      "suspected_term": "黃仁勳",
-      "timestamp": "[05:03]"
-    },
-    {
-      "note": "低信心詞彙提示處，前文提及原本承諾捐三億美元，應為「有一億沒有兌現」或「有一億美元沒有兌現」。",
-      "raw_term": "只有美元沒有兌現喔",
-      "suspected_term": "有一億美元沒有兌現喔",
-      "timestamp": "[12:55]"
-    },
-    {
-      "note": "全段多處出現「伊朗」（[15:28]、[16:13]、[16:50]），實為馬斯克名字 Elon（伊隆）之同音誤聽。",
-      "raw_term": "伊朗",
-      "suspected_term": "伊隆 (Elon)",
-      "timestamp": "[15:28]"
-    },
-    {
-      "note": "美國商務部長盧特尼克姓氏英文拼寫誤記。",
-      "raw_term": "Ludnick",
-      "suspected_term": "Lutnick (Howard Lutnick / 盧特尼克)",
-      "timestamp": "[19:50]"
-    },
-    {
-      "note": "財報電話會議，逐字稿中多處（[20:56]、[21:44]、[24:55]）將 Call 誤聽為 Code。",
-      "raw_term": "Earnings Code",
-      "suspected_term": "Earnings Call",
-      "timestamp": "[20:56]"
-    },
-    {
-      "note": "博通執行長 Hock Tan 的英文名字誤聽為 HUG。",
-      "raw_term": "HUG",
-      "suspected_term": "Hock (Hock Tan / 陳福陽)",
-      "timestamp": "[21:15]"
-    },
-    {
-      "note": "全段（[22:40]、[23:03]、[23:15]、[23:30]）討論銅纜與光學互聯（Optics / Pluggable）時提及的 CPU，依上下文應為共同封裝光學元件 CPO 之誤聽。",
-      "raw_term": "CPU",
-      "suspected_term": "CPO (Co-Packaged Optics)",
-      "timestamp": "[22:40]"
-    },
-    {
-      "note": "資料中心機櫃（Rack）數量之英文縮寫誤聽。",
-      "raw_term": "RAC數量",
-      "suspected_term": "Rack 數量",
-      "timestamp": "[23:03]"
-    },
-    {
       "note": "博通高階資料中心交換器通常為 Tomahawk 與 Jericho 系列（亦或指 Atlas PCIe Switch 誤植或口誤），建議回聽確認主持人原話。",
       "raw_term": "Atlas",
       "suspected_term": "Jericho / Tomahawk / Atlas（待回聽確認）",
       "timestamp": "[24:40]"
-    },
-    {
-      "note": "ASIC 龍頭 Broadcom 音譯誤聽。",
-      "raw_term": "BRAKON",
-      "suspected_term": "Broadcom (博通)",
-      "timestamp": "[25:17]"
-    },
-    {
-      "note": "ASIC 設計服務廠世芯-KY 英文名 Alchip 之誤聽。",
-      "raw_term": "Lchip",
-      "suspected_term": "Alchip (世芯-KY)",
-      "timestamp": "[25:17]"
     },
     {
       "note": "聽眾留言 ID 與國中校名，依聲音同音轉寫，建議必要時回聽確認。",

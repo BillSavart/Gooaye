@@ -91,52 +91,10 @@
   ],
   "review_terms": [
     {
-      "note": "產檢提及少一顆腎及腹部囊腫，英語醫學名詞應為 cyst。",
-      "raw_term": "SYST",
-      "suspected_term": "cyst（囊腫）",
-      "timestamp": "[04:50]"
-    },
-    {
-      "note": "討論 OpenAI GPT-4o 生圖爆紅，ASR 出現同音或斷句誤辨。",
-      "raw_term": "歐巴馬 / GPT 4.0 / 生徒",
-      "suspected_term": "OpenAI / GPT-4o / 生圖",
-      "timestamp": "[10:02]"
-    },
-    {
-      "note": "與 GPT、Gemini、NotebookLM 並列之 AI 平台，應為 xAI 旗下 Grok。",
-      "raw_term": "Grak / Grack",
-      "suspected_term": "Grok",
-      "timestamp": "[11:21], [22:45]"
-    },
-    {
-      "note": "估值倍數討論（10倍、20-30倍），且 ASR 低信心提示 V(0.003)，應為 P/E 或 Forward P/E Ratio。",
-      "raw_term": "4P Ratio / PV Ratio",
-      "suspected_term": "Forward P/E Ratio / P/E Ratio（預估本益比）",
-      "timestamp": "[12:48], [14:13], [14:54], [15:36]"
-    },
-    {
       "note": "低信心提示（因為 0.006、In 0.024），語境為 GB Series 終端產量受良率問題卡住，無法從上下文百分之百確定原詞（疑為 Amphenol 等零組件廠或製程名詞），需回聽確認。",
       "raw_term": "Inferno",
       "suspected_term": "Amphenol（安費諾）或 NVLink／內部製程零組件良率相關詞彙",
       "timestamp": "[13:29]"
-    },
-    {
-      "note": "結合海外財經媒體截圖與高盛報告語境，分別指「袋鼠市」（Kangaroo）與「下修估值」（de-rate）。",
-      "raw_term": "Cangaroo式 / 代數式 / delay",
-      "suspected_term": "袋鼠市（Kangaroo）/ de-rate",
-      "timestamp": "[12:55], [14:30], [16:07]"
-    },
-    {
-      "note": "資金配置語境（「只打進 5% 資金，還是留了 15% 的現金」），為同音誤辨。",
-      "raw_term": "陷阱",
-      "suspected_term": "現金",
-      "timestamp": "[19:33]"
-    },
-    {
-      "note": "兩倍槓桿型 ETF 語境，以及與 Tesla 兩倍並列之輝達標的。",
-      "raw_term": "正額 / Vidia",
-      "suspected_term": "正二 / Nvidia（輝達）",
-      "timestamp": "[21:25], [21:55]"
     },
     {
       "note": "聽眾從內湖走路過去合照的公園地點，疑似地名誤辨。",

@@ -101,76 +101,16 @@
   ],
   "review_terms": [
     {
-      "note": "Zero Halliburton 品牌全球大使，日本足球國腳、效力英超布萊頓（Kaoru Mitoma），ASR 音譯誤辨為「三山勳、米託瓦」。",
-      "raw_term": "三山勳、米託瓦",
-      "suspected_term": "三笘薰（Mitoma）",
-      "timestamp": "[00:29]"
-    },
-    {
-      "note": "同段落開頭 `[00:01]` 已明確為贊助商 Zero Halliburton，後段抽獎社群帳號誤辨為 Zero Hybrid。",
-      "raw_term": "Zero Hybrid",
-      "suspected_term": "Zero Halliburton",
-      "timestamp": "[01:12]"
-    },
-    {
-      "note": "動漫推薦語境（與《膽大黨》、《怪獸8號》、《地獄樂》並列），明確為《葬送的芙莉蓮》同音誤辨。",
-      "raw_term": "福利聯",
-      "suspected_term": "葬送的芙莉蓮（芙莉蓮）",
-      "timestamp": "[01:55]"
-    },
-    {
-      "note": "英國喜劇偽紀錄片系列節目與角色名稱，主持人在該節目中發掘天文學者 Brian Cox。",
-      "raw_term": "Philomena Conk / Concon Britain / Concon Life",
-      "suspected_term": "Philomena Cunk / Cunk on Britain / Cunk on Life",
-      "timestamp": "[03:27]"
-    },
-    {
-      "note": "語境為形容外表優雅帥氣男子性向（「想說幹他一定是假...所以我們直男競爭者少很多，後來發現他有小孩」），應為英文「Gay」之音誤辨。",
-      "raw_term": "假",
-      "suspected_term": "Gay",
-      "timestamp": "[04:22]"
-    },
-    {
-      "note": "台股交易制度語境（策略失效及漲多被列為分盤交易），同音誤辨為「儲值股」。",
-      "raw_term": "儲值股",
-      "suspected_term": "處置股",
-      "timestamp": "[10:42]"
-    },
-    {
-      "note": "低信心提示詞 `全(0.007)`，語境為計算台股下半年指數表現時排除權息計算。",
-      "raw_term": "歡迎，全息什麼",
-      "suspected_term": "含息 / 還原權息",
-      "timestamp": "[15:28]"
-    },
-    {
       "note": "語境為「生技股質押，人在西班牙沒有辦法回來擠職，爆炸」，疑似為「寄質 / 補質（補繳維持率）」之誤辨，建議回聽確認原字詞。",
       "raw_term": "擠職",
       "suspected_term": "補質 / 寄質（補繳維持率）",
       "timestamp": "[29:28]"
     },
     {
-      "note": "語境為「關羽和龐德單挑是古代權上嗎」，推斷為台灣網路格鬥賽事《拳上》的同音誤辨（後段 `[37:06]` 亦作「權少」）。",
-      "raw_term": "古代權上 / 古代權少",
-      "suspected_term": "古代《拳上》",
-      "timestamp": "[36:26]"
-    },
-    {
       "note": "語境為「東吳就是 keep all buy，就是賭輸然後不想承認」，疑似台語詞彙（如「假博歹/起歹」）或英文借詞誤聽，無法 100% 確認原音，保留供人工回聽。",
       "raw_term": "keep all buy",
       "suspected_term": "待回聽確認（疑台語或英語詞彙，意指賭輸賴皮）",
       "timestamp": "[36:59]"
-    },
-    {
-      "note": "打棒球與買球棒語境，應為台灣知名棒壘球打擊場「大魯閣」。",
-      "raw_term": "道魯格",
-      "suspected_term": "大魯閣",
-      "timestamp": "[37:52]"
-    },
-    {
-      "note": "低信心提示詞 `答(0.016)`，語境為低成本持股可接受更大的價格修正幅度，應為「回檔」之誤辨。",
-      "raw_term": "回答",
-      "suspected_term": "回檔",
-      "timestamp": "[46:26]"
     },
     {
       "note": "聽眾點名祝福 1 月 4 日生日的朋友，屬於特殊人名或暱稱，無法確認正確漢字拼寫，保留供確認。",
@@ -183,12 +123,6 @@
       "raw_term": "三五祖龍頭 / 文貌",
       "suspected_term": "待確認聽眾暱稱/問候語",
       "timestamp": "[47:20]"
-    },
-    {
-      "note": "語境為「沒有在指定吸菸區抽菸的人」，應為「吸菸區」之 ASR 音近誤辨。",
-      "raw_term": "CN區",
-      "suspected_term": "吸菸區",
-      "timestamp": "[49:44]"
     },
     {
       "note": "提及 Post Malone 錄音室版本《Sunflower》的小提琴手名字，無法僅憑逐字稿 100% 確認正確拼寫，保留標註供確認。",

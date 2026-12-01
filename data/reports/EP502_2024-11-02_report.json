@@ -91,34 +91,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心提示片段，為節目贊助商火星生技產品名稱，極可能為「明守對策」之同音誤辨。",
-      "raw_term": "火星生技民手對策",
-      "suspected_term": "火星生技明守對策",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "ASR 低信心提示片段，上下文討論 Google 與 AMD 在資料中心市佔率提升，應為「gain share」而非「game share」。",
-      "raw_term": "Gameshare / game share",
-      "suspected_term": "gain share",
-      "timestamp": "18:54"
-    },
-    {
       "note": "ASR 低信心提示片段，上下文在談 CAPEX 從高成長轉為持平（flat），因語音模糊無法 100% 確定原詞，須人工回聽確認。",
       "raw_term": "高一讓一讓的參量性",
       "suspected_term": "高於以往的成長性 / 高昂的成長性（待確認）",
       "timestamp": "20:35"
-    },
-    {
-      "note": "天風國際分析師人名同音字誤辨。",
-      "raw_term": "郭明奇",
-      "suspected_term": "郭明錤",
-      "timestamp": "21:30"
-    },
-    {
-      "note": "供應鏈術語「BOM（Bill of Materials，物料清單）外流」之諧音誤辨。",
-      "raw_term": "bomb的leak",
-      "suspected_term": "BOM 的 leak",
-      "timestamp": "22:27"
     },
     {
       "note": "ASR 低信心提示片段，為 QA 開場宣讀聽眾 ID 處，辨識混亂須人工回聽確認實際聽眾暱稱。",
@@ -127,58 +103,10 @@
       "timestamp": "26:08"
     },
     {
-      "note": "美國歌手英文名字之音近誤辨，上下文為日本演唱會實名抽選制（中籤率兩千分之一）。",
-      "raw_term": "Terror Swift",
-      "suspected_term": "Taylor Swift",
-      "timestamp": "27:29"
-    },
-    {
-      "note": "日本音樂組合英文團名之音譯誤辨，上下文為購買演唱會門票與打擊黃牛爭議。",
-      "raw_term": "尤雅受比",
-      "suspected_term": "YOASOBI",
-      "timestamp": "28:09"
-    },
-    {
-      "note": "ASR 低信心提示片段，為聽眾暱稱，應為台語諧音「肖查某」。",
-      "raw_term": "新竹肖雜步",
-      "suspected_term": "新竹肖查某",
-      "timestamp": "29:56"
-    },
-    {
-      "note": "ASR 低信心提示片段，上下文為樂團音樂風格舉例，應為英國樂團「Coldplay」。",
-      "raw_term": "Coleplay",
-      "suspected_term": "Coldplay",
-      "timestamp": "32:14"
-    },
-    {
-      "note": "ASR 低信心提示片段，上下文為多元流行音樂舉例，應為英國歌手「Dua Lipa」。",
-      "raw_term": "Dualipop",
-      "suspected_term": "Dua Lipa",
-      "timestamp": "32:19"
-    },
-    {
-      "note": "美股 AI 大數據公司 Palantir（PLTR）於兩處皆出現同音誤辨。",
-      "raw_term": "Parentier / Pantheon",
-      "suspected_term": "Palantir",
-      "timestamp": "34:47"
-    },
-    {
       "note": "描述在西班牙家對面商店搬貨掃條碼打工，ASR 辨識為 consult，無法從上下文確定具體店名或外語詞彙，須人工回聽。",
       "raw_term": "對面的consult看去搬個貨",
       "suspected_term": "西班牙當地商店／超市名（待回聽）",
       "timestamp": "40:10"
-    },
-    {
-      "note": "上下文討論台灣愛引戰、推播爭議言論的社群平台，應為 Meta 旗下「Threads」。",
-      "raw_term": "Frez",
-      "suspected_term": "Threads",
-      "timestamp": "45:29"
-    },
-    {
-      "note": "聽眾推薦動畫片單，對應《失憶投捕》之同音誤辨。",
-      "raw_term": "詩意頭補",
-      "suspected_term": "失憶投捕",
-      "timestamp": "48:59"
     }
   ],
   "sections": [

@@ -111,40 +111,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心詞提示「集(0.0)」，語意應為募資活動的「集資加碼」，且後文「限省2333元」應為「現省2333元」。",
-      "raw_term": "集齊加碼 / 限省2333元",
-      "suspected_term": "集資加碼 / 現省2333元",
-      "timestamp": "[01:22]"
-    },
-    {
-      "note": "ASR 低信心詞提示「他們(0.0)、會(0.065)、表(0.02)」，上下文為微軟建置大量算力後對外租賃，極可能為英文「build out」或「佈建」誤辨。",
-      "raw_term": "他們會表達一大堆的算力",
-      "suspected_term": "他們會 build out（佈建）一大堆的算力",
-      "timestamp": "[14:28]"
-    },
-    {
-      "note": "ASR 低信心詞提示「這個(0.002)」，上下文指輝達 GB200 機櫃出貨量預估，應為「60到70K racks」及「十幾K racks」。",
-      "raw_term": "60到70KRX / 十幾KRX",
-      "suspected_term": "60到70K racks / 十幾K racks",
-      "timestamp": "[17:52]"
-    },
-    {
-      "note": "描述輝達 288 高密度機櫃結構（垂直擺放36個、每個放2顆GPU），應為「36個 tray（運算托盤）」。",
-      "raw_term": "36個trade",
-      "suspected_term": "36個 tray",
-      "timestamp": "[21:18]"
-    },
-    {
       "note": "語境為伺服器與機櫃架構從 HGX 轉成 MGX 的市場辯論，OBRA 無法由上下文100%確定原詞，需人工回聽確認是否為 ORv3、OAM 或特定代號。",
       "raw_term": "OBRA",
       "suspected_term": "ORv3 / OAM / NVL（待確認）",
       "timestamp": "[21:55]"
-    },
-    {
-      "note": "上下文為 Quantum 與 Spectrum 交換器及「銅退光進」，實指共封裝光學「CPO」而非 CPU；另後段「CCR」應為銅箔基板「CCL」。",
-      "raw_term": "CPU產品 / 傳統的銅線，CPU / CCR",
-      "suspected_term": "CPO（矽光子共封裝光學）/ CCL（銅箔基板）",
-      "timestamp": "[22:47]"
     },
     {
       "note": "QA 開場聽眾對主持人的暱稱，疑似「直球虎」或諧音梗，無法100%確定。",

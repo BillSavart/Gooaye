@@ -122,28 +122,10 @@
       "timestamp": "[09:49]"
     },
     {
-      "note": "上下文為「放在裝置上面的模型是幀六化的一個模型」，依 Edge AI 語境應為「蒸餾化（distilled）」模型。",
-      "raw_term": "幀六化",
-      "suspected_term": "蒸餾化",
-      "timestamp": "[14:58]"
-    },
-    {
-      "note": "語境為將兩個 die 封裝為一顆 Blackwell 晶片，應為台積電先進封裝「CoWoS-L」。",
-      "raw_term": "Coas L",
-      "suspected_term": "CoWoS-L",
-      "timestamp": "[16:33]"
-    },
-    {
       "note": "語境「像東昇西降，過去大家講說是軟體工程師時代，然後現在其實硬體工程師的時代」，在軟硬體輪動語境中顯得略為突兀，建議回聽確認原詞。",
       "raw_term": "東昇西降",
       "suspected_term": "風水輪流轉 / 待確認成語或詞彙",
       "timestamp": "[19:16]"
-    },
-    {
-      "note": "語境討論 GB200 機櫃數量（6萬多/1萬多/2萬多到3萬），兩者皆為機櫃「rack」的 ASR 誤辨（同段 22:08 亦作 REC、22:45 亦作 REG）。",
-      "raw_term": "REC / REG",
-      "suspected_term": "rack（機櫃）",
-      "timestamp": "[21:44]"
     },
     {
       "note": "聽眾提問收購擁有該技術的公司，後續主持人提到「奈米壓印」，可能為 NIL（Nanoimprint Lithography）或特定公司/技術縮寫，請人工確認。",
@@ -158,18 +140,6 @@
       "timestamp": "[25:44]"
     },
     {
-      "note": "語境討論財報掃雷：「有些公司營收看起來很好，可實際上他的那個營收跌了很高，然後有些東西可能最後面就是錢不一定收得進來」，極可能為「應收（帳款）疊得很高」。",
-      "raw_term": "營收跌了很高",
-      "suspected_term": "應收（帳款）疊得很高",
-      "timestamp": "[26:21]"
-    },
-    {
-      "note": "對應收購奈米壓印（NIL）技術公司並切入 AR 眼鏡/鏡頭的台廠，應為背光模組暨光學廠「瑞儀 (6176)」。",
-      "raw_term": "瑞宜",
-      "suspected_term": "瑞儀",
-      "timestamp": "[27:12]"
-    },
-    {
       "note": "低信心片段提示（OW 0.248），後接討論中路、上路、Jungle、AD、輔助與布里茨，確定指《英雄聯盟》「LoL」；同段 [32:19] 的「奇異」為《獵人》角色「奇犽」，[32:34] 的「傑」為「劫」，[32:36] 的「魚魚人級」疑為「愉悅人/愚人級」待確認。",
       "raw_term": "打LOW / 奇異 / 傑 / 魚魚人級",
       "suspected_term": "打LoL / 奇犽 / 劫 / 待確認（如愉悅人）",
@@ -180,18 +150,6 @@
       "raw_term": "胰轉得",
       "suspected_term": "胰臟的 / 移轉的",
       "timestamp": "[42:08]"
-    },
-    {
-      "note": "低信心片段提示，與 Better Call Saul 並列推薦的經典美劇應為《繼承之戰》（Succession）。",
-      "raw_term": "Secession",
-      "suspected_term": "Succession",
-      "timestamp": "[43:11]"
-    },
-    {
-      "note": "鼓勵大家撐過市場低潮的英文諺語，應為「This too shall pass」。",
-      "raw_term": "List to shall pass",
-      "suspected_term": "This too shall pass",
-      "timestamp": "[47:06]"
     },
     {
       "note": "聽眾開玩笑小孩拿步槍討可樂的台語/網路用語，疑似與「慶記（子彈）」相關，建議人工確認。",

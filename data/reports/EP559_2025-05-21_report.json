@@ -136,94 +136,10 @@
   ],
   "review_terms": [
     {
-      "note": "低信心提示片段，語境為黃仁勳（Jensen）講笑話，現場觀眾反應冷淡「get 不到」。",
-      "raw_term": "Jason / Gab不到",
-      "suspected_term": "Jensen / get 不到",
-      "timestamp": "[02:22]"
-    },
-    {
-      "note": "談論士林區輝達總部題材大地主概念股，與「士林電機」並列，極可能為「士紙（1903 士林紙業）」同音誤辨。",
-      "raw_term": "市值",
-      "suspected_term": "士紙（士林紙業）",
-      "timestamp": "[03:31]"
-    },
-    {
-      "note": "解析總部動畫降落背景誤認為南港的地標橋樑，應為「麥帥橋」同音誤辨。",
-      "raw_term": "賣帥橋",
-      "suspected_term": "麥帥橋",
-      "timestamp": "[04:11]"
-    },
-    {
-      "note": "語境為 AI 算力與越大容量的高頻寬記憶體對模型效率越佳，應為「HBM」。",
-      "raw_term": "HPM",
-      "suspected_term": "HBM",
-      "timestamp": "[07:40]"
-    },
-    {
-      "note": "搭配後段台灣代號「3661」說明，應為世芯-KY 的英文簡稱「Alchip」。",
-      "raw_term": "Lchip",
-      "suspected_term": "Alchip（世芯-KY）",
-      "timestamp": "[09:05]"
-    },
-    {
-      "note": "語境為與聯發科分擔 Google TPU v7p 專案的合作設計廠，應為「Broadcom（博通）」。",
-      "raw_term": "BRAKON",
-      "suspected_term": "Broadcom（博通）",
-      "timestamp": "[09:43]"
-    },
-    {
-      "note": "語境為 Marvell 與世芯協助開發的亞馬遜 AWS 自研 AI 晶片「Annapurna Trainium（Trainium2）」。",
-      "raw_term": "Anapurna Traneon / Tranium II",
-      "suspected_term": "Annapurna Trainium / Trainium2",
-      "timestamp": "[09:43]"
-    },
-    {
-      "note": "語境為 Marvell 協助微軟開發的自研 AI 晶片「Maia」。",
-      "raw_term": "Maiya / Maya",
-      "suspected_term": "Maia",
-      "timestamp": "[09:43]"
-    },
-    {
-      "note": "語境為 AWS Trainium 2 使用的自家晶片互聯技術，應為「NeuronLink v3」，被誤辨為 Neuralink。",
-      "raw_term": "Neuralink V3",
-      "suspected_term": "NeuronLink v3",
-      "timestamp": "[11:02]"
-    },
-    {
-      "note": "低信心提示片段，與前後文之輝達「NVLink Fusion」為同一技術名詞。",
-      "raw_term": "NB-Link Fusion",
-      "suspected_term": "NVLink Fusion",
-      "timestamp": "[11:08]"
-    },
-    {
-      "note": "語境探討微軟自研晶片的互聯（Interconnect）技術強度，ASR 誤辨為 Internet。",
-      "raw_term": "Internet",
-      "suspected_term": "Interconnect",
-      "timestamp": "[12:29]"
-    },
-    {
-      "note": "低信心提示片段，語境為輝達搶進 ASIC 可帶動交換器及後端光通訊零件需求，極可能指「CPO（共同封裝光學元件）」。",
-      "raw_term": "光通的CPU相關的零件",
-      "suspected_term": "光通的 CPO 相關零件",
-      "timestamp": "[14:30]"
-    },
-    {
-      "note": "語境為市場擴大帶來新的目標市場敘事，應為前段提及之「TAM（Total Addressable Market）」。",
-      "raw_term": "TEM的敘事",
-      "suspected_term": "TAM 的敘事",
-      "timestamp": "[15:27]"
-    },
-    {
       "note": "致謝華碩受邀參觀人員的英文名，無法從上下文 100% 確定實際拼寫（如 Caleb、Garret 等），建議回聽確認。",
       "raw_term": "Gallup",
       "suspected_term": "華碩受邀窗口英文名（待確認）",
       "timestamp": "[16:10]"
-    },
-    {
-      "note": "語境討論 Cordelia 改採可插拔插槽設計以解決 Bianca 板維修困難問題，應為「Socket」。",
-      "raw_term": "Sucky",
-      "suspected_term": "Socket",
-      "timestamp": "[16:56]"
     },
     {
       "note": "A 君買進過去曾炒作過的標的時提及，無法從語境 100% 確定為「設備股 / 設備廠」或特定英文簡稱，建議回聽確認。",
@@ -250,12 +166,6 @@
       "timestamp": "[31:25]"
     },
     {
-      "note": "語境提及想跳槽的五大半導體設備商之一，與 ASML 並列比較，應為「應材（應用材料 Applied Materials）」。",
-      "raw_term": "硬材",
-      "suspected_term": "應材（應用材料）",
-      "timestamp": "[33:48]"
-    },
-    {
       "note": "談及 ADHD 用藥「利他能，或什麼利常能」，需回聽確認是指利他能長效劑型「利長能」或其他藥名。",
       "raw_term": "利常能",
       "suspected_term": "利長能／利他能長效型（待確認）",
@@ -268,10 +178,10 @@
       "timestamp": "[47:00]"
     },
     {
-      "note": "建議新手入門可嘗試到券商「交易室」實習，「我伙食家」疑為「或是其他（券商）」語音誤辨。",
-      "raw_term": "我伙食家 / 交易師",
-      "suspected_term": "或是其他（券商）／交易室",
-      "timestamp": "[48:36]"
+      "note": "這句接在到券商實習的建議之後，開頭的實際用字待核對。",
+      "raw_term": "我伙食家",
+      "suspected_term": "券商相關用語（待回聽確認）",
+      "timestamp": "[48:49]"
     }
   ],
   "sections": [

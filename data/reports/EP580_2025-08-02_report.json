@@ -82,64 +82,16 @@
       "timestamp": "00:00"
     },
     {
-      "note": "語境為「上面一堆沒有同理心的人」之社群平台，極可能為 Meta 旗下的 Threads。",
-      "raw_term": "Frez",
-      "suspected_term": "Threads",
-      "timestamp": "06:25"
-    },
-    {
       "note": "語境為小朋友跟著跳舞的人物/頻道（與才藝與肢體協調相關），無法從上下文 100% 確認精確對象（如 Denny 或其他兒童創作者）。",
       "raw_term": "Danny",
       "suspected_term": "Denny（或其他人名）",
       "timestamp": "07:12"
     },
     {
-      "note": "[11:31] 與 [16:32] 均列入低信心片段，結合 [14:00] 後文討論網路安全與 Workers AI，確認皆指 Cloudflare；另 [11:27] 之「Planetier」與 [13:55] 之「Panty」結合 [20:15] 確認為 Palantir。",
-      "raw_term": "Calflare / Coffee人",
-      "suspected_term": "Cloudflare",
-      "timestamp": "11:31 / 16:32"
-    },
-    {
-      "note": "與 GCP 並列討論 Amazon 雲端業務競爭對手，應指微軟雲端平台 Azure。",
-      "raw_term": "Ager",
-      "suspected_term": "Azure",
-      "timestamp": "13:27"
-    },
-    {
-      "note": "與 Cloudflare、Palantir、Confluent 並列為純軟體相關類股，極可能為資安軟體公司 CrowdStrike。",
-      "raw_term": "CrossTrack",
-      "suspected_term": "CrowdStrike",
-      "timestamp": "13:55"
-    },
-    {
-      "note": "討論 Amazon 伺服器採購與自研 AI 晶片表現，應指 AWS 旗下 Annapurna Labs 的 Trainium 晶片。",
-      "raw_term": "Anapurna的Tranium",
-      "suspected_term": "Annapurna 的 Trainium",
-      "timestamp": "13:15"
-    },
-    {
-      "note": "[20:42] 處為低信心片段，主持人並口頭解釋為「移動停利」，應為 Trailing Stop。",
-      "raw_term": "Trading Stop",
-      "suspected_term": "Trailing Stop",
-      "timestamp": "20:42"
-    },
-    {
-      "note": "台股代號 2645 之同音誤辨，對應公司為長榮航太。",
-      "raw_term": "長龍航臺 (2645)",
-      "suspected_term": "長榮航太 (2645)",
-      "timestamp": "39:48"
-    },
-    {
       "note": "討論聽眾影射之 4 月下跌未站回原點持股與台積電概念股（CP Test），[47:26] 列為低信心片段；依網通與半導體測試語境推斷為明泰、精材與采鈺，供回聽確認。",
       "raw_term": "明太 / 精彩 / 彩玉",
       "suspected_term": "明泰 / 精材 / 采鈺",
       "timestamp": "46:45 / 47:26 / 47:45"
-    },
-    {
-      "note": "提及因「自動結帳」切入研究上下游且先前股價曾崩逾 50%、近期又大噴的個股，極可能為 RFID 晶片廠 Impinj 與採用 RFID 自助結帳的 Uniqlo。",
-      "raw_term": "Inpinch / Unicor",
-      "suspected_term": "Impinj / Uniqlo",
-      "timestamp": "48:05"
     }
   ],
   "sections": [

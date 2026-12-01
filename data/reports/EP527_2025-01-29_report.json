@@ -101,52 +101,10 @@
   ],
   "review_terms": [
     {
-      "note": "語境為 1,000 馬力的 Tesla 車款，Plaid 被 ASR 誤聽為 Play。",
-      "raw_term": "Model X Play",
-      "suspected_term": "Model X Plaid",
-      "timestamp": "04:01"
-    },
-    {
-      "note": "全集多處將中國開源 AI 模型 DeepSeek 誤聽為 deep sea 或 deep-seek（如 06:50、08:10、08:55、16:48）。",
-      "raw_term": "deep sea / deep-seek",
-      "suspected_term": "DeepSeek",
-      "timestamp": "06:50"
-    },
-    {
-      "note": "語境為 Scale AI 推估訓練算力使用的 NVIDIA H100 GPU（後句提及換算為 HGX）。",
-      "raw_term": "HG100",
-      "suspected_term": "H100",
-      "timestamp": "10:12"
-    },
-    {
-      "note": "語境為購買伺服器的資本支出（15:40 處亦作 CAPEX）。",
-      "raw_term": "KPAC",
-      "suspected_term": "CAPEX",
-      "timestamp": "10:25"
-    },
-    {
-      "note": "語境為美國雲端服務供應商（Cloud Service Provider）採購伺服器。",
-      "raw_term": "CSPR",
-      "suspected_term": "CSP",
-      "timestamp": "10:36"
-    },
-    {
       "note": "語境為 DeepSeek 除 MoE 多專家模型外的技術投入，極可能為強化學習（RL），建議回聽確認是否為 RL 或其他專有名詞。",
       "raw_term": "RAL",
       "suspected_term": "RL (Reinforcement Learning)",
       "timestamp": "14:11"
-    },
-    {
-      "note": "語境為在 Meta 開源模型 Llama 基礎上建構（build）。",
-      "raw_term": "Lama / Bell",
-      "suspected_term": "Llama / build",
-      "timestamp": "14:43"
-    },
-    {
-      "note": "語境為針對股票評價套用 P/E ratio 倍數（Multiple）及 magic number（17:53 與 18:44 均誤聽為陳述）。",
-      "raw_term": "陳述",
-      "suspected_term": "乘數",
-      "timestamp": "17:53"
     },
     {
       "note": "前段「古馳漢」為聽眾暱稱待確認，後段「古馳的現金流不足以應付家庭所需」應為「股息的現金流」。另「愛大/挨大/艾達」皆為「癌大」之 ASR 常見誤聽。",
@@ -155,34 +113,16 @@
       "timestamp": "24:12"
     },
     {
-      "note": "語境為與 Jet Lag: The Game 同製作團隊之美國冷知識 YouTube 頻道。",
-      "raw_term": "Have As Interesting",
-      "suspected_term": "Half As Interesting",
-      "timestamp": "26:23"
-    },
-    {
       "note": "聽眾「於聘」抱怨考績與工作環境，疑似警界或司法單位用語，ASR 多處同音誤聽，建議回聽確認。",
       "raw_term": "拿椅 / 爛繭 / 為罰警",
       "suspected_term": "拿乙（考績乙等） / 爛缺或爛檢 / 為法警",
       "timestamp": "29:16"
     },
     {
-      "note": "語境為網路上風評極佳的動保組織，疑將「零負評」誤聽為人名「林富平」。",
-      "raw_term": "林富平超好的單位",
-      "suspected_term": "零負評超好的單位",
-      "timestamp": "33:25"
-    },
-    {
       "note": "聽眾提及之用餐餐廳名稱，無法從上下文完全確認用字。",
       "raw_term": "兩兩餐桌",
       "suspected_term": "兩兩餐桌（餐廳名待確認）",
       "timestamp": "35:55"
-    },
-    {
-      "note": "語境為呼籲勿棄養寵物，真無法飼養應交還收容所。",
-      "raw_term": "送屋所",
-      "suspected_term": "收容所",
-      "timestamp": "36:49"
     },
     {
       "note": "聽眾為男友祝壽之暱稱（疑為北投威廉）及語音包指定角色「諾爾」，發音可能受同音字影響，建議回聽確認。",

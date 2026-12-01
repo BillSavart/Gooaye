@@ -127,88 +127,16 @@
       "timestamp": "[00:53]"
     },
     {
-      "note": "前文對比「這是一個 AI 的泡沫」與歷史科技泡沫，依投資語境判斷為網路泡沫「Dot-com 泡沫」之音譯誤辨。",
-      "raw_term": "打抗泡沫",
-      "suspected_term": "Dot-com 泡沫",
-      "timestamp": "[02:47]"
-    },
-    {
-      "note": "前文討論「暴漲的時候大家就會亂吹」，依英文口語與市場迷因推斷為「媽的 To the moon」。",
-      "raw_term": "馬爾圖的木子",
-      "suspected_term": "To the moon",
-      "timestamp": "[04:08]"
-    },
-    {
-      "note": "與 Google、NVIDIA、AMD 並列討論 AI Infrastructure 與客製化晶片架構，高機率指 AWS 旗下晶片團隊 Annapurna Labs。",
-      "raw_term": "Anna Perna",
-      "suspected_term": "Annapurna (Annapurna Labs)",
-      "timestamp": "[08:57]"
-    },
-    {
-      "note": "在討論 AI 伺服器記憶體代數與容量（多少 G）之語境下，為 HBM（高頻寬記憶體）之同音誤辨。",
-      "raw_term": "HPM",
-      "suspected_term": "HBM",
-      "timestamp": "[09:05]"
-    },
-    {
-      "note": "前文提到企業導入 AI 需將資料上標籤並向量化後再做後續檢索，應為 RAG（Retrieval-Augmented Generation）之音近誤辨。",
-      "raw_term": "reg",
-      "suspected_term": "RAG",
-      "timestamp": "[10:02]"
-    },
-    {
       "note": "為 ASR 低信心片段（「不再花時間去求生存了」），上下文討論大型 AI 模型掃蕩小型生圖或筆記軟體公司，原詞「branding」可能指應用軟體或特定名詞誤聽，建議回聽確認。",
       "raw_term": "小型的branding公司",
       "suspected_term": "小型應用軟體公司（待回聽確認）",
       "timestamp": "[10:49]"
     },
     {
-      "note": "於三處時間戳反覆出現，分別指其由政府官方業務起家並派 PM 深入企業導入、在美股為高度客製化 Top Pick，以及 QA 中聽眾詢問軟體股減碼標的，依上下文確認為 Palantir（PLTR）。",
-      "raw_term": "Panthea / Pantier / Pantheon",
-      "suspected_term": "Palantir (PLTR)",
-      "timestamp": "[12:12]"
-    },
-    {
       "note": "討論台股中小廠打入車用供應鏈的利基市場，與 PCB、線材並列，「CG」疑似 CCL（銅箔基板）或其他電子零組件縮寫誤辨，建議回聽確認。",
       "raw_term": "PCB、CG",
       "suspected_term": "PCB、CCL（待回聽確認）",
       "timestamp": "[15:24]"
-    },
-    {
-      "note": "前文舉例 IPC 工業電腦廠與廣達、技嘉等大型 OEM/ODM 的區隔，同音推斷為工業電腦廠威強電（3022）。",
-      "raw_term": "微強電",
-      "suspected_term": "威強電 (3022)",
-      "timestamp": "[15:41]"
-    },
-    {
-      "note": "對應前文 [10:25] 提及「人資方面的 AI 跟食品庫存管理用的模型不一樣」，推斷此處「IR」應為「HR（人資）」之誤辨。",
-      "raw_term": "IR使用的模型",
-      "suspected_term": "HR 使用的模型",
-      "timestamp": "[18:01]"
-    },
-    {
-      "note": "討論聯發科（發哥）後續有潛力迎來評價重估（Re-rate）的題材，音近誤辨為 asset，應為 ASIC 佈局。",
-      "raw_term": "asset佈局",
-      "suspected_term": "ASIC 佈局",
-      "timestamp": "[24:06]"
-    },
-    {
-      "note": "於討論 2020 年 3 月崩盤操作回顧時出現，依台股伺服器/主機板族群與同音字推斷為金像電（2368）與華擎（3515）。",
-      "raw_term": "金像店 / 滑琴",
-      "suspected_term": "金像電 (2368) / 華擎 (3515)",
-      "timestamp": "[29:15]"
-    },
-    {
-      "note": "出現在 ASR 低信心提示片段，後續 [36:07] 藏頭詩確認為「直男巧虎」，「做尿派」依清潔麻煩語境推測為「坐尿派」。",
-      "raw_term": "整單巧苦 / 做尿派",
-      "suspected_term": "直男巧虎 / 坐尿派",
-      "timestamp": "[31:31]"
-    },
-    {
-      "note": "聽眾請求用該語音包回覆酸民，後續 [40:15] 亦引用其經典台詞「怎麼不找自己問題」，確定為網路迷因「小明劍魔」。",
-      "raw_term": "小明建模",
-      "suspected_term": "小明劍魔",
-      "timestamp": "[32:30]"
     },
     {
       "note": "討論未來除了 ASIC 以外還有其他晶片勢力分食 GPGPU 市佔，發音疑似 xAI、AI 或特定自研晶片代稱，無法從上下文 100% 確定，建議回聽。",

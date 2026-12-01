@@ -121,40 +121,16 @@
   ],
   "review_terms": [
     {
-      "note": "NordVPN 威脅防護功能正確名稱應為 Threat Protection，ASR 音近誤辨為 Flat Protection。",
-      "raw_term": "Flat Protection",
-      "suspected_term": "Threat Protection",
-      "timestamp": "[00:15]"
-    },
-    {
-      "note": "語境應為「討人厭的彈出式廣告」，ASR 同音誤辨。",
-      "raw_term": "桃林宴的彈珠式廣告",
-      "suspected_term": "討人厭的彈出式廣告",
-      "timestamp": "[00:18]"
-    },
-    {
       "note": "於 [04:49]、[05:19]、[05:56] 反覆出現，指家族中主導祭祀、後來過世的長輩，未能完全確定原詞為祖舅或主事者，建議人工回聽。",
       "raw_term": "主舊",
       "suspected_term": "祖舅 / 主事（長輩）",
       "timestamp": "[04:49]"
     },
     {
-      "note": "AI 伺服器組裝廠語境（搭配鴻海、廣達），應為緯創集團、緯穎。",
-      "raw_term": "偽創集團維影",
-      "suspected_term": "緯創集團、緯穎",
-      "timestamp": "[14:43]"
-    },
-    {
       "note": "ASR 低信心詞提示（C: 0.023），美國伺服器代工廠，後半 Flectronic 應為 Flextronics（Flex），建議確認原音。",
       "raw_term": "CelesticaFlectronic",
       "suspected_term": "Celestica、Flextronics",
       "timestamp": "[14:49]"
-    },
-    {
-      "note": "半導體封裝測試語境（搭配台積電後端封裝與日月光），應為專業封測代工廠 OSAT。",
-      "raw_term": "OSET廠",
-      "suspected_term": "OSAT 廠",
-      "timestamp": "[15:02]"
     },
     {
       "note": "討論日月光在美營收佔比可能成為關稅打擊對象，語境上「就有六成」較「只有六成」合理，建議回聽確認語氣。",
@@ -167,12 +143,6 @@
       "raw_term": "padei",
       "suspected_term": "（口語／台語貶義詞待確認）",
       "timestamp": "[16:40]"
-    },
-    {
-      "note": "指馬斯克主導裁撤公務員的政府效率部，應為 DOGE（Department of Government Efficiency）；前段「尊傑」應為「撙節」。",
-      "raw_term": "尊傑那個Dodge Department",
-      "suspected_term": "撙節／DOGE（政府效率部）",
-      "timestamp": "[18:45]"
     },
     {
       "note": "語境為美國通膨爆炸後的連鎖反應，不確定原詞為「認購美國國債的人」或「拒認（拒絕買單）美國國債的人」，建議回聽確認。",
@@ -203,18 +173,6 @@
       "raw_term": "僕恩兵",
       "suspected_term": "（人名待確認）",
       "timestamp": "[45:50]"
-    },
-    {
-      "note": "ASR 低信心詞提示（来: 0.058），小二兒子無傷打敗的遊戲 Boss，應為《薩爾達傳說》中的人馬「萊尼爾（Lynel）」。",
-      "raw_term": "來尼爾",
-      "suspected_term": "萊尼爾（Lynel）",
-      "timestamp": "[47:02]"
-    },
-    {
-      "note": "ASR 低信心詞提示（A: 0.034），聽眾對主持人的稱呼「癌大」被同音辨識為 Aida。",
-      "raw_term": "Aida",
-      "suspected_term": "癌大",
-      "timestamp": "[49:11]"
     },
     {
       "note": "「去嘴人家喜歡抽選字的」語意不完全明確，可能為「挑錯字」或「出征」，建議回聽確認。",

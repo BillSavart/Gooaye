@@ -86,12 +86,6 @@
   ],
   "review_terms": [
     {
-      "note": "語境為舉例與馬斯克同生辰命盤的科技巨頭創辦人，顯為 NVIDIA 執行長黃仁勳，屬同音誤辨。",
-      "raw_term": "黃榮勳",
-      "suspected_term": "黃仁勳",
-      "timestamp": "[02:04]"
-    },
-    {
       "note": "算命師分析主持人命盤兄弟宮/父母宮之術語，無法從上下文 100% 確認原詞，建議人工回聽確認。",
       "raw_term": "變色底",
       "suspected_term": "待確認（命理格局或特定術語）",
@@ -104,24 +98,6 @@
       "timestamp": "[02:47]"
     },
     {
-      "note": "帶小孩去認觀音當乾爹的寺廟，結合主持人居住於林口的背景，應為林口「竹林山觀音寺（簡稱竹林寺）」。",
-      "raw_term": "朱林寺",
-      "suspected_term": "竹林寺（竹林山觀音寺）",
-      "timestamp": "[03:36]"
-    },
-    {
-      "note": "談論特斯拉自駕晶片過往由三星轉台積電、近期傳聞再轉往三星遇阻之世代代號，應為 Tesla AI4 (HW4) / AI5 / AI6。",
-      "raw_term": "AP4 / AP5 / AP6",
-      "suspected_term": "AI4 / AI5 / AI6",
-      "timestamp": "[12:28]"
-    },
-    {
-      "note": "多次出現且於 [16:06]、[16:53]、[17:21] 標註低信心；結合 PCIe Retimer、Blackwell CX8 取代及 Scorpio Switch 等線索，可確認為美股 Astera Labs (ALAB)。",
-      "raw_term": "Asteria Labs / Estella Labs / SDR Labs",
-      "suspected_term": "Astera Labs (ALAB)",
-      "timestamp": "[15:39]"
-    },
-    {
       "note": "談論聯發科若後市有雜音，較可能源於大型 CSP 相關專案遞延所致；「MOS」無法從上下文 100% 確定原詞，建議人工回聽確認。",
       "raw_term": "大型的CSP的MOS",
       "suspected_term": "待確認（可能為大型 CSP 的案子 / ASIC / Maia / MTIA 等特定詞彙）",
@@ -132,12 +108,6 @@
       "raw_term": "SIC",
       "suspected_term": "ASIC 或 SiC",
       "timestamp": "[29:03]"
-    },
-    {
-      "note": "低信心詞提示「歌(0.025)」，語境為東海大學年邁生病的校狗名稱。",
-      "raw_term": "炯歌",
-      "suspected_term": "炯哥",
-      "timestamp": "[31:09]"
     },
     {
       "note": "低信心詞提示「愛(0.0)、惜(0.009)」，語境為感嘆母親陪病偉大，呼籲聽眾要好好珍惜母親。",

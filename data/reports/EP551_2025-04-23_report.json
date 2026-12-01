@@ -101,60 +101,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 誤聽為「士廣德」，依上下文（越南政府迫害佛教徒、Rage Against The Machine 專輯封面）應為越南僧侶「釋廣德」。",
-      "raw_term": "士廣德",
-      "suspected_term": "釋廣德",
-      "timestamp": "[04:55]"
-    },
-    {
-      "note": "語境為「在中國南京這邊早就已經把設備跟建廠給貪玩……很多錢要去貪」，明顯為同音誤聽，應為折舊「攤完／攤提」。",
-      "raw_term": "貪玩 / 去貪",
-      "suspected_term": "攤完 / 去攤（折舊攤提）",
-      "timestamp": "[08:30]"
-    },
-    {
-      "note": "語境為 AWS 供應鏈與晶圓代工投片調整（低信心詞與同音誤辨），應為台積電先進封裝「CoWoS」及「投片」。",
-      "raw_term": "CoreOS / COS / 頭片",
-      "suspected_term": "CoWoS / 投片",
-      "timestamp": "[19:04]"
-    },
-    {
-      "note": "語境為各大雲端巨頭（CSP）與特斯拉的財報電話會議，ASR 誤辨為 Code，應為「Earnings Call」。",
-      "raw_term": "Earnings Code",
-      "suspected_term": "Earnings Call",
-      "timestamp": "[21:31]"
-    },
-    {
-      "note": "語境為馬斯克回歸特斯拉專注本業，名言應為「Don't bet against Elon」（勿與伊隆對賭）。",
-      "raw_term": "Don't bet against Iran",
-      "suspected_term": "Don't bet against Elon",
-      "timestamp": "[22:21]"
-    },
-    {
-      "note": "語境為特斯拉無人計程車，應為「Cybercab」；另有「K格」應為年複合成長率「CAGR」。",
-      "raw_term": "Cybercap / K格",
-      "suspected_term": "Cybercab / CAGR",
-      "timestamp": "[28:15]"
-    },
-    {
-      "note": "語境為公司對外資訊管道（財報、年報與法說會）及廉價版 Bloomberg 工具，分別應為「法說」與「Koyfin」。",
-      "raw_term": "法術 / Coyfin",
-      "suspected_term": "法說 / Koyfin",
-      "timestamp": "[31:51]"
-    },
-    {
-      "note": "語境為每天追蹤投資帳戶損益，同音誤辨為禁止，應為「淨值」。",
-      "raw_term": "禁止",
-      "suspected_term": "淨值",
-      "timestamp": "[33:45]"
-    },
-    {
-      "note": "語境為外送平台小職員，應為「Foodpanda」。",
-      "raw_term": "Fupenda",
-      "suspected_term": "Foodpanda",
-      "timestamp": "[35:47]"
-    },
-    {
       "note": "語境為高資產族群在房市冷凍與股市大跌下變現二手奢侈品，同音誤辨為「乘風」，疑似應為「層峰」等級，建議回聽確認。",
       "raw_term": "乘風等級",
       "suspected_term": "層峰等級",
@@ -165,12 +111,6 @@
       "raw_term": "France Software的Darkborn / 恭喜老賊",
       "suspected_term": "FromSoftware 的 The Duskbloods / 宮崎老賊",
       "timestamp": "[46:45]"
-    },
-    {
-      "note": "語境為脫口秀喜劇演員，「陳建平」應為「Jim 程建評」。",
-      "raw_term": "Jim陳建平",
-      "suspected_term": "Jim 程建評",
-      "timestamp": "[48:35]"
     },
     {
       "note": "聽眾詢問「LIT CSCO 算是光通股嗎」，主持人回答前者算光通訊股；因美股光通訊代表廠為 LITE（Lumentum Holdings），而 LIT 為鋰電池 ETF，極可能為聽眾漏字或 ASR 漏辨尾音 E，強烈建議回聽確認。",

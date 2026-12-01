@@ -81,28 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段與同音誤聽，「關通」應為「滾筒」，「熱蹦」應為「熱泵」，「烘布朗」疑為系列/型號名稱，建議核對贊助商文案。",
-      "raw_term": "SHARP關通洗衣機加烘布朗熱蹦烘衣機",
-      "suspected_term": "SHARP 滾筒洗衣機加烘衣機（熱泵烘衣機）",
+      "note": "滾筒與熱泵已校正，兩個設備之間的型號或系列名稱仍待核對業配稿。",
+      "raw_term": "烘布朗",
+      "suspected_term": "烘衣機系列或型號（待確認）",
       "timestamp": "[00:58]"
-    },
-    {
-      "note": "膽固醇口服藥物名稱與劑型之同音誤聽。",
-      "raw_term": "Stating / 副方",
-      "suspected_term": "Statin / 複方",
-      "timestamp": "[01:18]"
-    },
-    {
-      "note": "半年施打一次的降膽固醇針劑藥物名稱（Inclisiran）誤辨。",
-      "raw_term": "Lacovil",
-      "suspected_term": "Leqvio",
-      "timestamp": "[01:48]"
-    },
-    {
-      "note": "AMD Instinct GPU 型號，「MIA45045」疑為口誤或 ASR 重複辨識。",
-      "raw_term": "MIA45045 / MIA450",
-      "suspected_term": "MI450",
-      "timestamp": "[14:10]"
     },
     {
       "note": "於 NVIDIA 投資與合作語境出現（「養親兒子CoreWeave啊，或者像是Oregon啊跟大家的一些合作」），極可能為 ASR 同音誤聽（如 Oracle），無法 100% 確定需人工回聽。",
@@ -111,46 +93,10 @@
       "timestamp": "[15:18]"
     },
     {
-      "note": "AI 軟體生態系語境之嚴重同音誤聽。",
-      "raw_term": "酷打的含屍褲",
-      "suspected_term": "CUDA 的函式庫",
-      "timestamp": "[17:57]"
-    },
-    {
-      "note": "AI 伺服器 Baseboard / L6-L10 供應鏈名稱同音誤聽。",
-      "raw_term": "紅白，也就是紅海下面的，然後跟偽創",
-      "suspected_term": "鴻佰（鴻海子公司）與緯創",
-      "timestamp": "[19:15]"
-    },
-    {
-      "note": "形容市場對消息第一時間的直覺反射反應之英語詞彙誤辨。",
-      "raw_term": "Need Jerk",
-      "suspected_term": "Knee-jerk",
-      "timestamp": "[19:50]"
-    },
-    {
-      "note": "投資研究「由下而上」方法論之英語詞彙誤辨。",
-      "raw_term": "Button Up",
-      "suspected_term": "Bottom-up",
-      "timestamp": "[21:06]"
-    },
-    {
-      "note": "與 Month on Month、Week on Week 並列之記憶體報價季對季漲幅誤辨。",
-      "raw_term": "Calling on Calling",
-      "suspected_term": "Quarter on Quarter (QoQ)",
-      "timestamp": "[21:30]"
-    },
-    {
       "note": "台灣半導體業常以台語諧音稱 Design House 為「豬屎屋」，需回聽確認原音。",
       "raw_term": "豬食屋",
       "suspected_term": "豬屎屋（IC 設計公司 / Design House）",
       "timestamp": "[26:30]"
-    },
-    {
-      "note": "討論罕病未來醫學科技進展（異種器官移植）之同音誤聽。",
-      "raw_term": "諸聖遺址",
-      "suspected_term": "豬腎移植",
-      "timestamp": "[32:18]"
     },
     {
       "note": "台股好公司名單同音誤聽，「建設」依 AI 散熱/零組件上下文推斷為「健策」，建議回聽確認。",
@@ -165,34 +111,10 @@
       "timestamp": "[41:32]"
     },
     {
-      "note": "本集為 EP599，聽眾所指前幾集集數編號疑為口誤或 ASR 數字誤聽。",
-      "raw_term": "EP957",
-      "suspected_term": "EP597",
-      "timestamp": "[42:04]"
-    },
-    {
-      "note": "台股車用二極體廠代號與名稱同音誤聽。",
-      "raw_term": "3675德維",
-      "suspected_term": "3675 德微",
-      "timestamp": "[45:00]"
-    },
-    {
       "note": "機器人關節零組件同音誤聽；「Wolf」於中國價格破壞者內捲語境推測指碳化矽廠 Wolfspeed，無法 100% 確定需回聽。",
       "raw_term": "斜坡減速器 / Wolf",
       "suspected_term": "諧波減速器 / Wolfspeed",
       "timestamp": "[46:55]"
-    },
-    {
-      "note": "動漫作品與角色名稱同音誤聽。",
-      "raw_term": "福利連 / 辛梅爾 / 戀巨人 / 雷傑",
-      "suspected_term": "芙莉蓮 / 欣梅爾 / 鏈鋸人 / 蕾潔",
-      "timestamp": "[49:05]"
-    },
-    {
-      "note": "ASR 低信心片段同音誤聽。",
-      "raw_term": "不死人間煙火",
-      "suspected_term": "不食人間煙火",
-      "timestamp": "[51:18]"
     }
   ],
   "sections": [

@@ -81,18 +81,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 同音誤辨，品牌為飛利浦電動刮鬍刀，後者指主持人自稱推廣男性坐著尿尿的「坐尿派」。",
-      "raw_term": "菲利普電壺刀 / 做尿派",
-      "suspected_term": "飛利浦電鬍刀 / 坐尿派",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "紐約落地機場，語境應為甘迺迪國際機場 (JFK)。",
-      "raw_term": "GFK",
-      "suspected_term": "JFK",
-      "timestamp": "[01:40]"
-    },
-    {
       "note": "語境為落地紐約晚上睡不著、大家在房間玩遊戲打牌，「下班」疑為 ASR 誤聽，建議回聽確認。",
       "raw_term": "一起下班",
       "suspected_term": "待確認（疑為聊天/瞎聊/開牌）",
@@ -105,22 +93,10 @@
       "timestamp": "[07:19]"
     },
     {
-      "note": "靠台積電拉抬加權指數、其他個股續軟的盤勢，台股常見同音術語為「拉積盤」。",
-      "raw_term": "垃圾盤",
-      "suspected_term": "拉積盤",
-      "timestamp": "[13:28]"
-    },
-    {
       "note": "ASR 低信心片段（論 0.003），談論颱風假遞延營收與季報表現，前後文疑有同音誤辨，建議回聽確認。",
       "raw_term": "一兩頁 / 每個都是橫角色",
       "suspected_term": "一兩月或一兩季 / 很不錯（待確認）",
       "timestamp": "[14:42]"
-    },
-    {
-      "note": "Power Whip 題材股，依台股供應鏈語境高機率為連接器廠「佳必琪 (6197)」。",
-      "raw_term": "加幣齊",
-      "suspected_term": "佳必琪 (6197)",
-      "timestamp": "[19:26]"
     },
     {
       "note": "談論鴻準 (2354) 認列鴻海集團事業群營收題材，事業群字母與「衰人」（疑為散熱或水冷）無法從上下文 100% 確定，建議回聽。",
@@ -133,12 +109,6 @@
       "raw_term": "紅圖發展 / 新電磁技捧雨宴",
       "suspected_term": "鴻圖發展 / 新店彭于晏（待確認）",
       "timestamp": "[28:42]"
-    },
-    {
-      "note": "ASR 低信心片段（h 0.001），客家聽眾留言用語，應為「Hakka power is good」。",
-      "raw_term": "haka power is good",
-      "suspected_term": "Hakka power is good",
-      "timestamp": "[30:08]"
     },
     {
       "note": "藤井風歌曲名稱，K.A.R.O. 應為《帰ろう (Kaerou)》，後方「醉神」無法確定是否為另一首日文歌名或語助詞誤聽。",
@@ -157,24 +127,6 @@
       "raw_term": "wwjsic",
       "suspected_term": "待確認（聽眾 ID）",
       "timestamp": "[33:06]"
-    },
-    {
-      "note": "ASR 低信心片段（A 0.003, ID 0.202），聽眾對主持人的暱稱應為「癌大」。",
-      "raw_term": "AIDA永遠愛你",
-      "suspected_term": "癌大永遠愛你",
-      "timestamp": "[37:45]"
-    },
-    {
-      "note": "談論 5285 界霖所屬產業，台股慣用語應為「導線架三雄」。",
-      "raw_term": "倒線價三雄",
-      "suspected_term": "導線架三雄",
-      "timestamp": "[47:32]"
-    },
-    {
-      "note": "談論 2351 順德與 2455 全新、化合物半導體時之同音誤辨。",
-      "raw_term": "英菲林 / 畫伴領域 / 文貌",
-      "suspected_term": "英飛凌 (Infineon) / 化半領域（化合物半導體）/ 穩懋 (3105)",
-      "timestamp": "[48:26]"
     }
   ],
   "sections": [

@@ -96,24 +96,6 @@
   ],
   "review_terms": [
     {
-      "note": "NordVPN 業配片段，應為其「威脅防護（Threat Protection）」功能名稱誤聽。",
-      "raw_term": "FRED PROTECTION",
-      "suspected_term": "Threat Protection",
-      "timestamp": "[00:08]"
-    },
-    {
-      "note": "羅馬公寓街道語境，應為義大利語街道名稱「Via」；同段 [04:21]「開門人多門」疑為「開門人 / doorman」，[04:44]「Georgio」疑為義大利人名「Giorgio」。",
-      "raw_term": "VR",
-      "suspected_term": "Via（義大利街道）",
-      "timestamp": "[04:19]"
-    },
-    {
-      "note": "外電媒體報導台積電與 Intel JV 新聞，應為路透社「Reuters」之誤聽。",
-      "raw_term": "Raters",
-      "suspected_term": "Reuters（路透社）",
-      "timestamp": "[14:43]"
-    },
-    {
       "note": "ASR 低信心提示片段（[24:02] 後(0.0)），語境回憶 2022 年鮑爾（J包）談話導致市場下跌的關鍵詞，無法從上下文 100% 確定原英文詞彙（如 hawkish、tightening 等），須人工回聽確認。",
       "raw_term": "Grafton",
       "suspected_term": "待回聽確認（疑為鮑爾發言相關英文財經詞）",
@@ -126,22 +108,10 @@
       "timestamp": "[27:06]"
     },
     {
-      "note": "著名對沖基金大師 Stanley Druckenmiller 名字連音誤拆。",
-      "raw_term": "Stan Lee Druckenmiller",
-      "suspected_term": "Stanley Druckenmiller",
-      "timestamp": "[28:15]"
-    },
-    {
-      "note": "ASR 低信心提示片段（[29:48] B(0.002)），語境為日本男歌手與其作品《Tokyo Flash》，應為 Vaundy 與代表曲《怪獣の花唄》（怪獸之花唄）。",
-      "raw_term": "Bondi 怪獸腦花貝",
-      "suspected_term": "Vaundy《怪獣の花唄》",
-      "timestamp": "[29:37]"
-    },
-    {
-      "note": "QA 聽眾對主持人的稱呼（疑為「癌大／癌爸」）；同則 [30:05]「著是金飛」應為「昨是今非」。",
+      "note": "聽眾稱呼可能是癌大或癌爸，確切用語待核對。",
       "raw_term": "敲打 / 敲護",
-      "suspected_term": "癌大 / 癌爸",
-      "timestamp": "[30:07]"
+      "suspected_term": "聽眾對主持人的稱呼（待回聽確認）",
+      "timestamp": "[30:07], [30:19]"
     },
     {
       "note": "ASR 低信心提示片段（的 0.001 / 長 0.001 / 感 0.007），語境為「以前在股市繳出年化三五十%...就算強者」，無法 100% 還原原詞，須人工回聽。",
@@ -160,12 +130,6 @@
       "raw_term": "AOI",
       "suspected_term": "AAOI（Applied Optoelectronics）",
       "timestamp": "[48:45]"
-    },
-    {
-      "note": "語境談論「銅轉光」與「Pluggable（可插拔光模組）」取代趨勢，兩度出現的「CPU」明顯為共同封裝光學「CPO」之同音誤辨。",
-      "raw_term": "CPU",
-      "suspected_term": "CPO（Co-Packaged Optics）",
-      "timestamp": "[49:20]"
     }
   ],
   "sections": [

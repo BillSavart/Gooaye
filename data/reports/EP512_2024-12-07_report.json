@@ -81,58 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "節目常見贊助品牌同音誤聽，ASR 低信心詞提示涵蓋此句開頭。",
-      "raw_term": "米洪生醫",
-      "suspected_term": "米鴻生醫",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "ASR 低信心提示標註「馬(0.002)」，保健成分產地與胺基酸名稱同音誤辨。",
-      "raw_term": "專利蜜乳 / L靜胺酸",
-      "suspected_term": "專利秘魯 / L-精胺酸",
-      "timestamp": "[00:19]"
-    },
-    {
       "note": "美股 RFID 晶片廠，上下文提及嵌入條碼之 RFID 晶片與零售盤點應用，拼寫需確認。",
       "raw_term": "Inpinch",
       "suspected_term": "Impinj (PI)",
       "timestamp": "[02:55]"
-    },
-    {
-      "note": "零售服飾/運動用品品牌與無人商店新創名稱近似音誤聽（[01:54] 已正確拼出 Zippin）。",
-      "raw_term": "Unicor / 低卡農 / Zipping",
-      "suspected_term": "Uniqlo / 迪卡儂 / Zippin",
-      "timestamp": "[03:27]"
-    },
-    {
-      "note": "SpaceX 總部所在地；[04:41] 出現在 ASR 低信心片段提示（of/ron 信心度約 0.24）。",
-      "raw_term": "Hotfront / Hofron / Hallfront",
-      "suspected_term": "Hawthorne（美國加州霍桑）",
-      "timestamp": "[03:57]"
-    },
-    {
-      "note": "描述觸摸火箭複合材料外殼之手感，極可能為台語「塑膠」音譯。",
-      "raw_term": "Sokka",
-      "suspected_term": "塑膠（台語 sok-ka）",
-      "timestamp": "[06:57]"
-    },
-    {
-      "note": "[10:34] 與 [15:55] 語境皆指 SpaceX/Tesla 創辦人 Elon Musk，屬英文人名音近誤聽。",
-      "raw_term": "伊朗",
-      "suspected_term": "Elon（Elon Musk）",
-      "timestamp": "[10:34]"
-    },
-    {
-      "note": "半導體廠邁威爾與 AWS 自研 AI 訓練晶片名稱的拼字誤聽。",
-      "raw_term": "Marvel / Tranium",
-      "suspected_term": "Marvell (MRVL) / Trainium",
-      "timestamp": "[17:31]"
-    },
-    {
-      "note": "ASR 低信心提示「覺得(0.001)」，語境對比「後面要完蛋」與「後面很OK」。",
-      "raw_term": "後面要玩到",
-      "suspected_term": "後面要完蛋",
-      "timestamp": "[26:53]"
     },
     {
       "note": "聽眾留言暱稱，可能為「低位」或「低調」，待核對原留言。",
@@ -147,28 +99,10 @@
       "timestamp": "[39:32]"
     },
     {
-      "note": "談及製造物料成本時的英文縮寫同音誤聽。",
-      "raw_term": "Bone Cost",
-      "suspected_term": "BOM Cost（物料清單成本）",
-      "timestamp": "[45:25]"
-    },
-    {
-      "note": "韓國實境節目《出球制勝》退役球星姓名韓文音譯誤差。",
-      "raw_term": "普隆澤",
-      "suspected_term": "朴龍澤",
-      "timestamp": "[46:18]"
-    },
-    {
       "note": "聽眾妻子自營品牌名稱，需對照原留言核對英文拼寫。",
       "raw_term": "A Y S W E, 愛心有機",
       "suspected_term": "AYSWE 愛心有機",
       "timestamp": "[47:48]"
-    },
-    {
-      "note": "[35:15]、[47:48]、[48:14] 皆出現（[48:14] 列於低信心提示），應為聽眾對主持人的慣稱「癌大」。",
-      "raw_term": "愛大",
-      "suspected_term": "癌大",
-      "timestamp": "[48:14]"
     }
   ],
   "sections": [

@@ -91,12 +91,6 @@
   ],
   "review_terms": [
     {
-      "note": "業配開頭低信心詞，依語意推測應為「股癌限定隱藏優惠」。",
-      "raw_term": "國外限定隱藏優惠",
-      "suspected_term": "股癌限定隱藏優惠",
-      "timestamp": "[00:49]"
-    },
-    {
       "note": "低信心提示詞 `-` 且前文指上上次年假記憶體連跌兩三天後週一表現，需回聽確認究竟是「開低走高」抑或「開高/開低噴」。",
       "raw_term": "開高噴-8-9%",
       "suspected_term": "開高噴 8-9% / 開低噴 -8~9%",
@@ -107,36 +101,6 @@
       "raw_term": "殺雞殺",
       "suspected_term": "殺急殺 / 急殺",
       "timestamp": "[06:56]"
-    },
-    {
-      "note": "語境為美國可能限制中國晶片製程使用的電子設計自動化軟體工具，應為「EDA tool」。",
-      "raw_term": "EDA2",
-      "suspected_term": "EDA tool",
-      "timestamp": "[12:37]"
-    },
-    {
-      "note": "語境為川普過去常在關稅威脅後軟化縮手，美股常用俚語 TACO（Trump Always Chickens Out）。",
-      "raw_term": "他口掉了",
-      "suspected_term": "TACO（Trump Always Chickens Out）",
-      "timestamp": "[13:25]"
-    },
-    {
-      "note": "語境為 AI 生態圈內互相投資與供應商融資，應為「Vendor Financing」。",
-      "raw_term": "Bender Financing",
-      "suspected_term": "Vendor Financing",
-      "timestamp": "[14:20]"
-    },
-    {
-      "note": "語境為晶圓製造設備 EUV/DUV 中須用到稀土的材料，應為「永磁材料」。",
-      "raw_term": "泳池材料",
-      "suspected_term": "永磁材料",
-      "timestamp": "[18:10]"
-    },
-    {
-      "note": "語境為先前來台灣提及須偏執做好去中化的美國國防科技公司執行長，疑似「Anduril 的 CEO」（Palmer Luckey）。",
-      "raw_term": "Andrew的CEO",
-      "suspected_term": "Anduril 的 CEO",
-      "timestamp": "[19:49]"
     },
     {
       "note": "語境為去中化的小型電子零組件，疑似指「Power Choke（電源電感）」與「PMIC（電源管理 IC）」，建議回聽確認。",

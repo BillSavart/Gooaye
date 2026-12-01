@@ -156,30 +156,6 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商 eSIM 品牌，從網址與發音推測應為 Nord Security 旗下 Saily，低信心提示標記 s/./ 異常",
-      "raw_term": "Sally / sally.com/.GOOAYE",
-      "suspected_term": "Saily",
-      "timestamp": "01:03"
-    },
-    {
-      "note": "語境為 Computex 開展前先去聽他的演講，應為 NVIDIA 執行長黃仁勳",
-      "raw_term": "荒謬圈",
-      "suspected_term": "黃仁勳",
-      "timestamp": "01:39"
-    },
-    {
-      "note": "語境為 NVIDIA GB300 原定主板架構搭配可替換記憶體模組方案，「解放」為「解法」同音誤辨",
-      "raw_term": "Cordelia加Socam的那種解放",
-      "suspected_term": "Cordelia 加 SOCAMM 的那種解法",
-      "timestamp": "02:49"
-    },
-    {
-      "note": "語境為新設計延後、不會量產",
-      "raw_term": "Postbomb",
-      "suspected_term": "postponed",
-      "timestamp": "03:11"
-    },
-    {
       "note": "語境為介紹機櫃內部零組件，位於快接頭與 Cable 之間，疑指機櫃供電線束 Power Whip 或電源機櫃 Power Shelf，需人工回聽確認",
       "raw_term": "PowerWeb",
       "suspected_term": "Power Whip / Power Shelf",
@@ -192,76 +168,16 @@
       "timestamp": "08:19"
     },
     {
-      "note": "語境為沒有看過實體產品只能把記者寫的內容硬背下來",
-      "raw_term": "SPAY",
-      "suspected_term": "背（背下來）",
-      "timestamp": "08:23"
-    },
-    {
-      "note": "美國參議院 AI 聽證會主持人泰德·克魯茲參議員，以及與會之 AMD 執行長蘇姿丰、雲端算力廠商 CoreWeave 高層",
-      "raw_term": "Tech Cruise / 蘇之鋒 / CoreRiff",
-      "suspected_term": "Ted Cruz / 蘇姿丰 / CoreWeave",
-      "timestamp": "09:36-09:42"
-    },
-    {
-      "note": "語境與華為並列為受惠美國晶片封鎖與中國本土資金湧入的中國國產 AI 晶片公司",
-      "raw_term": "韓5G",
-      "suspected_term": "寒武紀",
-      "timestamp": "14:37"
-    },
-    {
-      "note": "語境為中國企業原先採購 AMD 降規版 AI 加速卡，以及對比 Tesla、小米的中國電動車大廠比亞迪",
-      "raw_term": "AMD的308 / BRD",
-      "suspected_term": "AMD MI308 / BYD（比亞迪）",
-      "timestamp": "14:53-16:08"
-    },
-    {
-      "note": "語境為因關稅預期引發的提前拉貨行為，導致後續可能產生去庫存壓力",
-      "raw_term": "poin",
-      "suspected_term": "pull-in（提前拉貨）",
-      "timestamp": "21:40"
-    },
-    {
-      "note": "美國財政部長貝森特（對比商務部長盧特尼克、貿易顧問納瓦羅），以及英國談出的貿易協議（Deal）",
-      "raw_term": "背身特 / DL",
-      "suspected_term": "貝森特 (Bessent) / Deal",
-      "timestamp": "23:32-24:19"
-    },
-    {
-      "note": "聽眾對節目主持人的暱稱，於多則 QA 與低信心提示中被辨識為 AIDA、挨大、Alta",
-      "raw_term": "AIDA / 挨大 / Alta",
-      "suspected_term": "癌大",
-      "timestamp": "25:21-48:57"
-    },
-    {
-      "note": "聽眾提及疫情時得知股癌的管道，應為周欽華創辦之《科技島讀》",
-      "raw_term": "島獨 / 周清華",
-      "suspected_term": "《科技島讀》/ 周欽華",
-      "timestamp": "32:30-32:54"
-    },
-    {
-      "note": "語境為妻子剛度過懷孕初期不適、準備順產待產，疑為「育兒/備孕陣線」與「第一孕期」之同音誤辨",
-      "raw_term": "捏軟陣線 / 低運期",
-      "suspected_term": "育兒/備孕陣線 / 第一孕期",
-      "timestamp": "34:18"
-    },
-    {
-      "note": "高雄會考祝福之學校名，應為私立明誠高級中學國中部",
-      "raw_term": "名城中學",
-      "suspected_term": "明誠中學",
-      "timestamp": "42:40"
+      "note": "這句在描述聽眾一家懷孕後的近況，確切用語待核對。",
+      "raw_term": "捏軟陣線",
+      "suspected_term": "育兒或備孕相關用語（待回聽確認）",
+      "timestamp": "[34:23]"
     },
     {
       "note": "聽眾詢問「九龍美」會如何操作日幣或美元匯率，主委回槓桿開爆去賣腎，無法由上下文確定原詞，需人工回聽確認",
       "raw_term": "九龍美 / 賣神",
       "suspected_term": "待確認人物或角色名 / 賣腎",
       "timestamp": "43:11-43:29"
-    },
-    {
-      "note": "電影導演昆汀·塔倫提諾，以及《艾爾登法環》製作人宮崎英高所屬遊戲開發商 FromSoftware",
-      "raw_term": "昆汀討人體諾 / France Software",
-      "suspected_term": "昆汀·塔倫提諾 / FromSoftware",
-      "timestamp": "43:53-44:02"
     },
     {
       "note": "低信心片段提示詞，語境為經歷四次試管嬰兒失敗之求子夫妻，應為備孕失敗或驗孕失敗",

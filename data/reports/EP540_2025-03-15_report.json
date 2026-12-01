@@ -112,76 +112,10 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "反彈減碼參考技術位階，ASR 誤為「越際線」，依上下文（後段亦提及月線與季線）應為「月季線」。",
-      "raw_term": "越際線",
-      "suspected_term": "月季線",
-      "timestamp": "[01:30]"
-    },
-    {
-      "note": "搭配 VGA 顯示卡需求與 DRAM 復甦原因提及，ASR 誤辨為「變人運算」，應為「邊緣運算」。",
-      "raw_term": "變人運算",
-      "suspected_term": "邊緣運算",
-      "timestamp": "[14:40]"
-    },
-    {
-      "note": "描述長期佈局小公司營收年增 20%~25% 帶動 EPS 成長 50%~70%，ASR 音譯為「KEG」，應為「CAGR（年均複合成長率）」。",
-      "raw_term": "KEG",
-      "suspected_term": "CAGR",
-      "timestamp": "[17:45]"
-    },
-    {
-      "note": "前文剛提及不公開自己的「小鬼股」持股，此處 ASR 誤辨為「小規模」。",
-      "raw_term": "小規模",
-      "suspected_term": "小鬼股",
-      "timestamp": "[18:10]"
-    },
-    {
-      "note": "描述 GTC 預計推出的怪物級 GPU 伺服器機櫃規格，後段 [22:20] 讀為 144288，應指 144 / 288 架構規格。",
-      "raw_term": "1445288",
-      "suspected_term": "144 / 288 (GPU Server Rack)",
-      "timestamp": "[21:55]"
-    },
-    {
-      "note": "列舉政府營收佔比達 40%~50% 的美股軟體商，同段後續另有「Palalto Network」疑為「Palo Alto Networks」。",
-      "raw_term": "Parentier / Palalto Network",
-      "suspected_term": "Palantir / Palo Alto Networks",
-      "timestamp": "[25:50]"
-    },
-    {
       "note": "聽眾 ID 含有 ASR 低信心詞「無」，原文可能為「無償加班Free社畜」或「無牆加班Free仔」，需回聽確認原 ID。",
       "raw_term": "無牆加班Free子仔",
       "suspected_term": "無償加班Free仔 / 社畜 (待確認)",
       "timestamp": "[34:57]"
-    },
-    {
-      "note": "評估外商 ADI 未來兩個年度的成長預期，ASR 辨識為「Candle year」，應為「Calendar year」。",
-      "raw_term": "Candle year",
-      "suspected_term": "Calendar year",
-      "timestamp": "[35:40]"
-    },
-    {
-      "note": "與 Morris（張忠謀）、Mark（劉德音）並舉且具台灣口音英語者，為台積電董事長魏哲家（CC Wei）。",
-      "raw_term": "CC-WAY / CZ會",
-      "suspected_term": "CC Wei (魏哲家)",
-      "timestamp": "[39:40]"
-    },
-    {
-      "note": "聽眾詢問「今年」預計增加比特幣配置與台美股比例，ASR 誤辨為「2015」，應為「2025」。",
-      "raw_term": "2015",
-      "suspected_term": "2025",
-      "timestamp": "[44:15]"
-    },
-    {
-      "note": "韓籍啦啦隊員來台應援語境，ASR 音譯為「何志願」，應為「河智媛」。",
-      "raw_term": "何志願",
-      "suspected_term": "河智媛",
-      "timestamp": "[45:45]"
-    },
-    {
-      "note": "搭配「炸裂陳子豪」應援語境，ASR 音譯為「群群」，應為中信兄弟啦啦隊「峮峮」。",
-      "raw_term": "群群",
-      "suspected_term": "峮峮",
-      "timestamp": "[46:05]"
     }
   ],
   "sections": [

@@ -107,18 +107,6 @@
       "timestamp": "[17:20]"
     },
     {
-      "note": "ASR 低信心提示詞彙（Total 信心極低），對照 AWS IRHX 實際發布之散熱方案名稱應為 In-Row Heat Exchanger。",
-      "raw_term": "Total Heat Exchanger",
-      "suspected_term": "In-Row Heat Exchanger (IRHX)",
-      "timestamp": "[17:58]"
-    },
-    {
-      "note": "語境為台灣過往最具代表性的氣冷／散熱大廠，且後半段 [38:57] 明確提及 AVC，此處極可能為「AVC（奇鋐）」之誤聽。",
-      "raw_term": "ABC",
-      "suspected_term": "AVC (奇鋐)",
-      "timestamp": "[21:16]"
-    },
-    {
       "note": "語境為能串接個人資料庫的桌面端 AI 軟體（緊接在談論 Grok 與文件歸檔之後），可能為口誤或 ASR 誤聽其他軟體／詞彙（如「你訂閱的」或特定 AI 桌面應用）。",
       "raw_term": "NVIDIA的一些Desktop App",
       "suspected_term": "待確認（疑為口誤或特定 AI Desktop App 之誤聽）",

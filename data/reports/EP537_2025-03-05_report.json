@@ -102,52 +102,10 @@
       "timestamp": "[02:27]"
     },
     {
-      "note": "語境為CoreWeave在第一時間拿到的NVIDIA最新算力產品，應為「GB200」同音誤辨；同句「水安第一排」亦疑似「海景第一排」或「水岸第一排」。",
-      "raw_term": "GE200",
-      "suspected_term": "GB200",
-      "timestamp": "[19:49]"
-    },
-    {
       "note": "「那Woodoo有偶像在Data Center這邊的GPU」屬明顯ASR嚴重誤聽，無法單靠字面還原確切口語詞彙（疑似「同理 / 尤其 / 我覺得就像」）。",
       "raw_term": "Woodoo有偶像",
       "suspected_term": "同理 / 尤其 / 我覺得就像（口語待回聽確認）",
       "timestamp": "[22:45]"
-    },
-    {
-      "note": "語境為追蹤台灣50指數的兩大主流ETF（與0050並列），應為富邦台50「006208」的口誤或ASR誤辨。",
-      "raw_term": "6108, 00608",
-      "suspected_term": "006208（富邦台50）",
-      "timestamp": "[27:11]"
-    },
-    {
-      "note": "語境為與NVIDIA並列、股價直接大噴特噴的美股強勢標的，高度疑似「Palantir」被ASR誤聽為Parenting。",
-      "raw_term": "Parenting",
-      "suspected_term": "Palantir (PLTR)",
-      "timestamp": "[30:51]"
-    },
-    {
-      "note": "附帶低信心提示片段，提問者詢問今年半導體市場展望，可能為「景氣，CQ2（第二季）」或「今年，CQ2」之誤聽。",
-      "raw_term": "經濟，CQ2",
-      "suspected_term": "景氣 / 今年，CQ2（Calendar Q2）",
-      "timestamp": "[31:39]"
-    },
-    {
-      "note": "附帶低信心提示（[40:03] 你知道寫GS吧），語境為跨國金融公司採用的美股IT/資安軟體（搭配ServiceNow、Microsoft、CrowdStrike），高度疑似Zscaler (ZS)。",
-      "raw_term": "GC / GSCALAR",
-      "suspected_term": "ZS / Zscaler",
-      "timestamp": "[40:01]"
-    },
-    {
-      "note": "語境為適合帶小朋友同行、包辦一切的親子滑雪度假村，應為Club Med。",
-      "raw_term": "club mat",
-      "suspected_term": "Club Med",
-      "timestamp": "[42:18]"
-    },
-    {
-      "note": "語境為主持人喜愛收聽的兩位美國搞笑藝人Podcast主持人，明顯為Bill Burr與Theo Von的音譯誤辨。",
-      "raw_term": "Belle Burr / Thiel Von",
-      "suspected_term": "Bill Burr / Theo Von",
-      "timestamp": "[45:43]"
     }
   ],
   "sections": [

@@ -77,46 +77,16 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "低信心提示詞「香(0.0)」，上下文為「Ray Chen 的微波減醣、香菇、真空保鮮盒」，對照 [00:13] 介紹應為「料理鍋」或「減醣鍋」之誤聽。",
-      "raw_term": "香菇",
-      "suspected_term": "料理鍋 / 減醣鍋",
-      "timestamp": "[01:24]"
-    },
-    {
-      "note": "低信心提示詞（Note 0.081、Go 0.0、L 0.055、MA 0.006），對應 [13:55] 後文正確辨識之 Google NotebookLM。",
-      "raw_term": "Notebook LAM / Google LMA / NobleGalaxy",
-      "suspected_term": "NotebookLM",
-      "timestamp": "[10:22]"
-    },
-    {
       "note": "創投訪談人物，依談論遠期價外選擇權、低估市場規模與 Uber 估值等核心觀點，推測應為 a16z 共同創辦人 Marc Andreessen，建議回聽確認。",
       "raw_term": "Mark and Jason",
       "suspected_term": "Marc Andreessen",
       "timestamp": "[15:32]"
     },
     {
-      "note": "AI 材料小作文題材討論，對照 [16:28]「石英部」語境，應為石英布（Q-glass / Q布）之同音誤辨。",
-      "raw_term": "Cube / 拾音布",
-      "suspected_term": "Q布（石英布）",
-      "timestamp": "[20:41]"
-    },
-    {
       "note": "低信心提示詞「An(0.0), hand(0.033)」，為台中西屯除毛師聽眾之英文暱稱，無法由上下文 100% 確定正確拼寫。",
       "raw_term": "Anhandy",
       "suspected_term": "聽眾英文暱稱（待確認）",
       "timestamp": "[36:41]"
-    },
-    {
-      "note": "低信心提示詞「A(0.0), ID(0.061)」，實為聽眾對主持人謝孟恭之稱呼「癌大」的音譯誤聽（另處亦誤作愛大、海大、挨大）。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "[42:56]"
-    },
-    {
-      "note": "主持人與兒子遊玩的電玩遊戲，依關卡與踢球怪描述推測為 PS5 遊戲《Astro Bot（宇宙機器人）》。",
-      "raw_term": "ashowbar / Astrobar",
-      "suspected_term": "Astro Bot",
-      "timestamp": "[43:42]"
     }
   ],
   "sections": [

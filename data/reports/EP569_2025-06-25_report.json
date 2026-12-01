@@ -71,18 +71,6 @@
   ],
   "review_terms": [
     {
-      "note": "台灣知名單口喜劇俱樂部，ASR 同音誤辨為「卡米蒂」。",
-      "raw_term": "卡米蒂",
-      "suspected_term": "卡米地（卡米地喜劇俱樂部）",
-      "timestamp": "[01:08]"
-    },
-    {
-      "note": "主持人提及最喜歡的美國單口喜劇演員，ASR 音譯誤差。",
-      "raw_term": "Belle Burr",
-      "suspected_term": "Bill Burr",
-      "timestamp": "[03:20]"
-    },
-    {
       "note": "主持人並列提及喜歡的單口喜劇演員，無法 100% 確定是否為 Ali Wong 或其他名稱相近的喜劇演員，建議回聽確認。",
       "raw_term": "Thea Wong",
       "suspected_term": "Ali Wong / Thea Vidale（待回聽確認）",
@@ -93,42 +81,6 @@
       "raw_term": "Bell的總監",
       "suspected_term": "待回聽確認（人名或特定職稱）",
       "timestamp": "[05:31]"
-    },
-    {
-      "note": "與 Hedge Fund 並列提及出報告的機構類型，應為英文金融術語 Buy-side 音譯誤辨。",
-      "raw_term": "Bisite",
-      "suspected_term": "Buy-side（買方機構）",
-      "timestamp": "[15:52]"
-    },
-    {
-      "note": "重電電網類股語境（提及一兩年前每個人手上都有），為同音誤辨。",
-      "raw_term": "華晨",
-      "suspected_term": "華城 (1519)",
-      "timestamp": "[18:35]"
-    },
-    {
-      "note": "談及 NVIDIA 伺服器代工從緯創拉進鴻海體系時提及，「紅白」與「Ingresses」應指鴻海旗下鴻佰科技（Ingrasys）。",
-      "raw_term": "紅白，Ingresses",
-      "suspected_term": "鴻佰，Ingrasys",
-      "timestamp": "[19:27]"
-    },
-    {
-      "note": "對應前一句的 GaN 與 SiC，為「氮化鎵、碳化矽」同音誤辨。",
-      "raw_term": "氮化加碳化矽",
-      "suspected_term": "氮化鎵、碳化矽",
-      "timestamp": "[22:34]"
-    },
-    {
-      "note": "功率半導體大型 IDM 廠商語境，同音誤辨。",
-      "raw_term": "英飛聯",
-      "suspected_term": "英飛凌（Infineon）",
-      "timestamp": "[23:10]"
-    },
-    {
-      "note": "伺服器粗電源線材語境，英文名詞應為 Power Whip（中文常譯電源鞭）。",
-      "raw_term": "powerwhip / 電源邊",
-      "suspected_term": "Power Whip / 電源鞭",
-      "timestamp": "[23:49]"
     },
     {
       "note": "聽眾推薦 Athletics 樂團兩張專輯的寶藏單曲名，無法從上下文 100% 確定實際英文歌名。",
@@ -143,22 +95,10 @@
       "timestamp": "[42:08]"
     },
     {
-      "note": "討論市場對軟硬體產業未來五年複合成長率預期，為英文縮寫 CAGR 音譯誤辨。",
-      "raw_term": "Kager",
-      "suspected_term": "CAGR（年複合成長率）",
-      "timestamp": "[45:05]"
-    },
-    {
       "note": "主持人敘述二寶就醫遇到呂醫師與施醫師的醫療機構名稱，ASR 辨識為「陌生」，建議回聽確認實際院所名稱。",
       "raw_term": "陌生",
       "suspected_term": "待回聽確認（可能為醫院/診所名稱）",
       "timestamp": "[47:49]"
-    },
-    {
-      "note": "與「Fab 廠長、處長」並列之科技業公司俗稱，推測為「豬屎屋」（IC 設計公司俗稱）。",
-      "raw_term": "豬食屋",
-      "suspected_term": "豬屎屋（IC 設計公司俗稱）",
-      "timestamp": "[50:28]"
     },
     {
       "note": "談及與朋友出國拿的物品或參與的球類活動，無法從上下文確定確切詞彙。",

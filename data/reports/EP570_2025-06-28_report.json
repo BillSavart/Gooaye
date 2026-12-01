@@ -106,76 +106,10 @@
   ],
   "review_terms": [
     {
-      "note": "AWS Computex 活動出席的台灣伺服器代工廠，應為同音誤辨。",
-      "raw_term": "音業達",
-      "suspected_term": "英業達",
-      "timestamp": "[00:54]"
-    },
-    {
-      "note": "AWS 雲端與 AI 伺服器供應鏈大廠，應為同音誤辨。",
-      "raw_term": "微影",
-      "suspected_term": "緯穎",
-      "timestamp": "[00:54]"
-    },
-    {
-      "note": "台灣科技電子製造廠高層代表，應為同音誤辨。",
-      "raw_term": "加斯達",
-      "suspected_term": "佳世達",
-      "timestamp": "[00:54]"
-    },
-    {
       "note": "節目專屬註冊推廣連結名稱，ASR 辨識為「職男小五」，建議確認官方活動字樣是否為「直男小五」或「直男小吳」。",
       "raw_term": "職男小五",
       "suspected_term": "直男小五",
       "timestamp": "[01:51]"
-    },
-    {
-      "note": "AWS 旗下自研 AI 晶片設計部門 Annapurna Labs。",
-      "raw_term": "Anapurna",
-      "suspected_term": "Annapurna",
-      "timestamp": "[02:25]"
-    },
-    {
-      "note": "晶片設計完後送交台積電生產與封裝，應為 TSMC 漏聽尾音。",
-      "raw_term": "TSN",
-      "suspected_term": "TSMC",
-      "timestamp": "[02:27]"
-    },
-    {
-      "note": "與 PCB 廠商並列用於製作伺服器主機板，應為銅箔基板 CCL。",
-      "raw_term": "CCR",
-      "suspected_term": "CCL",
-      "timestamp": "[02:30]"
-    },
-    {
-      "note": "Rockstar 經典遊戲《Red Dead Redemption 2》中文譯名。",
-      "raw_term": "辟邪狂殺2",
-      "suspected_term": "碧血狂殺2",
-      "timestamp": "[03:28]"
-    },
-    {
-      "note": "近期熱門遊戲《Clair Obscur: Expedition 33》中文譯名。",
-      "raw_term": "三三原生隊",
-      "suspected_term": "33號遠征隊",
-      "timestamp": "[07:21]"
-    },
-    {
-      "note": "台灣興櫃市場近日全面噴發的強勢飆股。",
-      "raw_term": "新櫃 / 鬼谷",
-      "suspected_term": "興櫃 / 鬼股",
-      "timestamp": "[09:16]"
-    },
-    {
-      "note": "美股市場五月賣股的傳統諺語。",
-      "raw_term": "sell it man, go away",
-      "suspected_term": "Sell in May and go away",
-      "timestamp": "[10:36]"
-    },
-    {
-      "note": "K 線技術型態用語，指先前預判下影線低點跌破。",
-      "raw_term": "仙人植入",
-      "suspected_term": "仙人指路",
-      "timestamp": "[11:32]"
     },
     {
       "note": "ASR 低信心片段且明顯語意不通，上下文為 Robotaxi 在美國奧斯汀路口行駛猶豫、卡住或失誤，建議人工回聽確認原詞。",
@@ -184,76 +118,10 @@
       "timestamp": "[16:57]"
     },
     {
-      "note": "指市場過度放大負面事件所造成的股價回檔（前段 [18:29] 已正確辨識為 dip）。",
-      "raw_term": "deep",
-      "suspected_term": "dip",
-      "timestamp": "[19:50]"
-    },
-    {
-      "note": "Tesla 供應鏈拉貨品項，應為車用功率半導體與車用零組件。",
-      "raw_term": "功力半導體 / 持有零組件",
-      "suspected_term": "功率半導體 / 車用零組件",
-      "timestamp": "[21:20]"
-    },
-    {
-      "note": "半導體整合元件製造商（與工業、工控復甦搭配提及）。",
-      "raw_term": "IDN",
-      "suspected_term": "IDM",
-      "timestamp": "[21:54]"
-    },
-    {
-      "note": "Tesla 高性能三馬達旗艦車款，前段誤寫為 Plate，後段誤寫為 Play。",
-      "raw_term": "Model X Plate / Play",
-      "suspected_term": "Model X Plaid",
-      "timestamp": "[23:18]"
-    },
-    {
-      "note": "Alphabet 旗下使用多感測器方案的自駕車對手，語境與 Tesla 純視覺對比。",
-      "raw_term": "vamo",
-      "suspected_term": "Waymo",
-      "timestamp": "[24:36]"
-    },
-    {
-      "note": "QA 聽眾提及自 2021 年聽節目買進並經歷分拆創新高的標的，語音誤將「輝達」辨識為「回答」、將「新高高」辨識為「費高高」。",
-      "raw_term": "回答 / 費高高",
-      "suspected_term": "輝達 / 新高高",
-      "timestamp": "[29:14]"
-    },
-    {
-      "note": "Rage Against the Machine 知名歌曲名稱。",
-      "raw_term": "Killing The Name",
-      "suspected_term": "Killing in the Name",
-      "timestamp": "[39:17]"
-    },
-    {
-      "note": "研究生碩士班論文口試。",
-      "raw_term": "受班口試",
-      "suspected_term": "碩班口試",
-      "timestamp": "[41:34]"
-    },
-    {
       "note": "冰島搖滾樂團 Kaleo（[42:19] 後段拼寫正確），另《USA Today》為聽眾提及歌曲，建議確認原曲名。",
       "raw_term": "Caleo",
       "suspected_term": "Kaleo",
       "timestamp": "[42:08]"
-    },
-    {
-      "note": "義大利搖滾歌手，此處出現在 ASR 低信心片段中（[43:10]），經上下文核對拼寫與東京演唱會資訊符合，仍列供複查。",
-      "raw_term": "Damiano David",
-      "suspected_term": "Damiano David",
-      "timestamp": "[43:10]"
-    },
-    {
-      "note": "嬰幼兒托育機構，前段 [39:29] 亦誤聽為「拖音中心」。",
-      "raw_term": "投影中心 / 拖音中心",
-      "suspected_term": "托嬰中心",
-      "timestamp": "[42:37]"
-    },
-    {
-      "note": "出現於 ASR 低信心片段（[45:01]），前文為 Shake Shack，此處為口語簡稱或漏聽 Shack。",
-      "raw_term": "Shake",
-      "suspected_term": "Shake Shack",
-      "timestamp": "[45:01]"
     }
   ],
   "sections": [

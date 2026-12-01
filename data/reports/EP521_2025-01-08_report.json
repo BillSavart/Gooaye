@@ -136,28 +136,10 @@
   ],
   "review_terms": [
     {
-      "note": "語境為群聯電子切入地端 AI 模型微調之解決方案，高度懷疑為「aiDAPTIV+」遭 ASR 誤轉為英文單字 Adaptive。",
-      "raw_term": "Adaptive",
-      "suspected_term": "aiDAPTIV+（群聯 AI 方案）",
-      "timestamp": "[10:49]"
-    },
-    {
-      "note": "語境為「左邊的 Blackwell GPU 應該全部就是 NVZ 的東西」，疑為「NV」或「NV 自己的」誤聽。",
-      "raw_term": "NVZ",
-      "suspected_term": "NV / NV 自己的",
-      "timestamp": "[12:59]"
-    },
-    {
       "note": "附帶低信心提示（RTX 50 等詞信心度極低且逐字稿出現三次重複句），後文 [15:46] 亦出現「GB10多」與「20多」，需回聽確認實際所指之 Blackwell 晶片代號簡稱（如 GB20x/B20x）。",
       "raw_term": "B20多",
       "suspected_term": "GB20x / B20x（消費級 Blackwell 晶片）",
       "timestamp": "[13:30]"
-    },
-    {
-      "note": "附帶低信心提示（ult/O/pl/us 信心度極低），對照後文 [15:11]「Hopper versus Ada Lovelace」可確認為 NVIDIA Ada Lovelace 架構誤聽。",
-      "raw_term": "Adult Oplus",
-      "suspected_term": "Ada Lovelace（GPU 架構）",
-      "timestamp": "[14:00]"
     },
     {
       "note": "語境為「每天跑去賭行一路抱到那種鐵粉」，疑似比喻鐵粉堵人或宗教法會追隨之口語誤聽，需回聽確認原字。",

@@ -103,16 +103,10 @@
       "timestamp": "00:58"
     },
     {
-      "note": "ASR 低信心片段提示 [01:05]「T(0.001)」，「吉尚感謝技」應為火星生技檔期活動名稱（如週年或年中感謝祭）之誤聽。",
-      "raw_term": "吉尚感謝技",
-      "suspected_term": "（品牌感謝祭活動名稱）",
-      "timestamp": "01:05"
-    },
-    {
-      "note": "ASR 低信心片段提示 [06:00]「幾(0.0)」，文中 [06:00]、[08:23]、[30:22] 多次出現「音樂員」，依 [02:25]、[04:58] 前後文應為「營業員」。",
-      "raw_term": "音樂員",
-      "suspected_term": "營業員",
-      "timestamp": "06:00"
+      "note": "活動屬於品牌感謝祭，前兩字仍待核對。",
+      "raw_term": "吉尚感謝祭",
+      "suspected_term": "活動正式名稱（待確認）",
+      "timestamp": "[01:05]"
     },
     {
       "note": "原句「在AP4也就是Hardware 4.0的時候，是在三星的巴奈」，疑似台語或簡稱「8奈（8奈米）」或三星特定製程節點誤聽，無法由上下文 100% 確定。",
@@ -121,40 +115,10 @@
       "timestamp": "11:09"
     },
     {
-      "note": "電動車與 RoboTaxi 成長率語境下，「Kegel」應為財經英文縮寫 CAGR（年複合成長率）之諧音誤辨。",
-      "raw_term": "Kegel",
-      "suspected_term": "CAGR（年複合成長率）",
-      "timestamp": "11:46"
-    },
-    {
       "note": "原句「聽說你們那個單下了幾個ME這樣」，推測為晶片數百萬顆（M / Million）或特定量詞縮寫，建議回聽確認。",
       "raw_term": "幾個ME",
       "suspected_term": "幾個 M（百萬顆 / Million）",
       "timestamp": "12:38"
-    },
-    {
-      "note": "ASR 低信心片段提示 [13:56]「裡面,(0.005)」，語境指台積電在所有晶圓代工廠中表現最佳，「方局」應為 Foundry 之音譯誤辨。",
-      "raw_term": "方局",
-      "suspected_term": "Foundry（晶圓代工廠）",
-      "timestamp": "13:56"
-    },
-    {
-      "note": "PCB 上游材料（銅箔基板、玻纖布）炒作語境下，「拾音布」應為高頻高速材料「石英布」。",
-      "raw_term": "拾音布",
-      "suspected_term": "石英布",
-      "timestamp": "19:37"
-    },
-    {
-      "note": "AI 伺服器先進封裝語境下，Chip-on-weather-on-substrate 應為 Chip-on-Wafer-on-Substrate (CoWoS)，Co-op 對應後文 OP (On PCB) 應指 CoWoP。",
-      "raw_term": "Co-op / COOLS-R / COOLS-L",
-      "suspected_term": "CoWoP / CoWoS-R / CoWoS-L",
-      "timestamp": "19:46"
-    },
-    {
-      "note": "均熱片上蓋語境中，「建設」應為散熱股「健策」，「Lead / Leadless」應為「Lid / Lidless」。",
-      "raw_term": "Lead / Leadless / 建設",
-      "suspected_term": "Lid / Lidless / 健策",
-      "timestamp": "23:49"
     },
     {
       "note": "提供 SLP 超薄銅箔 MicroThin 之日本廠商，通常簡稱三井金屬或三井金屬礦業，建議確認精確譯名。",
@@ -163,28 +127,10 @@
       "timestamp": "25:01"
     },
     {
-      "note": "前段 CoW 與後段 oS 封測廠語境中，「台積電跟Spiel」應為矽品（SPIL），「Encore封裝廠」應為艾克爾（Amkor）。",
-      "raw_term": "Spiel / Encore",
-      "suspected_term": "SPIL（矽品）/ Amkor（艾克爾）",
-      "timestamp": "26:35"
-    },
-    {
-      "note": "ASR 低信心片段提示 [26:53]「或者(0.001)」，ODM/OEM 代工集團語境下應為鴻海（Foxconn）與緯創（Wistron）。",
-      "raw_term": "Foxtrong / Widstrong / 偽創",
-      "suspected_term": "Foxconn（鴻海）/ Wistron（緯創）",
-      "timestamp": "26:53"
-    },
-    {
       "note": "主持人提及近期玩的「上餐廳」玩法手遊「中二」，疑似《棕色塵埃2》（簡稱棕二）之同音誤辨，無法由上下文 100% 確定。",
       "raw_term": "中二",
       "suspected_term": "棕色塵埃2（棕二）",
       "timestamp": "39:11"
-    },
-    {
-      "note": "ASR 低信心片段提示 [46:25]「然後(0.002)」，結合「太空探險模擬器、22分鐘時間循環伏筆」特徵判斷應為《Outer Wilds》（星際拓荒）。",
-      "raw_term": "Alter Wells / Auto Wiles",
-      "suspected_term": "Outer Wilds（星際拓荒）",
-      "timestamp": "46:25"
     }
   ],
   "sections": [

@@ -77,24 +77,6 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "語境為 DeepSeek V3 發布後許多企業在財報電話會議中提及，前後文應指財報電話會議（Earnings Call）。",
-      "raw_term": "Earnings Code",
-      "suspected_term": "Earnings Call",
-      "timestamp": "[06:42]"
-    },
-    {
-      "note": "語境為在講 Cloudflare（美股代號 NET）財報電話會議對邊緣推論的看法，後段 [07:42] 亦正確出現 Cloudflare。",
-      "raw_term": "Calfair",
-      "suspected_term": "Cloudflare",
-      "timestamp": "[06:44]"
-    },
-    {
-      "note": "前文提及市場資金往邊緣運算與地端部署移動的動機，同音誤辨為「右翼 / 右鷹」，應為「誘因」。",
-      "raw_term": "右翼 / 右鷹",
-      "suspected_term": "誘因",
-      "timestamp": "[11:34]"
-    },
-    {
       "note": "語境為晶片與 IC 設計部位（搭配 Marvell、Broadcom），但「Chipset 的軟體」搭配略不自然，疑似為「Chipset 的廠」或「Chipset 的設計」之 ASR 誤辨，建議回聽確認。",
       "raw_term": "Chipset 的軟體",
       "suspected_term": "待確認（疑為 Chipset 的廠／相關標的）",
@@ -107,12 +89,6 @@
       "timestamp": "[17:54]"
     },
     {
-      "note": "緊接提及「這些公司要開始去做回購的一個階段」，且後文 [23:07] 使用「repurchase」，故應為 Stock Repurchase（股票回購）之誤聽。",
-      "raw_term": "Stock Review",
-      "suspected_term": "Stock Repurchase",
-      "timestamp": "[19:16]"
-    },
-    {
       "note": "半導體供給與上海廠專家會議語境，談及晶片片數、產能與出貨/設計定案，疑似為「CoWoS 片數」、「產能規劃／產能配額」與「tape out」，建議人工回聽確認。",
       "raw_term": "coax / 產能貴 / tap out",
       "suspected_term": "CoWoS / 產能規劃 / tape out",
@@ -123,12 +99,6 @@
       "raw_term": "IDM",
       "suspected_term": "OEM（或原詞 IDM）",
       "timestamp": "[32:56]"
-    },
-    {
-      "note": "聽眾提及夢境中兩段人名，但主委在 [42:55] 回應時明確指出「看我兒子超級閉俗、非常內向」，且節目中其兒子名為諾亞（Noah），故此處 LORA 極可能是受前一位聽眾媽媽名 LORA 影響而將「Noah（諾亞）」誤聽為 LORA。",
-      "raw_term": "LORA（拿麥克風互動者）",
-      "suspected_term": "Noah（諾亞）",
-      "timestamp": "[42:15]"
     },
     {
       "note": "談及朋友出國念語言學校時帶點玩笑猜測的俚語，疑似「去泡妹／去跑趴」等口語誤聽，因涉及非正式俚語無法 100% 確定原詞，建議回聽確認。",

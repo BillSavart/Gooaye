@@ -143,24 +143,6 @@
       "timestamp": "[10:21]"
     },
     {
-      "note": "語境為說明 Palantir Ontology 與 RAG 資料串接處理，ASR 極可能將 AI 技術專有名詞「向量化（Vectorization）」誤辨為「相應化」。",
-      "raw_term": "透過相應化的方式串聯",
-      "suspected_term": "透過向量化的方式串聯",
-      "timestamp": "[19:57]"
-    },
-    {
-      "note": "ASR 低信心提示片段（CO 信心度 0.081），語境為台積電先進封裝與晶圓月產能，「COAS」應為「CoWoS」，「Wi-Fi per month」應為「wafer per month (WPM)」。",
-      "raw_term": "COAS 現在看到的這個 Wi-Fi per month",
-      "suspected_term": "CoWoS 現在看到的這個 wafer per month",
-      "timestamp": "[23:12]"
-    },
-    {
-      "note": "引用知名投資名言「買在很貴的價格就是壞投資」，應為橡樹資本創辦人 Howard Marks（霍華德·馬克斯）。",
-      "raw_term": "Harvard Marx",
-      "suspected_term": "Howard Marks",
-      "timestamp": "[26:01]"
-    },
-    {
       "note": "ASR 低信心提示片段（信心度 0.03-0.24），主持人以方言腔調戲劇化模仿替聽眾討公道或教訓欺詐母親，原詞「安法 / 老人公法 / 吊架勒」為 ASR 音譯亂碼，需回聽確認。",
       "raw_term": "阿聰哥 阿狗的老人公法你知不知你又要用你安法安 安 饒恕吶 吊架勒",
       "suspected_term": "待確認（疑似台語或客語腔戲劇化模仿對白）",
@@ -189,12 +171,6 @@
       "raw_term": "原名阿測是孟安",
       "suspected_term": "原名阿哲 / 孟恭粉（待確認聽眾 ID）",
       "timestamp": "[43:31]"
-    },
-    {
-      "note": "聽眾推薦林口文化三路烤玉米店家，「餅酥」極可能為知名連鎖品牌「炳叔烤玉米」之 ASR 同音誤辨。",
-      "raw_term": "餅酥烤玉米",
-      "suspected_term": "炳叔烤玉米",
-      "timestamp": "[46:40]"
     }
   ],
   "sections": [

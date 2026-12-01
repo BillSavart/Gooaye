@@ -121,18 +121,6 @@
   ],
   "review_terms": [
     {
-      "note": "NordVPN 的威脅防護功能應為「Threat Protection」，ASR 辨識為 Flat Protection。",
-      "raw_term": "Flat Protection",
-      "suspected_term": "Threat Protection",
-      "timestamp": "[00:13]"
-    },
-    {
-      "note": "語境為法人機構（壽險、智銀、大資），應指證券「自營」商或自營部。",
-      "raw_term": "智銀",
-      "suspected_term": "自營",
-      "timestamp": "[15:09]"
-    },
-    {
       "note": "語境為蘋果摺疊機面板由 Samsung 供應、後續可能加入 LGA，極可能指韓系面板廠「LGD (LG Display)」，建議回聽確認。",
       "raw_term": "LGA",
       "suspected_term": "LGD (LG Display)",
@@ -143,18 +131,6 @@
       "raw_term": "MTI的T-V1",
       "suspected_term": "MTIA T-V1 / MTIA v1",
       "timestamp": "[20:15]"
-    },
-    {
-      "note": "台系伺服器組裝代工廠語境，[19:28] 與 [23:44] 兩度辨識為 ODN，應為「ODM」。",
-      "raw_term": "ODN",
-      "suspected_term": "ODM",
-      "timestamp": "[19:28]"
-    },
-    {
-      "note": "語境為輝達 AI 伺服器重啟放量，對應 [14:19] 段落，應為「GB200」與「Ramp up」。",
-      "raw_term": "GV兩部機 / RAM上去",
-      "suspected_term": "GB200 / Ramp up",
-      "timestamp": "[19:50]"
     },
     {
       "note": "語境為「軟銀的 ENR 期喔。這個用一個非常中二的取名喔」，極可能指軟銀 AI 晶片計畫代號「Izanagi（伊邪那岐）」，無法單憑字面確定，建議回聽確認。",
@@ -175,24 +151,6 @@
       "timestamp": "[24:53]"
     },
     {
-      "note": "語境為旺宏在任天堂卡帶上的記憶體，分別對應「NOR Flash」、「ROM (Read-Only Memory)」與「任天堂 (Nintendo)」。",
-      "raw_term": "Nord Flash / Re-only Memory / Lintang",
-      "suspected_term": "NOR Flash / Read-Only Memory / 任天堂",
-      "timestamp": "[25:04]"
-    },
-    {
-      "note": "語境為玩過後起心動念想投資工作室的遊戲，應為國產武俠遊戲《活俠傳》。",
-      "raw_term": "火俠",
-      "suspected_term": "活俠傳",
-      "timestamp": "[27:58]"
-    },
-    {
-      "note": "對應低信心片段，[28:13] 與 [49:06] 分別辨識為 GRUG 與 Grak，依馬斯克 AI 與聊色/算數語境應為「Grok」。",
-      "raw_term": "GRUG / Grak",
-      "suspected_term": "Grok",
-      "timestamp": "[28:13]"
-    },
-    {
       "note": "對應低信心提示詞（原提示低信心詞為「軍」），屬聽眾自稱「萬華金盃冠軍」，建議確認是否為咖啡賽事「金杯獎」或綽號。",
       "raw_term": "金盃冠軍",
       "suspected_term": "金杯冠軍",
@@ -203,36 +161,6 @@
       "raw_term": "爪小 / 移動爪小機",
       "suspected_term": "尻尻 / 移動尻尻機",
       "timestamp": "[41:37]"
-    },
-    {
-      "note": "對應低信心片段提示，文意為人成長後比較不會那麼憤世嫉俗（cynical），「隨著年輕人」極可能為「隨著年紀（增長）」之誤聽。",
-      "raw_term": "隨著年輕人",
-      "suspected_term": "隨著年紀增長",
-      "timestamp": "[44:06]"
-    },
-    {
-      "note": "對應低信心片段，語境為點外送茶「照片波霸，結果來了一對 ACE」，應指身材「A 罩杯 (A's / A cup)」。",
-      "raw_term": "一對ACE / 一對Ace",
-      "suspected_term": "一對 A 罩杯 (A's)",
-      "timestamp": "[45:23]"
-    },
-    {
-      "note": "與 Miyazaki（宮崎英高）法環並稱的新作，應為《艾爾登法環：黑夜君臨》英文副標「Nightreign」。",
-      "raw_term": "Night Rain",
-      "suspected_term": "Nightreign",
-      "timestamp": "[48:18]"
-    },
-    {
-      "note": "與《Nightreign》並列討論的熱門遊戲，應指法國團隊作品《光與影：33號遠征隊》（簡稱 33 遠征隊）。",
-      "raw_term": "三三緣",
-      "suspected_term": "33號遠征隊（33遠征）",
-      "timestamp": "[48:39]"
-    },
-    {
-      "note": "語境為 AI 模型數有幾個 r 的經典測試題，應為「Strawberry」。",
-      "raw_term": "Sorberry",
-      "suspected_term": "Strawberry",
-      "timestamp": "[49:31]"
     }
   ],
   "sections": [

@@ -97,12 +97,6 @@
       "timestamp": "[00:18]"
     },
     {
-      "note": "業配段落提及溫和草本成分，「企業家」明顯為同音誤聽，高機率為「南非醉茄加漢方草本」。",
-      "raw_term": "南非最企業家漢方草本",
-      "suspected_term": "南非醉茄加漢方草本",
-      "timestamp": "[00:55]"
-    },
-    {
       "note": "提及推出《尼爾：自動人形》（尼歐託馬塔）2B 公仔的合作方，疑為日本老牌人形品牌「吉德大光（吉德）」，建議確認名稱與聯名細節。",
       "raw_term": "吉德大光",
       "suspected_term": "吉德大光（人形模型品牌）",
@@ -113,12 +107,6 @@
       "raw_term": "NCNT",
       "suspected_term": "NCT（Non-China, Non-Taiwan）",
       "timestamp": "[16:08]"
-    },
-    {
-      "note": "談論蘋果毛利受創後要「從自己的供應鏈身上去做沙漏」，疑為台語財經俗語「殺肉」或「殺價」之誤聽。",
-      "raw_term": "沙漏",
-      "suspected_term": "殺肉 / 殺價",
-      "timestamp": "[18:49]"
     },
     {
       "note": "聽眾留言暱稱，且 ASR 系統標記為低信心詞（0.0），建議人工核對原 ID 拼寫。",
@@ -133,34 +121,10 @@
       "timestamp": "[35:23]"
     },
     {
-      "note": "聽眾推薦的卡片型錢包防丟器品牌，依產品形態與發音疑為「Chipolo」（Chipolo CARD）之音譯誤聽。",
-      "raw_term": "Triplo卡片",
-      "suspected_term": "Chipolo 卡片（防丟器）",
-      "timestamp": "[40:30]"
-    },
-    {
-      "note": "推薦比佛利山莊以龍蝦義大利麵聞名的餐廳，高機率為知名希臘海鮮餐廳「Avra Beverly Hills」之拼寫誤差。",
-      "raw_term": "Evra Beverly Hills",
-      "suspected_term": "Avra Beverly Hills",
-      "timestamp": "[41:39]"
-    },
-    {
-      "note": "推薦比佛利山莊餐廳（提及 Taylor Swift 去吃過且對小孩友善），應為名廚 Wolfgang Puck 旗下餐廳「Spago」。",
-      "raw_term": "Spargo",
-      "suspected_term": "Spago",
-      "timestamp": "[41:48]"
-    },
-    {
       "note": "聽眾對老婆的愛稱（「南崁〇〇〇」，常見如某女星綽號），屬嚴重同音誤聽且無法從上下文還原。",
       "raw_term": "難砍車會儀",
       "suspected_term": "南崁（某女星/綽號，待回聽）",
       "timestamp": "[43:35]"
-    },
-    {
-      "note": "談及 2022 年供應鏈與庫存問題時「覺得說 CPJOE 的一些操作沒有做好」，發音與語境高度疑為前美國總統拜登綽號「Sleepy Joe」。",
-      "raw_term": "CPJOE",
-      "suspected_term": "Sleepy Joe（拜登）",
-      "timestamp": "[47:41]"
     }
   ],
   "sections": [

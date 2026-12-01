@@ -76,52 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "Radiohead 官方售票與註冊系統名稱，ASR 音近誤辨",
-      "raw_term": "wayshq",
-      "suspected_term": "W.A.S.T.E. HQ (Waste HQ)",
-      "timestamp": "01:34"
-    },
-    {
-      "note": "歌手姓名同音誤辨",
-      "raw_term": "Terrace Swift",
-      "suspected_term": "Taylor Swift",
-      "timestamp": "03:13"
-    },
-    {
-      "note": "Oasis 樂團兄弟姓氏同音誤辨",
-      "raw_term": "Garrett兄弟",
-      "suspected_term": "Gallagher 兄弟",
-      "timestamp": "04:19"
-    },
-    {
-      "note": "歌手姓名同音誤辨",
-      "raw_term": "江會",
-      "suspected_term": "江蕙",
-      "timestamp": "05:50"
-    },
-    {
-      "note": "依滑手機看小作文語境推測為社群平台 Threads",
-      "raw_term": "FREZ",
-      "suspected_term": "Threads",
-      "timestamp": "08:25"
-    },
-    {
-      "note": "依輝達晶片封裝語境應為台積電先進封裝 CoWoS",
-      "raw_term": "CoreOS",
-      "suspected_term": "CoWoS",
-      "timestamp": "10:28"
-    },
-    {
       "note": "近期爆紅 AI 圖像模型/應用名稱，需確認原文空格與大小寫",
       "raw_term": "NanoBanana",
       "suspected_term": "Nano Banana",
       "timestamp": "11:13"
-    },
-    {
-      "note": "語境對應 NAND 記憶體，應為 DRAM",
-      "raw_term": "DRAIN",
-      "suspected_term": "DRAM",
-      "timestamp": "14:35"
     },
     {
       "note": "語境指避免套在山頂的停損或防線紀律，詞彙疑似誤辨建議人工回聽確認",
@@ -130,100 +88,16 @@
       "timestamp": "17:37"
     },
     {
-      "note": "日本 NAND 記憶體大廠同音誤辨",
-      "raw_term": "凱霞",
-      "suspected_term": "鎧俠 (Kioxia)",
-      "timestamp": "17:46"
-    },
-    {
-      "note": "國巨曾發動跨國收購之日本芝浦電子同音誤辨",
-      "raw_term": "支普",
-      "suspected_term": "芝浦 (Shibaura)",
-      "timestamp": "18:30"
-    },
-    {
-      "note": "國巨集團曾併購或持股之台灣 PMIC 廠同音誤辨",
-      "raw_term": "勵志",
-      "suspected_term": "力智 (6719)",
-      "timestamp": "19:03"
-    },
-    {
-      "note": "偏中資背景之 PMIC 廠商同音誤辨",
-      "raw_term": "希莉姐",
-      "suspected_term": "矽力-KY (矽力杰)",
-      "timestamp": "19:08"
-    },
-    {
-      "note": "低信心詞提示處，依 DC-to-DC 電源架構語境應為資料中心與 TLVR 電感",
-      "raw_term": "Delta Center / TVLR電感",
-      "suspected_term": "Data Center / TLVR 電感",
-      "timestamp": "19:42"
-    },
-    {
-      "note": "茂達持股 40% 多之 MOSFET 子公司同音誤辨",
-      "raw_term": "大宗",
-      "suspected_term": "大中 (6435)",
-      "timestamp": "21:41"
-    },
-    {
-      "note": "國巨董事長姓名誤辨（後段 32:07 則作「泰銘」）",
-      "raw_term": "陳太平",
-      "suspected_term": "陳泰銘",
-      "timestamp": "21:48"
-    },
-    {
-      "note": "昔日日月光併購案標的同音誤辨",
-      "raw_term": "戲品",
-      "suspected_term": "矽品",
-      "timestamp": "22:55"
-    },
-    {
       "note": "聽眾提及買進 2345（智邦），不確定為綽號「阿邦」誤辨或口語稱呼",
       "raw_term": "阿通",
       "suspected_term": "阿邦 / 智邦 (2345)",
       "timestamp": "24:59"
     },
     {
-      "note": "依角色「夏侯蘭」確認為國產遊戲《活俠傳》",
-      "raw_term": "火蝦",
-      "suspected_term": "活俠傳",
-      "timestamp": "25:42"
-    },
-    {
-      "note": "軟體新創產業名詞同音誤辨",
-      "raw_term": "SARS新創",
-      "suspected_term": "SaaS 新創",
-      "timestamp": "26:40"
-    },
-    {
-      "note": "語境為老闆出資金給交易員操作抽成，應為代操",
-      "raw_term": "代償",
-      "suspected_term": "代操",
-      "timestamp": "28:11"
-    },
-    {
-      "note": "語境為保證金回充可再多買，應為股票期貨（股期）",
-      "raw_term": "股息",
-      "suspected_term": "股期 (股票期貨)",
-      "timestamp": "37:41"
-    },
-    {
       "note": "引述「基因的力量」貼文作者名，無法從上下文 100% 確定真實姓名或粉專名",
       "raw_term": "蔡餘恩大大芳迷",
       "suspected_term": "未明（待回聽確認人名/粉專名）",
       "timestamp": "42:56"
-    },
-    {
-      "note": "網路知名人物胡漢龑之外號同音誤辨",
-      "raw_term": "珠北吊車王",
-      "suspected_term": "竹北吊車大王",
-      "timestamp": "44:34"
-    },
-    {
-      "note": "語境談及有孩子前曾有想死的念頭，應為英文 suicidal",
-      "raw_term": "Sidle",
-      "suspected_term": "suicidal",
-      "timestamp": "47:54"
     },
     {
       "note": "童年麥當勞薯條故事中同學喊的詞語，疑似人名或台語諧音誤辨，待回聽確認",

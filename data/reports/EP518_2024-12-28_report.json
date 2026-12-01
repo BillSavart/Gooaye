@@ -76,28 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "低信心提示片段，前段剛聊完桌遊 D&D，此處轉為討論電影選角與角色設定的 DEI 爭議，應為 DEI 誤辨。",
-      "raw_term": "DND / DI",
-      "suspected_term": "DEI (多元、平等與包容)",
-      "timestamp": "[02:20]"
-    },
-    {
       "note": "對比 Apple Vision Pro 價格約十分之一且能做到類似功能的頭盔，語音上疑似將 Quest 或 Meta Quest 誤辨為 RQ，建議回聽確認。",
       "raw_term": "RQ",
       "suspected_term": "Meta Quest (或 Quest)",
       "timestamp": "[10:25]"
-    },
-    {
-      "note": "低信心提示片段，討論模型訓練資料來源，應為 GPT-4。",
-      "raw_term": "GT4",
-      "suspected_term": "GPT-4",
-      "timestamp": "[11:20]"
-    },
-    {
-      "note": "語境為對標 Tesla 德州超級叢集所訓練的模型，應為 xAI 的 Grok。",
-      "raw_term": "Gurk",
-      "suspected_term": "Grok",
-      "timestamp": "[12:55]"
     },
     {
       "note": "與 Claude 3.5、Llama 3.1 405B 並列比較的閉源模型，疑似為 GPT-4o（4o）誤辨，建議回聽確認。",
@@ -106,94 +88,10 @@
       "timestamp": "[13:45]"
     },
     {
-      "note": "Anthropic 旗下模型，為同音誤辨。",
-      "raw_term": "Cloud 3.5",
-      "suspected_term": "Claude 3.5",
-      "timestamp": "[13:55]"
-    },
-    {
-      "note": "OpenAI 月費約新台幣 6,000 元之高階訂閱方案，應為小寫 o1 Pro。",
-      "raw_term": "O1 Pro",
-      "suspected_term": "o1 Pro",
-      "timestamp": "[14:10]"
-    },
-    {
-      "note": "討論科技巨頭未來資本支出是否因低成本模型而受影響，應為 CAPEX。",
-      "raw_term": "KPX",
-      "suspected_term": "CAPEX (資本支出)",
-      "timestamp": "[16:28]"
-    },
-    {
-      "note": "討論部位風控調整，應為移動停利／停損 Trailing Stop。",
-      "raw_term": "Train Stop",
-      "suspected_term": "Trailing Stop",
-      "timestamp": "[17:38]"
-    },
-    {
-      "note": "討論 DeepSeek 與 GPT-4o 訓練成本（600 萬美元 vs 1 億美元），「枚」為台灣財經口語常用「鎂」（美元）的同音誤辨。",
-      "raw_term": "600萬枚 / 1億枚",
-      "suspected_term": "600萬鎂(美元) / 1億鎂(美元)",
-      "timestamp": "[19:40]"
-    },
-    {
-      "note": "估計訓練 GPT-4o 級別模型需 1 億美元的公司創辦人，應為 Anthropic。",
-      "raw_term": "Enthropic",
-      "suspected_term": "Anthropic",
-      "timestamp": "[19:42]"
-    },
-    {
-      "note": "預估未來四五年入局頂級模型需投資千億美元的 Oracle 創辦人，應為 Larry Ellison（艾利森）。",
-      "raw_term": "Oracle的FounderAlyx能",
-      "suspected_term": "Oracle 創辦人 Larry Ellison",
-      "timestamp": "[19:48]"
-    },
-    {
-      "note": "討論未來世代算力與 AI 伺服器架構，應為 NVIDIA GB200 / GB300。",
-      "raw_term": "GP200 GP300",
-      "suspected_term": "GB200 / GB300",
-      "timestamp": "[20:00]"
-    },
-    {
-      "note": "聽眾詢問茂達 (6138) 所屬產業族群，應為電源管理 IC（PMIC）。",
-      "raw_term": "PIMIC",
-      "suspected_term": "PMIC",
-      "timestamp": "[24:05]"
-    },
-    {
-      "note": "聽眾詢問定期定額 0050 轉進期貨，應為台指期。",
-      "raw_term": "臺紙起",
-      "suspected_term": "台指期",
-      "timestamp": "[26:35]"
-    },
-    {
-      "note": "低信心提示片段，主持人明確指出兩者為同價位（20 多美元）買進之持股，分別為資料串流軟體商 Confluent (CFLT) 與 Palantir (PLTR)。",
-      "raw_term": "Confluence / Pentier / Pentline",
-      "suspected_term": "Confluent / Palantir",
-      "timestamp": "[36:57]"
-    },
-    {
       "note": "聽眾請求模仿的聲音角色，與 [44:20]「奧諾亞」疑似皆為「唐老鴨」或「阿諾」，建議回聽確認。",
       "raw_term": "當諾瑪 / 奧諾亞",
       "suspected_term": "唐老鴨 (或阿諾)",
       "timestamp": "[40:30]"
-    },
-    {
-      "note": "低信心提示片段，節目聽眾對主持人的慣用暱稱「直男巧虎」。",
-      "raw_term": "知南巧虎",
-      "suspected_term": "直男巧虎",
-      "timestamp": "[44:37]"
-    },
-    {
-      "note": "討論去棒球打擊場人潮變多的原因，應為日本球星大谷翔平。",
-      "raw_term": "大股香瓶",
-      "suspected_term": "大谷翔平",
-      "timestamp": "[45:55]"
-    },
-    {
-      "note": "聽眾已下訂的 Tesla 高階車款，應為 Model X Plaid。",
-      "raw_term": "Model X Play",
-      "suspected_term": "Model X Plaid",
-      "timestamp": "[49:10]"
     }
   ],
   "sections": [

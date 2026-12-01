@@ -101,12 +101,6 @@
   ],
   "review_terms": [
     {
-      "note": "Easy Life 業配寢具產品名稱，ASR 因同音將「被」辨識為「貝」、將「輕輕」辨識為「青青」。",
-      "raw_term": "十月貝 / 青青十月貝",
-      "suspected_term": "十月被 / 輕輕十月被",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "提及早期老婆訂到的米其林餐廳，「江湖」疑為 ASR 同音誤聽，無法由上下文確定確切店名。",
       "raw_term": "江湖餐廳",
       "suspected_term": "待確認（某米其林星級餐廳名稱）",
@@ -123,18 +117,6 @@
       "raw_term": "蔚來",
       "suspected_term": "待確認（疑為「未來」或某美股 AI Agent 概念股誤聽）",
       "timestamp": "[11:57]"
-    },
-    {
-      "note": "語境為日本東證期貨與台灣掛牌的東證兩倍槓桿 ETF，「正額」為「正2」之同音誤聽。",
-      "raw_term": "東正 / 東正的正額",
-      "suspected_term": "東證 / 東證正2",
-      "timestamp": "[13:02]"
-    },
-    {
-      "note": "上下文為閱讀巴菲特股東信與 Howard Marks 備忘錄並剖析機構持倉報告，應為漏聽「1」的「13F 報告」。",
-      "raw_term": "3F報告",
-      "suspected_term": "13F報告",
-      "timestamp": "[14:04]"
     },
     {
       "note": "與 3596 智易並列為 4 月股災抗跌的避風港標的，「254」疑似漏聽末碼、「法格」音近「華固」，建議回聽確認。",
@@ -159,12 +141,6 @@
       "raw_term": "摳宅版",
       "suspected_term": "IC 載板 / 高階載板（待確認）",
       "timestamp": "[36:52]"
-    },
-    {
-      "note": "聽眾提問代號誤為 MRBL、主持人回答為 Marvel，對應美股邁威爾科技（Marvell Technology, MRVL）。",
-      "raw_term": "MRBL / Marvel",
-      "suspected_term": "MRVL / Marvell",
-      "timestamp": "[48:33]"
     },
     {
       "note": "主持人於減持 Marvell 後提及不再保留的高速傳輸或 ASIC 相關晶片股，EXTRA LABS 與 CRADLE 高度疑似 Astera Labs 與 Credo，ROKKON 則無法確定原詞（疑為博通 Broadcom 或其他晶片廠），須回聽確認。",

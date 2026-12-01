@@ -98,78 +98,6 @@
       "timestamp": "[08:06]"
     },
     {
-      "note": "宏達電董事長應為「王雪紅」，ASR 誤聽為「王雪龍」。",
-      "raw_term": "王雪龍",
-      "suspected_term": "王雪紅",
-      "timestamp": "[10:55]"
-    },
-    {
-      "note": "應為成語「時不我予」，ASR 聽寫為「十步泥雨」。",
-      "raw_term": "十步泥雨",
-      "suspected_term": "時不我予",
-      "timestamp": "[11:08]"
-    },
-    {
-      "note": "可成科技當年將廠房出售予「藍思科技」，ASR 同音誤聽為「藍絲」。",
-      "raw_term": "藍絲",
-      "suspected_term": "藍思（藍思科技）",
-      "timestamp": "[11:24]"
-    },
-    {
-      "note": "宏達電旗下 VR 頭戴裝置品牌為「Vive」，ASR 誤聽為「Vibe」。",
-      "raw_term": "Vibe",
-      "suspected_term": "Vive",
-      "timestamp": "[14:33]"
-    },
-    {
-      "note": "a16z 創辦人應為「Marc Andreessen」，ASR 拼寫略有誤差。",
-      "raw_term": "Mark Andresen",
-      "suspected_term": "Marc Andreessen",
-      "timestamp": "[17:44]"
-    },
-    {
-      "note": "語境為 Meta 開源語言模型「Llama 70B」，ASR 連寫成「Metalama 70B」。",
-      "raw_term": "Metalama 70B",
-      "suspected_term": "Meta Llama 70B",
-      "timestamp": "[19:33]"
-    },
-    {
-      "note": "前後語境討論此事件對 AI 股票的影響，應為「AI股」而非「AIG」。",
-      "raw_term": "AIG",
-      "suspected_term": "AI股",
-      "timestamp": "[20:06]"
-    },
-    {
-      "note": "前文提及 DeepSeek，此處應指「Meta」內部人士發文表示恐慌，ASR 聽寫為「Mela」。",
-      "raw_term": "Mela",
-      "suspected_term": "Meta",
-      "timestamp": "[20:51]"
-    },
-    {
-      "note": "應指 2000 年網路泡沫「Dot-com Bubble」，ASR 聽寫為「Dacom Bubble」。",
-      "raw_term": "Dacom Bubble",
-      "suspected_term": "Dot-com Bubble",
-      "timestamp": "[22:47]"
-    },
-    {
-      "note": "依「綁定停利、設在破底位置下方」語境，應為移動停利「Trailing Stop」，ASR 分別誤聽為「Trading Stop」與「Train Stop」。",
-      "raw_term": "Trading Stop / Train Stop",
-      "suspected_term": "Trailing Stop",
-      "timestamp": "[23:32]"
-    },
-    {
-      "note": "此處有低信心詞且語意略怪，原音推測為「0050現在的費用率」或「0050殺到」。",
-      "raw_term": "0050瞎的費用率",
-      "suspected_term": "0050現在的費用率 / 0050調降費用率",
-      "timestamp": "[27:34]"
-    },
-    {
-      "note": "南極奢華營地公司應為「White Desert」，後文 [30:14] 已正確辨識為 White Desert。",
-      "raw_term": "Wild Desert",
-      "suspected_term": "White Desert",
-      "timestamp": "[29:04]"
-    },
-    {
       "note": "出現低信心提示「氣(0.017)」，後文稱「小型加蓋機車」，此處疑為「全加蓋式」或特定車型詞彙誤聽，無法 100% 確定原詞，建議回聽確認。",
       "raw_term": "氣泉蓋式",
       "suspected_term": "氣密加蓋式 / 全罩加蓋式（待確認）",
@@ -180,18 +108,6 @@
       "raw_term": "領口的孫祺環醫生",
       "suspected_term": "林口的孫醫師（待確認漢字）",
       "timestamp": "[34:19]"
-    },
-    {
-      "note": "語境為台灣知名兒童慈善機構「家扶基金會」，ASR 同音誤寫為「家福」。",
-      "raw_term": "家福",
-      "suspected_term": "家扶",
-      "timestamp": "[37:52]"
-    },
-    {
-      "note": "川普位於佛州的海湖莊園「Mar-a-Lago」音譯俗稱「馬拉狗」。",
-      "raw_term": "馬拉狗",
-      "suspected_term": "Mar-a-Lago（海湖莊園）",
-      "timestamp": "[43:18]"
     },
     {
       "note": "出現低信心提示「东(0.188), 江(0.001), 烤(0.001), 鸡(0.211)」，為聽眾留言暱稱，建議人工確認字面是否準確。",

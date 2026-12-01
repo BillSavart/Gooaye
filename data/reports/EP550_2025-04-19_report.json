@@ -78,54 +78,6 @@
       "timestamp": "[00:11]"
     },
     {
-      "note": "討論輝達伺服器板設計改動時，原放棄的 Socket 架構名稱疑為「Cordelia」之音譯誤辨。",
-      "raw_term": "Cotelia",
-      "suspected_term": "Cordelia",
-      "timestamp": "[08:25]"
-    },
-    {
-      "note": "台積電 Q2 財測成長指標，ASR 將英文 QoQ (Quarter-on-Quarter) 誤辨為 Quadrant Quota 與 quotient on quotient。",
-      "raw_term": "Quadrant Quota",
-      "suspected_term": "QoQ (Quarter-on-Quarter)",
-      "timestamp": "[12:12]"
-    },
-    {
-      "note": "談論 2022 年台積電估值低點時，上下文應為預估「2023 年 (for 2023)」EPS 的 9 到 10 倍，ASR 誤連寫為 42023。",
-      "raw_term": "42023",
-      "suspected_term": "for 2023（2023年預估獲利）",
-      "timestamp": "[18:08]"
-    },
-    {
-      "note": "指涉美國當地的無晶圓廠 IC 設計公司，ASR 誤辨為 Fabulous。",
-      "raw_term": "Fabulous",
-      "suspected_term": "Fabless",
-      "timestamp": "[20:38]"
-    },
-    {
-      "note": "位於 ASR 低信心片段，依上下文解讀黃仁勳是否獲美國政府許可出訪中國，應為「授意」而非「受益」。",
-      "raw_term": "沒有受益",
-      "suspected_term": "沒有授意",
-      "timestamp": "[27:17]"
-    },
-    {
-      "note": "位於 ASR 低信心片段，搭配後文「阿茲海莫振」應為「罹患阿茲海默症」。",
-      "raw_term": "李懷阿茲海莫振",
-      "suspected_term": "罹患阿茲海默症",
-      "timestamp": "[40:58]"
-    },
-    {
-      "note": "聽眾留言提到在老婆眼中仍比日本藝人「山下智久」帥，ASR 同音誤辨。",
-      "raw_term": "三下自九",
-      "suspected_term": "山下智久",
-      "timestamp": "[42:15]"
-    },
-    {
-      "note": "聽眾提及紫微老師在社群平台寫命盤分析，後接英文帳號拼寫，該平台應為 Meta「Threads」而非 FRED。",
-      "raw_term": "FRED",
-      "suspected_term": "Threads",
-      "timestamp": "[43:18]"
-    },
-    {
       "note": "聽眾推薦的紫微老師社群帳號，拼字重複且有斷詞粘連，需人工核對正確帳號名稱。",
       "raw_term": "cat.zweiz-e-i-w-e-i",
       "suspected_term": "cat.ziwei（待核對帳號拼寫）",

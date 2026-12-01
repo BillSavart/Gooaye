@@ -86,24 +86,6 @@
   ],
   "review_terms": [
     {
-      "note": "節目專屬優惠碼與連結一般拼寫為 gooaye，ASR 誤聽並附帶低信心提示。",
-      "raw_term": "gooay1",
-      "suspected_term": "gooaye",
-      "timestamp": "[00:46]"
-    },
-    {
-      "note": "泰拳實戰對打英文，ASR 同音誤辨且具低信心提示。",
-      "raw_term": "life sparring",
-      "suspected_term": "live sparring",
-      "timestamp": "[09:12]"
-    },
-    {
-      "note": "台灣加權股價指數期貨，ASR 同音誤聽。",
-      "raw_term": "臺子騎",
-      "suspected_term": "台指期",
-      "timestamp": "[17:20]"
-    },
-    {
       "note": "描述4月崩盤前沒人相信熱門股會連續鎖跌停的口語反應，ASR 嚴重誤辨無法 100% 還原原文，需回聽確認。",
       "raw_term": "左邊高盤多下來給你",
       "suspected_term": "（待確認，疑為整根大盤/高檔倒下來給你）",
@@ -116,58 +98,16 @@
       "timestamp": "[23:04]"
     },
     {
-      "note": "半導體 IDM 廠法說會釋出展望語境，為同音誤辨。",
-      "raw_term": "給出一些質疑",
-      "suspected_term": "給出一些指引 (Guidance)",
-      "timestamp": "[32:07]"
-    },
-    {
       "note": "談論 GB 出貨與 ODM 營收反映狀況，具低信心提示詞彙「比(0.087)」。",
       "raw_term": "市場比率反映",
       "suspected_term": "市場已經反映 / 市場比例反映",
       "timestamp": "[32:56]"
     },
     {
-      "note": "上下文談及降息趨勢與景氣燈號變化，皆為「總經 / 總體經濟」同音誤辨。",
-      "raw_term": "中間 / 中級經濟",
-      "suspected_term": "總經 / 總體經濟",
-      "timestamp": "[33:15]"
-    },
-    {
-      "note": "緊接於「再來就是看 NAND」前，指記憶體雙雄 DRAM 與 NAND 報價。",
-      "raw_term": "DM 價格",
-      "suspected_term": "DRAM 價格",
-      "timestamp": "[33:25]"
-    },
-    {
-      "note": "美國國防科技新創公司，台灣向其採購無人機等武器裝備。",
-      "raw_term": "Andrew 我",
-      "suspected_term": "Anduril",
-      "timestamp": "[38:15]"
-    },
-    {
-      "note": "具低信心提示詞彙「路(0.066)」，描述俄烏邊境相連。",
-      "raw_term": "路路接廊",
-      "suspected_term": "陸路接壤",
-      "timestamp": "[38:23]"
-    },
-    {
-      "note": "討論 7月5日末日預言漫畫《我所看見的未來》作者名稱之誤聽。",
-      "raw_term": "樹名號",
-      "suspected_term": "龍樹諒",
-      "timestamp": "[43:46]"
-    },
-    {
       "note": "談論易受詐騙與邪教影響者之語氣詞，ASR 嚴重誤聽無法從上下文確定原詞，需人工回聽。",
       "raw_term": "商務師順便談談手指",
       "suspected_term": "（待確認，疑為「順便淘汰掉」或「智商稅」相關口語）",
       "timestamp": "[44:37]"
-    },
-    {
-      "note": "線上遊戲《楓之谷》懷舊服版本名稱。",
-      "raw_term": "風之谷RTL",
-      "suspected_term": "楓之谷 Artale",
-      "timestamp": "[46:02]"
     },
     {
       "note": "提及推薦《Lost》影集之人名或頻道名，原詞拼寫不明確，需人工確認。",

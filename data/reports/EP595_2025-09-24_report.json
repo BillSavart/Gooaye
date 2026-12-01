@@ -116,21 +116,9 @@
   ],
   "review_terms": [
     {
-      "note": "台股俗稱台積電大漲吸金導致中小型股走弱的現象為「拉積盤」，因同音被 ASR 轉寫為「垃圾盤」。",
-      "raw_term": "垃圾盤",
-      "suspected_term": "拉積盤",
-      "timestamp": "[08:12]"
-    },
-    {
       "note": "語境中主持人形容聞到市場異常訊號，不確定原話為「怪怪的味道」、「瑟瑟的味道」或諧音口語。",
       "raw_term": "澀澀的味道",
       "suspected_term": "怪怪的／瑟瑟的味道",
-      "timestamp": "[12:52]"
-    },
-    {
-      "note": "依上下文「日本同業 TDK...」應為日本被動元件大廠太陽誘電（Taiyo Yuden）與村田製作所（Murata）。",
-      "raw_term": "太陽柚店、春田",
-      "suspected_term": "太陽誘電、村田",
       "timestamp": "[12:52]"
     },
     {
@@ -140,46 +128,16 @@
       "timestamp": "[15:21]"
     },
     {
-      "note": "此段包含系統低信心標記；依馬斯克 X 貼文討論 AI 競賽與 AWS 合作脈絡，並對照 [18:26] 出現之 Anthropic，可確認為 Anthropic。",
-      "raw_term": "Empherapics",
-      "suspected_term": "Anthropic",
-      "timestamp": "[16:00] / [16:29]"
-    },
-    {
-      "note": "「Woodoo在大概一兩個禮拜前，台灣一樣是某AWS的板材的供應商」極可能為成語「無獨有偶」的同音誤辨。",
-      "raw_term": "Woodoo",
-      "suspected_term": "無獨有偶",
-      "timestamp": "[16:03]"
-    },
-    {
       "note": "「接下來已經開始有去尋圈了」，語境為 AWS Trainium 第四代供應鏈詢價或分單詢問，疑似「詢價」或「詢單/選圈」。",
       "raw_term": "尋圈",
       "suspected_term": "詢價 / 詢單",
       "timestamp": "[17:26]"
     },
     {
-      "note": "語境為探討 AWS Trainium 下一代晶片台灣與美國主要設計服務競爭者，分別對應 Alchip（世芯-KY）與 Marvell。",
-      "raw_term": "Lchip、Mafail",
-      "suspected_term": "Alchip（世芯-KY）、Marvell",
-      "timestamp": "[17:26]"
-    },
-    {
-      "note": "語境推測為 AI 圈內部測試發現 Anthropic 產品可能「打贏 Grok」，遭連音誤辨為打Wingrock。",
-      "raw_term": "打Wingrock",
-      "suspected_term": "打贏 Grok",
-      "timestamp": "[18:26]"
-    },
-    {
       "note": "低信心詞彙片段（會[0.0]、快[0.023]），語意應為聽眾詢問是否能祝女友生日快樂或唱生日快樂歌圈粉她，建議回聽確認原詞。",
       "raw_term": "會快樂圈粉他嗎",
       "suspected_term": "會快樂祝福／唱生日快樂歌圈粉她嗎",
       "timestamp": "[23:34]"
-    },
-    {
-      "note": "「去他媽的什麼Live付提款」，語境指剪了阿志頭去超商提款看起來像詐騙車手，極可能為超商「萊爾富」誤辨。",
-      "raw_term": "Live付提款",
-      "suspected_term": "萊爾富提款",
-      "timestamp": "[47:25]"
     }
   ],
   "sections": [

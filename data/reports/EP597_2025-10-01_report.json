@@ -166,112 +166,16 @@
   ],
   "review_terms": [
     {
-      "note": "語境為使用AI模型生成童話故事，幾乎可確定為「Grok」與「GPT」。",
-      "raw_term": "Grak / GBT機",
-      "suspected_term": "Grok / GPT",
-      "timestamp": "[03:46]"
-    },
-    {
-      "note": "林口知名國際學校，應為「馬禮遜」美國學校；前句「雙魚」應為「雙語」。",
-      "raw_term": "馬裡遜 / 雙魚",
-      "suspected_term": "馬禮遜 / 雙語",
-      "timestamp": "[05:13]"
-    },
-    {
       "note": "[13:52]與[27:45]皆提到「特化跟N2／N2跟特化」轉弱，無法完全確認是否指台積電「N2（2奈米）」供應鏈或特定化工/材料代號（如M8/N2），需回聽確認。",
       "raw_term": "N2",
       "suspected_term": "N2（2奈米供應鏈）或特定材料代號",
       "timestamp": "[13:52]"
     },
     {
-      "note": "記憶體語境中「滑板店」應為「華邦電」，「Cube」應指華邦電推動的客製化記憶體「CUBE」。",
-      "raw_term": "滑板店 / Cube",
-      "suspected_term": "華邦電 / CUBE",
-      "timestamp": "[14:37]"
-    },
-    {
-      "note": "與OpenAI Sora 2並列提及的影片生成模型，應為Google「Veo 2」。",
-      "raw_term": "Vale 2",
-      "suspected_term": "Veo 2",
-      "timestamp": "[15:09]"
-    },
-    {
-      "note": "提及過去聊過的美國國防科技與無人機公司，應為「Anduril」。",
-      "raw_term": "Andreal",
-      "suspected_term": "Anduril",
-      "timestamp": "[18:52]"
-    },
-    {
-      "note": "前文明確提及「大疆」，故DJS應為「DJI」。",
-      "raw_term": "DJS",
-      "suspected_term": "DJI（大疆）",
-      "timestamp": "[19:03]"
-    },
-    {
-      "note": "無人機熱成像感測器元件，應為「Bolometer MEMS」。",
-      "raw_term": "Balometer MIMS",
-      "suspected_term": "Bolometer MEMS",
-      "timestamp": "[21:49]"
-    },
-    {
-      "note": "中國CIS廠商名單，對應「OmniVision（豪威）」、「格科微」、「思特威」。",
-      "raw_term": "Hauwei / 哥科維 / 斯特維",
-      "suspected_term": "豪威 / 格科微 / 思特威",
-      "timestamp": "[22:13]"
-    },
-    {
-      "note": "低信心提示標記詞，在晶片去中化討論脈絡下應為電源管理IC「PMIC」。",
-      "raw_term": "PIMIC",
-      "suspected_term": "PMIC（電源管理IC）",
-      "timestamp": "[22:33]"
-    },
-    {
-      "note": "Broadcom（博通，代號AVGO）與台積電（TSM）同音/拼寫誤辨。",
-      "raw_term": "BRAKON / TSN",
-      "suspected_term": "Broadcom / TSM",
-      "timestamp": "[24:22]"
-    },
-    {
-      "note": "林口運動公園旁小學，應為「頭湖國小」。",
-      "raw_term": "頭五國小",
-      "suspected_term": "頭湖國小",
-      "timestamp": "[29:03]"
-    },
-    {
-      "note": "災區誤報水來了導致恐慌，應為「false alarm」。",
-      "raw_term": "force alarm",
-      "suspected_term": "false alarm",
-      "timestamp": "[32:12]"
-    },
-    {
-      "note": "災區現場志工團體，應為「義煮團」。",
-      "raw_term": "異族團",
-      "suspected_term": "義煮團",
-      "timestamp": "[32:26]"
-    },
-    {
       "note": "聽眾暱稱提及欲飼養的犬種或特定名詞，無法從上下文確定原意，需人工回聽。",
       "raw_term": "SM2",
       "suspected_term": "薩摩耶或特定犬種/名詞（待確認）",
       "timestamp": "[33:01]"
-    },
-    {
-      "note": "醫師順便檢查肺部與喉嚨的接種情境，應為「流感疫苗」。",
-      "raw_term": "有感疫苗",
-      "suspected_term": "流感疫苗",
-      "timestamp": "[36:14]"
-    },
-    {
-      "note": "高膽固醇用藥語境（打肚子的長效針劑與口服降血脂藥），疑似為「Leqvio」與「Statin」。",
-      "raw_term": "Lack of Fuel / Stating",
-      "suspected_term": "Leqvio / Statin",
-      "timestamp": "[37:06]"
-    },
-    {
-      "note": "法說會逐字稿與Google AI筆記工具，應為「earnings call」與「NotebookLM」。",
-      "raw_term": "earnings code / Noble給LM",
-      "suspected_term": "earnings call / NotebookLM",
-      "timestamp": "[38:10]"
     },
     {
       "note": "聽眾梗「盡財東巴／盡財還錢」，疑似過往節目提及的特定公司（如敬財/進財或相關代稱），上下文未點明全名，需回聽確認。",

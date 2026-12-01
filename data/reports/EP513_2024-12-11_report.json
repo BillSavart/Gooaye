@@ -93,22 +93,10 @@
       "timestamp": "[07:17]"
     },
     {
-      "note": "討論 Text-to-Video 競品時連續出現多間 AI 工具名稱，H&M（應非服飾品牌）、Picturely、Lumen、Flicky 極可能是同音誤辨，如 HeyGen／Hailuo、Pictory、Luma AI、Fliki 等。",
-      "raw_term": "H&M, Picturely, Lumen, Flicky",
-      "suspected_term": "Hailuo / HeyGen / Pictory / Luma AI / Fliki 等 AI 影片工具",
-      "timestamp": "[11:05]"
-    },
-    {
-      "note": "與 OpenAI、亞馬遜、Meta 並列討論大模型競爭，高度懷疑為 Anthropic 旗下「Claude」的同音誤辨。",
-      "raw_term": "Cloud",
-      "suspected_term": "Claude (Anthropic)",
-      "timestamp": "[23:31]"
-    },
-    {
-      "note": "「Vanchi」應為台北與羅馬皆有分店的義大利連鎖巧克力冰淇淋品牌「Venchi」。",
-      "raw_term": "Vanchi",
-      "suspected_term": "Venchi",
-      "timestamp": "[34:39]"
+      "note": "這兩個產品名仍待核對原音。",
+      "raw_term": "H&M / Lumen",
+      "suspected_term": "AI 影片工具名稱（待回聽確認）",
+      "timestamp": "[11:05], [11:09]"
     },
     {
       "note": "連續兩則 QA 開頭皆出現「蕭明慧」，極可能是特定詞彙或固定前綴（如「小迷妹」等）被 ASR 誤辨。",
@@ -127,12 +115,6 @@
       "raw_term": "GB100",
       "suspected_term": "GB200 或 B100",
       "timestamp": "[46:06]"
-    },
-    {
-      "note": "知名美式牛排館名稱應為「Smith & Wollensky」；「商業快樂」為客語「生日快樂」之同音誤辨。",
-      "raw_term": "Smith & Walensky / 商業快樂",
-      "suspected_term": "Smith & Wollensky / 生日快樂",
-      "timestamp": "[47:24]"
     }
   ],
   "sections": [

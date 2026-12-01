@@ -86,28 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "NordVPN 之「威脅防護」功能英文名稱，ASR 誤辨為 FRED PROTECTION。",
-      "raw_term": "FRED PROTECTION",
-      "suspected_term": "Threat Protection",
-      "timestamp": "[00:13]"
-    },
-    {
-      "note": "跨區使用 AI 網站與軟體的語境，應為「鎖區的問題」之同音誤辨。",
-      "raw_term": "所去的問題",
-      "suspected_term": "鎖區的問題",
-      "timestamp": "[00:34]"
-    },
-    {
       "note": "與「前輩」並列之育兒交流群體稱呼，疑為同音誤辨或特定圈內諧音梗，建議回聽確認原詞。",
       "raw_term": "地方捏軟陣線",
       "suspected_term": "地方育兒陣線 / 地方媽媽陣線（待確認）",
       "timestamp": "[03:17]"
-    },
-    {
-      "note": "主持人太太之英文名字，可對照 [45:43] 之 Choco。",
-      "raw_term": "秋口",
-      "suspected_term": "Choco",
-      "timestamp": "[05:56]"
     },
     {
       "note": "語境為大兒子諾亞（Noya）見爸爸去抱弟弟而站起來抗議，疑為名字或「可憐」之語音誤辨。",
@@ -116,46 +98,10 @@
       "timestamp": "[06:22]"
     },
     {
-      "note": "低信心與同音誤辨，對應 [22:32] 之「電零組件」，實指電子零組件出口族群。",
-      "raw_term": "電鈴族",
-      "suspected_term": "電子零組件族群 / 電零組",
-      "timestamp": "[18:52]"
-    },
-    {
-      "note": "AI 伺服器 GB200 代工大廠緯創資通，同音誤辨。",
-      "raw_term": "偽創集團",
-      "suspected_term": "緯創集團",
-      "timestamp": "[21:35]"
-    },
-    {
-      "note": "語境為鴻海、緯創單月出貨伺服器機櫃數量單位「Racks」，ASR 誤辨為 Rex。",
-      "raw_term": "Rex",
-      "suspected_term": "Racks（機櫃）",
-      "timestamp": "[21:37]"
-    },
-    {
-      "note": "輝達 GB200 運算板代號，同音音譯，後段 [23:44] 正確拼出 Bianca。",
-      "raw_term": "比安卡",
-      "suspected_term": "Bianca",
-      "timestamp": "[21:43]"
-    },
-    {
-      "note": "美股上市語言學習軟體公司多鄰國（DUOL），拼寫誤辨。",
-      "raw_term": "Dolingo",
-      "suspected_term": "Duolingo",
-      "timestamp": "[24:54]"
-    },
-    {
       "note": "語境為先做大市場「最後才開始去搶…」，極可能為「搶市占」或「搶市場」之 ASR 誤辨。",
       "raw_term": "搶謝謝",
       "suspected_term": "搶市占 / 搶市場（待確認）",
       "timestamp": "[26:52]"
-    },
-    {
-      "note": "與「軟體時代」並列，前後文亦談及 SaaS，應為 SaaS 時代誤辨。",
-      "raw_term": "SARS時代",
-      "suspected_term": "SaaS 時代",
-      "timestamp": "[27:10]"
     },
     {
       "note": "ASR 低信心片段，緊接提及 Switch 2（NS2）與台灣任天堂，疑似聽眾 ID「電蝦區氣氛仔」等詞彙誤聽。",
@@ -164,22 +110,10 @@
       "timestamp": "[29:18]"
     },
     {
-      "note": "語境為呼籲「台灣任天堂」內部人士若確定 Switch 2 上市日期快搶業配，同音誤辨。",
-      "raw_term": "臺熱內部人士",
-      "suspected_term": "台任內部人士（台灣任天堂）",
-      "timestamp": "[29:23]"
-    },
-    {
       "note": "與《財報狗》、《M觀點》並列提及但註明「非 YouTube 頻道」的財經資訊來源，無法從上下文 100% 確定確切名稱。",
       "raw_term": "定貓",
       "suspected_term": "訂貓 / 特定財經專欄或電子報名稱（待確認）",
       "timestamp": "[30:47]"
-    },
-    {
-      "note": "語境為抱小孩太用力導致「蛋跑到腹腔裡面」的醫療症狀，應為「疝氣」之同音誤辨。",
-      "raw_term": "散氣",
-      "suspected_term": "疝氣",
-      "timestamp": "[33:45]"
     },
     {
       "note": "ASR 低信心片段，上下文提及「職場受挫」與「三次非自願離職」，應包含「資遣」等詞彙誤辨。",
@@ -192,12 +126,6 @@
       "raw_term": "預祥",
       "suspected_term": "裕翔 / 昱翔 / 宇翔（待確認）",
       "timestamp": "[40:21]"
-    },
-    {
-      "note": "台大醫院知名產科醫師「施景中」，ASR 同音誤辨。",
-      "raw_term": "施警總",
-      "suspected_term": "施景中",
-      "timestamp": "[43:28]"
     },
     {
       "note": "宜蘭聽眾「宜蘭小農亭維」經營並邀請體驗手插秧的農場名稱，無法從上下文確認正確漢字名稱。",

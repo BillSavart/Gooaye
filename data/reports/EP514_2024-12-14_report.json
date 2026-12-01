@@ -117,52 +117,10 @@
       "timestamp": "[00:36]"
     },
     {
-      "note": "低信心片段，對應前文 [01:18]「七騎士」，指美股科技七巨頭（Magnificent 7）。",
-      "raw_term": "棋棋士",
-      "suspected_term": "七騎士",
-      "timestamp": "[03:26]"
-    },
-    {
-      "note": "主持人的愛犬名稱，同集 [06:29] 轉寫為「Choco」、[08:21] 轉寫為「秋口」。",
-      "raw_term": "秋孔",
-      "suspected_term": "Choco",
-      "timestamp": "[05:10]"
-    },
-    {
-      "note": "語境為「在ASIC的車廂性是非常好」，應為「成長性」之 ASR 誤辨。",
-      "raw_term": "車廂性",
-      "suspected_term": "成長性",
-      "timestamp": "[11:49]"
-    },
-    {
       "note": "語境為 Google TPU V6P 與 V6E 放量「也就是Hammer跟X」，無法從上下文百分百確定實際內部代號拼寫，保留原文供回聽。",
       "raw_term": "Hammer跟X",
       "suspected_term": "Google TPU v6p/v6e 代號（待確認拼寫）",
       "timestamp": "[13:35]"
-    },
-    {
-      "note": "語境後句明言「由台灣的聯發科來獲得」，應為聯發科英文簡稱 MTK。另有 [18:47]「MTA」對應 Meta 自研晶片 MTIA。",
-      "raw_term": "NTK",
-      "suspected_term": "MTK（聯發科）",
-      "timestamp": "[14:21]"
-    },
-    {
-      "note": "分別指博通執行長陳福陽（Hock Tan）、法說會（Earnings Call）與「Talk Shit」。",
-      "raw_term": "Huck / Earnings Code / TalkShare",
-      "suspected_term": "Hock Tan / Earnings Call / Talk Shit",
-      "timestamp": "[14:21]"
-    },
-    {
-      "note": "語境為 ASIC 廠邁威爾（Marvell）、ASIC 成長性與博通失去蘋果訂單利空。",
-      "raw_term": "Marvel / 操場性 / 蘋果蛋",
-      "suspected_term": "Marvell / 成長性 / 蘋果單",
-      "timestamp": "[15:49]"
-    },
-    {
-      "note": "語境為軟銀詢問台廠打造自家伺服器機櫃（Rack）。",
-      "raw_term": "RAC",
-      "suspected_term": "Rack",
-      "timestamp": "[17:12]"
     },
     {
       "note": "語境為討論 BBU 反映「不知道幾代之後的東西」，疑為輝達次世代架構（如 Rubin Next）誤聽，無法百分百確認，建議回聽。",
@@ -171,34 +129,10 @@
       "timestamp": "[19:33]"
     },
     {
-      "note": "語境為半導體指數偏弱且博通大漲、輝達下跌，Bluetooth 明顯為 Broadcom 誤聽。",
-      "raw_term": "沸騰半導體 / Bluetooth",
-      "suspected_term": "費城半導體 / Broadcom",
-      "timestamp": "[20:19]"
-    },
-    {
       "note": "與美股伺服器供應鏈 CLS（Celestica）並列提及，音近疑為 Dell（戴爾），建議回聽確認。",
       "raw_term": "DAO",
       "suspected_term": "Dell（待確認）",
       "timestamp": "[21:44]"
-    },
-    {
-      "note": "對應商用通用 GPU（Merchant GPU）與 AMD 執行長蘇姿丰（Lisa Su）。",
-      "raw_term": "Motion GPU / 蘇志峰",
-      "suspected_term": "Merchant GPU / 蘇姿丰",
-      "timestamp": "[21:44]"
-    },
-    {
-      "note": "語境為近期與 MicroStrategy 一同納入指數的美股軟體標的 Palantir（PLTR）。",
-      "raw_term": "Parentier",
-      "suspected_term": "Palantir",
-      "timestamp": "[22:27]"
-    },
-    {
-      "note": "指亞馬遜 AWS 自研 AI 訓練晶片 Trainium。",
-      "raw_term": "Tranium",
-      "suspected_term": "Trainium",
-      "timestamp": "[24:38]"
     },
     {
       "note": "位於產業分析收尾、進入 QA 前之轉場語句，疑為節目本體或 QA 等詞彙之 ASR 誤聽，建議回聽確認。",
@@ -213,28 +147,10 @@
       "timestamp": "[42:27]"
     },
     {
-      "note": "低信心提示片段，Aida 為「癌大」英語發音誤聽；怒雅及 [45:31] Lumia 疑為主持人兒子「諾亞（Noah）」之誤聽。",
-      "raw_term": "Aida / 怒雅 / Lumia",
-      "suspected_term": "癌大 / 諾亞",
-      "timestamp": "[42:37]"
-    },
-    {
-      "note": "依兩倍槓桿 ETF、淨值低於一億與連 30 日低於發行價 90% 下市條件，可確認為 00631L（元大台灣50正2）。",
-      "raw_term": "0063EL",
-      "suspected_term": "00631L",
-      "timestamp": "[47:56]"
-    },
-    {
       "note": "聽眾提及「好久沒有聽到分享A君」，無法由本集上下文確認是否為過往集數之特定友人代號或 ASR 誤聽，建議確認。",
       "raw_term": "A君",
       "suspected_term": "A君（待確認是否為特定人物代稱）",
       "timestamp": "[49:24]"
-    },
-    {
-      "note": "語境為打快三年的俄烏戰爭，以及美股數據研究平台 Koyfin APP。",
-      "raw_term": "二無戰爭 / Coinfin",
-      "suspected_term": "俄烏戰爭 / Koyfin",
-      "timestamp": "[49:40]"
     }
   ],
   "sections": [

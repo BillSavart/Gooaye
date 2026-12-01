@@ -86,76 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商名稱位於 ASR 低信心提示段落，依語境應為台灣洗沐品牌「森歐黎漾 SAHOLEA / 森歐黎漾全系列」。",
-      "raw_term": "森歐里昂 / 撒歐裡亞 / 桑歐裡養泉系列",
-      "suspected_term": "森歐黎漾 SAHOLEA / 森歐黎漾全系列",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "小島秀夫經典遊戲系列《潛龍諜影》之同音誤辨，02:53「乾隆諜影幻痛」即《潛龍諜影V：幻痛》。",
-      "raw_term": "乾隆諜影",
-      "suspected_term": "潛龍諜影 (Metal Gear Solid)",
-      "timestamp": "02:16"
-    },
-    {
       "note": "語境為稱讚《潛龍諜影V：幻痛》中最喜歡的角色設定，疑指女角色「靜靜 (Quiet)」，但無法僅憑文本100%確定，建議回聽確認。",
       "raw_term": "小徑",
       "suspected_term": "靜靜 (Quiet) 或特定遊戲設定",
       "timestamp": "03:27"
-    },
-    {
-      "note": "小島製作美術總監 Yoji Shinkawa 中文譯名同音誤辨。",
-      "raw_term": "新川楊絲",
-      "suspected_term": "新川洋司",
-      "timestamp": "05:06"
-    },
-    {
-      "note": "知名電影導演姓名之 ASR 誤辨。",
-      "raw_term": "昆汀討論提諾",
-      "suspected_term": "昆汀·塔倫提諾 (Quentin Tarantino)",
-      "timestamp": "06:08"
-    },
-    {
-      "note": "多處出現（含 [11:42] ASR 低信心片段），應為遊戲製作人「小島秀夫」。",
-      "raw_term": "小島秀福",
-      "suspected_term": "小島秀夫",
-      "timestamp": "10:35"
-    },
-    {
-      "note": "人形機器人關鍵日系零組件名稱之同音誤辨。",
-      "raw_term": "斜坡減速器",
-      "suspected_term": "諧波減速器 (Harmonic Drive)",
-      "timestamp": "11:51"
-    },
-    {
-      "note": "英文語音拼寫誤辨，於 [15:09] 與 [24:44] 出現，指川普的對等關稅。",
-      "raw_term": "Recipital Tariff",
-      "suspected_term": "Reciprocal Tariff (對等關稅)",
-      "timestamp": "15:09"
-    },
-    {
-      "note": "台灣 BMW 經銷商，出現於 [16:35] 低信心片段附近，同音字誤辨。",
-      "raw_term": "範德永業",
-      "suspected_term": "汎德永業 (2247)",
-      "timestamp": "16:35"
-    },
-    {
-      "note": "供應鏈轉移與規避關稅產地認定語境之同音誤辨（[17:20]、[17:58]、[18:33]）。",
-      "raw_term": "中國嘉義 / 稀產地",
-      "suspected_term": "中國加一 (China+1) / 洗產地",
-      "timestamp": "17:20"
-    },
-    {
-      "note": "出現於 [18:33] 低信心片段同一段，依「AI伺服器 ODM OEM、在馬來西亞有相當產能」語境應為「緯穎」。",
-      "raw_term": "微影",
-      "suspected_term": "緯穎 (6669)",
-      "timestamp": "18:33"
-    },
-    {
-      "note": "半導體晶片關稅討論中之英文詞彙誤辨。",
-      "raw_term": "PIMIC / Manchip",
-      "suspected_term": "PMIC (電源管理IC) / Main chip (主晶片)",
-      "timestamp": "22:15"
     },
     {
       "note": "對聽眾男友家俊的祝福語，原字詞語意不明，建議回聽確認。",
@@ -164,28 +98,10 @@
       "timestamp": "27:01"
     },
     {
-      "note": "美股軟體類股舉例中之英文拼寫誤辨。",
-      "raw_term": "CRAWLSTRIKE / PANTIER",
-      "suspected_term": "CrowdStrike / Palantir",
-      "timestamp": "29:48"
-    },
-    {
-      "note": "減肥針品牌名稱之英文拼寫誤辨。",
-      "raw_term": "OSAMPIC",
-      "suspected_term": "Ozempic",
-      "timestamp": "30:35"
-    },
-    {
       "note": "聽眾詢問印度官方對 JS 的看法及在台業務量體，依 2025 年 7 月時事吻合印度 SEBI 調查簡街資本 (Jane Street) 事件，但主持人本人回應沒聽過「JS」，無法從逐字稿 100% 確認，保留原詞供人工查證。",
       "raw_term": "JS 事件",
       "suspected_term": "Jane Street (簡街資本) 印度事件",
       "timestamp": "33:22"
-    },
-    {
-      "note": "特斯拉自駕計程車項目與美國政府機關之誤聽。",
-      "raw_term": "Robotexi / 貝格",
-      "suspected_term": "Robotaxi / 白宮",
-      "timestamp": "33:35"
     },
     {
       "note": "主持人解釋「噗噗噗」消災習俗來源，語音辨識成「惡意那邊」，應指配偶家鄉（烏克蘭／歐亞）文化，建議回聽確認。",
@@ -194,22 +110,10 @@
       "timestamp": "39:25"
     },
     {
-      "note": "位於 [44:15] 與 [44:29] 低信心提示片段，依歌詞「想留不能留，才最寂寞」可確認為信樂團《離歌》，動漫為《進擊的巨人》。",
-      "raw_term": "晉級的巨人 / 新樂團",
-      "suspected_term": "進擊的巨人 / 信樂團",
-      "timestamp": "44:15"
-    },
-    {
-      "note": "2018年槓桿重傷標的，為股號 4147 與生技股名「中裕新藥」之同音誤辨（另見 [46:56]）。",
-      "raw_term": "414期中玉新藥 / 中益星耀",
-      "suspected_term": "4147 中裕新藥",
-      "timestamp": "44:59"
-    },
-    {
-      "note": "敘述 2025 年 4 月股災與公司籌備資金調度之同音誤辨（[47:55]、[48:52]、[49:38]）。",
-      "raw_term": "蝶蹄 / 互惹階段 / 扒根疊挺 / 刀到那個錢",
-      "suspected_term": "跌停 / 核准(實質運作)階段 / 八根跌停 / 動用到那個錢",
-      "timestamp": "48:52"
+      "note": "這句談到是否應暫停公司的資金安排，正在描述的階段仍待核對。",
+      "raw_term": "互惹階段",
+      "suspected_term": "公司籌備進度用語（待回聽確認）",
+      "timestamp": "[49:13]"
     }
   ],
   "sections": [

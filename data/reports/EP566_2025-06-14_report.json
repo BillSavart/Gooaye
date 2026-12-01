@@ -86,52 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "業配品牌與產品名稱，疑為「米鴻生醫」及「蒔初/夏初」生髮相關產品與草本成分（三效、何首烏），請依實際業配稿核對確切字樣。",
-      "raw_term": "米紅生衣夏初生髮蓬蓬 / 古法三孝 / 白手霧",
-      "suspected_term": "米鴻生醫 蒔初(或夏初)生髮蓬蓬 / 古法三效 / 何首烏",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "在 NVIDIA MGX 伺服器機櫃語境中，疑指 GB200/GB300 NVL72 機架架構代號「Oberon」。",
-      "raw_term": "MGX的Operon",
-      "suspected_term": "MGX 的 Oberon",
-      "timestamp": "[15:31]"
-    },
-    {
-      "note": "語境為 Oracle 台系 AI 伺服器供應鏈，Ingresys 應為鴻海旗下子公司「Ingrasys（鴻佰）」，而「紅白」與「微影」分別應指「鴻佰」與「緯穎（Wiwynn）」。",
-      "raw_term": "Ingresys / 紅白 / 微影",
-      "suspected_term": "Ingrasys (鴻佰) / 鴻佰 / 緯穎",
-      "timestamp": "[16:29]"
-    },
-    {
-      "note": "黃仁勳於巴黎宣布之整合算力服務平台，實際名稱應為「DGX Cloud Lepton」，全段 ASR 皆誤辨為 Laptop。",
-      "raw_term": "DGX Cloud Laptop",
-      "suspected_term": "DGX Cloud Lepton",
-      "timestamp": "[17:38]"
+      "note": "業配產品名稱的正式用字仍待核對。",
+      "raw_term": "夏初生髮蓬蓬",
+      "suspected_term": "蒔初或夏初生髮蓬蓬（待確認）",
+      "timestamp": "[00:00], [00:40], [00:50]"
     },
     {
       "note": "在 GPU 算力租賃價格下跌語境下，疑指「H100」或「H200」，需回聽確認具體型號。",
       "raw_term": "在700的一個租賃的金額",
       "suspected_term": "H100 或 H200 的租賃金額",
       "timestamp": "[19:05]"
-    },
-    {
-      "note": "雲端算力競價排序語境，應指即時/現貨價格「Spot price」。",
-      "raw_term": "S price",
-      "suspected_term": "Spot price",
-      "timestamp": "[21:38]"
-    },
-    {
-      "note": "指 Microsoft 過去是力挺 AMD 的忠實採購夥伴，應為「死忠幫/死忠粉」之同音誤辨。",
-      "raw_term": "AMD的一個時鐘幫",
-      "suspected_term": "AMD 的死忠幫",
-      "timestamp": "[23:47]"
-    },
-    {
-      "note": "搭配「十二十倍（十到二十倍）」估值語境，應為預估本益比「Forward P/E Ratio」。",
-      "raw_term": "4P Ratio",
-      "suspected_term": "Forward P/E Ratio",
-      "timestamp": "[27:22]"
     },
     {
       "note": "同集出現兩種寫法，應為主持人飼養之犬隻名稱。",

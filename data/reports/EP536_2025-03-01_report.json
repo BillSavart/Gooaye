@@ -86,52 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "語境為台股休市期間用來對照補跌幅度的指數期貨，音近誤聽為「附臺」。",
-      "raw_term": "附臺",
-      "suspected_term": "富台指",
-      "timestamp": "06:28"
-    },
-    {
       "note": "語境為歐美流傳與輝達一同遭下調的 AI ASIC 與網通晶片廠名單，極可能為英文廠名音近誤辨，建議核對原音。",
       "raw_term": "Lchip, Marvel, BRAKON",
       "suspected_term": "Alchip (世芯-KY), Marvell, Broadcom",
       "timestamp": "08:02"
     },
     {
-      "note": "與 Foundry、IC Design 並列為半導體供應鏈考察對象，音近誤辨，疑為封測廠 OSAT。",
-      "raw_term": "OZ",
-      "suspected_term": "OSAT (委外封測代工)",
-      "timestamp": "08:50"
-    },
-    {
-      "note": "語境為 B300A 轉單的台積電先進封裝製程，為 ASR 同音誤辨。",
-      "raw_term": "COWAS S / COWAS L / CoreOS S / CoreOS L",
-      "suspected_term": "CoWoS-S / CoWoS-L",
-      "timestamp": "11:55"
-    },
-    {
-      "note": "語境為黃仁勳在財報會議的發言態度，為同音誤辨。",
-      "raw_term": "Earnings Code",
-      "suspected_term": "Earnings Call (財報電話會議)",
-      "timestamp": "15:02"
-    },
-    {
-      "note": "語境為追高套牢的投資人，屬台灣口語連音誤辨。",
-      "raw_term": "最愛3點 / 買愛3點",
-      "suspected_term": "買在山頂 (買在高點)",
-      "timestamp": "18:41"
-    },
-    {
       "note": "語境為評價 Palantir 估值高達 300 倍時出現的斷裂詞彙，無法確定原指 P/E、Forward P/E 或 P/S，建議回聽確認。",
       "raw_term": "加4P Ratio",
       "suspected_term": "P/E Ratio 或 Forward P/E / P/S Ratio",
       "timestamp": "27:15"
-    },
-    {
-      "note": "語境為提及對帳單公開且不可能每次看對的股神，為音近誤辨。",
-      "raw_term": "Johan Buffett",
-      "suspected_term": "Warren Buffett (華倫·巴菲特)",
-      "timestamp": "28:03"
     },
     {
       "note": "低信心片段相關之冰島徒步五小時野溪溫泉地名，ASR 拼寫可能失真，建議回聽確認。",
@@ -156,12 +120,6 @@
       "raw_term": "長造症",
       "suspected_term": "強迫症 / 躁症",
       "timestamp": "45:10"
-    },
-    {
-      "note": "語境為台灣健保納入資格爭議的族群稱呼，可能為特定法案用語誤辨。",
-      "raw_term": "中國醫青",
-      "suspected_term": "中國依親 (中籍依親)",
-      "timestamp": "48:57"
     }
   ],
   "sections": [

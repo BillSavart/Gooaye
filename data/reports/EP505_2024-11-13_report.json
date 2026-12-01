@@ -76,12 +76,6 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商產品與品牌名稱，逐字稿中同時出現 QB Power / Quby Power 與 Mactar / Mecta，且位於 ASR 低信心提示 [00:00]，應為台灣品牌 Maktar 旗下 Qubii Power。",
-      "raw_term": "QB Power / Quby Power / Mactar / Mecta",
-      "suspected_term": "Qubii Power / Maktar",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "指 NVIDIA 參考供應商名單 (RVL) 與核准供應商名單 (AVL) 概念股，建議人工確認完整上下文用語。",
       "raw_term": "RVL AVL概念股",
       "suspected_term": "輝達 RVL / AVL 概念股",
@@ -100,12 +94,6 @@
       "timestamp": "[13:55]"
     },
     {
-      "note": "上下文談論切換到美股軟硬整合與代理業者，並提及在美股盤整期間逆勢上漲十幾%，極可能為顧問與系統整合大廠 Accenture (ACN)。",
-      "raw_term": "Centure",
-      "suspected_term": "Accenture (ACN)",
-      "timestamp": "[14:35]"
-    },
-    {
       "note": "上下文提及 EPS 套用過往 PE、對比以前散熱給 30-40 倍而現在只給約 15 倍，依 2024 年 11 月台股題材應指電池備援電力模組 (BBU) 概念股，需回聽確認。",
       "raw_term": "BPU股",
       "suspected_term": "BBU 概念股",
@@ -122,42 +110,6 @@
       "raw_term": "Put Code",
       "suspected_term": "Put / Call（待回聽確認）",
       "timestamp": "[26:37]"
-    },
-    {
-      "note": "聽眾詢問 2027 年後 AI 晶片封裝趨勢，主委接續回答 Tesla Dojo 已使用 InFO-SoW，確認為台積電晶圓級系統整合 System on Wafer (SoW) 之同音誤辨。",
-      "raw_term": "System on welfare",
-      "suspected_term": "System on Wafer (SoW)",
-      "timestamp": "[27:57]"
-    },
-    {
-      "note": "上下文提及 Tesla Dojo 已採用的先進封裝技術，實為台積電 InFO-SoW。",
-      "raw_term": "InfoSo",
-      "suspected_term": "InFO-SoW",
-      "timestamp": "[28:18]"
-    },
-    {
-      "note": "位於 ASR 低信心提示 [28:22] 附近，指將 CoWoS 的前段 CoW 與 SoW 技術進行結合。",
-      "raw_term": "Cowas的那個COW跟SOW",
-      "suspected_term": "CoWoS 的 CoW 與 SoW",
-      "timestamp": "[28:22]"
-    },
-    {
-      "note": "位於 ASR 低信心提示 [44:46]，聽眾詢問今年頻繁調整保證金一事，實指台灣期貨交易所（期交所）。",
-      "raw_term": "奇交所",
-      "suspected_term": "期交所",
-      "timestamp": "[44:46]"
-    },
-    {
-      "note": "上下文「以台灣的導線價三次來講，我覺得他們在業界都還是有其強大的一個發揮的空間」，且鄰近 ASR 低信心提示 [49:41]「導線價」，實指台灣「導線架三雄」。",
-      "raw_term": "導線價三次",
-      "suspected_term": "導線架三雄",
-      "timestamp": "[49:28]"
-    },
-    {
-      "note": "上下文討論 FOPLP 可能取代並受到影響的 IC 產品類型，實為電源管理 IC（PMIC）。",
-      "raw_term": "PIMIC",
-      "suspected_term": "PMIC",
-      "timestamp": "[49:46]"
     }
   ],
   "sections": [

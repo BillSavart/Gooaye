@@ -76,40 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "節目開頭贊助商名稱同音誤辨，應為台灣常見保健食品品牌「米鴻生醫」。",
-      "raw_term": "米紅生醫",
-      "suspected_term": "米鴻生醫",
-      "timestamp": "00:00"
-    },
-    {
       "note": "「緩解丁股後的疲勞」語意不通，疑為重訓特定部位（如臀部/腿後）或動作（如深蹲/硬舉）誤聽，建議回聽確認。",
       "raw_term": "丁股",
       "suspected_term": "臀部 / 硬舉 / 深蹲（待確認）",
       "timestamp": "00:13"
-    },
-    {
-      "note": "「大家陰莖期盼」明顯為 ASR 同音誤辨成語。",
-      "raw_term": "陰莖期盼",
-      "suspected_term": "殷切期盼",
-      "timestamp": "00:40"
-    },
-    {
-      "note": "贊助結尾折扣詞「專屬的骨牌優惠」應為「股癌優惠」。",
-      "raw_term": "骨牌優惠",
-      "suspected_term": "股癌優惠",
-      "timestamp": "01:10"
-    },
-    {
-      "note": "xAI 旗艦模型名稱於逐字稿多處誤辨為 Grog3、Grog Free 與 GRAG。",
-      "raw_term": "Grog3 / Grog Free / GRAG",
-      "suspected_term": "Grok 3 / Grok",
-      "timestamp": "15:11"
-    },
-    {
-      "note": "NVIDIA Blackwell 伺服器架構系列與型號誤辨（另有 20:42、21:09 處）。",
-      "raw_term": "GBE series / GP200 / GP300",
-      "suspected_term": "GB series / GB200 / GB300",
-      "timestamp": "18:35"
     },
     {
       "note": "討論 Meta 算力與 GB200 合計採購量時出現「Meta 的 Ariel」，無法從上下文 100% 確定是內部專案/晶片代號或 ASR 誤聽，需回聽確認。",
@@ -118,64 +88,10 @@
       "timestamp": "18:51"
     },
     {
-      "note": "伺服器機櫃數量的英文單位「Rack 數」被誤辨。",
-      "raw_term": "RAC數",
-      "suspected_term": "Rack 數",
-      "timestamp": "19:00"
-    },
-    {
-      "note": "晶片大廠高通（Qualcomm）英文名稱拼寫誤辨（另有 27:23 處）。",
-      "raw_term": "Quadcom",
-      "suspected_term": "Qualcomm（高通）",
-      "timestamp": "27:00"
-    },
-    {
-      "note": "「大幅的去解碼撥通」應為投資操作「減碼博通（Broadcom）」。",
-      "raw_term": "解碼撥通",
-      "suspected_term": "減碼博通",
-      "timestamp": "27:43"
-    },
-    {
-      "note": "Wi-Fi 射頻通訊領域指稱 Frontend Module（前端模組）之英文誤辨。",
-      "raw_term": "方案module",
-      "suspected_term": "FEM（Front-End Module / 前端模組）",
-      "timestamp": "28:18"
-    },
-    {
-      "note": "每年 3 月於巴塞隆納舉辦的全球通訊盛會應為 MWC。",
-      "raw_term": "NWC Barcelona",
-      "suspected_term": "MWC Barcelona（世界行動通訊大會）",
-      "timestamp": "28:40"
-    },
-    {
-      "note": "討論網通與射頻晶片時的同音誤辨。",
-      "raw_term": "攝頻PMIC",
-      "suspected_term": "射頻 / PMIC",
-      "timestamp": "29:09"
-    },
-    {
-      "note": "聽眾推薦講述迷茫高中生找尋目標的作品，疑為荒川弘漫畫《銀之匙》（前文「被AIDA高中生」亦疑為「迷茫的高中生」或「別的」誤辨）。",
-      "raw_term": "銀之池",
-      "suspected_term": "銀之匙",
-      "timestamp": "30:11"
-    },
-    {
-      "note": "美股數據軟體公司 Palantir 英文拼寫於該段兩處均誤辨。",
-      "raw_term": "Pantier / Parentier",
-      "suspected_term": "Palantir",
-      "timestamp": "32:09"
-    },
-    {
       "note": "談論各族裔自嘲歧視俚語時的英文誤聽，需回聽確認實際詞彙。",
       "raw_term": "Rive City motherfucker",
       "suspected_term": "Rice eating motherfucker（待確認）",
       "timestamp": "37:52"
-    },
-    {
-      "note": "聽眾詢問大盤長週期本益比估值指標，極可能為 Shiller P/E Ratio（席勒本益比）音譯誤聽。",
-      "raw_term": "虛的P Ratio",
-      "suspected_term": "Shiller P/E Ratio（席勒本益比）",
-      "timestamp": "47:29"
     }
   ],
   "sections": [

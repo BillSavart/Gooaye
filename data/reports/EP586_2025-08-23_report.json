@@ -87,106 +87,16 @@
       "timestamp": "[05:00]"
     },
     {
-      "note": "主持人緊接著解釋為 Asset Under Management，確為語音辨識誤聽",
-      "raw_term": "AVM",
-      "suspected_term": "AUM (Asset Under Management)",
-      "timestamp": "[06:29]"
-    },
-    {
-      "note": "上下文談論基金投資人與風險承擔認知，疑為「股東」之 ASR 誤聽",
-      "raw_term": "顧問不動",
-      "suspected_term": "股東",
-      "timestamp": "[07:48]"
-    },
-    {
       "note": "提及開融資槓桿後資產快速翻倍的朋友暱稱，無法從上下文 100% 確定實際稱呼",
       "raw_term": "阿滴",
       "suspected_term": "阿弟 / 朋友暱稱（待確認）",
       "timestamp": "[08:40]"
     },
     {
-      "note": "形容強勢股已拉出三至五根以上的極端走勢（位於低信心提示處），疑為「垂直井噴」誤聽",
-      "raw_term": "垂直緊繃",
-      "suspected_term": "垂直井噴 / 垂直噴出",
-      "timestamp": "[11:24]"
-    },
-    {
-      "note": "「比較大隻的表弟，像 Delta」，台股投資語境明顯為「標的」同音誤辨；Delta 在台股主流大型股脈絡多指台達電，但未明講中文全名故並列確認",
-      "raw_term": "表弟 / Delta",
-      "suspected_term": "標的 / 台達電 (2308)",
-      "timestamp": "[15:30]"
-    },
-    {
-      "note": "形容高波動飆股族群，為「怪股妖股」之同音誤辨",
-      "raw_term": "拐鼓腰鼓",
-      "suspected_term": "怪股妖股",
-      "timestamp": "[15:48]"
-    },
-    {
-      "note": "台積電董事長姓名之同音誤字",
-      "raw_term": "魏哲嘉",
-      "suspected_term": "魏哲家",
-      "timestamp": "[17:23]"
-    },
-    {
-      "note": "指美國知名科技財經爆料媒體《The Information》",
-      "raw_term": "information",
-      "suspected_term": "The Information",
-      "timestamp": "[18:17]"
-    },
-    {
       "note": "「力積電」同音誤字，且「矽積Base」應為「矽基 (Silicon-based)」；[21:21] 之「主案」位於低信心提示處，疑為「專案」或「除外案」待確認",
       "raw_term": "利積電 / 矽積Base / 主案",
       "suspected_term": "力積電 / 矽基 (Silicon-based) / 專案（待確認）",
       "timestamp": "[21:14]"
-    },
-    {
-      "note": "指半導體無晶圓廠 IC 設計公司 Fabless，ASR 誤聽為發音相近之 Fabulous",
-      "raw_term": "Fabulous",
-      "suspected_term": "Fabless",
-      "timestamp": "[22:42]"
-    },
-    {
-      "note": "指立場堅定的川普支持者（鐵桿川粉）之同音誤字",
-      "raw_term": "鐵穿",
-      "suspected_term": "鐵川",
-      "timestamp": "[24:53]"
-    },
-    {
-      "note": "xAI 旗下大型語言模型 Grok 之拼寫誤辨",
-      "raw_term": "Grak",
-      "suspected_term": "Grok",
-      "timestamp": "[25:55]"
-    },
-    {
-      "note": "OpenAI 旗艦模型 GPT-5 語音辨識誤聽",
-      "raw_term": "GBT-5",
-      "suspected_term": "GPT-5",
-      "timestamp": "[26:45]"
-    },
-    {
-      "note": "[27:05] 與低信心提示 [27:21] 均出現，指 OpenAI 處理複雜問題之 Reasoning（推理）模型；[27:39]「Joyce」疑為「舉例說」連讀誤辨；[27:43]「搭類」為繪圖模型 DALL-E 音譯誤辨",
-      "raw_term": "Recently / Joyce / 搭類",
-      "suspected_term": "Reasoning / 舉例說 / DALL-E",
-      "timestamp": "[27:05]"
-    },
-    {
-      "note": "AI 模型微調技術 Fine-tune 之拼寫誤辨",
-      "raw_term": "Fintune",
-      "suspected_term": "Fine-tune",
-      "timestamp": "[29:03]"
-    },
-    {
-      "note": "網路資安與 CDN 廠商 Cloudflare 漏字誤拼",
-      "raw_term": "Cloudfare",
-      "suspected_term": "Cloudflare",
-      "timestamp": "[30:10]"
-    },
-    {
-      "note": "指 Amazon 旗下晶片部門 Annapurna Labs 與自研 AI 訓練晶片 Trainium",
-      "raw_term": "AnapurnaTrenium",
-      "suspected_term": "Annapurna / Trainium",
-      "timestamp": "[31:13]"
     },
     {
       "note": "位於低信心提示「不只是類似說我在我的雲端上面給你去做使用，我拿來買，是我可以把我伺服器直接拿出來賣給別人」，依上下文疑為「賣」或「用」之口誤/誤辨",
@@ -211,12 +121,6 @@
       "raw_term": "古海小高陽 / 笑男 / 師傅割爛 / 音樂員 / 破浪理論 / 零槓丟臺子",
       "suspected_term": "股海小羔羊 / 曉南(或癌大) / 待確認 / 營業員 / 波浪理論 / 槓桿丟台指",
       "timestamp": "[40:44]"
-    },
-    {
-      "note": "QA 聽眾故事段落多處同音錯別字（泰勒絲、抓週、堵他、暴氣、家和萬事興）",
-      "raw_term": "台中泰勒斯 / 抓揍 / 毒她 / 報棄 / 加和萬事心",
-      "suspected_term": "台中泰勒絲 / 抓週 / 堵他 / 暴氣 / 家和萬事興",
-      "timestamp": "[46:24]"
     }
   ],
   "sections": [

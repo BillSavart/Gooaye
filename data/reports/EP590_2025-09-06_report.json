@@ -91,34 +91,10 @@
   ],
   "review_terms": [
     {
-      "note": "上下文為市場投資人形容群眾在下方等著接盤/蹲點，疑似「癡漢」之同音誤辨。",
-      "raw_term": "吃漢",
-      "suspected_term": "癡漢",
-      "timestamp": "[11:13]"
-    },
-    {
       "note": "上下文比較美股與台股操作差異：「美股的部位就沒有去做太多調整...只是台股音樂片比較動人，所以會希望說要去閃掉一些回檔」，無法完全確定原詞（可能為「波動較劇烈／盤面較動盪／贏面」等），建議人工回聽。",
       "raw_term": "音樂片比較動人",
       "suspected_term": "（待確認：波動較劇烈／盤面較動盪）",
       "timestamp": "[15:55]"
-    },
-    {
-      "note": "上下文為軍工類股即將公佈標案時間點，應指「9、10 月」而非「90 月」。",
-      "raw_term": "90月",
-      "suspected_term": "9、10月",
-      "timestamp": "[12:30]"
-    },
-    {
-      "note": "上下文討論台灣二三線 DRAM 供應鏈開始動起來，疑似「晶粒（或顆粒）生產商」誤聽。",
-      "raw_term": "精力的生產商",
-      "suspected_term": "晶粒的生產商（或顆粒生產商）",
-      "timestamp": "[13:57]"
-    },
-    {
-      "note": "上下文比較台美股最大回撤幅度，應為英文財經術語 Drawdown。",
-      "raw_term": "JODAN",
-      "suspected_term": "Drawdown",
-      "timestamp": "[17:44]"
     },
     {
       "note": "Broadcom / NVIDIA 先進伺服器晶片封裝或散熱技術（Microchannel Lid / 微流道蓋板），或指 M9 等材料，建議回聽確認。",
@@ -133,28 +109,10 @@
       "timestamp": "[22:45]"
     },
     {
-      "note": "Apple 傳聞中的 AI 伺服器晶片代號，常拼寫為 Baltra。",
-      "raw_term": "Boltra",
-      "suspected_term": "Baltra",
-      "timestamp": "[21:19]"
-    },
-    {
-      "note": "此片段在低信心提示中（D 0.229），上下文為動態定價與每個人條件不同，應為英文單字 Deal。",
-      "raw_term": "DL",
-      "suspected_term": "Deal",
-      "timestamp": "[32:19]"
-    },
-    {
       "note": "上下文提及新聞中被網友評論長得像爸爸戴假髮的可愛女兒，疑似前職棒球員「林智勝」（或藝人林志炫等），建議人工確認。",
       "raw_term": "林志聖",
       "suspected_term": "林智勝（待確認）",
       "timestamp": "[41:28]"
-    },
-    {
-      "note": "此片段在低信心提示中（ID 0.174），上下文形容國中很聰明且點子古怪的朋友，可能為「鬼 idea」或「怪 idea」。",
-      "raw_term": "鬼ID",
-      "suspected_term": "鬼 idea / 怪 idea",
-      "timestamp": "[43:13]"
     }
   ],
   "sections": [

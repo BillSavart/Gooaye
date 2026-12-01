@@ -127,12 +127,6 @@
       "timestamp": "00:00"
     },
     {
-      "note": "台灣獨立樂團與成員名稱同音誤辨，04:15「千元老師」為鼓手林前源，06:50「哲宇」為已故貝斯手哲毓。",
-      "raw_term": "TZBag / 千元老師 / 哲宇",
-      "suspected_term": "Tizzy Bac / 前源老師 / 哲毓",
-      "timestamp": "04:15"
-    },
-    {
       "note": "曾標下大谷翔平（原文誤為大股翔平）紀念球的台灣知名量化交易公司應為「優式資本」，建議核對用字。",
       "raw_term": "優勢資本",
       "suspected_term": "優式資本",
@@ -145,28 +139,10 @@
       "timestamp": "10:42"
     },
     {
-      "note": "上下文討論中東 AI 伺服器每年新增採購量（與 SMCI 整機櫃相關），應為「rack（機櫃）」。",
-      "raw_term": "REG",
-      "suspected_term": "rack（機櫃）",
-      "timestamp": "12:38"
-    },
-    {
-      "note": "上下文討論看下一次誰給出 Guidance 及市場對 AI 預期的看法，應為「輝達（NVIDIA）」。",
-      "raw_term": "回答",
-      "suspected_term": "輝達（NVIDIA）",
-      "timestamp": "14:43"
-    },
-    {
-      "note": "航空產業段落同音誤辨，「破音」為波音，「空吧」為空巴，「飢荒」疑為「機瘟」或飛安危機。",
-      "raw_term": "破音 / 空吧 / 飢荒",
-      "suspected_term": "波音 / 空巴 / 機瘟",
-      "timestamp": "17:04"
-    },
-    {
-      "note": "波音在中東談下的寬體客機為 787 與 777X（波音並無 717X 寬體機），屬數字同音誤聽。",
-      "raw_term": "717X",
-      "suspected_term": "777X",
-      "timestamp": "20:41"
+      "note": "兩處的語境都指波音 737 MAX 遇到的飛安問題，用字待核對。",
+      "raw_term": "飢荒",
+      "suspected_term": "機瘟或飛安相關用語（待回聽確認）",
+      "timestamp": "[17:23], [17:43]"
     },
     {
       "note": "SPS Technologies 發生火災的時間點，ASR 轉為「地際」，推測為「第一季」或「近期」，建議回聽確認。",
@@ -179,24 +155,6 @@
       "raw_term": "上海年紀",
       "suspected_term": "待人工回聽確認原詞",
       "timestamp": "34:19"
-    },
-    {
-      "note": "台灣高血脂權威醫師與醫學名詞同音誤辨，連帶原文「Stating」應為「Statin」、「同核子」應為「同合子」。",
-      "raw_term": "星光醫院的長敏之醫生",
-      "suspected_term": "新光醫院的常敏之醫師",
-      "timestamp": "39:30"
-    },
-    {
-      "note": "語境討論觀察賭博相關公司的營收與獲利，應為台灣遊戲博弈指標股「鈊象（3293）」。",
-      "raw_term": "星象",
-      "suspected_term": "鈊象（3293）",
-      "timestamp": "43:29"
-    },
-    {
-      "note": "與 45:37 提及的「A君」應為同一位友人，後段轉寫為「AG」。",
-      "raw_term": "AG",
-      "suspected_term": "A君",
-      "timestamp": "47:08"
     }
   ],
   "sections": [

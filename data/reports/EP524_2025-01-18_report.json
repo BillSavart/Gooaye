@@ -82,52 +82,16 @@
       "timestamp": "[00:55]"
     },
     {
-      "note": "開頭聊工作難度變高，從上下文探討台股與 A 君加入台股可知應為「台股」。",
-      "raw_term": "太鼓",
-      "suspected_term": "台股",
-      "timestamp": "[01:48]"
-    },
-    {
       "note": "描述在股友/同業圈中日常傳閱資訊與小作文的時機，可能是「盤中/盤前」或「看盤/聊天傳訊」之誤聽，無法 100% 確定原詞。",
       "raw_term": "攀簽",
       "suspected_term": "盤中 / 盤前 / 閒聊傳訊（待確認）",
       "timestamp": "[05:13]"
     },
     {
-      "note": "前句提及 A 君挑選「鞋子公司」，隨後市場上有人在發相關 Memo，應為「紡織」相關製鞋/紡織供應鏈。",
-      "raw_term": "訪詞",
-      "suspected_term": "紡織",
-      "timestamp": "[09:08]"
-    },
-    {
-      "note": "任天堂 Switch 2 供應鏈列舉（PD、CIS 感測器、PowerPimic、風扇），應為電源管理 IC（PMIC）。",
-      "raw_term": "PowerPimic",
-      "suspected_term": "PMIC（電源管理 IC）",
-      "timestamp": "[12:25]"
-    },
-    {
-      "note": "上下文指財報預期與 CoWoS-S 轉 CoWoS-L 報導，100% 為「輝達」與「黃仁勳（老黃）」。",
-      "raw_term": "回答 / 華人訊",
-      "suspected_term": "輝達 / 黃仁勳",
-      "timestamp": "[18:00], [24:44]"
-    },
-    {
       "note": "語境為台積電先前某位人士或機構喊出極高的 AI 數字（隨後提到「不知道要跟老黃競爭」），無法從上下文 100% 確認是「孫正義」、「蘇姿丰」或其他人物/機構，建議回聽確認。",
       "raw_term": "數字風",
       "suspected_term": "蘇姿丰 / 孫正義（待確認，上下文提及「要跟老黃競爭」）",
       "timestamp": "[26:52]"
-    },
-    {
-      "note": "聽眾提問台灣該領域是否有營利與應用方式，主持人回應台灣新能源/再生能源主要看太陽能跟風力，這個得往美國找，極可能是「氫能」或「綠能」誤聽。",
-      "raw_term": "台灣青年",
-      "suspected_term": "台灣氫能 / 台灣綠能",
-      "timestamp": "[29:06]"
-    },
-    {
-      "note": "聽眾回饋為《Subnautica》（深海迷航）潛水生存遊戲。",
-      "raw_term": "SAPNOTICA",
-      "suspected_term": "Subnautica",
-      "timestamp": "[31:21]"
     },
     {
       "note": "低信心提示 [47:19] M(0.0), AC(0.0)，聽眾女友經營林口早午餐店之英文暱稱（如 Mac / Meg / May），無法從上下文確認確切拼寫。",
@@ -140,18 +104,6 @@
       "raw_term": "看起來AIDA開市",
       "suspected_term": "看起來癌大開示 / 祝癌大順心（待確認）",
       "timestamp": "[48:48]"
-    },
-    {
-      "note": "語境為 AWS Trainium 3 訂單競爭，與 Amazon 簽約的應為「Marvell（邁威爾）」，未搶回訂單的對手為「Alchip（世芯-KY）」，而 AWS 另一推論晶片系列為「Inferentia」。",
-      "raw_term": "Marvel / LCHIPS / INFRONTIA",
-      "suspected_term": "Marvell / Alchip（世芯-KY）/ Inferentia",
-      "timestamp": "[48:39]-[48:55]"
-    },
-    {
-      "note": "語境為博通（Broadcom）法說會上 CEO 陳福陽（Hock Tan）否認單子被搶的言論，應為「Hock 在 Earnings Call」。",
-      "raw_term": "HUK在EARNINGS CODE",
-      "suspected_term": "Hock Tan 在 Earnings Call",
-      "timestamp": "[49:18]"
     }
   ],
   "sections": [

@@ -76,58 +76,16 @@
   ],
   "review_terms": [
     {
-      "note": "語境為台灣萊雅集團旗下頂級醫美保養品牌「修麗可（SkinCeuticals）」，同音誤聽；該段亦含 Dr.Panel（應為創辦人 Dr. Pinnell）、PTX超生態（胜肽）等專有名詞。",
-      "raw_term": "修理殼",
-      "suspected_term": "修麗可",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "語境為婦產科與兒科醫療團隊（提及呂醫師、小兒科與超音波醫師，並與臺大施醫師並列），音近誤聽疑為「禾馨」醫療。",
       "raw_term": "陌生",
       "suspected_term": "禾馨",
       "timestamp": "[03:54]"
     },
     {
-      "note": "低信心提示片段；語境為白宮發言人針對 Amazon 商品擬列關稅成本新聞做出回應。",
-      "raw_term": "法院人",
-      "suspected_term": "發言人",
-      "timestamp": "[11:18]"
-    },
-    {
       "note": "語境為供應鏈因關稅不確定性提前拉貨（pull-in），音近英文誤聽。",
       "raw_term": "poin",
       "suspected_term": "pull-in",
       "timestamp": "[14:49]"
-    },
-    {
-      "note": "語境為財報電話會議（Earnings Call），亦出現在 [19:15]。",
-      "raw_term": "Earnings Code",
-      "suspected_term": "Earnings Call",
-      "timestamp": "[18:17]"
-    },
-    {
-      "note": "語境為 OpenAI 從微軟陣營剝離並轉向貼近 Stargate。",
-      "raw_term": "玻璃",
-      "suspected_term": "剝離",
-      "timestamp": "[18:45]"
-    },
-    {
-      "note": "語境為 NVIDIA GB 系列機櫃數量（Rack 數），英文發音誤聽。",
-      "raw_term": "REG",
-      "suspected_term": "Rack",
-      "timestamp": "[24:54]"
-    },
-    {
-      "note": "語境為負責 L10–L12 伺服器組裝之 ODM 廠（前句「供電的尾端」亦為「供應鏈的尾端」）。",
-      "raw_term": "ODN",
-      "suspected_term": "ODM",
-      "timestamp": "[25:10]"
-    },
-    {
-      "note": "低信心提示片段；語境為台積電 CoWoS 先進封裝產能與需求預估，後於 [26:47] 亦轉寫為「COWAS」。",
-      "raw_term": "Cohoss",
-      "suspected_term": "CoWoS",
-      "timestamp": "[25:47]"
     },
     {
       "note": "語境為在基本面小幅下修下仍大舉降息挽救股市的央行主導者，疑為聯準會主席鮑爾（JPow）或聯準會之誤聽。",
@@ -140,12 +98,6 @@
       "raw_term": "齊美劉德華",
       "suspected_term": "奇美劉德華",
       "timestamp": "[31:52]"
-    },
-    {
-      "note": "聽眾暱稱，對應其夫「南屯愛德華」及 [41:56] 出現之「南屯柯家宴」，應為「南屯柯佳嬿」。",
-      "raw_term": "南屯客家宴",
-      "suspected_term": "南屯柯佳嬿",
-      "timestamp": "[33:59]"
     },
     {
       "note": "主持人錄音時螢幕顯示的 X 平台貼文帳號名稱，無法從上下文確認正確英文拼寫。",
