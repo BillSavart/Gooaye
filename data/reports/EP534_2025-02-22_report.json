@@ -1,0 +1,283 @@
+{
+  "macro_views": [
+    {
+      "summary": "主持人實測 xAI 最新模型 Grok 3，認為其在 Deep Search 與程式推論表現極為卓越，對價格敏感用戶甚至具取代其他付費模型的潛力。硬體端方面，xAI 在 Memphis 單一資料中心串聯逾十萬顆 H100（目標 20 萬至 100 萬顆），GB 系列機櫃採購量更勝部分一線 CSP，市場未來預期將上修 xAI，從二線躍升為一線 AI 巨頭。",
+      "time_range": "15:11-22:04",
+      "title": "AI 模型競爭白熱化與 xAI 躍升一線玩家"
+    },
+    {
+      "summary": "市場早先觀察需求端（Demand）而嚴重高估 NVIDIA GB 系列出貨，預期從去年估今年 6 至 7 萬台一路下修至 2 萬台，主持人認為實際 GB200 可能僅 1 萬多台甚至更低；CSP 業者正轉向期待將提早放量的 GB300。",
+      "time_range": "20:24-21:57",
+      "title": "GB200 出貨預期下修與轉進 GB300"
+    },
+    {
+      "summary": "分析本益比（PE）僅是折現現金流（DCF）的簡化概念。比較同樣高 PE 的公司時，重點在於獲利「實踐年限」與「實踐機率」，例如台股機器人與部分光通訊屬於炒作遠期題材，而 AI OEM/ODM 則已進入立即性兌現階段。",
+      "time_range": "32:07-33:56",
+      "title": "高估值個股評估應著重實踐年限與兌現機率"
+    },
+    {
+      "summary": "針對「虛的 P Ratio」（疑為 Shiller P/E Ratio 席勒本益比），指出其僅適合在市場大漲或大跌時作為位階參考，實戰重要度較低；若每筆交易都死守該指標等買點，恐錯過大段漲幅。",
+      "time_range": "47:29-48:00",
+      "title": "週期調整本益比僅適合作為極端位階參考"
+    }
+  ],
+  "one_liner": "本集從視訊算命與抗壓心態切入，解析 xAI 算力擴張與 Grok 3 優勢，並剖析 Apple iPhone 16e 自研晶片對高通、博通及網通供應鏈的洗牌影響。",
+  "qa_items": [
+    {
+      "summary": "回應歡迎任天堂等遊戲廠商業配；解釋自己能聊多種流派是因實際操作多種策略、不懂則不強評；談人脈經營採「君子之交淡如水」，不愛應酬喝酒，靠 LINE 也能與內向者高手維繫關係，並感謝聽眾推薦作品「銀之池」（疑為《銀之匙》）。",
+      "time_range": "29:56-31:41",
+      "topic": "遊戲業配意願、投資流派與內向者人脈經營"
+    },
+    {
+      "summary": "祝賀嘉義養豬家庭及三一號生日的聽眾母親生日快樂，並幽默回應聽眾約會講「Hello / 好啊」的冷笑話。",
+      "time_range": "31:41-32:07",
+      "topic": "聽眾家人壽星祝福與約會趣聞"
+    },
+    {
+      "summary": "比較同為高估值倍數的兩檔美股，主持人已因估值過高停止加碼 Palantir（逐字稿作 Pantier/Parentier），但持續找時機加碼 25F PE 高達數十上百倍的 Tesla，理由是相較之下 Tesla 獲利藍圖實踐機率較高、反而屬相對保守選擇。",
+      "time_range": "32:07-33:56",
+      "topic": "Palantir 與 Tesla 高本益比估值邏輯對比"
+    },
+    {
+      "summary": "聽眾在傳產開發 ERP 發現資安漏洞卻遭小主管阻擋升級、大主管無意見。主持人建議先釐清最終裁量權在誰，並提醒非主管職應尊重並執行上級決策，將專業建議寫成完整報告留底自保（問心無愧）即可，因管理層常有成本或商務考量。",
+      "time_range": "33:56-36:43",
+      "topic": "傳產 ERP 資安漏洞與職場上下級溝通應對"
+    },
+    {
+      "summary": "針對聽眾開海尼根 DEI 黑人 CEO 與命名諧音玩笑，主持人明確指出已屬明顯的種族歧視（Racism），提醒台灣網友容易在網路言論走極端、缺乏尊重與幽默的平衡感，若在國外或現實場合失言恐遭嚴重反撲。",
+      "time_range": "36:43-39:31",
+      "topic": "種族歧視界線與網路言論失衡現象"
+    },
+    {
+      "summary": "月薪五萬（不含獎金）欲貸款八成買 2027 年底交屋預售屋，頭款付完存款歸零且月付佔薪水一半。主持人認為失去現金流動性風險過高（理想房貸為月薪三成），自身傾向留存現金應急，除非買房是人生前兩大優先目標否則不建議硬衝。",
+      "time_range": "39:31-41:24",
+      "topic": "月薪五萬硬衝預售屋頭款與房貸現金流評估"
+    },
+    {
+      "summary": "海外工作簽保障合約僅剩兩個月卻遭主管逼退，主持人分享自身過往經驗，理解被踩自尊想放棄的痛苦，但建議若抗壓性足夠且能暫時放下自尊，以「待退弟兄」心態硬槓撐完兩個月拿回合約金；並指同事旁觀多為保住飯碗（如 Meta 等巨頭裁員與 AI 衝擊下人人自保），應歸咎公司體制而非同事。",
+      "time_range": "41:24-45:26",
+      "topic": "海外職場霸凌逼退與合約最後兩個月抉擇"
+    },
+    {
+      "summary": "認同聽眾指出 DeepSeek 問世刺激 AI 龍頭技術下放；針對網路上因用字（如內卷）遭「支語警察」糾正或出征的現象，認為真正做事的人沒空在網上抓用詞，發言需具備無視酸民與批評的心理成熟度。",
+      "time_range": "45:26-47:29",
+      "topic": "DeepSeek 效應與網路支語警察出征現象"
+    },
+    {
+      "summary": "回應「虛的 P Ratio」（疑為 Shiller P/E Ratio 席勒本益比）是否為重要指標：僅作為極端漲跌時的大盤位階參考，實戰交易重要度低，死守指標恐錯失多頭漲幅。",
+      "time_range": "47:29-48:00",
+      "topic": "席勒本益比（週期性估值）的實戰參考性"
+    },
+    {
+      "summary": "用諾亞語音包祝賀聽眾老婆阿晶生日快樂及祝福小兜馬拉松順利完賽；回應老粉稱自己從早年「chill 憤青」變成暖心「直男巧虎」，笑稱內心憤青想法從未改變，只是成家當爸後換了較圓融的「skin」並選擇一笑置之。",
+      "time_range": "48:00-49:58",
+      "topic": "老婆生日與馬拉松祝福、主持人風格轉變心境"
+    }
+  ],
+  "review_terms": [
+    {
+      "note": "節目開頭贊助商名稱同音誤辨，應為台灣常見保健食品品牌「米鴻生醫」。",
+      "raw_term": "米紅生醫",
+      "suspected_term": "米鴻生醫",
+      "timestamp": "00:00"
+    },
+    {
+      "note": "「緩解丁股後的疲勞」語意不通，疑為重訓特定部位（如臀部/腿後）或動作（如深蹲/硬舉）誤聽，建議回聽確認。",
+      "raw_term": "丁股",
+      "suspected_term": "臀部 / 硬舉 / 深蹲（待確認）",
+      "timestamp": "00:13"
+    },
+    {
+      "note": "「大家陰莖期盼」明顯為 ASR 同音誤辨成語。",
+      "raw_term": "陰莖期盼",
+      "suspected_term": "殷切期盼",
+      "timestamp": "00:40"
+    },
+    {
+      "note": "贊助結尾折扣詞「專屬的骨牌優惠」應為「股癌優惠」。",
+      "raw_term": "骨牌優惠",
+      "suspected_term": "股癌優惠",
+      "timestamp": "01:10"
+    },
+    {
+      "note": "xAI 旗艦模型名稱於逐字稿多處誤辨為 Grog3、Grog Free 與 GRAG。",
+      "raw_term": "Grog3 / Grog Free / GRAG",
+      "suspected_term": "Grok 3 / Grok",
+      "timestamp": "15:11"
+    },
+    {
+      "note": "NVIDIA Blackwell 伺服器架構系列與型號誤辨（另有 20:42、21:09 處）。",
+      "raw_term": "GBE series / GP200 / GP300",
+      "suspected_term": "GB series / GB200 / GB300",
+      "timestamp": "18:35"
+    },
+    {
+      "note": "討論 Meta 算力與 GB200 合計採購量時出現「Meta 的 Ariel」，無法從上下文 100% 確定是內部專案/晶片代號或 ASR 誤聽，需回聽確認。",
+      "raw_term": "Meta的Ariel",
+      "suspected_term": "Meta 的特定專案或晶片代號（待確認）",
+      "timestamp": "18:51"
+    },
+    {
+      "note": "伺服器機櫃數量的英文單位「Rack 數」被誤辨。",
+      "raw_term": "RAC數",
+      "suspected_term": "Rack 數",
+      "timestamp": "19:00"
+    },
+    {
+      "note": "晶片大廠高通（Qualcomm）英文名稱拼寫誤辨（另有 27:23 處）。",
+      "raw_term": "Quadcom",
+      "suspected_term": "Qualcomm（高通）",
+      "timestamp": "27:00"
+    },
+    {
+      "note": "「大幅的去解碼撥通」應為投資操作「減碼博通（Broadcom）」。",
+      "raw_term": "解碼撥通",
+      "suspected_term": "減碼博通",
+      "timestamp": "27:43"
+    },
+    {
+      "note": "Wi-Fi 射頻通訊領域指稱 Frontend Module（前端模組）之英文誤辨。",
+      "raw_term": "方案module",
+      "suspected_term": "FEM（Front-End Module / 前端模組）",
+      "timestamp": "28:18"
+    },
+    {
+      "note": "每年 3 月於巴塞隆納舉辦的全球通訊盛會應為 MWC。",
+      "raw_term": "NWC Barcelona",
+      "suspected_term": "MWC Barcelona（世界行動通訊大會）",
+      "timestamp": "28:40"
+    },
+    {
+      "note": "討論網通與射頻晶片時的同音誤辨。",
+      "raw_term": "攝頻PMIC",
+      "suspected_term": "射頻 / PMIC",
+      "timestamp": "29:09"
+    },
+    {
+      "note": "聽眾推薦講述迷茫高中生找尋目標的作品，疑為荒川弘漫畫《銀之匙》（前文「被AIDA高中生」亦疑為「迷茫的高中生」或「別的」誤辨）。",
+      "raw_term": "銀之池",
+      "suspected_term": "銀之匙",
+      "timestamp": "30:11"
+    },
+    {
+      "note": "美股數據軟體公司 Palantir 英文拼寫於該段兩處均誤辨。",
+      "raw_term": "Pantier / Parentier",
+      "suspected_term": "Palantir",
+      "timestamp": "32:09"
+    },
+    {
+      "note": "談論各族裔自嘲歧視俚語時的英文誤聽，需回聽確認實際詞彙。",
+      "raw_term": "Rive City motherfucker",
+      "suspected_term": "Rice eating motherfucker（待確認）",
+      "timestamp": "37:52"
+    },
+    {
+      "note": "聽眾詢問大盤長週期本益比估值指標，極可能為 Shiller P/E Ratio（席勒本益比）音譯誤聽。",
+      "raw_term": "虛的P Ratio",
+      "suspected_term": "Shiller P/E Ratio（席勒本益比）",
+      "timestamp": "47:29"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "贊助與開場",
+      "note": "含米鴻生醫（逐字稿作米紅生醫）等 ASR 同音誤聽詞彙。",
+      "summary": "介紹贊助商米鴻生醫冠軍乳清蛋白新口味（6 款清淡系、3 款純素系）與隨身包產品，分享重訓日常補充蛋白質的便利性。",
+      "time_range": "00:00-01:25"
+    },
+    {
+      "kind": "生活與心態分享",
+      "note": "以算命實例延伸至投資人的風險預期管理與心態韌性。",
+      "summary": "分享體驗遠端視訊紫微斗數的趣味互動，包含針對算命師斷言某投資公司將走「絕」字與腰斬下跌時當場反駁；進而剖析投資人面對未知變數的應變（improvise）能力，以及人們將決定外包給宗教或心靈課程的心理機制與抗壓性重要性。",
+      "time_range": "01:25-15:11"
+    },
+    {
+      "kind": "產業與市場分析",
+      "note": "涵蓋 Grok 3、xAI Memphis 資料中心、GB200/GB300 下修與轉換、各大廠 ASIC 進展。",
+      "summary": "深入評價 xAI 推出的 Grok 3 模型及 Deep Search 功能，盤點 xAI 在 Memphis 資料中心的 GPU 擴張規模、GB300 採購動能與自研 ASIC 推測，並對比市場因看重 Demand 而高估 GB200 出貨量的現實下修情況。",
+      "time_range": "15:11-22:04"
+    },
+    {
+      "kind": "個股與供應鏈追蹤",
+      "note": "聚焦 Apple iPhone 16e、自研 C1 與 Proxima 晶片對高通、博通及台股網通射頻的影響。",
+      "summary": "剖析 Apple 新機 iPhone 16e 的規格妥協與「最便宜 AI 機」定價策略，點出 8GB RAM 與 Apple Intelligence 補強的關鍵；進一步探討蘋果自研數據晶片 C1 與 Wi-Fi 晶片 Proxima 取代高通、博通後，為網通射頻與 PMIC 供應鏈帶來的洗牌機會及 MWC 通訊展題材。",
+      "time_range": "22:04-29:56"
+    },
+    {
+      "kind": "聽眾 QA 互動",
+      "note": "共整理 10 題聽眾提問與祝福互動，包含估值比較、職場與財務建議。",
+      "summary": "依序回答投資人際維繫、Palantir 與 Tesla 估值差異、傳產 ERP 資安漏洞處理、種族歧視言論界線、月薪五萬買預售屋財務壓力、海外合約霸凌應對、DeepSeek 與支語警察、席勒本益比及聽眾告白祝福等問題。",
+      "time_range": "29:56-49:58"
+    }
+  ],
+  "tags": [
+    "xAI / Grok 3",
+    "AI 伺服器 / ASIC",
+    "Apple iPhone 16e",
+    "蘋果自研晶片",
+    "網通射頻供應鏈",
+    "估值與職場心態"
+  ],
+  "tickers_and_sectors": [
+    {
+      "logic": "Grok 3 與 Deep Search 實測表現極佳，價格敏感用戶甚至可考慮停掉其他模型改用 Grok。馬斯克雖常時間表跳票但敢重金投入（Skin in the game），Memphis 資料中心已部署十幾萬顆 H100（目標 20 萬至 100 萬顆），GB300 採購量勝過部分一線 CSP，並推測 2026 下半至 2027 上半將推出自研 ASIC，市場預期將把 xAI 從二線玩家上修為一線 AI 巨頭。",
+      "name": "xAI (Grok 3)",
+      "stance": "正向看好",
+      "timestamps": "15:11-22:04"
+    },
+    {
+      "logic": "市場先前只看需求端導致嚴重高估，今年預估出貨從 6 至 7 萬台一路下修至 2 萬台，主持人認為 GB200 實際僅約 1 萬多台甚至更低；但市場已轉向期待將提早放量並直接投入的 GB300，xAI 亦是重要買家。",
+      "name": "NVIDIA AI 伺服器 (GB200 / GB300)",
+      "stance": "中性轉向（世代切換至 GB300）",
+      "timestamps": "20:24-21:57"
+    },
+    {
+      "logic": "目前自研 ASIC 以 Google 發展最強、AWS 狀況非常好，Microsoft 推廣呈現放慢；OpenAI 則已確定與博通合作設計且末端 ODM 一二供已拍板開牌，預計 2026 年下半年出貨。",
+      "name": "CSP 與 AI 巨頭自研 ASIC (Google / AWS / Microsoft / OpenAI)",
+      "stance": "族群分歧（Google、AWS 領先）",
+      "timestamps": "17:38-18:30"
+    },
+    {
+      "logic": "蘋果預計在 iPhone 17 系列導入自研 Wi-Fi 晶片 Proxima 逐步取代博通；主持人半年前曾因預見蘋果訂單將流失而大幅減碼博通，但博通後續因承接 OpenAI 等 AI ASIC 設計題材而持續上漲。",
+      "name": "博通 (Broadcom)",
+      "stance": "蘋果業務承壓，但受惠 AI ASIC 題材",
+      "timestamps": "17:45-18:05, 27:08-28:04"
+    },
+    {
+      "logic": "iPhone 16e 定價 599 美元（約台幣 2.2 萬）略高於預期，且僅單鏡頭、無 MagSafe 與 Wi-Fi 6；但搭載 A18 晶片（少 1 顆 GPU 核）與關鍵的 8GB RAM（較 i15 多 2GB）以運行 Apple Intelligence，定位為最便宜 AI 機。邏輯如同 Tesla 推平價車擴大硬體基數以利軟體變現，若後續補足 AI 功能將極具吸引力。",
+      "name": "Apple (iPhone 16e)",
+      "stance": "中性偏正向（擴大 AI 裝置基數）",
+      "timestamps": "22:04-26:40"
+    },
+    {
+      "logic": "蘋果於 16e 首次採用自研 C1 數據晶片取代高通，預期 iPhone 17 部分機種也將沿用，長遠走向全自製；惟因市場新聞已傳聞許久，晶片推出當下高通股價毫無波動，顯示利空已提前反應。",
+      "name": "高通 (Qualcomm)",
+      "stance": "利空已提前反應",
+      "timestamps": "26:40-27:25"
+    },
+    {
+      "logic": "蘋果數據機與 Wi-Fi 晶片走向自製雖衝擊高通、博通營收，但對下游射頻（RF）、前端模組（FEM）、PMIC 及代工廠反而是打破既有供應商綁定、重新洗牌的新機會；搭配 3 月 MWC 通訊展題材及近期台股網通、射頻 PMIC 良好形態，值得後續觀察。",
+      "name": "網通 / 射頻元件 / PMIC 供應鏈",
+      "stance": "正向觀察（受惠蘋果供應鏈洗牌）",
+      "timestamps": "28:04-29:56"
+    },
+    {
+      "logic": "25F 本益比雖達數十至上百倍，主持人仍持續尋找時機加碼；相較同為高估值的 Palantir，認為 Tesla 商業藍圖實踐機率更高，屬於相對保守選項，並認同其藉平價車擴大軟體變現基數之邏輯。",
+      "name": "Tesla (TSLA)",
+      "stance": "相對看好（持續找機會加碼）",
+      "timestamps": "25:45-26:15, 32:07-33:56"
+    },
+    {
+      "logic": "主持人維持先前觀點，認為其估值已推升過高而不會繼續加碼；與高 PE 的 Tesla 相比，未來獲利實踐可能性相對較低。",
+      "name": "Palantir (PLTR)",
+      "stance": "估值過高暫不加碼",
+      "timestamps": "32:07-33:56"
+    },
+    {
+      "logic": "用以舉例市場對不同族群的估值時間維度：台股機器人與部分光通訊屬於炒作遠期想像的題材，而 AI 伺服器 OEM/ODM 則已從一兩年前的炒未來轉為現階段看重立即性業績兌現。",
+      "name": "台股機器人、光通訊與 AI OEM/ODM",
+      "stance": "中性（區分遠期題材與立即兌現）",
+      "timestamps": "32:56-33:30"
+    }
+  ]
+}
