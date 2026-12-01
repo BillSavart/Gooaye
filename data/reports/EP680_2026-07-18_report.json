@@ -117,52 +117,10 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "SpaceX Starship 發射塔機械手臂綽號的英文音譯誤聽。",
-      "raw_term": "Magzilla",
-      "suspected_term": "Mechazilla",
-      "timestamp": "[02:57]"
-    },
-    {
       "note": "此句出現低信心詞提示，需回聽確認馬斯克縮減成本改打的晶片確切型號為 AI4 抑或 AI4.1。",
       "raw_term": "AI4.1",
       "suspected_term": "AI4 / HW4（或確為 AI4.1）",
       "timestamp": "[04:25]"
-    },
-    {
-      "note": "研發流程用語同音誤聽，應指新產品導入（New Product Introduction）。",
-      "raw_term": "NPA",
-      "suspected_term": "NPI（New Product Introduction）",
-      "timestamp": "[05:05]"
-    },
-    {
-      "note": "指 Intel 先進封裝技術，ASR 誤斷詞。",
-      "raw_term": "e-MIB-T",
-      "suspected_term": "EMIB-T",
-      "timestamp": "[11:08]"
-    },
-    {
-      "note": "同音誤聽，「我的這個禁止呢，只要從高點回檔差不多15%以上」語意應為淨值。",
-      "raw_term": "禁止",
-      "suspected_term": "淨值",
-      "timestamp": "[13:39]"
-    },
-    {
-      "note": "族群名稱同音誤聽，搭配封測與半導體語境應為功率元件／功率半導體。",
-      "raw_term": "攻率",
-      "suspected_term": "功率（功率半導體）",
-      "timestamp": "[14:15]"
-    },
-    {
-      "note": "與 Credo 並列討論銅轉光的美股 AI 高速傳輸晶片廠，ASR 音譯誤聽。",
-      "raw_term": "Strat Labs",
-      "suspected_term": "Astera Labs",
-      "timestamp": "[17:05]"
-    },
-    {
-      "note": "AI 推論記憶體快取技術與經濟學名詞同音誤聽。",
-      "raw_term": "KVCASH / GFM Paradox",
-      "suspected_term": "KV Cache / Jevons Paradox（傑文斯悖論）",
-      "timestamp": "[18:44]"
     },
     {
       "note": "XOXX 應為費城半導體 ETF（SOXX）；另「過去很強的 CPU 或是 ASIC」在該語境下極可能為 CPO（矽光子），須回聽確認。",
@@ -171,40 +129,10 @@
       "timestamp": "[20:23]"
     },
     {
-      "note": "「P1 在修的時候」與「4P Ratio」為本益比與預估本益比（Forward PE Ratio）之 ASR 誤聽，且「Rat」標記為低信心詞。",
-      "raw_term": "P1 / 4P Ratio / P Ratio",
-      "suspected_term": "PE / Forward PE Ratio",
-      "timestamp": "[21:58] / [25:08] / [25:47]"
-    },
-    {
       "note": "「波仙布」確定為玻纖布；「ADI」需回聽確認是指美股 Analog Devices 抑或特定台股/材料縮寫。",
       "raw_term": "ADI / 波仙布",
       "suspected_term": "ADI（待確認） / 玻纖布",
       "timestamp": "[24:22]"
-    },
-    {
-      "note": "投資術語 Drawdown（最大回撤）之音譯誤聽。",
-      "raw_term": "JODON",
-      "suspected_term": "Drawdown",
-      "timestamp": "[26:57]"
-    },
-    {
-      "note": "人名同音誤聽，語境為美國總統是否救市喊盤。",
-      "raw_term": "穿頭褲",
-      "suspected_term": "川普",
-      "timestamp": "[28:27]"
-    },
-    {
-      "note": "清酒酒款等級之同音誤聽。",
-      "raw_term": "大飲料",
-      "suspected_term": "大吟釀",
-      "timestamp": "[32:54]"
-    },
-    {
-      "note": "「貓與龍」含低信心詞提示，「寄母與季節」為動漫標題同音誤聽。",
-      "raw_term": "貓與龍 / 不虐待我的寄母與季節",
-      "suspected_term": "《貓與龍》 / 《不虐待我的繼母與繼姐》",
-      "timestamp": "[40:12]"
     },
     {
       "note": "聽眾自述區段辨識為「滴滴還是負45%左右」，但主委隨即回應「滴滴15%左右，目前差不多也是這樣子」，極可能是 ASR 將聽眾原寫之「DD 負15%」誤聽為「45%」，建議人工確認。",

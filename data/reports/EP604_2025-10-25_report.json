@@ -91,34 +91,16 @@
   ],
   "review_terms": [
     {
-      "note": "主持人在林口曾想開以某酒類為核心的酒吧，低信心提示標記，依語境推測為龍舌蘭酒（Tequila）。",
-      "raw_term": "Takira",
-      "suspected_term": "Tequila（龍舌蘭酒）",
-      "timestamp": "[04:01]"
-    },
-    {
       "note": "談及聞泰科技將旗下年產約 800 億顆晶片的安世半導體當作血牛輸血給上海廠，語境高度疑似台語/中文「金雞母」，但 ASR 轉為「金基姆」，建議複查確認非特定人名或代號。",
       "raw_term": "金基姆",
       "suspected_term": "金雞母",
       "timestamp": "[13:57]"
     },
     {
-      "note": "半導體業語境，指上海廠生產的晶片連品質/車規認證都沒通過，應為英文 Qual（Qualification）的音譯誤聽。",
-      "raw_term": "跨",
-      "suspected_term": "Qual（Qualification 認證）",
-      "timestamp": "[14:16]"
-    },
-    {
       "note": "談及機器人手部最難的零組件時提及「斜坡減速性」，機器人關節/手部關鍵傳動元件通常為「諧波減速機」（Harmonic Drive），待回聽確認。",
       "raw_term": "斜坡減速性",
       "suspected_term": "諧波減速機",
       "timestamp": "[28:21]"
-    },
-    {
-      "note": "談及樺漢集團公司派表態時常整個集團一起動，提及「瑞奇」與樺漢一起動，依樺漢（6414）集團關聯股推測應為網安廠「瑞祺電通（6416）」。",
-      "raw_term": "瑞奇",
-      "suspected_term": "瑞祺電通（6416）",
-      "timestamp": "[34:18]"
     },
     {
       "note": "在討論 Anthropic 購買晶片後可能委託某家 Neo Cloud 代為組裝與維運時提及的廠商名，語音推測極可能為知名 GPU 雲端新創 Fluidstack，待確認。",

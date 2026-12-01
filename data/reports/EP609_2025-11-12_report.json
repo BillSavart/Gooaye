@@ -99,34 +99,10 @@
       "timestamp": "[10:53]"
     },
     {
-      "note": "日本玻纖布大廠應為「Nittobo（日東紡）」，逐字稿拼寫漏掉一個 t。",
-      "raw_term": "Nitobo",
-      "suspected_term": "Nittobo（日東紡）",
-      "timestamp": "[13:49]"
-    },
-    {
-      "note": "語境與 Q 布對比之基板材料，亦出現在低信心區段，應為「玻纖布」。",
-      "raw_term": "波鮮布",
-      "suspected_term": "玻纖布",
-      "timestamp": "[14:13]"
-    },
-    {
       "note": "語境指 Q 布將搭配使用之基板/樹脂等級材料，建議人工確認是否指「EMC（台光電）」或特定封裝材料規格。",
       "raw_term": "EMC / M9",
       "suspected_term": "EMC / M9（CCL 銅箔基板材料規格）",
       "timestamp": "[14:18]"
-    },
-    {
-      "note": "語境指估值區間中緣與下緣，應為本益比「PE Ratio」。",
-      "raw_term": "PD Ratio",
-      "suspected_term": "PE Ratio",
-      "timestamp": "[16:03]"
-    },
-    {
-      "note": "低信心片段提示，語境指個人電腦與筆電因終端需求差而無法轉嫁記憶體漲價成本，應為「PC / NB」。",
-      "raw_term": "PCNB",
-      "suspected_term": "PC / NB",
-      "timestamp": "[23:00]"
     },
     {
       "note": "提及「Killian 出生前幾個月」後接懷孕與照顧小孩語境，無法確認為親友/家人英文名或 ASR 誤聽，需人工回聽確認。",
@@ -139,18 +115,6 @@
       "raw_term": "火象",
       "suspected_term": "偶像／待確認（Faker 暱稱）",
       "timestamp": "[34:54]"
-    },
-    {
-      "note": "QA 剖析主管偏袒擺爛同事的可能原因，依上下文應為「皇親國戚」之同音誤聽。",
-      "raw_term": "黃金國旗",
-      "suspected_term": "皇親國戚",
-      "timestamp": "[37:44]"
-    },
-    {
-      "note": "與公司 ESPP 認股計畫對比之美股指數型 ETF，應為 Vanguard 標普 500 ETF「VOO」。",
-      "raw_term": "VO",
-      "suspected_term": "VOO",
-      "timestamp": "[41:37]"
     }
   ],
   "sections": [

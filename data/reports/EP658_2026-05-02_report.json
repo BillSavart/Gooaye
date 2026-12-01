@@ -116,22 +116,10 @@
       "timestamp": "[27:16]"
     },
     {
-      "note": "語境為與前段聯發科、台積電先進封裝同主題之技術名詞，應為台積電 CoWoS 與面板級封裝 CoPoS。",
-      "raw_term": "COWAS / CoreOS / CorePulse",
-      "suspected_term": "CoWoS / CoPoS",
-      "timestamp": "[26:37], [27:29]"
-    },
-    {
       "note": "語境為「認真育兒的爸爸通常...，老婆很難不動心」，ASR 低信心辨識，應為「性生活美滿」，建議回聽確認。",
       "raw_term": "信任活沒滿",
       "suspected_term": "性生活美滿",
       "timestamp": "[47:13], [48:01]"
-    },
-    {
-      "note": "語境為「...粉絲吧，Seasons change and our love went cold...」，歌詞出自美國歌手 Post Malone〈Circles〉，ASR 誤辨為 Postit。",
-      "raw_term": "Postit",
-      "suspected_term": "Post Malone",
-      "timestamp": "[46:23], [46:42]"
     }
   ],
   "sections": [

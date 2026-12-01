@@ -72,52 +72,10 @@
       "timestamp": "[00:25]"
     },
     {
-      "note": "業配結尾品牌/網站名稱，從前文「Dr.情趣」語境判斷為 ASR 英文混聽誤辨。",
-      "raw_term": "Doctor Check",
-      "suspected_term": "Dr.情趣",
-      "timestamp": "[00:58]"
-    },
-    {
-      "note": "低信心片段前後提及的樂團名稱，應為英國搖滾樂團 Coldplay。",
-      "raw_term": "Coplay",
-      "suspected_term": "Coldplay",
-      "timestamp": "[02:47]"
-    },
-    {
-      "note": "美媒財經報導來源，從「大科技 AI 表外開銷 3T」語境可高度推斷為《華爾街日報》Wall Street Journal。",
-      "raw_term": "WhatsWeGeneral",
-      "suspected_term": "Wall Street Journal (WSJ / 華爾街日報)",
-      "timestamp": "[12:14]"
-    },
-    {
-      "note": "AI 商業變現案例公司，從「成長率與已證實能賺錢」語境可推斷為 AI 公司 Anthropic。",
-      "raw_term": "Enthropy",
-      "suspected_term": "Anthropic",
-      "timestamp": "[14:15]"
-    },
-    {
-      "note": "半導體後段封裝測試產業簡稱，應為 OSAT（委外封測代工）。",
-      "raw_term": "OSET",
-      "suspected_term": "OSAT",
-      "timestamp": "[22:36]"
-    },
-    {
       "note": "記憶體/HBM 減少高疊層改以顆數拼容量的做法，原文發音可能為 despec 或 destack，需回聽確認確切用詞。",
       "raw_term": "dispact",
       "suspected_term": "despec / destack",
       "timestamp": "[27:10]"
-    },
-    {
-      "note": "低信心提示詞（high 信心度 0.046），記憶體疊層規格術語，應為 12hi / 16hi（12層 / 16層堆疊）。",
-      "raw_term": "12high 16high",
-      "suspected_term": "12hi / 16hi",
-      "timestamp": "[27:28]"
-    },
-    {
-      "note": "中國動畫作品連稱，應為《凡人修仙傳》、《仙逆》、《靈籠》。",
-      "raw_term": "凡修仙逆玲瓏",
-      "suspected_term": "凡人修仙傳、仙逆、靈籠",
-      "timestamp": "[33:58]"
     },
     {
       "note": "聽眾提及最近新上線且低成本爆紅的中國動畫作品，無法從上下文 100% 確定作品名稱，需人工回聽確認。",
@@ -126,22 +84,10 @@
       "timestamp": "[34:05]"
     },
     {
-      "note": "從「研究每一條 cable、某個顏色的線、銅線與光學解方」語境推斷為連接線束廠「貿聯-KY」。",
-      "raw_term": "帽簾",
-      "suspected_term": "貿聯（貿聯-KY）",
-      "timestamp": "[35:05]"
-    },
-    {
       "note": "Cable 傳輸技術語境，不確定主持人原詞為「類光（類光學）」或「矽光 / 內光」，需回聽確認。",
       "raw_term": "淚光的一個解方",
       "suspected_term": "類光 / 矽光解方",
       "timestamp": "[35:32]"
-    },
-    {
-      "note": "AI 伺服器高壓直流供電技術報告，應為「輝達（NVIDIA）的 800V 報告」。",
-      "raw_term": "回答的800V報告",
-      "suspected_term": "輝達的 800V 報告",
-      "timestamp": "[36:33]"
     },
     {
       "note": "聽眾留言提及的特定 APP 名稱，主持人亦表示不知指誰，無法從上下文確定正確拼寫。",
@@ -154,12 +100,6 @@
       "raw_term": "紅顏鹿比 / 紅顏露比 / 八哥",
       "suspected_term": "紅顏露比（遊戲名）/ 開發者暱稱八哥（巴哥）",
       "timestamp": "[41:56]"
-    },
-    {
-      "note": "主持人推薦純看產業邏輯科普的訂閱制電子報/媒體，應為「曼報 Pro」。",
-      "raw_term": "慢報pro",
-      "suspected_term": "曼報 Pro",
-      "timestamp": "[49:59]"
     }
   ],
   "sections": [

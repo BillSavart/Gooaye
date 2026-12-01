@@ -97,34 +97,10 @@
       "timestamp": "[00:50], [48:39]"
     },
     {
-      "note": "ASR 將美國納帕谷酒莊 Mount Brave 誤連寫為 Montbrave；同段 [06:51]「Harland」亦應為納帕知名膜拜酒莊「Harlan (Harlan Estate)」，[07:03]「Cask二散」應為「Cask 23」。",
-      "raw_term": "Montbrave / Harland / Cask二散",
-      "suspected_term": "Mount Brave / Harlan / Cask 23",
-      "timestamp": "[06:46-07:03]"
-    },
-    {
-      "note": "南美阿根廷酒莊應為「Catena」；同段其他全聯酒款 ASR 誤辨另有 [08:06]「Cera」(Syrah)、[09:19]「Bardo's Reserva」(Bardos Reserva)、[09:24]「Carbonate Sauvignon」(Cabernet Sauvignon)、[09:57]「Familmas / Borgone Chardonnay」(Famille Masse / Bourgogne Chardonnay)、[11:30]「Matoa」(Matua)。",
-      "raw_term": "Catina / Cera / Carbonate Sauvignon / Familmas / Matoa",
-      "suspected_term": "Catena / Syrah / Cabernet Sauvignon / Famille Masse / Matua",
-      "timestamp": "[07:19-11:30]"
-    },
-    {
-      "note": "語境提及韓國散戶海外炒作 Tesla 與矽谷小票，應為美股大數據公司 Palantir (PLTR)；同段 [14:15]「Archegos比歐皇」應為基金經理人「Archegos Bill Hwang」。",
-      "raw_term": "Payantier / Archegos比歐皇",
-      "suspected_term": "Palantir / Archegos Bill Hwang",
-      "timestamp": "[13:45], [14:15]"
-    },
-    {
       "note": "低信心片段。台語「覕相揣 / 覕起來」之意（躲起來、神隱），[50:19] 亦出現同義音譯「密底孤阿康」。",
       "raw_term": "密底刮 / 密底孤阿康",
       "suspected_term": "覕相揣（躲起來）",
       "timestamp": "[16:03], [50:19]"
-    },
-    {
-      "note": "語境為爆料聯發科取得 Google 新晶片案，應為知名科技分析師「郭明錤」。",
-      "raw_term": "郭明熙",
-      "suspected_term": "郭明錤",
-      "timestamp": "[18:50]"
     },
     {
       "note": "Google 委託聯發科開發的 ASIC/TPU 相關專案代號，Triggerfish 較明確，但「Huma」無法從上下文 100% 確定英文原字（是否為 Hummer 等），需回聽確認。",
@@ -133,34 +109,10 @@
       "timestamp": "[19:37]"
     },
     {
-      "note": "多處出現的低信心詞彙（[20:23]、[20:55]）。語境提及 Google 第八代與第九代 ASIC 供應商、將對手（Marvell 與聯發科）稱為小屁孩（呼應陳福陽 Hock Tan 言論），應為網通晶片巨頭「博通 (Broadcom)」。",
-      "raw_term": "BrockCon / 普通",
-      "suspected_term": "Broadcom（博通）",
-      "timestamp": "[20:04-20:55]"
-    },
-    {
       "note": "博通下一代採用「二拼一」雙拼架構的 Google ASIC 晶片代號，可能為 Whalefish 或 Wellfish，需人工確認英文拼法。",
       "raw_term": "Wellfish",
       "suspected_term": "Whalefish / Wellfish",
       "timestamp": "[20:41]"
-    },
-    {
-      "note": "語境為「你認為『加碼』美光配置」及「就剩美光有一些『部位』這樣的」，ASR 同音誤辨。",
-      "raw_term": "傑瑪 / 報紙",
-      "suspected_term": "加碼 / 部位",
-      "timestamp": "[35:58], [36:14]"
-    },
-    {
-      "note": "聽眾 ID 為「FAU」，語境說明為目前很紅的縮寫，應為光通訊關鍵元件「Fiber Array Unit (FAU)」。",
-      "raw_term": "Fiber Reunited",
-      "suspected_term": "Fiber Array Unit (FAU)",
-      "timestamp": "[40:28]"
-    },
-    {
-      "note": "低信心詞彙片段。語境為美股光通訊純度較高的公司且與 Marvell 並列討論，應為美股光通訊大廠 Lumentum (LITE) 與 Coherent (COHR)。",
-      "raw_term": "Lumenton / Cohen",
-      "suspected_term": "Lumentum / Coherent",
-      "timestamp": "[48:26], [48:52]"
     },
     {
       "note": "語境為聽眾提問「光通測試的 VIAVTR」，疑為 ASR 將兩檔光通／半導體測試公司代號「VIAV (Viavi Solutions)」與「TER (Teradyne)」連讀誤辨，或指其他測試廠，建議回聽確認。",

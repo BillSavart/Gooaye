@@ -76,76 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商為 eSIM 品牌 Saily，優惠通常為「享 85 折」，「Sally / 想包5折」屬低信心片段同音誤聽。",
-      "raw_term": "Sally / 想包5折",
-      "suspected_term": "Saily / 享85折",
-      "timestamp": "[00:59]"
-    },
-    {
-      "note": "語境為建議不懂產業的新手先買大盤指數（ETF）。",
-      "raw_term": "紫蘇",
-      "suspected_term": "指數",
-      "timestamp": "[02:00]"
-    },
-    {
-      "note": "低信心詞彙（0.004）與語意校對，應為成語「以偏概全」。",
-      "raw_term": "以騙蓋權",
-      "suspected_term": "以偏概全",
-      "timestamp": "[02:56]"
-    },
-    {
-      "note": "低信心提示詞（0.004），同段前句出現「黃仁勳」，應為「仁勳哥」。",
-      "raw_term": "文勳哥",
-      "suspected_term": "仁勳哥",
-      "timestamp": "[03:41]"
-    },
-    {
       "note": "MediaTek 友人 Jennifer 的前東家名稱，無法從上下文 100% 確認確切英文拼字或是否為 Advantech（研華），需回聽確認。",
       "raw_term": "Eventek",
       "suspected_term": "Advantech（研華）或其他科技廠",
       "timestamp": "[05:58]"
-    },
-    {
-      "note": "低信心詞彙（0.013），指代理型 AI 工作流（Agentic AI Workflow）。",
-      "raw_term": "Argentic",
-      "suspected_term": "Agentic",
-      "timestamp": "[07:58]"
-    },
-    {
-      "note": "NVIDIA 下一代 AI 運算平台 Vera Rubin（本集後段亦有轉錄為 VRubin）。",
-      "raw_term": "VRuby",
-      "suspected_term": "Vera Rubin",
-      "timestamp": "[09:30]"
-    },
-    {
-      "note": "AI 伺服器機櫃內部結構術語，應為「正交架構／正交背板」。",
-      "raw_term": "正焦",
-      "suspected_term": "正交 (Orthogonal)",
-      "timestamp": "[10:21]"
-    },
-    {
-      "note": "語境為用於在粉專或 X 自動發文的 AI 模型，應為 Anthropic 旗下之 Claude。",
-      "raw_term": "Cloud",
-      "suspected_term": "Claude",
-      "timestamp": "[13:53]"
-    },
-    {
-      "note": "分別指 AI 公司 Anthropic、川普政府「AI 沙皇（AI Czar）」David Sacks 及「常春藤盟校」。",
-      "raw_term": "Enthropic / AI殺火 / heavy league",
-      "suspected_term": "Anthropic / AI 沙皇 / Ivy League",
-      "timestamp": "[15:38]"
-    },
-    {
-      "note": "對應前段出現之 MediaTek，為「聯發科」同音誤聽。",
-      "raw_term": "聯發課",
-      "suspected_term": "聯發科",
-      "timestamp": "[20:25]"
-    },
-    {
-      "note": "語境為對比過去提前推出卻生不逢時的地端 AI 電腦產品，疑指 AI PC。",
-      "raw_term": "AIP",
-      "suspected_term": "AI PC",
-      "timestamp": "[22:17]"
     },
     {
       "note": "由 ASUS ROG 的 Mickey 帶領於南港展覽館參觀的私展，且提及過去展過機械狗與現在展示伺服器及維運軟體；因 ASUS 曾展過伺服器與機械狗（或另指其他廠商），無法 100% 確定「素質」為何家廠商之誤聽，需回聽確認。",
@@ -154,34 +88,10 @@
       "timestamp": "[29:50]"
     },
     {
-      "note": "語境提及「8:45 開盤直接開超低」，符合台股個股期貨於 08:45 開盤與高槓桿斷頭特徵，應為「股期」。",
-      "raw_term": "股息",
-      "suspected_term": "股期 (個股期貨)",
-      "timestamp": "[32:28]"
-    },
-    {
       "note": "聽眾詢問孟恭與其家人／寵物腳趾形狀，後段 [49:43] 出現「Choco」，無法確定原留言究竟寫 Liza、Choco 或其他名字，需回聽確認。",
       "raw_term": "Chika",
       "suspected_term": "Choco 或特定人名",
       "timestamp": "[35:09]"
-    },
-    {
-      "note": "分別對應社群平台 Threads、美股晶片廠 Marvell（邁威爾）以及台股被動元件族群。",
-      "raw_term": "Frez / Marvel / 被動零件",
-      "suspected_term": "Threads / Marvell / 被動元件",
-      "timestamp": "[36:14]"
-    },
-    {
-      "note": "美股 AI 高速傳輸晶片廠 Astera Labs（曾自 200 多美元跌至 100 美元）。",
-      "raw_term": "Estella Labs",
-      "suspected_term": "Astera Labs (ALAB)",
-      "timestamp": "[36:56]"
-    },
-    {
-      "note": "台灣俗諺「拿香跟拜」，形容盲目跟風買股。",
-      "raw_term": "拿槍跟敗",
-      "suspected_term": "拿香跟拜",
-      "timestamp": "[38:32]"
     },
     {
       "note": "聽眾邀請去體驗種稻的宜蘭在地農場專有名詞，ASR 明顯誤聽，需人工回聽確認正確名稱。",

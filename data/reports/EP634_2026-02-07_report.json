@@ -111,42 +111,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心詞提示片段，語境為陪兒子玩一直重複的遊戲關卡，疑為 PS5 遊戲《Astro Bot》（宇宙機器人）誤聽。",
-      "raw_term": "A-SOUL",
-      "suspected_term": "Astro Bot",
-      "timestamp": "[06:54]"
-    },
-    {
-      "note": "語境為先前操作但因指標不符預期而減碼的半導體相關族群，疑為「廠務」及「減碼」之同音誤聽。",
-      "raw_term": "產物 / 解碼",
-      "suspected_term": "廠務 / 減碼",
-      "timestamp": "[12:24]"
-    },
-    {
-      "note": "語境為 Google OCS（光路交換器）採用之光通訊業者與技術方案，應為 Lumentum 與 MEMS（對比 Coherent 的 LCoS）。",
-      "raw_term": "Luminton / MIMS",
-      "suspected_term": "Lumentum / MEMS",
-      "timestamp": "[19:02]"
-    },
-    {
-      "note": "語境為分析 Meta 自研晶片進展，疑為「ASIC」之同音誤聽。",
-      "raw_term": "ethic",
-      "suspected_term": "ASIC",
-      "timestamp": "[19:53]"
-    },
-    {
-      "note": "語境為微軟加速趕工的自研 AI 晶片，應為「Maia」。",
-      "raw_term": "麥亞 / Maya",
-      "suspected_term": "Maia",
-      "timestamp": "[20:17]"
-    },
-    {
-      "note": "語境為科技巨頭超預期的資本支出數字，應為「CAPEX」。",
-      "raw_term": "KBX",
-      "suspected_term": "CAPEX",
-      "timestamp": "[21:31]"
-    },
-    {
       "note": "語境為強勢多頭走勢中突然跌至支撐下緣，無法從上下文百分百確定為「數值」、「族群」或其他詞彙，建議回聽確認。",
       "raw_term": "儲值",
       "suspected_term": "數值 / 族群（待確認）",
@@ -159,12 +123,6 @@
       "timestamp": "[31:02]"
     },
     {
-      "note": "ASR 低信心詞提示，語境搭配「爽朗德、撿到一百塊、雷小鴨大」等台語配音惡搞迷因台詞，應為《G.I. Joe》台灣經典惡搞配音版。",
-      "raw_term": "GI9",
-      "suspected_term": "G.I. Joe（台配迷因）",
-      "timestamp": "[38:15]"
-    },
-    {
       "note": "ASR 低信心詞提示，語境為樂團 Future After Second（應為 Future After A Second）貝斯手代號/藝名，建議回聽確認拼寫。",
       "raw_term": "RT",
       "suspected_term": "RT（待確認藝名）",
@@ -175,18 +133,6 @@
       "raw_term": "張欣欣",
       "suspected_term": "張先生 / 同音姓名（待確認）",
       "timestamp": "[42:08]"
-    },
-    {
-      "note": "語境為節目早期贊助商床墊品牌，後段提及張老闆與「綿豆腐」，應均為「眠豆腐」。",
-      "raw_term": "芝麻豆腐 / 綿豆腐",
-      "suspected_term": "眠豆腐",
-      "timestamp": "[47:23]"
-    },
-    {
-      "note": "語境為紅色頭巾跳舞的經典迷因人物，應為「Ricardo Milos」。",
-      "raw_term": "ricardo malos",
-      "suspected_term": "Ricardo Milos",
-      "timestamp": "[48:17]"
     }
   ],
   "sections": [

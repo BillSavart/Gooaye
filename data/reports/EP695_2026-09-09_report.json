@@ -108,22 +108,10 @@
       "timestamp": "[13:45]"
     },
     {
-      "note": "語境為巴菲特投資 Google 基礎設施的防守領域，應為「波克夏」。",
-      "raw_term": "撲克夏",
-      "suspected_term": "波克夏 (Berkshire Hathaway)",
-      "timestamp": "[15:39]"
-    },
-    {
       "note": "[16:21]、[17:17] 皆出現「Fable」，語境為 Anthropic 近期於市場最受矚目的前沿模型，無法由字面 100% 確認確切模型或代號，請回聽確認。",
       "raw_term": "Fable",
       "suspected_term": "Anthropic 特定前沿模型代號（如 Claude 新版本）",
       "timestamp": "[16:21]"
-    },
-    {
-      "note": "[16:22]、[18:57] 誤為 Enthropic，[21:14] 誤為 Zenprofit，皆指涉大模型商 Anthropic（[17:38] 正確出現）。",
-      "raw_term": "Enthropic / Zenprofit",
-      "suspected_term": "Anthropic",
-      "timestamp": "[16:22]"
     },
     {
       "note": "[16:40]、[16:42]、[17:17]、[17:44] 提及「OpenAI 端出 Extra 蓋 Fable 火鍋」，疑為 OpenAI 新一代模型或產品代號之 ASR 誤聽，建議回聽確認原詞。",
@@ -132,46 +120,10 @@
       "timestamp": "[16:40]"
     },
     {
-      "note": "語境為電話會議提及全力押注 ASIC 業者並扶植其成長，對應博通（Broadcom）與執行長 Hock Tan（陳福陽）。",
-      "raw_term": "BlogCon / Hack",
-      "suspected_term": "Broadcom (博通) / Hock (Hock Tan)",
-      "timestamp": "[18:45]"
-    },
-    {
       "note": "語境為 NVIDIA 未來架構世代，「VRubin」應為 Vera Rubin，「飛門」疑為 Rubin 之後的 Feynman 架構或相關產品代號，建議回聽確認。",
       "raw_term": "VRubin / 飛門",
       "suspected_term": "Vera Rubin / Feynman",
       "timestamp": "[19:16]"
-    },
-    {
-      "note": "[26:14]與低信心詞[26:56]將光通訊「CPO」誤為「CPU」；低信心片段[26:26]「COOP」應為台積電「COUPE」；[26:31]「LUMINTON」應為光通訊廠「Lumentum」。",
-      "raw_term": "CPU / COOP / LUMINTON",
-      "suspected_term": "CPO / COUPE / Lumentum",
-      "timestamp": "[26:14]"
-    },
-    {
-      "note": "[32:27] Capcom 遊戲《人機迷惘》正確英文為 Pragmata；[32:30] 網球拍品牌應為 Wilson Clash。",
-      "raw_term": "Pragmeta / Welson Clash",
-      "suspected_term": "Pragmata / Wilson Clash",
-      "timestamp": "[32:27]"
-    },
-    {
-      "note": "日本滑雪度假勝地同音誤寫，應為星野度假村與二世古。",
-      "raw_term": "新野度假村 / 二次鼓",
-      "suspected_term": "星野度假村 / 二世古",
-      "timestamp": "[34:38]"
-    },
-    {
-      "note": "台東大學附近救貓地點描述，同音誤辨為見證房與大牌，應為健身房與大排（大排水溝）。",
-      "raw_term": "見證房 / 大牌",
-      "suspected_term": "健身房 / 大排（大排水溝）",
-      "timestamp": "[39:05]"
-    },
-    {
-      "note": "韓團演唱會搶票語境，對應 G-Dragon 與 BigBang。",
-      "raw_term": "雞爪跟 / Big Ben",
-      "suspected_term": "G-Dragon / BigBang",
-      "timestamp": "[42:08]"
     },
     {
       "note": "聽眾詢問受到 Google DeepMind 切入政府跟軍工影響之公司，且[49:23]鄰近低信心片段，高度懷疑為美股政府與軍工數據軟體廠 Palantir (PLTR)，請人工回聽確認。",

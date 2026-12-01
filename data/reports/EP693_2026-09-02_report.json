@@ -122,22 +122,10 @@
       "timestamp": "[17:42]"
     },
     {
-      "note": "輝達 DPU／儲存機櫃產品線名稱，ASR 同音誤辨為 BlueFill 4。",
-      "raw_term": "BlueFill 4 STX",
-      "suspected_term": "BlueField-4 STX",
-      "timestamp": "[17:44]"
-    },
-    {
       "note": "NV-HBM 與標準規格對比語境（比 HBM41 頻寬多 30%），「41」極可能為「4E」之同音誤辨。",
       "raw_term": "HBM41",
       "suspected_term": "HBM4E / HBM4",
       "timestamp": "[19:37]"
-    },
-    {
-      "note": "低信心詞彙（帶 0.014），語境為半導體 HBM 基礎裸晶，ASR 同音誤寫為「帶」。",
-      "raw_term": "Base 帶",
-      "suspected_term": "Base Die",
-      "timestamp": "[20:24]"
     },
     {
       "note": "低信心片段含無法辨識亂碼字元（0.0），指將 NV-HBM 透過聯發科推廣滲透出去。",
@@ -162,18 +150,6 @@
       "raw_term": "dispatch",
       "suspected_term": "this news / this patch / 負面消息",
       "timestamp": "[25:20]"
-    },
-    {
-      "note": "[35:39] 與 [35:44] 兩處「益」字均為極低信心（0.001），且依前後文「營收獲利還沒開出時股價就先噴」（與 [37:55] 本夢比對照），語意實應為「本夢比」。",
-      "raw_term": "千萬不要買本益比的股票",
-      "suspected_term": "千萬不要買本夢比的股票",
-      "timestamp": "[35:39]"
-    },
-    {
-      "note": "鄰近低信心片段，語境為光通訊尚未開出實質數字前股價先漲，疑為「數字」或「業績」誤辨。",
-      "raw_term": "垃圾字節 / 開了字節",
-      "suspected_term": "垃圾數字 / 垃圾業績",
-      "timestamp": "[36:14]"
     },
     {
       "note": "聽眾 Will Lin 自述財務自由後僅購買必需品與特定品項，疑似國產遊戲或特定作品名稱誤聽。",

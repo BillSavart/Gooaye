@@ -82,12 +82,6 @@
       "timestamp": "[11:25]"
     },
     {
-      "note": "上下文指被動元件通路商表示高階料號已出現斷供情形，應為上櫃通路商「蜜望實（8043）」同音誤聽。",
-      "raw_term": "蜜旺石",
-      "suspected_term": "蜜望實（8043）",
-      "timestamp": "[13:34]"
-    },
-    {
       "note": "ASR 低信心提示片段（De: 0.171）。上下文談論 Google TPU V7/V8/V9 世代由聯發科與 Broadcom 交替開發的晶片魚類代號，對應 Sunfish，需回聽確認確切英文拼寫。",
       "raw_term": "Debarfish",
       "suspected_term": "Zebrafish（或 Google TPU 特定魚類代號）",
@@ -112,40 +106,16 @@
       "timestamp": "[20:15]"
     },
     {
-      "note": "上下文為高速傳輸晶片廠過去從高檔跌到 100 塊後又噴回新高，應為 Astera Labs（ALAB）。",
-      "raw_term": "Estella Labs",
-      "suspected_term": "Astera Labs（ALAB）",
-      "timestamp": "[29:35]"
-    },
-    {
-      "note": "上下文提及賣股票買賓士 S-Class 送家人的經典故事，應為輝達執行長黃仁勳之 ASR 誤聽。",
-      "raw_term": "黃文軒",
-      "suspected_term": "黃仁勳",
-      "timestamp": "[38:45]"
-    },
-    {
       "note": "聽眾 QA 原文「想趕快來一個沉默循環，給路上的少年鼓聲（少年股神）上個課」，不確定為特定用語或「沉沒循環 / 殺戮循環 / 空頭循環」誤聽，建議回聽確認。",
       "raw_term": "沉默循環",
       "suspected_term": "沉沒循環 / 空頭或殺戮循環",
       "timestamp": "[43:38]"
     },
     {
-      "note": "上下文指月費 6,000 元的 AI Agent 工具用來爬每日新聞，應為 Perplexity Computer。",
-      "raw_term": "Proplexity Computer",
-      "suspected_term": "Perplexity Computer",
-      "timestamp": "[47:30]"
-    },
-    {
       "note": "主持人舉例利空打不下去就是見底轉強時提及「類似像阿倫踢鼓，不是開始轉強嗎」，無法從上下文 100% 推斷原詞（疑似特定個股、族群或技術名詞），需人工回聽確認。",
       "raw_term": "阿倫踢鼓",
       "suspected_term": "待確認（疑似特定個股或族群名稱）",
       "timestamp": "[49:35]"
-    },
-    {
-      "note": "上下文指整天發表 AI 末日言論的公司老闆，為 Anthropic 執行長 Dario Amodei 音譯誤聽。",
-      "raw_term": "Enthropia的老闆...Dario,阿摩迪",
-      "suspected_term": "Anthropic 執行長 Dario Amodei",
-      "timestamp": "[49:38]"
     }
   ],
   "sections": [

@@ -86,76 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR誤聽，應為「YouTuber Joeman」",
-      "raw_term": "YouTube酒Man",
-      "suspected_term": "YouTuber Joeman",
-      "timestamp": "00:39"
-    },
-    {
-      "note": "ASR誤聽，應為桃園「平鎮高中」棒球隊",
-      "raw_term": "平正高中",
-      "suspected_term": "平鎮高中",
-      "timestamp": "00:46"
-    },
-    {
-      "note": "ASR誤聽，主持人戲稱台積電為《魔戒》中的多軍最後堡壘「聖盔谷」",
-      "raw_term": "聖奎古 / 盛虧股",
-      "suspected_term": "聖盔谷",
-      "timestamp": "01:58"
-    },
-    {
-      "note": "ASR誤聽，語境為台積電加台指期（09:37亦出現「臺子期」）",
-      "raw_term": "臺紙 / 臺子",
-      "suspected_term": "台指（台指期）",
-      "timestamp": "02:13"
-    },
-    {
-      "note": "ASR誤聽，指主持人團隊開發之遊戲《紅眼露比》",
-      "raw_term": "紅眼錄筆 / 紅顏鹿比",
-      "suspected_term": "紅眼露比",
-      "timestamp": "02:39"
-    },
-    {
-      "note": "ASR誤聽，語境為其他標的估值須向下「收斂下去」",
-      "raw_term": "熟練下去",
-      "suspected_term": "收斂下去",
-      "timestamp": "16:00"
-    },
-    {
-      "note": "ASR誤聽，語境為避風港資金塞滿後開始「補跌」",
-      "raw_term": "補貼",
-      "suspected_term": "補跌",
-      "timestamp": "19:12"
-    },
-    {
       "note": "逐字稿提及「Kimi K3之亂」，建議確認實際所指AI模型版本（如Kimi K2或K3）",
       "raw_term": "Kimi K3",
       "suspected_term": "Kimi 模型版本待確認",
       "timestamp": "21:05"
-    },
-    {
-      "note": "ASR誤聽，應為「Agentic AI」（代理型AI）",
-      "raw_term": "Argentic AI / Agenti AI",
-      "suspected_term": "Agentic AI",
-      "timestamp": "21:15"
-    },
-    {
-      "note": "ASR誤聽，應為NVIDIA「Vera Rubin」架構",
-      "raw_term": "VRubin",
-      "suspected_term": "Vera Rubin",
-      "timestamp": "22:45"
-    },
-    {
-      "note": "ASR誤聽，應為AMD「EPYC Zen」CPU架構",
-      "raw_term": "Epic Zen",
-      "suspected_term": "EPYC Zen",
-      "timestamp": "22:50"
-    },
-    {
-      "note": "ASR誤聽，語境為向業界及雲端服務供應商「CSP」朋友請教",
-      "raw_term": "CSV的朋友",
-      "suspected_term": "CSP 的朋友",
-      "timestamp": "24:15"
     },
     {
       "note": "低信心疑似誤聽，語境為AI資料中心內的「SuperPOD」或特定叢集架構名稱，建議回聽確認",
@@ -164,28 +98,10 @@
       "timestamp": "24:25"
     },
     {
-      "note": "ASR誤聽，語境為韓國美食生醃「醬蟹」",
-      "raw_term": "降卸",
-      "suspected_term": "醬蟹",
-      "timestamp": "33:55"
-    },
-    {
-      "note": "ASR誤聽，應為台股AI伺服器廠「緯創」與「緯穎」",
-      "raw_term": "偽創跟偽贏",
-      "suspected_term": "緯創跟緯穎",
-      "timestamp": "35:40"
-    },
-    {
       "note": "低信心確認，語境為投資記帳App，建議確認是否為「Percento」或同類軟體名稱",
       "raw_term": "Percento",
       "suspected_term": "Percento（待確認）",
       "timestamp": "35:56"
-    },
-    {
-      "note": "ASR誤聽，應為橡樹資本創辦人「Howard Marks」（著有投資備忘錄Memo）",
-      "raw_term": "Hallmarks",
-      "suspected_term": "Howard Marks",
-      "timestamp": "37:45"
     },
     {
       "note": "高度疑似ASR誤聽，指主動式ETF 00981A之代稱或暱稱，建議回聽確認原詞",
@@ -194,28 +110,10 @@
       "timestamp": "42:05"
     },
     {
-      "note": "ASR誤聽，應為台灣藝人「庹宗康」",
-      "raw_term": "妥中康",
-      "suspected_term": "庹宗康",
-      "timestamp": "42:45"
-    },
-    {
       "note": "ASR誤聽，語境為節目日後專注聊「QA」，建議回聽確認原詞",
       "raw_term": "QHL",
       "suspected_term": "QA（待確認）",
       "timestamp": "46:10"
-    },
-    {
-      "note": "ASR誤聽，應為晶片廠「Marvell」（邁威爾）",
-      "raw_term": "Marvel",
-      "suspected_term": "Marvell",
-      "timestamp": "46:14"
-    },
-    {
-      "note": "ASR誤聽，語境為某檔「記憶體」漲停追價被套",
-      "raw_term": "機體",
-      "suspected_term": "記憶體",
-      "timestamp": "48:55"
     }
   ],
   "sections": [

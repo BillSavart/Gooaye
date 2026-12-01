@@ -111,28 +111,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 將台灣萊雅及醫美品牌修麗可（SkinCeuticals）誤聽為同音詞「台灣萊亞」、「修理可」。",
-      "raw_term": "台灣萊亞 / 修理可",
-      "suspected_term": "台灣萊雅 / 修麗可 (SkinCeuticals)",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "業配產品專有名詞與專利科技詞彙同音誤辨，且處於低信心片段或專有翻譯名稱，建議回聽確認正確官方品名。",
       "raw_term": "PTOX超生態抗皺逆食無痕霜 / 麥拉鑫肉毒科技 / KING油大容量雙線行動充",
       "suspected_term": "P-TIOX 超胜肽抗皺極緻修護霜 / 麥拉辛相關科技 / KINYO 大容量雙線行動充",
       "timestamp": "[00:13]"
-    },
-    {
-      "note": "於 11:42、17:58、22:29、22:59、24:50、25:04 等多處出現低信心或同音誤辨；結合 Ontology、Rule of 40、Sovereign AI 及 L3Harris 案例，實為 Palantir (PLTR)。",
-      "raw_term": "Pantheon / Pentier / parenteer",
-      "suspected_term": "Palantir (PLTR)",
-      "timestamp": "[11:42]"
-    },
-    {
-      "note": "財報指標縮寫及軟體 SaaS 指標「Rule of 40 維持在 150% 以上」遭 ASR 同音誤辨為中文詞組與「150季」。",
-      "raw_term": "一郎一兒 / Quota on Quota / Raw 40 維持在 150季以上",
-      "suspected_term": "YoY / QoQ / Rule of 40 維持在 150% 以上",
-      "timestamp": "[11:46]"
     },
     {
       "note": "[14:52] 辨識為「RTX part」，對照 [16:50] 為「RTX spark」，疑指 NVIDIA 搭載 300 億參數以上可運行模型之迷你 AI 超級電腦或開發設備，建議確認具體型號稱呼。",
@@ -147,12 +129,6 @@
       "timestamp": "[15:06]"
     },
     {
-      "note": "語境與「open source model（開源模型）」相對應，應為「Closed model（閉鎖模型）」。",
-      "raw_term": "coast model / cosmodel",
-      "suspected_term": "Closed model (閉鎖模型)",
-      "timestamp": "[15:23]"
-    },
-    {
       "note": "疑指近期社群熱門之個人地端自動化 AI Agent 工具（俗稱龍蝦／OpenClaw），保留原詞供確認。",
       "raw_term": "龍蝦",
       "suspected_term": "OpenClaw（地端 AI Agent 俗稱）",
@@ -165,12 +141,6 @@
       "timestamp": "[26:37]"
     },
     {
-      "note": "AMD 財報段落之英文財報縮寫與詞彙誤辨：「Gap」為 GAAP（一般公認會計原則）、「雙幣」為雙 Beat、「EPIC」為伺服器處理器 EPYC、「1-1-2 / Quadrant Quota」為 YoY / QoQ。",
-      "raw_term": "Gap / 雙幣 / EPIC / 1-1-2 / Quadrant Quota",
-      "suspected_term": "GAAP / 雙 Beat / EPYC / YoY / QoQ",
-      "timestamp": "[27:02]"
-    },
-    {
       "note": "聽眾詢問先前廣告賣到缺貨的超商酒品，品牌「臺P」與品名「雲炮」疑為 ASR 誤辨（如臺虎精釀或其他酒廠之聯名氣泡酒），無法從上下文 100% 確認，需人工回聽。",
       "raw_term": "臺P / 雲炮",
       "suspected_term": "臺虎精釀（或台啤）相關聯名酒款名稱待確認",
@@ -181,18 +151,6 @@
       "raw_term": "國家衰很重",
       "suspected_term": "AI／美股權重或關聯很重（待回聽）",
       "timestamp": "[37:52]"
-    },
-    {
-      "note": "語境討論台灣知名企業家族面相，同音字應為「辜家」。",
-      "raw_term": "孤家",
-      "suspected_term": "辜家",
-      "timestamp": "[43:09]"
-    },
-    {
-      "note": "聽眾暱稱疑為「林口捏軟新手」，「孔」字極可能為「口」之同音誤辨；同一段落 [45:32] 之「jodan」則為交易術語 Drawdown（最大回撤）音譯誤辨。",
-      "raw_term": "林孔捏軟新手 / jodan",
-      "suspected_term": "林口捏軟新手 / Drawdown（最大回撤）",
-      "timestamp": "[44:45]"
     }
   ],
   "sections": [

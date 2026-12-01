@@ -87,22 +87,10 @@
       "timestamp": "[02:13] / [07:16]"
     },
     {
-      "note": "AI 工具名稱同音誤辨，由「問那個 CheckGP」語境應為 ChatGPT。",
-      "raw_term": "CheckGP",
-      "suspected_term": "ChatGPT",
-      "timestamp": "[05:56]"
-    },
-    {
       "note": "提及企業導入 AI 案例實作「直接到你企業裡面去做給你看」，極可能為 Palantir 的 AIP Bootcamp，因專有名詞 ASR 誤聽故保留標註供確認。",
       "raw_term": "Pantheon的Book Camp",
       "suspected_term": "Palantir 的 Bootcamp",
       "timestamp": "[12:52]"
-    },
-    {
-      "note": "與鴻海集團並列負責 NVIDIA L10 整合組裝之台廠，應為「緯創」之同音誤辨（[16:48]「微創蝦」疑為「緯創啊/緯創家」）。",
-      "raw_term": "微創蝦 / 偽創",
-      "suspected_term": "緯創",
-      "timestamp": "[16:48] / [20:55]"
     },
     {
       "note": "前文談論伺服器良率控管，語境應指 NVIDIA GB200 早期良率或設計相關問題，ASR 誤辨為 GBE 與 DN，建議回聽確認原詞。",
@@ -111,64 +99,16 @@
       "timestamp": "[17:20]"
     },
     {
-      "note": "NVIDIA 下一代 AI 平台架構名稱簡稱，應為 Vera Rubin。",
-      "raw_term": "VRubin",
-      "suspected_term": "Vera Rubin",
-      "timestamp": "[17:24]"
-    },
-    {
       "note": "語境為將線材換成 PCB 板子以降低成本，應為連接器大廠 Amphenol 的 Flyover 高速線纜方案，建議回聽確認。",
       "raw_term": "Enfino的這些Flywire",
       "suspected_term": "Amphenol 的 Flyover",
       "timestamp": "[17:56]"
     },
     {
-      "note": "「BizLink，茂聯」為同音字誤寫，應為貿聯-KY（3665）。",
-      "raw_term": "茂聯",
-      "suspected_term": "貿聯（BizLink）",
-      "timestamp": "[20:09]"
-    },
-    {
-      "note": "台積電先進封裝與聯發科產能語境，「call」與「COWAS L/S」皆為 CoWoS / CoWoS-L / CoWoS-S 之誤辨，「瘋狂廠」應為「封裝廠」或「封測廠」。",
-      "raw_term": "call / COWAS L / COWAS S / 瘋狂廠",
-      "suspected_term": "CoWoS / CoWoS-L / CoWoS-S / 封裝廠（封測廠）",
-      "timestamp": "[26:12] / [26:43]"
-    },
-    {
       "note": "提及 11 月 5 日節目錄製與簽約當日抄底記憶體期貨，「巫山簽約」疑為某活動、飯店或公司名稱之 ASR 誤聽，無法由上下文確定，建議回聽確認。",
       "raw_term": "巫山簽約",
       "suspected_term": "待確認活動或簽約名稱",
       "timestamp": "[33:11]"
-    },
-    {
-      "note": "記憶體族群長線循環用語，應為「Super Cycle（超級循環）」。",
-      "raw_term": "Super Psycho",
-      "suspected_term": "Super Cycle",
-      "timestamp": "[33:50]"
-    },
-    {
-      "note": "右側突破買入又跌破砍出的摩擦成本語境，應為「吃停損」。",
-      "raw_term": "吃甜筍",
-      "suspected_term": "吃停損",
-      "timestamp": "[37:28]"
-    },
-    {
-      "note": "K 線型態停損減碼訊號，後文提到「夠大的黑K下來、把紅K整個吃掉」，應為「吞噬黑K」。",
-      "raw_term": "吞吃可以",
-      "suspected_term": "吞噬黑K",
-      "timestamp": "[37:57]"
-    },
-    {
-      "note": "與 IC 設計、封測廠並列提及之半導體測試零組件，應為「探針卡」。",
-      "raw_term": "碳層卡",
-      "suspected_term": "探針卡",
-      "timestamp": "[40:30]"
-    },
-    {
-      "note": "談論黃金與股票差別，指企業會產生利息／股息回報，應為「孳息」。",
-      "raw_term": "知習 / 有知識的東西",
-      "suspected_term": "孳息 / 會孳息的東西",
-      "timestamp": "[43:20] / [46:48]"
     },
     {
       "note": "提及 2018 年進行質押且出國期間遭殺盤的重大虧損事件，應指過往曾分享的生技「新藥」投資失利，建議回聽確認是否為「新藥」而非特定公司「星耀」。",

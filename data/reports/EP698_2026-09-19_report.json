@@ -58,82 +58,10 @@
       "timestamp": "[04:01]"
     },
     {
-      "note": "語境為電影《American Psycho（美國殺人魔）》中與 Patrick Bateman 比較名片的角色/演員，疑為 Jared Leto 誤聽。",
-      "raw_term": "Geraldo",
-      "suspected_term": "Jared Leto（飾演 Paul Allen）",
-      "timestamp": "[04:28]"
-    },
-    {
-      "note": "外國科技硬體新聞媒體，報導 AMD 轉嫁台積電漲價 10% 新聞。",
-      "raw_term": "wccf tag",
-      "suspected_term": "WCCFtech",
-      "timestamp": "[12:03]"
-    },
-    {
-      "note": "語境為曼報編輯與聽眾形容主持人社群貼文太意識流、外人看不懂，[13:30] 亦出現同音誤辨「填書」。",
-      "raw_term": "牽絲題 / 填書",
-      "suspected_term": "天書體 / 天書",
-      "timestamp": "[12:25]"
-    },
-    {
-      "note": "語境為台積電高層談論羨慕記憶體廠漲價但仍與客戶共同成長。",
-      "raw_term": "CC我也",
-      "suspected_term": "C.C. Wei（台積電董事長魏哲家）",
-      "timestamp": "[14:30]"
-    },
-    {
-      "note": "ASR 低信心提示片段，語境為顯示卡與板卡零組件之官方建議零售價。",
-      "raw_term": "AMS RP",
-      "suspected_term": "MSRP（建議零售價）",
-      "timestamp": "[15:01]"
-    },
-    {
       "note": "語境為「AIC 收到東西漲價就會反映到終端讓客人知道說 7加11 的價格是怎樣是往上跑的」，疑為「實際的」或通路術語誤辨，建議回聽。",
       "raw_term": "7加11",
       "suspected_term": "實際的 / 或是特定通路價格術語（待回聽確認）",
       "timestamp": "[15:46]"
-    },
-    {
-      "note": "語境為曼報撰寫〈We Must Pace the Frontier Labs〉相關文章所提及之 Anthropic 執行長。",
-      "raw_term": "Darryl and Modi",
-      "suspected_term": "Dario Amodei",
-      "timestamp": "[17:21]"
-    },
-    {
-      "note": "ASR 低信心提示片段，語境為銅箔基板規格傳由高階降至 M4 的市場流言。",
-      "raw_term": "CCL的降軌事件",
-      "suspected_term": "CCL 降規事件",
-      "timestamp": "[19:20]"
-    },
-    {
-      "note": "語境為高速訊號在晶片旁轉光、消除 ASIC 到面板可插拔光模組或背板長距走線，應為共封裝光學 CPO 而非 CPU。",
-      "raw_term": "CPU它理論上消除掉了什麼",
-      "suspected_term": "CPO（Co-Packaged Optics，共封裝光學）",
-      "timestamp": "[23:00]"
-    },
-    {
-      "note": "語境為高階 M8/M9 銅箔基板搭配 PTFE 等高階材料，應為石英布/石英纖維。",
-      "raw_term": "時音",
-      "suspected_term": "石英（Quartz）",
-      "timestamp": "[22:36]"
-    },
-    {
-      "note": "語境為伺服器高速連接從銅線轉向光通訊之題材炒作。",
-      "raw_term": "氣桶轉光",
-      "suspected_term": "棄銅轉光",
-      "timestamp": "[25:05]"
-    },
-    {
-      "note": "Meta 旗下社群平台，[33:55] 記為「FREDZ」、[38:27] 記為「FRED」。",
-      "raw_term": "FREDZ / FRED",
-      "suspected_term": "Threads",
-      "timestamp": "[33:55]"
-    },
-    {
-      "note": "台灣股市網路迷因用語，指被套牢的散戶韭菜。",
-      "raw_term": "戰士九流美",
-      "suspected_term": "戰士韭留美",
-      "timestamp": "[36:03]"
     },
     {
       "note": "聽眾提及「聽到那時 GTA6 在講要上市結果搞到競爭財上」，語意略模糊，建議回聽確認原詞。",
@@ -146,30 +74,6 @@
       "raw_term": "葛雷夫 / 藍寶",
       "suspected_term": "疑指孫安佐事件與遊戲角色雙關迷因",
       "timestamp": "[48:04]"
-    },
-    {
-      "note": "《GTA》系列開發母公司（美股代號 TTWO），主持人曾操作其事件交易獲利。",
-      "raw_term": "Tag2 Interactive",
-      "suspected_term": "Take-Two Interactive",
-      "timestamp": "[48:23]"
-    },
-    {
-      "note": "《巫師》與《電馭叛客 2077》開發商 CD Projekt Red 之台灣玩家暱稱。",
-      "raw_term": "波蘭蠢魚",
-      "suspected_term": "波蘭蠢驢（CD Projekt Red）",
-      "timestamp": "[48:26]"
-    },
-    {
-      "note": "日本知名數位同人遊戲/內容販售平台。",
-      "raw_term": "地牢賽",
-      "suspected_term": "DLsite",
-      "timestamp": "[49:10]"
-    },
-    {
-      "note": "《艾爾登法環：黃金樹幽影》DLC 劇情中之「壺人」與「巫者村」。",
-      "raw_term": "湖人 / 烏澤村",
-      "suspected_term": "壺人 / 巫者村",
-      "timestamp": "[51:39]"
     }
   ],
   "sections": [

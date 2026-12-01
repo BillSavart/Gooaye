@@ -96,52 +96,16 @@
   ],
   "review_terms": [
     {
-      "note": "音近與品牌正名誤辨，應為「飛利浦電鬍刀」（同段落另有「輕膚舒適塗層」應為親膚、「柔替強勁」應為柔和/強勁模式）。",
-      "raw_term": "菲利普電弧刀",
-      "suspected_term": "飛利浦電鬍刀",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "北海道旅遊地名同音誤辨，後文亦出現「電三星」、「小尊」。",
-      "raw_term": "定山西、小村、雜黃",
-      "suspected_term": "定山溪、小樽、札幌",
-      "timestamp": "[02:43]"
-    },
-    {
       "note": "提及日本雪女傳說所在地區（「好像是在那個什麼仙系，就是有種迷那個地方」），語音辨識明顯錯亂，需人工回聽確認實際地名。",
       "raw_term": "仙系 / 有種迷",
       "suspected_term": "仙台（或其他日本東北地名）",
       "timestamp": "[07:24]"
     },
     {
-      "note": "Anthropic 執行長姓名順序與拼寫誤辨，後文 [20:32] 另將 Anthropic 誤作 Enthropic。",
-      "raw_term": "Amodi Dario",
-      "suspected_term": "Dario Amodei",
-      "timestamp": "[12:23]"
-    },
-    {
-      "note": "民主黨 Bernie Sanders 與 AOC 針對資料中心的立場，同音誤辨。",
-      "raw_term": "貝格資料中心",
-      "suspected_term": "杯葛資料中心",
-      "timestamp": "[13:17]"
-    },
-    {
       "note": "語境為假設只有一方持有強大 AI 模型之靜態世界，音近誤辨需人工確認原詞。",
       "raw_term": "NEO模型",
       "suspected_term": "單一模型 / 特定 AI 模型名稱",
       "timestamp": "[13:17]"
-    },
-    {
-      "note": "社群媒體平台名稱音譯誤辨（與 X、FB 並舉）。",
-      "raw_term": "Frez",
-      "suspected_term": "Threads",
-      "timestamp": "[19:11]"
-    },
-    {
-      "note": "提供即時市場快訊推播的財經資訊平台，同音誤辨。",
-      "raw_term": "晶石",
-      "suspected_term": "金十（金十數據）",
-      "timestamp": "[20:08]"
     },
     {
       "note": "Enthropic 應為 Anthropic；Fable file 應指主持人於 Perplexity Computer 中最常調用的某款模型（可能為 Claude 系列或特定模型音近誤辨），無法百分百確認，須回聽確認。",
@@ -156,28 +120,10 @@
       "timestamp": "[25:59]"
     },
     {
-      "note": "華爾街知名投資人姓名誤辨，語境為其「先買再研究」之名言。",
-      "raw_term": "Stanley Drucker-Meier",
-      "suspected_term": "Stanley Druckenmiller",
-      "timestamp": "[29:33]"
-    },
-    {
-      "note": "主持人緊接中文翻譯「有點像是安慰劑效應的感覺」，應為 placebo effect 誤辨。",
-      "raw_term": "possible effect",
-      "suspected_term": "placebo effect",
-      "timestamp": "[31:19]"
-    },
-    {
       "note": "聽眾暱稱疑為同音誤辨，無法從上下文確認原字，需回聽。",
       "raw_term": "指書邊邊一點",
       "suspected_term": "聽眾暱稱（待確認）",
       "timestamp": "[38:27]"
-    },
-    {
-      "note": "台灣網路用語同音誤辨，對應後文「工具人」。",
-      "raw_term": "陀獸",
-      "suspected_term": "駝獸",
-      "timestamp": "[39:37]"
     },
     {
       "note": "聽眾對謝孟恭一家人的祝詞，連音拆字與寵物名誤辨；主持人亦對多出的「Enzo」表示疑惑。",
@@ -186,28 +132,10 @@
       "timestamp": "[40:15]"
     },
     {
-      "note": "香菸品牌「紅萬寶路」音譯誤辨。",
-      "raw_term": "紅麻婆",
-      "suspected_term": "紅萬寶路（Marlboro Red）",
-      "timestamp": "[42:07]"
-    },
-    {
-      "note": "聽眾暱稱同音誤辨。",
-      "raw_term": "三花貓四祖",
-      "suspected_term": "三花貓飼主",
-      "timestamp": "[47:41]"
-    },
-    {
       "note": "低信心片段，聽眾推薦愛爾蘭後搖團 God is an Astronaut 曲目清單，英文歌名及音譯無法百分百確認原文，需回聽核對。",
       "raw_term": "by star、鮭魚虛無",
       "suspected_term": "God Is An Astronaut 曲目名稱（如 Suicide by Star 等）",
       "timestamp": "[48:43]"
-    },
-    {
-      "note": "台南市新市/善化區近南科要道「樹谷大道」之同音誤辨。",
-      "raw_term": "漱谷大道",
-      "suspected_term": "樹谷大道",
-      "timestamp": "[49:21]"
     }
   ],
   "sections": [

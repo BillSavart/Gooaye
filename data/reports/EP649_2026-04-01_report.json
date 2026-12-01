@@ -112,24 +112,6 @@
       "timestamp": "[16:43]"
     },
     {
-      "note": "上下文為輝達投資的資料中心與 AI 工廠擴張標的，與 CoreWeave 並列，高度疑似 Nebius Group (NBIS)。",
-      "raw_term": "Navius",
-      "suspected_term": "Nebius",
-      "timestamp": "[16:43]"
-    },
-    {
-      "note": "語音辨識將 Alchip 拆譯為 L-chip / LCHIP，上下文為輝達 NVLink Fusion 合作之 ASIC 設計服務夥伴，與 Marvell、MTK 並列。",
-      "raw_term": "L-chip / LCHIP",
-      "suspected_term": "Alchip（世芯-KY）",
-      "timestamp": "[16:51]"
-    },
-    {
-      "note": "輝達網通卡產品線應為 ConnectX NIC。",
-      "raw_term": "ConnexX",
-      "suspected_term": "ConnectX",
-      "timestamp": "[18:19]"
-    },
-    {
       "note": "上下文談論輝達 AI 工廠解決方案與機櫃周邊方案，ASR 拼寫不確定對應產品或架構原文，保留供回聽確認。",
       "raw_term": "HOREC / HotRack",
       "suspected_term": "整機櫃/特定系統方案（如 MGX 或 Hot Aisle/Rack）",
@@ -142,40 +124,10 @@
       "timestamp": "[20:36]"
     },
     {
-      "note": "上下文為玻璃基板尚未看到營收獲利，類比過去同樣在未見營收獲利前就先拉升的題材，應為 CPO（矽光子共同封裝光學）之誤聽。",
-      "raw_term": "CPU",
-      "suspected_term": "CPO（共同封裝光學）",
-      "timestamp": "[22:12]"
-    },
-    {
-      "note": "ASR 低信心片段 (S 0.097, DR 0.002, Labs 0.007)；後文提及「A-Lab 持股」及「Leo」產品線，可確認為 Astera Labs (ALAB)。",
-      "raw_term": "SCR Labs / SDR Labs / SR Labs",
-      "suspected_term": "Astera Labs (ALAB)",
-      "timestamp": "[28:15]"
-    },
-    {
-      "note": "上下文與 Astera Labs 並列為先前高速傳輸最夯的標的，高度疑似 Credo Technology (CRDO)。",
-      "raw_term": "Cradle",
-      "suspected_term": "Credo (CRDO)",
-      "timestamp": "[28:57]"
-    },
-    {
       "note": "ASR 低信心片段 (- 0.028, C 0.103, rad 0.0)；語境為 GPU 推論 KV Cache 不足時擴充 HBM 以外記憶體的技術介面，高度疑似 CXL，建議回聽確認。",
       "raw_term": "C-Cradle",
       "suspected_term": "CXL",
       "timestamp": "[29:17]"
-    },
-    {
-      "note": "ASR 同音誤辨，語境為跨虛擬機記憶體池化（Memory Pooling Across VMs）與機櫃級架構（Rack-Scale Fabric）。",
-      "raw_term": "Memory Pulling Across VMS / REC Scale Fabric",
-      "suspected_term": "Memory Pooling Across VMs / Rack-Scale Fabric",
-      "timestamp": "[29:43]"
-    },
-    {
-      "note": "ASR 低信心片段 (Ne 0.006)；Sony 本家製作的 PS 雙人動作遊戲，應為《Knack》與《Knack 2》。",
-      "raw_term": "Neck跟Neck 2",
-      "suspected_term": "Knack 與 Knack 2",
-      "timestamp": "[45:55]"
     },
     {
       "note": "兒童平日與週末遊玩的寶可夢相關機台與遊戲名稱，其中 Pokopi 正確名稱待回聽確認（疑似 Pokopia 或其他作品）。",
@@ -194,12 +146,6 @@
       "raw_term": "Karina Fish / Humufish / Meerope",
       "suspected_term": "Carina Fish / Humu Fish / Merope（Google TPU 內部代號）",
       "timestamp": "[48:29]"
-    },
-    {
-      "note": "上下文討論聯發科受壓抑的非 AI 業務（網通、電視晶片、手機），TVA 疑似 TV 之 ASR 誤聽。",
-      "raw_term": "TVA表現也不好",
-      "suspected_term": "TV（電視晶片）表現也不好",
-      "timestamp": "[49:10]"
     }
   ],
   "sections": [

@@ -106,12 +106,6 @@
   ],
   "review_terms": [
     {
-      "note": "業配專屬連結與優惠碼，「nord」與「/.」為低信心詞，應為節目名稱拚寫「nordvpn.com/gooaye」與優惠碼「gooaye」。",
-      "raw_term": "nordvpn.com/.gooay1 / gooay1",
-      "suspected_term": "nordvpn.com/gooaye / gooaye",
-      "timestamp": "[01:09]"
-    },
-    {
       "note": "主持人旗下遊戲創投名稱，全集 ASR 出現「小男資本」「蕭南資本」「蕭南之本」三種寫法，實際漢字寫法（如肖楠／蕭楠資本）待確認。",
       "raw_term": "小男資本 / 蕭南資本 / 蕭南之本",
       "suspected_term": "肖楠資本 / 蕭楠資本",
@@ -130,28 +124,10 @@
       "timestamp": "[02:04]"
     },
     {
-      "note": "社群平台名稱音誤，後文 [04:41]「滴滴淨值調查」則為「DD 盡職調查」。",
-      "raw_term": "FREDs / 滴滴淨值調查",
-      "suspected_term": "Threads / DD 盡職調查（Due Diligence）",
-      "timestamp": "[02:13]"
-    },
-    {
-      "note": "「臺大而已」應為「臺大兒醫」；「施警中 / 施警鐘」應為臺大名醫「施景中」醫師。",
-      "raw_term": "臺大而已 / 施警中 / 施警鐘",
-      "suspected_term": "臺大兒醫 / 施景中醫師",
-      "timestamp": "[07:47]"
-    },
-    {
       "note": "散戶討論區熱議標的，前後搭配個股波動與「聯發哥」討論，無法從上下文 100% 確認是「妖股」泛稱或特定台股個股名稱，需回聽確認。",
       "raw_term": "腰瓷金母",
       "suspected_term": "妖股（或特定飆股／代號簡稱，待確認）",
       "timestamp": "[14:25]"
-    },
-    {
-      "note": "台股語境下應為「台股」與「漢唐 (2404)」，[17:27]「供發數」應為投信基金「公開說明書」。",
-      "raw_term": "泰國 / 漢堂 / 供發數",
-      "suspected_term": "台股 / 漢唐 / 公開說明書",
-      "timestamp": "[15:59]"
     },
     {
       "note": "語境為美股資安股龍頭創新高，應為 CrowdStrike (CRWD)；惟「Mythos」一詞指代先前引發資安股恐慌的事件或技術名稱，拼寫待回聽核對。",
@@ -172,28 +148,10 @@
       "timestamp": "[21:55]"
     },
     {
-      "note": "被動元件語境：「店主」應為「電阻」；「飛燒」為「phase out」；「OSCON」([23:53]低信心詞附近) 為 Panasonic「OS-CON」電容；「SP-CAT」應為「SP-Cap」電容；「漲價性/線」應為「漲價信」。",
-      "raw_term": "店主 / 飛燒 / OSCON / SP-CAT / 漲價性",
-      "suspected_term": "電阻 / phase out / OS-CON / SP-Cap / 漲價信",
-      "timestamp": "[23:21]"
-    },
-    {
       "note": "與「載板」並列討論日韓廠擴產保守，可能指「CCL（銅箔基板）」或「MLCC」，無法 100% 確定需回聽；同段「力探」([27:39]) 應為「lead time（交期）」。",
       "raw_term": "CCR / 力探",
       "suspected_term": "CCL（銅箔基板）或 MLCC / lead time（交期）",
       "timestamp": "[26:45]"
-    },
-    {
-      "note": "日本功率半導體大廠，應為「羅姆（ROHM）」。",
-      "raw_term": "羅姆",
-      "suspected_term": "羅姆（ROHM）",
-      "timestamp": "[28:37]"
-    },
-    {
-      "note": "聽眾 QA 提及之台股標的，搭配「群聯」討論，應為「元太 (8069)」與「研華 (2395)」。",
-      "raw_term": "元泰 / 嚴華",
-      "suspected_term": "元太 / 研華",
-      "timestamp": "[35:15]"
     },
     {
       "note": "葡萄酒 QA 中出現之商號與酒莊代理名稱，「樂花」多指 Domaine Leroy，「酒酒專販所」與「擺普羅酒業」確切商號字樣待核對。",

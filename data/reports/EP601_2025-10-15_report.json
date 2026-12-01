@@ -99,30 +99,6 @@
       "timestamp": "[18:18]"
     },
     {
-      "note": "ASR 低信心片段（500 0.001, 構 0.132），前文 [20:06] 明確提到 OCP 大會強調 800V 架構，此處連唸「800萬，500V」應為口誤修正或 ASR 對 800V 數值的誤辨。",
-      "raw_term": "800萬，500V",
-      "suspected_term": "800V（電源架構）",
-      "timestamp": "[26:16]"
-    },
-    {
-      "note": "討論貿聯-KY 與 800V 電源架構受惠元件，與 Busbar 並列時通常指 Power Whip（電源鞭狀線/電源線束）。",
-      "raw_term": "PowerWeb",
-      "suspected_term": "Power Whip",
-      "timestamp": "[26:21]"
-    },
-    {
-      "note": "ASR 低信心片段（up 0.005），語境為乙太網的 Scale-up 解決方案。",
-      "raw_term": "Skill up",
-      "suspected_term": "Scale up",
-      "timestamp": "[25:16]"
-    },
-    {
-      "note": "ASR 低信心片段（會 0.004），語境為一次將大量想法與研究資訊傾倒分享給聽眾，應為英文 brain dump。",
-      "raw_term": "brand down",
-      "suspected_term": "brain dump",
-      "timestamp": "[28:34]"
-    },
-    {
       "note": "討論峇里島純四手按摩的飯店 Villa，「4G」疑似「Four Seasons（四季酒店）」同音誤辨，待回聽確認實際飯店名。",
       "raw_term": "峇裡島的4G",
       "suspected_term": "峇里島四季酒店（Four Seasons）",

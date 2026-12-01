@@ -123,36 +123,6 @@
       "timestamp": "[03:28]"
     },
     {
-      "note": "NVIDIA 晶片對晶片高速互連技術的 ASR 誤聽，極可能為 NVLink。",
-      "raw_term": "INREC",
-      "suspected_term": "NVLink",
-      "timestamp": "[14:23]"
-    },
-    {
-      "note": "Google TPU 第七代（V7）代號 Ironwood 的 ASR 同音誤聽。",
-      "raw_term": "IonWord",
-      "suspected_term": "Ironwood",
-      "timestamp": "[15:31]"
-    },
-    {
-      "note": "台積電先進封裝 CoWoS（含 CoWoS-S、CoWoS-L）的 ASR 誤聽，後段亦多次出現如 Cos [17:42]、Coast [19:40]。",
-      "raw_term": "Coast / Coast S / Coast L / Cos",
-      "suspected_term": "CoWoS / CoWoS-S / CoWoS-L",
-      "timestamp": "[19:40]"
-    },
-    {
-      "note": "大型委外封測廠（OSAT）名稱之 ASR 誤聽，分別應為艾克爾（Amkor）與矽品（SPIL）。",
-      "raw_term": "Mcore / Spiel",
-      "suspected_term": "Amkor / SPIL（矽品）",
-      "timestamp": "[20:29]"
-    },
-    {
-      "note": "高階 CCL 材料 M9 世代之日商玻纖布大廠日東紡（Nittobo）與低介電石英布（Q布 / Quartz 布）的 ASR 誤聽。",
-      "raw_term": "Nitobo / Cube",
-      "suspected_term": "Nittobo（日東紡） / Q布（Quartz 布）",
-      "timestamp": "[22:00]"
-    },
-    {
       "note": "ASR 低信心提示片段，語意出現斷裂（「把全數的資本支出竊」），推測應為「把全部資本支出切出去」或產能受限之口語表達，建議回聽確認。",
       "raw_term": "把全數的資本支出竊",
       "suspected_term": "資本支出切割/受限（待確認）",
@@ -169,12 +139,6 @@
       "raw_term": "Andrew",
       "suspected_term": "安德魯 / NVIDIA（待確認）",
       "timestamp": "[46:39]"
-    },
-    {
-      "note": "聽眾分享替小孩定期定額標的，前段「買賤6208」應為「買進 006208」之同音誤聽。",
-      "raw_term": "買賤6208",
-      "suspected_term": "買進 006208",
-      "timestamp": "[49:35]"
     }
   ],
   "sections": [

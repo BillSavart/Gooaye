@@ -118,42 +118,6 @@
       "timestamp": "[16:04]"
     },
     {
-      "note": "描述市場傳聞 NVIDIA LPU 供應鏈出現的非官方預估數量單位，語境為伺服器機櫃數。",
-      "raw_term": "幾百Rex",
-      "suspected_term": "幾百 Racks（機櫃）",
-      "timestamp": "[21:40]"
-    },
-    {
-      "note": "ASR 將「LPU Groq」連讀成一詞，指涉 AI 晶片公司 Groq 的 LPU 架構。",
-      "raw_term": "LPUGrok",
-      "suspected_term": "LPU / Groq",
-      "timestamp": "[22:15]"
-    },
-    {
-      "note": "台積電先進封裝技術名稱，與 CoWoS-S、CoWoS-L 對照可確認為 CoWoS-R。",
-      "raw_term": "Cowas R",
-      "suspected_term": "CoWoS-R",
-      "timestamp": "[23:00]"
-    },
-    {
-      "note": "ASR 低信心提示詞，指演員基努李維（Keanu Reeves）名字及「山中的微風」涵義。",
-      "raw_term": "Kianu / 三中的微風",
-      "suspected_term": "Keanu / 山中的微風",
-      "timestamp": "[28:16]"
-    },
-    {
-      "note": "聽眾 Ethan 太太任職的公司，依產業語境與前集脈絡應為台股網通大廠「智邦」。",
-      "raw_term": "志邦",
-      "suspected_term": "智邦 (2345)",
-      "timestamp": "[33:35]"
-    },
-    {
-      "note": "主委飼養的愛犬名字（前段 [30:17] 亦誤記為「芽芽雪雨四秋口」），為英文名字音譯誤聽。",
-      "raw_term": "秋口",
-      "suspected_term": "Choco",
-      "timestamp": "[34:31]"
-    },
-    {
       "note": "聽眾育兒笑話，兒子把目標詞聽成「爸爸是 ATM」，主委猜測並反問「ATA」，無法從上下文 100% 確認原詞（是否為 A 型 / A Type 等）。",
       "raw_term": "爸爸是ATA嗎",
       "suspected_term": "爸爸是 A 型 / A咖 / 其他原詞待確認",
@@ -178,22 +142,10 @@
       "timestamp": "[47:55]"
     },
     {
-      "note": "主委推薦的日本清酒品牌與酒款，ASR 同音誤聽，實為新政酒造「陽乃鳥」。",
-      "raw_term": "新鎮的那個什麼羊奶鳥",
-      "suspected_term": "新政 陽乃鳥",
-      "timestamp": "[48:08]"
-    },
-    {
       "note": "主委提及位於龜山且販售 400 元小瓶氣泡清酒的愛店，無法確認實際店名用字。",
       "raw_term": "麗木",
       "suspected_term": "麗木 / 立木 / 栗木（龜山餐廳名待確認）",
       "timestamp": "[48:26]"
-    },
-    {
-      "note": "ASR 低信心片段前後提及之遊戲王卡片版本，同集出現「初框版」與「粗寬卡」兩種誤聽，指近期熱炒的「出框」設計卡片。",
-      "raw_term": "初框版 / 粗寬卡",
-      "suspected_term": "出框版 / 出框卡",
-      "timestamp": "[49:23]"
     },
     {
       "note": "主委表示於 PSA 看到並掃光日拍庫存的卡片名稱，無法從上下文 100% 確定該遊戲王卡片的正式官方譯名。",

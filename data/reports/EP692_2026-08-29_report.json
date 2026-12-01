@@ -72,22 +72,10 @@
       "timestamp": "[02:07]"
     },
     {
-      "note": "前文 [03:07] 的寶可夢 Mezastar 為正確機台名稱，但 [03:42] 語境為「在同個領域一直鑽一直疊，然後變成是 Mezastar」，受前文影響極可能將「Master（大師）」誤聽為 Mezastar，已列入低信心提示。",
-      "raw_term": "Mezastar",
-      "suspected_term": "Master（專家大師）",
-      "timestamp": "[03:42]"
-    },
-    {
       "note": "Anthropic 與 Salesforce 合作推出的整合方案名稱，同集 [17:00] 亦出現 CloudForge，無法由逐字稿確認官方確切英文拼寫。",
       "raw_term": "Cloudforce / CloudForge",
       "suspected_term": "Claude for Salesforce / Agentforce 整合方案",
       "timestamp": "[12:24]"
-    },
-    {
-      "note": "討論軟體業是否會被 AI 取代時出現，應為財經圈常用詞彙 SaaSpocalypse（SaaS 末日論）之同音誤辨。",
-      "raw_term": "Suspocalypse",
-      "suspected_term": "SaaSpocalypse",
-      "timestamp": "[12:55]"
     },
     {
       "note": "ASR 低信心片段，指 OpenAI 委託測試的客製化推論晶片代號（同集 [25:47] 作 Halapeno），目前無法從上下文 100% 確定官方正式英文拼寫。",
@@ -106,18 +94,6 @@
       "raw_term": "輸HR直接嚇到爆掉",
       "suspected_term": "Share / 下單量 / 投片量直接高到爆掉",
       "timestamp": "[24:24]"
-    },
-    {
-      "note": "討論記憶體從 12H 退至 8H/4H 時出現，應為工程／半導體常用語 de-spec（降規格）。",
-      "raw_term": "disback",
-      "suspected_term": "de-spec（降規）",
-      "timestamp": "[28:15]"
-    },
-    {
-      "note": "ASR 低信心片段，聽眾敘述回頭從最早集數開始補聽，應為 EP1。",
-      "raw_term": "EPE",
-      "suspected_term": "EP1",
-      "timestamp": "[29:34]"
     },
     {
       "note": "語境指一位二十多歲即成為 billionaire 的科技創辦人受訪言論，僅憑音譯無法 100% 確定所指公司是否為 Anduril 或其他企業。",
@@ -148,12 +124,6 @@
       "raw_term": "捏軟聯盟",
       "suspected_term": "奶軟聯盟（待確認）",
       "timestamp": "[38:52]"
-    },
-    {
-      "note": "ASR 低信心片段，語境為 Gavin Baker 對 AI 推論與光通訊產業的理解程度極高，同音誤辨為「廣東」。",
-      "raw_term": "廣東",
-      "suspected_term": "光通（光通訊）",
-      "timestamp": "[48:37]"
     }
   ],
   "sections": [

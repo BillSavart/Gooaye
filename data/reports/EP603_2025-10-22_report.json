@@ -76,24 +76,6 @@
   ],
   "review_terms": [
     {
-      "note": "陽台種植高單價植物搭配仙人掌與多肉語境，疑似「龍舌蘭」之ASR誤聽",
-      "raw_term": "龍蝦",
-      "suspected_term": "龍舌蘭",
-      "timestamp": "[01:24]"
-    },
-    {
-      "note": "[06:37]出現低信心詞「值(0.01)」，結合被動元件國巨與日商漲價語境，高度推斷為「鉭質電容」",
-      "raw_term": "達值電容",
-      "suspected_term": "鉭質電容",
-      "timestamp": "[06:04]"
-    },
-    {
-      "note": "提及「石英砂也就是Cube開始放量」，搭配NVIDIA CPX材料升級，疑似「Q布（Q-glass / 石英纖維布）」之音近誤聽",
-      "raw_term": "Cube",
-      "suspected_term": "Q布 / 石英纖維布",
-      "timestamp": "[08:45]"
-    },
-    {
       "note": "日本石英布/電子級玻纖材料競爭廠商，無法單從讀音確認指旭化成（Asahi Kasei）或相關日商",
       "raw_term": "ASAHI",
       "suspected_term": "旭化成 (Asahi Kasei) / 旭硝子 (AGC)",
@@ -110,18 +92,6 @@
       "raw_term": "房間電源件",
       "suspected_term": "被動元件 / 離散元件 / 電源元件",
       "timestamp": "[21:00]"
-    },
-    {
-      "note": "出現在低信心清單，結合CoWoS-S與Interposer說明，可高度確認為「矽中介層」",
-      "raw_term": "系中階層",
-      "suspected_term": "矽中介層 (Silicon Interposer)",
-      "timestamp": "[23:33]"
-    },
-    {
-      "note": "提及力積電將其搭配Interposer或於CoWoS-L埋入載板之技術，依愛普與力積電合作脈絡極可能為「SiCap（矽電容）」",
-      "raw_term": "C-CAP",
-      "suspected_term": "SiCap (矽電容)",
-      "timestamp": "[27:00]"
     },
     {
       "note": "談及白手起家企業時出現「Stanford前500大」，可能為主持人一時口誤或ASR將Fortune 500 / S&P 500誤聽",

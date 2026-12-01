@@ -82,36 +82,6 @@
       "timestamp": "[14:16]"
     },
     {
-      "note": "上下文為波克夏投資 Google 與接班人決策，應為波克夏現任執行長 Greg Abel 之同音誤辨。",
-      "raw_term": "Gray Apple / Apple上了CEO",
-      "suspected_term": "Greg Abel（葛雷格·阿貝爾）",
-      "timestamp": "[16:15]"
-    },
-    {
-      "note": "前一句 Frontier Labs 觸發低信心詞提示（F/ront/Labs），緊接著出現「Motidario」，依語境談及公司若不持續推進恐破產，應為 Anthropic 執行長 Dario Amodei 誤聽。",
-      "raw_term": "Motidario",
-      "suspected_term": "Dario Amodei（Anthropic 執行長）",
-      "timestamp": "[19:26]"
-    },
-    {
-      "note": "依前後文接續 [13:57] Google DeepMind 人事變動，應為 Demis Hassabis 之誤聽。",
-      "raw_term": "TheMix",
-      "suspected_term": "Demis（Demis Hassabis）",
-      "timestamp": "[23:02]"
-    },
-    {
-      "note": "語境為大型算力租賃業者（與 Meta、AWS 對比），應為 CoreWeave 之同音誤聽。",
-      "raw_term": "Core Reef",
-      "suspected_term": "CoreWeave",
-      "timestamp": "[28:18]"
-    },
-    {
-      "note": "語境為社群平台貼文與演唱會側錄影片分享，應為 Meta 旗下平台 Threads 之誤聽。",
-      "raw_term": "FREDZ / FREZ",
-      "suspected_term": "Threads",
-      "timestamp": "[29:28]"
-    },
-    {
       "note": "聽眾提問與主持人提及之未上市遊戲名稱，無法從上下文 100% 確認正確用字，建議人工回聽確認。",
       "raw_term": "暗花夜戰",
       "suspected_term": "待確認遊戲正式名稱",
@@ -122,12 +92,6 @@
       "raw_term": "紅顏錄筆",
       "suspected_term": "待確認遊戲正式名稱",
       "timestamp": "[34:25]"
-    },
-    {
-      "note": "該段前方出現低信心詞提示（那 0.001），語境與印度並列討論環境與碳排問題，應為「Bangladesh（孟加拉）」拼寫誤差。",
-      "raw_term": "Bangalash",
-      "suspected_term": "Bangladesh（孟加拉）",
-      "timestamp": "[36:23]"
     },
     {
       "note": "主持人引用《奧德賽》核心概念比喻市場互信原則，同音「咒師」依典故應為「宙斯法則」，建議回聽確認原音。",

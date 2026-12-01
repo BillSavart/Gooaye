@@ -101,90 +101,6 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商結帳折扣碼，ASR 將 GOOAYE 誤聽為「去OOAYE」。",
-      "raw_term": "去OOAYE2026",
-      "suspected_term": "GOOAYE2026",
-      "timestamp": "[00:58]"
-    },
-    {
-      "note": "勃根地著名白酒特級園，ASR 音譯拼寫誤差。",
-      "raw_term": "Chevalier Morochet / Morochet",
-      "suspected_term": "Chevalier-Montrachet / Montrachet",
-      "timestamp": "[06:28]"
-    },
-    {
-      "note": "法國勃根地夏布利白酒產區，ASR 拼寫誤辨。",
-      "raw_term": "Shabless",
-      "suspected_term": "Chablis",
-      "timestamp": "[07:45]"
-    },
-    {
-      "note": "已故勃根地傳奇釀酒師，ASR 誤辨為 Henry Yale。",
-      "raw_term": "Henry Yale",
-      "suspected_term": "Henry Jayer",
-      "timestamp": "[09:38]"
-    },
-    {
-      "note": "美股半導體探針卡大廠（低信心提示 o(0.224)），與台系探針卡同業比較股價連動。",
-      "raw_term": "Foam Factor",
-      "suspected_term": "FormFactor",
-      "timestamp": "[13:37]"
-    },
-    {
-      "note": "被動元件/MLCC 語境下的日本村田製作所與台灣國巨之同音誤辨。",
-      "raw_term": "Morata / 國際 / 春田",
-      "suspected_term": "Murata / 國巨 / 村田",
-      "timestamp": "[14:15]"
-    },
-    {
-      "note": "日本鋁電容大廠貴彌功（Nippon Chemi-Con），與 Nichicon 並列討論（[17:58] 亦誤辨為 Nippon Chemical）。",
-      "raw_term": "Chemicon / Nippon Chemical",
-      "suspected_term": "Nippon Chemi-Con",
-      "timestamp": "[15:26]"
-    },
-    {
-      "note": "台股鋁電容/固態電容與 MLCC 廠名同音或漏字誤辨。",
-      "raw_term": "麗龍店 / 金山 / 玉榜 / 華星科 / 信昌 / MLC",
-      "suspected_term": "立隆電 / 金山電 / 鈺邦 / 華新科 / 信昌電 / MLCC",
-      "timestamp": "[16:12]"
-    },
-    {
-      "note": "Panasonic 旗下導電高分子鋁固態電容品牌名稱，ASR 漏後半字詞。",
-      "raw_term": "OS",
-      "suspected_term": "OS-CON",
-      "timestamp": "[17:55]"
-    },
-    {
-      "note": "高頻寬記憶體（低信心提示 PN,(0.004)），於 DDR4/DDR5 漲幅與毛利對比語境出現。",
-      "raw_term": "HPN",
-      "suspected_term": "HBM",
-      "timestamp": "[18:57]"
-    },
-    {
-      "note": "在 [19:16]、[28:05] 與被動元件並列追蹤強勢族群時應指矽光子 CPO（但 [36:56]「CPU socket 的佳澤」則指伺服器 CPU 插槽）。",
-      "raw_term": "CPU",
-      "suspected_term": "CPO",
-      "timestamp": "[19:16]"
-    },
-    {
-      "note": "成熟製程晶圓代工語境下的同音誤辨。",
-      "raw_term": "零電",
-      "suspected_term": "聯電",
-      "timestamp": "[22:42]"
-    },
-    {
-      "note": "無塵室與廠務工程族群名稱同音誤辨。",
-      "raw_term": "藏物股漢堂 / 盛輝",
-      "suspected_term": "廠務股漢唐 / 聖暉",
-      "timestamp": "[24:11]"
-    },
-    {
-      "note": "緊接提及台積電之語境，疑為「權值股王」同音誤辨。",
-      "raw_term": "圈子股王",
-      "suspected_term": "權值股王",
-      "timestamp": "[24:45]"
-    },
-    {
       "note": "主持人用來比喻低基期防禦退守標的或避風港的詞彙，疑似台語發音或自創比喻，建議人工回聽確認。",
       "raw_term": "古阿康",
       "suspected_term": "待人工回聽（疑為防禦避風港/坑洞比喻）",
@@ -207,18 +123,6 @@
       "raw_term": "銅柱巨轉",
       "suspected_term": "待人工回聽（疑為機械術語或諧音梗）",
       "timestamp": "[38:59]"
-    },
-    {
-      "note": "PCB 上游材料與台灣特用化學/樹脂類股同音誤辨（低信心提示 線(0.057), 布,(0.019)）。",
-      "raw_term": "撥線布 / 數值 / 國金化雙劍",
-      "suspected_term": "玻纖布 / 樹脂 / 國精化、雙鍵",
-      "timestamp": "[40:49]"
-    },
-    {
-      "note": "Meta 旗下文字社群平台，ASR 誤聽為 FREZ。",
-      "raw_term": "FREZ",
-      "suspected_term": "Threads",
-      "timestamp": "[44:42]"
     },
     {
       "note": "聽眾分享賣在低點後股價噴出，「韌培」極可能為「認賠」之同音誤辨，保留原詞供確認。",

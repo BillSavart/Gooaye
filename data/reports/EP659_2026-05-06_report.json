@@ -77,22 +77,10 @@
       "timestamp": "[00:00] / [01:49]"
     },
     {
-      "note": "低信心片段 [02:50] 出現 Mon(0.179)，指禮來瘦瘦針 Mounjaro（猛健樂）。",
-      "raw_term": "Monjaro",
-      "suspected_term": "Mounjaro",
-      "timestamp": "[02:50]"
-    },
-    {
       "note": "機能性訓練使用的健身輔助器材名稱，未能從上下文 100% 確認實際品項或品牌名。",
       "raw_term": "奇莓棍",
       "suspected_term": "特定伸展棍／訓練器材名稱（待確認）",
       "timestamp": "[05:06]"
-    },
-    {
-      "note": "提及未做過多傳統重訓、重視柔軟度與身體支配度的知名日籍投手，音近「山本由伸」。",
-      "raw_term": "三本油繩",
-      "suspected_term": "山本由伸",
-      "timestamp": "[05:32] / [05:51]"
     },
     {
       "note": "被動元件族群中發出「出貨交期拉長通知信」並攻上漲停的台股公司，疑似「信昌電」或「興勤」等，無法僅憑同音字 100% 確認。",
@@ -107,22 +95,10 @@
       "timestamp": "[11:25]"
     },
     {
-      "note": "韓國與日本被動元件龍頭廠，語境對應三星電機（SEMCO）與日本村田製作所（Murata）。",
-      "raw_term": "SAMCO / 春田",
-      "suspected_term": "SEMCO / 村田（Murata）",
-      "timestamp": "[11:41]"
-    },
-    {
       "note": "於 AMD 與 Intel 法說會推升 Server CPU 需求語境出現，「10」應為 TAM（潛在市場規模）；而「2023年」明顯為年份誤辨或口誤（節目時間點為 2026 年，常對應 2030 年預估），需回聽確認實際年份。",
       "raw_term": "Server CPU 10 / 2023年估120B",
       "suspected_term": "Server CPU TAM / 2030年（待確認年份）估120B",
       "timestamp": "[12:44]"
-    },
-    {
-      "note": "於聯發科 ASIC 架構相對於 I/O Die 與 Memory Buffer Die 之對照語境出現。",
-      "raw_term": "Mandai / Manchip",
-      "suspected_term": "Main Die / Main Chip",
-      "timestamp": "[15:40] / [15:48]"
     },
     {
       "note": "美股被市場認為受 AI 衝擊但財報數字顛覆市場看衰預期的公司，無法從代號 100% 確定是否為 NICE 或其他公司。",
@@ -141,12 +117,6 @@
       "raw_term": "修理科禮盒",
       "suspected_term": "特定伴手禮／甜點禮盒品牌（待確認）",
       "timestamp": "[36:27]"
-    },
-    {
-      "note": "聽眾提及同事小孩罹患的先天腦部無皺褶罕病，「SoothBrain」應為 Smooth brain（平腦症／Lissencephaly），「雞汗腱」應為「極罕見」。",
-      "raw_term": "SoothBrain / 雞汗腱",
-      "suspected_term": "Smooth Brain（平腦症）／極罕見",
-      "timestamp": "[38:57]"
     },
     {
       "note": "主持人舉例過去買過的「興櫃（新櫃）」飆股，三太四高度疑似「山太士 (3595)」，「正美」無法從上下文 100% 確認對應公司名稱。",

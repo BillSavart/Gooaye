@@ -113,82 +113,16 @@
       "timestamp": "01:13, 15:28, 39:49"
     },
     {
-      "note": "介紹 Kevin Lin（LifeLike 創辦人）過去經歷時，ASR 辨識為 Huish，應為知名實況平台 Twitch 之誤聽。",
-      "raw_term": "Huish",
-      "suspected_term": "Twitch",
-      "timestamp": "01:44"
-    },
-    {
-      "note": "基金已公開投資組合遊戲名稱，前後出現 Rubenite 與 Rubinite 兩種拼法。",
-      "raw_term": "Rubenite / Rubinite",
-      "suspected_term": "Rubinite",
-      "timestamp": "02:25, 07:45"
-    },
-    {
-      "note": "前段多次出現「刺激市場」對比「初級市場」，依上下文應為「次級市場」（Secondary Market）。",
-      "raw_term": "刺激市場",
-      "suspected_term": "次級市場",
-      "timestamp": "03:11, 03:37, 04:16"
-    },
-    {
-      "note": "語境為過去市場認為 AI 會殺掉所有軟體業的論調，應為 SaaSpocalypse。",
-      "raw_term": "Suspocalypse",
-      "suspected_term": "SaaSpocalypse",
-      "timestamp": "06:51"
-    },
-    {
-      "note": "與 SIGONO、Red Candles（赤燭）並列提及的台灣遊戲前輩團隊，「赤足」應為「赤燭」誤聽。",
-      "raw_term": "赤足",
-      "suspected_term": "赤燭",
-      "timestamp": "11:39"
-    },
-    {
-      "note": "指透過 Steam 發行帶來的長尾效應，「腸胃」為「長尾」同音誤聽。",
-      "raw_term": "腸胃",
-      "suspected_term": "長尾",
-      "timestamp": "15:09"
-    },
-    {
       "note": "語境為 Broadcom 協助 Google 出貨的 TPU 晶片（Ironwood）及往 Anthropic（阿納）出貨，V8i 疑為後續世代 TPU 代號（如 v8e/v8i），需人工確認具體代號。",
       "raw_term": "Ionwood / 阿納 / V8i",
       "suspected_term": "Ironwood / Anthropic / v8e(或v8i)",
       "timestamp": "17:44-17:47"
     },
     {
-      "note": "低信心片段提示詞（Ac 0.104），語境為 Broadcom 與 MediaTek 競爭客製化晶片，應為「ASIC 晶片」。",
-      "raw_term": "Acid晶片",
-      "suspected_term": "ASIC 晶片",
-      "timestamp": "20:55"
-    },
-    {
-      "note": "語境為討論微軟明年資本支出（CapEx）維持高檔，KPAC 為發音誤聽。",
-      "raw_term": "KPAC",
-      "suspected_term": "CapEx",
-      "timestamp": "18:33"
-    },
-    {
-      "note": "前文討論 Broadcom 財報亮眼但股價未漲，此處「.com」為 Broadcom 之語音辨識誤聽。",
-      "raw_term": ".com的股價沒有漲",
-      "suspected_term": "Broadcom 的股價沒有漲",
-      "timestamp": "24:03"
-    },
-    {
       "note": "提及 Salesforce 與某公司合作之軟體觀察，Frappy 疑為語音辨識誤聽（可能為 Perplexity 或特定軟體名稱），無法由上下文 100% 確定。",
       "raw_term": "Frappy",
       "suspected_term": "Perplexity（待確認）",
       "timestamp": "26:57"
-    },
-    {
-      "note": "語境為 Snowflake 跟進某家大量佈局 Forward Deployed Engineer (FDE) 的軟體公司，Pantheon 極可能為 Palantir 之誤聽。",
-      "raw_term": "Pantheon",
-      "suspected_term": "Palantir",
-      "timestamp": "29:15"
-    },
-    {
-      "note": "低信心提示片段，語境為嘲諷七月底大盤跌破四萬時喊空的人，「航空」應為「喊空」。",
-      "raw_term": "七月底跌破四萬航空",
-      "suspected_term": "七月底跌破四萬喊空",
-      "timestamp": "34:47"
     },
     {
       "note": "聽眾祝先生生日快樂時提及的日期被辨識為「決絕期號」，疑似「九月七號」，無法 100% 確認具體日期。",

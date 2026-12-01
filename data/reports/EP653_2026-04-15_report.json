@@ -113,12 +113,6 @@
       "timestamp": "[15:50]"
     },
     {
-      "note": "語境為聯發科提供晶片設計代工的 IP，高速序列器/解序列器應為 SerDes。",
-      "raw_term": "Surges的IP",
-      "suspected_term": "SerDes 的 IP",
-      "timestamp": "[16:16]"
-    },
-    {
       "note": "ASR 低信心片段 [iro(0.235), pe(0.001)]，主持人提及業界朋友補充的另一顆 TPU 專案代號且尚未掌握全貌，需回聽確認確切拼字。",
       "raw_term": "Mirope",
       "suspected_term": "未知 TPU 專案代號",
@@ -143,12 +137,6 @@
       "timestamp": "[26:35]"
     },
     {
-      "note": "語境為美股光通訊主要持股「像 Nomentum 跟 Coherent」，依業界常並稱應為 Lumentum。",
-      "raw_term": "Nomentum",
-      "suspected_term": "Lumentum (LITE)",
-      "timestamp": "[29:05]"
-    },
-    {
       "note": "語境為「最早去買 Marvell 的時候我在買那個 Maple，最後面 Maple 真的沒有放量」，需回聽確認專案名稱是否為 Maple 或其他同音詞。",
       "raw_term": "Maple",
       "suspected_term": "Marvell 早期專案代號",
@@ -159,12 +147,6 @@
       "raw_term": "MACO",
       "suspected_term": "待確認衛星板相關標的（Mako / 華通等諧音）",
       "timestamp": "[46:55]"
-    },
-    {
-      "note": "語境為啟碁的「LCOSL-COST 的光交換器相關的故事」，應為矽基液晶（LCoS）技術重複辨識。",
-      "raw_term": "LCOSL-COST",
-      "suspected_term": "LCoS",
-      "timestamp": "[48:45]"
     }
   ],
   "sections": [

@@ -86,28 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商 eSIM 品牌，依節目介紹整合 VPN、廣告阻擋、機場貴賓室與航班延遲保障等功能，極可能為知名品牌「Saily」之同音誤辨。",
-      "raw_term": "Sally",
-      "suspected_term": "Saily",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "主持人引用教練對祖父輩、父輩與當代價值觀差異的說法，語音疑為「高爾夫教練」或「健身/體能教練」之誤辨，建議回聽確認。",
       "raw_term": "工人教練",
       "suspected_term": "高爾夫教練 / 健身教練",
       "timestamp": "[06:28]"
-    },
-    {
-      "note": "討論避險基金與橋水創辦人全天候投資組合之英文專有名詞誤聽。",
-      "raw_term": "Dario / Old Weather Portfolio",
-      "suspected_term": "Ray Dalio / All Weather Portfolio",
-      "timestamp": "[14:15]"
-    },
-    {
-      "note": "語境為光通訊上游最缺料的基板材料，確認為半導體材料「磷化銦 (InP)」同音誤聽。",
-      "raw_term": "零化銀",
-      "suspected_term": "磷化銦 (InP)",
-      "timestamp": "[21:00]"
     },
     {
       "note": "前句討論 C-CAP（矽電容 Si-Cap）埋入晶圓或載板內之高階應用，後句轉成「鋁電容/鋁製電容」疑為 ASR 誤聽或口誤，建議回聽確認原意。",
@@ -122,12 +104,6 @@
       "timestamp": "[25:20]"
     },
     {
-      "note": "語境為 800V 電源架構搭配元件，確定為 BBU（Battery Backup Unit，電池備援電力模組）之同音誤辨。",
-      "raw_term": "BVU",
-      "suspected_term": "BBU",
-      "timestamp": "[25:20]"
-    },
-    {
       "note": "談及曾赴群聯（Phison）公司參觀其產品技術，極可能為群聯之「aiDAPTIV+」AI 儲存方案，建議回聽確認。",
       "raw_term": "adaptive",
       "suspected_term": "aiDAPTIV+",
@@ -138,30 +114,6 @@
       "raw_term": "剩虧股 / 勝虧股",
       "suspected_term": "生技股 / 權值股",
       "timestamp": "[31:35]"
-    },
-    {
-      "note": "語境為三年前炒光通訊到後來未如預期快放量之光電共同封裝技術，確定為 CPO（Co-Packaged Optics）。",
-      "raw_term": "CPU",
-      "suspected_term": "CPO",
-      "timestamp": "[34:41]"
-    },
-    {
-      "note": "語境為相對於 CPO 仍需要的傳統可插拔光通訊模組方案，確定為 Pluggable。",
-      "raw_term": "Parkable",
-      "suspected_term": "Pluggable",
-      "timestamp": "[34:50]"
-    },
-    {
-      "note": "語境為 Narrow and Fast 與 Wide and Slow 堆疊降本的光源元件，確定為 VCSEL（垂直共振腔面射型雷射）。",
-      "raw_term": "Vixel",
-      "suspected_term": "VCSEL",
-      "timestamp": "[35:25]"
-    },
-    {
-      "note": "搭配代號 3653、林口之光與散熱 MCL 利空，確定為散熱大廠「健策」。",
-      "raw_term": "建設",
-      "suspected_term": "健策 (3653)",
-      "timestamp": "[40:00]"
     },
     {
       "note": "低信心提示之聽眾 ID 與其弟稱呼，因屬人名/外號且為低信心辨識片段，列出供人工核對。",

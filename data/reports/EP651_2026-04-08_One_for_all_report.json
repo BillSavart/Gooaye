@@ -86,52 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 轉錄為「Sally」，搭配「出發前把 APP 裝好、落地直接連線的旅遊 eSIM」語境及低信心提示（[00:00]），應為 Nord Security 旗下旅遊 eSIM 品牌「Saily」。",
-      "raw_term": "Sally",
-      "suspected_term": "Saily",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "中華職棒富邦悍將引退球星，ASR 同音誤辨為「林哲軒」（全集多次出現），實為「林哲瑄」。另 [04:07] 範國成實為「范國宸」、[04:16] 郭妍文實為「郭嚴文」、[03:59] 贏退實為「引退」。",
-      "raw_term": "林哲軒",
-      "suspected_term": "林哲瑄",
-      "timestamp": "[01:33]"
-    },
-    {
       "note": "ASR 低信心片段提示詞（幹/那/Q/A 信心低），疑似節目口語髒話「幹你娘哭啊三小／供三小」誤聽，屬語氣助詞非財經專有名詞。",
       "raw_term": "幹 你那QA小",
       "suspected_term": "口語髒話轉錄誤差",
       "timestamp": "[05:47]"
-    },
-    {
-      "note": "美伊地緣政治語境，ASR 音近誤辨為「橫幅子海峽」，實為「荷姆茲海峽 (Strait of Hormuz)」。",
-      "raw_term": "橫幅子海峽",
-      "suspected_term": "荷姆茲海峽",
-      "timestamp": "[13:18]"
-    },
-    {
-      "note": "Intel 先進封裝技術語境，ASR 誤辨為「eMip / eMip-T」，應為 Intel「EMIB / EMIB-T」。",
-      "raw_term": "eMip / eMip-T",
-      "suspected_term": "EMIB / EMIB-T",
-      "timestamp": "[17:20]"
-    },
-    {
-      "note": "雲端大廠（CSP）自研 CPU 語境，與 AWS Graviton、Microsoft Cobalt 並列，ASR 誤辨為「Accident」，實為 Google 自研 ARM 架構 CPU「Axion」。",
-      "raw_term": "Accident系列",
-      "suspected_term": "Axion 系列",
-      "timestamp": "[24:32]"
-    },
-    {
-      "note": "被動元件缺貨語境，與鋁電容並列，ASR 同音誤辨為「彈電容」，實為「鉭電容」。",
-      "raw_term": "彈電容",
-      "suspected_term": "鉭電容",
-      "timestamp": "[25:39]"
-    },
-    {
-      "note": "美股半導體與 ASIC 語境，ASR 同音轉為「Marvel」，依 [26:50] 強勢股與 [37:40] 提及 ASIC 設計晶片推斷為「Marvell (MRVL)」。",
-      "raw_term": "Marvel",
-      "suspected_term": "Marvell (MRVL)",
-      "timestamp": "[26:50]"
     },
     {
       "note": "ASR 低信心片段提示詞，為職業高爾夫選手聽眾暱稱，無法由上下文進一步校對拼寫。",
@@ -140,28 +98,10 @@
       "timestamp": "[28:50]"
     },
     {
-      "note": "ASR 低信心片段提示（PO/GO/P/IN 信心偏低），經上下文「彈簧針、伺服器固定」及中探針產品線確認應為「POGO PIN」；而「Kyberac」亦與前句 NVIDIA 下一代機櫃架構「Kyber」對應。",
-      "raw_term": "POGO PIN / Kyberac",
-      "suspected_term": "POGO PIN / Kyber",
-      "timestamp": "[35:40]"
-    },
-    {
       "note": "「雖然可能看到這個 NVIDIA 的錄骨」語意模糊，可能是「NVIDIA 的老路／路數」或特定架構代號（如 Rubin）誤辨，無法從上下文 100% 確定，建議回聽確認。",
       "raw_term": "NVIDIA的錄骨",
       "suspected_term": "待確認（可能為路數／老路／代號）",
       "timestamp": "[37:44]"
-    },
-    {
-      "note": "光通訊 QA 段落與「上游磊晶、雷射晶片、製程設備」並列，ASR 誤辨為「TSP」，應為光通訊高速訊號處理晶片「DSP」。",
-      "raw_term": "TSP",
-      "suspected_term": "DSP",
-      "timestamp": "[39:18]"
-    },
-    {
-      "note": "此處為光通訊 QA 段落，聽眾問「CPO 製程設備」及主持人於 [39:51] 回應「直接封裝進去晶片裡面的」皆指共同封裝光學「CPO」，而非前段美股討論的「CPU」。",
-      "raw_term": "CPU製程設備",
-      "suspected_term": "CPO 製程設備",
-      "timestamp": "[39:18]"
     },
     {
       "note": "主持人提及在 AOI 領域買了不少「7系列的這個可能相關的設備」，因缺乏明確廠商或型號名稱，無法 100% 確認所指特定設備商與產品線，保留原詞供回聽確認。",

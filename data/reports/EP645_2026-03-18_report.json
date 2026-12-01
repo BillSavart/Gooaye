@@ -111,18 +111,6 @@
   ],
   "review_terms": [
     {
-      "note": "語境為早期指派資深研發配合神秘客戶 TSM（台積電）開案，因而取得 CoWoS 訂單的設備廠，極可能為志聖 (2467)。",
-      "raw_term": "智盛 / 自慎",
-      "suspected_term": "志聖 (2467)",
-      "timestamp": "03:45 / 12:41"
-    },
-    {
-      "note": "台積電先進封裝製程，ASR 同音誤辨。",
-      "raw_term": "COAS",
-      "suspected_term": "CoWoS",
-      "timestamp": "03:58"
-    },
-    {
       "note": "語境為輝達 GTC 公布 Spectrum 光學共封裝方案，且後續段落持續看好「光通訊」成長性，極可能是 CPO 被 ASR 誤聽為 CPU，建議回聽確認。",
       "raw_term": "Spectrum的CPU solution / CPU的股票",
       "suspected_term": "CPO (Co-Packaged Optics)",
@@ -135,52 +123,16 @@
       "timestamp": "14:32"
     },
     {
-      "note": "語境為輝達收購並合作推出 LPU 推論晶片的 AI 晶片廠 Groq，而非 xAI 的 Grok。",
-      "raw_term": "Grok",
-      "suspected_term": "Groq",
-      "timestamp": "15:59"
-    },
-    {
-      "note": "語境與 Decode 並列，應為 AI 推論兩階段中的 Prefill（Prefill / Decode），ASR 誤聽為 prefer。",
-      "raw_term": "prefer / Prefer",
-      "suspected_term": "Prefill",
-      "timestamp": "16:15 / 24:33"
-    },
-    {
-      "note": "市場誤認為真 SRAM 而炒作的記憶體類別，ASR 誤拼為 sudo。",
-      "raw_term": "sudo SRAM",
-      "suspected_term": "Pseudo SRAM (PSRAM)",
-      "timestamp": "22:18"
-    },
-    {
       "note": "提及愛普 VHM（Very High Bandwidth Memory）時提到的垂直堆疊 HBM 稱呼，需確認原文唸法。",
       "raw_term": "ZHBM",
       "suspected_term": "Z-HBM / Z軸堆疊 HBM",
       "timestamp": "23:06"
     },
     {
-      "note": "與前文 ASIC 為同一詞彙，多處被 ASR 誤辨為 AXIE。",
-      "raw_term": "AXIE",
-      "suspected_term": "ASIC",
-      "timestamp": "24:36 / 25:13"
-    },
-    {
       "note": "語境為 Meta 的 Avocado 模型「可能要 DN 推出」，推測為「遞延」或「delay」的 ASR 誤辨，建議回聽確認。",
       "raw_term": "DN推出",
       "suspected_term": "遞延推出 / delay 推出",
       "timestamp": "25:23"
-    },
-    {
-      "note": "語境為與 MTK 並列 Google ASIC 設計夥伴及市場主要競爭者，應為博通 Broadcom。",
-      "raw_term": "BRAKON",
-      "suspected_term": "Broadcom（博通）",
-      "timestamp": "26:28"
-    },
-    {
-      "note": "與 POC、NPI 並列的製造業導入階段「大量量產」，應為 MP。",
-      "raw_term": "NP",
-      "suspected_term": "MP (Mass Production)",
-      "timestamp": "37:49"
     },
     {
       "note": "聽眾自稱「美品的員工／被調高價格公司(300)的員工」，主持人明指為旺宏，惟「美品」與「300」語意略突兀，建議核對原留言。",

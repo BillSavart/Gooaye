@@ -103,34 +103,10 @@
       "timestamp": "[05:15]"
     },
     {
-      "note": "同音字與字音誤辨，搭配前後文 AI 伺服器概念股與股號 2345、7769 可高度確認，但建議校對統一用字。",
-      "raw_term": "茂聯 / 志邦 / 臺光店 / 宏敬",
-      "suspected_term": "貿聯-KY (3665) / 智邦 (2345) / 台光電 (2383) / 鴻勁 (7769)",
-      "timestamp": "[05:15]"
-    },
-    {
       "note": "語境為供應輝達機櫃內（In-rack）高速線材的連接器大廠，音譯轉寫為 Evanol，高機率指安費諾（Amphenol），建議回聽發音確認。",
       "raw_term": "Evanol",
       "suspected_term": "Amphenol（安費諾）",
       "timestamp": "[06:23]"
-    },
-    {
-      "note": "原文「Pfison…取名就是群聯」與「全年的 Controller」皆明確指向群聯電子（Phison）。",
-      "raw_term": "Pfison / 全年",
-      "suspected_term": "Phison（群聯電子 8299）",
-      "timestamp": "[12:25]"
-    },
-    {
-      "note": "此兩處前後文皆在討論 NVIDIA BlueField DPU 驅動的 Storage Server，ASR 誤聽為 TPU（[22:35] 則確實指 ASIC 陣營的 TPU）。",
-      "raw_term": "TPU的Storage server / Bluefield TPU",
-      "suspected_term": "DPU 的 Storage Server / BlueField DPU",
-      "timestamp": "[20:10]"
-    },
-    {
-      "note": "半導體供應鏈口語，指是否需要通過 NVIDIA 認證（Qualification），語音辨識為「跨」。",
-      "raw_term": "拿到跨 / 需要去跨",
-      "suspected_term": "拿到 Qual / 需要去 Qual（過認證）",
-      "timestamp": "[21:14]"
     },
     {
       "note": "聽眾點名要求模仿的特定角色或人物語氣，無法從前後文 100% 確定實際名稱，建議回聽確認。",

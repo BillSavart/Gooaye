@@ -97,12 +97,6 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "MOMO 購物雙 11 贈品與回饋名稱，「巨字粉」應為去漬粉，「Mobi」應為 mo 幣。",
-      "raw_term": "萬用巨字粉 / 5%Mobi",
-      "suspected_term": "萬用去漬粉 / 5% mo幣",
-      "timestamp": "[01:02]"
-    },
-    {
       "note": "「父」為低信心詞 (0.003)，同一位地方朋友在三處被轉寫不同，應為「林口富爸」或特定暱稱。",
       "raw_term": "Nickel父爸爸 / 林口父爸 / 林口夫八",
       "suspected_term": "林口富爸（待確認英文前綴 Nickel）",
@@ -115,52 +109,16 @@
       "timestamp": "[10:14]"
     },
     {
-      "note": "在台股融資語境中明確指槓桿型兩倍做多 ETF（如元大、群益相關產品），為同音誤字。",
-      "raw_term": "正惡",
-      "suspected_term": "正二（槓桿 ETF）",
-      "timestamp": "[10:55]"
-    },
-    {
       "note": "Google 最新 AI 模型名稱之語音辨識結果，極可能為 Gemini 或特定模型代號誤聽，需回聽確認原詞。",
       "raw_term": "他的Carbon表現是超級好",
       "suspected_term": "Gemini 或特定模型代號（待確認）",
       "timestamp": "[15:09]"
     },
     {
-      "note": "七月大跌時最大虧損回撤比例，應為英文財經術語 Drawdown。",
-      "raw_term": "JODOWN",
-      "suspected_term": "Drawdown（最大回撤）",
-      "timestamp": "[19:48]"
-    },
-    {
-      "note": "Agentic AI 之語音辨識誤聽，對應後方提及 CPU 與記憶體用量成長曲線。",
-      "raw_term": "GENTI AI",
-      "suspected_term": "Agentic AI（代理式 AI）",
-      "timestamp": "[21:00]"
-    },
-    {
-      "note": "Intel 伺服器處理器世代代號及先進封裝技術之英文拼音誤聽／大小寫差異。",
-      "raw_term": "Grand i Rapid / eMIB",
-      "suspected_term": "Granite Rapids / EMIB",
-      "timestamp": "[22:36]"
-    },
-    {
       "note": "「新興」於載板語境應為欣興電子 (3037)；「EV」於 EMIB 載板供應商語境疑似為日廠 Ibiden（揖斐電）或特定廠商代號之誤聽，無法完全確定。",
       "raw_term": "EV 或是在新興",
       "suspected_term": "Ibiden（待確認）或欣興 (3037)",
       "timestamp": "[23:05]"
-    },
-    {
-      "note": "2022 年總經與地緣政治風險事件，應為「俄烏戰爭」。",
-      "raw_term": "烏鴉戰爭",
-      "suspected_term": "俄烏戰爭",
-      "timestamp": "[24:57]"
-    },
-    {
-      "note": "[31:59]「2022」為低信心詞；「Long Show」於對沖基金／多空部位調整語境應為「Long/Short」。",
-      "raw_term": "Long Show 調整",
-      "suspected_term": "Long/Short（多空部位）調整",
-      "timestamp": "[32:03]"
     },
     {
       "note": "早期節目受訪者姓名及節目名稱（MK 為低信心詞 0.006），需人工確認受訪者正確姓氏與寫法。",
@@ -175,22 +133,10 @@
       "timestamp": "[36:45]"
     },
     {
-      "note": "Marvell 併購與競爭對手相關美股公司名之語音誤聽：Lument 應指 Lumentum (LITE)，BRAKON 應指 Broadcom (AVGO)，Ansemi 應指 onsemi (ON)。",
-      "raw_term": "Lument / BRAKON / Ansemi",
-      "suspected_term": "Lumentum / Broadcom / onsemi",
-      "timestamp": "[42:37]"
-    },
-    {
       "note": "聽眾提到的「老實樹」代稱及主持人舉例之「MTK 從 1000 多拍到 4000 多」，台股股價與公司別可能存在口誤或指涉其他高價股（如信驊或聯發科），建議回聽確認。",
       "raw_term": "老實樹 / MTK 從1000多拍到4000多",
       "suspected_term": "高價股或聯發科相關敘述（待確認）",
       "timestamp": "[49:10]"
-    },
-    {
-      "note": "搭配前文代號 3008 與精密加工、FAU 語境，確定為「大立光」。",
-      "raw_term": "大意觀",
-      "suspected_term": "大立光 (3008)",
-      "timestamp": "[50:32]"
     }
   ],
   "sections": [

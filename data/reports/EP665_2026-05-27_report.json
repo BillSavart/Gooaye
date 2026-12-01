@@ -135,22 +135,10 @@
       "timestamp": "[15:24]"
     },
     {
-      "note": "指 SpaceX 位於美國加州的總部所在地，應為 Hawthorne 的同音誤辨。",
-      "raw_term": "Holfen",
-      "suspected_term": "Hawthorne",
-      "timestamp": "[18:17]"
-    },
-    {
       "note": "出現在「一直看說，我已經知道說 Neo Starlink，然後去算這個 Starlink 的數字怎麼樣」，為低信心提示片段（Ne 0.0），需確認原詞是否為 New Starlink 或 Starlink。",
       "raw_term": "Neo Starlink",
       "suspected_term": "New Starlink / Starlink",
       "timestamp": "[20:58]"
-    },
-    {
-      "note": "談論家族名字中間皆為「孟」字是否源自算命或家族排字，為低信心提示片段（拍 0.003），疑為台語「排族譜」誤聽。",
-      "raw_term": "拍豬婆",
-      "suspected_term": "排族譜",
-      "timestamp": "[31:25]"
     },
     {
       "note": "[31:35]「嗨，孟恭，Chika」與 [37:54]「孟恭取卡」（低信心詞: 宮 0.243, 取 0.111）疑似同一稱謂（如太太暱稱、癌大、全家等）之 ASR 誤辨，建議回聽確認。",
@@ -169,12 +157,6 @@
       "raw_term": "捏軟症一些",
       "suspected_term": "捏軟蛋一員（待確認）",
       "timestamp": "[43:18]"
-    },
-    {
-      "note": "聽眾與主持人共同稱讚的餐廳名稱，應為知名地中海餐廳 Toasteria（吐司利亞）。",
-      "raw_term": "圖斯莉亞",
-      "suspected_term": "Toasteria（吐司利亞）",
-      "timestamp": "[43:41]"
     },
     {
       "note": "聽眾自我介紹開頭用語，無法從上下文確認是否為特定社群暗號或 ASR 誤聽。",

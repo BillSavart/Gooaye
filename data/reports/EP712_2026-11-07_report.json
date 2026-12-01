@@ -97,12 +97,6 @@
       "timestamp": "[02:29]"
     },
     {
-      "note": "語境指日本東京跑步景點，ASR 同音誤辨為「黃居」與「黃菊」。",
-      "raw_term": "黃居 / 黃菊",
-      "suspected_term": "皇居",
-      "timestamp": "[03:03]"
-    },
-    {
       "note": "低信心提示片段，提及上一集開頭分享的理論，音近「毒樹果實理論」或特殊代稱，無法從本文 100% 確定。",
       "raw_term": "獨樹國理論",
       "suspected_term": "毒樹果實理論（待確認）",
@@ -115,70 +109,16 @@
       "timestamp": "[08:19]"
     },
     {
-      "note": "台灣股市語境指同業破億仍開高槓桿或使用丙種資金，ASR 同音誤辨為「電餅」。",
-      "raw_term": "電餅",
-      "suspected_term": "墊丙",
-      "timestamp": "[11:15]"
-    },
-    {
-      "note": "低信心提示標註 L/aya（[17:34]、[18:09]），依 AI 基礎設施與 Permit 許可語境確認為 Data Center。",
-      "raw_term": "Diacenter / Laya Center",
-      "suspected_term": "Data Center",
-      "timestamp": "[13:39]"
-    },
-    {
-      "note": "語境為選舉語言「莫忘世上苦人多」，ASR 音近誤辨。",
-      "raw_term": "巫王世上苦人多",
-      "suspected_term": "莫忘世上苦人多",
-      "timestamp": "[14:50]"
-    },
-    {
-      "note": "低信心提示標註「4萬」，語境為美國民眾共同持有的退休投資帳戶隨美股崩盤一起縮水。",
-      "raw_term": "4萬K",
-      "suspected_term": "401(k)",
-      "timestamp": "[15:40]"
-    },
-    {
       "note": "提及轉貼德州州長擬對 AI 資料中心實施管制之貼文作者，英文人名拼音待回聽確認。",
       "raw_term": "Gabriel Baker",
       "suspected_term": "Gabriel Baker（待確認拼寫）",
       "timestamp": "[17:20]"
     },
     {
-      "note": "語境為輝達執行長評論德國與歐洲產業環境，ASR 同音誤辨為「黃榮勛」。",
-      "raw_term": "黃榮勛",
-      "suspected_term": "黃仁勳",
-      "timestamp": "[26:52]"
-    },
-    {
-      "note": "手遊《勝利女神：妮姬》相關角色與劇情名詞，ASR 同音轉寫為「尼姬」、「紅連」、「紅武邪」。",
-      "raw_term": "尼姬 / 紅連 / 紅武邪",
-      "suspected_term": "妮姬 / 紅蓮 / 紅舞鞋",
-      "timestamp": "[30:35]"
-    },
-    {
       "note": "低信心提示 [43:33] 標註「你」，節目聽眾對特定已育父親群體的自稱，需確認慣用寫法；「猛工」依節目慣用語應為「猛攻」；「木傑」為聽眾新生兒名字同音待確認。",
       "raw_term": "臺服猛工大師 / 涅蘭陣線聯盟 / 捏軟仔 / 你軟聯盟 / 木傑",
       "suspected_term": "臺服猛攻大師 / 捏卵陣線聯盟 / 捏卵仔 / 捏卵聯盟 / 木傑（待確認）",
       "timestamp": "[32:07]"
-    },
-    {
-      "note": "上下文討論孤男寡女同房過夜有沒有發生性行為（或前戲），ASR 同音誤辨為「阻礙」。",
-      "raw_term": "阻礙",
-      "suspected_term": "做愛",
-      "timestamp": "[37:56]"
-    },
-    {
-      "note": "低信心提示 [48:47] 標註「A」，聽眾對主持人的慣用稱呼「癌大」，ASR 音譯為 AIDA。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "[48:47]"
-    },
-    {
-      "note": "提及前一集收聽該公司電話會議發掘機會，依美股財經語境應為 Palantir（PLTR）。",
-      "raw_term": "Plantier",
-      "suspected_term": "Palantir",
-      "timestamp": "[50:55]"
     }
   ],
   "sections": [

@@ -134,24 +134,6 @@
       "timestamp": "[05:30]"
     },
     {
-      "note": "Tesla Model X 性能旗艦版應為 Model X Plaid。",
-      "raw_term": "Model X Play",
-      "suspected_term": "Model X Plaid",
-      "timestamp": "[08:01]"
-    },
-    {
-      "note": "保時捷四門跑房車款應為 Panamera GTS。",
-      "raw_term": "Paramera GTS",
-      "suspected_term": "Panamera GTS",
-      "timestamp": "[09:32]"
-    },
-    {
-      "note": "低信心詞片段，語境為早上跟朋友跑步的地點，疑為台北大安森林公園。",
-      "raw_term": "大家和平國",
-      "suspected_term": "大安森林公園",
-      "timestamp": "[16:34]"
-    },
-    {
       "note": "低信心片段附近出現的朋友綽號，上下文無法確認正確用字。",
       "raw_term": "天鑽法師",
       "suspected_term": "友人綽號（待確認）",
@@ -164,40 +146,10 @@
       "timestamp": "[17:04]"
     },
     {
-      "note": "Neo Cloud 業者，前後文亦出現「Nabeus」，對應掛牌公司為 Nebius。",
-      "raw_term": "Navius / Nabeus",
-      "suspected_term": "Nebius (NBIS)",
-      "timestamp": "[20:02]"
-    },
-    {
-      "note": "與前一句 CoreWeave 為同一家公司，屬 ASR 同音誤聽。",
-      "raw_term": "CoreVid",
-      "suspected_term": "CoreWeave",
-      "timestamp": "[20:41]"
-    },
-    {
-      "note": "Situational Awareness 創辦人應為 Leopold Aschenbrenner，後文 [23:55] 亦出現「Action Plan」。",
-      "raw_term": "Action Brainerd / Action Plan",
-      "suspected_term": "Aschenbrenner (Leopold Aschenbrenner)",
-      "timestamp": "[22:37]"
-    },
-    {
       "note": "傳聞發生爆倉的另一家機構或 AI 公司，[23:55] 又轉寫為「Vara」，無法從上下文 100% 確定實際名稱，需回聽確認。",
       "raw_term": "Vera AI / Vara",
       "suspected_term": "未知機構或基金名稱（待回聽確認）",
       "timestamp": "[23:12]"
-    },
-    {
-      "note": "與黃仁勳、Hock Tan 並列談話半導體狀況，應指 AMD 執行長蘇姿丰（Lisa Su）。",
-      "raw_term": "SUMA",
-      "suspected_term": "蘇姿丰 (Lisa Su)",
-      "timestamp": "[24:37]"
-    },
-    {
-      "note": "與 Broadcom 法說語境相符，應為 Broadcom 執行長陳福陽（Hock Tan），後文 [46:21] 亦轉寫為「HUK」。",
-      "raw_term": "Huck / HUK",
-      "suspected_term": "Hock (Hock Tan)",
-      "timestamp": "[24:37]"
     },
     {
       "note": "祝福其小孩腳部手術康復的聽眾或熟人名稱，無法確定漢字寫法。",
@@ -222,12 +174,6 @@
       "raw_term": "觀音導演 / 密底，外國阿康",
       "suspected_term": "待人工回聽確認原詞",
       "timestamp": "[43:11]"
-    },
-    {
-      "note": "低信心詞提示片段（[46:31]），依前後文提及 MTK 搶 ASIC 市佔、Hock Tan 及光互連等線索，確認指 Broadcom；同段「光鏡不代表會不用到桶」應為「光進不代表不會用到銅」，「光護聯絡」應為「光互連」。",
-      "raw_term": "ABACO / BRACOM",
-      "suspected_term": "Broadcom (AVGO)",
-      "timestamp": "[45:25]"
     },
     {
       "note": "說明小那斯達克（NQ）前低點位，數字可能因口語連讀漏掉位數，需回聽確認是否為 27,250 多或 25,725 等點位。",

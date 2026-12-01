@@ -148,24 +148,6 @@
       "timestamp": "[03:09]"
     },
     {
-      "note": "含低信心提示 [13:06]，被黃仁勳點名為下一個兆元企業且跨足 DSP 與 ASIC、演講主軸強調光通訊，上下文確認為 Marvell，但建議同步校對發音；「造源」則為「兆元」。",
-      "raw_term": "Mario / Marvel / 造源企業",
-      "suspected_term": "Marvell (邁威爾) / 兆元企業",
-      "timestamp": "[12:12]"
-    },
-    {
-      "note": "語境為伺服器機櫃（Rack）內部與跨機櫃連線，以及從賣 GPU 轉向 Whole Rack Solution。",
-      "raw_term": "REC / HOREC Solution",
-      "suspected_term": "Rack / Whole Rack Solution",
-      "timestamp": "[13:13], [20:10]"
-    },
-    {
-      "note": "在 Pluggable、光通訊及與被動元件並列的持股語境下，實為「CPO（共同封裝光學）」；[47:13] 後方「被動連接」則應為「被動元件」。",
-      "raw_term": "CPU / 被動連接",
-      "suspected_term": "CPO / 被動元件",
-      "timestamp": "[13:34], [28:59], [47:13]"
-    },
-    {
       "note": "「雖然實際的共同性呢，還沒有大量的進來」語境應指實質營收「貢獻性/貢獻」尚未大量顯現。",
       "raw_term": "共同性",
       "suspected_term": "貢獻性 / 實質貢獻",
@@ -178,34 +160,16 @@
       "timestamp": "[14:04]"
     },
     {
-      "note": "「算某個程度上的 E 反應」語境為股價某種程度「已反映」利多預期。",
-      "raw_term": "E反應",
-      "suspected_term": "已反映 (Priced-in)",
-      "timestamp": "[14:15]"
-    },
-    {
       "note": "介紹 N1X 晶片三個規格時提及高階筆電、初階筆電與「側用」，依科技應用語境可能為「車用」或特定終端用途，建議回聽確認。",
       "raw_term": "側用",
       "suspected_term": "車用",
       "timestamp": "[14:43]"
     },
     {
-      "note": "去年輝達台灣辦公室選址猜測，「市值跟南港」應為「汐止跟南港」之同音誤聽；「所長廳」為「鎖漲停」。",
-      "raw_term": "市值跟南港 / 所長廳",
-      "suspected_term": "汐止跟南港 / 鎖漲停",
-      "timestamp": "[18:45], [18:55]"
-    },
-    {
       "note": "搭配買蘋果小裝置（如 Mac mini）本地跑開源 AI 專案的語境，極可能指近年熱門開源專案 OpenClaw 或類似本地 AI 代理工具，待回聽確認。",
       "raw_term": "Open Cloud",
       "suspected_term": "OpenClaw (或特定開源本地端專案)",
       "timestamp": "[23:54]"
-    },
-    {
-      "note": "功率半導體與電源管理 IC 舉例，「Owen」應為安森美 ON Semiconductor (ON)，「Pimic」應為 PMIC，「如 ADI」為類比/電源晶片廠 ADI。",
-      "raw_term": "Owen / Pimic",
-      "suspected_term": "ON (安森美) / PMIC",
-      "timestamp": "[28:48]"
     },
     {
       "note": "推薦阿根廷平價 Malbec 紅酒，酒莊應為 Catena，但口述酒款名「Rebirth（重生）」無法 100% 確認確切英文酒款名，需回聽核對。",
@@ -236,18 +200,6 @@
       "raw_term": "紅顏露筆 / 暗花夜戰",
       "suspected_term": "紅眼露比 / 新作名稱待確認",
       "timestamp": "[46:25]"
-    },
-    {
-      "note": "含低信心提示 [47:50]，「連時事線都沒破」為「十日線」，「出長 AK」為「長黑 K」。",
-      "raw_term": "時事線 / 長AK",
-      "suspected_term": "十日線 / 長黑 K",
-      "timestamp": "[47:20], [47:50]"
-    },
-    {
-      "note": "搭配 TGV、TSV 與玻璃基板語境，應為 Intel 先進封裝技術 EMIB；「EMIP」為音近誤聽。",
-      "raw_term": "EMIP",
-      "suspected_term": "Intel EMIB",
-      "timestamp": "[48:21]"
     }
   ],
   "sections": [

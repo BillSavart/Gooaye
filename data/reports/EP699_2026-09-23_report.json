@@ -71,46 +71,16 @@
   ],
   "review_terms": [
     {
-      "note": "低信心提示含 ally(0.145)，依股癌過往合作商與 eSIM 服務脈絡，應為贊助品牌「Saily」。",
-      "raw_term": "Sally",
-      "suspected_term": "Saily",
-      "timestamp": "[00:00], [00:32], [00:56]"
-    },
-    {
       "note": "語境指過去漲停鎖死隔天被倒貨的短線法則破裂近期好轉，可能為「週四法則」或「作死法則」之同音誤辨，待回聽確認。",
       "raw_term": "宙斯法則",
       "suspected_term": "週四法則 / 作死法則",
       "timestamp": "[09:33]"
     },
     {
-      "note": "確認實際產品名稱是否為 Meta 近期推出的「Meta Muse」或同音產品名稱（如 Meta Manus 等）。",
-      "raw_term": "MetaMuse / Meta的MUSE",
-      "suspected_term": "Meta Muse",
-      "timestamp": "[11:36], [13:38]"
-    },
-    {
       "note": "語境指先前爆紅後迅速退燒的 AI 應用潮，待確認「龍蝦」是否另有特定軟體專有名詞或僅為網路梗詞。",
       "raw_term": "龍蝦棄養草 / 養龍蝦",
       "suspected_term": "龍蝦棄養潮 / OpenClaw 退燒潮",
       "timestamp": "[12:28], [26:49]"
-    },
-    {
-      "note": "前句為每 GW 需「3000 萬顆」CPU 核心，Agentic AI 增加至 4 倍即「1.2 億」，「億」與「一」同音誤聽。",
-      "raw_term": "1.21",
-      "suspected_term": "1.2 億",
-      "timestamp": "[13:22]"
-    },
-    {
-      "note": "此處自 1.6T 光模組語境起轉為光通訊專有名詞，「LPU」應為線性驅動可插拔光學「LPO」，「CPU」在此處及 [23:10]–[25:23] 多處均為共同封裝光學「CPO」（前半段 [12:55]–[19:55] 則確實為中央處理器 CPU）。",
-      "raw_term": "LPU或是CPU",
-      "suspected_term": "LPO 或是 CPO",
-      "timestamp": "[22:58]"
-    },
-    {
-      "note": "結合後句「變成是某一個Chip的...還是會用到它的一些Certis的IP」，依語意應為 Chiplet 與高速介面 SerDes IP。",
-      "raw_term": "Chip的 / Certis的IP",
-      "suspected_term": "Chiplet / SerDes IP",
-      "timestamp": "[23:32], [23:37]"
     },
     {
       "note": "前文提及美商 Marvell、MaxLinear，此處對比應指「台系廠商」做 DSP 產品，或指台積電生態系，建議回聽確認。",
@@ -135,24 +105,6 @@
       "raw_term": "蕭南資本 / 小男 / infoatcalcidrusvc.com",
       "suspected_term": "Calcidrus VC（中文名待核實）/ info@calcidrusvc.com",
       "timestamp": "[44:45], [47:17], [47:41], [48:11]"
-    },
-    {
-      "note": "語境指 Steam 禁止上架無靈魂的 AI 生成垃圾遊戲，英文慣用語為「AI Slop」。",
-      "raw_term": "AI Slab",
-      "suspected_term": "AI Slop",
-      "timestamp": "[46:34]"
-    },
-    {
-      "note": "與後接「或是一些創投」並列，應為「VC（Venture Capital）」。",
-      "raw_term": "VCR",
-      "suspected_term": "VC",
-      "timestamp": "[48:18]"
-    },
-    {
-      "note": "低信心提示為 A(0.022)，屬聽眾對主持人的稱呼「癌大」。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "[49:10], [49:16]"
     }
   ],
   "sections": [

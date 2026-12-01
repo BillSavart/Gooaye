@@ -87,46 +87,16 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "ASR 語音辨識誤字，依前後文（SpaceX、ASTS、FLY 等太空與衛星股）應為 Rocket Lab（RKLB）。",
-      "raw_term": "RKLV",
-      "suspected_term": "RKLB (Rocket Lab)",
-      "timestamp": "[16:40]"
-    },
-    {
       "note": "主持人提及曾佈局的日股標的，後因切換至被動元件而調整且該股回檔，依語音推測可能為日股 PCB 廠 Meiko（メイコー，6787.T），建議回聽確認確切公司名稱。",
       "raw_term": "meco",
       "suspected_term": "Meiko (6787.T)",
       "timestamp": "[17:12]"
     },
     {
-      "note": "與 15:23 語境同指被動元件大廠村田製作所，屬於明確同音辨識誤差。",
-      "raw_term": "春田",
-      "suspected_term": "村田製作所 (Murata)",
-      "timestamp": "[15:23]"
-    },
-    {
-      "note": "低信心片段（Enferpy / Dario Amodi），語境對比 OpenAI 的 Sam Altman，確定為 Anthropic 與執行長 Dario Amodei；[46:40] 同樣誤聽為「Amphibic」。",
-      "raw_term": "Enferpy / Dario Amodi / Amphibic",
-      "suspected_term": "Anthropic / Dario Amodei",
-      "timestamp": "[25:16]"
-    },
-    {
       "note": "Anthropic 推出且遭美國出口管制的模型名稱，[46:38] 又辨識為「Cloud 的 Fable 5 模型」，「Cloud」應為 Claude，而「Fable」可能為該時期新模型名稱或同音誤聽，建議人工確認。",
       "raw_term": "Fable / Cloud的Fable 5模型",
       "suspected_term": "Claude 新模型（Fable / Claude 5）",
       "timestamp": "[24:25]"
-    },
-    {
-      "note": "依執行長 Alex Karp 批評 OpenAI 與 Anthropic 的語境，應為 Palantir（PLTR）。",
-      "raw_term": "Pantheon的Alex Carp",
-      "suspected_term": "Palantir 的 Alex Karp",
-      "timestamp": "[25:05]"
-    },
-    {
-      "note": "All-In Podcast 成員，語音應指 Chamath Palihapitiya。",
-      "raw_term": "Polyhabity",
-      "suspected_term": "Chamath Palihapitiya",
-      "timestamp": "[26:05]"
     },
     {
       "note": "聽眾分享紐西蘭皇后鎮景點，當地著名高空設施為 Skyline Gondola & Luge，或特定名為 Sky Lodge 的旅宿，建議人工確認。",
@@ -145,18 +115,6 @@
       "raw_term": "茂聯KY買了DataComp，補足了Connector和PowerShop",
       "suspected_term": "貿聯-KY 收購對象（DataComp 待確認）及 Power Shelf 產品線",
       "timestamp": "[49:52]"
-    },
-    {
-      "note": "依股價曾從 200 多元跌到 100 元、再漲回 300–400 元與「Sexy Bag（暱稱）」、「銅退光進」語境，應為高速傳輸 IC 廠 Astera Labs (ALAB)。",
-      "raw_term": "S2R Labs",
-      "suspected_term": "Astera Labs (ALAB)",
-      "timestamp": "[51:08]"
-    },
-    {
-      "note": "依後續解釋「交易一個正在研發中的東西，研發中可能會遞延」，應為 R&D Project。",
-      "raw_term": "RA的Project",
-      "suspected_term": "R&D Project",
-      "timestamp": "[51:44]"
     }
   ],
   "sections": [

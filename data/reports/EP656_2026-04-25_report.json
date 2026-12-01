@@ -67,22 +67,10 @@
       "timestamp": "02:46"
     },
     {
-      "note": "ASR 低信心片段提示（[02:56] 就(0.023), 時候(0.008)）。語境為日本清酒喝一輪後最喜歡的 3,000 多元品項，極可能為「新政」酒造。",
-      "raw_term": "新鎮",
-      "suspected_term": "新政（新政酒造清酒）",
-      "timestamp": "02:56"
-    },
-    {
       "note": "談論 Server Rack 中 CPU 與 GPU/ASIC 的配置比例，不會是市場小作文喊的 1:1，較常見為 2 GPU 或 4 GPU/ASIC 等配比，此處轉錄簡稱有誤。",
       "raw_term": "2GEC / 4GEC",
       "suspected_term": "2 GPU / 4 GPU 或 2 ASIC / 4 ASIC（配比）",
       "timestamp": "11:02"
-    },
-    {
-      "note": "緊接在 CPU 類股與 Arm 之前，語境應為「英特爾 (Intel) 噴個幾十趴衝進去，或是 Arm 衝進去」。",
-      "raw_term": "英國你跳樓",
-      "suspected_term": "英特爾 (Intel)",
-      "timestamp": "11:57"
     },
     {
       "note": "語境為 Google 第九代 TPU 海洋生物代號（繼第八代 Zebrafish、Sunfish 之後），ASR 音譯拼寫需回聽確認正確英文代號。",
@@ -91,28 +79,10 @@
       "timestamp": "12:30"
     },
     {
-      "note": "[17:17] 應為 AI Peer（AI 同業估值比較），[21:49] 應為 Forward P/E Ratio（預估本益比）。",
-      "raw_term": "AIP / 4P Ratio",
-      "suspected_term": "AI Peer / Forward P/E Ratio",
-      "timestamp": "17:17 / 21:49"
-    },
-    {
-      "note": "談論新募集的主動型 ETF 持續吸金，語境可確認為「新募的 ETF」與「主動型 ETF」。",
-      "raw_term": "硬木的ETF / 著動型ETF",
-      "suspected_term": "新募的 ETF / 主動型 ETF",
-      "timestamp": "18:57"
-    },
-    {
       "note": "語境為交易圈喜愛操作的小型股與電子零組件，推測為「小鬼股」與特定元件/次產業俗稱，需回聽確認「草莓盆」原詞。",
       "raw_term": "小鬼谷 / 草莓盆",
       "suspected_term": "小鬼股 / 待確認元件或次產業詞彙",
       "timestamp": "20:03"
-    },
-    {
-      "note": "ASR 低信心片段提示（[25:24] 資(0.004)）。朋友 Long-Short 對沖操作：做多台積電並放空「台指期」，即作多台積電並放空扣除台積電以外的標的 (ex-TSMC)。",
-      "raw_term": "台資期 / X台積電",
-      "suspected_term": "台指期 / ex-台積電（扣除台積電以外標的）",
-      "timestamp": "25:24 / 25:27"
     },
     {
       "note": "相較於朋友資金大需要 Long-Short 對沖，主持人自己無須避險直接單邊買進（Long-only / 裸買），此處疑為慣用語音誤聽。",

@@ -87,12 +87,6 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "電暖氣業配品牌名稱，語境疑為知名家電品牌「飛利浦 (Philips)」之同音誤辨。",
-      "raw_term": "菲利普",
-      "suspected_term": "飛利浦 (Philips)",
-      "timestamp": "[00:11]"
-    },
-    {
       "note": "順熱廣角恆溫智慧電暖器品牌名稱，無法僅憑逐字稿確認正確英文品牌拼寫。",
       "raw_term": "Zag",
       "suspected_term": "ZAG / 特定家電品牌（待確認）",
@@ -111,30 +105,6 @@
       "timestamp": "[12:25]"
     },
     {
-      "note": "語境為收購台灣 iChef 的企業，應為電商 SaaS 公司「91APP」之同音誤辨。",
-      "raw_term": "9E APP",
-      "suspected_term": "91APP (91APP*-KY)",
-      "timestamp": "[15:52]"
-    },
-    {
-      "note": "語境為討論回撤幅度越小理論上能上越多槓桿，應為英文財經術語 Drawdown 之音譯誤辨。",
-      "raw_term": "JODAN",
-      "suspected_term": "Drawdown（最大回撤）",
-      "timestamp": "[31:14]"
-    },
-    {
-      "note": "主持人特別解釋「地兒 (deer) 的那個路」，顯見原詞為東京拉麵名店「入鹿」但遭 ASR 同音誤辨。",
-      "raw_term": "入路",
-      "suspected_term": "入鹿（入鹿 TOKYO / Iruca Tokyo 拉麵）",
-      "timestamp": "[33:24]"
-    },
-    {
-      "note": "語境為日本壽司之神於六本木開設之分店及其二兒子姓名，為日文店名與人名同音誤辨。",
-      "raw_term": "素季屋喬刺郎 / 宵夜龍市",
-      "suspected_term": "數寄屋橋次郎 / 小野隆士",
-      "timestamp": "[33:34]"
-    },
-    {
       "note": "語境為「5269 也是 AMD 的一個私房」，疑為「私房股」漏字或「死忠/夥伴」之 ASR 誤聽，建議確認。",
       "raw_term": "私房",
       "suspected_term": "私房股 / 核心供應鏈（待確認）",
@@ -145,12 +115,6 @@
       "raw_term": "烏山資本",
       "suspected_term": "烏山資本（特定機構或自稱待確認）",
       "timestamp": "[41:28]"
-    },
-    {
-      "note": "語境為「你去看那些 FREDZ 帳號，一定大家都不買」，應為社群平台 Threads 之音譯誤辨。",
-      "raw_term": "FREDZ",
-      "suspected_term": "Threads",
-      "timestamp": "[45:38]"
     }
   ],
   "sections": [

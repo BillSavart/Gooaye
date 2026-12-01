@@ -86,30 +86,6 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商 Saily eSIM，逐字稿辨識為 Sally、sally.com/.gmail.com 及優惠碼 gooay1（通常為 gooaye）。",
-      "raw_term": "Sally / sally.com/.gmail.com / gooay1",
-      "suspected_term": "Saily / saily.com / gooaye",
-      "timestamp": "00:00, 01:25"
-    },
-    {
-      "note": "技術面均線術語，依上下文「跌破再減碼」應為「月線」。",
-      "raw_term": "越線",
-      "suspected_term": "月線",
-      "timestamp": "15:09"
-    },
-    {
-      "note": "全段語境皆為「低軌衛星」，屬同音誤辨。",
-      "raw_term": "帝國衛星",
-      "suspected_term": "低軌衛星",
-      "timestamp": "15:18, 15:46, 16:05"
-    },
-    {
-      "note": "玻纖布材料術語，與 T-Glass 相對，應為 E布（E-glass）與 Q布（Q-glass 石英布）。",
-      "raw_term": "一部 / E-Boo / Q-Boo",
-      "suspected_term": "E布 / Q布",
-      "timestamp": "16:13, 16:42"
-    },
-    {
       "note": "衛星 PCB 供應鏈名單，燿華誤為耀華、欣興誤為星星；meco 疑指日商 Meiko（名幸電子），建議回聽確認。",
       "raw_term": "耀華 / 星星 / meco",
       "suspected_term": "燿華 / 欣興 / Meiko（名幸電子）",
@@ -122,52 +98,10 @@
       "timestamp": "19:27"
     },
     {
-      "note": "散熱規格進度延後應為「遞延」；散熱方案 Coplay 應為「Cold Plate（水冷板）」；散熱之王建設應為「健策 (3653)」。",
-      "raw_term": "低延 / Coplay / 建設",
-      "suspected_term": "遞延 / Cold Plate / 健策",
-      "timestamp": "19:41, 19:48"
-    },
-    {
-      "note": "交易語境「無法在新高續攻就坐監」應為「做減碼」；「架頭投資」應為「價投（價值投資）」。",
-      "raw_term": "坐監 / 架頭",
-      "suspected_term": "做減碼 / 價投",
-      "timestamp": "20:54, 21:08"
-    },
-    {
       "note": "近期熱門本地端開源 AI Agent 工具（如 Clawdbot / OpenClaw），ASR 辨識不一致，建議回聽確認原音。",
       "raw_term": "Cloudbot / call about",
       "suspected_term": "Clawdbot / OpenClaw（待確認）",
       "timestamp": "21:36, 22:36"
-    },
-    {
-      "note": "Google DeepMind 用於生成互動遊戲世界的模型應為 Genie。",
-      "raw_term": "Gini",
-      "suspected_term": "Genie",
-      "timestamp": "21:45"
-    },
-    {
-      "note": "SaaS 軟體業按席位/帳號數收費模式，應為 Seats。",
-      "raw_term": "SEEDS",
-      "suspected_term": "Seats",
-      "timestamp": "25:27, 26:08"
-    },
-    {
-      "note": "美股軟體指標股語境，皆應指 Palantir (PLTR)。",
-      "raw_term": "Parenting / Payant",
-      "suspected_term": "Palantir",
-      "timestamp": "27:49, 52:16"
-    },
-    {
-      "note": "Google 筆記與 AI 研究工具應為 NotebookLM。",
-      "raw_term": "Notebook LN",
-      "suspected_term": "NotebookLM",
-      "timestamp": "31:15"
-    },
-    {
-      "note": "半導體設備廠「志聖 (2467)」與供應鏈「廠務」工程族群；以及「緯創 (3231)」、「鴻海集團」。",
-      "raw_term": "智盛 / 常務 / 微創 / 鴻愛集團",
-      "suspected_term": "志聖 / 廠務 / 緯創 / 鴻海集團",
-      "timestamp": "33:07, 33:42, 35:00"
     },
     {
       "note": "所投資遊戲公司預計第二季上市之首款遊戲名稱，無法從上下文完全確認正確字形。",
@@ -186,12 +120,6 @@
       "raw_term": "東京入路拉麵",
       "suspected_term": "東京入鹿拉麵 (入鹿 TOKYO)",
       "timestamp": "45:23"
-    },
-    {
-      "note": "太空包裹恆星的科幻概念「戴森球 (Dyson Sphere)」，誤辨為戴森華。",
-      "raw_term": "戴森華",
-      "suspected_term": "戴森球",
-      "timestamp": "49:43"
     },
     {
       "note": "電力發電機供應商語境「油果跟油商，他可能是在發動機上」，語意含糊，可能為特定發電設備商或油氣渦輪廠商（如 GE Vernova 或油氣商），建議回聽確認。",

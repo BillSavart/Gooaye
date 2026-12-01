@@ -91,18 +91,6 @@
   ],
   "review_terms": [
     {
-      "note": "上下文為比較投資績效「在太古的表現極好，可是美股的話完全待在水下」，應為「台股」之同音誤辨。",
-      "raw_term": "太古",
-      "suspected_term": "台股",
-      "timestamp": "[10:55]"
-    },
-    {
-      "note": "應材檢測技術專有名詞（Cold Field Emission, CFE 電子束檢驗），ASR 同音誤辨。",
-      "raw_term": "人廠發射CFE電子數",
-      "suspected_term": "冷場發射 CFE 電子束",
-      "timestamp": "[14:18]"
-    },
-    {
       "note": "15:52 作 meco、18:55 作 MACO，主持人稱其為「衛星概念股」且買進兩週多報酬逾 70%，無法從逐字稿 100% 確定確切美股或台股公司名稱與代號，建議回聽確認。",
       "raw_term": "meco / MACO",
       "suspected_term": "MACOM (MTSI) 或特定衛星概念股",
@@ -115,34 +103,10 @@
       "timestamp": "[17:34]"
     },
     {
-      "note": "逐字稿於 18:10、27:11、31:40、33:24 分別誤辨為不同拼字，30:56 則正確拼為 Palantir；語境皆指涉 Ontology 與國防部標案，應為同一公司。",
-      "raw_term": "Planetier / Pentier / Parenteer / Pantheon",
-      "suspected_term": "Palantir (PLTR)",
-      "timestamp": "[18:10] / [27:11] / [33:24]"
-    },
-    {
       "note": "語境為「在 agent 方面的一個 final solution 雛形」，屬 AI Agent 相關新興工具專有名詞，無法 100% 確定確切拼寫。",
       "raw_term": "Cloudbot",
       "suspected_term": "Clawdbot / OpenClaw / Claude 相關 Agent",
       "timestamp": "[24:31]"
-    },
-    {
-      "note": "搭配 Foundry 晶圓代工與晶片散熱協作語境，應為無晶圓廠 IC 設計客戶（Fabless）。",
-      "raw_term": "Fabulous客戶",
-      "suspected_term": "Fabless 客戶",
-      "timestamp": "[29:00]"
-    },
-    {
-      "note": "供應鏈語境「廠商開價太高，就再額外拉一個惡工進來」，應為第二供應商（二供）。",
-      "raw_term": "惡工",
-      "suspected_term": "二供",
-      "timestamp": "[29:00]"
-    },
-    {
-      "note": "語境談及近期美股軟體股回檔，屬於「軟體股」之 ASR 誤辨。",
-      "raw_term": "亂踢股",
-      "suspected_term": "軟體股",
-      "timestamp": "[32:23]"
     },
     {
       "note": "與 Palantir 並列作為估值過高之代表公司，極可能為 Cloudflare，但無法 100% 確認，建議回聽核對。",

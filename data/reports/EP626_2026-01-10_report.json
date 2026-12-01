@@ -109,12 +109,6 @@
       "timestamp": "[25:12]"
     },
     {
-      "note": "ASR低信心片段提示（own 0.167 / en 0.146）；語境為美股光通訊主力標的，依脈絡幾乎可確定為Lumentum與Coherent，保留原誤聽供覆核。",
-      "raw_term": "Lumintown跟Cohen",
-      "suspected_term": "Lumentum 與 Coherent",
-      "timestamp": "[30:58]"
-    },
-    {
       "note": "語境為水與氣體廠務及二次配供應鏈；依業務對應應為兆聯實業、二次配信紘科，以及氣體廠務和淞與二次配銳澤，其中「信鴻」與「和松」音近同音字，建議回聽確認。",
       "raw_term": "趙連 / 配信鴻 / 和松 / 瑞澤",
       "suspected_term": "兆聯實業 / 信紘科 / 和淞 / 銳澤",
@@ -125,12 +119,6 @@
       "raw_term": "機認代工廠",
       "suspected_term": "晶圓代工廠",
       "timestamp": "[37:08]"
-    },
-    {
-      "note": "ASR低信心片段（如果 0.1），語境為「如果模型蒸餾到夠小夠聰明」，幾乎可確定為「蒸餾」之同音誤聽。",
-      "raw_term": "模型幀6",
-      "suspected_term": "模型蒸餾（Distillation）",
-      "timestamp": "[38:17]"
     },
     {
       "note": "ASR低信心片段提示（念 0.144），主持人回憶過往節目唸過的難唸聽眾名字，僅供對照確認實際拼寫。",

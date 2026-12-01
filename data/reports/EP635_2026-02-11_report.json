@@ -105,24 +105,6 @@
       "timestamp": "[21:22]"
     },
     {
-      "note": "前段 [04:26] 已正確識別為義大利羅馬公立兒童醫院 Bambino Gesù，後段多處因連讀被語音辨識誤聽為無意義中文詞彙。",
-      "raw_term": "板冰用血素 / 板B濃血素的 / 版面要結束",
-      "suspected_term": "Bambino Gesù（耶穌聖靈醫院）",
-      "timestamp": "[05:54], [06:58], [10:58]"
-    },
-    {
-      "note": "語境為輝達負責記憶體與資料調度中樞的 DPU，實際應為 BlueField。",
-      "raw_term": "BlueFail",
-      "suspected_term": "BlueField（NVIDIA DPU）",
-      "timestamp": "[22:05]"
-    },
-    {
-      "note": "位於歐洲與低軌衛星電信電路板語境中，應為 HDI PCB 的同音誤辨。",
-      "raw_term": "HDI PCP",
-      "suspected_term": "HDI PCB",
-      "timestamp": "[16:15]"
-    },
-    {
       "note": "聽眾 Bob 留言中的祝賀詞片段，ASR 辨識出現明顯斷裂與同音誤字，建議回聽確認原句。",
       "raw_term": "MK官員，音大也大發發發",
       "suspected_term": "癌大／聽眾自創祝賀語（待確認）",

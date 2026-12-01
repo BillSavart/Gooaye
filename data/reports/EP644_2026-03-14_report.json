@@ -76,21 +76,9 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商醫美品牌名稱同音誤辨，疑為「君綺醫美」。",
-      "raw_term": "軍企醫美",
-      "suspected_term": "君綺醫美",
-      "timestamp": "00:00"
-    },
-    {
       "note": "「鳳凰電波就是成本風格聯繫錄代言」語意嚴重誤辨，疑指知名代言人林心如。",
       "raw_term": "成本風格聯繫錄",
       "suspected_term": "林心如（待確認）",
-      "timestamp": "00:10"
-    },
-    {
-      "note": "醫美療程名稱同音誤辨，疑為「海芙音波媚必提」。",
-      "raw_term": "海福音波第四代魅避體",
-      "suspected_term": "海芙音波媚必提",
       "timestamp": "00:10"
     },
     {
@@ -100,64 +88,16 @@
       "timestamp": "01:18"
     },
     {
-      "note": "提及給小孩玩的電玩遊戲，疑為 PlayStation 遊戲《Astro Bot》。",
-      "raw_term": "Astrobar",
-      "suspected_term": "Astro Bot",
-      "timestamp": "05:02"
-    },
-    {
-      "note": "結合 Capex 投資與電子族群語境，應為「載板廠」。",
-      "raw_term": "摘板廠",
-      "suspected_term": "載板廠",
-      "timestamp": "11:36"
-    },
-    {
       "note": "提及「像那個 meco 就說奇怪他應該要上修一下...翻了一倍」，無法從上下文百分百確認所指公司或分析師代稱。",
       "raw_term": "meco",
       "suspected_term": "Meco（待確認衛星相關標的或分析師）",
       "timestamp": "14:43"
     },
     {
-      "note": "與 Palantir、Cloudflare 並列之泛軟體股，應為資安廠 CrowdStrike。",
-      "raw_term": "Cloudstrike",
-      "suspected_term": "CrowdStrike",
-      "timestamp": "17:28"
-    },
-    {
-      "note": "與廣達對比之台灣伺服器代工廠，應為「英業達」。",
-      "raw_term": "音樂達",
-      "suspected_term": "英業達",
-      "timestamp": "17:49"
-    },
-    {
-      "note": "與聯發科 (MTK) 並列之台灣 IC 設計廠，應為「瑞昱」。",
-      "raw_term": "瑞玉",
-      "suspected_term": "瑞昱",
-      "timestamp": "18:04"
-    },
-    {
-      "note": "低信心詞提示「吃(0.103), 過(0.007)」，依調整投資組合語境應為「持股的輪動」。",
-      "raw_term": "吃過的輪動",
-      "suspected_term": "持股的輪動",
-      "timestamp": "25:05"
-    },
-    {
-      "note": "與 Teradyne、Keysight 並列的日本測試設備大廠，拼寫應為 Advantest。",
-      "raw_term": "Adventest",
-      "suspected_term": "Advantest",
-      "timestamp": "26:12"
-    },
-    {
       "note": "低信心詞提示「他(0.001), 手(0.151)」，談及抄底 Microsoft 續跌後的部位處置，應為脫手或該部位非常難處理。",
       "raw_term": "他手非常的難處理",
       "suspected_term": "脫手／該部位非常難處理",
       "timestamp": "27:05"
-    },
-    {
-      "note": "談及高油價衝擊利率與估值的風險，應為「長尾的（長尾事件）」。",
-      "raw_term": "倡委的",
-      "suspected_term": "長尾的",
-      "timestamp": "27:55"
     },
     {
       "note": "低信心詞提示「請(0.002)」，聽眾指定模仿的語音包名稱待確認。",
@@ -172,52 +112,10 @@
       "timestamp": "31:35"
     },
     {
-      "note": "提及一百多塊買進並停損、與光通訊題材相關的標的，應為「穩懋」。",
-      "raw_term": "穩帽",
-      "suspected_term": "穩懋",
-      "timestamp": "31:45"
-    },
-    {
       "note": "提及當年買進穩懋的故事題材，疑為日本「村田（Murata）」或特定題材名稱。",
       "raw_term": "春田",
       "suspected_term": "村田（待確認）",
       "timestamp": "31:48"
-    },
-    {
-      "note": "AI 排程彙整新聞工具名稱拼寫修正。",
-      "raw_term": "Proplexity Computer",
-      "suspected_term": "Perplexity Computer",
-      "timestamp": "36:56"
-    },
-    {
-      "note": "低信心詞提示「RE(0.001), 的話(0.015)」，依遊戲討論語境確認指《惡靈古堡 9》（Resident Evil 9）。",
-      "raw_term": "RE9",
-      "suspected_term": "RE9（惡靈古堡 9）",
-      "timestamp": "37:51"
-    },
-    {
-      "note": "聽眾推薦的 HBO Max 影集名稱，疑為《Heated Rivalry》。",
-      "raw_term": "Hit It Rivalry",
-      "suspected_term": "Heated Rivalry",
-      "timestamp": "42:25"
-    },
-    {
-      "note": "低信心詞提示「後(0.002)」，同音誤辨，應為「川普語音包」。",
-      "raw_term": "川普餘英包",
-      "suspected_term": "川普語音包",
-      "timestamp": "42:40"
-    },
-    {
-      "note": "指「這個也想學、那個也想學但學不精」的動物典故，應為「鼯鼠／梧鼠」（梧鼠五技而窮）。",
-      "raw_term": "五鼠",
-      "suspected_term": "鼯鼠／梧鼠",
-      "timestamp": "45:43"
-    },
-    {
-      "note": "低信心詞提示「紀(0.001), 哦(0.121)」，語境為紀律停損並非萬能解法，應為「萬解」。",
-      "raw_term": "萬劫",
-      "suspected_term": "萬解",
-      "timestamp": "49:53"
     }
   ],
   "sections": [

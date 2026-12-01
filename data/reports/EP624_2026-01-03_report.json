@@ -121,64 +121,16 @@
   ],
   "review_terms": [
     {
-      "note": "業配太陽餅品牌名稱，台灣知名太陽餅品牌為「如邑堂」，ASR 同音誤辨為「如意堂」。",
-      "raw_term": "如意堂",
-      "suspected_term": "如邑堂",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "投資團隊協助評估合作對象信用與背景之程序，應為「盡職調查（Due Diligence）」，ASR 誤聽為「淨值調查」。",
-      "raw_term": "淨值調查",
-      "suspected_term": "盡職調查",
-      "timestamp": "[01:57]"
-    },
-    {
-      "note": "形容戴 VR 看畫面卻感受到實際不存在的觸覺，應為「幻肢的感覺」。",
-      "raw_term": "幻知的感覺",
-      "suspected_term": "幻肢的感覺",
-      "timestamp": "[03:43]"
-    },
-    {
       "note": "指用 2027 年預估 EPS 與特定本益比倍數推算台積電 2000 元目標價，「4-2」極可能是數字或倍數（如 20 倍、20 多倍）之 ASR 誤聽，無法從上下文 100% 確定確切數字。",
       "raw_term": "4-2 PER",
       "suspected_term": "約 20 倍（或 2X 倍）PER",
       "timestamp": "[08:50]"
     },
     {
-      "note": "與 Google TPU 共同設計的合作大廠應為博通（Broadcom），ASR 音譯誤聽為「BlockCon」。",
-      "raw_term": "BlockCon",
-      "suspected_term": "Broadcom（博通）",
-      "timestamp": "[10:12]"
-    },
-    {
-      "note": "AWS 自研 AI 訓練晶片為 AWS Trainium，ASR 誤聽為「AWSChain」。",
-      "raw_term": "AWSChain",
-      "suspected_term": "AWS Trainium",
-      "timestamp": "[10:16]"
-    },
-    {
-      "note": "上下文為 Google TPU 晶片需求數量（「4M 的晶片」／「一個月就要 4M」），不可能是網路速率單位 Mbps，應為 4M pcs（400 萬顆）之誤聽。",
-      "raw_term": "4Mbps",
-      "suspected_term": "4M pcs（400 萬顆）",
-      "timestamp": "[10:49]"
-    },
-    {
       "note": "[12:44] 與 [14:43] 皆出現「DEQ」，語境為台積電年初公布全年 Capex 與開財報前後，疑似「法說會」或「1Q / Q1」之 ASR 誤聽，無法 100% 確定原詞。",
       "raw_term": "DEQ",
       "suspected_term": "法說會 / 1Q（第一季）",
       "timestamp": "[12:44]"
-    },
-    {
-      "note": "該詞應為英文「Last Level Cache（LLC）」與「Wafer-on-Wafer（WoW）」及「AI LLC」之音近誤聽，涉及 SRAM 晶片商 Groq 與台廠愛普（6531，[24:08] 又誤聽為 APP）。",
-      "raw_term": "Grok / 艾普 / Less Level Cache / Wave on Wave / AILC",
-      "suspected_term": "Groq / 愛普 / Last Level Cache / Wafer-on-Wafer / AI LLC",
-      "timestamp": "[16:58]"
-    },
-    {
-      "note": "ASR 低信心提示詞，[19:10]、[19:42]、[20:09] 亦出現「被動員間」，語境明確為「被動元件」。",
-      "raw_term": "被動員間",
-      "suspected_term": "被動元件",
-      "timestamp": "[19:03]"
     },
     {
       "note": "原句為「那個是 ETEC，他其實是 DRAM」，緊接在 sudo SRAM（Pseudo-SRAM）之後，無法 100% 確定是指鈺創（Etron）、eDRAM 或是特定技術／廠商縮寫，建議人工回聽確認。",
@@ -193,30 +145,6 @@
       "timestamp": "[23:32]"
     },
     {
-      "note": "電子紙、電子閱讀器與智慧標籤代表廠商應為「元太（8069）」，ASR 誤聽為「元泰」。",
-      "raw_term": "元泰",
-      "suspected_term": "元太",
-      "timestamp": "[25:25]"
-    },
-    {
-      "note": "與 AI PC 並列討論終端裝置算力，應為「Edge Computing（邊緣運算）」。",
-      "raw_term": "Age Computing",
-      "suspected_term": "Edge Computing",
-      "timestamp": "[26:17]"
-    },
-    {
-      "note": "記憶體族群搭配南亞科提及之台廠應為「晶豪科（3006）」，ASR 同音誤聽為「金豪科」。",
-      "raw_term": "金豪科",
-      "suspected_term": "晶豪科",
-      "timestamp": "[27:30]"
-    },
-    {
-      "note": "搭配代號 5269 提及之 IC 設計廠應為「祥碩（5269）」，ASR 同音誤聽為「翔碩」。",
-      "raw_term": "翔碩",
-      "suspected_term": "祥碩",
-      "timestamp": "[30:08]"
-    },
-    {
       "note": "ASR 低信心提示片段，聽眾列舉與主持人外貌相像之日本人物，主持人亦反問「我怎麼不知道」，無法從上下文確定確切原詞或人物名稱，需人工確認。",
       "raw_term": "日本的情雞伯",
       "suspected_term": "未知日本公眾人物或梗圖角色名稱",
@@ -229,40 +157,10 @@
       "timestamp": "[36:13]"
     },
     {
-      "note": "談及日線圖中最常參考的兩條均線之一（搭配月線），應為「五日線（5MA）」。",
-      "raw_term": "無日線",
-      "suspected_term": "五日線",
-      "timestamp": "[38:15]"
-    },
-    {
-      "note": "準爸爸感謝懷孕還要施打的針劑，應為預防血栓的抗凝血劑「肝素」，ASR 誤聽為「甘肅」。",
-      "raw_term": "甘肅",
-      "suspected_term": "肝素",
-      "timestamp": "[44:50]"
-    },
-    {
       "note": "ASR 低信心提示詞，前段 [44:17] 聽眾提及主持人兒子「祈安」，此處疑為同一人或另一小孩名字「祁陽／祈安」之同音誤聽，需人工確認。",
       "raw_term": "祁陽",
       "suspected_term": "祈安（或主持人孩子小名）",
       "timestamp": "[46:08]"
-    },
-    {
-      "note": "小兒科看診聽出之心臟異常聲音，應為「心雜音」。",
-      "raw_term": "心雜營",
-      "suspected_term": "心雜音",
-      "timestamp": "[47:08]"
-    },
-    {
-      "note": "麻枝準名作改編之動畫遊戲原作，應為 Galgame《CLANNAD》。",
-      "raw_term": "Galgan / Clanet",
-      "suspected_term": "Galgame / CLANNAD",
-      "timestamp": "[48:35]"
-    },
-    {
-      "note": "謝孟恭個人著作書名應為《灰階思考》，ASR 同音誤聽為「回街思考」。",
-      "raw_term": "回街思考",
-      "suspected_term": "灰階思考",
-      "timestamp": "[49:25]"
     }
   ],
   "sections": [

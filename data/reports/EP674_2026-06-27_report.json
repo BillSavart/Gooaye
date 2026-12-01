@@ -106,28 +106,10 @@
   ],
   "review_terms": [
     {
-      "note": "EVOASIS 母公司為「源點科技」（7922），最近剛登錄「興櫃」，提供跨品牌充電「漫遊」服務，ASR 同音誤辨。",
-      "raw_term": "原典科技 / 新櫃 / 慢油",
-      "suspected_term": "源點科技 / 興櫃 / 漫遊",
-      "timestamp": "[00:00]-[00:36]"
-    },
-    {
       "note": "主持人回顧美股布局：「算是有押到整個 CPU，然後再來 ASIC 的話，Marvell 也是有押到」，依產業分類與股癌語境，極可能為「CPO（共同封裝光學）」之誤聽，建議回聽確認。",
       "raw_term": "CPU",
       "suspected_term": "CPO（矽光子／共同封裝光學）",
       "timestamp": "[07:25]"
-    },
-    {
-      "note": "美股資安軟體公司 CrowdStrike，ASR 拼寫誤差。",
-      "raw_term": "Crawlstrike",
-      "suspected_term": "CrowdStrike",
-      "timestamp": "[08:17]"
-    },
-    {
-      "note": "討論蘋果在 AI 時代與終端運算的領導地位，應為「Edge 端」音譯誤辨。",
-      "raw_term": "AGE端",
-      "suspected_term": "Edge 端（邊緣端／終端裝置）",
-      "timestamp": "[09:05]"
     },
     {
       "note": "語境為個股跌破季線後反彈易遇解套賣壓，此詞彙明顯為台語或俗語之 ASR 音譯失真，需回聽原音確認。",
@@ -136,58 +118,16 @@
       "timestamp": "[13:18]"
     },
     {
-      "note": "語境為 AI 伺服器於記憶體項目之 BOM cost 佔比達 30%，ASR 同音誤辨。",
-      "raw_term": "電視中心 / BOMB COST",
-      "suspected_term": "資料中心 / BOM cost",
-      "timestamp": "[18:22]-[18:30]"
-    },
-    {
-      "note": "語境為遊戲開發受外在多元平權倡議言論影響設計，應為 DEI（Diversity, Equity, and Inclusion）。",
-      "raw_term": "DI的言論",
-      "suspected_term": "DEI 言論",
-      "timestamp": "[24:09]"
-    },
-    {
-      "note": "對比前文韓系、美系品牌，應指中國手機 OEM 廠，ASR 同音誤辨。",
-      "raw_term": "中細手機 / 中矽的OEM",
-      "suspected_term": "中系手機 / 中系 OEM",
-      "timestamp": "[26:07], [29:50]"
-    },
-    {
-      "note": "與後文 Q 布（石英布）、被動元件並列為漲價原物料零組件，ASR 同音誤辨。",
-      "raw_term": "波線布",
-      "suspected_term": "玻纖布",
-      "timestamp": "[28:18]"
-    },
-    {
       "note": "語境為中國經濟轉弱、消費降級時某類手機銷售特別好，推測為「整新機」，建議回聽確認。",
       "raw_term": "整形機",
       "suspected_term": "整新機（或中低階機）",
       "timestamp": "[30:10]"
     },
     {
-      "note": "回顧去年 3 月關稅議題前美股先下跌，主持人對川普的戲稱，ASR 同音誤辨。",
-      "raw_term": "關稅地均",
-      "suspected_term": "關稅帝君（指川普）",
-      "timestamp": "[32:23]"
-    },
-    {
-      "note": "「我相信就大多數人，它就是一個獲利回吐的問題而已」，ASR 嚴重誤辨。",
-      "raw_term": "九大讀書人",
-      "suspected_term": "就大多數人",
-      "timestamp": "[32:43]"
-    },
-    {
       "note": "聽眾對主持人及其家人（如 Lisa、諾亞等）的稱呼，疑似「主委」或特定暱稱之 ASR 辨識誤差，建議回聽確認。",
       "raw_term": "孟恭去卡 / chika / 秋口諾亞安哥",
       "suspected_term": "孟恭主委／大大 / Lisa 與子女暱稱",
       "timestamp": "[37:42], [40:44], [43:53], [49:18]"
-    },
-    {
-      "note": "ASR 低信心片段提示（God 0.0, T 0.038），後文「董神」應為台灣實況主「統神（Godtone）」。",
-      "raw_term": "GodTone / 董神",
-      "suspected_term": "Godtone（亞洲統神）",
-      "timestamp": "[46:10]"
     },
     {
       "note": "聽眾許願考上教甄要抽出的獎品名稱，無法由上下文 100% 確定原詞，保留供人工回聽核對。",
