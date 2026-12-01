@@ -158,35 +158,79 @@ def _find_all(text: str, pattern: str) -> list[int]:
     return hits
 
 
-def _context_tiers(edit: Edit) -> Iterable[tuple[str, str, str]]:
-    """Strict context first, then progressively shorter anchors."""
-    yield "applied", edit.before, edit.after
+def _relaxed_contexts(edit: Edit) -> Iterable[tuple[str, str]]:
+    """Progressively shorter anchors, tried after the full context fails."""
+    seen = {(edit.before, edit.after)}
     for size in (2, 1):
-        before, after = edit.before[-size:] if edit.before else "", edit.after[:size]
-        if (before, after) != (edit.before, edit.after):
-            yield "applied_relaxed", before, after
-    if len(edit.old) >= 2:
-        yield "applied_relaxed", "", ""
+        pair = (edit.before[-size:] if edit.before else "", edit.after[:size])
+        if pair not in seen:
+            seen.add(pair)
+            yield pair
+    if len(edit.old) >= 2 and ("", "") not in seen:
+        yield "", ""
+
+
+def _is_word_char(ch: str) -> bool:
+    return ch.isascii() and ch.isalnum()
+
+
+def _splits_word(text: str, s: int, e: int) -> bool:
+    """True when ``text[s:e]`` starts or ends inside a Latin word or number (``Marvel`` in ``Marvell``)."""
+    if s == e:
+        return False
+    return (s > 0 and _is_word_char(text[s - 1]) and _is_word_char(text[s])) or (
+        e < len(text) and _is_word_char(text[e - 1]) and _is_word_char(text[e])
+    )
+
+
+def _locate(text: str, edit: Edit, before: str, after: str, relaxed: bool) -> int | None:
+    """Index of ``edit.old`` anchored by ``before``/``after``, closest to ``edit.pos``; None if absent."""
+    if relaxed and not edit.old and not (before or after):
+        return None
+    starts = [
+        i + len(before)
+        for i in _find_all(text, before + edit.old + after)
+        if not _splits_word(text, i + len(before), i + len(before) + len(edit.old))
+    ]
+    if not starts:
+        return None
+    s = min(starts, key=lambda i: abs(i - edit.pos))
+    if relaxed and abs(s - edit.pos) > max(20, len(text) // 4):
+        return None
+    return s
+
+
+def _already_applied(text: str, edit: Edit, before: str, after: str) -> bool:
+    if edit.new == edit.old or not (edit.new or before or after):
+        return False
+    return any(
+        not _splits_word(text, i + len(before), i + len(before) + len(edit.new))
+        for i in _find_all(text, before + edit.new + after)
+    )
 
 
 def apply_edit(text: str, edit: Edit) -> tuple[str, str]:
-    """Apply one edit; returns (new_text, status) where status is applied/applied_relaxed/already/conflict."""
-    for status, before, after in _context_tiers(edit):
-        hits = _find_all(text, before + edit.old + after)
-        if not hits:
-            continue
-        if status == "applied_relaxed" and not edit.old and not (before or after):
-            continue
-        anchor = min(hits, key=lambda i: abs(i + len(before) - edit.pos))
-        if status == "applied_relaxed" and abs(anchor + len(before) - edit.pos) > max(20, len(text) // 4):
-            continue
-        s = anchor + len(before)
-        return text[:s] + edit.new + text[s + len(edit.old) :], status
-    if edit.new != edit.old:
-        for before, after in ((edit.before, edit.after), (edit.before[-1:], edit.after[:1])):
-            if _find_all(text, before + edit.new + after) and (edit.new or before or after):
-                return text, "already"
-    return text, "conflict"
+    """Apply one edit; returns (new_text, status): applied / applied_relaxed / already / conflict.
+
+    A full-context match of the corrected text is checked before any relaxed match of the old
+    text, so an edit that is already in place (e.g. now fixed by the glossary) is never applied
+    twice, and matches never start or end inside a Latin word (``Ida`` in ``Florida``).
+    """
+    status = "applied"
+    s = _locate(text, edit, edit.before, edit.after, relaxed=False)
+    if s is None:
+        if _already_applied(text, edit, edit.before, edit.after):
+            return text, "already"
+        status = "applied_relaxed"
+        for before, after in _relaxed_contexts(edit):
+            s = _locate(text, edit, before, after, relaxed=True)
+            if s is not None:
+                break
+    if s is None:
+        if _already_applied(text, edit, edit.before[-1:], edit.after[:1]):
+            return text, "already"
+        return text, "conflict"
+    return text[:s] + edit.new + text[s + len(edit.old) :], status
 
 
 def apply_edits(text: str, edits: Sequence[Edit]) -> tuple[str, list[str]]:
@@ -275,18 +319,20 @@ def apply_overlay(
             key=lambda i: abs(float(segments[i]["start"]) - start),
         )
         for edit in group:
-            placed = False
+            status = "conflict"
             for i in nearby:
-                pattern = edit.before + edit.old + edit.after
-                if pattern and pattern in segments[i]["text"]:
-                    s = segments[i]["text"].index(pattern) + len(edit.before)
-                    seg_text = segments[i]["text"]
+                seg_text = segments[i]["text"]
+                s = _locate(seg_text, edit, edit.before, edit.after, relaxed=False)
+                if s is not None:
                     segments[i]["text"] = seg_text[:s] + edit.new + seg_text[s + len(edit.old) :]
-                    counts["retimed"] += 1
-                    placed = True
+                    status = "retimed"
                     break
-            if not placed:
-                counts["conflict"] += 1
+            if status == "conflict" and any(
+                _already_applied(segments[i]["text"], edit, edit.before, edit.after) for i in nearby
+            ):
+                status = "already"
+            counts[status] += 1
+            if status == "conflict":
                 conflicts.append({**edit.to_json(), "segment_text": None})
     return OverlayReport(counts=counts, conflicts=conflicts)
 
@@ -311,8 +357,9 @@ def record_change(
 
 
 def _git(*args: str) -> str:
+    # quotepath=false: otherwise CJK file names arrive octal-escaped ("\345\217...").
     return subprocess.run(
-        ["git", *args],
+        ["git", "-c", "core.quotepath=false", *args],
         cwd=PROJECT_ROOT,
         capture_output=True,
         text=True,
@@ -329,7 +376,8 @@ def collect_git_provenance() -> dict[tuple[str, str], str]:
         current_key = ""
         for line in _git("show", "--format=", "--unified=0", commit, "--", "data/transcripts").splitlines():
             if line.startswith("+++ "):
-                current_key = episode_key(Path(line[4:].strip()).name)
+                # git paths always use "/"; Path() would also split on "\" under Windows.
+                current_key = episode_key(line[4:].strip().strip('"').rsplit("/", 1)[-1])
                 continue
             if not line.startswith('+      "text": '):
                 continue
@@ -398,6 +446,7 @@ def rebuild(transcripts_dir: Path, corrections_dir: Path, only: set[str], check:
     glossary = transcribe.load_glossary()
     totals: Counter = Counter()
     drift: list[str] = []
+    md_drift: list[str] = []
     conflicts = 0
     for json_path in sorted(transcripts_dir.glob("EP*.json")):
         key = episode_key(json_path.stem)
@@ -412,11 +461,17 @@ def rebuild(transcripts_dir: Path, corrections_dir: Path, only: set[str], check:
             print(f"  conflict {key} @{item['start']}: {item['from']!r} -> {item['to']!r}", file=sys.stderr)
         if result["json_changed"]:
             drift.append(key)
+        if result["md_changed"]:
+            md_drift.append(key)
     verb = "would change" if check else "changed"
-    print(f"episodes {verb}: {len(drift)}  overlay: {dict(totals)}  conflicts: {conflicts}")
-    if drift[:20]:
-        print("  " + " ".join(drift[:20]) + (" ..." if len(drift) > 20 else ""))
-    return 1 if (check and drift) or conflicts else 0
+    print(
+        f"episodes {verb}: json={len(drift)} md={len(md_drift)}  "
+        f"overlay: {dict(sorted(totals.items()))}  conflicts: {conflicts}"
+    )
+    for label, keys in (("json", drift), ("md", md_drift)):
+        if keys:
+            print(f"  {label}: " + " ".join(keys[:20]) + (" ..." if len(keys) > 20 else ""))
+    return 1 if (check and (drift or md_drift)) or conflicts else 0
 
 
 def stats(corrections_dir: Path) -> int:

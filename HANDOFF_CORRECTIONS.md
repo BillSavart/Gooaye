@@ -25,23 +25,24 @@
 | Stage 4 報告裡還沒處理的待複核項目 | **3,591 筆**，分布在 707 集（`data/reports/*_report.json` 的 `review_terms`） |
 | `.md` 和 `.json` 的一致性 | 內容完全一致；只有 26 集的「轉錄耗時」有小數點四捨五入差異（無害，重建後會自動統一） |
 
-### 1.2 ⚠️ 最重要的風險（還沒修）
+### 1.2 ~~最重要的風險~~（2026-12-02 第 1 步已解除）
 
-**人工修正目前只存在 `segments[].text`，`raw_text` 還是原始辨識結果。**
-
-- `src/transcribe.py` 的 `reprocess_transcript_json()` 會**從 `raw_text` 重建 `text`**，執行一次，8,750 筆修正就全部消失
-- `python -m src.pipeline --ep EPxxx --force` 重轉某一集時也一樣
-- 目前沒有任何程式呼叫 `reprocess_transcript_json()`，所以還沒出事。**在第 3.1 步完成前，不要執行這兩種操作**
+人工修正原本只存在 `segments[].text`，`reprocess_transcript_json()` 或 `--force` 重轉會從 `raw_text` 重建而洗掉校對。**第 1 步完成後兩者都會先套用 `data/corrections/` 的修正紀錄**，前提是 `data/corrections/` 已經 commit／存在。
 
 ### 1.3 程式碼狀態
 
 | 檔案 | 狀態 |
 |---|---|
-| `src/corrections.py` | ✅ 初稿完成：資料格式、diff 轉修正、套用修正、轉移（`migrate`）、統計（`stats`）。`migrate --dry-run` 已驗證 0 失敗 |
-| `src/config.py` | ✅ 新增 `CORRECTIONS_DIR = data/corrections` |
-| `src/transcribe.py` | ❌ **還沒接上修正紀錄**。`corrections.py` 的 `rebuild` 指令會呼叫 `transcribe.rebuild_transcript_files()`，這個函式還不存在 |
-| `tests/test_corrections.py` | ❌ 還沒寫 |
-| `data/corrections/` | ❌ 還沒產生（`migrate` 只試跑過） |
+| `src/corrections.py` | ✅ 資料格式、diff 轉修正、套用修正、`migrate`、`rebuild`、`stats`。第 1 步修了兩個問題（見下方） |
+| `src/config.py` | ✅ `CORRECTIONS_DIR = data/corrections` |
+| `src/transcribe.py` | ✅ 新增 `rebuild_transcript_files()`；`reprocess_transcript_json()` 改呼叫它（**不再覆寫 `initial_prompt`**，只在內容變動時寫檔）；`transcribe_episode()` 在 `postprocess_segments()` 後套用修正紀錄，conflict 印到 stderr、紀錄保留 |
+| `tests/test_corrections.py` | ✅ 25 項，含模擬 `--force` 重轉（全套 39 項通過） |
+| `data/corrections/` | ✅ 690 個檔案、8,750 筆（`git:bc19257` 5,731、`git:d43172a` 1,542、`git:a4277a0` 1,477） |
+
+第 1 步順手修掉的兩個 `corrections.py` 問題：
+
+1. **Windows 上來源標錯**：git 預設把中文檔名轉成 `"\345\217..."`，Windows 的 `Path` 又把 `\` 當分隔符號，2,241 筆被標成 `pre-review`。改成 `git -c core.quotepath=false` 並用 `/` 切路徑
+2. **子字串修正會重複套用**：EP256 真實的 `Marvel→Marvell`（在段尾，`after` 為空）在全集字典先把它改好之後重建，完整前後文仍然對得上而變成 `Marvelll`；`Ida→癌大` 放寬前後文後也會改到 `Florida`。現在比對不准從英文單字中間切開，而且「已經改好」（完整前後文）的檢查排在放寬前後文之前
 
 ---
 
@@ -99,7 +100,13 @@ segment.text = apply_edits( normalize_segment_text(raw_text, OpenCC, glossary), 
 
 ## 4. Windows 上的環境準備
 
-### 建議：用 WSL2（Ubuntu）
+### 實際採用（2026-12-02）：Windows 原生 Python + LM Studio
+
+- `uv venv --python 3.12 .venv` 後 `uv pip install --python .venv -r requirements-web.txt pytest`；指令一律加 `PYTHONUTF8=1`（Git Bash：`export PYTHONUTF8=1`；或 `setx PYTHONUTF8 1` 後重開終端機），執行檔在 `.venv/Scripts/python`
+- 不需要 WSL，也不用另裝 ollama：Qwen 用已裝好的 **LM Studio**（模型 `qwen/qwen3.8-27b`，17.7 GB）。用 `lms server start` 開啟 OpenAI 相容 API（`http://localhost:1234/v1`），第 5 步的「只輸出 JSON」用 `response_format: {"type": "json_schema", ...}`，對應 ollama 的 `format`
+- LM Studio 載入模型時就會佔住約 9.5 GB 顯示記憶體；不用 Qwen 的時候可以 `lms unload --all` 釋放
+
+### 替代方案：WSL2（Ubuntu）
 
 - 在 WSL 裡 clone 到 Linux 檔案系統（例如 `~/Gooaye`），**不要放在 `/mnt/c/...`**，那裡讀寫上千個小檔案非常慢
 - bash 腳本、`nice` 都能照常使用，也沒有編碼和換行的問題
@@ -123,7 +130,11 @@ segment.text = apply_edits( normalize_segment_text(raw_text, OpenCC, glossary), 
 
 ## 5. 接下來的步驟（依序）
 
-### 第 1 步：把修正紀錄接進主程式（CPU，最優先）
+### 第 1 步：把修正紀錄接進主程式（CPU，最優先）— ✅ 2026-12-02 完成
+
+實際結果：`migrate` edits=8750、replay_failures=0；`rebuild --check` json=0、md=0、8,750 筆全部 `applied`、0 conflict；`pytest` 39 passed。另外跑了一次 `rebuild`，把 26 集 `.md` 的「轉錄耗時」統一成 JSON 的值（每集只改那一行）。`rebuild --check` 現在會同時檢查 `.md`，可以當成不變量檢查：任何人直接改了 `data/transcripts/` 的 `text`，它都會報出來。
+
+原始規格（留作參考）：
 
 1. 在 `src/transcribe.py` 新增：
    ```python

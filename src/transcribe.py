@@ -25,6 +25,7 @@ from opencc import OpenCC
 
 from src.config import (
     AUDIO_PREPROCESS_FILTERS,
+    CORRECTIONS_DIR,
     DEFAULT_AUDIO_PREPROCESS_FILTER,
     DEFAULT_MODEL,
     FASTER_WHISPER_DEFAULT_BEAM_SIZE,
@@ -47,6 +48,7 @@ from src.config import (
     TRANSCRIBE_BACKENDS,
     TRANSCRIPTS_DIR,
 )
+from src.corrections import OverlayReport, apply_overlay, episode_key, load_edits
 from src.fetch_rss import Episode, parse_duration_seconds
 
 _FASTER_WHISPER_MODEL_CACHE: dict[tuple[str, str, str], Any] = {}
@@ -787,6 +789,7 @@ def transcribe_episode(
     compute_type: str = "float16",
     glossary_path: Path = GLOSSARY_PATH,
     force: bool = False,
+    corrections_dir: Path = CORRECTIONS_DIR,
 ) -> tuple[Path, Path, bool]:
     """Transcribe an audio file using faster-whisper or mlx-whisper and save .md/.json.
 
@@ -853,6 +856,8 @@ def transcribe_episode(
 
     elapsed = time.perf_counter() - started
     segments = postprocess_segments(raw_segments, glossary)
+    overlay = apply_overlay(segments, load_edits(episode_key(episode.slug), corrections_dir))
+    _report_overlay(episode.slug, overlay)
     low_conf = extract_low_confidence_segments(segments)
     full_text = "\n".join(seg["text"] for seg in segments)
 
@@ -1008,32 +1013,69 @@ def verify_transcript_outputs(
         return False
 
 
-def reprocess_transcript_json(
-    json_path: Path,
-    md_path: Path | None = None,
-    glossary_path: Path = GLOSSARY_PATH,
-) -> tuple[Path, Path]:
-    """Re-apply glossary/punctuation postprocessing and Markdown layout to a saved JSON transcript."""
-    payload = json.loads(json_path.read_text(encoding="utf-8"))
-    glossary = load_glossary(glossary_path)
-    raw_inputs = [
-        {
+def _report_overlay(slug: str, overlay: OverlayReport) -> None:
+    """Print a one-line overlay summary plus every conflict (conflicting edits stay on disk)."""
+    if not overlay.counts:
+        return
+    summary = " ".join(f"{k}={v}" for k, v in sorted(overlay.counts.items()))
+    print(f"[corrections] {slug}: {summary}", file=sys.stderr)
+    for item in overlay.conflicts:
+        print(
+            f"  conflict @{item['start']}: {item['from']!r} -> {item['to']!r} "
+            f"(context {item['before']!r}…{item['after']!r})",
+            file=sys.stderr,
+        )
+
+
+def _raw_inputs_from_payload(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    """Rebuild ``postprocess_segments()`` input from a saved transcript's immutable ASR fields."""
+    optional = ("avg_logprob", "no_speech_prob", "min_word_prob")
+    raw_inputs: list[dict[str, Any]] = []
+    for seg in payload.get("segments", []):
+        entry: dict[str, Any] = {
             "start": seg["start"],
             "end": seg["end"],
             "text": seg.get("raw_text", seg.get("text", "")),
-            **({"avg_logprob": seg["avg_logprob"]} if "avg_logprob" in seg else {}),
-            **({"no_speech_prob": seg["no_speech_prob"]} if "no_speech_prob" in seg else {}),
-            **({"min_word_prob": seg["min_word_prob"]} if "min_word_prob" in seg else {}),
-            **(
-                {"low_confidence_words": seg["low_confidence_words"]}
-                if seg.get("low_confidence_words")
-                else {}
-            ),
         }
-        for seg in payload.get("segments", [])
-    ]
-    segments = postprocess_segments(raw_inputs, glossary)
+        entry.update({key: seg[key] for key in optional if key in seg})
+        if seg.get("low_confidence_words"):
+            entry["low_confidence_words"] = seg["low_confidence_words"]
+        raw_inputs.append(entry)
+    return raw_inputs
+
+
+def rebuild_transcript_files(
+    json_path: Path,
+    md_path: Path | None = None,
+    glossary: Glossary | None = None,
+    converter: OpenCC | None = None,
+    corrections_dir: Path = CORRECTIONS_DIR,
+    write: bool = True,
+) -> dict[str, Any]:
+    """Regenerate a saved transcript from ``raw_text`` + glossary + correction overlay.
+
+    Derived fields (``text``, ``segments[].text``, ``low_confidence_segments``,
+    ``context_watch_terms``) and the Markdown are recomputed; ``raw_text`` and the
+    transcription-time metadata (``initial_prompt``, model, timings) are left untouched.
+    Files are only rewritten when their content changes.
+
+    Returns ``{"json_changed": bool, "md_changed": bool, "overlay": OverlayReport}``.
+    """
+    glossary = glossary or load_glossary()
+    cc = converter or OpenCC(OPENCC_CONFIG)
+    old_json = json_path.read_text(encoding="utf-8")
+    payload = json.loads(old_json)
+
+    segments = postprocess_segments(_raw_inputs_from_payload(payload), glossary, cc)
+    overlay = apply_overlay(segments, load_edits(episode_key(payload["slug"]), corrections_dir))
     low_conf = extract_low_confidence_segments(segments)
+
+    payload["context_watch_terms"] = glossary.context_watch_terms
+    payload["low_confidence_segments"] = low_conf
+    payload["text"] = "\n".join(seg["text"] for seg in segments)
+    payload["segments"] = segments
+    new_json = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
     episode = Episode(
         title=payload["title"],
         published=payload["published"],
@@ -1045,7 +1087,7 @@ def reprocess_transcript_json(
         guid=payload.get("guid", ""),
     )
     md_out = md_path or json_path.with_suffix(".md")
-    md_content = render_transcript_markdown(
+    new_md = render_transcript_markdown(
         episode=episode,
         segments=segments,
         model=payload.get("model", DEFAULT_MODEL),
@@ -1056,15 +1098,30 @@ def reprocess_transcript_json(
         beam_size=payload.get("beam_size"),
         low_confidence_count=len(low_conf),
     )
-    _atomic_write_text(md_out, md_content)
+    old_md = md_out.read_text(encoding="utf-8") if md_out.exists() else None
 
-    payload["initial_prompt"] = select_initial_prompt(glossary, episode.published)
-    payload["context_watch_terms"] = glossary.context_watch_terms
-    payload["low_confidence_segments"] = low_conf
-    payload["text"] = "\n".join(seg["text"] for seg in segments)
-    payload["segments"] = segments
-    _atomic_write_text(
+    json_changed = new_json != old_json
+    md_changed = new_md != old_md
+    if write:
+        if md_changed:
+            _atomic_write_text(md_out, new_md)
+        if json_changed:
+            _atomic_write_text(json_path, new_json)
+    return {"json_changed": json_changed, "md_changed": md_changed, "overlay": overlay}
+
+
+def reprocess_transcript_json(
+    json_path: Path,
+    md_path: Path | None = None,
+    glossary_path: Path = GLOSSARY_PATH,
+    corrections_dir: Path = CORRECTIONS_DIR,
+) -> tuple[Path, Path]:
+    """Re-apply glossary, punctuation, the correction overlay and Markdown layout to a saved JSON."""
+    result = rebuild_transcript_files(
         json_path,
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        md_path,
+        glossary=load_glossary(glossary_path),
+        corrections_dir=corrections_dir,
     )
-    return md_out, json_path
+    _report_overlay(json_path.stem, result["overlay"])
+    return md_path or json_path.with_suffix(".md"), json_path

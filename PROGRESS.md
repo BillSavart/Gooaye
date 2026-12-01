@@ -130,5 +130,5 @@ git push origin main
 
 ### Phase 5：逐字稿全面修正（進行中，2026-12-02 起）
 - 完整計畫、目前進度與接手規則見 **[HANDOFF_CORRECTIONS.md](HANDOFF_CORRECTIONS.md)**。
-- ⚠️ 在修正紀錄接進 `src/transcribe.py` 之前，**不要執行 `reprocess_transcript_json()` 或對已校對集數 `--force` 重轉**，否則現有 8,750 筆人工校對會被 `raw_text` 覆蓋。
-- 新增 `src/corrections.py`（修正紀錄層初稿，`migrate --dry-run` 驗證 8,115 段／8,750 筆修正 0 重播失敗）與 `src/config.py` 的 `CORRECTIONS_DIR`。
+- 新增 `src/corrections.py`（修正紀錄層）與 `src/config.py` 的 `CORRECTIONS_DIR`。
+- **第 1 步完成（2026-12-02，Windows）**：8,115 段人工校對轉成 `data/corrections/` 的 690 個檔案、8,750 筆修正；`transcribe.py` 的重建與重轉都會先套用修正紀錄，`rebuild --check` 0 變動、0 conflict，`pytest` 39 passed。現在修改逐字稿請寫進 `data/corrections/`，再執行 `python -m src.corrections rebuild`。
