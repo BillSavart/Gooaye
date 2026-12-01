@@ -90,12 +90,6 @@
       "timestamp": "[18:30]"
     },
     {
-      "note": "ASR 低信心提示片段，依台股 IPO 語境應為「從興櫃上市」。",
-      "raw_term": "從新櫃上市",
-      "suspected_term": "從興櫃上市",
-      "timestamp": "[18:58]"
-    },
-    {
       "note": "指稱介於 LCD 與電子紙之間、強光可視且省電的替代顯示器技術，疑為特定面板技術縮寫（如 RLCD 等）遭 ASR 誤聽，須回聽確認。",
       "raw_term": "LPRD",
       "suspected_term": "RLCD / ChLCD（待確認面板技術縮寫）",
@@ -112,12 +106,6 @@
       "raw_term": "午費2.0",
       "suspected_term": "（特定活動或諧音詞待確認）",
       "timestamp": "[28:10]"
-    },
-    {
-      "note": "ASR 低信心提示片段，依上下文討論除毛改善狐臭，應為「腋毛給剃掉」。",
-      "raw_term": "翼毛給t掉",
-      "suspected_term": "腋毛給剃掉",
-      "timestamp": "[32:48]"
     },
     {
       "note": "討論 Bill Gates 放空特斯拉起始點位，「從三角下就開始一路往上」疑為「山腳下」或具體股價區間（如三百塊以下）誤聽。",
@@ -138,22 +126,10 @@
       "timestamp": "[44:49]"
     },
     {
-      "note": "ASR 低信心提示片段，於《世紀帝國2》種族語境應為「哥德」。",
-      "raw_term": "哥德爾",
-      "suspected_term": "哥德",
-      "timestamp": "[46:49]"
-    },
-    {
       "note": "描述客家人掃墓燒山引來消防隊後的反應「來到就是罵 KID」，疑為台語口語或俚語遭 ASR 誤辨。",
       "raw_term": "罵KID",
       "suspected_term": "（台語俚語或口語動詞待確認）",
       "timestamp": "[48:50]"
-    },
-    {
-      "note": "選擇權操作問答中之專有名詞同音誤聽，依序應為 Covered Call、Sell Put 與 Sell Call。",
-      "raw_term": "cover code / SELL POINT / SELL CODE",
-      "suspected_term": "Covered Call / Sell Put / Sell Call",
-      "timestamp": "[49:36]"
     }
   ],
   "sections": [

@@ -76,52 +76,16 @@
   ],
   "review_terms": [
     {
-      "note": "語境為微軟收購案與遊戲產業討論，「bin」應為「併（併購）」、「彭博士」應為「彭博社（Bloomberg）」、「玉幣」應為遊戲發行商「育碧（Ubisoft）」，可由上下文推斷但仍建議文字校對時統一修正。",
-      "raw_term": "bin / 彭博士 / 玉幣",
-      "suspected_term": "併 / 彭博社 / 育碧 (Ubisoft)",
-      "timestamp": "[03:54]"
-    },
-    {
       "note": "低信心詞彙提示 [11:26]「市(0.002)」，語境為主委母親無課遊玩 Candy Crush 達到台灣極高排名，應為「前十名」或「前幾名／前四名」之誤聽，無法由上下文完全確定具體名次數字，需回聽確認。",
       "raw_term": "前市民",
       "suspected_term": "前十名（或前幾名／前四名）",
       "timestamp": "[11:26]"
     },
     {
-      "note": "低信心提示詞 [24:16]「個(0.005)」出現在下一句。此處可能為主委口語形容虧損個股為「狗屎（股）」，亦可能是「手上的個股」之 ASR 誤聽，建議確認語意。",
-      "raw_term": "手上的狗屎",
-      "suspected_term": "手上的個股（或口語「狗屎股」）",
-      "timestamp": "[24:16]"
-    },
-    {
-      "note": "語境在討論台灣較純正的元宇宙概念股（緊接提到做 VR 設備、鏡頭與組裝），推斷應為「宏達電 (HTC)」，疑似因後續段落提及鴻海電動車而遭 ASR 連帶誤辨。",
-      "raw_term": "轟達電動車",
-      "suspected_term": "宏達電 (HTC)",
-      "timestamp": "[34:36]"
-    },
-    {
-      "note": "語境指元宇宙 VR 頭戴顯示器整體出貨量極小，英文發音 Gargoyle 應為 Goggles 之誤辨。",
-      "raw_term": "VR Gargoyle",
-      "suspected_term": "VR Goggles",
-      "timestamp": "[34:41]"
-    },
-    {
-      "note": "語境討論新創車廠是否採用鴻海電動車平台，應為「MIH 架構／聯盟」，遭 ASR 誤聽為 MIT。",
-      "raw_term": "MIT架構",
-      "suspected_term": "MIH 架構",
-      "timestamp": "[35:48]"
-    },
-    {
       "note": "語境討論蘋果除硬體手機以外的重要成長動能，fabulous 明顯為英文單字 ASR 誤辨，可能原詞為 Services（服務）或其他軟體業務詞彙，需人工回聽確認。",
       "raw_term": "軟體fabulous",
       "suspected_term": "軟體與服務 (Services)",
       "timestamp": "[36:25]"
-    },
-    {
-      "note": "語境為列舉貝萊德 (BlackRock) 旗下適合保守型投資人的股債配置 ETF，前已提及 AOA、AOR，推測係「AOM、AOK」兩檔代號連讀導致合併誤辨。",
-      "raw_term": "AOMLK",
-      "suspected_term": "AOM、AOK",
-      "timestamp": "[38:15]"
     },
     {
       "note": "語境為過去曾炒作的 Gogoro 電動機車概念股，無法從上下文 100% 確認原指負極材料廠「中碳 (1723)」或換電連接器廠「中探針 (6217)」，建議人工回聽確認。",

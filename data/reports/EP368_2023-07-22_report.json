@@ -92,22 +92,10 @@
       "timestamp": "[14:26]"
     },
     {
-      "note": "語境提及「12% 到 15% 到 18%」，明顯為半導體外資常用英文區間術語 mid-teens 之同音誤聽。",
-      "raw_term": "meetings",
-      "suspected_term": "mid-teens（13%–19% 區間）",
-      "timestamp": "[15:02]"
-    },
-    {
-      "note": "低信心詞提示片段，語境為台積電 AI 業務年複合成長率 50%，於 [23:12] 亦轉寫為「Kager」。",
-      "raw_term": "一個50%的K格",
+      "note": "同一指標在這段談到業務成長率時另有數次誤辨。",
+      "raw_term": "Kager",
       "suspected_term": "CAGR（年複合成長率）",
-      "timestamp": "[17:51]"
-    },
-    {
-      "note": "低信心詞提示片段，與 AMD、Marvell 並列作為台積電 CoWoS 客戶，應為世芯-KY 英文名稱 Alchip。",
-      "raw_term": "LCHIP",
-      "suspected_term": "Alchip（世芯-KY）",
-      "timestamp": "[20:35]"
+      "timestamp": "[23:10] - [24:19]"
     },
     {
       "note": "以台語形容聽眾父親在家族企業擔任黑臉的嚴厲性格，無法從上下文 100% 確定原台語字詞。",
@@ -122,12 +110,6 @@
       "timestamp": "[42:13]"
     },
     {
-      "note": "低信心詞提示片段，於 [43:14] 亦轉寫為「空配口」，應為日本 Hololive VTuber 兔田佩克拉經典招呼語，建議確認留言原文 ID。",
-      "raw_term": "Uzada Pakora desu / KongPeko",
-      "suspected_term": "Konpeko, Usada Pekora desu（兔田佩克拉梗）",
-      "timestamp": "[42:17]"
-    },
-    {
       "note": "說明緯創 AI 伺服器出貨項目時提及「做 GPU Card 然後做 BaseballXXM 的一個接頭」，應為 Baseboard 與 OAM/SXM 等規格縮寫，建議回聽確認確切英文詞彙。",
       "raw_term": "BaseballXXM",
       "suspected_term": "Baseboard / OAM / SXM（AI 伺服器基板或接頭規格）",
@@ -138,12 +120,6 @@
       "raw_term": "玩具槍",
       "suspected_term": "待確認原詞",
       "timestamp": "[46:20]"
-    },
-    {
-      "note": "低信心詞提示片段，後方 [46:47] 主持人稱呼留言者為「GG 大」，推測原帳號為 LoveGG。",
-      "raw_term": "LavGG",
-      "suspected_term": "LoveGG（聽眾暱稱）",
-      "timestamp": "[46:34]"
     }
   ],
   "sections": [

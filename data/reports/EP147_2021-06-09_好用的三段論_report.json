@@ -71,24 +71,6 @@
   ],
   "review_terms": [
     {
-      "note": "同音誤辨且為低信心詞，應指贊助品牌羅技（Logitech）。",
-      "raw_term": "羅記",
-      "suspected_term": "羅技 (Logitech)",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "ASR 將 Lightspeed 縮寫誤記為 LS。",
-      "raw_term": "G502LS",
-      "suspected_term": "G502 Lightspeed",
-      "timestamp": "00:26"
-    },
-    {
-      "note": "電競椅/辦公椅品牌英文拼寫多了一個 n。",
-      "raw_term": "Hermann Miller",
-      "suspected_term": "Herman Miller",
-      "timestamp": "00:18"
-    },
-    {
       "note": "描述跨 Mac 與 Windows 傳檔案功能時的疑似 ASR 誤聽，需回聽確認原口語詞彙。",
       "raw_term": "妙來妙去",
       "suspected_term": "傳來傳去 / 寄來寄去",
@@ -101,70 +83,16 @@
       "timestamp": "01:25"
     },
     {
-      "note": "知名工廠自動化建造遊戲同音誤辨且含低信心詞。",
-      "raw_term": "《帶生球計畫》",
-      "suspected_term": "《戴森球計畫》",
-      "timestamp": "02:29"
-    },
-    {
       "note": "「看我不能當翻譯沒有姓打牙」語意不通，疑為翻譯或口語詞彙誤辨，需回聽確認。",
       "raw_term": "沒有姓打牙",
       "suspected_term": "待確認（疑似口語或詞彙誤辨）",
       "timestamp": "02:35"
     },
     {
-      "note": "「在節目一兩集前就有跟大家提到說碼頭盤中發現不對勁」，疑似時間詞或語助詞誤辨。",
-      "raw_term": "碼頭盤中",
-      "suspected_term": "某天盤中 / 媽的盤中",
-      "timestamp": "11:13"
-    },
-    {
-      "note": "技術分析指標名稱同音誤辨。",
-      "raw_term": "唐奇恩 / 布林結代",
-      "suspected_term": "唐奇安通道 / 布林通道",
-      "timestamp": "14:30"
-    },
-    {
-      "note": "形容市場容量上限的同音誤字。",
-      "raw_term": "未納量",
-      "suspected_term": "胃納量",
-      "timestamp": "14:48"
-    },
-    {
-      "note": "財經粉專名稱同音誤辨。",
-      "raw_term": "Jay的全球交易史",
-      "suspected_term": "Jay的全球交易室",
-      "timestamp": "16:15"
-    },
-    {
-      "note": "前段 [25:55] 拼為 Jeremy Grantham，此處拼寫變形。",
-      "raw_term": "Granton",
-      "suspected_term": "Jeremy Grantham",
-      "timestamp": "26:45"
-    },
-    {
       "note": "裝潢室內五人以下施工限制的主體，需回聽確認是管委會或公衛/工安單位。",
       "raw_term": "公安會",
       "suspected_term": "管委會 / 工安規範 / 公衛規定",
       "timestamp": "28:12"
-    },
-    {
-      "note": "數字語音辨識誤聽，上下文指美股 S&P 500 指數成分股。",
-      "raw_term": "標普590",
-      "suspected_term": "標普500 (S&P 500)",
-      "timestamp": "31:55"
-    },
-    {
-      "note": "低信心片段提示，聽眾留言暱稱的同音字疑慮。",
-      "raw_term": "地方菜雞屎小姐",
-      "suspected_term": "地方菜雞史小姐",
-      "timestamp": "33:01"
-    },
-    {
-      "note": "低信心片段提示，聽眾對主持人「癌癌主委」的戲稱誤辨。",
-      "raw_term": "矮矮諸位",
-      "suspected_term": "癌癌主委",
-      "timestamp": "38:12"
     },
     {
       "note": "上下文與鋼鐵股「鋼鐵人」、航運股「航海王」並列，需確認是否為聽眾諧音梗或 ASR 誤辨。",

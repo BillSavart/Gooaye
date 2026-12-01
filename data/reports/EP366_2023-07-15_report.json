@@ -81,22 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商名稱，對應台灣知名保健食品品牌「米鴻生醫 (MIHONG)」之同音誤聽。",
-      "raw_term": "米紅生醫",
-      "suspected_term": "米鴻生醫",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "贊助商品系列名同音誤聽，待確認確切官方產品字樣。",
       "raw_term": "吉農私令黑紅馬卡",
       "suspected_term": "極濃司令黑紅瑪卡",
       "timestamp": "[00:00]"
-    },
-    {
-      "note": "保健食品成分 ASR 嚴重同音誤聽。",
-      "raw_term": "南非最邪、相聲與人聲",
-      "suspected_term": "南非醉茄、西洋參與人參",
-      "timestamp": "[00:33]"
     },
     {
       "note": "低信心片段提示，語意為創業成為某種人物或目標，疑似「成為一個咖」或口誤，建議回聽原音確認。",
@@ -111,76 +99,10 @@
       "timestamp": "[13:13]"
     },
     {
-      "note": "AMD MI300 系統架構對應為 OAM 模組與 UBB 基板，ASR 將 OAM 誤聽為 OEM。",
-      "raw_term": "OEM, UBB",
-      "suspected_term": "OAM, UBB",
-      "timestamp": "[13:55]"
-    },
-    {
-      "note": "台灣 AI 伺服器與 AMD 系統代工廠語境之同音誤聽。",
-      "raw_term": "微創",
-      "suspected_term": "緯創 (3231)",
-      "timestamp": "[13:55]"
-    },
-    {
-      "note": "台積電先進封裝產能語境，ASR 將 CoWoS 誤聽為 co-op。",
-      "raw_term": "co-op",
-      "suspected_term": "CoWoS",
-      "timestamp": "[15:46]"
-    },
-    {
-      "note": "輝達在台積電之外的 CoWoS 封裝協力廠，ASR 誤聽為 M-CORE。",
-      "raw_term": "M-CORE",
-      "suspected_term": "Amkor（艾克爾）",
-      "timestamp": "[16:18]"
-    },
-    {
-      "note": "前文已提及「台灣的世芯」，ASR 將世芯英文名 Alchip 誤聽為 L-CHIP。",
-      "raw_term": "L-CHIP",
-      "suspected_term": "Alchip（世芯-KY, 3661）",
-      "timestamp": "[16:18]"
-    },
-    {
-      "note": "語境為市場給 30～50 倍本益比的晶片設計/IP 公司，ASR 將 IP 智財誤聽為 IPC 制裁。",
-      "raw_term": "IPC制裁公司",
-      "suspected_term": "IP 智財公司（ASIC/矽智財）",
-      "timestamp": "[21:55]"
-    },
-    {
-      "note": "低信心片段提示，指處置股獵人的操作核心機密，ASR 將英文 know-how 誤聽為能耗。",
-      "raw_term": "一些人的能耗",
-      "suspected_term": "一些人的 know-how",
-      "timestamp": "[23:26]"
-    },
-    {
-      "note": "低信心片段提示，語境為「不負責任又愛說謊的未報，但家人該怎麼辦」，疑為「廢爸」或口語稱呼誤聽。",
-      "raw_term": "未報",
-      "suspected_term": "廢爸 / 偽爸",
-      "timestamp": "[27:57]"
-    },
-    {
-      "note": "聽眾留言 ID，疑似洗髮精品牌「海倫仙度絲」諧音帳號，建議核對原文。",
-      "raw_term": "海倫先弄師",
-      "suspected_term": "海倫仙度絲（聽眾 ID）",
-      "timestamp": "[30:10]"
-    },
-    {
-      "note": "聽眾留言 ID，語音斷句模糊且用字罕見，建議核對原留言。",
-      "raw_term": "姓竹緯，德永生",
-      "suspected_term": "新竹瑋 / 曾竹緯（聽眾 ID）",
-      "timestamp": "[34:05]"
-    },
-    {
       "note": "語境為買股票永遠往下等便宜價的人，可能為自嘲「猥瑣仔」或 ASR 誤聽。",
       "raw_term": "猥褻仔",
       "suspected_term": "猥瑣仔 / 龜縮仔",
       "timestamp": "[34:05]"
-    },
-    {
-      "note": "主持人提及此為客家話，形容流氓混混特質，字面可能為同音寫法。",
-      "raw_term": "瘤皮物質",
-      "suspected_term": "流痞無恥（客家話俚語）",
-      "timestamp": "[40:46]"
     },
     {
       "note": "描述 8+9 常見髮型，ASR 同音誤聽，待回聽原音確認。",

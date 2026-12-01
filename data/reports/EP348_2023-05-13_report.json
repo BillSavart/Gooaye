@@ -81,58 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "節目名稱《Gooaye 股癌》之 ASR 同音誤辨。",
-      "raw_term": "谷癌",
-      "suspected_term": "股癌",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "贊助商與代言人相關專有名詞之 ASR 同音誤辨（輕食、超臨界、江欣樺、吳慷仁）。",
-      "raw_term": "營養師親實 / 1000頂級超靈界 / 江心華 / 吳康仁",
-      "suspected_term": "營養師輕食 / 1000頂級超臨界 / 江欣樺 / 吳慷仁",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "摺疊手機軸承台股供應鏈語境下的同音誤辨。",
-      "raw_term": "新日新，趙力",
-      "suspected_term": "新日興 (3376)、兆利 (3548)",
-      "timestamp": "[11:22]"
-    },
-    {
-      "note": "提及早期微軟 Office 彈跳迴紋針助手語境，應為 Microsoft Word。",
-      "raw_term": "Wall",
-      "suspected_term": "Word",
-      "timestamp": "[16:08]"
-    },
-    {
-      "note": "與 Google 搜尋引擎對比語境，應為微軟搜尋引擎 Bing。",
-      "raw_term": "BIM",
-      "suspected_term": "Bing",
-      "timestamp": "[18:24]"
-    },
-    {
-      "note": "Gmail 內建 AI 寫信功能名稱連讀誤聽。",
-      "raw_term": "HelmyWrite",
-      "suspected_term": "Help Me Write",
-      "timestamp": "[18:45]"
-    },
-    {
       "note": "美國債務違約討論語境下的疑似口語誤辨，建議人工確認原詞。",
       "raw_term": "美元要殘留啊",
       "suspected_term": "美元要完蛋了 / 慘了",
       "timestamp": "[25:13]"
-    },
-    {
-      "note": "ASR 低信心詞提示（子 0.18），自行車高階車款缺貨語境下應為電輔車（電動輔助自行車）。",
-      "raw_term": "電子車",
-      "suspected_term": "電輔車",
-      "timestamp": "[31:18]"
-    },
-    {
-      "note": "延續前文標普 500 累積型 ETF「VUAA」討論，ASR 漏聽一個字母 A。",
-      "raw_term": "VUA / VUA.L",
-      "suspected_term": "VUAA / VUAA.L",
-      "timestamp": "[34:39]"
     },
     {
       "note": "義大利羅馬高級住宅區與街道名，ASR 拼寫不確定，建議回聽確認。",
@@ -153,22 +105,10 @@
       "timestamp": "[42:37]"
     },
     {
-      "note": "作家萬維綱著作書名之同音誤辨。",
-      "raw_term": "佛位系統",
-      "suspected_term": "佛畏系統",
-      "timestamp": "[45:16]"
-    },
-    {
       "note": "聽眾 ID 疑似誤聽，依後文「兩個小孩」推斷「惡寶爸」應為「二寶爸」。",
       "raw_term": "偉丹山惡寶爸",
       "suspected_term": "二寶爸（前段地區/暱稱待確認）",
       "timestamp": "[45:51]"
-    },
-    {
-      "note": "主持人姓名之 ASR 同音誤辨。",
-      "raw_term": "羨慕公公",
-      "suspected_term": "謝孟恭",
-      "timestamp": "[48:19]"
     }
   ],
   "sections": [

@@ -61,46 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "樂天 Kobo 電子書閱讀器品牌、型號與規格英譯同音誤辨，優惠碼處疑似重複辨識",
-      "raw_term": "Cobo / Ellipsa 2E / Comfort Lite Pro / LOVEGG,LABGG",
-      "suspected_term": "Kobo / Elipsa 2E / ComfortLight Pro / LOVEGG",
-      "timestamp": "[00:01]"
-    },
-    {
-      "note": "討論 Outlet 販售品牌貨而非「機器品」，依語境推測為「過季品」或「即期品」",
-      "raw_term": "機器品",
-      "suspected_term": "過季品 / 即期品",
-      "timestamp": "[05:37]"
-    },
-    {
-      "note": "前蘇聯摩爾多瓦當地語言選擇語境，ASR 誤辨為「羅馬年代」，推測為「羅馬尼亞語」",
-      "raw_term": "羅馬年代",
-      "suspected_term": "羅馬尼亞語",
-      "timestamp": "[12:48]"
-    },
-    {
-      "note": "談論與蘋果共同創辦人相關人士連署暫停 AI，ASR 將「賈伯斯」誤聽為「蔣博士」，人名拼寫應為 Wozniak",
-      "raw_term": "蔣博士 / Wolzniak",
-      "suspected_term": "賈伯斯 / Steve Wozniak",
-      "timestamp": "[17:27]"
-    },
-    {
-      "note": "對比 Midjourney 簡易操作與進階重度玩家會湧向 Stable Diffusion，推測為英文 Hardcore 誤辨",
-      "raw_term": "Hackle的玩家",
-      "suspected_term": "Hardcore 的玩家",
-      "timestamp": "[23:54]"
-    },
-    {
-      "note": "提醒聽眾 Stable Diffusion 學習門檻高且複雜，依語境推測為「只要下個警語」",
-      "raw_term": "只要下個金魚",
-      "suspected_term": "只要下個警語",
-      "timestamp": "[26:28]"
-    },
-    {
-      "note": "記憶體模組廠庫存直接受惠報價止跌反彈語境之 ASR 同音誤辨",
-      "raw_term": "大低反彈",
-      "suspected_term": "打底反彈 / 跌深反彈",
-      "timestamp": "[28:37]"
+      "note": "Kobo 業配的優惠碼疑有重複辨識，需確認完整拼法。",
+      "raw_term": "LOVEGG,LABGG",
+      "suspected_term": "LOVEGG（待回聽確認）",
+      "timestamp": "[01:14]"
     },
     {
       "note": "ASR 低信心片段（我0.002、加0.006），語意不通順需人工回聽確認原句",
@@ -113,12 +77,6 @@
       "raw_term": "秋口一直幹你娘",
       "suspected_term": "（待回聽確認聽眾結尾用語）",
       "timestamp": "[33:45]"
-    },
-    {
-      "note": "討論台灣免費分享大量財經資訊的創作者，ASR 音譯誤辨",
-      "raw_term": "IEO大雕 / Many",
-      "suspected_term": "IEObserve (IEO) / 曼報 Manny",
-      "timestamp": "[35:36]"
     },
     {
       "note": "聽眾推薦與《搖曳露營》相關的 YouTube 頻道，疑似同音誤辨需確認正確頻道名稱",

@@ -81,28 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "台灣財經平台「財報狗」及專欄作者／KOL「Jeff 大大」，ASR 誤聽為「財報局的Jeff Dada」。",
-      "raw_term": "財報局的Jeff Dada",
-      "suspected_term": "財報狗的 Jeff 大大",
-      "timestamp": "02:34"
-    },
-    {
       "note": "指稱作多 Upstart 的美國交易員代號，可能為知名動能交易員 Mark Minervini 或特定英文簡稱，建議確認確切對象。",
       "raw_term": "美國的交易大神 MM",
       "suspected_term": "Mark Minervini（或其他美股交易員簡稱 MM）",
       "timestamp": "05:36"
-    },
-    {
-      "note": "上下文描述其為 MIT 科學家、於 YouTube Podcast 訪問過 Jordan Peterson 與 Elon Musk，與著名 AI 研究員暨 Podcaster Lex Fridman 特徵完全吻合，極可能為 ASR 音近誤辨。",
-      "raw_term": "Dex Freeman",
-      "suspected_term": "Lex Fridman",
-      "timestamp": "18:56"
-    },
-    {
-      "note": "ASR 低信心片段（有 0.093、體 0.001），上下文為摩根士丹利看好面板與記憶體率先築底，推測為「記憶體有減產」或「有底有減產」。",
-      "raw_term": "有體有減產",
-      "suspected_term": "記憶體有減產",
-      "timestamp": "27:16"
     },
     {
       "note": "QA 第一位聽眾稱呼（於 [27:43] 與 [34:39] 出現兩次），疑為聽眾英文或諧音 ID 誤譯。",
@@ -117,28 +99,16 @@
       "timestamp": "32:20"
     },
     {
-      "note": "上下文為單純市值排列台股 ETF、與 VTI 對比，結合 [28:05] 與 [36:35] 確認為 006208（富邦台50）。",
-      "raw_term": "608",
-      "suspected_term": "006208",
-      "timestamp": "34:19"
-    },
-    {
-      "note": "上下文提及藥華藥及生技公司低調漲 8 個月、討論度飆升、開獎（Unblind 解盲）後一週腰斬，對應 2022 年 9 月底至 10 月初台股生技股北極星藥業-KY (6550) 解盲後劇烈波動，「男極星」應為「北極星」誤聽。",
-      "raw_term": "瞎變男極星的公司",
-      "suspected_term": "下面講「北極星（藥業）」的公司",
-      "timestamp": "44:50"
+      "note": "提及北極星之前的接續語句。",
+      "raw_term": "瞎變",
+      "suspected_term": "下面講（待回聽確認）",
+      "timestamp": "[44:49]"
     },
     {
       "note": "「Spec 上市」應為「SPAC 上市」，「美國 Blight」疑似「美國那邊／Unblind」；「人心值公司」可能為特定生技公司名稱之音近誤聽，無法從上下文 100% 確定公司全名，需人工回聽確認。",
       "raw_term": "開一家人心值公司在美國Blight他在美國Spec上市",
       "suspected_term": "禮拜一公布 Unblind 的某家美國 SPAC 上市生技公司",
       "timestamp": "44:50"
-    },
-    {
-      "note": "上下文為「今年會很冷所以要買羽絨衣」，推測為氣象現象「反聖嬰年」之同音誤聽。",
-      "raw_term": "反盛一年",
-      "suspected_term": "反聖嬰年",
-      "timestamp": "45:22"
     },
     {
       "note": "聽眾表示用此倍速回聽覺得語氣要死不活；原文缺少小數點，且較慢倍速（如 0.7/0.8）才較易顯得慵懶，或聽眾原意即為 1.1 倍速，建議回聽確認數字。",

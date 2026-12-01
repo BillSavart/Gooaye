@@ -107,12 +107,6 @@
       "timestamp": "[01:07]"
     },
     {
-      "note": "語境為「除非你可以給出更棒的一個 ERROR，或是你是 New Game Share」，推測為財務指標或市場份額相關英文縮寫與詞彙誤辨。",
-      "raw_term": "ERROR / New Game Share",
-      "suspected_term": "ROE（或 ROI / ARR）/ New Market Share（或 New Share Gain）",
-      "timestamp": "[17:28]"
-    },
-    {
       "note": "語境為「因為它的參加性很好是大家都知道的事情」，指 AI 產業展望明確，疑似「能見度」或「成長性」之 ASR 誤聽。",
       "raw_term": "參加性",
       "suspected_term": "能見度 / 成長性",
@@ -123,18 +117,6 @@
       "raw_term": "300A / Cohus S",
       "suspected_term": "B300A / CoWoS-S",
       "timestamp": "[21:18]"
-    },
-    {
-      "note": "語境為散熱廠過去報告中其實已留下線索，疑似「放下一些餌（伏筆）」或口語詞彙誤聽。",
-      "raw_term": "放下一些鵝",
-      "suspected_term": "放下一些餌",
-      "timestamp": "[22:02]"
-    },
-    {
-      "note": "低信心提示片段，聽眾提問開頭疑為「想請問 I 大如果追求長期、穩定獲利...」，ASR 誤聽為「外大陸」。",
-      "raw_term": "外大陸",
-      "suspected_term": "I大如果",
-      "timestamp": "[34:51]"
     },
     {
       "note": "聽眾留言點名人物的社區/街道與社群代稱，因屬私人/匿名指涉無法從上下文確認確切漢字寫法。",

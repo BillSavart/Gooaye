@@ -78,58 +78,16 @@
       "timestamp": "[01:46]"
     },
     {
-      "note": "出現在 ASR 低信心詞彙提示（前段另轉錄為「周清華」），依《科技島讀》創辦人語境應為「周欽華」。",
-      "raw_term": "周千華 / 周清華",
-      "suspected_term": "周欽華",
-      "timestamp": "[09:17] / [01:46]"
-    },
-    {
-      "note": "與立端、新漢並列之台股資安網通硬體族群，應為「其陽 (3564)」與「瑞祺電通 (6416)」。",
-      "raw_term": "奇洋、瑞西電通",
-      "suspected_term": "其陽、瑞祺電通",
-      "timestamp": "[16:18]"
-    },
-    {
-      "note": "雲端資安與防火牆訂閱架構語境，應為 SASE (Secure Access Service Edge) 及美國資安大廠 Palo Alto Networks。",
-      "raw_term": "SASI / Pollautor Network",
-      "suspected_term": "SASE / Palo Alto Networks",
-      "timestamp": "[18:40] / [20:29]"
-    },
-    {
-      "note": "在與輝達 CUDA 對比之 AMD GPU 軟體平台語境下，應為「ROCm」。",
-      "raw_term": "ROCKN / ROCKEM",
-      "suspected_term": "ROCm",
-      "timestamp": "[26:55] / [29:21]"
-    },
-    {
-      "note": "摺疊機「周成」語境，應為軸承族群「富世達 (6805)」與「兆利 (3548)」。",
-      "raw_term": "富士達、趙力",
-      "suspected_term": "富世達、兆利",
-      "timestamp": "[37:56]"
-    },
-    {
       "note": "於「是家草衡長，很久要上市的生物科技公司」句中語意不明，無法確定原詞為「籌備」或「草創」等詞彙，需回聽確認。",
       "raw_term": "草衡長",
       "suspected_term": "籌備 / 草創（待確認）",
       "timestamp": "[43:27]"
     },
     {
-      "note": "新竹科學園區周邊高價重劃區語境，應為「關埔特區」。",
-      "raw_term": "關普特區",
-      "suspected_term": "關埔特區",
-      "timestamp": "[44:14]"
-    },
-    {
       "note": "聽眾詢問節目廣告費用與主持人回應片段，「投資證」與「Mild」疑為「Podcast / 買個」之 ASR 誤聽，無法 100% 確定原字。",
       "raw_term": "投資證的廣告 / Mild廣告",
       "suspected_term": "Podcast 廣告 / 買廣告（待確認）",
       "timestamp": "[47:54] / [48:16]"
-    },
-    {
-      "note": "出現在 ASR 低信心詞彙提示，依後面回答「還原權息」及「Total Return」語境應為「含息報酬」。",
-      "raw_term": "韓席報酬",
-      "suspected_term": "含息報酬",
-      "timestamp": "[48:16]"
     }
   ],
   "sections": [

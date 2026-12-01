@@ -77,46 +77,10 @@
       "timestamp": "[00:10]"
     },
     {
-      "note": "同段語境提及於三創開店之四代影視器材代理商、老闆為 Jeffrey 丘先生，台灣知名業者應為「正成集團」。",
-      "raw_term": "振成集團",
-      "suspected_term": "正成集團",
-      "timestamp": "[02:23]"
-    },
-    {
-      "note": "列舉巴菲特、比爾·蓋茲與南非礦場背景人物，為英文人名同音誤辨。",
-      "raw_term": "伊朗罵什麼",
-      "suspected_term": "伊隆·馬斯克 (Elon Musk)",
-      "timestamp": "[06:06]"
-    },
-    {
-      "note": "「button up」應為財務模型從供應鏈由下而上推估的「bottom-up」；「COWAS / Coloss」為台積電先進封裝「CoWoS」；「Bit」為財報優於預期的「Beat」。",
-      "raw_term": "button up / COWAS / Bit / Coloss Interposer",
-      "suspected_term": "bottom-up / CoWoS / Beat / CoWoS Interposer",
-      "timestamp": "[17:45-25:35]"
-    },
-    {
-      "note": "手機產業語境搭配華強北，應為「整新機」。",
-      "raw_term": "整型機",
-      "suspected_term": "整新機",
-      "timestamp": "[23:18]"
-    },
-    {
       "note": "與 CoreWeave 並列、提及為中東背後支持做伺服器租借之業者，因音譯拼寫可能受 ASR 影響且逐字稿無其他線索，保留原詞供人工回聽確認實際公司名（例如是否為 Nebius / Lambda / 其他中東算力平台）。",
       "raw_term": "Omniva",
       "suspected_term": "中東背景 AI 算力租賃業者名稱（待回聽確認原英文名稱）",
       "timestamp": "[26:21]"
-    },
-    {
-      "note": "提及「雙向式的業人／靜默」且搭配 PFAS 污染與 3M 材料開發，明確指涉「雙相式浸沒液冷」技術；「巡駕單」應為「詢價單」。",
-      "raw_term": "雙向式的業人 / 雙向式的靜默 / 巡駕單",
-      "suspected_term": "雙相式液冷 / 雙相式浸沒 / 詢價單",
-      "timestamp": "[31:45-32:15]"
-    },
-    {
-      "note": "韓國 MLB 海外開幕戰對戰組合，應為「道奇對上教士」。",
-      "raw_term": "到期對上教室",
-      "suspected_term": "道奇對上教士",
-      "timestamp": "[47:30]"
     }
   ],
   "sections": [

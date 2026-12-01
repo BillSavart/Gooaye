@@ -72,118 +72,16 @@
       "timestamp": "[02:56]"
     },
     {
-      "note": "上下文指群聯竹南廠房與群聯方案，ASR 同音誤聽為「去年」。",
-      "raw_term": "去年",
-      "suspected_term": "群聯",
-      "timestamp": "[04:15]"
-    },
-    {
-      "note": "「潘建成」實為群聯電子執行長「潘健成」。",
-      "raw_term": "潘建成",
-      "suspected_term": "潘健成",
-      "timestamp": "[06:49]"
-    },
-    {
-      "note": "群聯官方 AI 解決方案名稱應為「aiDAPTIV+」，ASR 多處辨識為「Adaptive / adapted」。",
-      "raw_term": "Adaptive / adapted",
-      "suspected_term": "aiDAPTIV+",
-      "timestamp": "[01:25]"
-    },
-    {
-      "note": "「它的 EG」在 HBM3 價格語境應為「1G」（每 GB 十幾美元）。",
-      "raw_term": "EG",
-      "suspected_term": "1G",
-      "timestamp": "[09:32]"
-    },
-    {
-      "note": "「LAMA」為 Meta 開源大型語言模型「Llama」。",
-      "raw_term": "LAMA",
-      "suspected_term": "Llama",
-      "timestamp": "[10:04]"
-    },
-    {
-      "note": "低信心片段（N/am/f/etch 信心度 0~0.005），依記憶體製程光罩與先進製程上下文應為「NAND Flash」。",
-      "raw_term": "Namfetch",
-      "suspected_term": "NAND Flash",
-      "timestamp": "[17:47]"
-    },
-    {
-      "note": "談論 AMD 2024/2025 估值「每年的 4P」，依金融語境應為「明年的 Forward P/E（預估本益比）」。",
-      "raw_term": "每年的4P",
-      "suspected_term": "明年的 Forward P/E",
-      "timestamp": "[19:45]"
-    },
-    {
-      "note": "與輝達 CUDA 對比之 AMD GPU 軟體平台，應為「ROCm」。",
-      "raw_term": "Racken",
-      "suspected_term": "ROCm",
-      "timestamp": "[20:15]"
-    },
-    {
-      "note": "與 TCO 及伺服器運算語境搭配，應為「Data Center（資料中心）」。",
-      "raw_term": "大家Center",
-      "suspected_term": "Data Center",
-      "timestamp": "[22:01]"
-    },
-    {
-      "note": "談論新品推出初期速度，應為「Ramp（爬坡）的速度」。",
-      "raw_term": "RAM的速度",
-      "suspected_term": "Ramp 的速度",
-      "timestamp": "[24:46]"
-    },
-    {
       "note": "聽眾 ID 或對主持人之暱稱，連續出現兩處低信心辨識，需確認原文。",
       "raw_term": "Melody謝 / Maddy謝",
       "suspected_term": "聽眾暱稱（待確認原字）",
       "timestamp": "[30:49]"
     },
     {
-      "note": "低信心片段，語境為作息不正常導致掉髮，可能為「讀碩後」或「獨守後」。",
-      "raw_term": "讀售後",
-      "suspected_term": "讀碩後",
-      "timestamp": "[33:49]"
-    },
-    {
       "note": "提及上集回答聽眾的簡稱，語境涉及生技或科技股被動回答，無法從本集確認具體所指公司或技術名詞。",
       "raw_term": "GT",
       "suspected_term": "待確認專有名詞/公司簡稱",
       "timestamp": "[35:58]"
-    },
-    {
-      "note": "低信心詞彙，語境為營業稅與相關稅賦，應為「營所稅」。",
-      "raw_term": "銀索稅",
-      "suspected_term": "營所稅",
-      "timestamp": "[42:49]"
-    },
-    {
-      "note": "與液冷大廠 Vertiv 搭配之產品，應為「CDU（冷卻液分配裝置）」。",
-      "raw_term": "XDU",
-      "suspected_term": "CDU",
-      "timestamp": "[44:19]"
-    },
-    {
-      "note": "語境為實際犯罪被平台封殺之藝人，應為「黃子佼」。",
-      "raw_term": "黃子教",
-      "suspected_term": "黃子佼",
-      "timestamp": "[49:14]"
-    },
-    {
-      "note": "語境為社群平台，應為「Threads」。",
-      "raw_term": "FREDZ",
-      "suspected_term": "Threads",
-      "timestamp": "[49:55]"
-    },
-    {
-      "note": "台灣對大麻之法律分類，應為「二級毒品」。",
-      "raw_term": "二級圖屏",
-      "suspected_term": "二級毒品",
-      "timestamp": "[50:19]"
-    },
-    {
-      "note": "語境為針對兒童的言論指控，應為「戀童仔」。",
-      "raw_term": "練統宅",
-      "suspected_term": "戀童仔",
-      "timestamp": "[50:48]"
     }
   ],
   "sections": [

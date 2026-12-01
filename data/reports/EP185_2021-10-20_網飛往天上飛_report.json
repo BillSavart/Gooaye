@@ -82,82 +82,10 @@
       "timestamp": "[17:28]"
     },
     {
-      "note": "開頭業配贊助商名稱，低信心片段提示詞彙，實為台灣洗沐品牌「森歐黎漾」。",
-      "raw_term": "森歐里昂Sahoria",
-      "suspected_term": "森歐黎漾 SAHORIA",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "影集英文原名同音誤拼，中文譯名為《女傭浮生路》。",
-      "raw_term": "MADE",
-      "suspected_term": "Maid",
-      "timestamp": "[01:31]"
-    },
-    {
-      "note": "《從前有個好萊塢》參演女星英文名拼寫誤差。",
-      "raw_term": "Margaret Robbie",
-      "suspected_term": "Margot Robbie (瑪格·羅比)",
-      "timestamp": "[02:49]"
-    },
-    {
-      "note": "評論《性愛自修室》性別代名詞橋段，ASR 將 pronouns 聽成 pronounce、they 聽成 lay。",
-      "raw_term": "pronounce / lay",
-      "suspected_term": "pronouns / they",
-      "timestamp": "[03:17]"
-    },
-    {
-      "note": "討論 Netflix 財報時多處將「網飛」同音誤辨為「王菲」。",
-      "raw_term": "王菲",
-      "suspected_term": "網飛 (Netflix)",
-      "timestamp": "[03:57]"
-    },
-    {
-      "note": "Netflix Q3 營收為 74.81 億美元，ASR 誤將單位轉成百分比，並將「貼齊 FactSet」誤辨為「切屏的 fact set」。",
-      "raw_term": "74.81% / 切屏的 fact set",
-      "suspected_term": "74.81 億美元 / 貼齊 FactSet",
-      "timestamp": "[04:14]"
-    },
-    {
-      "note": "美股資安軟體公司名稱同音誤拼。",
-      "raw_term": "Crossstrike",
-      "suspected_term": "CrowdStrike (CRWD)",
-      "timestamp": "[09:56]"
-    },
-    {
-      "note": "Intel 時任執行長姓名音譯誤辨（全段另出現 Patrick Singer）。",
-      "raw_term": "Pat Joe Singer / Patrick Singer",
-      "suspected_term": "Pat Gelsinger",
-      "timestamp": "[12:41]"
-    },
-    {
-      "note": "台灣知名半導體產業分析師姓名同音誤辨。",
-      "raw_term": "《鹿行之》",
-      "suspected_term": "陸行之",
-      "timestamp": "[12:43]"
-    },
-    {
-      "note": "晶片大廠英文名稱同音誤拼。",
-      "raw_term": "Invidia",
-      "suspected_term": "NVIDIA (輝達)",
-      "timestamp": "[15:52]"
-    },
-    {
-      "note": "阿里巴巴平頭哥 5 奈米 ARM 伺服器晶片名稱同音誤辨。",
-      "raw_term": "宜天710晶片",
-      "suspected_term": "倚天 710 晶片",
-      "timestamp": "[21:20]"
-    },
-    {
       "note": "QA 提問聽眾帳號名稱，ASR 轉寫疑似有亂碼與台語音譯失真，無法還原確切 ID。",
       "raw_term": "LOPPHRUSYCRT / 三餐甲小配",
       "suspected_term": "聽眾 ID（待人工核對原始留言）",
       "timestamp": "[29:47]"
-    },
-    {
-      "note": "鴻海電動車概念股語境（搭配廣宇、乙盛），應為鴻準精密。",
-      "raw_term": "紅準",
-      "suspected_term": "鴻準 (2354)",
-      "timestamp": "[32:07]"
     },
     {
       "note": "提及昨天 PO HTC Vive Flow 後調侃其漲停的對象，無法從上下文 100% 確認為何人或何社群帳號。",

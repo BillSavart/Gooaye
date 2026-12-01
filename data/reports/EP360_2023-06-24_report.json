@@ -76,64 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "系統低信心提示 [00:00] ed(0.174)；「菲利普」應為飛利浦（Philips），「結地武士」為產品名稱音譯，建議核對原廠正確型號中文名稱。",
-      "raw_term": "菲利普Jeddy 結地武士",
-      "suspected_term": "飛利浦 Jetdy 潔地武士（或絕地武士）",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "同音誤辨，語境為曾與潛水艙公司合作但因反對下潛至四千公尺而遭開除的技術人員。",
-      "raw_term": "水下計時",
-      "suspected_term": "水下技師",
-      "timestamp": "[09:10]"
-    },
-    {
-      "note": "英文詞彙音近誤辨，對應前段 [11:55] 主持人提及之 Bullshit Radar。",
-      "raw_term": "Borscher Radar",
-      "suspected_term": "Bullshit Radar",
-      "timestamp": "[12:56]"
-    },
-    {
-      "note": "英文詞彙音近誤辨，語境為激進交易者平時有在做多空對鎖配置。",
-      "raw_term": "long show",
-      "suspected_term": "long-short（多空配置）",
-      "timestamp": "[15:00]"
-    },
-    {
-      "note": "英文人名誤辨，語境為若英特爾實質分拆，執行長預期將留在較核心的 IC 設計部門。",
-      "raw_term": "Joss Inger",
-      "suspected_term": "Pat Gelsinger（季辛格）",
-      "timestamp": "[24:29]"
-    },
-    {
       "note": "聽眾留言「重達KY還我錢」，依台股音近標的推測可能為眾達-KY (4977)，無法從上下文 100% 確認，需人工回聽確認。",
       "raw_term": "重達KY",
       "suspected_term": "眾達-KY (4977) 或 中達-KY",
       "timestamp": "[27:47]"
-    },
-    {
-      "note": "台股慣用語同音誤辨，語境為低檔買進並耐心「深蹲」等待的中小型冷門股。",
-      "raw_term": "小硅谷",
-      "suspected_term": "小鬼股",
-      "timestamp": "[36:03]"
-    },
-    {
-      "note": "美股券商帳戶資產轉移系統（Automated Customer Account Transfer Service）簡稱，口語常省略尾音 S。",
-      "raw_term": "ACAT",
-      "suspected_term": "ACATS",
-      "timestamp": "[38:15]"
-    },
-    {
-      "note": "英文片語音近誤辨，緊接下一句即解釋「長遠來看現金就是他媽垃圾」。",
-      "raw_term": "Cash Equal Trade",
-      "suspected_term": "Cash is trash",
-      "timestamp": "[38:48]"
-    },
-    {
-      "note": "對照台股合計 30% 與 006208 20% 推算應為「00878 10%」，ASR 漏字並合併成「8780%」。",
-      "raw_term": "8780%",
-      "suspected_term": "00878 10%",
-      "timestamp": "[43:15]"
     },
     {
       "note": "美股配置搭配 VXUS 10%，依常見 Vanguard ETF 組合應為 VTI（或 VTSAX），需人工回聽確認實際唸法。",
@@ -142,28 +88,10 @@
       "timestamp": "[43:18]"
     },
     {
-      "note": "對應前文計算撇除房地產後股票 50% 與債券 20% 的組合比例，應為「5:2 比」。",
-      "raw_term": "無二比",
-      "suspected_term": "5:2 比",
-      "timestamp": "[43:59]"
-    },
-    {
       "note": "語境為分批投入拉長至三到五年會錯失進場時機，疑似台語「腳麻跑袂走」等慣用語之 ASR 音近誤辨，需回聽確認原詞。",
       "raw_term": "腳痛捧睡",
       "suspected_term": "腳麻（跑不動）",
       "timestamp": "[46:05]"
-    },
-    {
-      "note": "系統低信心提示 [46:21] 聽(0.001)；同音誤辨，語境為 AI 伺服器硬體代工廠緯創（Wistron）及緯創軟體。",
-      "raw_term": "偽創 / 偽創軟體",
-      "suspected_term": "緯創 / 緯創軟體",
-      "timestamp": "[46:21]"
-    },
-    {
-      "note": "同音誤辨，語境為推測各平台大量出現測試機器人的怪異留言來源。",
-      "raw_term": "公安公司",
-      "suspected_term": "公關公司",
-      "timestamp": "[50:32]"
     }
   ],
   "sections": [

@@ -67,58 +67,10 @@
       "timestamp": "[00:00] / [01:11]"
     },
     {
-      "note": "介紹《世紀帝國4 PC STEAM》下載版時之語音誤辨，應為「中文數位版」。",
-      "raw_term": "中文數位相機",
-      "suspected_term": "中文數位版",
-      "timestamp": "[01:11]"
-    },
-    {
-      "note": "提及使用槓桿或衍生性商品之操作者，ASR 語音誤辨。",
-      "raw_term": "衍生健康片",
-      "suspected_term": "衍生性金融商品",
-      "timestamp": "[09:10]"
-    },
-    {
-      "note": "低信心詞提示「市(0.016)」，依盤中盯盤靈活調整語境應為「全職交易人」。",
-      "raw_term": "全市交易人",
-      "suspected_term": "全職交易人",
-      "timestamp": "[10:22]"
-    },
-    {
-      "note": "台股期貨避險語境，應為「台指期」。",
-      "raw_term": "臺紙期",
-      "suspected_term": "台指期",
-      "timestamp": "[12:45]"
-    },
-    {
-      "note": "成長股語境之語音誤辨，應為「SaaS 股」。",
-      "raw_term": "SARS股",
-      "suspected_term": "SaaS股",
-      "timestamp": "[16:25]"
-    },
-    {
       "note": "回顧 2020 年科技股修正事件，疑為「納斯達克巨鯨事件」或「納斯達克修正」，需回聽確認。",
       "raw_term": "納斯達克距今事件",
       "suspected_term": "納斯達克巨鯨事件 / 修正事件",
       "timestamp": "[16:35]"
-    },
-    {
-      "note": "討論方舟投資（ARK Invest）績效與部位控管時之 ASR 誤辨。",
-      "raw_term": "ARG",
-      "suspected_term": "ARK",
-      "timestamp": "[19:40]"
-    },
-    {
-      "note": "低信心詞提示「他(0.021)」，引述彼得·林區（Peter Lynch）名言應為「砍鮮花，然後去補雜草」。",
-      "raw_term": "砍先好，然後他補雜草",
-      "suspected_term": "砍鮮花，然後去補雜草",
-      "timestamp": "[26:19]"
-    },
-    {
-      "note": "低信心詞提示「村(0.0)」，後續於 [30:30] 出現「南莊」，應為「苗栗南庄」。",
-      "raw_term": "苗栗南村",
-      "suspected_term": "苗栗南庄",
-      "timestamp": "[30:17]"
     },
     {
       "note": "網通族群熱門標的語境（大資金／交易室炒作），高度疑似台股網通與低軌衛星股「台揚 (2314)」之同音誤辨，建議人工回聽確認。",
@@ -131,24 +83,6 @@
       "raw_term": "熱身",
       "suspected_term": "待確認重大虧損事件名稱（如樂陞/瑞幸等）",
       "timestamp": "[35:25]"
-    },
-    {
-      "note": "2020 年負油價事件之重傷 ETF，應為「原油正二（元大S&P原油正2）自救會」。",
-      "raw_term": "原油鎮餓自救會",
-      "suspected_term": "原油正二自救會",
-      "timestamp": "[35:25]"
-    },
-    {
-      "note": "聽眾自我介紹購買過主持人著作，應為謝孟恭著作《灰階思考》。",
-      "raw_term": "買回接思考",
-      "suspected_term": "買《灰階思考》",
-      "timestamp": "[37:26]"
-    },
-    {
-      "note": "後續主持人親口唸出 Buy Now Pay Later，應為「BNPL」。",
-      "raw_term": "BNP票",
-      "suspected_term": "BNPL",
-      "timestamp": "[40:50]"
     }
   ],
   "sections": [

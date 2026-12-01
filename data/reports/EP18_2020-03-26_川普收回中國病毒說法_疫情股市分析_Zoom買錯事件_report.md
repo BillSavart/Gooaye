@@ -74,17 +74,5 @@
 
 | 時間戳 | 逐字稿原文 | 推測正確詞彙 / 意義 | 複核說明 |
 | :--- | :--- | :--- | :--- |
-| [00:25] | 一百碗試睡計畫 | 一百晚（天）試睡計畫 | 語音同音誤辨，後段 [01:02] 主持人明確說出「一百天的試睡」。 |
-| [03:27] | Morgan O'Taggis | Morgan Ortagus（摩根·奧塔格斯） | 美國國務院（節目稱美國外交部）發言人姓名之 ASR 音譯拼寫誤差。 |
-| [04:25] | Agent Community | Asian Community（亞裔社群） | ASR 低信心片段同音誤辨，後文 [05:18] 已正確辨識為 Asian Community / Asian American Community。 |
 | [08:12] | 新世紀保險 | 新世紀金融（New Century Financial） | 提及 2008 年雷曼兄弟前早一步倒閉之機構，疑為口誤或 ASR 對次貸危機「新世紀金融（New Century Financial）」之誤辨，建議回聽確認。 |
-| [10:09] | Stanley & Poole | Standard & Poor's（標準普爾 / 標普） | 與前文信評機構 Moody（穆迪）並列，明顯為 ASR 同音誤辨。 |
 | [11:20] | 配文108 / 苗栗三下自久 | 聽眾暱稱與地方人物綽號（待確認） | ASR 低信心片段之聽眾暱稱與留言梗，無法由上下文 100% 確定原字，需人工回聽確認。 |
-| [12:30] | 上熔岩去訂塔位 | 上龍巖去訂塔位 | 台灣殯葬業者「龍巖」之 ASR 同音誤辨。 |
-| [13:02] | API Router | AP Router（無線基地台/路由器） | 前段 [11:38] 正確出現 AP Router 與 MiFi，此處為 ASR 誤辨。 |
-| [16:48] | 美商異店 | 美商藝電（EA, Electronic Arts） | 知名遊戲公司 EA（Electronic Arts）中文譯名之 ASR 同音誤辨。 |
-| [18:04] | Tech2 | Take-Two Interactive（TTWO） | ASR 低信心片段誤辨，依據上下文提及製作《GTA》與《Red Dead Redemption》可確認為 Take-Two。 |
-| [18:27] | 避血狂殺 | 碧血狂殺（Red Dead Redemption） | 遊戲《Red Dead Redemption》官方中文譯名之 ASR 同音誤辨。 |
-| [20:19] | 果凍 | 國動（張葦航） | 上下文提及「統神的哥哥」，實況主「國動」之 ASR 同音誤辨。 |
-| [22:45] | 89年 | 八、九年 | 比較 0050 與 0056 過往績效期間，語意為「八到九年」，非民國 89 年。 |
-| [23:58] | 蘋蓋股 | 蘋概股（蘋果概念股） | ASR 低信心片段之同音誤辨，實為蘋果概念股簡稱。 |

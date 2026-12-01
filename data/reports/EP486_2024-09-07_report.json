@@ -96,12 +96,6 @@
   ],
   "review_terms": [
     {
-      "note": "語境為上傳臥底詐騙群組並約出車手紀錄片的創作者，極可能為 YouTuber「Joeman（九妹）」之同音誤辨。",
-      "raw_term": "看久變 / 酒麵",
-      "suspected_term": "Joeman（九妹）",
-      "timestamp": "[09:00] / [09:57]"
-    },
-    {
       "note": "語境為描述詐騙車手與廟口常見之兩側剃掉髮型，可能為「阿志頭」或「栗子頭 / 鍋蓋頭」，無法完全確定原詞。",
       "raw_term": "好利童 / 毫釐頭",
       "suspected_term": "阿志頭 / 栗子頭",
@@ -114,34 +108,10 @@
       "timestamp": "[16:43]"
     },
     {
-      "note": "語境為列舉庫存處於地板水位的傳統電子終端與零組件，推測為「PC、NB（筆電）」或「PC、MB（主機板）」。",
-      "raw_term": "PCMB",
-      "suspected_term": "PC、NB 或 PC、MB",
-      "timestamp": "[23:16]"
-    },
-    {
       "note": "語境為電話會議中有分析師提問 Blackwell 與博通的角色，「Basic」語意不明，待回聽確認原詞。",
       "raw_term": "Basic",
       "suspected_term": "電話會議中 / 這季（待確認）",
       "timestamp": "[29:23]"
-    },
-    {
-      "note": "語境為手握 Google TPU 大訂單之晶片大廠，確定為 Broadcom（博通）之 ASR 誤辨。",
-      "raw_term": "Brockhub",
-      "suspected_term": "Broadcom（博通）",
-      "timestamp": "[31:15]"
-    },
-    {
-      "note": "語境為博通 CEO 在財報電話會議中的發言，「Early Scores」與「Earnings Code」皆為「Earnings Call」之同音誤辨。",
-      "raw_term": "Early Scores / Earnings Code",
-      "suspected_term": "Earnings Call（財報電話會議）",
-      "timestamp": "[31:22] / [33:07]"
-    },
-    {
-      "note": "語境為 Meta 自研 AI 晶片並規劃至後續多代架構，應指 Meta 的「MTIA」晶片（低信心片段包含「已經是代數去了」）。",
-      "raw_term": "MTI",
-      "suspected_term": "MTIA",
-      "timestamp": "[31:53]"
     },
     {
       "note": "語境為微軟（Microsoft）的垂直式機櫃伺服器專案名稱，疑為 ASR 誤聽（如 Maia 或其他內部專案代號），無法從上下文確認原詞。",
@@ -172,12 +142,6 @@
       "raw_term": "合格掩耳制",
       "suspected_term": "各自負責制（待確認）",
       "timestamp": "[43:08]"
-    },
-    {
-      "note": "語境為台股有一家本身有做到一點 ERP 的軟體公司，推測為「頭（龍頭）」的公司（如鼎新等）或特定簡稱。",
-      "raw_term": "一個投的公司",
-      "suspected_term": "一個頭（龍頭）的公司",
-      "timestamp": "[43:59]"
     },
     {
       "note": "位於 ASR 低信心提示（[47:46] 房(0.004), 節(0.063)），語境為上班族為了賺錢而忍受工作上的不如意，無法從上下文確認原詞。",

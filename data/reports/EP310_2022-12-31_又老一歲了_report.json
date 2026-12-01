@@ -76,76 +76,16 @@
   ],
   "review_terms": [
     {
-      "note": "知名美國財經媒體，依語境應為 Barron's（霸榮週刊）之 ASR 音譯誤聽。",
-      "raw_term": "Barence / Baren's",
-      "suspected_term": "Barron's",
-      "timestamp": "[11:15]"
-    },
-    {
-      "note": "甲骨文創辦人 Larry Ellison 與加密貨幣交易所幣安（Binance）之同音誤聽。",
-      "raw_term": "Larry Allison / 碧安",
-      "suspected_term": "Larry Ellison / 幣安",
-      "timestamp": "[11:45]"
-    },
-    {
-      "note": "美國 SEC 企業年度報告修正文件 10-K/A，低信心片段提示 slash 誤聽。",
-      "raw_term": "10k slash a",
-      "suspected_term": "10-K/A",
-      "timestamp": "[14:07]"
-    },
-    {
-      "note": "指因美國暴力升息導致匯率崩跌、高通膨的新興市場國家，疑為阿根廷與土耳其。",
-      "raw_term": "阿根廷圖爾",
-      "suspected_term": "阿根廷、土耳其",
-      "timestamp": "[21:22]"
-    },
-    {
-      "note": "總經貨幣政策術語「Higher for Longer」（高利率維持更久）之同音誤聽。",
-      "raw_term": "Hire for Longer",
-      "suspected_term": "Higher for Longer",
-      "timestamp": "[23:33]"
-    },
-    {
-      "note": "新能源與鋰電池產業語境，應為「鋰電」之同音誤聽。",
-      "raw_term": "離電",
-      "suspected_term": "鋰電",
-      "timestamp": "[25:48]"
-    },
-    {
-      "note": "台股兩倍槓桿「正二」ETF 代號（群益臺灣加權正2、富邦臺灣加權正2、元大台灣50正2），口語省略尾碼 L。",
-      "raw_term": "00685 / 685, 675, 631",
-      "suspected_term": "00685L / 00675L / 00631L",
-      "timestamp": "[26:28]"
-    },
-    {
-      "note": "低信心片段出現且語境談論被動投資，應為「指數投（資） / 指數化投資」之同音誤辨。",
-      "raw_term": "植樹頭 / 植樹化投資",
-      "suspected_term": "指數投 / 指數化投資",
-      "timestamp": "[27:26]"
-    },
-    {
-      "note": "台股大型權值股與聯發科旗艦「天璣」系列晶片之同音誤辨。",
-      "raw_term": "全資股 / 天基",
-      "suspected_term": "權值股 / 天璣",
-      "timestamp": "[30:05]"
+      "note": "三檔正二 ETF 的口語簡稱，正式代號可供核對。",
+      "raw_term": "685, 675，還是631",
+      "suspected_term": "00685L、00675L、00631L",
+      "timestamp": "[28:30]"
     },
     {
       "note": "低信心片段標註「忘」，應為寵物常見名字「旺來」，需人工回聽確認用字。",
       "raw_term": "忘來",
       "suspected_term": "旺來",
       "timestamp": "[32:05]"
-    },
-    {
-      "note": "低信心片段且為國軍空降跳傘語境，應為 C-130 運輸機之 ASR 誤聽。",
-      "raw_term": "C13棟",
-      "suspected_term": "C-130",
-      "timestamp": "[42:34]"
-    },
-    {
-      "note": "台灣券商投資海外債券之「複委託」業務同音誤辨。",
-      "raw_term": "付委託",
-      "suspected_term": "複委託",
-      "timestamp": "[45:33]"
     }
   ],
   "sections": [

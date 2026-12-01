@@ -76,54 +76,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段，應為主持人姓名「謝孟恭」同音誤辨。",
-      "raw_term": "羨慕宮孟恭",
-      "suspected_term": "謝孟恭",
-      "timestamp": "[00:54]"
-    },
-    {
-      "note": "語境為 5 到 7 倍槓桿與保證金回充，顯指「個股期貨（股期）」而非股息。",
-      "raw_term": "股息",
-      "suspected_term": "股期（個股期貨）",
-      "timestamp": "[01:58]"
-    },
-    {
-      "note": "語境為前幾天單日重挫 6% 與 AI 晶片競爭，另有 [14:15]、[14:25] 辨識為「揮打」，皆應為「輝達 (NVIDIA)」。",
-      "raw_term": "回答 / 揮打",
-      "suspected_term": "輝達 (NVIDIA)",
-      "timestamp": "[04:39]"
-    },
-    {
-      "note": "諾蘭執導之電影名稱誤聽，[12:19] 亦誤聽為「奧巴海默」。",
-      "raw_term": "澳門海默 / 奧巴海默",
-      "suspected_term": "奧本海默 (Oppenheimer)",
-      "timestamp": "[10:33]"
-    },
-    {
-      "note": "前後文（[13:52]、[14:07]、[15:00]）皆討論 AMD MI300 系列，此處為 MI300 之誤辨。",
-      "raw_term": "MI32",
-      "suspected_term": "MI300",
-      "timestamp": "[13:47]"
-    },
-    {
-      "note": "AMD 伺服器處理器產品代號。",
-      "raw_term": "Epic Genoa跟Begamo",
-      "suspected_term": "EPYC Genoa 與 Bergamo",
-      "timestamp": "[14:52]"
-    },
-    {
-      "note": "談及 Apple Vision Pro BOM Cost 最貴且良率最低的顯示面板，口誤或 ASR 辨識為 micro LED（實際規格為 Micro OLED）。",
-      "raw_term": "micro LED",
-      "suspected_term": "Micro OLED",
-      "timestamp": "[23:22]"
-    },
-    {
-      "note": "提及蘋果 Type-C 線材晶片供應商英文名，建議人工複查發音是否確為 Cypress（賽普拉斯）或其它廠商。",
-      "raw_term": "Cypress",
-      "suspected_term": "Cypress（賽普拉斯）",
-      "timestamp": "[25:21]"
-    },
-    {
       "note": "QA 第二則提問者未辨識出聽眾 ID 即直接進入提問內容，建議回聽補全發問者暱稱。",
       "raw_term": "下面有這個",
       "suspected_term": "（待補聽眾暱稱）",
@@ -136,40 +88,16 @@
       "timestamp": "[36:00]"
     },
     {
-      "note": "ASR 低信心提示，[42:02] 亦誤辨為「週幾次後」，疑為「揍急伺候」或「家法伺候」等管教用語誤聽。",
-      "raw_term": "走急伺候 / 週幾次後",
-      "suspected_term": "揍急伺候 / 家法伺候",
-      "timestamp": "[36:48]"
-    },
-    {
       "note": "標註為「苗栗講的」方言俚語，形容騎改裝車的少年，屬音譯寫法無法確認確切用字。",
       "raw_term": "劉Q字",
       "suspected_term": "溜秋仔 / 齷齪（方言俚語）",
       "timestamp": "[39:10]"
     },
     {
-      "note": "ASR 低信心提示（[43:00] 普(0.018)），聽眾暱稱疑為諧音「竹北朴敘俊」，[43:54] 亦辨識為「樸旭靖」。",
-      "raw_term": "朱北普旭俊 / 樸旭靖",
-      "suspected_term": "竹北朴敘俊",
-      "timestamp": "[42:25]"
-    },
-    {
       "note": "ASR 低信心提示，描述吃辣起司後的腸胃反應，可能為「上面辣」或「下面辣」，建議回聽確認。",
       "raw_term": "這上面辣",
       "suspected_term": "上面辣 / 下面辣",
       "timestamp": "[45:05]"
-    },
-    {
-      "note": "語境為分散配置與約翰·柏格指數投資理念，顯指「市值型 ETF」。",
-      "raw_term": "40型ETF",
-      "suspected_term": "市值型 ETF",
-      "timestamp": "[46:19]"
-    },
-    {
-      "note": "ASR 低信心提示，語境為「All in 梭哈拼」之同音誤辨。",
-      "raw_term": "all in說他拼",
-      "suspected_term": "All in 梭哈拼",
-      "timestamp": "[46:40]"
     },
     {
       "note": "ASR 低信心提示，聽眾提及「大根岳父的故事」，可能為「大根」或某富豪/特定人物岳父典故之誤聽，無法由本集確認。",

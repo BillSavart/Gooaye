@@ -71,36 +71,6 @@
   ],
   "review_terms": [
     {
-      "note": "語音同音誤辨，指台北捷運忠孝新生站與對面的三創生活園區。",
-      "raw_term": "中澳新生 / 山創",
-      "suspected_term": "忠孝新生 / 三創",
-      "timestamp": "03:07"
-    },
-    {
-      "note": "台積電轉投資IP公司M31中文名稱為「円星科技」(6643)，ASR誤聽為M3E與圓心。",
-      "raw_term": "M3E，就是圓心",
-      "suspected_term": "M31（円星科技）",
-      "timestamp": "12:59"
-    },
-    {
-      "note": "低信心片段（If 0.042），摩根士丹利報告標題應指晶圓（Wafer）價格調漲而非Welfare。",
-      "raw_term": "If TSMC Hikes Welfare Price in 2022",
-      "suspected_term": "If TSMC Hikes Wafer Price in 2022",
-      "timestamp": "16:04"
-    },
-    {
-      "note": "後文接股票代號8299及董事長潘健成，確認為群聯電子（Phison），非輝瑞（Pfizer）。",
-      "raw_term": "Pfizer",
-      "suspected_term": "Phison（群聯 8299）",
-      "timestamp": "19:45"
-    },
-    {
-      "note": "低信心提示詞（海 0.007 / 0.072）及聽眾常用稱呼，皆指主持人謝孟恭之暱稱「癌大」。",
-      "raw_term": "海大 / AIDA / 挨大",
-      "suspected_term": "癌大",
-      "timestamp": "24:31"
-    },
-    {
       "note": "主持人指涉某海外交易/CFD平台之代稱（可能指微牛Webull或eToro），逐字稿未明言英文原名，建議人工確認。",
       "raw_term": "鮪魚",
       "suspected_term": "海外交易平台代稱（如微牛 Webull 或 eToro）",
@@ -117,30 +87,6 @@
       "raw_term": "DTA",
       "suspected_term": "DCA（定期定額）或 DT（當沖）（待人工回聽）",
       "timestamp": "31:02"
-    },
-    {
-      "note": "前句提及大學學弟後來「跑去古崖念書」，疑為「跑去國外念書」受節目名「股癌」干擾之誤辨。",
-      "raw_term": "跑去古崖念書",
-      "suspected_term": "跑去國外念書",
-      "timestamp": "33:04"
-    },
-    {
-      "note": "聽眾對大賣空本尊Michael Burry之諧音戲稱，同時「肝嗎」為ARK掌門人Cathie Wood之暱稱「乾媽」。",
-      "raw_term": "找卸載 / 找蟹仔 / 肝嗎",
-      "suspected_term": "早洩仔（Michael Burry戲稱）/ 乾媽（Cathie Wood）",
-      "timestamp": "33:39"
-    },
-    {
-      "note": "語境為準備從羅素2000晉升標普500的較大型成長股代表，對應資安軟體商CrowdStrike。",
-      "raw_term": "CrossTrack",
-      "suspected_term": "CrowdStrike (CRWD)",
-      "timestamp": "35:05"
-    },
-    {
-      "note": "查理蒙格與帕布萊重壓套牢之標的，對應阿里巴巴美股代號BABA（諧音88）。",
-      "raw_term": "88",
-      "suspected_term": "BABA（阿里巴巴）",
-      "timestamp": "36:56"
     },
     {
       "note": "低信心詞（Che 0.041, X 0.171），指涉某YouTuber廚師頻道名稱，無法從上下文100%確認正確拼寫，需人工回聽。",

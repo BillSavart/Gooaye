@@ -71,48 +71,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心詞（信 0.008），永豐大戶業配結尾金融警語應為「信用至上」。",
-      "raw_term": "信用智障",
-      "suspected_term": "信用至上",
-      "timestamp": "[00:59]"
-    },
-    {
-      "note": "「紅海」與「法物」（低信心詞 0.005）依企業法務實力語境應為「鴻海的法務團隊」。",
-      "raw_term": "紅海的法物團隊",
-      "suspected_term": "鴻海的法務團隊",
-      "timestamp": "[04:56]"
-    },
-    {
-      "note": "形容日系角色搭配中文配音帶北京口音，ASR 誤將「腔」辨識為「charm」。",
-      "raw_term": "北京charm",
-      "suspected_term": "北京腔",
-      "timestamp": "[06:22]"
-    },
-    {
-      "note": "成語同音誤辨，形容品質參差不齊的產品。",
-      "raw_term": "歪瓜裂藻",
-      "suspected_term": "歪瓜劣棗",
-      "timestamp": "[06:58]"
-    },
-    {
-      "note": "Wi-Fi 射頻晶片與砷化鎵代工供應鏈語境，應為 IC 設計廠「立積」及其代工廠「宏捷科」。",
-      "raw_term": "立基 / 宏傑科",
-      "suspected_term": "立積 (4968) / 宏捷科 (8086)",
-      "timestamp": "[20:15]"
-    },
-    {
-      "note": "與中磊並列且提及代工中國白牌 Wi-Fi router，應為網通廠「啟碁」。",
-      "raw_term": "啟基",
-      "suspected_term": "啟碁 (6285)",
-      "timestamp": "[20:26]"
-    },
-    {
-      "note": "5G 設備與晶片語境，應為華為旗下 IC 設計公司「海思」。",
-      "raw_term": "華為海獅",
-      "suspected_term": "華為海思 (HiSilicon)",
-      "timestamp": "[22:55]"
-    },
-    {
       "note": "Podcast 數據與全球跨區評論彙整平台，應為「Chartable」；後方「評審第一位」含低信心詞「評(0.002)」，亦建議回聽確認。",
       "raw_term": "Charterable / 評審第一位",
       "suspected_term": "Chartable / 聽眾（或點評）第一位",
@@ -129,42 +87,6 @@
       "raw_term": "專業的廢群人",
       "suspected_term": "專業的飛行員（或飛訓員）",
       "timestamp": "[28:18]"
-    },
-    {
-      "note": "東京聽眾留言暱稱，應為灌籃高手角色梗「神奈川三井壽」。",
-      "raw_term": "生耐川三井壽",
-      "suspected_term": "神奈川三井壽",
-      "timestamp": "[28:52]"
-    },
-    {
-      "note": "陸股兩倍槓桿型 ETF 之同音誤辨。",
-      "raw_term": "上鎮2",
-      "suspected_term": "上證2X（上證正2 ETF）",
-      "timestamp": "[31:31]"
-    },
-    {
-      "note": "車燈售後維修（AM）副廠語境，「地寶」為「帝寶」，「TVC」應為堤維西英文簡稱「TYC」。",
-      "raw_term": "地寶 / TVC",
-      "suspected_term": "帝寶 (6605) / 堤維西 (1522, TYC)",
-      "timestamp": "[32:18]"
-    },
-    {
-      "note": "ASR 低信心片段，台灣慣用語形容投資操作大膽、不按牌理出牌。",
-      "raw_term": "更肥累",
-      "suspected_term": "更匪類",
-      "timestamp": "[33:59]"
-    },
-    {
-      "note": "ASR 低信心片段（「閉(0.123)」等極低信心詞），依畢業與隔離語境推斷為「今年畢業沒畢典」。",
-      "raw_term": "今年畢業沒閉點",
-      "suspected_term": "今年畢業沒畢典",
-      "timestamp": "[35:32]"
-    },
-    {
-      "note": "兩岸政治留言語境之同音誤辨。",
-      "raw_term": "梧桐台灣",
-      "suspected_term": "武統台灣",
-      "timestamp": "[37:10]"
     }
   ],
   "sections": [

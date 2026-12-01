@@ -77,82 +77,10 @@
       "timestamp": "[03:36]"
     },
     {
-      "note": "ASR 低信心詞提示（C: 0.027），語境為列舉 2020-2021 年齊漲的科技族群（「一樣是記憶體...一樣是CPUSARS一樣是美國科技巨頭」），極可能為「CPU、SaaS」或「GPU、SaaS」。",
-      "raw_term": "CPUSARS",
-      "suspected_term": "CPU、SaaS",
-      "timestamp": "[10:54]"
-    },
-    {
-      "note": "語境為環球晶併購德國矽晶圓廠事件，ASR 將英文拼寫誤辨為「Celtronic」，並將中文譯名「世創」誤聽為台股IC設計廠「矽創」。",
-      "raw_term": "Celtronic / 矽創",
-      "suspected_term": "Siltronic / 世創",
-      "timestamp": "[12:35]"
-    },
-    {
-      "note": "碳化矽基板同業比較語境，「二六然後IIVI」實指同一家美國光學與半導體材料大廠「II-VI（中文常稱二六，後改名Coherent）」。",
-      "raw_term": "二六然後IIVI",
-      "suspected_term": "II-VI（二六）",
-      "timestamp": "[13:13]"
-    },
-    {
-      "note": "車用 MLCC 年複合成長率調查機構，同音誤辨。",
-      "raw_term": "Tranforce",
-      "suspected_term": "TrendForce（集邦科技）",
-      "timestamp": "[14:26]"
-    },
-    {
-      "note": "ASR 低信心詞提示（十: 0.022），語境為台灣車用 MLCC 市佔第二大廠商，應為被動元件廠「華新科」（前面「華為」疑為口吃或辨識雜訊）。",
-      "raw_term": "華為華興科",
-      "suspected_term": "華新科",
-      "timestamp": "[14:52]"
-    },
-    {
-      "note": "功率半導體 IDM 大廠同音誤辨。",
-      "raw_term": "安森妹 / 英飛林 / 恩智普",
-      "suspected_term": "安森美 (onsemi) / 英飛凌 (Infineon) / 恩智浦 (NXP)",
-      "timestamp": "[15:52]"
-    },
-    {
-      "note": "車用與自駕感測器同音誤辨，下句主持人直接補充英文「跟 LiDAR 一樣」。",
-      "raw_term": "光打",
-      "suspected_term": "光達 (LiDAR)",
-      "timestamp": "[16:58]"
-    },
-    {
-      "note": "Amazon 低軌衛星計畫名稱拼寫誤差。",
-      "raw_term": "Kyper Systems",
-      "suspected_term": "Kuiper Systems",
-      "timestamp": "[17:24]"
-    },
-    {
-      "note": "ASR 低信心詞提示（富: 0.002），Mini LED 上游到封裝 IDM 廠，同音誤辨。",
-      "raw_term": "富彩",
-      "suspected_term": "富采",
-      "timestamp": "[18:54]"
-    },
-    {
-      "note": "LED 分選設備廠商同音誤辨。",
-      "raw_term": "惠特酒園",
-      "suspected_term": "惠特、久元",
-      "timestamp": "[19:06]"
-    },
-    {
       "note": "語境為「我們之前在ZN的平概股也有跟大家介紹過」，「平概股」應為「蘋概股」，但「ZN」疑似口誤或誤聽（例如「以前」或其他字詞），需回聽確認。",
       "raw_term": "ZN的平概股",
       "suspected_term": "以前的蘋概股（待確認）",
       "timestamp": "[19:22]"
-    },
-    {
-      "note": "上下文列舉 LED、LCD、太陽能並提及「最慘的LED」，應為台股俗稱之「四大慘業」。",
-      "raw_term": "四大產業",
-      "suspected_term": "四大慘業",
-      "timestamp": "[20:09]"
-    },
-    {
-      "note": "全球光耦合器市佔前兩大台廠，同音誤辨。",
-      "raw_term": "翼光",
-      "suspected_term": "億光",
-      "timestamp": "[21:00]"
     },
     {
       "note": "全球 LED 大廠排名列舉，「AMS 歐斯朗」為 ams OSRAM，「Lumilux」疑為「Lumileds」（待回聽確認）。",
@@ -161,76 +89,16 @@
       "timestamp": "[21:58]"
     },
     {
-      "note": "ASR 低信心詞提示（K: 0.116, ree: 0.003），Wolfspeed 前身之 LED 公司，拼寫誤辨。",
-      "raw_term": "Kree",
-      "suspected_term": "Cree",
-      "timestamp": "[22:02]"
-    },
-    {
-      "note": "美股 CDN 概念股名稱音譯與拼寫誤差。",
-      "raw_term": "阿卡邁 / Cloudfare / Calfair",
-      "suspected_term": "Akamai / Cloudflare",
-      "timestamp": "[26:37]"
-    },
-    {
-      "note": "電子紙龍頭廠與電子標籤驅動IC廠同音誤辨（「原態」與「驚鴻」）。",
-      "raw_term": "原態 / 驚鴻",
-      "suspected_term": "元太 / 晶宏",
-      "timestamp": "[30:40]"
-    },
-    {
-      "note": "ASR 低信心詞提示（机: 0.007），語境為比較台美股位階與估值，同音誤辨。",
-      "raw_term": "機器",
-      "suspected_term": "基期",
-      "timestamp": "[31:46]"
-    },
-    {
-      "note": "語境為預估 2023/2024 年本益比，「4」為英文「forward」之誤聽。",
-      "raw_term": "42023 2024",
-      "suspected_term": "forward 2023、2024",
-      "timestamp": "[32:50]"
-    },
-    {
-      "note": "2000 年網路泡沫英文音譯誤辨。",
-      "raw_term": "打抗泡沫",
-      "suspected_term": "達康泡沫（Dot-com bubble）",
-      "timestamp": "[34:25]"
-    },
-    {
-      "note": "ASR 低信心詞提示（now: 0.049），語境為面對長輩時退縮不敢講，台語發音音譯。",
-      "raw_term": "now",
-      "suspected_term": "孬",
-      "timestamp": "[37:55]"
-    },
-    {
-      "note": "聽眾暱稱同音誤辨。",
-      "raw_term": "大股詳評的師傅",
-      "suspected_term": "大谷翔平的師傅",
-      "timestamp": "[38:15]"
-    },
-    {
-      "note": "中國財經資訊 App 名稱誤辨。",
-      "raw_term": "金石然後跟金色金然後一到十 / 華爾街建文",
-      "suspected_term": "金十數據 / 華爾街見聞",
-      "timestamp": "[40:34]"
+      "note": "談到中國財經資訊 App，品牌名稱與重複字詞仍待確認。",
+      "raw_term": "金石、金色金、一到十",
+      "suspected_term": "金十數據",
+      "timestamp": "[40:35] - [40:37]"
     },
     {
       "note": "ASR 低信心詞提示（可能: 0.006, 货: 0.04），語境為「可能期貨會轉做空，可能貨會塞一點」，疑似「期貨會鎖一點」或「空一點」之誤辨，需回聽確認。",
       "raw_term": "可能貨會塞一點",
       "suspected_term": "期貨會鎖一點 / 空一點（待確認）",
       "timestamp": "[41:11]"
-    },
-    {
-      "note": "語境為聽眾提及節目討論過的「現金拖累（Cash Drag）」問題，前面的「Catalyst」疑為多餘誤聽。",
-      "raw_term": "CatalystCash Drag",
-      "suspected_term": "Cash Drag",
-      "timestamp": "[44:17]"
-    },
-    {
-      "note": "語境為 2020 年股災時期撰寫 Memo 提倡「慢慢買」的著名投資大師，應為橡樹資本創辦人「Howard Marks」。",
-      "raw_term": "Harmony Max",
-      "suspected_term": "Howard Marks",
-      "timestamp": "[47:13]"
     }
   ],
   "sections": [

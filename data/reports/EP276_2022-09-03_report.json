@@ -89,24 +89,6 @@
       "timestamp": "00:46"
     },
     {
-      "note": "ASR 將輝達 Hopper 架構 H100 誤聽為「A7100 Harper架構」，依前文 A100/H100 與台積電 N4 製程推斷為 H100 (Hopper 架構)，建議複核。",
-      "raw_term": "A7100 Harper架構",
-      "suspected_term": "H100 (Hopper 架構)",
-      "timestamp": "17:38"
-    },
-    {
-      "note": "ASR 將 GAA（環繞式閘極）製程與 EDA Tool 誤聽為 GA 與 EDA2，依上下文 2nm/3nm 與 IC 設計上游軟體可推斷，列入供複核。",
-      "raw_term": "GA的EDA2",
-      "suspected_term": "GAA 的 EDA Tool",
-      "timestamp": "18:19"
-    },
-    {
-      "note": "低信心詞彙 HE(0.002) 與 [19:55] HE(0.011)，依前後文與 A100 並舉可確認為輝達高階 AI 晶片 H100。",
-      "raw_term": "HE100",
-      "suspected_term": "H100",
-      "timestamp": "19:32"
-    },
-    {
       "note": "聽眾提問署名與開頭諧音梗，無法從上下文確認原字（如胡偉大／虎尾大、元大／遠大王陽明等）。",
       "raw_term": "胡偉大GH、元大王陽明",
       "suspected_term": "聽眾暱稱待確認原字",

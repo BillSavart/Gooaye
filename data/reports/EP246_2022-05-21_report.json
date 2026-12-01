@@ -66,82 +66,16 @@
   ],
   "review_terms": [
     {
-      "note": "業配課程名稱與講者姓名字詞同音誤辨，應為「風林火山、劉必榮的致勝談判思維課」（知識衛星線上課程）。",
-      "raw_term": "風鈴火山、劉碧蓉的至聖談判思維課",
-      "suspected_term": "風林火山、劉必榮的致勝談判思維課",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "課程企業授課名單中的外送平台名稱同音誤辨，疑似為 foodpanda。",
-      "raw_term": "FUPENDA",
-      "suspected_term": "foodpanda",
-      "timestamp": "[00:37]"
-    },
-    {
-      "note": "聯準會聖路易聯準銀行總裁名稱音譯誤辨（後段 [09:06] 亦誤辨為 Bowler）。",
-      "raw_term": "Bollard",
-      "suspected_term": "Bullard（James Bullard）",
-      "timestamp": "[02:03]"
-    },
-    {
-      "note": "創投機構 a16z 與合夥人 Marc Andreessen 名稱誤辨。",
-      "raw_term": "A0C的Mark Andresen",
-      "suspected_term": "a16z 的 Marc Andreessen",
-      "timestamp": "[04:54]"
-    },
-    {
-      "note": "低信心片段提示詞，描述 2007-2008 金融海嘯時期企業連帶放無薪假，疑似「連帶／聯動在放一些無薪假」。",
-      "raw_term": "聯動在拿一些無薪假",
-      "suspected_term": "連帶／聯動在放一些無薪假",
-      "timestamp": "[05:56]"
-    },
-    {
-      "note": "低信心片段「已經跌滿半年了」所在段落，形容美股緩步陰跌走勢的同音詞。",
-      "raw_term": "臨時盤",
-      "suspected_term": "凌遲盤",
-      "timestamp": "[13:48]"
-    },
-    {
       "note": "提到身家好幾億仍開槓桿爆掉的投資人物，音近 Archegos 創辦人 Bill Hwang，或為台股某知名市場人物，需人工回聽確認。",
       "raw_term": "彪晃",
       "suspected_term": "Bill Hwang（或台灣特定期貨／市場人物）",
       "timestamp": "[28:33]"
     },
     {
-      "note": "低信心片段提示詞，前後對照聽眾暱稱應為「股海小魯哥」與「資深老股民老爸（或柯爸）」。",
-      "raw_term": "私生老股民哥爸 / 海小魯哥",
-      "suspected_term": "資深老股民老爸 / 股海小魯哥",
-      "timestamp": "[29:49]"
-    },
-    {
-      "note": "美國券商名稱簡稱，推測為 Firstrade（FT）與 Charles Schwab 嘉信理財（CS）。",
-      "raw_term": "FT或是CS",
-      "suspected_term": "Firstrade (FT) 或是 Charles Schwab (CS)",
-      "timestamp": "[36:15]"
-    },
-    {
-      "note": "聽眾提問原句有 SVXY，主委唸讀段落被 ASR 辨識漏掉字首 S 成為 VXY（放空波動率應指 SVXY）。",
-      "raw_term": "放空波動率的VXY",
-      "suspected_term": "放空波動率的 SVXY",
-      "timestamp": "[45:06]"
-    },
-    {
-      "note": "引述塔雷伯（Nassim Taleb，ASR「塔利波」）著作觀念的英文術語音譯誤辨。",
-      "raw_term": "FedTel",
-      "suspected_term": "Fat Tail（肥尾效應）",
-      "timestamp": "[46:58]"
-    },
-    {
       "note": "極低信心片段（謝 0.0 / 龍 0.007），講者當時在列舉與謝祖武、謝震武相似的姓謝知名藝人或代言人（如謝承均等），無法由上下文百分百確認，需人工回聽確認。",
       "raw_term": "謝聖龍",
       "suspected_term": "謝祖武／謝震武或某位姓謝藝人（待回聽確認）",
       "timestamp": "[49:59]"
-    },
-    {
-      "note": "低信心片段「不大太關係」所在段落，估值模型與機構名詞之同音誤辨。",
-      "raw_term": "4PE / 4PS / 受請業者",
-      "suspected_term": "Forward PE / Forward PS / 壽險業者",
-      "timestamp": "[52:53]"
     }
   ],
   "sections": [

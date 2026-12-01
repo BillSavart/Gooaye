@@ -87,40 +87,10 @@
       "timestamp": "[13:10]"
     },
     {
-      "note": "低信心詞（B 0.153 / one 0.078 / cos 0.002），依前後文描述伺服器材料成本與輝達拿走七至八成費用推斷，應為「BOM cost」。",
-      "raw_term": "Bonecos",
-      "suspected_term": "BOM cost",
-      "timestamp": "[19:50]"
-    },
-    {
-      "note": "亞馬遜自研晶片部門，依語境推測應為「Annapurna」（Annapurna Labs）的音譯誤辨。",
-      "raw_term": "Anna Perna",
-      "suspected_term": "Annapurna（亞馬遜 Annapurna Labs）",
-      "timestamp": "[21:50]"
-    },
-    {
-      "note": "結合股票代號 5274 與產品描述，確為台灣遠端伺服器管理晶片廠「信驊 (5274)」及其主力晶片「BMC / mini BMC」，此處為 ASR 同音誤聽。",
-      "raw_term": "5274 信華 / BNC / mini BNC",
-      "suspected_term": "5274 信驊 / BMC / mini BMC",
-      "timestamp": "[23:30]"
-    },
-    {
       "note": "語境為明年伺服器市場成長趨勢（「今年就是一個 dip，明年就是開始 G3 成長」），無法從字面百分百確定原詞是「繼續成長」、「急遽成長」或特定英文縮寫，建議人工回聽確認。",
       "raw_term": "G3成長",
       "suspected_term": "繼續成長 / 急遽成長",
       "timestamp": "[25:05]"
-    },
-    {
-      "note": "結合後段 [36:25] 提及的「Stanley Drucker Miller」，高度推測兩處皆指傳奇投資人「Stanley Druckenmiller」，但 [31:35] 單獨唸為 Jack Miller，仍列供確認。",
-      "raw_term": "Jack Miller",
-      "suspected_term": "Stanley Druckenmiller",
-      "timestamp": "[31:35]"
-    },
-    {
-      "note": "低信心詞（失 0.001），依遊戲脈絡與哥德種族兵海特性，應指即時戰略遊戲《世紀帝國》與「狂噴/勁噴」兵力。",
-      "raw_term": "失憶帝國 / 緊噴",
-      "suspected_term": "世紀帝國 / 狂噴（勁噴）",
-      "timestamp": "[33:06]"
     },
     {
       "note": "聽眾 ID 與二次元《白色相簿2》梗詞「白學家」之 ASR 音譯，原 ID 拼寫建議核對。",
@@ -133,18 +103,6 @@
       "raw_term": "頂天立地正氣難 / 苗栗出好損 / 月母好正氣掛號小我兩歲諾亞好待",
       "suspected_term": "頂天立地真氣男（或正氣男） / 苗栗出好筍 / 岳母好正（括號小我兩歲）諾亞好呆",
       "timestamp": "[35:12]"
-    },
-    {
-      "note": "結合當時台灣網路課程業配脈絡，推測皆為 YouTuber「Joeman」之誤辨。",
-      "raw_term": "9man / 酒麵",
-      "suspected_term": "Joeman",
-      "timestamp": "[35:45]"
-    },
-    {
-      "note": "提及避險基金經理人 Bill Ackman 募資工具，金融專有名詞應為「SPAC（特殊目的收購公司）」。",
-      "raw_term": "SPEC",
-      "suspected_term": "SPAC",
-      "timestamp": "[36:40]"
     },
     {
       "note": "低信心詞（Big 0.0），為聽眾暱稱與招呼語，無法確定「我大想啦」是否為「我大翔啦」或「我想說啦」等詞彙。",

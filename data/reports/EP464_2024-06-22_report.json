@@ -127,58 +127,16 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "語境為 AMD 緊跟在後當稱職第二名，應為「黃仁勳」或「黃董」之 ASR 誤聽。",
-      "raw_term": "荒泉",
-      "suspected_term": "黃仁勳（或黃董）",
-      "timestamp": "[11:13]"
-    },
-    {
-      "note": "語境為與 AMD 競爭 AI 加速器第二名的產品線，應為 Intel Gaudi 系列。",
-      "raw_term": "Intel的高低",
-      "suspected_term": "Intel 的 Gaudi",
-      "timestamp": "[11:22]"
-    },
-    {
-      "note": "低信心片段提示詞（Mic, 0.0），語境為微軟自研伺服器 CPU 與 AI ASIC 晶片，高度疑似 Cobalt 與 Maia。",
-      "raw_term": "Microsoft的Kobo, 加Mic",
-      "suspected_term": "Microsoft 的 Cobalt 與 Maia",
-      "timestamp": "[12:30]"
-    },
-    {
-      "note": "語境為網卡領域的自主設計方案，應為 SmartNIC。",
-      "raw_term": "Smonic",
-      "suspected_term": "SmartNIC",
-      "timestamp": "[13:16]"
-    },
-    {
-      "note": "語境前後在對比微軟與 Meta 的自研架構（以 FPGA 做網卡替代方案），「Wire」極可能為「微軟」或「Azure」之誤辨。",
-      "raw_term": "以Wire來講",
-      "suspected_term": "以微軟（或 Azure）來講",
-      "timestamp": "[13:20]"
-    },
-    {
       "note": "語境為輝達要求客戶連同伺服器後端骨幹與整套機櫃一起採購，「Country」無法從上下文 100% 確定原詞，建議回聽確認。",
       "raw_term": "Backbone, 就是Country的部分",
       "suspected_term": "Backbone / Gantry（或機櫃互連架構，待確認）",
       "timestamp": "[13:34]"
     },
     {
-      "note": "語境為美股資安/SaaS 軟體持股，與 Adobe 並列提及，應為 CrowdStrike (CRWD)。",
-      "raw_term": "Cross-Trade",
-      "suspected_term": "CrowdStrike",
-      "timestamp": "[19:03]"
-    },
-    {
       "note": "語境為台灣資訊服務與軟體代理商，與零壹、邁達特並列，「微創軟體」應為「緯創軟體（緯軟）」，建議回聽確認。",
       "raw_term": "零一，微創軟體麥達特",
       "suspected_term": "零壹 (3029)、緯創軟體/緯軟 (4953)、邁達特 (6112)",
       "timestamp": "[22:18]"
-    },
-    {
-      "note": "語境為與 Instagram 直接連動的社群平台。",
-      "raw_term": "FREDs",
-      "suspected_term": "Threads",
-      "timestamp": "[46:55]"
     }
   ],
   "sections": [

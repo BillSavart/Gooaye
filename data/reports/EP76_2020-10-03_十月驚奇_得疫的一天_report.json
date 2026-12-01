@@ -61,46 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "低信心詞 (DAY: 0.242)，日系快配眼鏡品牌，創辦人為田中修志，正確品牌名稱應為 OWNDAYS。",
-      "raw_term": "ONDAYS",
-      "suspected_term": "OWNDAYS",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "語境為「台北市議員」與 YouTube「史上最恥 Q&A」，應為時任台北市議員邱威傑（呱吉）之同音誤辨。",
-      "raw_term": "邱薇潔",
-      "suspected_term": "邱威傑（呱吉）",
-      "timestamp": "03:18"
-    },
-    {
-      "note": "低信心詞 (13: 0.17 / 0.005)，語境為 Bethesda 於 2019 年發表串流技術 Orion 並以 Doom 實測的場合，應為「2019 E3」電玩展。",
-      "raw_term": "201913",
-      "suspected_term": "2019 E3",
-      "timestamp": "05:18"
-    },
-    {
-      "note": "語境為 ZeniMax Media / Bethesda 旗下知名遊戲 IP，應為《上古卷軸》（The Elder Scrolls）；另同段提及《毀滅公爵》亦可能是口誤或誤辨《毀滅戰士》（Doom）。",
-      "raw_term": "Other Scroll",
-      "suspected_term": "The Elder Scrolls（上古卷軸）",
-      "timestamp": "06:16"
-    },
-    {
       "note": "逐字稿為「Sony，就是SME」，在遊戲串流產業語境下應指索尼互動娛樂 SIE（Sony Interactive Entertainment），建議回聽確認。",
       "raw_term": "SME",
       "suspected_term": "SIE（Sony Interactive Entertainment）",
       "timestamp": "07:16"
-    },
-    {
-      "note": "低信心詞 (11: 0.15)，語境為英國首相 Boris Johnson 確診時英國主要股價指數跌幅，應為英國富時指數 FTSE 100 與 FTSE 250。",
-      "raw_term": "-1100 / -250",
-      "suspected_term": "FTSE 100 / FTSE 250",
-      "timestamp": "10:46"
-    },
-    {
-      "note": "語境為「我有寫在果然上面」，應為寫在「股癌」社群粉專上，屬同音誤辨。",
-      "raw_term": "果然",
-      "suspected_term": "股癌",
-      "timestamp": "19:18"
     },
     {
       "note": "聽眾提問原意為是否全部轉為「ETF 還是股票」（或「ETF 跟股票」），「ETL翻」為高機率 ASR 誤聽，建議回聽確認。",

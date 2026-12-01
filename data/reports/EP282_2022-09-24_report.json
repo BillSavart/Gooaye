@@ -102,70 +102,10 @@
       "timestamp": "[01:17]"
     },
     {
-      "note": "樂天桃猿投手、綽號「鄉長」，ASR 同音誤辨。",
-      "raw_term": "陳宇勳",
-      "suspected_term": "陳禹勳",
-      "timestamp": "[01:36]"
-    },
-    {
       "note": "請主委錄影片給林哲瑄的棒球界人士，待回聽確認姓名是否為「周磊」。",
       "raw_term": "周瑞",
       "suspected_term": "周磊",
       "timestamp": "[01:58]"
-    },
-    {
-      "note": "中職富邦悍將外野手（此前於球場滑倒受傷引發全台討論），ASR 同音誤辨。",
-      "raw_term": "林哲軒",
-      "suspected_term": "林哲瑄",
-      "timestamp": "[02:01]"
-    },
-    {
-      "note": "與「炸裂陳子豪」應援曲相關的知名啦啦隊員，ASR 同音誤辨。",
-      "raw_term": "君君",
-      "suspected_term": "峮峮",
-      "timestamp": "[03:03]"
-    },
-    {
-      "note": "FedEx 三大營運部門（Ground / Freight / Express）之一，ASR 誤辨為 Fresh。",
-      "raw_term": "Fresh Segment",
-      "suspected_term": "Freight Segment",
-      "timestamp": "[08:00]"
-    },
-    {
-      "note": "後文立即解釋為「燃油附加費」，屬英文專有名詞 ASR 誤聽。",
-      "raw_term": "Fuse or Charge",
-      "suspected_term": "Fuel Surcharge",
-      "timestamp": "[08:21]"
-    },
-    {
-      "note": "半導體晶圓代工產能利用率，ASR 同音誤辨。",
-      "raw_term": "價重率",
-      "suspected_term": "稼動率",
-      "timestamp": "[10:09]"
-    },
-    {
-      "note": "指台積電部分製程節點（Node）已空出產能，ASR 誤聽為 NOT。",
-      "raw_term": "NOT",
-      "suspected_term": "Node",
-      "timestamp": "[10:19]"
-    },
-    {
-      "note": "指聯準會利率預測點陣圖（Dot Plot），於 [11:36]、[11:55]、[12:12]、[26:23] 多處出現音近誤辨。",
-      "raw_term": "點證圖 / Dubplot / Dopplot",
-      "suspected_term": "點陣圖 / Dot Plot",
-      "timestamp": "[11:36]"
-    },
-    {
-      "note": "聯準會主席鮑威爾（Jerome Powell），ASR 音近誤辨。",
-      "raw_term": "高威爾",
-      "suspected_term": "鮑威爾 (Powell)",
-      "timestamp": "[12:55]"
-    },
-    {
-      "note": "多次誤聽為「烏鴉戰爭」（[19:27] 後段有正確辨識為烏俄戰爭）。",
-      "raw_term": "烏鴉戰爭",
-      "suspected_term": "烏俄戰爭",
-      "timestamp": "[13:10]"
     },
     {
       "note": "低信心片段，前後文在談台灣電子業景氣變差，待回聽確認原詞是否為電腦資訊產品或電子類產品。",
@@ -174,58 +114,10 @@
       "timestamp": "[22:11]"
     },
     {
-      "note": "經濟史中聯準會前主席 Paul Volcker 鐵腕升息抗通膨的時期，ASR 誤聽為 Vulcan。",
-      "raw_term": "Vulcan moment",
-      "suspected_term": "Volcker moment",
-      "timestamp": "[23:39]"
-    },
-    {
-      "note": "於 [23:54] 至 [24:41] 重複出現五次（含低信心提示片段），語境為原物料價格相較去年同期的年增率比較。",
-      "raw_term": "伊朗伊爾",
-      "suspected_term": "Year-over-Year (YoY)",
-      "timestamp": "[23:54]"
-    },
-    {
-      "note": "「以個股作為本體去看」的由下而上投資分析法，ASR 音近誤辨。",
-      "raw_term": "ButtonUp",
-      "suspected_term": "Bottom-Up",
-      "timestamp": "[26:37]"
-    },
-    {
-      "note": "台股電子紙龍頭、價值投資常見標的，ASR 同音誤辨。",
-      "raw_term": "元鈦",
-      "suspected_term": "元太 (8069)",
-      "timestamp": "[29:53]"
-    },
-    {
-      "note": "Podcast《台灣通勤第一品牌》三位主持人，ASR 同音誤辨。",
-      "raw_term": "臺通城城佳倫和A",
-      "suspected_term": "台通 誠誠、家倫、何A",
-      "timestamp": "[30:05]"
-    },
-    {
-      "note": "前文提及樂天桃猿開球時見到的知名啦啦隊員，ASR 同音誤辨。",
-      "raw_term": "林鄉",
-      "suspected_term": "林襄",
-      "timestamp": "[32:07]"
-    },
-    {
-      "note": "橋水基金 Ray Dalio 著名的全天候投資組合，後文 30/40/15/7.5/7.5 與五檔 ETF 代號皆完全相符。",
-      "raw_term": "歐維德Portfolio",
-      "suspected_term": "All Weather Portfolio",
-      "timestamp": "[32:36]"
-    },
-    {
       "note": "「之前那個什麼飛簽物的老闆，然後他怪給理專」，疑似特定新聞人物或公司名稱誤聽，無法由上下文確定。",
       "raw_term": "飛簽物",
       "suspected_term": "待確認（新聞事件或人物名稱）",
       "timestamp": "[43:02]"
-    },
-    {
-      "note": "前文提及「女友很會煮飯、學炒飯」，應為台灣名廚阿基師，ASR 同音誤辨。",
-      "raw_term": "阿吉斯",
-      "suspected_term": "阿基師",
-      "timestamp": "[47:56]"
     }
   ],
   "sections": [

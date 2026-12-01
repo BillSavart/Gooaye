@@ -81,70 +81,16 @@
   ],
   "review_terms": [
     {
-      "note": "前文皆提及兒子對寵物狗「Choco」爆粗口，此處「看到秋冠就說」極可能為 Choco 之語音辨識誤聽。",
-      "raw_term": "秋冠",
-      "suspected_term": "Choco",
-      "timestamp": "04:55"
-    },
-    {
-      "note": "主持人形容股友操作輝達選擇權獲利達天文數字時稱「是不是什麼90位數，是更高的一個數字」，疑為「九、十位數」或口誤導致之誤辨。",
-      "raw_term": "90位數",
-      "suspected_term": "九、十位數",
-      "timestamp": "10:02"
-    },
-    {
-      "note": "與安森美、英飛凌、德州儀器並列討論大型車用 IDM 廠，應為 NXP（恩智浦）音譯同音誤辨。",
-      "raw_term": "安芝普",
-      "suspected_term": "恩智浦 (NXP)",
-      "timestamp": "12:28"
-    },
-    {
-      "note": "前後文討論油電混合車相關功率元件與 MOSFET 廠，應為 IGBT 廠之誤聽。",
-      "raw_term": "GPT廠",
-      "suspected_term": "IGBT廠",
-      "timestamp": "12:46"
-    },
-    {
-      "note": "討論台積電先進封裝與後續往 SOIC 發展，為 CoWoS 之語音誤寫。",
-      "raw_term": "COWAS",
-      "suspected_term": "CoWoS",
-      "timestamp": "16:40"
-    },
-    {
-      "note": "討論封裝技術、取代光通訊 pluggable 模組與拉光纖需求，於 19:40-21:20 及 27:15 皆指 CPO（共同封裝光學）。",
-      "raw_term": "CPU",
-      "suspected_term": "CPO（共同封裝光學）",
-      "timestamp": "19:40"
-    },
-    {
       "note": "分析 CPO 實質受惠供應鏈，OSET 應為 OSAT（專業封測代工），而「接人代工廠」疑為「晶圓代工廠」或「接單代工廠」，建議回聽確認。",
       "raw_term": "OSET跟接人代工廠",
       "suspected_term": "OSAT 與晶圓代工廠",
       "timestamp": "20:39"
     },
     {
-      "note": "與 Confluent 並列舉例既有軟體整合商將 AI 納入產品組合，應為 Palantir 旗下 Ontology 平台。",
-      "raw_term": "Panetti的Ontology",
-      "suspected_term": "Palantir 的 Ontology",
-      "timestamp": "30:01"
-    },
-    {
       "note": "聽眾提及曾錄製主持人彈鋼琴影片的朋友綽號，無法由上下文完全確定用字，推測可能為「當沖權」或人名綽號。",
       "raw_term": "當充全",
       "suspected_term": "當沖權（友人綽號）",
       "timestamp": "36:56"
-    },
-    {
-      "note": "聽眾推薦內湖新開業的兒童職能治療診所，寓意小木偶蛻變成小男孩，應為「皮諾丘」，需確認診所實際招牌用字。",
-      "raw_term": "皮諾球",
-      "suspected_term": "皮諾丘",
-      "timestamp": "40:42"
-    },
-    {
-      "note": "聽眾推薦講述「婦女/父女」生命階段與後勁的電影，極可能為知名電影《日麗》(Aftersun) 之同音誤辨。",
-      "raw_term": "日曆",
-      "suspected_term": "《日麗》(Aftersun)",
-      "timestamp": "48:18"
     }
   ],
   "sections": [

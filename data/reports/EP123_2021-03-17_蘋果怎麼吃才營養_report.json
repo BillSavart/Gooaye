@@ -74,18 +74,6 @@
       "timestamp": "[23:14]"
     },
     {
-      "note": "上下文明確指美國集保中心，疑似口誤或 ASR 將 DTCC 辨識為 DDCC。",
-      "raw_term": "DDCC",
-      "suspected_term": "DTCC（美國存託信託及結算公司）",
-      "timestamp": "[31:53]"
-    },
-    {
-      "note": "低信心提示片段，上下文描述筆電進入成熟低毛利期如「秤斤論兩」在賣。",
-      "raw_term": "襯金潤良",
-      "suspected_term": "秤斤論兩",
-      "timestamp": "[26:17]"
-    },
-    {
       "note": "QA 提問聽眾 ID，ASR 可能將同音食物詞彙誤辨為財經字眼「憑證」。",
       "raw_term": "憑證魷魚",
       "suspected_term": "清蒸魷魚 / 平鎮魷魚（聽眾暱稱）",

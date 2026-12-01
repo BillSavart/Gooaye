@@ -61,40 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 辨識為英文 Cheers，實際為美妝保養品牌「契爾氏」（Kiehl's）。",
-      "raw_term": "Kiehl's Cheers",
-      "suspected_term": "Kiehl's 契爾氏",
-      "timestamp": "[00:02]"
-    },
-    {
       "note": "ASR 低信心詞（row: 0.041），語境為 iPad 平板可剪輯影音與遊玩/創作的應用程式，無法從上下文 100% 確定原詞為何（如某遊戲或繪圖軟體），保留原詞供回聽確認。",
       "raw_term": "Growl",
       "suspected_term": "（待確認遊戲或 App 名稱）",
       "timestamp": "[01:56]"
-    },
-    {
-      "note": "前後文皆在介紹 Facebook 視訊智慧螢幕「Portal」，此處為同音誤辨。",
-      "raw_term": "Polo",
-      "suspected_term": "Portal",
-      "timestamp": "[03:28]"
-    },
-    {
-      "note": "語境為「把辭呈幹在老闆臉上」，ASR 同音誤辨。",
-      "raw_term": "吃撐",
-      "suspected_term": "辭呈",
-      "timestamp": "[05:10]"
-    },
-    {
-      "note": "語境為上流哥板子上粉絲重壓航運股賺大錢，指「航海王」。",
-      "raw_term": "夯海王",
-      "suspected_term": "航海王",
-      "timestamp": "[06:08]"
-    },
-    {
-      "note": "語境為主持人談自己在台灣操作「供應鏈」個股的第二單加碼習慣。",
-      "raw_term": "供應店",
-      "suspected_term": "供應鏈",
-      "timestamp": "[15:09]"
     },
     {
       "note": "語境為最近找人錄製談論德州撲克節目的創作者或頻道名稱，無法從上下文 100% 確定原名，保留原詞供回聽確認。",
@@ -103,52 +73,10 @@
       "timestamp": "[21:35]"
     },
     {
-      "note": "指本節目名稱《股癌》，ASR 同音誤辨。",
-      "raw_term": "古外",
-      "suspected_term": "股癌",
-      "timestamp": "[23:19]"
-    },
-    {
-      "note": "指中國華融資產管理公司（對照 [12:24] 處的正確辨識「華融」）。",
-      "raw_term": "華龍",
-      "suspected_term": "華融",
-      "timestamp": "[28:53]"
-    },
-    {
-      "note": "ASR 低信心片段，語境為去年漲幅驚人的美國雲端軟體即服務「SaaS 公司」。",
-      "raw_term": "薩斯公司",
-      "suspected_term": "SaaS 公司",
-      "timestamp": "[36:00]"
-    },
-    {
-      "note": "兩處語境皆為與 P/S（股價營收比）並列比較的估值指標「P/E」（本益比），ASR 誤辨為 P1。",
-      "raw_term": "P1",
-      "suspected_term": "P/E",
-      "timestamp": "[36:56], [37:37]"
-    },
-    {
       "note": "語境為聽眾提及買過與「聯詠」並列的不會動股票及後續買進的「台新金（臺信金）」，疑似指「合庫（合庫金）」或「和碩」，無法 100% 確定原詞，保留供人工回聽確認；同段「臺信金」應為台新金，「還漲」應為緩漲。",
       "raw_term": "合售",
       "suspected_term": "合庫 / 和碩（待確認）",
       "timestamp": "[39:25], [39:42]"
-    },
-    {
-      "note": "語境為與聯茂、台光電並列的 CCL 銅箔基板廠「台燿」。",
-      "raw_term": "臺耀",
-      "suspected_term": "台燿",
-      "timestamp": "[43:58]"
-    },
-    {
-      "note": "語境為與「網通」族群並列的個股，當日「啟碁」強勢、「台揚」有主力硬拉與軋空味道。",
-      "raw_term": "啟機跟太陽",
-      "suspected_term": "啟碁跟台揚",
-      "timestamp": "[44:06]"
-    },
-    {
-      "note": "語境為整體「台股市場」，ASR 同音誤辨。",
-      "raw_term": "臺國市場",
-      "suspected_term": "台股市場",
-      "timestamp": "[44:35]"
     }
   ],
   "sections": [

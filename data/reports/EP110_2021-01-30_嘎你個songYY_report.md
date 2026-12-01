@@ -88,13 +88,3 @@
 | :--- | :--- | :--- | :--- |
 | [35:18] | 雙T | TSLA / TSM（或特定兩檔標的代稱） | 聽眾詢問「相信雙T的價值」，無法從上下文 100% 確定是指 TSLA / TSM 或其他兩檔 T 開頭美股，亦或 ASR 同音誤聽，保留原詞供確認。 |
 | [40:03] | 秋口 | 待確認（紅包袋相關名詞或 ASR 誤聽） | 聽眾提及《致富心態》贈品「秋口的紅包袋」，無法從上下文確認為特定聯名品牌、創作者或 ASR 誤聽，保留原詞供確認。 |
-| [21:28] | Side Tron | Citron（Citron Research） | ASR 低信心片段（S 0.193, ide 0.006, Tr 0.045），依上下文指著名做空機構 Citron Research，語音多處記為 Side Tron。 |
-| [19:23] | GMV事件 | GME 事件（GameStop） | ASR 低信心片段（V 0.026），語境明確為 GameStop（GME）事件，前文多處亦記為 GME。 |
-| [33:59] | 世新KY | 世芯-KY（3661） | 同音誤辨，語境為談論優質 KY 股代表，應為 ASIC 設計服務廠世芯-KY（3661）。 |
-| [20:03] | Cyan | Scion（Scion Asset Management） | 音譯拼寫誤差，語境為 Michael Burry 旗下的對沖基金 Scion Asset Management。 |
-| [20:08] | Charmis Palihapiti | Chamath Palihapitiya | 音譯拼寫誤差，語境為 Social Capital 創辦人 Chamath Palihapitiya（後文亦誤記為 Charmis Palihapitiya、Chelmas Palihapitiya）。 |
-| [24:35] | 富房VIX | 富邦VIX（00677U） | 台股 ETF 名稱同音誤辨，語境為標借費率喊到日息 4%~7% 之標的，應為富邦VIX（00677U）。 |
-| [25:01] | SPC | SPCE（Virgin Galactic） | 美股代號漏字，前文已說出 Virgin Galactic，其美股代號為 SPCE。 |
-| [38:56] | Trading Stop | Trailing Stop（移動停損／停利） | 英文財經術語 ASR 誤聽，語境為超短線投機應嚴格設定移動停損／停利。 |
-| [29:19] | 勸商 | 券商 | ASR 低信心片段（商 0.081 / 0.002），多處出現同音誤辨，依上下文皆為「券商」。 |
-| [14:04] | 肇事商 | 造市商（Market Maker） | 多處同音誤辨（[14:04]、[16:47]、[17:58]、[19:01]），依英文 Market Maker 與上下文皆為「造市商」。 |

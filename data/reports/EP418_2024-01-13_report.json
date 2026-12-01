@@ -97,100 +97,10 @@
       "timestamp": "05:26"
     },
     {
-      "note": "談論電腦 CPU/SoC 搭配 AI 運算及 AMD Phoenix 晶片時，應為神經網路處理器 NPU。",
-      "raw_term": "MPU",
-      "suspected_term": "NPU",
-      "timestamp": "11:19"
-    },
-    {
-      "note": "於 Google 現場問答聊完股價、RSU、展望後提到「問我要不要開感謝季殺小的」，可能為「感謝祭」或特定內部/粉絲活動梗。",
-      "raw_term": "感謝季",
-      "suspected_term": "感謝祭（或其他活動名詞）",
-      "timestamp": "23:12"
-    },
-    {
-      "note": "分析師 Stanley Druckenmiller（搭配 Bill Gross 與 Bill Ackman 討論美國公債操作）之音譯誤辨。",
-      "raw_term": "Dragon Miller",
-      "suspected_term": "Druckenmiller",
-      "timestamp": "30:20"
-    },
-    {
-      "note": "ASR 低信心詞提示，上下文為放空長債及關閉長債空單。",
-      "raw_term": "常在",
-      "suspected_term": "長債",
-      "timestamp": "30:27"
-    },
-    {
-      "note": "凱基證券官方選股下單 App 名稱。",
-      "raw_term": "隨身1策略",
-      "suspected_term": "隨身e策略",
-      "timestamp": "32:17"
-    },
-    {
-      "note": "提及國家級警報發射衛星事件上的英文單字（另將 Rocket 併提）。",
-      "raw_term": "MISO",
-      "suspected_term": "Missile",
-      "timestamp": "34:27"
-    },
-    {
-      "note": "對比「一坪20萬」與「一兩百萬」的高房價區域，高度疑似「信義區」之同音誤辨。",
-      "raw_term": "新地區",
-      "suspected_term": "信義區",
-      "timestamp": "36:25"
-    },
-    {
-      "note": "博通（Broadcom）CEO Hock Tan 之英文名字音譯誤聽。",
-      "raw_term": "huck",
-      "suspected_term": "Hock（Hock Tan）",
-      "timestamp": "37:32"
-    },
-    {
-      "note": "前句說明車用在 2023 年修正較慢，預期重回拉貨應為 2024 年第二季，此處疑似口誤或 ASR 辨識誤差。",
-      "raw_term": "2022第二季",
-      "suspected_term": "2024第二季",
-      "timestamp": "40:38"
-    },
-    {
-      "note": "前文剛提及「美光」財報很爛，此處應指美光（或記憶體）開始漲價。",
-      "raw_term": "美記",
-      "suspected_term": "美光",
-      "timestamp": "40:49"
-    },
-    {
-      "note": "與 Sapphire Rapids 並列之 Intel 伺服器處理器代號，應為 Emerald Rapids。",
-      "raw_term": "Amero Rapids",
-      "suspected_term": "Emerald Rapids",
-      "timestamp": "42:43"
-    },
-    {
-      "note": "描述外資機構於台股週三期貨結算時配合期貨與選擇權控盤的工具，應為「權值股」。",
-      "raw_term": "圈支股",
-      "suspected_term": "權值股",
-      "timestamp": "45:43"
-    },
-    {
-      "note": "ASR 低信心詞提示，在分點追蹤與聽眾稱呼語境中（「國外在買」、「國外大大」），實為主持人節目名稱「股癌」。",
-      "raw_term": "國外",
-      "suspected_term": "股癌",
-      "timestamp": "50:15"
-    },
-    {
       "note": "語境「買普瑞再加這個（安格），普瑞出掉自制有留」，極可能為「這隻有留」之同音誤聽，無法 100% 確認。",
       "raw_term": "自制",
       "suspected_term": "這隻（安格）",
       "timestamp": "50:48"
-    },
-    {
-      "note": "後文即接神盾集團、安國與安格，應指神盾董事長羅森洲（「神盾的羅董」誤聽為「深圳」）。",
-      "raw_term": "深圳的羅董",
-      "suspected_term": "神盾的羅董",
-      "timestamp": "51:25"
-    },
-    {
-      "note": "神盾集團旗下安國所併購之 IP 公司公開名稱應為「星河半導體」。",
-      "raw_term": "新河半導體",
-      "suspected_term": "星河半導體",
-      "timestamp": "51:29"
     }
   ],
   "sections": [

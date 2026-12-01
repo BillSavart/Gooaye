@@ -56,22 +56,10 @@
   ],
   "review_terms": [
     {
-      "note": "保養品成分，應為「菸鹼醯胺（維他命 B3）」。",
-      "raw_term": "菸鹼錫胺",
-      "suspected_term": "菸鹼醯胺",
-      "timestamp": "[00:20]"
-    },
-    {
-      "note": "BFAC 贊助商品組合名稱與「組合包」疑有 ASR 誤辨，建議人工核對商品原文。",
-      "raw_term": "菜肌毛孔控油組 / 足溫報",
-      "suspected_term": "敏弱/混合肌保養組合名稱 / 組合包",
-      "timestamp": "[01:02]"
-    },
-    {
-      "note": "語境為中國打壓瘋狂追星族與偶像文化，應為「飯圈」。",
-      "raw_term": "飯糰們",
-      "suspected_term": "飯圈們",
-      "timestamp": "[09:33]"
+      "note": "業配這一組保養品的完整名稱仍待核對。",
+      "raw_term": "菜肌毛孔控油組",
+      "suspected_term": "商品組合名稱（待確認）",
+      "timestamp": "[01:05]"
     },
     {
       "note": "語境為女性名牌包款，「薄金包」確定為愛馬仕柏金包；「勵志包」待回聽確認是否為「荔枝皮/荔枝包」或其他包款。",
@@ -80,88 +68,16 @@
       "timestamp": "[15:46]"
     },
     {
-      "note": "低信心提示字詞附近；語境為總部位於巴黎、旗下擁有 Gucci、Saint Laurent、Balenciaga 之精品集團。",
-      "raw_term": "Karin",
-      "suspected_term": "Kering（開雲集團）",
-      "timestamp": "[17:23]"
-    },
-    {
-      "note": "語境為瑞士鐘錶為主之精品集團（伯爵、江詩丹頓、朗格、卡地亞、IWC、萬寶龍），應為「歷峰集團（Richemont）」。",
-      "raw_term": "利豐集團，Richmond",
-      "suspected_term": "歷峰集團（Richemont）",
-      "timestamp": "[17:39]"
-    },
-    {
-      "note": "頂級瑞士腕錶品牌「江詩丹頓」同音誤聽。",
-      "raw_term": "薑絲丹頓",
-      "suspected_term": "江詩丹頓（Vacheron Constantin）",
-      "timestamp": "[17:42]"
-    },
-    {
-      "note": "後接中文「愛馬仕」，為法文發音轉寫誤差。",
-      "raw_term": "Ames",
-      "suspected_term": "Hermès（愛馬仕）",
-      "timestamp": "[18:43]"
-    },
-    {
-      "note": "低信心提示詞，著名鑽戒品牌「Tiffany & Co.」。",
-      "raw_term": "Tiffani",
-      "suspected_term": "Tiffany & Co.",
-      "timestamp": "[19:33]"
-    },
-    {
-      "note": "低信心提示詞（[21:18]、[21:59] 皆出現），語境明確為台積電產能與報價調漲。",
-      "raw_term": "經驗代工",
-      "suspected_term": "晶圓代工",
-      "timestamp": "[21:18]"
-    },
-    {
-      "note": "語境為授權金與權利金隨晶圓代工報價走高之族群，應為「IP 矽智財」。",
-      "raw_term": "IPC制裁",
-      "suspected_term": "IP 矽智財",
-      "timestamp": "[21:56]"
-    },
-    {
-      "note": "低信心提示詞，聯發科台股代號應為 2454，轉錄漏字。",
-      "raw_term": "254聯發科",
-      "suspected_term": "2454 聯發科",
-      "timestamp": "[22:18]"
-    },
-    {
-      "note": "IC 設計公司「瑞昱（2379）」同音字誤辨。",
-      "raw_term": "瑞玉",
-      "suspected_term": "瑞昱（2379）",
-      "timestamp": "[22:30]"
-    },
-    {
       "note": "「翔碩」可確認為祥碩（5269）；「新華」在 100% 台積電投片之 IC 設計股語境中疑為同音誤聽（可能為信驊 5274 或其他高價 IC 設計股），無法從上下文 100% 確定，建議人工回聽。",
       "raw_term": "新華跟跟翔碩",
       "suspected_term": "信驊（5274）？（待確認）與 祥碩（5269）",
       "timestamp": "[22:34]"
     },
     {
-      "note": "低信心提示詞附近；語境為馬來西亞設廠之日系被動元件大廠，應為「太陽誘電」與「村田（村田製作所）」。",
-      "raw_term": "太陽優電 / 春田",
-      "suspected_term": "太陽誘電 / 村田製作所",
-      "timestamp": "[25:42]"
-    },
-    {
-      "note": "語境為國巨對下游客戶降價，應為「通路商」。",
-      "raw_term": "通貨商",
-      "suspected_term": "通路商",
-      "timestamp": "[26:07]"
-    },
-    {
       "note": "語境談及 OnlyFans 先妥協後又取消禁止該類內容，依該事件應為「色情/成人內容」同音誤聽，建議確認。",
       "raw_term": "社群網站 / 社群內容",
       "suspected_term": "色情網站 / 色情內容",
       "timestamp": "[30:40]"
-    },
-    {
-      "note": "與 Zoom 並列之美股疫情居家受惠股，應為「Peloton」。",
-      "raw_term": "Paliton",
-      "suspected_term": "Peloton",
-      "timestamp": "[37:44]"
     },
     {
       "note": "美股代號連寫與拼寫誤差（蘋果應為 AAPL），中間「KO」是否為可口可樂或語音雜訊建議回聽確認。",
@@ -174,18 +90,6 @@
       "raw_term": "ALIMPRB",
       "suspected_term": "美股特別股代號（如 ALIN-PRB 等，待確認）",
       "timestamp": "[39:05]"
-    },
-    {
-      "note": "第 3 季財報旺季族群，「蘋概股」同音誤辨。",
-      "raw_term": "瓶蓋股",
-      "suspected_term": "蘋概股",
-      "timestamp": "[41:52]"
-    },
-    {
-      "note": "台股電子代工廠「英業達（2356）」同音誤辨。",
-      "raw_term": "音業達",
-      "suspected_term": "英業達（2356）",
-      "timestamp": "[42:23]"
     }
   ],
   "sections": [

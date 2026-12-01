@@ -106,30 +106,6 @@
   ],
   "review_terms": [
     {
-      "note": "同音誤辨；亦出現於 08:21「遊戲網」。",
-      "raw_term": "遊戲網卡",
-      "suspected_term": "遊戲王卡",
-      "timestamp": "05:06"
-    },
-    {
-      "note": "動漫《葬送的芙莉蓮》卡片收藏語境之同音誤辨（32:29 亦作「福利連」）。",
-      "raw_term": "福利聯",
-      "suspected_term": "芙莉蓮",
-      "timestamp": "05:49"
-    },
-    {
-      "note": "漏字誤辨，指 Trading Card Game 商店模擬遊戲名稱。",
-      "raw_term": "TCG Car Shop Simulator",
-      "suspected_term": "TCG Card Shop Simulator",
-      "timestamp": "06:23"
-    },
-    {
-      "note": "ARM 與高通授權爭議語境中之開源架構，多處（10:34、10:42、11:16、19:07）皆誤辨為 RiskFi。",
-      "raw_term": "RiskFi",
-      "suspected_term": "RISC-V",
-      "timestamp": "09:58"
-    },
-    {
       "note": "ASR 低信心詞提示（表 0.0, 樣 0.006），亦出現於 11:36、12:26、12:29，指 NVIDIA GB200 參考設計板卡，建議回聽確認原音。",
       "raw_term": "表樣卡",
       "suspected_term": "公版卡 / 標樣卡 / 樣板卡",
@@ -142,34 +118,10 @@
       "timestamp": "12:36"
     },
     {
-      "note": "ASR 低信心詞提示（14:45 夢 0.103, 程 0.0, 上 0.002），語意應為「在某種程度上」。",
-      "raw_term": "夢程上",
-      "suspected_term": "某程度上",
-      "timestamp": "14:45"
-    },
-    {
       "note": "供應鏈認證料件與參考設計語境，疑似將 AVL（Approved Vendor List）誤辨為 RV，建議回聽確認。",
       "raw_term": "RV",
       "suspected_term": "AVL (Approved Vendor List)",
       "timestamp": "15:09"
-    },
-    {
-      "note": "台積電（TSM）成熟製程節點語境之數字與單位誤辨。",
-      "raw_term": "289以上",
-      "suspected_term": "28奈米 (28nm) 以上",
-      "timestamp": "20:07"
-    },
-    {
-      "note": "前文討論德州儀器（TI）財報與 Q4 庫存狀況，疑似將「TI 的」連讀誤辨為 TIA。",
-      "raw_term": "TIA",
-      "suspected_term": "TI 的 (德州儀器)",
-      "timestamp": "23:18"
-    },
-    {
-      "note": "股市大盤指數與上漲 0.25% 語境，亦出現於 26:37、26:42，為同音誤辨。",
-      "raw_term": "跪滿",
-      "suspected_term": "櫃買 (櫃買指數)",
-      "timestamp": "25:56"
     },
     {
       "note": "聽眾留言搭配「光照尺寸夠大，股票番號英文加數字」之雙關語，無法從上下文 100% 確認原詞，建議回聽。",
@@ -178,52 +130,16 @@
       "timestamp": "29:56"
     },
     {
-      "note": "ASR 低信心詞提示（A 0.0, ID 0.147），聽眾對主持人的稱呼（節目他處亦誤辨為艾達、Alan、阿公）。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "36:23"
-    },
-    {
-      "note": "搭配「泛博通族群、Wi-Fi 7、網通標案」語境（亦出現於 39:05），指網通廠「智易」。",
-      "raw_term": "質疑",
-      "suspected_term": "智易",
-      "timestamp": "37:15"
-    },
-    {
       "note": "網通個股分析開頭之語音辨識失真片段，無法 100% 確認原詞，建議回聽。",
       "raw_term": "變爆排胎",
       "suspected_term": "變相報牌 / 邊報牌",
       "timestamp": "39:11"
     },
     {
-      "note": "ASR 低信心詞提示（41:27、41:47 之 E 均為低信心），指槓桿型（如 0050 正二）與反向型 ETF（如台灣 50 反一）。",
-      "raw_term": "正額 / 反移 / 反E",
-      "suspected_term": "正二 / 反一",
-      "timestamp": "41:27"
-    },
-    {
       "note": "聽眾祝福主持人未來能去看的對象或活動，上下文無法確認原詞，建議回聽。",
       "raw_term": "去看與其",
       "suspected_term": "待確認（疑為演唱會、展覽或藝人名稱）",
       "timestamp": "41:00"
-    },
-    {
-      "note": "搭配「正 500%」報酬率之聽眾持股回饋語境，同音誤辨。",
-      "raw_term": "揮打",
-      "suspected_term": "輝達 (NVIDIA)",
-      "timestamp": "44:40"
-    },
-    {
-      "note": "搭配 Justin Bieber 受害新聞事件之歐美娛樂語境，音譯同音字。",
-      "raw_term": "滴滴",
-      "suspected_term": "Diddy (吹牛老爹)",
-      "timestamp": "46:35"
-    },
-    {
-      "note": "搭配美國 AI 電力需求、老舊電網更新及類比 ABF 載板三雄之語境（48:07、49:18、49:33 均作中電），為同音誤辨。",
-      "raw_term": "中電族群",
-      "suspected_term": "重電族群",
-      "timestamp": "47:50"
     }
   ],
   "sections": [

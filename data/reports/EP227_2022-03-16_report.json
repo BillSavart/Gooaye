@@ -76,70 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "低信心片段且疑似廣告品牌名誤辨，應確認是否為台灣洗護品牌「森歐黎漾 SAHOLEA」。",
-      "raw_term": "森歐里昂Sahoria",
-      "suspected_term": "森歐黎漾 SAHOLEA",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "洗護廣告語境，應為洗髮精常見訴求「無矽靈」。",
-      "raw_term": "無細菱",
-      "suspected_term": "無矽靈",
-      "timestamp": "[00:18]"
-    },
-    {
       "note": "「NOW Z 本身是他們家的用戶」語意不通順，疑為主委自稱（如「孟恭」或「MC」）之 ASR 誤聽。",
       "raw_term": "NOW Z",
       "suspected_term": "孟恭 / MC（待回聽確認）",
       "timestamp": "[00:54]"
-    },
-    {
-      "note": "折扣碼 GOOAYE 語境，明顯為節目名稱「股癌」之同音誤辨。",
-      "raw_term": "古來",
-      "suspected_term": "股癌",
-      "timestamp": "[01:08]"
-    },
-    {
-      "note": "遊戲《英雄聯盟》位置術語「Jungle」（打野）搭配「中路」之語境。",
-      "raw_term": "junko",
-      "suspected_term": "Jungle（打野）",
-      "timestamp": "[05:33]"
-    },
-    {
-      "note": "俄烏戰事最壞劇本語境，疑為「普丁丟核彈」之誤聽。",
-      "raw_term": "補丁中核彈",
-      "suspected_term": "普丁丟核彈",
-      "timestamp": "[06:04]"
-    },
-    {
-      "note": "討論橋水基金創辦人「Cash is trash」與看多中國，為 Ray Dalio 音譯。",
-      "raw_term": "打理由",
-      "suspected_term": "達里歐 (Ray Dalio)",
-      "timestamp": "[07:38]"
-    },
-    {
-      "note": "與「交易室的朋友」並列，討論市場殺盤原因，應為「法人圈」。",
-      "raw_term": "法輪圈",
-      "suspected_term": "法人圈",
-      "timestamp": "[12:35]"
-    },
-    {
-      "note": "選擇權賣方策略語境，「露一點破動率」應為「擼一點波動率」。",
-      "raw_term": "露一點破動率",
-      "suspected_term": "擼一點波動率",
-      "timestamp": "[15:02]"
-    },
-    {
-      "note": "提及「債券殖利率上升代表債價在殺」，為「殖利率」同音誤辨。",
-      "raw_term": "債券持續率",
-      "suspected_term": "債券殖利率",
-      "timestamp": "[15:15]"
-    },
-    {
-      "note": "倫敦金屬交易所 (LME) 事件與期貨交割語境，皆為「鎳 / 妖鎳 / 鎳期貨」之同音誤辨。",
-      "raw_term": "妙孽 / 妖孽 / 鑷鰭",
-      "suspected_term": "妖鎳 / 鎳期貨",
-      "timestamp": "[16:29]"
     },
     {
       "note": "說明 ETF/ETN 透過 AP 進行申購贖回與價差套利的機制，原詞可能為「許願池」或「蓄水池」或「申贖機制」，建議回聽確認。",
@@ -148,70 +88,10 @@
       "timestamp": "[16:59]"
     },
     {
-      "note": "討論財經媒體分析師在 Twitter 評論巴克萊未遞交 SEC 文件，應為「彭博 (Bloomberg) 分析師」。",
-      "raw_term": "蓬勃分析師",
-      "suspected_term": "彭博 (Bloomberg) 分析師",
-      "timestamp": "[17:41]"
-    },
-    {
-      "note": "低信心片段，討論青山控股與金屬交易所協調現貨交割事宜。",
-      "raw_term": "金屬價格所",
-      "suspected_term": "金屬交易所 (LME)",
-      "timestamp": "[19:23]"
-    },
-    {
       "note": "聽眾暱稱誤辨風險高，開頭又提到「微信轉帳300幫我離開香港」，不確定真實聽眾 ID（如「中和陳先生」、「中環陳先生」等）。",
       "raw_term": "綜合陳先生家",
       "suspected_term": "中環陳先生 / 中和陳先生（待確認）",
       "timestamp": "[29:12]"
-    },
-    {
-      "note": "筆電市佔率比較語境，與 HP 並列應為品牌「Dell」。",
-      "raw_term": "Dial HP",
-      "suspected_term": "Dell、HP",
-      "timestamp": "[29:23]"
-    },
-    {
-      "note": "討論 Chromebook 牽動台股筆電供應鏈，應為「NB 相關」。",
-      "raw_term": "NBA相關",
-      "suspected_term": "NB 相關",
-      "timestamp": "[29:59]"
-    },
-    {
-      "note": "低信心片段，全集多處「愛大 / Aida」實為主委暱稱「癌大」。",
-      "raw_term": "Aida / 愛大",
-      "suspected_term": "癌大",
-      "timestamp": "[31:48]"
-    },
-    {
-      "note": "低信心片段，指 NBA 聖安東尼奧馬刺隊總教練 Gregg Popovich。",
-      "raw_term": "PO PO",
-      "suspected_term": "Popovich（波波維奇）",
-      "timestamp": "[37:13]"
-    },
-    {
-      "note": "討論史上最大單一基金爆倉虧損事件，指 Archegos Capital 創辦人 Bill Hwang。",
-      "raw_term": "彪晃",
-      "suspected_term": "Bill Hwang",
-      "timestamp": "[37:58]"
-    },
-    {
-      "note": "Server 組裝代工分割前例語境，指「緯創 (3231) 分割緯穎 (6669)」。",
-      "raw_term": "偽創 / 微影",
-      "suspected_term": "緯創 / 緯穎",
-      "timestamp": "[40:06]"
-    },
-    {
-      "note": "搭配徐秀蘭、太陽能與環球晶語境，應為「中美晶 (5483)」及旗下「茂矽 (2342)、朋程 (8255)、宏捷科 (8086)」。另 [42:49]「4G迎來轉單」建議一併確認是否為「4G PA」或「5G」。",
-      "raw_term": "中美金 / 茂熙 / 鵬城 / 宏傑克",
-      "suspected_term": "中美晶 / 茂矽 / 朋程 / 宏捷科",
-      "timestamp": "[42:25]"
-    },
-    {
-      "note": "討論西德州原油期貨實物交割地點，應為美國奧克拉荷馬州「庫欣 (Cushing)」，且後文「實務/食物交割」皆為「實物交割」（46:06 為低信心片段）。",
-      "raw_term": "酷刑交割 / 食物交割 / 實務交割",
-      "suspected_term": "庫欣 (Cushing) 交割 / 實物交割",
-      "timestamp": "[45:14]"
     }
   ],
   "sections": [

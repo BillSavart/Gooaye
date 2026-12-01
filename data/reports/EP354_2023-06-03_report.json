@@ -101,12 +101,6 @@
   ],
   "review_terms": [
     {
-      "note": "主持人原話為 NordVPN 威脅防護英文功能名稱，應為 Threat Protection，ASR 辨識為 Flat Protection。",
-      "raw_term": "Flat Protection",
-      "suspected_term": "Threat Protection",
-      "timestamp": "00:26"
-    },
-    {
       "note": "ASR 低信心片段，過往股癌專屬優惠碼多為 gooaye，需人工確認本次是否為 gooaye 或 gooay1。",
       "raw_term": "gooay1",
       "suspected_term": "gooaye",
@@ -147,18 +141,6 @@
       "raw_term": "不愛洗羽毛",
       "suspected_term": "不愛惜羽毛",
       "timestamp": "43:08"
-    },
-    {
-      "note": "前文提及光收發模組、光纖接頭與「光電供封裝（光電共封裝）」，為 CPO (Co-Packaged Optics) 之同音誤辨。",
-      "raw_term": "CPU",
-      "suspected_term": "CPO",
-      "timestamp": "23:44"
-    },
-    {
-      "note": "語境為液體冷卻伺服器與 3M 停產氟化液（ASR 誤為「孵化液」），應為「浸沒式液冷」。",
-      "raw_term": "靜默式的夜冷",
-      "suspected_term": "浸沒式液冷",
-      "timestamp": "40:52"
     }
   ],
   "sections": [

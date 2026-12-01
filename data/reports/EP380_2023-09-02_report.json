@@ -66,24 +66,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 音近誤聽，上下文為博通（Broadcom）老闆，安華高出身並與台灣穩懋合作，[26:26] 亦再次出現。",
-      "raw_term": "HUK",
-      "suspected_term": "Hock（Hock Tan / 陳福陽）",
-      "timestamp": "[26:12]"
-    },
-    {
-      "note": "上下文提及「新人殺手」與博通安華高持股合作，應指穩懋 (3105) 與董事長陳進財；同段「社評」應為「射頻 (RF)」。",
-      "raw_term": "文貌 / 陳靜才 / 社評",
-      "suspected_term": "穩懋 / 陳進財 / 射頻",
-      "timestamp": "[26:26]"
-    },
-    {
-      "note": "上下文為 Marvell 協助 AWS 開發客製化晶片之部門與先進封裝技術；同段「放兩個」疑為「放量了」。",
-      "raw_term": "Anapurna / COWAS",
-      "suspected_term": "Annapurna（Annapurna Labs）/ CoWoS",
-      "timestamp": "[26:55]"
-    },
-    {
       "note": "對比海外博通與 Marvell，指台灣亦有一家頂尖的 ASIC 代客設計大廠，目前較被市場聚焦中小型業者所忽略，音近台股俗稱「發哥」之聯發科，建議回聽確認。",
       "raw_term": "Fargo",
       "suspected_term": "發哥（聯發科 MediaTek）",
@@ -108,22 +90,10 @@
       "timestamp": "[36:58]"
     },
     {
-      "note": "聽眾 ID「用專角漆看起來兩光兩光」，疑為同音字誤辨，建議核對原文留言。",
-      "raw_term": "用專角漆",
-      "suspected_term": "用磚角砌",
-      "timestamp": "[41:52]"
-    },
-    {
       "note": "討論特斯拉供應鏈難以拆解時出現「想要去了解，他多久的相關供應鏈到底有誰」，語意不通順，建議回聽確認原詞。",
       "raw_term": "他多久的相關供應鏈",
       "suspected_term": "他多做的 / 更多的相關供應鏈",
       "timestamp": "[15:43]"
-    },
-    {
-      "note": "低信心片段 [02:22] 標註「板(0.0)」，上下文為華航台北直飛羅馬航班，已由語境確認為「班機」。",
-      "raw_term": "板機",
-      "suspected_term": "班機",
-      "timestamp": "[02:13]"
     }
   ],
   "sections": [

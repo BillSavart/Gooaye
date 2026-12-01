@@ -102,52 +102,10 @@
       "timestamp": "[00:08]"
     },
     {
-      "note": "優惠碼同音誤辨，由上下文節目名稱可確定為「股癌500」。",
-      "raw_term": "谷癌500",
-      "suspected_term": "股癌500",
-      "timestamp": "[01:09]"
-    },
-    {
-      "note": "微風南山高樓層法式餐廳，主廚為 Josh，ASR 誤辨為 Mira Wynn，實應為 MiraWan。",
-      "raw_term": "Mira Wynn",
-      "suspected_term": "MiraWan",
-      "timestamp": "[04:25]"
-    },
-    {
-      "note": "微風南山高空牛排館，ASR 拼寫誤辨，應為 Smith & Wollensky。",
-      "raw_term": "Smith Walensky",
-      "suspected_term": "Smith & Wollensky",
-      "timestamp": "[04:48]"
-    },
-    {
       "note": "提及台南出身的蘇姿丰與黃仁勳人文薈萃，ASR 轉寫為「和拳堂」，推測可能是「喝全糖」（台南喝全糖梗）或其他詞彙，無法從上下文 100% 確定，需人工回聽確認。",
       "raw_term": "和拳堂",
       "suspected_term": "喝全糖",
       "timestamp": "[12:55]"
-    },
-    {
-      "note": "低信心片段提示詞彙，應為「蘇姿丰」（AMD 執行長）與「麻省理工」（MIT）。",
-      "raw_term": "蘇資豐 / 麻生理工",
-      "suspected_term": "蘇姿丰 / 麻省理工",
-      "timestamp": "[13:09]"
-    },
-    {
-      "note": "低信心片段提示詞彙，「追幾單」依上下文庫存砍過頭之語境應為「追急單」。",
-      "raw_term": "追幾單",
-      "suspected_term": "追急單",
-      "timestamp": "[15:52]"
-    },
-    {
-      "note": "指高通與聯發科天璣 9000 對標之旗艦晶片，ASR 誤辨為 Agent1，應為「8 Gen 1」（Snapdragon 8 Gen 1）。",
-      "raw_term": "Agent1",
-      "suspected_term": "8 Gen 1（Snapdragon 8 Gen 1）",
-      "timestamp": "[18:45]"
-    },
-    {
-      "note": "低信心片段提示，主持人先說「PA的部分」隨即修正為「PMIC的部分」，屬口誤自正（非 PA 族群，指電源管理 IC）。",
-      "raw_term": "PA的部分就是PMIC的部分一樣",
-      "suspected_term": "（口誤自正，實指 PMIC 部分）",
-      "timestamp": "[22:41]"
     },
     {
       "note": "指過往台灣金融/法律界盜賣股票等重大背信案，無法 100% 確定主持人口語原意是「理律事件」抑或某「理專事件」，保留供人工確認。",
@@ -156,22 +114,10 @@
       "timestamp": "[28:37]"
     },
     {
-      "note": "車用半導體語境，前後文談需求與價格變化，ASR 誤聽為 SP，實應為「ASP」（平均銷售單價）。",
-      "raw_term": "SP",
-      "suspected_term": "ASP（平均銷售單價）",
-      "timestamp": "[30:40]"
-    },
-    {
       "note": "香港知名保險公司列舉，「寶城」應為「保誠」（Prudential），「中立」可能是「宏利」（Manulife）或「忠意」（Generali）或「永明」等，無法 100% 確認第二家名稱，保留供確認。",
       "raw_term": "寶城中立",
       "suspected_term": "保誠、宏利（或忠意）",
       "timestamp": "[34:47]"
-    },
-    {
-      "note": "保單與投資報酬率試算語境，ASR 漏聽為 IR，實應為「IRR」（內部報酬率）。",
-      "raw_term": "IR",
-      "suspected_term": "IRR（內部報酬率）",
-      "timestamp": "[36:25]"
     },
     {
       "note": "聽眾留言提及於台南南區創業開的廣東粥店名，ASR 轉寫為「曾衛豪廣東州」，「廣東州」應為「廣東粥」，但店名音譯（「曾味好」、「真味好」或人名「曾衛豪」等）無法從上下文 100% 確認，需人工回聽確認。",

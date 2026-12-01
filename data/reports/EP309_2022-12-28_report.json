@@ -81,34 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "語境為航空特戰指揮部跳 C-130 運輸機與主副傘訓練，ASR 將「傘兵」誤辨為同音詞「散兵」（另有 [10:15] 低信心「跑去閃兵」結合上下文為「自願跑去傘兵」）。",
-      "raw_term": "散兵",
-      "suspected_term": "傘兵",
-      "timestamp": "[07:35]"
-    },
-    {
-      "note": "語境為屏東已拆除的傘訓營區，應指「大武營」而非「大五營」。",
-      "raw_term": "大五營",
-      "suspected_term": "大武營",
-      "timestamp": "[07:35]"
-    },
-    {
       "note": "低信心片段提示「梅雨」信心度極低(0.002)，後續 [08:50] 又轉寫為「梅域老師」。語境提及訓練較「洋派」，推測為軍中俗稱美軍協訓教官的「美語老師」，建議回聽確認。",
       "raw_term": "梅雨老師 / 梅域老師",
       "suspected_term": "美語老師",
       "timestamp": "[07:45]"
-    },
-    {
-      "note": "語境為特戰跳傘搭乘的軍用運輸機機型，應為 C-130。",
-      "raw_term": "C13棟",
-      "suspected_term": "C-130",
-      "timestamp": "[08:27]"
-    },
-    {
-      "note": "國防部長邱國正於軍中的俗稱應為「兩皮將軍」（重頭皮與草皮），此處 ASR 誤辨為同音「兩匹將軍」。",
-      "raw_term": "兩匹將軍",
-      "suspected_term": "兩皮將軍",
-      "timestamp": "[11:32]"
     },
     {
       "note": "低信心片段提示「重(0.002)」，語境「重人我是完全不相信他」與前段「單槓拉最多的就是他，重人就是他」，疑為「這種人」連音誤辨，建議回聽確認。",
@@ -117,40 +93,10 @@
       "timestamp": "[06:26]"
     },
     {
-      "note": "語境討論美股多空組合配置與避險 (Hedging)，為「Long/Short」之 ASR 誤聽。",
-      "raw_term": "Long Show",
-      "suspected_term": "Long/Short",
-      "timestamp": "[15:55]"
-    },
-    {
-      "note": "語境為加密貨幣挖礦晶片投片量受幣圈交易所爆雷衝擊，應為「Bitmain（比特大陸）」。",
-      "raw_term": "Bitman",
-      "suspected_term": "Bitmain (比特大陸)",
-      "timestamp": "[31:35]"
-    },
-    {
       "note": "前段說明總部位槓桿上限 150%-200% 與安全槓桿 1.2-1.3 倍，此處語句「我的持股最高上限不會超過20%」疑為漏聽「1」（120%）或指單一持股上限 20%，屬關鍵數據，建議人工回聽確認。",
       "raw_term": "不會超過20%",
       "suspected_term": "不會超過120%（或單一持股20%）",
       "timestamp": "[32:07]"
-    },
-    {
-      "note": "語境比較美股科技股從高點回落 70% 的估值修正劇本，為「網飛 (Netflix)」同音誤聽。",
-      "raw_term": "王菲",
-      "suspected_term": "網飛 (Netflix)",
-      "timestamp": "[33:25]"
-    },
-    {
-      "note": "語境為美股籌碼與補保證金賣壓，為「Margin Call」誤聽。",
-      "raw_term": "margin code",
-      "suspected_term": "Margin Call",
-      "timestamp": "[33:50]"
-    },
-    {
-      "note": "低信心片段提示「y(0.01)」，緊接後文即說出「Ticker是UI這一支，ubiquiti」，故確為 Ubiquiti 之誤聽。",
-      "raw_term": "yobi快",
-      "suspected_term": "Ubiquiti",
-      "timestamp": "[34:25]"
     },
     {
       "note": "聽眾詢問若開新節目是否復刻過往主持人曾參與他台節目的單元，屬特定專有名詞且無法從上下文 100% 確定用字，保留原詞供確認。",
@@ -163,12 +109,6 @@
       "raw_term": "幫台灣一照",
       "suspected_term": "幫台灣一兆 / 幫台灣罩著",
       "timestamp": "[49:25]"
-    },
-    {
-      "note": "分別為電影《Oblivion》中文片名「遺落戰境」與《白日夢冒險王》主角「Walter Mitty」的同音誤聽。",
-      "raw_term": "伊洛戰鏡 / Water Meaty",
-      "suspected_term": "遺落戰境 / Walter Mitty",
-      "timestamp": "[50:39]"
     }
   ],
   "sections": [

@@ -86,70 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "台積電季報受地震影響 50 bps 之財務指標同音誤辨。",
-      "raw_term": "貓利率",
-      "suspected_term": "毛利率",
-      "timestamp": "[02:58]"
-    },
-    {
       "note": "談論績效回吐前原本有機會創新高，語意疑為「第一季」或「低基期」與「氣勢差太大」。",
       "raw_term": "在地際的時候，旗子差太大",
       "suspected_term": "在第一季的時候，氣勢差太大（待回聽確認）",
       "timestamp": "[04:19]"
     },
     {
-      "note": "特斯拉 Q1 財報數據「45 美分」，明顯為「每股盈餘 (EPS)」同音誤辨。",
-      "raw_term": "美國盈餘",
-      "suspected_term": "每股盈餘",
-      "timestamp": "[12:28]"
-    },
-    {
       "note": "與「朋友、專家會議」並列取得 FSD v12 訊息的管道，語音可能為「廠商」或「券商」。",
       "raw_term": "講師這邊call到的訊息",
       "suspected_term": "廠商／券商（待回聽確認）",
       "timestamp": "[15:59]"
-    },
-    {
-      "note": "對比視覺 AI 與可商用爆發的文字模型，應為大型語言模型 LLM。",
-      "raw_term": "LM",
-      "suspected_term": "LLM",
-      "timestamp": "[18:52]"
-    },
-    {
-      "note": "語境為「目前的 AI player 裡面，在 774 裡面特斯拉絕對沒有落隊，比較落隊的是蘋果」，應指美股七騎士／七巨頭。",
-      "raw_term": "774",
-      "suspected_term": "七騎士／七巨頭 (Magnificent 7)",
-      "timestamp": "[19:20]"
-    },
-    {
-      "note": "ASR 低信心標記詞；語境為車隊出租或低利借貸產生現金回報，[22:23] 與 [39:05]「用錢自習」亦同指孳息。",
-      "raw_term": "知喜",
-      "suspected_term": "孳息",
-      "timestamp": "[21:37]"
-    },
-    {
-      "note": "與 GPT-4 並列目前最強的文字模型，應為 Anthropic 的 Claude 3。",
-      "raw_term": "Cloud 3",
-      "suspected_term": "Claude 3",
-      "timestamp": "[24:36]"
-    },
-    {
-      "note": "Meta 推出的開源大型語言模型。",
-      "raw_term": "Lama 3",
-      "suspected_term": "Llama 3",
-      "timestamp": "[24:42]"
-    },
-    {
-      "note": "報導特斯拉取消平價小車並遭馬斯克反駁的外媒，[28:58] 亦誤辨為「Raiders」。",
-      "raw_term": "雷特",
-      "suspected_term": "Reuters（路透社）",
-      "timestamp": "[27:28]"
-    },
-    {
-      "note": "對照 [27:08] 提及的「GB200 供應鏈」，此處談論年底 AI 伺服器預期應為 GB200（兩百）。",
-      "raw_term": "GB羊擺",
-      "suspected_term": "GB200",
-      "timestamp": "[29:45]"
     },
     {
       "note": "聽眾在 [30:10] 提問標的為 3450（800G 光通訊、股價從 81 跌至 56，吻合聯鈞走勢），主持人複述時轉為 3050，建議回聽確認。",
@@ -164,28 +110,10 @@
       "timestamp": "[31:10]"
     },
     {
-      "note": "提及接到單但股價暫未發動的美股晶片廠，應為 Marvell Technology。",
-      "raw_term": "Marvel",
-      "suspected_term": "Marvell (MRVL)",
-      "timestamp": "[31:25]"
-    },
-    {
       "note": "詢問無限寬限期房貸「後面的地牢都不會改變嗎，他不會去加你的利率或什麼的嗎」，應為利率或條款誤辨。",
       "raw_term": "地牢",
       "suspected_term": "利率／條款（待回聽確認）",
       "timestamp": "[38:38]"
-    },
-    {
-      "note": "語境為科技業暫緩停止招募、開始重新擴編，應為 Hiring Freeze。",
-      "raw_term": "Hack on Freeze",
-      "suspected_term": "Hiring Freeze",
-      "timestamp": "[39:52]"
-    },
-    {
-      "note": "聽眾詢問幣圈交易所合法性與詐騙疑慮，應為 BingX；同段落「AIDA」則為「癌大」。",
-      "raw_term": "BINX",
-      "suspected_term": "BingX",
-      "timestamp": "[45:38]"
     }
   ],
   "sections": [

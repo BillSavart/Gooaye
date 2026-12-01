@@ -102,12 +102,6 @@
       "timestamp": "17:53"
     },
     {
-      "note": "ASR 低信心提示 `M-Core` 與 `OSET`；語境為輝達 CoWoS 後段封裝的第三方封測廠，與 Intel 並列且預計年底與台積電五五對分，強烈推測為艾克爾（Amkor）與 OSAT（委外封測代工）。",
-      "raw_term": "M-Core跟Intel / 第三方的OSET",
-      "suspected_term": "Amkor（艾克爾）/ OSAT（委外封測代工）",
-      "timestamp": "25:11"
-    },
-    {
       "note": "ASR 低信心片段提示 `I(0.101)`、`ong(0.176)`；語境為 AI 伺服器加速卡製造組裝兩大廠，近期擴產與良率改善使 Lead Time 縮短，極可能是英業達（Inventec）與緯創（Wistron），因屬英文連音誤聽，保留供人工回聽確認。",
       "raw_term": "Ingresis跟Widstrong",
       "suspected_term": "Inventec（英業達）與 Wistron（緯創）",
@@ -124,24 +118,6 @@
       "raw_term": "遊戲網卡",
       "suspected_term": "遊戲王卡（或顯示卡）",
       "timestamp": "37:42"
-    },
-    {
-      "note": "ASR 低信心片段提示 `tem(0.0)`；Alex Turner 為英國搖滾樂團 Arctic Monkeys 主唱，曾為電影《初戀潛水艇》創作原聲帶〈Piledriver Waltz〉。",
-      "raw_term": "Artemon",
-      "suspected_term": "Arctic Monkeys（北極潑猴）",
-      "timestamp": "39:14"
-    },
-    {
-      "note": "ASR 低信心片段提示 `击(0.011)`；「擊推」應為「極推」，餐廳名依桃園楊梅在地知名客家餐廳推測應為「首烏客家海鮮餐廳」（後段亦誤聽為「手無」）。",
-      "raw_term": "擊推楊梅首屋客家海鮮餐廳",
-      "suspected_term": "極推楊梅首烏客家海鮮餐廳",
-      "timestamp": "41:04"
-    },
-    {
-      "note": "ASR 低信心片段提示 `game(0.017)`；結合前後文《裝甲惡鬼村正》與《Ever17》，應為美少女文字冒險遊戲「Galgame」。",
-      "raw_term": "高game",
-      "suspected_term": "Galgame（美少女遊戲）",
-      "timestamp": "42:57"
     }
   ],
   "sections": [

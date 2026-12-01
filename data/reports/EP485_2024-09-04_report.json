@@ -86,64 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "《星鳴特攻》（Concord）實際開發商為「Firewalk Studios」，因ASR同音誤辨為Fireworks。",
-      "raw_term": "Fireworks Studio",
-      "suspected_term": "Firewalk Studios",
-      "timestamp": "[01:18]"
-    },
-    {
       "note": "低信心或縮寫辨識異常，依語境指宣布關閉Concord伺服器並退費的發行商單位（如SIE / SIEA / Sony USA等），無法100%確定原讀音。",
       "raw_term": "USAE",
       "suspected_term": "SIE / SIEA / Sony USA",
       "timestamp": "[01:20]"
-    },
-    {
-      "note": "評論Podcast主持人Lex Fridman時提到讓自己起疑的警訊，依語境高度疑為「red flag」之ASR誤聽。",
-      "raw_term": "reflect",
-      "suspected_term": "red flag",
-      "timestamp": "[04:17]"
-    },
-    {
-      "note": "形容大量同質化產出，「軍醫化」應為「均一化／均質化」，「因應狗票」疑為台語「一狗票」或「一應俱全」之ASR誤辨。",
-      "raw_term": "軍醫化 / 因應狗票",
-      "suspected_term": "均一化 / 一狗票",
-      "timestamp": "[04:33]"
-    },
-    {
-      "note": "與生技、傳產並列之盤面抗跌族群，依財經語境應為「公用（公用事業）」。",
-      "raw_term": "公共",
-      "suspected_term": "公用（公用事業）",
-      "timestamp": "[06:35]"
-    },
-    {
-      "note": "依金融交易語境，疑為「sell side（賣方）」與「選擇權的賣方」之ASR誤聽。",
-      "raw_term": "銷賽 / 選手圈的賣坊",
-      "suspected_term": "sell side / 選擇權的賣方",
-      "timestamp": "[08:27]"
-    },
-    {
-      "note": "依「清掉長期現股部位」語境，應為「現金」之同音誤辨。",
-      "raw_term": "陷阱",
-      "suspected_term": "現金",
-      "timestamp": "[14:53]"
-    },
-    {
-      "note": "指對沖基金Archegos爆倉事件創辦人「Bill Hwang（比爾·黃）」。",
-      "raw_term": "不要晃",
-      "suspected_term": "Bill Hwang",
-      "timestamp": "[18:59]"
-    },
-    {
-      "note": "語境為CCL銅箔基板的高頻高速傳輸材料規格「Low Loss（低損耗）」。",
-      "raw_term": "Lolos",
-      "suspected_term": "Low Loss",
-      "timestamp": "[22:32]"
-    },
-    {
-      "note": "依前後文與台股代號2383確認為「台光電」，「巨船」為「據傳」之同音誤辨。",
-      "raw_term": "2383太光電 / 巨船",
-      "suspected_term": "2383台光電 / 據傳",
-      "timestamp": "[23:29]"
     },
     {
       "note": "轉述黃仁勳（老黃）法說提及第四季Blackwell動向，不確定原話是指「數個Billion（十億美元）營收」或特定代號規格，建議保留標註。",
@@ -152,34 +98,10 @@
       "timestamp": "[24:53]"
     },
     {
-      "note": "台灣房貸銀行放款上限為《銀行法》第72-2條，「防蟲」為「房仲」同音誤辨。",
-      "raw_term": "722條 / 防蟲",
-      "suspected_term": "銀行法第72-2條 / 房仲",
-      "timestamp": "[31:57]"
-    },
-    {
       "note": "聽眾提及《吉伊卡哇》時出現之詞彙，疑為角色「小八」或主持人親友／小名（如「拉麵」或「諾」）之ASR誤聽，無法100%確認。",
       "raw_term": "關好 / 拉諾",
       "suspected_term": "（疑似《吉伊卡哇》角色或親友暱稱）",
       "timestamp": "[38:30]"
-    },
-    {
-      "note": "形容文組律師朋友在衍生性金融商品操作極強，應為「海期（海外期貨）跟期貨」。",
-      "raw_term": "海祈跟奇渥",
-      "suspected_term": "海期跟期貨",
-      "timestamp": "[39:11]"
-    },
-    {
-      "note": "「兩老闆」為美超微（SMCI）執行長「梁老闆（梁見後）」之同音誤辨。",
-      "raw_term": "SMCI兩老闆",
-      "suspected_term": "SMCI梁老闆（梁見後）",
-      "timestamp": "[42:35]"
-    },
-    {
-      "note": "聽眾結尾常見祝福語「身體健康」之諧音或ASR誤辨。",
-      "raw_term": "聖結江",
-      "suspected_term": "身體健康",
-      "timestamp": "[49:25]"
     }
   ],
   "sections": [

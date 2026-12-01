@@ -110,18 +110,6 @@
       "timestamp": "[09:52]"
     },
     {
-      "note": "ASR 低信心提示（「C」信心度 0.014），緊接下句即為「你想說 CDU 不是才剛要起來」，前後文應皆指液冷散熱 CDU，標註供覆核。",
-      "raw_term": "像是在CPU的一些未來可能會出現隱憂嘛",
-      "suspected_term": "CDU (Coolant Distribution Unit)",
-      "timestamp": "[12:20]"
-    },
-    {
-      "note": "聽眾提問寫「美商雲達 ZT」，美商伺服器代工廠應為 ZT Systems（雲達 QCT 為台灣廣達旗下子公司，疑似聽眾混稱）；後段 [41:25] 逐字稿誤辨為「ZTE」，依上下文仍指 ZT Systems。",
-      "raw_term": "美商雲達 ZT / ZTE",
-      "suspected_term": "ZT Systems",
-      "timestamp": "[39:30], [41:25]"
-    },
-    {
       "note": "ASR 低信心提示（「14」信心度 0.007），本集為 EP449，提問中提及之「1431」集數明顯異常，建議回聽確認原集數或筆誤。",
       "raw_term": "EP1431的解惑",
       "suspected_term": "EP447 / EP448（或聽眾筆誤）",

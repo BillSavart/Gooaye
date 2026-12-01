@@ -76,40 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "前文並列「中國、俄羅斯、北海」，依 [03:54] 同一段論述應為「北韓」之 ASR 誤聽。",
-      "raw_term": "北海",
-      "suspected_term": "北韓",
-      "timestamp": "03:04"
-    },
-    {
-      "note": "語境為高通 Snapdragon 旗艦手機晶片世代（對標聯發科天璣 9000），應為「8 Gen 1」與「8 Gen 2」。",
-      "raw_term": "Agent 1 / Agent1 / Agent 2",
-      "suspected_term": "8 Gen 1 / 8 Gen 2",
-      "timestamp": "12:20"
-    },
-    {
       "note": "提及 Ubiquiti 老闆住在台灣信義區，「左白」語意不明，建議回聽確認原詞。",
       "raw_term": "信義區左白",
       "suspected_term": "信義區住/豪宅（待確認）",
       "timestamp": "16:40"
-    },
-    {
-      "note": "對比高通與聯發科競爭優勢時提到「那奧巴克有 ASIC」，依上下文應為「聯發科」之 ASR 誤聽。",
-      "raw_term": "奧巴克",
-      "suspected_term": "聯發科",
-      "timestamp": "17:58"
-    },
-    {
-      "note": "三星自家 Exynos 手機晶片中文別稱應為「獵戶座」。",
-      "raw_term": "獵物座",
-      "suspected_term": "獵戶座",
-      "timestamp": "21:20"
-    },
-    {
-      "note": "前文已提格羅方德（GFS），此處應為 GlobalFoundries 英文發音之 ASR 誤聽。",
-      "raw_term": "GrowthFounder",
-      "suspected_term": "GlobalFoundries（格羅方德）",
-      "timestamp": "21:50"
     },
     {
       "note": "形容三星自家晶片表現極差，可能為「出包」之誤聽，建議回聽確認。",
@@ -122,18 +92,6 @@
       "raw_term": "LavGG / DAFGG",
       "suspected_term": "群友或財經帳號 ID（待確認）",
       "timestamp": "25:27"
-    },
-    {
-      "note": "低信心提示詞 氣(0.007)，聯發科該款晶片正確名稱為「天璣 8100」。",
-      "raw_term": "天氣8100",
-      "suspected_term": "天璣 8100",
-      "timestamp": "27:01"
-    },
-    {
-      "note": "主持人明確解釋該標的為「買台灣最強的50家公司」且 [44:35] 提到「6208」，應為「006208」之口誤或 ASR 漏字。",
-      "raw_term": "00608 / 0608",
-      "suspected_term": "006208（富邦台50）",
-      "timestamp": "33:45"
     },
     {
       "note": "低信心提示詞 Y.(0.0)，聽眾自稱 Delta（一般指台達電）工程師，主持人當場猜成「臺大電」，建議回聽確認。",
@@ -152,24 +110,6 @@
       "raw_term": "封墨仔",
       "suspected_term": "風魔仔 / 瘋魔仔（或瘋狗仔）",
       "timestamp": "43:48"
-    },
-    {
-      "note": "第三代半導體專有名詞之 ASR 同音誤聽。",
-      "raw_term": "SIC Subtract / 生化加 / 氮化加 / 磷化鷹",
-      "suspected_term": "SiC Substrate（碳化矽基板）/ 砷化鎵 / 氮化鎵 / 磷化銦",
-      "timestamp": "51:38"
-    },
-    {
-      "note": "前文討論漢磊與嘉晶集團，此處應為「漢磊」之 ASR 誤聽。",
-      "raw_term": "漢磷",
-      "suspected_term": "漢磊",
-      "timestamp": "52:15"
-    },
-    {
-      "note": "低信心提示詞 市(0.0)，「市場很喜歡這樣子的標的啊」之同音誤辨。",
-      "raw_term": "表弟",
-      "suspected_term": "標的",
-      "timestamp": "52:39"
     }
   ],
   "sections": [

@@ -78,18 +78,6 @@
       "timestamp": "[02:13]"
     },
     {
-      "note": "語境為「半導體期、台指期、00685，還有一些小鬼股」，在槓桿與期貨並列的上下文中，極可能是指群益臺灣加權正2（00685L）而口語省略 L 或漏辨。",
-      "raw_term": "00685",
-      "suspected_term": "00685L（群益臺灣加權正2）",
-      "timestamp": "[10:03]"
-    },
-    {
-      "note": "語境並列「標普500、VTI、QVC、NASDAQ 這種市值加權的東西」，高度疑似追蹤那斯達克 100 指數的熱門市值加權 ETF「QQQ」遭 ASR 誤辨。",
-      "raw_term": "QVC",
-      "suspected_term": "QQQ",
-      "timestamp": "[20:41]"
-    },
-    {
       "note": "位於 ASR 低信心片段（「起來(0.004)」、「意(0.221)」），出現在聽眾「好好理財」提問結尾，語意無法從上下文判讀，需回聽確認原句。",
       "raw_term": "反起來大開意識",
       "suspected_term": "待回聽確認之聽眾留言用語",
@@ -106,12 +94,6 @@
       "raw_term": "Luminous, 底線J / 水無月郡",
       "suspected_term": "Luminous_J / 水無月菌",
       "timestamp": "[30:41]"
-    },
-    {
-      "note": "語境為「回家小朋友又是對半分，go dodge」，明顯是英語慣用語「go Dutch」（各付各的、對半分擔）之 ASR 音近誤聽。",
-      "raw_term": "go dodge",
-      "suspected_term": "go Dutch",
-      "timestamp": "[07:16]"
     },
     {
       "note": "語境為「只是待在那邊爽的，交個朋友，高評You啦」，疑為台語或中英夾雜詞彙之 ASR 誤聽，無法完全確認原詞。",

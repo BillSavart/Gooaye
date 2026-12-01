@@ -61,42 +61,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段；語境為討論被 Take-Two 收購的公司因先前投資分散、受 Apple ATT 影響而被收購出場，應指 Zynga，而非 Take-Two 旗下遊戲 GTA。",
-      "raw_term": "GTA",
-      "suspected_term": "Zynga",
-      "timestamp": "[15:55]"
-    },
-    {
-      "note": "LED / Mini LED 族群股名同音誤辨，結合上下文「做 SMT 的台表科」與 2021 年 LED 族群走勢，應指鼎元、光鋐、宏齊、久元、億光、富采。",
-      "raw_term": "鼎源光紅、紅旗九元、翼光、富彩",
-      "suspected_term": "鼎元、光鋐、宏齊、久元、億光、富采",
-      "timestamp": "[21:45]"
-    },
-    {
-      "note": "四把椅子劇團《好事清單》演員姓名，依劇團實際演員名單可能為「林家麒」，建議確認漢字寫法。",
-      "raw_term": "林佳琦",
-      "suspected_term": "林家麒",
-      "timestamp": "[27:44]"
-    },
-    {
-      "note": "聽眾對剛生產太太的祝福語，語音可能為英語慣用語「Happy Wife, Happy Life」，或聽眾太太英文名字確實為 Lisa。",
-      "raw_term": "Happy Lisa, Happy Life",
-      "suspected_term": "Happy Wife, Happy Life（或原名 Lisa）",
-      "timestamp": "[28:23]"
-    },
-    {
-      "note": "期貨商品簡稱同音誤辨，指芝商所微型 E-mini 那斯達克 100 期貨（微型小那）。",
-      "raw_term": "微星小納",
-      "suspected_term": "微型小那",
-      "timestamp": "[39:15]"
-    },
-    {
-      "note": "ASR 低信心片段；上下文為聽眾壞壞人生想法被啟發並「（被導正）」，應為口語「括號被導正」之同音誤辨。",
-      "raw_term": "掛號被倒震",
-      "suspected_term": "（被導正） / 括號被導正",
-      "timestamp": "[41:05]"
-    },
-    {
       "note": "語境為「遠離那一種…是負面情緒的人」，推測為英文 toxic 或「很負能量」之同音誤聽。",
       "raw_term": "很多粉絲",
       "suspected_term": "很 toxic / 很負面",
@@ -107,18 +71,6 @@
       "raw_term": "我會很強生",
       "suspected_term": "我會很謹慎 / 我會很閃避（待確認）",
       "timestamp": "[42:35]"
-    },
-    {
-      "note": "語境為「不要去猶豫或是說丟毒」，推測為「躊躇」或台語相關詞彙的同音誤辨。",
-      "raw_term": "丟毒",
-      "suspected_term": "躊躇 / 猶豫",
-      "timestamp": "[43:20]"
-    },
-    {
-      "note": "引用台股長期還原權息數據的財經作者／部落客暱稱，應為長期追蹤指數投資的「哆啦王（Ffaarr）」。",
-      "raw_term": "多拉王",
-      "suspected_term": "哆啦王",
-      "timestamp": "[48:51]"
     }
   ],
   "sections": [

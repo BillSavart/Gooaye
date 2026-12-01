@@ -41,36 +41,6 @@
   ],
   "review_terms": [
     {
-      "note": "語境緊接著提及「碳化矽」，高機率為 Silicon Carbide (SiC) 之英文拼寫誤聽。",
-      "raw_term": "Seqon Carbide",
-      "suspected_term": "Silicon Carbide (SiC)",
-      "timestamp": "[10:55]"
-    },
-    {
-      "note": "輝達 GTC 發布的運算微影函式庫（[09:55] 亦寫作 Kulitho），ASR 拼寫不一致。",
-      "raw_term": "Colitho / Kulitho",
-      "suspected_term": "cuLitho",
-      "timestamp": "[14:58]"
-    },
-    {
-      "note": "ASR 低信心提示詞彙，前後文皆在討論 2023 Q1 投資績效表現，應為「今年第一季」。",
-      "raw_term": "今年第一屆",
-      "suspected_term": "今年第一季",
-      "timestamp": "[23:07]"
-    },
-    {
-      "note": "前後文討論彼得林區（Peter Lynch）代表性基金，應為麥哲倫基金（Magellan Fund）。",
-      "raw_term": "Majority Fund",
-      "suspected_term": "Magellan Fund（麥哲倫基金）",
-      "timestamp": "[24:22]"
-    },
-    {
-      "note": "[24:32] 與 [25:55] 均出現「複雜」統計基金持有者與客戶帳戶績效，依麥哲倫基金所屬機構推斷應為「富達（Fidelity）」。",
-      "raw_term": "複雜",
-      "suspected_term": "富達（Fidelity）",
-      "timestamp": "[24:32]"
-    },
-    {
       "note": "[30:22] 與 [34:29] 皆出現「爵士」股災，疑似「絕世」或「史詩」之同音誤聽，建議回聽確認原詞。",
       "raw_term": "爵士大股災 / 爵士股災",
       "suspected_term": "絕世大股災",
@@ -81,24 +51,6 @@
       "raw_term": "加速路途",
       "suspected_term": "EP122 相關主題詞（待回聽確認）",
       "timestamp": "[37:52]"
-    },
-    {
-      "note": "上下文討論美股長天期選擇權、Delta 0.7~0.9 挑選、到期轉倉與 Life Cycle Investment，應為 LEAPS 策略誤聽。",
-      "raw_term": "Lipscomb策略",
-      "suspected_term": "LEAPS 策略（Long-term Equity Anticipation Securities）",
-      "timestamp": "[37:56]"
-    },
-    {
-      "note": "選擇權賣方遇到極端行情波動之語境，應為 Fat Tail（肥尾事件）。",
-      "raw_term": "FedTel / 飛尾事件",
-      "suspected_term": "Fat Tail（肥尾事件）",
-      "timestamp": "[40:59]"
-    },
-    {
-      "note": "逐字稿已讀出股票代號 PLAB，應為美國光罩大廠 Photronics。",
-      "raw_term": "Fortronics",
-      "suspected_term": "Photronics (PLAB)",
-      "timestamp": "[41:20]"
     },
     {
       "note": "談及台積電 8 吋晶圓光罩外包受惠廠商，依產業結構推測應為日本光罩大廠 Toppan（凸版印刷），建議回聽確認讀音。",

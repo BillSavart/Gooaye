@@ -91,33 +91,9 @@
   ],
   "review_terms": [
     {
-      "note": "飲水機濾淨認證專有名詞之同音誤聽。",
-      "raw_term": "NSF身影級認證",
-      "suspected_term": "NSF 生飲級認證",
-      "timestamp": "[00:29]"
-    },
-    {
-      "note": "贈品電動牙刷品牌 Oral-B 音譯與金額誤斷。",
-      "raw_term": "3290百0歐勒比",
-      "suspected_term": "3290 元百靈歐樂B",
-      "timestamp": "[00:29]"
-    },
-    {
-      "note": "英國知名爵士鼓手與音樂人姓名 ASR 拼寫誤差。",
-      "raw_term": "Usef Daze",
-      "suspected_term": "Yussef Dayes",
-      "timestamp": "[06:17]"
-    },
-    {
       "note": "前後文提及發現有趣的鼓手資源，原詞拼寫無法從上下文 100% 確定，建議回聽確認。",
       "raw_term": "Drum Me",
       "suspected_term": "Drumeo（或特定鼓手/頻道名稱）",
-      "timestamp": "[06:17]"
-    },
-    {
-      "note": "經典電子音樂專輯《Mother Earth's Plantasia》姓名與專輯名拼寫誤差。",
-      "raw_term": "Mo Garson的Plantasy",
-      "suspected_term": "Mort Garson 的 Plantasia",
       "timestamp": "[06:17]"
     },
     {
@@ -127,34 +103,16 @@
       "timestamp": "[14:44]"
     },
     {
-      "note": "分別於 [15:33] 與 [20:06] 出現，依國防業務、Ontology 與 AIP 服務可判斷為 Palantir，標註以供拼寫校對。",
-      "raw_term": "Pentier / Payanteer",
-      "suspected_term": "Palantir (PLTR)",
-      "timestamp": "[15:33]"
-    },
-    {
       "note": "討論 AMD、Intel 與 NVIDIA 差距時提及之產品節點數字，未唸出完整型號前綴，建議確認是否指 Instinct MI350 / MI375。",
       "raw_term": "350、375",
       "suspected_term": "AMD Instinct MI350 / MI375（或相關次世代產品型號）",
       "timestamp": "[18:38]"
     },
     {
-      "note": "AI 實作微調與檢索增強生成專有名詞之同音誤聽（須注意與 [16:33] 廣達伺服器機櫃 Rack 區分）。",
-      "raw_term": "FindChain / Rack",
-      "suspected_term": "Fine-tune（微調）/ RAG（檢索增強生成）",
-      "timestamp": "[21:29]"
-    },
-    {
       "note": "伺服器品牌與代工廠縮寫（工業富聯 FII）之同音誤聽，建議回聽確認。",
       "raw_term": "DAO的伺服器，他就是跑去跟FI買一個L11",
       "suspected_term": "Dell 伺服器跟 FII 買 L11",
       "timestamp": "[25:48]"
-    },
-    {
-      "note": "與前句「只要 ASP 出來」並列估算代理商獲利公式，疑為 Margin 音近誤聽。",
-      "raw_term": "馬路出來",
-      "suspected_term": "Margin（毛利率／利潤率）出來",
-      "timestamp": "[29:51]"
     },
     {
       "note": "聽眾自訂暱稱與配偶姓名，人名同音字極易受 ASR 誤辨，無法從上下文確認正確寫法。",

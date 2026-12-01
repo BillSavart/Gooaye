@@ -81,36 +81,6 @@
   ],
   "review_terms": [
     {
-      "note": "低信心詞提示，主持人謝孟恭本名遭 ASR 誤辨為沈孟恭。",
-      "raw_term": "沈孟恭",
-      "suspected_term": "謝孟恭",
-      "timestamp": "[00:01]"
-    },
-    {
-      "note": "低信心詞提示，對沖基金經理人 Bill Ackman 人名遭誤辨為 BLM。",
-      "raw_term": "BLM",
-      "suspected_term": "Bill Ackman",
-      "timestamp": "[09:48]"
-    },
-    {
-      "note": "對沖基金投資人 Carl Icahn 姓氏同音誤辨為 ICON。",
-      "raw_term": "ICON",
-      "suspected_term": "Carl Icahn",
-      "timestamp": "[10:05]"
-    },
-    {
-      "note": "低信心詞提示，與前文 Bill Ackman 對應，ASR 誤辨為 BOAckman（[18:01] 亦出現 BOF、[25:56] 出現比奧艾克本）。",
-      "raw_term": "BOAckman",
-      "suspected_term": "Bill Ackman",
-      "timestamp": "[10:58]"
-    },
-    {
-      "note": "網通廠啟碁科技（6285）因 Starlink Router 題材被提及，ASR 同音誤辨為奇蹟。",
-      "raw_term": "奇蹟6285",
-      "suspected_term": "啟碁 (6285)",
-      "timestamp": "[19:21]"
-    },
-    {
       "note": "聽眾分享買進台積電（2330）零股的背景詞彙，推估與 2020 年 10 月盤中零股交易剛上路有關，惟原字詞無法從音近字 100% 確定，建議回聽確認。",
       "raw_term": "白零股步道",
       "suspected_term": "盤中零股上路／報到（待確認）",
@@ -121,42 +91,6 @@
       "raw_term": "聯準國際金融集團",
       "suspected_term": "聯準國際金融集團（待確認）",
       "timestamp": "[25:16]"
-    },
-    {
-      "note": "中國樂團萬能青年旅店知名曲目〈秦皇島〉同音誤辨。",
-      "raw_term": "青黃島",
-      "suspected_term": "秦皇島",
-      "timestamp": "[27:16]"
-    },
-    {
-      "note": "日本搖滾樂團 Pay money To my Pain 團名拼寫同音誤辨。",
-      "raw_term": "Pay Money to My Pen",
-      "suspected_term": "Pay money To my Pain",
-      "timestamp": "[29:45]"
-    },
-    {
-      "note": "氫燃料電池美股公司 Bloom Energy（BE），與後文 Plug Power、Nikola 並列，ASR 誤辨為 Bluen Energy。",
-      "raw_term": "Bluen Energy",
-      "suspected_term": "Bloom Energy",
-      "timestamp": "[30:40]"
-    },
-    {
-      "note": "美股軟體即服務類股 SaaS，與 Tesla、NVIDIA 並列說明疫情後反彈重押族群，ASR 同音誤辨為 SARS。",
-      "raw_term": "SARS",
-      "suspected_term": "SaaS",
-      "timestamp": "[32:07]"
-    },
-    {
-      "note": "低信心詞提示，指稱中概電動車「電車三傻」中的小鵬（XPEV）與蔚來（NIO），ASR 同音誤辨為小棚逆友。",
-      "raw_term": "小棚逆友",
-      "suspected_term": "小鵬、蔚來（NIO）",
-      "timestamp": "[33:27]"
-    },
-    {
-      "note": "主持人於節目中表示不認識該美股 ADR 代號；經核對該代號通常對應精品開雲集團（Kering），屬於與 LVMUY、HESAY 同類之精品族群，標註供確認。",
-      "raw_term": "PPRUY",
-      "suspected_term": "開雲集團 Kering ADR（主持人未確認）",
-      "timestamp": "[34:42]"
     },
     {
       "note": "台股 3955 點為 2008 年金融海嘯低點，且主持人後句亦提到「等了 12 年」（2008 至 2020 年），此處「2018 年」疑為口誤或 ASR 誤聽，建議人工確認。",

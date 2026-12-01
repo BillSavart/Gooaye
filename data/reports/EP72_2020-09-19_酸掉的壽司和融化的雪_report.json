@@ -77,34 +77,10 @@
       "timestamp": "[02:45]"
     },
     {
-      "note": "ASR 低信心提示詞「Your」，美妝評比平台應為 UrCosme（@cosme Taiwan）；同句後方「長盛菌」為「常勝軍」之同音誤辨。",
-      "raw_term": "Your Cosme",
-      "suspected_term": "UrCosme（@cosme）",
-      "timestamp": "[00:52]"
-    },
-    {
       "note": "「操作方式是比較肥累的」，疑為口語形容詞或外來語譯音之 ASR 誤聽，僅能從上下文推知指順應市場、不執著預設立場的操作態度。",
       "raw_term": "肥累",
       "suspected_term": "佛系／隨性／順勢（待確認原詞）",
       "timestamp": "[18:28]"
-    },
-    {
-      "note": "與麥當勞、Costco 並列為股價波動低的傳產／防禦性配置，極可能為「軍武（軍武股／國防軍工）」之同音誤辨，但未具體點名公司，建議保留複核。",
-      "raw_term": "均武",
-      "suspected_term": "軍武（軍武股）",
-      "timestamp": "[19:47]"
-    },
-    {
-      "note": "ASR 低信心提示「開始」「說」，依語境「演講說」應為「也講說」之同音誤辨。",
-      "raw_term": "Type-C開始演講說炒作炒作",
-      "suspected_term": "Type-C 開始也講說炒作炒作",
-      "timestamp": "[26:34]"
-    },
-    {
-      "note": "ASR 低信心提示詞，本集逐字稿中亦出現「挨大」「來大」「海大」等轉寫，皆指主持人暱稱「癌大」。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "[37:28]"
     }
   ],
   "sections": [

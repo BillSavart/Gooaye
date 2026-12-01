@@ -71,46 +71,10 @@
   ],
   "review_terms": [
     {
-      "note": "業配品牌名稱，「新牛頓」與「C-NOW 頓」皆為「犀牛盾」的 ASR 同音誤辨（[00:00] 低信心詞標註「新」）。",
-      "raw_term": "Rhinoshield 新牛頓 / C-NOW 頓",
-      "suspected_term": "Rhinoshield 犀牛盾",
-      "timestamp": "[00:00], [00:55], [01:13]"
-    },
-    {
-      "note": "產品專有名詞 ASR 漏字尾 d 音。",
-      "raw_term": "SuperCar 超級悠遊卡",
-      "suspected_term": "SuperCard 超級悠遊卡",
-      "timestamp": "[00:18]"
-    },
-    {
-      "note": "韓國首爾知名飯店，ASR 同音誤辨為「新樓」。",
-      "raw_term": "新樓飯店",
-      "suspected_term": "新羅飯店 (The Shilla Seoul)",
-      "timestamp": "[01:51]"
-    },
-    {
-      "note": "寒流溫差提醒注意心血管變化，ASR 同音誤辨。",
-      "raw_term": "斜廣",
-      "suspected_term": "血管",
-      "timestamp": "[02:58]"
-    },
-    {
       "note": "描述韓國醫美用類似吸塵器吸臉清粉刺的療程（疑為水飛梭），原詞不確定需回聽確認。",
       "raw_term": "大哥什麼水波什麼小的",
       "suspected_term": "水飛梭 / 水波拉提",
       "timestamp": "[04:36]"
-    },
-    {
-      "note": "低信心提示詞「以(0.032)」，市場語境意指已 Priced in（已反應）。",
-      "raw_term": "以反應",
-      "suspected_term": "已反應",
-      "timestamp": "[06:23]"
-    },
-    {
-      "note": "下句接「不敢把所有錢都貸出來 / 不可能 all in」，應為台股常用「梭（梭哈）」。",
-      "raw_term": "還沒說啊 / 不敢說啊",
-      "suspected_term": "還沒梭啊 / 不敢梭啊",
-      "timestamp": "[09:05]"
     },
     {
       "note": "語境為過數年後回顧當年挫折皆為小事，ASR 數字辨識疑有誤。",
@@ -119,88 +83,10 @@
       "timestamp": "[10:04]"
     },
     {
-      "note": "鋼鐵需求支撐脈絡，ASR 同音誤辨為「大極簡」。",
-      "raw_term": "美國的大極簡",
-      "suspected_term": "美國的大基建",
-      "timestamp": "[10:49]"
-    },
-    {
-      "note": "英文片語「一線曙光」之 ASR 誤聽。",
-      "raw_term": "self-lining",
-      "suspected_term": "silver lining",
-      "timestamp": "[12:12]"
-    },
-    {
       "note": "PC 代工語境指仁寶、緯創、廣達、和碩等幫戴爾（Dell）或三大品牌廠（Dell、HP、Lenovo 簡稱 DHL）代工，[42:08] 的 DAO 亦指 Dell，建議回聽確認。",
       "raw_term": "DHL 的代工廠 / DAO 的單",
       "suspected_term": "Dell（或 Dell/HP/Lenovo）的代工廠 / Dell 的單",
       "timestamp": "[16:08], [21:49], [42:08]"
-    },
-    {
-      "note": "Apple 晶片與輕薄機型討論，MC3 疑為 M3、MCA 疑為 MacBook Air (MBA)。",
-      "raw_term": "MC3 / MCA",
-      "suspected_term": "M3 / MacBook Air (MBA)",
-      "timestamp": "[16:58], [24:11]"
-    },
-    {
-      "note": "討論先進製程投片選擇（三星或台積電），ASR 將「三星」誤辨為「3C」。",
-      "raw_term": "投3C還是投台積電",
-      "suspected_term": "投三星還是投台積電",
-      "timestamp": "[17:17]"
-    },
-    {
-      "note": "高通 ARM PC 處理器與平台正式名稱應為 Oryon 與 Snapdragon X Elite。",
-      "raw_term": "Orient / X1粒架構",
-      "suspected_term": "Oryon / Snapdragon X Elite 架構",
-      "timestamp": "[20:16], [20:19], [21:14], [25:15]"
-    },
-    {
-      "note": "品牌伺服器分拆白牌 ODM Direct 案例，ASR 同音誤辨。",
-      "raw_term": "偽創跟微影",
-      "suspected_term": "緯創跟緯穎",
-      "timestamp": "[22:25]"
-    },
-    {
-      "note": "對照前段「第二層第三層思考」，此處意指直覺性的「第一層思考」。",
-      "raw_term": "低層思考",
-      "suspected_term": "第一層思考",
-      "timestamp": "[23:16], [27:02], [27:49]"
-    },
-    {
-      "note": "微軟教育與商務二合一筆電系列。",
-      "raw_term": "買個什麼service",
-      "suspected_term": "買個什麼 Surface",
-      "timestamp": "[23:54]"
-    },
-    {
-      "note": "AI 晶片算力標準單位 TOPS。",
-      "raw_term": "TopStick的算力",
-      "suspected_term": "TOPS 的算力",
-      "timestamp": "[25:18]"
-    },
-    {
-      "note": "低信心提示詞「離(0.001), 人(0.065)」，詢問公寓安裝 Powerwall 可能性。",
-      "raw_term": "離人上如果可以裝的話",
-      "suspected_term": "理論上如果可以裝的話",
-      "timestamp": "[29:55]"
-    },
-    {
-      "note": "ASR 同音誤辨，應為「股市名人菲比斯」。",
-      "raw_term": "股市迷人菲比斯",
-      "suspected_term": "股市名人菲比斯",
-      "timestamp": "[34:31]"
-    },
-    {
-      "note": "聽眾來信開頭稱呼，疑為「奇異碩士」。",
-      "raw_term": "奇異說事",
-      "suspected_term": "奇異碩士",
-      "timestamp": "[39:23]"
-    },
-    {
-      "note": "討論 Broadcom 轉向高階客製化晶片業務，ASR 將 ASICs 誤聽為 assets。",
-      "raw_term": "做更多assets之類的",
-      "suspected_term": "做更多 ASIC 之類的",
-      "timestamp": "[40:38]"
     },
     {
       "note": "聽眾問題選項（1）之括號補充，ASR 將「括號」誤辨為「關號」，且「G2」疑為「AI」或特定詞彙誤辨，待回聽確認。",
@@ -209,28 +95,10 @@
       "timestamp": "[41:50]"
     },
     {
-      "note": "寶可夢角色伊布與水伊布，ASR 同音誤辨。",
-      "raw_term": "水衣部專家 / 衣部",
-      "suspected_term": "水伊布專家 / 伊布",
-      "timestamp": "[44:58]"
-    },
-    {
-      "note": "傳統產業之 ASR 同音誤辨。",
-      "raw_term": "南部的船產上班",
-      "suspected_term": "南部的傳產上班",
-      "timestamp": "[46:04]"
-    },
-    {
       "note": "語境指若薪資差到 4 萬與 15 萬會勸對方去 15 萬，ASR 轉錄「我軟趴」語意待確認。",
       "raw_term": "我軟趴，你也去15萬",
       "suspected_term": "（待回聽確認原話）",
       "timestamp": "[47:28]"
-    },
-    {
-      "note": "QA 後段聽眾來信多次提及節目名稱「股癌」，ASR 連續誤辨為「骨牌」。",
-      "raw_term": "骨牌",
-      "suspected_term": "股癌",
-      "timestamp": "[48:45], [49:15], [49:25], [49:32]"
     }
   ],
   "sections": [

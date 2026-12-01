@@ -67,34 +67,10 @@
       "timestamp": "00:00"
     },
     {
-      "note": "ASR 低信心詞「古(0.099)」，語境為行李箱節目團購優惠價",
-      "raw_term": "古牌優惠價",
-      "suspected_term": "股癌優惠價／官網優惠價",
-      "timestamp": "00:55"
-    },
-    {
       "note": "口語「8、9B」連讀疑被辨識為「89B」，需回聽確認 AMD AI 市場共識預期數字",
       "raw_term": "89B",
       "suspected_term": "8、9B（80至90億美元）",
       "timestamp": "09:10"
-    },
-    {
-      "note": "「MI300X 或者是之後的下一代的各式感染預期」，明顯為 ASR 同音誤辨",
-      "raw_term": "各式感染預期",
-      "suspected_term": "各式各樣預期／各種規格預期",
-      "timestamp": "11:25"
-    },
-    {
-      "note": "語境為 Google TPU 繼 v5 Viperfish 後的下一代內部代號，需核對正確代號拼寫",
-      "raw_term": "Ghostfish",
-      "suspected_term": "Google TPU 下一代內部代號（需核對拼寫）",
-      "timestamp": "15:12"
-    },
-    {
-      "note": "語境為供應鏈成熟後同業搶單殺價，疑為「煉蠱」同音誤聽",
-      "raw_term": "煉股",
-      "suspected_term": "煉蠱（惡性競爭）／量產",
-      "timestamp": "16:38"
     },
     {
       "note": "分別於 20:35 與 21:25 討論 AMD 非 AI 業務時出現，極可能為對英文專業詞彙之 ASR 誤聽",
@@ -113,12 +89,6 @@
       "raw_term": "女友Com / 女友Kom",
       "suspected_term": "聽眾女友英文暱稱",
       "timestamp": "45:44"
-    },
-    {
-      "note": "聽眾祝福語「親和力滿滿的竹尾」，依節目慣稱應為「主委」",
-      "raw_term": "竹尾",
-      "suspected_term": "主委",
-      "timestamp": "45:55"
     }
   ],
   "sections": [

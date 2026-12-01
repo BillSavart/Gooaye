@@ -66,100 +66,16 @@
   ],
   "review_terms": [
     {
-      "note": "券商向資金達 3,000 萬之專業投資人推銷的結構型/衍生性商品策略，極可能為「sell put」誤辨。",
-      "raw_term": "self put",
-      "suspected_term": "sell put",
-      "timestamp": "03:07"
-    },
-    {
-      "note": "上下文指聯發科等無晶圓廠 IC 設計業經常加班、沒時間盯盤，應為「Fabless」同音誤辨。",
-      "raw_term": "Fabulous",
-      "suspected_term": "Fabless",
-      "timestamp": "04:19"
-    },
-    {
-      "note": "上下文指停泊大量機構流動性的聯準會機制，應為「ON RRP（隔夜逆回購）」漏聽一字母。",
-      "raw_term": "ONRP",
-      "suspected_term": "ON RRP",
-      "timestamp": "11:36"
-    },
-    {
       "note": "上下文談 Amazon Prime Day 銷售與 Q4 急單情景，可能為「需求端」或銷售／庫存相關詞彙誤聽，無法 100% 確定需回聽。",
       "raw_term": "虛固醇",
       "suspected_term": "需求端",
       "timestamp": "14:15"
     },
     {
-      "note": "美銀基金經理人調查（BofA Fund Manager Survey），44:17 處亦被誤辨為「Farm Manager Survey」。",
-      "raw_term": "Found Manager Survey",
-      "suspected_term": "Fund Manager Survey",
-      "timestamp": "14:40"
-    },
-    {
       "note": "低信心詞彙提示處（L(0.014), GB(0.03)），緊接在 Global Growth Optimism 後方，極可能為圖表簡稱或口誤／ASR 誤聽，需回聽確認。",
       "raw_term": "LGBTQ",
       "suspected_term": "（待確認圖表簡稱或英文詞彙）",
       "timestamp": "16:20"
-    },
-    {
-      "note": "上下文解釋為人事成本與裁員／凍結招聘，前半誤辨為 OPEC，後半校正為 OPEX。",
-      "raw_term": "OPEC, OPEX",
-      "suspected_term": "OPEX（營業費用）",
-      "timestamp": "17:48"
-    },
-    {
-      "note": "與台積電、Intel 並列提及美國晶片法案受惠之晶圓代工廠（Foundry）。",
-      "raw_term": "GlowFound",
-      "suspected_term": "GlobalFoundries（格羅方德）",
-      "timestamp": "19:40"
-    },
-    {
-      "note": "後文舉例力旺、智原、世芯、創意，並提及「IP 廠」，22:08 處亦誤辨為「C制裁公司」。",
-      "raw_term": "IPC制裁公司",
-      "suspected_term": "IP 矽智財公司",
-      "timestamp": "21:55"
-    },
-    {
-      "note": "低信心詞彙提示處（O(0.213), s(0.0)），上下文談網飛 Q3 財測數字為 20%（原預期 16%），應指營業利益率或營業利益成長。",
-      "raw_term": "Operatings",
-      "suspected_term": "Operating margin（營業利益率）",
-      "timestamp": "24:25"
-    },
-    {
-      "note": "《魔戒二部曲》中主角每次躲避並獲救的要塞地名同音誤字。",
-      "raw_term": "聖魁谷",
-      "suspected_term": "聖盔谷",
-      "timestamp": "26:47"
-    },
-    {
-      "note": "低信心／誤聽詞，指國軍屏東大武營傘兵訓練營區（30:01 亦誤作「大五營」）。",
-      "raw_term": "大五營售閃訊",
-      "suspected_term": "大武營受傘訓",
-      "timestamp": "31:20"
-    },
-    {
-      "note": "上下文指聯準會暴力升息把經濟打進痛苦狀況、但之後開啟超長多頭，對應前 Fed 主席保羅．伏克爾之歷史典故。",
-      "raw_term": "vulcan moment",
-      "suspected_term": "Volcker moment（伏克爾時刻）",
-      "timestamp": "43:45"
-    },
-    {
-      "note": "上下文舉例 Snowflake（SNOW）等雲端軟體成長股。",
-      "raw_term": "SARS股",
-      "suspected_term": "SaaS 股",
-      "timestamp": "44:05"
-    },
-    {
-      "note": "對比台股重視本益比與美股許多無獲利（沒有 E）改看市銷率之成長股族群，可能為 P/E、P/S 或 High P/E、High P/S Ratio。",
-      "raw_term": "HP RATIO / HPS RATIO",
-      "suspected_term": "High P/E Ratio / High P/S Ratio",
-      "timestamp": "45:17 / 45:25"
-    },
-    {
-      "note": "上下文指橡樹資本創辦人強調於市場低檔分批慢慢買進之投資人。",
-      "raw_term": "Hallmark",
-      "suspected_term": "Howard Marks（霍華．馬克斯）",
-      "timestamp": "47:48"
     }
   ],
   "sections": [

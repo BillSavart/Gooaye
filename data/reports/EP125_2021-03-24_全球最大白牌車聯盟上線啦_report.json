@@ -61,82 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商瑞士外用葡萄糖胺凝膠品牌名稱，ASR 將 Pernaton 百通關誤聽為 Panathon百通觀（01:07 處亦將葡萄糖胺誤聽為葡萄糖漢）。",
-      "raw_term": "Panathon百通觀",
-      "suspected_term": "Pernaton 百通關",
-      "timestamp": "[00:01]"
-    },
-    {
-      "note": "蘇伊士運河擱淺貨櫃輪 Ever Given 所屬航商，上下文提及 Evergreen，ASR 將長榮誤聽為蒼龍。",
-      "raw_term": "蒼龍",
-      "suspected_term": "長榮 (Evergreen)",
-      "timestamp": "[01:18]"
-    },
-    {
-      "note": "形容市值型 ETF 長期勝出的操作哲學（重劍無鋒，大巧不工），ASR 同音誤辨。",
-      "raw_term": "大小不攻",
-      "suspected_term": "大巧不工",
-      "timestamp": "[04:58]"
-    },
-    {
-      "note": "說明企業獲利不足卻超額配息時，可能從資本公積拿錢分配，ASR 同音誤辨。",
-      "raw_term": "資本公司",
-      "suspected_term": "資本公積",
-      "timestamp": "[07:50]"
-    },
-    {
       "note": "列舉電動車未來五到七年零組件（線材、押注、元件）時之詞彙，語意不明確，建議人工回聽確認是否為「壓鑄」或其他零組件名稱。",
       "raw_term": "那押注",
       "suspected_term": "壓鑄（待確認）",
       "timestamp": "[18:30]"
-    },
-    {
-      "note": "鴻海集團現任董事長，逐字稿 19:03 誤辨為劉安偉、29:00 誤辨為劉洋偉。",
-      "raw_term": "劉安偉 / 劉洋偉",
-      "suspected_term": "劉揚偉",
-      "timestamp": "[19:03]"
-    },
-    {
-      "note": "低信心提示詞（0.007-0.085），描述福斯集團品牌版圖遼闊「幅員廣大」，ASR 誤聽為服務員。",
-      "raw_term": "服務員",
-      "suspected_term": "幅員",
-      "timestamp": "[22:36]"
-    },
-    {
-      "note": "MIH 電動車聯盟加入的台灣車燈廠，ASR 將帝寶與 TYC（堤維西）誤聽為地寶與 TVC。",
-      "raw_term": "地寶 / TVC",
-      "suspected_term": "帝寶 / 堤維西 (TYC)",
-      "timestamp": "[24:46]"
-    },
-    {
-      "note": "MIH 電動車聯盟中製造車殼的鴻海集團子公司，ASR 同音誤辨。",
-      "raw_term": "宏準",
-      "suspected_term": "鴻準",
-      "timestamp": "[24:51]"
-    },
-    {
-      "note": "比喻鴻海在 MIH 聯盟扮演媒合客戶與供應鏈紅牌廠商的平台角色，ASR 同音誤辨。",
-      "raw_term": "勞保",
-      "suspected_term": "老鴇",
-      "timestamp": "[25:55]"
-    },
-    {
-      "note": "聽眾提及用來買港股的海外券商，ASR 多辨識出 Intel 字樣。",
-      "raw_term": "Intel Interactive Brokers",
-      "suspected_term": "Interactive Brokers (IB)",
-      "timestamp": "[31:15]"
-    },
-    {
-      "note": "談論屋主開價皆開在實價登錄最高點，38:33 辨識為 10價登錄、39:39 辨識為私家燈籠。",
-      "raw_term": "10價登錄 / 私家燈籠",
-      "suspected_term": "實價登錄",
-      "timestamp": "[38:33]"
-    },
-    {
-      "note": "台股千金俱樂部中的 KY 股代表，ASR 同音誤辨為世信KY。",
-      "raw_term": "世信KY",
-      "suspected_term": "世芯-KY (3661)",
-      "timestamp": "[42:17]"
     },
     {
       "note": "片尾聽眾問候主委小孩與家人健康之音譯名詞，建議人工確認實際拼寫。",

@@ -101,88 +101,10 @@
   ],
   "review_terms": [
     {
-      "note": "低信心片段提及「20億美的Rivian跟Palaton, 1300萬美，這個部位沒有算很大」，對比後文1,300萬美元與「部位不大」的描述，極可能為「2,000萬美元」口誤或ASR誤聽，以及「Palaton」應為健身器材商「Peloton (PTON)」。",
-      "raw_term": "20億美的Rivian跟Palaton",
-      "suspected_term": "2,000萬美元的Rivian與Peloton",
-      "timestamp": "18:42"
-    },
-    {
-      "note": "前文討論巴菲特與索羅斯13F文件，「1300報告」與[20:19]「13月報告」皆為「13F報告」之ASR誤辨。",
-      "raw_term": "1300報告 / 13月報告",
-      "suspected_term": "13F報告",
-      "timestamp": "19:19"
-    },
-    {
-      "note": "巴菲特建倉之巴西金融科技公司Nubank母公司名稱，英文原文應為Nu Holdings（代號NU）。",
-      "raw_term": "New Kong",
-      "suspected_term": "Nu Holdings (NU)",
-      "timestamp": "21:25"
-    },
-    {
-      "note": "後面緊接中文譯名「雪佛龍」，股票代號應為CVX，疑為ASR誤聽成CBX。",
-      "raw_term": "CBX",
-      "suspected_term": "CVX（雪佛龍）",
-      "timestamp": "22:39"
-    },
-    {
-      "note": "波克夏增持之衛星廣播相關標的，正確名稱應為Liberty SiriusXM。",
-      "raw_term": "Liberty Series XM",
-      "suspected_term": "Liberty SiriusXM",
-      "timestamp": "22:45"
-    },
-    {
-      "note": "與ABBV並列之波克夏減持藥廠，為「必治妥施貴寶（Bristol Myers Squibb）」同音誤辨。",
-      "raw_term": "避濕手撕櫃堡",
-      "suspected_term": "必治妥施貴寶 (Bristol Myers Squibb)",
-      "timestamp": "22:47"
-    },
-    {
-      "note": "波克夏減持之生技權利金投資公司，正確名稱應為Royalty Pharma (RPRX)。",
-      "raw_term": "Royal Pharma",
-      "suspected_term": "Royalty Pharma (RPRX)",
-      "timestamp": "22:50"
-    },
-    {
-      "note": "低信心詞彙提示。語境為2020年放空特斯拉被軋、2021 Q4透過Put放空特斯拉之知名空頭，應為綠光資本創辦人David Einhorn。",
-      "raw_term": "David Ayn Holt",
-      "suspected_term": "David Einhorn",
-      "timestamp": "23:25"
-    },
-    {
-      "note": "前文討論高點跌深，語意應為「跌掉50%、五成了」之同音誤辨。",
-      "raw_term": "跌掉500,500成了",
-      "suspected_term": "跌掉50%、五成了",
-      "timestamp": "10:44"
-    },
-    {
-      "note": "後文舉例亞馬遜與臉書並比較本益比，應為「尖牙股（FAANG）」之同音誤辨。",
-      "raw_term": "建亞股",
-      "suspected_term": "尖牙股 (FAANG)",
-      "timestamp": "26:16"
-    },
-    {
       "note": "語境為買題材股時誤買小型飆股，可能是台股「越峰 (8121)」或其他個股名稱，無法從上下文100%確認，建議人工回聽確認。",
       "raw_term": "月豐",
       "suspected_term": "越峰 (8121)（待確認）",
       "timestamp": "31:42"
-    },
-    {
-      "note": "與電動車相關的二極體、MOSFET並列，應為功率半導體元件「IGBT」。",
-      "raw_term": "IGPT",
-      "suspected_term": "IGBT",
-      "timestamp": "32:20"
-    },
-    {
-      "note": "低信心片段「到年輕上來」與[37:32]「你到年輕500」，依前後文資產與收入成長語境，應為「年薪」之同音誤辨。",
-      "raw_term": "年輕上來 / 年輕500",
-      "suspected_term": "年薪上來 / 年薪500萬",
-      "timestamp": "37:04"
-    },
-    {
-      "note": "語境為Gogoro赴美上市方式，應為SPAC（特殊目的收購公司）。",
-      "raw_term": "Spec的形式",
-      "suspected_term": "SPAC的形式",
-      "timestamp": "39:48"
     }
   ],
   "sections": [

@@ -62,24 +62,6 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "[19:34] 為 ASR 低信心提示片段（ord/AND），語境談及旺宏、華邦電等台灣利基型記憶體廠，應為 NOR Flash 與 NAND Flash。",
-      "raw_term": "Nord跟NAND",
-      "suspected_term": "NOR 跟 NAND",
-      "timestamp": "[19:34]"
-    },
-    {
-      "note": "CCL 銅箔基板族群三雄與台光電、聯茂並列，正確股名為「台燿」（而非生技廠「台耀」），ASR 發生同音字誤辨。",
-      "raw_term": "臺耀",
-      "suspected_term": "台燿",
-      "timestamp": "[23:05]"
-    },
-    {
-      "note": "語境為華通低軌衛星板客戶，Amazon 旗下低軌衛星計畫正確拼寫為 Kuiper Systems，且鄰近 [25:08] 附有低信心提示。",
-      "raw_term": "KyperSystems",
-      "suspected_term": "Kuiper Systems",
-      "timestamp": "[25:06]"
-    },
-    {
       "note": "主持人提及「J的全球交易室的傑哥」，因單一英文字母簡稱於語音辨識中易與其他字母混淆，無法從上下文 100% 確定完整粉專／節目名稱，建議人工回聽確認。",
       "raw_term": "J的全球交易室",
       "suspected_term": "J的全球交易室 / IE的全球交易室（待確認節目或粉專名稱）",

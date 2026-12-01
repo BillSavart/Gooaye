@@ -91,28 +91,10 @@
   ],
   "review_terms": [
     {
-      "note": "Vision Pro 光學鏡片規格（Pancake Lenses）與台股 Tier 1 供應鏈「玉晶光 (3406)」，ASR 同音誤辨。",
-      "raw_term": "PanCat Lenses / 鬱金光",
-      "suspected_term": "Pancake Lenses / 玉晶光 (3406)",
-      "timestamp": "05:27"
-    },
-    {
-      "note": "台股 ASIC 與 IP 族群語境中，ASR 音近誤辨。",
-      "raw_term": "M3E / 智源",
-      "suspected_term": "M31 (6643) / 智原 (3035)",
-      "timestamp": "07:12"
-    },
-    {
       "note": "創意 (GUC) 合作之 Intel 晶片專案名稱，ASR 音譯可能為早期 Habana Goya 或其他專案代號，無法 100% 確定建議回聽。",
       "raw_term": "Intel的Golia",
       "suspected_term": "Intel Goya (或其他 Intel 專案代號待確認)",
       "timestamp": "08:06"
-    },
-    {
-      "note": "AWS 自研 AI 晶片（Trainium）與其晶片設計部門（Annapurna Labs）名稱，ASR 英文拼寫略偏。",
-      "raw_term": "Tranium / Anaprena",
-      "suspected_term": "Trainium / Annapurna Labs",
-      "timestamp": "08:38"
     },
     {
       "note": "特斯拉下一代自駕晶片代號（據傳將在台積電亞利桑那廠生產），ASR 聽辨為 AP5。",
@@ -121,34 +103,10 @@
       "timestamp": "10:25"
     },
     {
-      "note": "Meta MTIA 晶片架構合作夥伴，ASR 同音及英文音譯誤辨。",
-      "raw_term": "金星科 / RiskFi",
-      "suspected_term": "晶心科 (6533) / RISC-V",
-      "timestamp": "12:12"
-    },
-    {
-      "note": "Marvell 承接之 AWS 新一代晶片與製程節點，「無」與「五」同音誤辨。",
-      "raw_term": "Trenium 2 / 無奈米",
-      "suspected_term": "Trainium 2 / 5奈米",
-      "timestamp": "12:41"
-    },
-    {
-      "note": "X 平台上的 xAI 模型，ASR 同音誤辨為 Glock。",
-      "raw_term": "Glock",
-      "suspected_term": "Grok",
-      "timestamp": "27:40"
-    },
-    {
       "note": "ASR 低信心片段提及，台啤永豐雲豹啦啦隊成員名稱與隊名略寫，建議核對實際藝名寫法。",
       "raw_term": "臺皮雲報 / 雲齊Yuki (Chiyuki)",
       "suspected_term": "台啤雲豹 / 藝名待確認",
       "timestamp": "29:47"
-    },
-    {
-      "note": "ASR 低信心詞提示（Con 0.001），奇幻集換式卡牌遊戲名稱拼寫誤辨。",
-      "raw_term": "Connested Realm",
-      "suspected_term": "Sorcery: Contested Realm",
-      "timestamp": "47:59"
     },
     {
       "note": "聽眾提問開立 OnlyFans 之人物／網紅稱呼，無法從上下文確認原名寫法。",

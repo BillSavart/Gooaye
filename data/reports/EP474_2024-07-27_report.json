@@ -91,90 +91,6 @@
   ],
   "review_terms": [
     {
-      "note": "Agon PD49 與 Porsche Design 聯名設計車款，ASR 誤辨 Carrera 為 Corella",
-      "raw_term": "Porsche 911 Corella",
-      "suspected_term": "Porsche 911 Carrera",
-      "timestamp": "[00:10]"
-    },
-    {
-      "note": "英國爵士鼓手姓名（演奏曲目〈Chasing the Drum〉），於三個時間點出現不同錯拼，其中 [05:53] 為低信心片段",
-      "raw_term": "Usef Days / Yusef Daze / USFDAX",
-      "suspected_term": "Yussef Dayes",
-      "timestamp": "[03:57][04:27][05:53]"
-    },
-    {
-      "note": "形容透過親友照片影片遠端觀看 AI 商務展，出現於 [06:25] 與 [09:11]",
-      "raw_term": "觀錄音 / 觀落營",
-      "suspected_term": "觀落陰",
-      "timestamp": "[06:25]"
-    },
-    {
-      "note": "語境為市場情緒沸騰、大家一窩蜂怕錯過想上車，ASR 誤辨 FOMO 為 formal",
-      "raw_term": "很formal",
-      "suspected_term": "很 FOMO",
-      "timestamp": "[09:11]"
-    },
-    {
-      "note": "企業導入大型語言模型語境，且「型」為低信心詞彙",
-      "raw_term": "LM然後跟模特型",
-      "suspected_term": "LLM 與模型",
-      "timestamp": "[10:19]"
-    },
-    {
-      "note": "週五台股大盤下跌 750 多點，ASR 同音誤辨",
-      "raw_term": "教訓指數",
-      "suspected_term": "加權指數",
-      "timestamp": "[13:11]"
-    },
-    {
-      "note": "颱風休市兩天期間用以估算補跌點數的新加坡富時台灣指數期貨",
-      "raw_term": "復臺",
-      "suspected_term": "富台指",
-      "timestamp": "[13:11]"
-    },
-    {
-      "note": "台股槓桿型台指 ETF 口語代號簡稱",
-      "raw_term": "685然後631然後一個富邦的",
-      "suspected_term": "00685L / 00631L / 00675L（富邦臺灣加權正2）",
-      "timestamp": "[14:10]"
-    },
-    {
-      "note": "提及在網路泡沫逃頂後又追進爆倉、靠債券救回淨值的傳奇操盤手，ASR 同音誤辨",
-      "raw_term": "Sandy Drucker / 打抗泡沫",
-      "suspected_term": "Stanley Druckenmiller / dot-com 泡沫",
-      "timestamp": "[18:53]"
-    },
-    {
-      "note": "語境為近期修正中股價守得很好的美股 IT 轉型顧問業者",
-      "raw_term": "Ascension",
-      "suspected_term": "Accenture（埃森哲）",
-      "timestamp": "[22:52]"
-    },
-    {
-      "note": "語境為寬頻、網通與手機晶片之外市場最關注的客製化晶片業務，且為低信心片段",
-      "raw_term": "AXIE公司",
-      "suspected_term": "ASIC 公司",
-      "timestamp": "[26:32]"
-    },
-    {
-      "note": "投資標的於多頭行情中表現，ASR 同音誤聽為表弟",
-      "raw_term": "表弟",
-      "suspected_term": "標的",
-      "timestamp": "[31:12]"
-    },
-    {
-      "note": "引用「拔除雜草、灌溉鮮花」投資原則之大師人名誤辨",
-      "raw_term": "P2LINCH",
-      "suspected_term": "Peter Lynch（彼得·林區）",
-      "timestamp": "[39:59]"
-    },
-    {
-      "note": "特斯拉無人計程車業務之 ASR 音譯誤辨",
-      "raw_term": "羅波鐵錫",
-      "suspected_term": "RoboTaxi",
-      "timestamp": "[42:47]"
-    },
-    {
       "note": "聽眾留言從育嬰假開始聽節目至今，與 40 歲不符，疑為誤植或口誤，建議回聽確認原音",
       "raw_term": "現在小孩已經40歲了",
       "suspected_term": "4歲了（待確認）",
@@ -185,12 +101,6 @@
       "raw_term": "WMWZKKKZ",
       "suspected_term": "聽眾帳號／通關密語（待確認）",
       "timestamp": "[46:59]"
-    },
-    {
-      "note": "給植物聽的經典電子音樂專輯（Mort Garson 作品）",
-      "raw_term": "Mother Earth's Fantasy",
-      "suspected_term": "Mother Earth's Plantasia",
-      "timestamp": "[47:00]"
     }
   ],
   "sections": [

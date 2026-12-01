@@ -91,94 +91,10 @@
   ],
   "review_terms": [
     {
-      "note": "「無情」為節目常見口頭禪，ASR 誤辨為人名「吳清」。",
-      "raw_term": "吳清放福利",
-      "suspected_term": "無情放福利",
-      "timestamp": "[00:53]"
-    },
-    {
-      "note": "談及米克斯犬父母（台灣黑狗與貴賓狗）交配情境，疑為「兩隻有互騎」同音誤辨。",
-      "raw_term": "兩只有護齊",
-      "suspected_term": "兩隻有互騎",
-      "timestamp": "[02:13]"
-    },
-    {
-      "note": "電影《大賣空》飾演 Michael Burry 的演員克里斯汀·貝爾拼寫誤植。",
-      "raw_term": "Christian Bell",
-      "suspected_term": "Christian Bale",
-      "timestamp": "[04:49]"
-    },
-    {
-      "note": "金融海嘯背景名詞「次級房貸」之同音誤聽。",
-      "raw_term": "刺激房貸",
-      "suspected_term": "次級房貸",
-      "timestamp": "[05:00]"
-    },
-    {
-      "note": "形容電影院失火逃生推擠情景，疑為「踩踏現象」之誤辨。",
-      "raw_term": "踩塌陷陷",
-      "suspected_term": "踩踏現象",
-      "timestamp": "[05:51]"
-    },
-    {
-      "note": "分別於 [06:35]、[07:15] 與 [09:50] 出現，指同一位《大賣空》本尊 Michael Burry，ASR 多次誤植姓氏。",
-      "raw_term": "Michael Bray / Michael Brown",
-      "suspected_term": "Michael Burry",
-      "timestamp": "[06:35]"
-    },
-    {
-      "note": "形容市場下跌時避險部位大幅獲利，應為「暴賺」。",
-      "raw_term": "暴轉",
-      "suspected_term": "暴賺",
-      "timestamp": "[09:33]"
-    },
-    {
-      "note": "節目名稱「股癌」於 [10:15]、[22:38]、[25:05]、[26:12]、[29:28]、[31:22]、[32:45] 多處遭 ASR 誤辨為同音詞彙。",
-      "raw_term": "股來 / 古來 / 果來大 / 谷癌 / 股外大 / 古埃",
-      "suspected_term": "股癌",
-      "timestamp": "[10:15]"
-    },
-    {
-      "note": "主持人批評世界衛生組織 (WHO) 疫情初期表現之口語，ASR 誤植為財經名詞「滯脹」。",
-      "raw_term": "滯脹WHO",
-      "suspected_term": "智障 WHO",
-      "timestamp": "[11:55]"
-    },
-    {
-      "note": "指美國避險基金／對沖基金 (Hedge Fund) 經理人。",
-      "raw_term": "對通基金",
-      "suspected_term": "對沖基金",
-      "timestamp": "[17:27]"
-    },
-    {
-      "note": "Hertz 為美國知名「租車公司」，ASR 誤辨為「註冊公司」。",
-      "raw_term": "註冊公司",
-      "suspected_term": "租車公司",
-      "timestamp": "[18:36]"
-    },
-    {
-      "note": "[19:52]、[19:55] 連續兩次將 Robinhood 散戶愛買的投資「標的」誤聽為「表弟」。",
-      "raw_term": "表弟",
-      "suspected_term": "標的",
-      "timestamp": "[19:52]"
-    },
-    {
       "note": "房多多英文簡稱為 Fangdd（美股代號 DUO），主持人依英文念法解釋與尖牙股 FAANG 相近而遭誤買，建議保留並回聽核對原音。",
       "raw_term": "FANGD",
       "suspected_term": "Fangdd (FANGDD) / DUO",
       "timestamp": "[20:45]"
-    },
-    {
-      "note": "指股市新手「菜雞」，ASR 誤辨為人名「蔡基」。",
-      "raw_term": "蔡基",
-      "suspected_term": "菜雞",
-      "timestamp": "[20:51]"
-    },
-    {
-      "note": "主持人自嘲上一集氣度小（「屁眼小」），ASR 誤聽為英文縮寫 PM。",
-      "raw_term": "PM小的人",
-      "suspected_term": "屁眼小的人",
-      "timestamp": "[22:18]"
     },
     {
       "note": "聽眾祝賀節目長久更新之成語，疑為「細水長流」之誤辨，待回聽確認。",
@@ -187,52 +103,16 @@
       "timestamp": "[23:41]"
     },
     {
-      "note": "低信心片段，下句接「沒看過天哪知道天長什麼樣子」，疑為「頂到天了」或「頂到頂點了」。",
-      "raw_term": "一直頂到點了",
-      "suspected_term": "一直頂到天了",
-      "timestamp": "[23:45]"
-    },
-    {
-      "note": "與大戶對比的「散戶」持股量，ASR 誤植為「產戶」。",
-      "raw_term": "產戶",
-      "suspected_term": "散戶",
-      "timestamp": "[26:22]"
-    },
-    {
-      "note": "指銀行「理財專員」，同音誤植。",
-      "raw_term": "禮專",
-      "suspected_term": "理專",
-      "timestamp": "[27:25]"
-    },
-    {
       "note": "低信心詞提示 [世(0.027)]，應為提問之大二聽眾暱稱或校名簡稱（如世新、實踐），無法從上下文完全確認。",
       "raw_term": "世青學生",
       "suspected_term": "待回聽確認（聽眾暱稱）",
       "timestamp": "[28:03]"
     },
     {
-      "note": "語句略顯不順，疑為「生技股那邊解盲過關」或「生技順利解盲過關」之誤聽。",
-      "raw_term": "生技順便解盲過關",
-      "suspected_term": "生技股那邊解盲過關",
-      "timestamp": "[31:07]"
-    },
-    {
-      "note": "聽眾自稱新手詢問基本問題，應為「菜雞」誤辨。",
-      "raw_term": "股市猜忌問題",
-      "suspected_term": "股市菜雞問題",
-      "timestamp": "[31:52]"
-    },
-    {
       "note": "宏碁曾推出「智慧佛珠」(Leap Beads)，不確定為主委刻意諧音調侃、口誤或 ASR 誤聽。",
       "raw_term": "智慧佛祖",
       "suspected_term": "智慧佛珠",
       "timestamp": "[32:58]"
-    },
-    {
-      "note": "主持人錄音至深夜極度疲倦準備就寢，語句疑為「真的快沒電了」或「真的度咕了」。",
-      "raw_term": "真的都沒掉了",
-      "suspected_term": "真的快沒電了",
-      "timestamp": "[34:05]"
     },
     {
       "note": "指 Telegram 社團內任職外商藥商的成員，ASR 誤聽為「攝影」。",

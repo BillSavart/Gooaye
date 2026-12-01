@@ -86,70 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "犀牛盾不限時折扣碼口播，語音同音辨識為「谷I」，依節目名稱推測應為「股癌」或須確認官方設定之實際折扣碼字元。",
-      "raw_term": "谷I",
-      "suspected_term": "股癌",
-      "timestamp": "[00:55]"
-    },
-    {
-      "note": "ASR 低信心詞（石 0.02），討論 FTX 崩盤與 2008 年雷曼兄弟危機對照，語意應為「雷曼事件」。",
-      "raw_term": "雷曼石",
-      "suspected_term": "雷曼事件",
-      "timestamp": "[13:27]"
-    },
-    {
-      "note": "美國期中選舉後共和黨拿下眾議院（議院），ASR 同音誤辨為「遺願」。",
-      "raw_term": "遺願",
-      "suspected_term": "議院（眾議院）",
-      "timestamp": "[15:18]"
-    },
-    {
-      "note": "討論美國施壓烏克蘭在收復土地後進行和談，ASR 同音誤辨為「彈劾」。",
-      "raw_term": "彈劾",
-      "suspected_term": "談和",
-      "timestamp": "[15:25]"
-    },
-    {
-      "note": "討論能源與原物料大宗商品受戰事推升，語意應為「烏俄戰爭」。",
-      "raw_term": "烏鴉戰爭",
-      "suspected_term": "烏俄戰爭",
-      "timestamp": "[19:20]"
-    },
-    {
-      "note": "ASR 低信心片段（We 0.205），漏聽「All」並將「All」誤聽為「歐元」，實指橋水達瑞歐的全天候投資組合。",
-      "raw_term": "達裡歐的歐元，做Weather Portfolio",
-      "suspected_term": "達瑞歐的 All Weather Portfolio（全天候投資組合）",
-      "timestamp": "[23:49]"
-    },
-    {
-      "note": "美林時鐘下方兩象限專有名詞，ASR 拼寫誤辨。",
-      "raw_term": "Stafflation, 跟Reflection",
-      "suspected_term": "Stagflation（停滯性通膨）與 Reflation（再通膨）",
-      "timestamp": "[25:18]"
-    },
-    {
-      "note": "ASR 低信心片段（D 0.0, ef 0.144），前一句剛提及「滯脹階段（停滯性通膨）」，此處口說英文應為「Stagflation」卻被誤辨為「Deflation」。",
-      "raw_term": "這個Deflation階段到底走完沒",
-      "suspected_term": "Stagflation（停滯性通膨）",
-      "timestamp": "[26:25]"
-    },
-    {
-      "note": "聽眾 QA 補充老家土地/建坪資訊，「PS. 地 60 坪」被連讀誤辨為「PSD60瓶」。",
-      "raw_term": "PSD60瓶，容積210%",
-      "suspected_term": "PS. 地 60 坪，容積 210%",
-      "timestamp": "[29:19]"
-    },
-    {
       "note": "主持人提及贈送聖誕紅的股票研究員與贈送鹿角蕨的交易室大哥綽號，無法僅憑音譯確認本字。",
       "raw_term": "寬雁 / 洛哥",
       "suspected_term": "寬彥（或寬雁）／洛哥",
       "timestamp": "[32:31]"
-    },
-    {
-      "note": "四個高階與家用音響品牌英文縮寫，被 ASR 同音辨識為車廠或英文單字。",
-      "raw_term": "BMW、KF、BNO、BOSS",
-      "suspected_term": "B&W、KEF、B&O、BOSE",
-      "timestamp": "[33:11]"
     },
     {
       "note": "聽眾 QA 祝賀詞，主持人唸出時亦對首字發音猶豫（「那個字怎麼念？」），無法由上下文確認原留言字詞，建議回聽確認。",
@@ -168,12 +108,6 @@
       "raw_term": "烏魯木魯",
       "suspected_term": "待回聽確認之寵物友善餐廳或地名",
       "timestamp": "[47:50]"
-    },
-    {
-      "note": "林口區公園名稱，依當地公園名稱應為「力行公園」。",
-      "raw_term": "例行公園",
-      "suspected_term": "力行公園",
-      "timestamp": "[47:57]"
     }
   ],
   "sections": [

@@ -66,34 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "業配段落提及「美國德州一氣」應為「美國德州儀器 (Texas Instruments)」；「NCM離電池」應為「NCM鋰電池」；「純能電源」應為「儲能電源」；「手勢上折折的集資」應為「首次上嘖嘖集資」。",
-      "raw_term": "美國德州一氣 / NCM離電池 / 純能電源 / 上折折",
-      "suspected_term": "美國德州儀器 / NCM鋰電池 / 儲能電源 / 上嘖嘖",
-      "timestamp": "00:37-01:10"
-    },
-    {
-      "note": "業配連結與折扣詞彙，「諸葳」應為「主委」，「矮寶」應為「癌寶」，「無謂」應為「優惠」，「競速把握」應為「敬請把握」。",
-      "raw_term": "諸葳 / 矮寶 / 無謂 / 競速把握",
-      "suspected_term": "主委 / 癌寶 / 優惠 / 敬請把握",
-      "timestamp": "01:16-01:40"
-    },
-    {
       "note": "低信心片段[07:26]「德之類的」與前後防疫股列舉，「康納箱」應為「康那香 (9919)」，「吉巴美德，德」疑為「潔保 / 美德醫-DR (9103)」或「恆大」等口罩防疫股，建議回聽確認確切個股名稱。",
       "raw_term": "康納箱 / 吉巴美德，德之類的",
       "suspected_term": "康那香 / 潔保、美德醫-DR",
       "timestamp": "07:19-07:28"
-    },
-    {
-      "note": "低信心提示提及「ModelyFool」，實際美股財經分析網站拼寫為「The Motley Fool」(Fool.com)。",
-      "raw_term": "ModelyFool",
-      "suspected_term": "The Motley Fool",
-      "timestamp": "36:33-37:05"
-    },
-    {
-      "note": "「EO Farming」應為 DeFi 專有名詞「Yield Farming」（流動性挖礦/收益農耕）。",
-      "raw_term": "EO Farming",
-      "suspected_term": "Yield Farming",
-      "timestamp": "40:47"
     },
     {
       "note": "「GG已經介入流動性挖礦了」中的「GG」語意較模糊，可能是「機構」同音誤聽，或指特定幣圈玩家/組織代稱，建議人工回聽確認。",
@@ -106,12 +82,6 @@
       "raw_term": "PINPIN",
       "suspected_term": "Noah（或家人暱稱）",
       "timestamp": "33:55-34:10"
-    },
-    {
-      "note": "多處同音與英文詞誤辨：「層漲股/層漲性」應為「成長股/成長性」（低信心[30:23]）；「在線上去解職」應為「解質」；「大全職」應為「大權值」；「10年來之關」應為「10年來之冠」（低信心[25:59]）；「Cathy的ETF / Next Arc」應為「Cathie (Wood) / Next ARK」；「貪貧/填損/盟格」應為「攤平/停損/蒙格」；「價值股付P」應為「價值股復辟」；「pop fiction」應為「Pulp Fiction」；「啄當」應為「Drawdown」；「纖維蛇」應為「銜尾蛇」；「法術會/架頭」應為「法說會/價投」。",
-      "raw_term": "層漲股 / 解職 / 大全職 / 之關 / Next Arc / 貪貧 / 盟格 / 付P / pop fiction / 啄當 / 纖維蛇 / 架頭",
-      "suspected_term": "成長股 / 解質 / 大權值 / 之冠 / Next ARK / 攤平 / 蒙格 / 復辟 / Pulp Fiction / Drawdown / 銜尾蛇 / 價投",
-      "timestamp": "08:52-41:50"
     }
   ],
   "sections": [

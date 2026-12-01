@@ -82,48 +82,6 @@
       "timestamp": "[09:49]"
     },
     {
-      "note": "提及 AI 水冷散熱潛在供應商「Cooler 或是 Cooler Master」，前詞可能為美商水冷廠 CoolIT 或主持人語氣重複。",
-      "raw_term": "Cooler",
-      "suspected_term": "CoolIT（或口誤重複 Cooler Master）",
-      "timestamp": "[17:33]"
-    },
-    {
-      "note": "AI 伺服器水冷潛在供應商語境，高機率為美國散熱解決方案廠 Boyd 之音譯誤辨。",
-      "raw_term": "BOY的",
-      "suspected_term": "Boyd（Boyd Corporation）",
-      "timestamp": "[17:33]"
-    },
-    {
-      "note": "ASR 低信心片段（VR 0.001），水冷散熱潛在供應商語境，明確指向美股資料中心電源與液冷大廠 Vertiv（股票代號 VRT）。",
-      "raw_term": "VR, VRT",
-      "suspected_term": "Vertiv（代號 VRT）",
-      "timestamp": "[17:44]"
-    },
-    {
-      "note": "前段產品線明確介紹為 B100 與 GB200/GH 系列，此處「GB100」可能為口誤或將 B100 / GB200 混淆辨識。",
-      "raw_term": "GB100",
-      "suspected_term": "B100 或 GB200",
-      "timestamp": "[18:14]"
-    },
-    {
-      "note": "資安股雲端與 SASE（ASR 亦誤辨為 Sassy）領域領先業者，同音誤辨為 D.Skeller。",
-      "raw_term": "D.Skeller",
-      "suspected_term": "Zscaler（美股代號 ZS）",
-      "timestamp": "[23:05]"
-    },
-    {
-      "note": "資安端點防護（Endpoint）領域領先業者，同音誤辨為 Crawl Strike。",
-      "raw_term": "Crawl Strike",
-      "suspected_term": "CrowdStrike（美股代號 CRWD）",
-      "timestamp": "[23:05]"
-    },
-    {
-      "note": "ASR 低信心片段（Power 0.124 / Auto 0.0），資安龍頭財測下修股價重挫兩三成之語境，確為 Palo Alto Networks。",
-      "raw_term": "Power Auto Network",
-      "suspected_term": "Palo Alto Networks（美股代號 PANW）",
-      "timestamp": "[23:05]"
-    },
-    {
       "note": "聽眾指定祝壽的對象名稱，無法由上下文確認英文或中文原拼寫。",
       "raw_term": "歐修BOY",
       "suspected_term": "Osho Boy / 歐修 Boy",
@@ -134,12 +92,6 @@
       "raw_term": "景璐土木仔",
       "suspected_term": "景路 / 公路 / 景璐土木仔（待確認暱稱）",
       "timestamp": "[45:51]"
-    },
-    {
-      "note": "聽眾請求模仿錄製鬧鐘鈴聲的詞彙，「奧尼獎」應為日文「歐尼醬」，「上級」疑為「撒嬌」或「少女」誤辨。",
-      "raw_term": "上級和奧尼獎",
-      "suspected_term": "撒嬌（或少女）與歐尼醬（お兄ちゃん）",
-      "timestamp": "[49:25]"
     }
   ],
   "sections": [

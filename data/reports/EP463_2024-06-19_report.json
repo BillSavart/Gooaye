@@ -97,40 +97,10 @@
       "timestamp": "[09:14]"
     },
     {
-      "note": "「Dell 這邊的 Focus 的數字其實給很好」及「4000 到 5000 REC 以上」，語境明顯為出貨預估（Forecast）與機櫃數量（Rack），供校對確認。",
-      "raw_term": "Focus / REC",
-      "suspected_term": "Forecast / Rack",
-      "timestamp": "[13:11]"
-    },
-    {
-      "note": "ASR 轉錄為「G端這邊，就是電器商這裡的狀況都還是不太好」，討論 Broadcom Broadband 業務現況，疑為電信商（Telco）或局端之語音誤辨。",
-      "raw_term": "G端 / 電器商",
-      "suspected_term": "電信商 / 局端",
-      "timestamp": "[14:15]"
-    },
-    {
-      "note": "「VR Gargoyle」明顯為 VR 頭戴式裝置 VR Goggle 誤聽。",
-      "raw_term": "VR Gargoyle",
-      "suspected_term": "VR Goggle",
-      "timestamp": "[20:43]"
-    },
-    {
-      "note": "ASR 分別轉錄為「反怒可」與「法努格」，搭配 KUKA、ABB 談工廠機械手臂，應為日本發那科（FANUC）。",
-      "raw_term": "反怒可 / 法努格",
-      "suspected_term": "FANUC（發那科）",
-      "timestamp": "[21:55]"
-    },
-    {
-      "note": "前段均討論輝達 Omniverse，後段（含低信心提示 Un）誤轉為 Universe，實為同一產品 Omniverse。",
-      "raw_term": "Universe",
-      "suspected_term": "Omniverse",
-      "timestamp": "[25:19]"
-    },
-    {
-      "note": "「TradingStop」與「TrainingStop」依停利語境應為 Trailing Stop（移動停利）。",
-      "raw_term": "TradingStop / TrainingStop",
-      "suspected_term": "Trailing Stop（移動停利）",
-      "timestamp": "[28:15]"
+      "note": "Broadcom 的 Broadband 業務語境，原詞仍需核對。",
+      "raw_term": "G端",
+      "suspected_term": "電信商（待回聽確認）",
+      "timestamp": "[14:30]"
     },
     {
       "note": "多次提及「看完達哥之後」決定買蘋果並與發哥（聯發科）、微軟團隊並列討論，無法 100% 確認「達哥」是指輝達、某位大哥或特定企業/分析師，建議人工回聽確認。",
@@ -139,28 +109,10 @@
       "timestamp": "[39:25]"
     },
     {
-      "note": "前文同時提及 Dell 與 Celestica（CLS），此處「戴爾或是說 CRS」應為 Celestica（CLS）之誤聽。",
-      "raw_term": "CRS",
-      "suspected_term": "Celestica（CLS）",
-      "timestamp": "[39:38]"
-    },
-    {
       "note": "討論長期持有 Marvell（ASR: Marvel）的理由時提到「Google 的 Axion Maple 這個 CPU」，Google 自研 ARM CPU 為 Axion，後方「Maple」疑為 Marvell 或相關專案代號誤聽，建議人工確認。",
       "raw_term": "Axion Maple",
       "suspected_term": "Google Axion / Marvell 相關專案",
       "timestamp": "[41:34]"
-    },
-    {
-      "note": "「訓練的那個威力導演」指開發威力導演的台灣軟體公司訊連（CyberLink），以及「Apple 的 Premier」疑為 Adobe Premiere 之誤聽或口誤。",
-      "raw_term": "訓練 / Apple的Premier",
-      "suspected_term": "訊連（CyberLink）/ Adobe Premiere",
-      "timestamp": "[47:17]"
-    },
-    {
-      "note": "ASR 轉為 Vinci（低信心詞 inci），結合「羅馬著名 Gelato、在台北信義區 A11 一樓特斯拉隔壁有開連鎖店」，實為義大利知名品牌 Venchi。",
-      "raw_term": "Vinci",
-      "suspected_term": "Venchi",
-      "timestamp": "[49:25]"
     }
   ],
   "sections": [

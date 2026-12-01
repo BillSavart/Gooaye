@@ -92,12 +92,6 @@
       "timestamp": "[01:21]"
     },
     {
-      "note": "ASR 低信心詞，上下文討論傳統計程車行租車模式，疑似為「開什麼車行」之誤聽。",
-      "raw_term": "開什麼車商",
-      "suspected_term": "開什麼車行",
-      "timestamp": "[17:19]"
-    },
-    {
       "note": "上下文討論車用半導體極旺並接著提及 MCHP 與 STM，高度疑似指「五大 IDM（整合元件製造商）」，因涉及英文縮寫音譯建議確認。",
       "raw_term": "五大ADM",
       "suspected_term": "五大IDM",
@@ -110,22 +104,10 @@
       "timestamp": "[41:03]"
     },
     {
-      "note": "ASR 低信心詞，位於聽眾留言開頭，疑似為引用歌詞「你是風兒我是沙」或特定聽眾 ID。",
-      "raw_term": "第二，你是瘋的我是殺",
-      "suspected_term": "你是風兒我是沙",
-      "timestamp": "[42:30]"
-    },
-    {
       "note": "聽眾帳號 ID 音譯拼寫，無法僅由語音 100% 確認英數字組合。",
       "raw_term": "peco1042",
       "suspected_term": "需確認聽眾帳號拼寫",
       "timestamp": "[43:53]"
-    },
-    {
-      "note": "上下文與貝克漢並肩觀看足球賽未戴口罩，高度疑似為英國歌手紅髮艾德（Ed Sheeran），因音譯落差較大列入確認。",
-      "raw_term": "Ashren",
-      "suspected_term": "Ed Sheeran（紅髮艾德）",
-      "timestamp": "[46:41]"
     },
     {
       "note": "聽眾姓名音譯，無法僅從語音 100% 確認實際英文拼寫。",

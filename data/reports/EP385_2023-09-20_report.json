@@ -71,12 +71,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心提示詞（新 0.188），台灣官方品牌譯名為「犀牛盾」，Solid 5 疑為「SolidSuit」手機殼系列。",
-      "raw_term": "RhinoShield 新牛頓 / Solid 5",
-      "suspected_term": "RhinoShield 犀牛盾 / SolidSuit",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "ASR 低信心提示詞（大家 0.002、請 0.007），工商結尾與正片切換處語意不明，建議回聽確認原句。",
       "raw_term": "大家請留頓",
       "suspected_term": "大家請留步 / 大家請留意",
@@ -95,22 +89,10 @@
       "timestamp": "[02:45]"
     },
     {
-      "note": "語境為比較 50% 與 5%~10% 成長率對估值的影響，疑為「CAGR（複合年均成長率）」英文唸法誤辨。",
-      "raw_term": "Kegel",
-      "suspected_term": "CAGR（年複合成長率）",
-      "timestamp": "[15:09]"
-    },
-    {
       "note": "語境為「一臺伺服器裡面會有 8 個 GPU，一個 Vulcan board」，疑為硬體基板專有名詞之誤辨。",
       "raw_term": "Vulcan board",
       "suspected_term": "Baseboard / HGX 8-GPU 基板（或特定內部代號）",
       "timestamp": "[28:18]"
-    },
-    {
-      "note": "指提出輝達 2026 年估值之研調機構，拼寫疑少一個 e（Aletheia Capital）。",
-      "raw_term": "Alithea",
-      "suspected_term": "Aletheia（Aletheia Capital）",
-      "timestamp": "[30:26]"
     },
     {
       "note": "聽眾詢問 00688L 追蹤指數代碼，疑為英文逐字唸出時的 ASR 串接誤差。",

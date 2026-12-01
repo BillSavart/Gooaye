@@ -116,64 +116,10 @@
   ],
   "review_terms": [
     {
-      "note": "Podcast 全球排行榜數據平台名稱，ASR 疑將 Chartable 誤聽為 Charlie Ball。",
-      "raw_term": "Charlie Ball",
-      "suspected_term": "Chartable",
-      "timestamp": "[02:55]"
-    },
-    {
       "note": "西班牙 Alicante 附近居住城市地名，ASR 音譯拼寫，無法由文本 100% 確認正確外文拼法，需回聽確認。",
       "raw_term": "Traviha",
       "suspected_term": "Torrevieja（托雷維耶哈）",
       "timestamp": "[06:55]"
-    },
-    {
-      "note": "[07:05] 賈曉、[07:45] 金蟲、[08:30] 假小、[08:40] 獸精卵，為延續上集 QA 的台語諧音與生理詞彙，ASR 同音誤辨。",
-      "raw_term": "賈曉 / 假小 / 金蟲 / 獸精卵",
-      "suspected_term": "食潲（吃精液）/ 精蟲 / 受精卵",
-      "timestamp": "[07:05]"
-    },
-    {
-      "note": "台積電先進封裝技術名稱，ASR 英文拼寫誤辨。",
-      "raw_term": "COWAS",
-      "suspected_term": "CoWoS",
-      "timestamp": "[13:05]"
-    },
-    {
-      "note": "伺服器物料清單成本（Bill of Materials Cost），ASR 誤聽為 Bone Cost。",
-      "raw_term": "Bone Cost",
-      "suspected_term": "BOM Cost",
-      "timestamp": "[15:40]"
-    },
-    {
-      "note": "Intel 資料中心 GPU 系列代號，ASR 拼寫誤辨。",
-      "raw_term": "Pontevacuo",
-      "suspected_term": "Ponte Vecchio",
-      "timestamp": "[19:30]"
-    },
-    {
-      "note": "前文討論各家推論晶片為 ASIC、後文接 RISC-V 與 ARM-based 晶片，此處極可能漏音誤聽為 AC。",
-      "raw_term": "AC公司",
-      "suspected_term": "ASIC 公司",
-      "timestamp": "[22:55]"
-    },
-    {
-      "note": "語境為「突然冒出來」引發 AI 浪潮的產品，極可能為 ChatGPT 之 ASR 誤辨。",
-      "raw_term": "CHPT",
-      "suspected_term": "ChatGPT",
-      "timestamp": "[23:25]"
-    },
-    {
-      "note": "比特大陸與 AWS 旗下 Annapurna Labs 晶片專案名稱之英文拼寫漏字。",
-      "raw_term": "Bitman / Anapurna",
-      "suspected_term": "Bitmain / Annapurna",
-      "timestamp": "[25:05]"
-    },
-    {
-      "note": "低信心詞彙提示（[27:29] I哥、[46:41] AIDA），皆為主委暱稱「癌哥／癌大」的 ASR 誤辨。",
-      "raw_term": "I哥 / AIDA",
-      "suspected_term": "癌哥 / 癌大",
-      "timestamp": "[27:29]"
     },
     {
       "note": "聽眾暱稱或問候開頭詞彙，上下文無法確定正確原詞。",

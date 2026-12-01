@@ -67,12 +67,6 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "ARK Invest 創辦人木頭姐音譯誤辨（上下文稱「乾媽」）。",
-      "raw_term": "Cathyway",
-      "suspected_term": "Cathie Wood",
-      "timestamp": "[10:20]"
-    },
-    {
       "note": "上下文討論科技巨頭調整政策衝擊第三方電商與成長股（如 iOS 隱私權更新），疑似 ASR 語音連讀誤辨。",
       "raw_term": "以前隱私權益回價區",
       "suspected_term": "以前隱私權政策一改下去（待確認原詞）",
@@ -85,34 +79,16 @@
       "timestamp": "[24:50]"
     },
     {
-      "note": "上下文明確指 Amazon 旗下低軌道衛星計畫（逐字稿 31:35 與 32:23、35:33 分別出現 Cybersystem 與 Kyber System）。",
-      "raw_term": "Cybersystem / Kyber System",
-      "suspected_term": "Kuiper Systems (Project Kuiper)",
-      "timestamp": "[31:35]"
-    },
-    {
       "note": "QA 聽眾暱稱與開場梗疑似連音誤辨，且處於低信心片段。",
       "raw_term": "地位負禮不要停 / 五星幫主也吹出來",
       "suspected_term": "地味富裡不要停 / 五星幫主（待確認聽眾 ID 與用語）",
       "timestamp": "[36:33]"
     },
     {
-      "note": "聽眾提及存台股 ETF 搭配 VTI，台灣無 006008 代號，極高機率為富邦台50（006208）之 ASR 斷詞誤辨。",
-      "raw_term": "006,008",
-      "suspected_term": "006208",
-      "timestamp": "[38:28]"
-    },
-    {
       "note": "聽眾提及每年五月於高雄舉辦的設計展覽，實務上常稱為「青春設計節」，建議回聽確認原詞。",
       "raw_term": "青春藝術節",
       "suspected_term": "青春設計節",
       "timestamp": "[47:28]"
-    },
-    {
-      "note": "《反脆弱》作者譯名同音微調；後方「齊全」則應為「選擇權／期權」。",
-      "raw_term": "塔雷波 / 齊全",
-      "suspected_term": "塔雷伯 (Taleb) / 期權",
-      "timestamp": "[47:47]"
     }
   ],
   "sections": [

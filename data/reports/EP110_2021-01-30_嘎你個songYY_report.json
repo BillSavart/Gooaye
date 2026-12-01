@@ -81,66 +81,6 @@
       "raw_term": "秋口",
       "suspected_term": "待確認（紅包袋相關名詞或 ASR 誤聽）",
       "timestamp": "[40:03]"
-    },
-    {
-      "note": "ASR 低信心片段（S 0.193, ide 0.006, Tr 0.045），依上下文指著名做空機構 Citron Research，語音多處記為 Side Tron。",
-      "raw_term": "Side Tron",
-      "suspected_term": "Citron（Citron Research）",
-      "timestamp": "[21:28]"
-    },
-    {
-      "note": "ASR 低信心片段（V 0.026），語境明確為 GameStop（GME）事件，前文多處亦記為 GME。",
-      "raw_term": "GMV事件",
-      "suspected_term": "GME 事件（GameStop）",
-      "timestamp": "[19:23]"
-    },
-    {
-      "note": "同音誤辨，語境為談論優質 KY 股代表，應為 ASIC 設計服務廠世芯-KY（3661）。",
-      "raw_term": "世新KY",
-      "suspected_term": "世芯-KY（3661）",
-      "timestamp": "[33:59]"
-    },
-    {
-      "note": "音譯拼寫誤差，語境為 Michael Burry 旗下的對沖基金 Scion Asset Management。",
-      "raw_term": "Cyan",
-      "suspected_term": "Scion（Scion Asset Management）",
-      "timestamp": "[20:03]"
-    },
-    {
-      "note": "音譯拼寫誤差，語境為 Social Capital 創辦人 Chamath Palihapitiya（後文亦誤記為 Charmis Palihapitiya、Chelmas Palihapitiya）。",
-      "raw_term": "Charmis Palihapiti",
-      "suspected_term": "Chamath Palihapitiya",
-      "timestamp": "[20:08]"
-    },
-    {
-      "note": "台股 ETF 名稱同音誤辨，語境為標借費率喊到日息 4%~7% 之標的，應為富邦VIX（00677U）。",
-      "raw_term": "富房VIX",
-      "suspected_term": "富邦VIX（00677U）",
-      "timestamp": "[24:35]"
-    },
-    {
-      "note": "美股代號漏字，前文已說出 Virgin Galactic，其美股代號為 SPCE。",
-      "raw_term": "SPC",
-      "suspected_term": "SPCE（Virgin Galactic）",
-      "timestamp": "[25:01]"
-    },
-    {
-      "note": "英文財經術語 ASR 誤聽，語境為超短線投機應嚴格設定移動停損／停利。",
-      "raw_term": "Trading Stop",
-      "suspected_term": "Trailing Stop（移動停損／停利）",
-      "timestamp": "[38:56]"
-    },
-    {
-      "note": "ASR 低信心片段（商 0.081 / 0.002），多處出現同音誤辨，依上下文皆為「券商」。",
-      "raw_term": "勸商",
-      "suspected_term": "券商",
-      "timestamp": "[29:19]"
-    },
-    {
-      "note": "多處同音誤辨（[14:04]、[16:47]、[17:58]、[19:01]），依英文 Market Maker 與上下文皆為「造市商」。",
-      "raw_term": "肇事商",
-      "suspected_term": "造市商（Market Maker）",
-      "timestamp": "[14:04]"
     }
   ],
   "sections": [

@@ -86,82 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "Virgin Galactic（維珍銀河）於紐約證交所之實際股票代號為 SPCE，語音辨識誤聽為 SPS1。",
-      "raw_term": "SPS1",
-      "suspected_term": "SPCE",
-      "timestamp": "[18:30]"
-    },
-    {
       "note": "大同中資案相關當事人，疑似為「任國龍」之同音誤辨，建議回聽確認。",
       "raw_term": "任國榮",
       "suspected_term": "任國龍",
       "timestamp": "[12:04]"
     },
     {
-      "note": "ASR 低信心片段，討論元大石油正二時「標的」遭同音誤辨為「表弟」。",
-      "raw_term": "騙人的表弟",
-      "suspected_term": "騙人的標的",
-      "timestamp": "[30:30]"
-    },
-    {
-      "note": "電子紙大廠「元太科技」遭同音誤辨（另 [31:48]「採車電子紙」應為「彩色電子紙」）。",
-      "raw_term": "元泰",
-      "suspected_term": "元太 (8069)",
-      "timestamp": "[31:12]"
-    },
-    {
-      "note": "床墊贊助品牌「眠豆腐」遭同音誤辨。",
-      "raw_term": "綿豆腐",
-      "suspected_term": "眠豆腐",
-      "timestamp": "[03:30]"
-    },
-    {
-      "note": "ASR 低信心片段，美國軍工大廠名稱譯音微誤。",
-      "raw_term": "羅格希德馬丁",
-      "suspected_term": "洛克希德·馬丁 (Lockheed Martin)",
-      "timestamp": "[20:38]"
-    },
-    {
-      "note": "SpaceX 無人回收駁船完整船名應為 Of Course I Still Love You。",
-      "raw_term": "I Still Love You",
-      "suspected_term": "Of Course I Still Love You",
-      "timestamp": "[16:38]"
-    },
-    {
-      "note": "Blue Origin 太空船完整名稱為 New Shepard（新謝潑德號）。",
-      "raw_term": "Shepard",
-      "suspected_term": "New Shepard（新謝潑德號）",
-      "timestamp": "[19:33]"
-    },
-    {
-      "note": "討論 Podcast 接案所得稅務時，應為「勞報單（勞務報酬單）」。",
-      "raw_term": "勞保單",
-      "suspected_term": "勞報單（勞務報酬單）",
-      "timestamp": "[29:17]"
-    },
-    {
-      "note": "談及散戶不關心公司治理僅關心股價操作，疑似為「就炒股而已」之誤辨。",
-      "raw_term": "就超過而已",
-      "suspected_term": "就炒股而已",
-      "timestamp": "[10:36]"
-    },
-    {
       "note": "談論買房房貸壓力時之語音連讀誤辨，建議回聽確認具體年限（十年或三十年）。",
       "raw_term": "縮一截十三年",
       "suspected_term": "縮衣節食十年／三十年",
       "timestamp": "[23:45]"
-    },
-    {
-      "note": "ASR 低信心片段，對應前句 market timing 之「擇時買進」。",
-      "raw_term": "則時買進",
-      "suspected_term": "擇時買進",
-      "timestamp": "[38:25]"
-    },
-    {
-      "note": "港股低價「仙股」詐騙之同音誤辨。",
-      "raw_term": "香港的仙骨",
-      "suspected_term": "香港的仙股",
-      "timestamp": "[33:30]"
     }
   ],
   "sections": [

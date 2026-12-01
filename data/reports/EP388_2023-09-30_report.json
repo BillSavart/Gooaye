@@ -86,124 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "開頭品牌贊助讀稿，依門市規模、Accredo 德國客製化、Disney 聯名與抽 Gogoro 活動判斷應為「ALUXE 亞立詩」，建議人工複核。",
-      "raw_term": "Alox亞歷斯",
-      "suspected_term": "ALUXE 亞立詩",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "台灣知名財經資訊網站創辦人 Jeff，ASR 同音誤聽。",
-      "raw_term": "財寶狗",
-      "suspected_term": "財報狗",
-      "timestamp": "[09:49]"
-    },
-    {
-      "note": "法人說明會簡稱「法說會」之同音誤辨。",
-      "raw_term": "法術資料 / 法術會",
-      "suspected_term": "法說資料 / 法說會",
-      "timestamp": "[17:04]"
-    },
-    {
-      "note": "OpenAI 前成員創辦之 AI 公司 Anthropic 及其語言模型 Claude。",
-      "raw_term": "Enthropic / Cloud",
-      "suspected_term": "Anthropic / Claude",
-      "timestamp": "[22:22]"
-    },
-    {
-      "note": "Google 自研 TPU 型號誤聽。",
-      "raw_term": "V51",
-      "suspected_term": "TPU v5e",
-      "timestamp": "[22:39]"
-    },
-    {
-      "note": "AWS 旗下晶片團隊 Annapurna Labs、台灣 ASIC 廠世芯-KY（Alchip）與 AWS 訓練晶片 Trainium 之 ASR 誤辨。",
-      "raw_term": "Enapurna / Lchip / Tranium",
-      "suspected_term": "Annapurna / Alchip（世芯-KY） / Trainium",
-      "timestamp": "[22:50]"
-    },
-    {
-      "note": "ASR 低信心片段提示詞（試 0.006），依語境應為「市占」。",
-      "raw_term": "試戰",
-      "suspected_term": "市占",
-      "timestamp": "[28:10]"
-    },
-    {
-      "note": "對比直接整合於 FB/WhatsApp 與需額外下載之獨立 AI App，應指 Google Bard。",
-      "raw_term": "Bud",
-      "suspected_term": "Bard",
-      "timestamp": "[30:55]"
-    },
-    {
-      "note": "當兵必備用品同音誤辨。",
-      "raw_term": "廢紙粉",
-      "suspected_term": "痱子粉",
-      "timestamp": "[32:37]"
-    },
-    {
-      "note": "ASR 低信心片段提示詞（文 0.002），依半導體晶圓代工與手機/Wi-Fi 7 語境應為「穩懋與全新」。",
-      "raw_term": "文貌跟球巾",
-      "suspected_term": "穩懋與全新",
-      "timestamp": "[32:53]"
-    },
-    {
-      "note": "對比台積電矽半導體代工，穩懋所屬產業應為化合物半導體（砷化鎵）代工廠。",
-      "raw_term": "畫板代工廠",
-      "suspected_term": "化合物半導體代工廠",
-      "timestamp": "[33:25]"
-    },
-    {
       "note": "語境為中國二三代半導體廠無法達到穩懋水準，疑為「阿貓阿狗」或特定英文廠商名之誤聽，無法 100% 確定建議回聽確認。",
       "raw_term": "amago",
       "suspected_term": "阿貓阿狗（或特定英文名詞）",
       "timestamp": "[33:46]"
     },
     {
-      "note": "AI 伺服器 GPU 供應鏈（搭配散熱、module、電供），應為 Baseboard。",
-      "raw_term": "baseball",
-      "suspected_term": "Baseboard",
-      "timestamp": "[36:25]"
-    },
-    {
-      "note": "ETF 發行商應為「投信」。",
-      "raw_term": "波性",
-      "suspected_term": "投信",
-      "timestamp": "[40:30]"
-    },
-    {
-      "note": "ASR 低信心片段提示，指《英雄聯盟》中路角色拉克絲 (Lux)。",
-      "raw_term": "拉克斯",
-      "suspected_term": "拉克絲 (Lux)",
-      "timestamp": "[44:52]"
-    },
-    {
-      "note": "ABF 載板廠「南電」之同音誤辨。",
-      "raw_term": "男店",
-      "suspected_term": "南電",
-      "timestamp": "[47:43]"
-    },
-    {
       "note": "ASR 低信心片段提示詞（N 0.004, B 0.014），搭配 BT 載板提及，可能為「PCB」或前文問及之「PC/NB」，建議回聽確認。",
       "raw_term": "PCNB",
       "suspected_term": "PCB 或 PC/NB",
       "timestamp": "[48:19]"
-    },
-    {
-      "note": "輝達資料中心 GPU 型號應為 A100/H100 系列。",
-      "raw_term": "AH100系列",
-      "suspected_term": "A100 / H100 系列",
-      "timestamp": "[48:32]"
-    },
-    {
-      "note": "台灣 ABF 載板三雄之一「欣興」之同音誤辨。",
-      "raw_term": "星星",
-      "suspected_term": "欣興",
-      "timestamp": "[49:08]"
-    },
-    {
-      "note": "ASR 低信心片段提示詞（下去 0.0），討論股票配息後沒填息情境，應為「除下去 / 除息」。",
-      "raw_term": "儲下去 / 儲息",
-      "suspected_term": "除下去 / 除息",
-      "timestamp": "[50:19]"
     }
   ],
   "sections": [

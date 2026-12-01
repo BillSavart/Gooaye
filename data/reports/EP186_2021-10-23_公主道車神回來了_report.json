@@ -63,18 +63,6 @@
       "timestamp": "[30:42]"
     },
     {
-      "note": "Podcast 託管平台名稱誤聽，且同句提及業務員英文名 Yan，建議確認英文拼寫。",
-      "raw_term": "Soundown",
-      "suspected_term": "SoundOn（聲浪）",
-      "timestamp": "[32:10]"
-    },
-    {
-      "note": "附帶 ASR 低信心提示（飛 0.0、機 0.008），上下文為推薦航空主題節目《您好歡迎登機》，高度疑似「飛行生活」誤聽。",
-      "raw_term": "飛機型生活",
-      "suspected_term": "飛行生活",
-      "timestamp": "[32:15]"
-    },
-    {
       "note": "附帶 ASR 低信心提示（房 0.031），前文為「富邦，房金還不錯之外」，疑為「富邦金」連讀斷句誤聽，建議確認是否指特定子公司。",
       "raw_term": "房金",
       "suspected_term": "富邦金",

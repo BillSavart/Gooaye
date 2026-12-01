@@ -81,66 +81,6 @@
   ],
   "review_terms": [
     {
-      "note": "談及 Netflix 最強護城河極低時出現，語境應為客戶流失率 Churn Rate，ASR 誤聽為 Chain Rate。",
-      "raw_term": "Chain Rate",
-      "suspected_term": "Churn Rate",
-      "timestamp": "[02:45]"
-    },
-    {
-      "note": "談及美股最低融資利息券商「IB」時的全稱，應為 Interactive Brokers，ASR 辨識為 Internet Broker。",
-      "raw_term": "Internet Broker",
-      "suspected_term": "Interactive Brokers (IB)",
-      "timestamp": "[05:25]"
-    },
-    {
-      "note": "伺服器供應鏈語境中提及「做伺服器晶片的 SingHua」，應為伺服器遠端管理晶片廠信驊（5274）。",
-      "raw_term": "SingHua",
-      "suspected_term": "信驊 (5274)",
-      "timestamp": "[10:53]"
-    },
-    {
-      "note": "伺服器供應鏈語境中提及「做高速傳輸的 Puree」，應為高速傳輸介面晶片廠譜瑞-KY（4966）。",
-      "raw_term": "Puree",
-      "suspected_term": "譜瑞-KY (4966)",
-      "timestamp": "[10:53]"
-    },
-    {
-      "note": "電動車族群語境中與 Tesla、Rivian 並列，[18:41] 亦辨識為 Lucy Moore，實際應為電動車廠 Lucid Motors（LCID）。",
-      "raw_term": "Lucy Mortar",
-      "suspected_term": "Lucid Motors (LCID)",
-      "timestamp": "[17:20]"
-    },
-    {
-      "note": "ASR 低信心提示詞（C: 0.053），指 Social Capital 創辦人 Chamath Palihapitiya，[21:44] 亦誤辨為 Chumash Palihapiti。",
-      "raw_term": "Chamath Palihapiti",
-      "suspected_term": "Chamath Palihapitiya",
-      "timestamp": "[18:52]"
-    },
-    {
-      "note": "Michael Burry 最新 13F 買進標的，語音緊接中文「洛克希德馬丁」，英文應為 Lockheed Martin（LMT）。",
-      "raw_term": "Lucky Martin",
-      "suspected_term": "Lockheed Martin (LMT)",
-      "timestamp": "[21:00]"
-    },
-    {
-      "note": "索羅斯 13F 報告增持標的，與 GoDaddy 並列，應為美國遊戲公司動視暴雪（Activision Blizzard）同音誤辨。",
-      "raw_term": "動詩報學",
-      "suspected_term": "動視暴雪 (Activision Blizzard)",
-      "timestamp": "[22:48]"
-    },
-    {
-      "note": "談及索羅斯先前撿進相關標的因沒漲就全部砍光，語境應為「Archegos 的爆倉」或「Archegos 部位」誤聽。",
-      "raw_term": "Archegos的寶藏",
-      "suspected_term": "Archegos 的爆倉",
-      "timestamp": "[23:03]"
-    },
-    {
-      "note": "緊接在冬海集團（ASR 誤作東海集團）後補充說明股票代號，疑為「交易代號是 SEA」或「ADR 是 SEA」連讀誤辨為 JDAL。",
-      "raw_term": "JDAL是SEA",
-      "suspected_term": "交易代號是 SEA / ADR 是 SEA",
-      "timestamp": "[23:40]"
-    },
-    {
       "note": "聽眾分享前波下跌左側買進三家 IC 設計股的原因（[31:00]、[32:12]、[33:07] 多次出現），語境可能是「存貨循環」誤聽，或聽眾特定用語「沈默循環」，需回聽確認。",
       "raw_term": "沉默循環",
       "suspected_term": "存貨循環 / 沈默循環",
@@ -151,18 +91,6 @@
       "raw_term": "EPDC",
       "suspected_term": "EPD 或其他美股能源代號",
       "timestamp": "[35:40]"
-    },
-    {
-      "note": "談及能源巨頭佈局綠能與充電站，緊接提及「皇家殼牌」與「RDSB」，英文應為 Royal Dutch（Shell）。",
-      "raw_term": "Royal Dot",
-      "suspected_term": "Royal Dutch (Shell)",
-      "timestamp": "[36:03]"
-    },
-    {
-      "note": "談及台北市小型創業三到五年回本的經驗法則，應為英文慣用語 Rule of Thumb 誤聽。",
-      "raw_term": "Rule of Fund",
-      "suspected_term": "Rule of Thumb",
-      "timestamp": "[43:37]"
     }
   ],
   "sections": [

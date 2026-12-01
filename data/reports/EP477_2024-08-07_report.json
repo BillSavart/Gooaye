@@ -147,40 +147,16 @@
       "timestamp": "[02:51]"
     },
     {
-      "note": "前句提及蘋果鏡頭幾 P 與潛望式鏡頭，疑因斷句導致「大立」漏聽與「良率」誤辨為「量率」。",
-      "raw_term": "光的量率的狀況",
-      "suspected_term": "大立光的良率狀況",
-      "timestamp": "[05:01]"
-    },
-    {
-      "note": "對應前句「City Parking」，台灣經營 City Parking 的上市櫃母公司為「阜爾運通」。",
-      "raw_term": "負責運通",
-      "suspected_term": "阜爾運通 (6914)",
-      "timestamp": "[05:17]"
-    },
-    {
       "note": "期貨強制砍倉門檻為維持率低於 25%，此處「以上」疑為口誤或 ASR 誤辨。",
       "raw_term": "維持率只要降到25以上",
       "suspected_term": "維持率只要降到 25% 以下",
       "timestamp": "[16:17]"
     },
     {
-      "note": "對比後文「公園水泥溜滑梯」，「Soka」疑似「塑膠」或特定詞彙的 ASR 誤聽。",
-      "raw_term": "Soka的那種溜滑梯",
-      "suspected_term": "塑膠的那種溜滑梯",
-      "timestamp": "[19:22]"
-    },
-    {
-      "note": "QA 第一位開場白疑似將「第一位」與聽眾暱稱連讀誤辨。",
-      "raw_term": "地位翻你妹母",
-      "suspected_term": "第一位＋聽眾暱稱",
-      "timestamp": "[23:00]"
-    },
-    {
-      "note": "指在 YouTube 示範居家做生魚片的創作者「伊萊哥」，「國父」可能為暱稱或 ASR 誤辨。",
-      "raw_term": "依賴哥國父",
-      "suspected_term": "伊萊哥（YT 創作者）",
-      "timestamp": "[34:05]"
+      "note": "QA 第一位聽眾的暱稱可能有連讀誤辨。",
+      "raw_term": "翻你妹母",
+      "suspected_term": "聽眾暱稱（待回聽確認）",
+      "timestamp": "[22:58] - [23:00]"
     },
     {
       "note": "ASR 低信心提示詞（Mel: 0.0），疑為聽眾暱稱或問候語連讀誤辨。",

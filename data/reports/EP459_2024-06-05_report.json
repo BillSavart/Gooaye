@@ -102,64 +102,10 @@
       "timestamp": "[01:45]"
     },
     {
-      "note": "ASR 語音辨識為 NIMH，依輝達微服務介紹語境應為推論微服務 NVIDIA NIM。",
-      "raw_term": "NIMH",
-      "suspected_term": "NVIDIA NIM",
-      "timestamp": "[07:25]"
-    },
-    {
-      "note": "ASR 低信心詞提示 Ins(0.117)，原意指貼牌既有電競筆電的「RTX Inside」，非新世代 AI PC。",
-      "raw_term": "RTX Insight",
-      "suspected_term": "RTX Inside",
-      "timestamp": "[07:47]"
-    },
-    {
-      "note": "ASR 音譯誤辨，與 Google、Broadcom 並列台積電 N3 客戶應指 AWS 旗下晶片部門 Annapurna Labs。",
-      "raw_term": "Ana Perna",
-      "suspected_term": "Annapurna Labs",
-      "timestamp": "[09:30]"
-    },
-    {
-      "note": "ASR 同音誤辨，台積電先進封裝技術 CoWoS（後段對比 SOIC）。",
-      "raw_term": "Cowas",
-      "suspected_term": "CoWoS",
-      "timestamp": "[10:15]"
-    },
-    {
-      "note": "ASR 音譯誤辨，指 Intel 執行長 Pat Gelsinger（季辛格）。",
-      "raw_term": "Patrick Singer",
-      "suspected_term": "Pat Gelsinger",
-      "timestamp": "[10:55]"
-    },
-    {
       "note": "ASR 疑誤聽，輝達倉儲解決方案（Warehouse Solution）圖表中位於 Giant 下方的系統整合商（SI）極可能為廣運（Kenmec），待回聽確認。",
       "raw_term": "Chemec",
       "suspected_term": "Kenmec（廣運）",
       "timestamp": "[11:48]"
-    },
-    {
-      "note": "ASR 音譯誤辨，指與 CX7/CX8/CX9 網卡並列於輝達網路簡報的 BlueField DPU。",
-      "raw_term": "BlueFill",
-      "suspected_term": "BlueField",
-      "timestamp": "[18:10]"
-    },
-    {
-      "note": "ASR 音譯誤辨，Computex 與 Jensen、Lisa 並列之講者指高通執行長 Cristiano Amon。",
-      "raw_term": "Emon",
-      "suspected_term": "Cristiano Amon",
-      "timestamp": "[18:52]"
-    },
-    {
-      "note": "ASR 同音誤辨，伺服器展覽中與水冷並列的散熱技術「浸沒式（Immersion）」散熱。",
-      "raw_term": "靜默式",
-      "suspected_term": "浸沒式",
-      "timestamp": "[20:55]"
-    },
-    {
-      "note": "ASR 同音誤辨，語境指輝達執行長「老黃」在看展時直言「這是未來」。",
-      "raw_term": "老紅",
-      "suspected_term": "老黃",
-      "timestamp": "[21:25]"
     },
     {
       "note": "林口日式洋食居酒屋「Kurinoki, 麗木」疑似為「栗木」之同音字；「竹江」買海鮮代客料理依林口地緣語境疑似為「竹圍漁港」，皆待核實。",
@@ -168,22 +114,10 @@
       "timestamp": "[29:55]"
     },
     {
-      "note": "ASR 同音誤辨，語境為台灣網通雙雄啟碁與中磊。",
-      "raw_term": "啟機 / 中壘",
-      "suspected_term": "啟碁 / 中磊",
-      "timestamp": "[30:55]"
-    },
-    {
       "note": "ASR 疑略字，AI PC 採用的新型記憶體規格應為 CAMM 或 CAMM2。",
       "raw_term": "記憶體 CAM",
       "suspected_term": "CAMM / CAMM2",
       "timestamp": "[36:50]"
-    },
-    {
-      "note": "ASR 低信心詞提示 差(0.004), 長(0.076), 性(0.026)，估值教學語境應為「成長性」。",
-      "raw_term": "差長性",
-      "suspected_term": "成長性",
-      "timestamp": "[39:49]"
     }
   ],
   "sections": [

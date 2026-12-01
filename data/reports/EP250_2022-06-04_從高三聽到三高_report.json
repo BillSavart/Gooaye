@@ -76,12 +76,6 @@
   ],
   "review_terms": [
     {
-      "note": "談論電影《Top Gun 2》戰機駕駛艙內操縱者時出現之 ASR 誤辨，依上下文應為英文 cockpit。",
-      "raw_term": "Cuphead / Box",
-      "suspected_term": "cockpit（駕駛艙）",
-      "timestamp": "[03:34]"
-    },
-    {
       "note": "描述電子股輪跌「沒有看到這種斷頭潮的一個 call-shoot 產生」，為 ASR 音近誤辨，疑似指殺出、空殺或特定交易術語，建議人工回聽確認原詞。",
       "raw_term": "call-shoot",
       "suspected_term": "殺出 / 斷頭賣壓",
@@ -92,30 +86,6 @@
       "raw_term": "要不包正經",
       "suspected_term": "（待人工回聽確認）",
       "timestamp": "[30:10]"
-    },
-    {
-      "note": "ASR 低信心片段，依台灣銀行業實務及利率 1.68% 條件推斷應為針對醫師、律師、會計師、建築師之「四師信貸」。",
-      "raw_term": "四失信貸",
-      "suspected_term": "四師信貸",
-      "timestamp": "[32:17]"
-    },
-    {
-      "note": "解說 ETF 申購與贖回機制時之比喻用語，疑為股癌常用比喻「蓄洪池」。",
-      "raw_term": "續紅池",
-      "suspected_term": "蓄洪池（申贖緩衝池）",
-      "timestamp": "[36:07]"
-    },
-    {
-      "note": "舉例比主持人年紀小卻事業有成之歐美歌手，依音譯推斷應為 Dua Lipa。",
-      "raw_term": "多阿里帕",
-      "suspected_term": "Dua Lipa（杜娃・黎波）",
-      "timestamp": "[46:35]"
-    },
-    {
-      "note": "回憶十幾歲在夜店放歌當 DJ 時提及之知名 DJ 名稱，依音近推斷可能指已故知名電音 DJ Avicii。",
-      "raw_term": "RV72.0",
-      "suspected_term": "Avicii 2.0",
-      "timestamp": "[47:31]"
     }
   ],
   "sections": [

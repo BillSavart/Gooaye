@@ -81,94 +81,16 @@
   ],
   "review_terms": [
     {
-      "note": "低信心片段提及，依上下文應為對《超難搞先生》原名 \"A Man Called Otto\" 的語音誤辨。",
-      "raw_term": "Amenko Oro",
-      "suspected_term": "A Man Called Otto（電影《超難搞先生》英文片名）",
-      "timestamp": "01:25"
-    },
-    {
-      "note": "低信心片段，可能為「影帝 Tom Hanks」或「Tom Hanks」連讀誤聽。",
-      "raw_term": "Indy Tom Hanks",
-      "suspected_term": "影帝 Tom Hanks（湯姆漢克斯）",
-      "timestamp": "01:25"
-    },
-    {
-      "note": "低信心片段，依上下文討論室溫超導體概念股，應為「超導」。",
-      "raw_term": "超達",
-      "suspected_term": "超導（室溫超導體）",
-      "timestamp": "08:42"
-    },
-    {
       "note": "語意推斷為 stealth startup（隱形新創），後方出現公司名 omniva 無法由上下文百分之百確認其真實拼寫（疑為某中東 AI 算力新創），建議回聽確認。",
       "raw_term": "still startup omniva",
       "suspected_term": "stealth startup + 中東 AI 新創公司名（omniva 疑為誤聽）",
       "timestamp": "15:59"
     },
     {
-      "note": "品牌為 Cooler Master（酷碼），台灣母公司一般寫作「訊凱（國際）」。",
-      "raw_term": "迅凱 / 酷嘛",
-      "suspected_term": "訊凱（Cooler Master 酷碼）",
-      "timestamp": "20:09"
-    },
-    {
-      "note": "語意校對：AI 伺服器 GPU 基板在語境中應為 baseboard（非 baseball）。",
-      "raw_term": "baseball",
-      "suspected_term": "baseboard（基板）",
-      "timestamp": "20:55"
-    },
-    {
-      "note": "低信心片段與同音誤辨：依 NVIDIA 產品線應為「輝達的 H100」。",
-      "raw_term": "惠達的HE100",
-      "suspected_term": "輝達的 H100",
-      "timestamp": "21:27"
-    },
-    {
-      "note": "語意校對：散熱領域雙雄「奇鋐」與「雙鴻」。",
-      "raw_term": "氣烘 / 雙烘",
-      "suspected_term": "奇鋐 / 雙鴻",
-      "timestamp": "21:58"
-    },
-    {
-      "note": "語意校對：水冷散熱與液冷散熱術語，「Coplay」應為 Cold Plate，「浮化液」應為氟化液。",
-      "raw_term": "Coplay / 浮化液 / 雙向式靜默液",
-      "suspected_term": "Cold Plate（水冷板）/ 氟化液 / 雙相浸沒式液冷",
-      "timestamp": "23:12"
-    },
-    {
-      "note": "依後文 [25:58] 與 [27:25] 確認為美商 3M（電子冷卻液大廠）。",
-      "raw_term": "FREEM",
-      "suspected_term": "3M",
-      "timestamp": "24:33"
-    },
-    {
-      "note": "依被動元件產業歷史類比，應為日商村田製作所（Murata）。",
-      "raw_term": "Morata事件",
-      "suspected_term": "Murata（村田製作所）事件",
-      "timestamp": "26:49"
-    },
-    {
-      "note": "低信心片段，依語境應為「供需失衡」。",
-      "raw_term": "供需試痕",
-      "suspected_term": "供需失衡",
-      "timestamp": "28:19"
-    },
-    {
       "note": "出現於聽眾來信念稿開頭，緊接統神組職業隊新聞，疑似「主委安安」或該聽眾社群稱呼誤聽，無法完全確定。",
       "raw_term": "朱元安",
       "suspected_term": "主委安安（或聽眾 ID）",
       "timestamp": "29:28"
-    },
-    {
-      "note": "依 [41:28] 與 [41:40] 出現的正確譯名及反指標情境，確認為知名反指標網紅「巴斯基」。",
-      "raw_term": "把自己自己",
-      "suspected_term": "巴斯基",
-      "timestamp": "40:41"
-    },
-    {
-      "note": "依台積電先進封裝與輝達 GPU 產能估算語境，確認為 CoWoS。",
-      "raw_term": "COWAS",
-      "suspected_term": "CoWoS",
-      "timestamp": "47:48"
     }
   ],
   "sections": [

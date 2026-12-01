@@ -84,74 +84,7 @@
       "topic": "白菜彩虹：農科轉戰科技廠非本業部門風險、洗學歷與職場奇葩主管"
     }
   ],
-  "review_terms": [
-    {
-      "note": "[00:00] 低信心詞 M(0.22)，語境為健康食品贊助商品牌名，應為「MIHONG 米鴻生醫」。",
-      "raw_term": "Mihon米紅生醫",
-      "suspected_term": "MIHONG 米鴻生醫",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "[07:19] 低信心詞 这个(0.062)，語境為聽眾假想與主持人對話，為「謝孟恭」之同音誤辨。",
-      "raw_term": "羨慕宮",
-      "suspected_term": "謝孟恭",
-      "timestamp": "07:19"
-    },
-    {
-      "note": "[18:05] 語境為「美國在編列指數的公司都已經剔除俄羅斯的股票」，推測為英國富時指數 FTSE 之音譯誤辨。",
-      "raw_term": "Fuji",
-      "suspected_term": "FTSE（富時指數）",
-      "timestamp": "18:05"
-    },
-    {
-      "note": "[20:10] 與 [22:31] 兩次出現「跌到了2008的4P」、「用4P的合流圖來看」，推測為本益比 PE / 估值低檔水位與河流圖之誤辨，仍保留供人工確認。",
-      "raw_term": "4P",
-      "suspected_term": "PE（本益比）／估值水位",
-      "timestamp": "20:10"
-    },
-    {
-      "note": "[26:30] 低信心詞 oll(0.12)，後文引用「好的公司買太貴是爛交易、爛的公司買超級便宜是好交易」，顯指橡樹資本創辦人 Howard Marks。",
-      "raw_term": "Holler Marks",
-      "suspected_term": "Howard Marks（霍華德·馬克斯）",
-      "timestamp": "26:30"
-    },
-    {
-      "note": "[29:42] 後句緊接「馬斯克也知道本來首富直接幾百幾千億噴掉」，且為輝達創辦人 Jensen Huang 之音譯誤聽。",
-      "raw_term": "捐聲晃",
-      "suspected_term": "黃仁勳（Jensen Huang）",
-      "timestamp": "29:42"
-    },
-    {
-      "note": "[30:45] 低信心詞 考(0.135)，聽眾於前文提及「紫金王朝」並自稱 Copy Brian，為球星 Kobe Bryant 之音譯。",
-      "raw_term": "考貝布萊恩",
-      "suspected_term": "Kobe Bryant（柯比·布萊恩）",
-      "timestamp": "30:45"
-    },
-    {
-      "note": "[37:01] 低信心詞 K(0.104)，語境指借錢不還傷及交情的心情感受，應為日語借詞「奇檬子」。",
-      "raw_term": "Kimoji",
-      "suspected_term": "奇檬子（気持ち）",
-      "timestamp": "37:01"
-    },
-    {
-      "note": "[38:27] 聽眾期待標普 3900 點來臨時低接「500的特特」，依當時美股股價與台灣股民簡稱推測為特斯拉（TSLA），或可能指其他標的。",
-      "raw_term": "500的特特",
-      "suspected_term": "500 美元的特斯拉（TSLA）",
-      "timestamp": "38:27"
-    },
-    {
-      "note": "[46:40] 低信心詞 B(0.117)，語境討論鴻海切入電動車使整車物料清單金額拉高，應為 BOM（Bill of Materials）。",
-      "raw_term": "B of Material / BOMB of Material",
-      "suspected_term": "BOM（Bill of Materials，物料清單）",
-      "timestamp": "46:40"
-    },
-    {
-      "note": "[49:23] 低信心詞 D(0.143)，語境指四大理工碩士生還在學校時 IC 設計廠就前來洽談簽約預聘，應為「談 Deal」。",
-      "raw_term": "談DL",
-      "suspected_term": "談 Deal（預聘簽約條件）",
-      "timestamp": "49:23"
-    }
-  ],
+  "review_terms": [],
   "sections": [
     {
       "kind": "業配與開場",

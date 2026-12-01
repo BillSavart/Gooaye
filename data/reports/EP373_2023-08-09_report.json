@@ -147,22 +147,10 @@
       "timestamp": "26:26"
     },
     {
-      "note": "低信心片段提示標記 J(0.0)、ose(0.002)，依聽眾對主持人常用敬稱極可能是「主委好」的 ASR 誤辨。",
-      "raw_term": "Jose好",
-      "suspected_term": "主委好",
-      "timestamp": "27:10"
-    },
-    {
       "note": "聽眾提及主持人過往 YouTube 訪談節目的來賓與節目／頻道名稱，無法從前後文 100% 確認正確人名與頻道拼寫。",
       "raw_term": "郭新正上Live MK",
       "suspected_term": "待確認之訪談來賓與頻道／節目名稱",
       "timestamp": "31:24"
-    },
-    {
-      "note": "在討論海外大麻使用器具時提及，應為重力水煙斗「gravity bong」，ASR 誤辨為「bomb」。",
-      "raw_term": "gravity bomb",
-      "suspected_term": "gravity bong",
-      "timestamp": "34:13"
     }
   ],
   "sections": [

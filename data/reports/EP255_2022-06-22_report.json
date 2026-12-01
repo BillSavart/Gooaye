@@ -93,12 +93,6 @@
       "timestamp": "[02:32]"
     },
     {
-      "note": "與低信心詞彙提示一致（Market 信心度 0.005），談論成熟製程晶圓代工產能衝擊時提及，原話可能為晶圓代工廠「GlobalFoundries（格羅方德）」或「global market of foundries」。",
-      "raw_term": "Global Market, 或Foundries",
-      "suspected_term": "GlobalFoundries / global market of foundries",
-      "timestamp": "[16:12]"
-    },
-    {
       "note": "貿易戰時期釋出壞消息時底早已出現的指標科技股，依台美股常談標的極可能為「輝達（Nvidia）」，因語音同音誤辨為「回答」，建議回聽確認。",
       "raw_term": "回答",
       "suspected_term": "輝達",
@@ -109,12 +103,6 @@
       "raw_term": "Jack Miller",
       "suspected_term": "Stanley Druckenmiller（卓肯米勒）",
       "timestamp": "[36:09]"
-    },
-    {
-      "note": "低信心詞彙提示（美 信心度 0.001），交友軟體自我介紹「清大畢業、美中 27 歲的 Jeff」，疑似地名「台中」或「美濃」等誤聽。",
-      "raw_term": "美中",
-      "suspected_term": "台中 / 美中（地名或學校）",
-      "timestamp": "[42:36]"
     },
     {
       "note": "低信心詞彙提示（那個 0.097、John 0.0），聽眾唸法與英文名稱拼寫無法從上下文確認原貌。",

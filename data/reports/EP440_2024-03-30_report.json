@@ -88,22 +88,10 @@
       "timestamp": "31:13"
     },
     {
-      "note": "片段極低信心（0.005），聽眾祝福語中的人物稱謂，語意不完整，疑似「吾母」或某地名/機構簡稱誤辨。",
-      "raw_term": "五分母親",
-      "suspected_term": "吾母 / 母親（疑似誤辨）",
-      "timestamp": "27:12"
-    },
-    {
       "note": "語境為 NVIDIA 搭配 Bianca 模組的最新架構規格，疑似「1C2G」（1 CPU 2 GPU）或「HGX / MGX」相關代號之 ASR 音近誤辨，無法 100% 確認原詞。",
       "raw_term": "EC2G",
       "suspected_term": "1C2G（1 CPU + 2 GPU 架構）",
       "timestamp": "25:32"
-    },
-    {
-      "note": "2024 年 3 月底 Reddit 剛於美股掛牌（代號 RDDT），聽眾疑似詢問 RDDT 但 ASR 誤聽（或聽眾誤植）為 RDTT，主持人因未聽懂直接跳過。",
-      "raw_term": "RDTT",
-      "suspected_term": "RDDT (Reddit)",
-      "timestamp": "44:02"
     }
   ],
   "sections": [

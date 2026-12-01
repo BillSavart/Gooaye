@@ -87,64 +87,10 @@
       "timestamp": "04:36"
     },
     {
-      "note": "低信心提示片段（倡/我们），語境應為「我們的銷售暢旺」。",
-      "raw_term": "倡望",
-      "suspected_term": "暢旺",
-      "timestamp": "05:46"
-    },
-    {
-      "note": "低信心提示片段，搭配廣達、技嘉、緯穎等 ODM 伺服器同業，語境應為「英業達」。",
-      "raw_term": "音樂達",
-      "suspected_term": "英業達",
-      "timestamp": "06:16"
-    },
-    {
-      "note": "同業對照列舉之伺服器代工廠，語境應為「緯穎」。",
-      "raw_term": "威影",
-      "suspected_term": "緯穎",
-      "timestamp": "06:18"
-    },
-    {
-      "note": "L10 整機組裝語境，應為伺服器機櫃「Rack」。",
-      "raw_term": "REC",
-      "suspected_term": "Rack（機櫃）",
-      "timestamp": "07:13"
-    },
-    {
-      "note": "低信心提示片段，對比前句「PR95、98、99」，應為「PR80、90（或 PR8、90）」。",
-      "raw_term": "PR8910",
-      "suspected_term": "PR80、PR90（PR 8、90）",
-      "timestamp": "15:39"
-    },
-    {
-      "note": "鴻海電動車開放平台語境，應為「MIH」。",
-      "raw_term": "MIT",
-      "suspected_term": "MIH",
-      "timestamp": "27:25"
-    },
-    {
       "note": "美國對中晶片出口禁令之算力門檻，實務應為 4800 TOPS（或 TPP 總處理效能 4800），ASR 誤聽為 TB。",
       "raw_term": "4800TB",
       "suspected_term": "4800 TOPS / TPP 4800",
       "timestamp": "29:00"
-    },
-    {
-      "note": "先進封裝製程語境，搭配 HBM 提及，應為台積電「CoWoS」。",
-      "raw_term": "COWAS",
-      "suspected_term": "CoWoS",
-      "timestamp": "29:43"
-    },
-    {
-      "note": "低信心提示片段，對比「消費性」，應為企業端應用「To B（B2B）」。",
-      "raw_term": "土逼",
-      "suspected_term": "To B（B2B）",
-      "timestamp": "30:19"
-    },
-    {
-      "note": "低信心提示片段，新聞事件指「桃檢（桃園地檢署）」檢察官與交友軟體「CMB（Coffee Meets Bagel）」。",
-      "raw_term": "陶劍 / CNB",
-      "suspected_term": "桃檢 / CMB",
-      "timestamp": "35:04"
     },
     {
       "note": "聽眾列舉數個財經人物/頻道名（前為財經V怪客、阮慕驊），「RCP零」無法從上下文 100% 確定原名，需人工回聽確認。",
@@ -153,40 +99,10 @@
       "timestamp": "39:05"
     },
     {
-      "note": "同句提及的財經評論員，應為「阮慕驊」。",
-      "raw_term": "軟木滑",
-      "suspected_term": "阮慕驊",
-      "timestamp": "39:05"
-    },
-    {
-      "note": "聽眾以未來 EPS 預估計算本益比，應為「Forward PE（預估本益比）」。",
-      "raw_term": "4P",
-      "suspected_term": "Forward PE",
-      "timestamp": "42:17"
-    },
-    {
-      "note": "半導體大廠給出的 AI 伺服器成長率基準，分別應為「CAGR（年複合成長率）」與「AMD（超微）」。",
-      "raw_term": "Kager / IMD",
-      "suspected_term": "CAGR / AMD",
-      "timestamp": "43:53"
-    },
-    {
-      "note": "低信心提示片段，配合前文工具人同事所在地，應為「南投」。",
-      "raw_term": "難投",
-      "suspected_term": "南投",
-      "timestamp": "45:50"
-    },
-    {
       "note": "上文詢問馬德里與里斯本旅遊，此處「普拉」應為「葡萄牙」，建議回聽確認發音。",
       "raw_term": "普拉",
       "suspected_term": "葡萄牙",
       "timestamp": "49:25"
-    },
-    {
-      "note": "西班牙代表性美食語境，分別應為西班牙火腿「Jamón」與西班牙海鮮燉飯「Paella」。",
-      "raw_term": "蛤蟆 / 排亞",
-      "suspected_term": "Jamón（火腿） / Paella（燉飯）",
-      "timestamp": "49:28"
     }
   ],
   "sections": [

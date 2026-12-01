@@ -83,28 +83,10 @@
       "timestamp": "[06:51]"
     },
     {
-      "note": "低信心詞顯示 Am(0.028), azon(0.0)，應為口誤或 ASR 誤辨介系詞 at the（Live at the Amphitheatre of Pompeii）。",
-      "raw_term": "Amazon Amphitheatre of Pompeii",
-      "suspected_term": "at the Amphitheatre of Pompeii",
-      "timestamp": "[08:38]"
-    },
-    {
       "note": "低信心詞顯示 公(0.003)，上下文形容 TikTok 為高市值/高估值獨角獸公司，可能有漏字或斷詞誤差。",
       "raw_term": "市值估值公司",
       "suspected_term": "市值/估值很高的公司",
       "timestamp": "[13:30]"
-    },
-    {
-      "note": "俄羅斯駭客勒索軟體組織正式名稱為 Evil Corp，字尾無 s。",
-      "raw_term": "Evil Corps",
-      "suspected_term": "Evil Corp",
-      "timestamp": "[18:38]"
-    },
-    {
-      "note": "Atlassian 在美股的交易代號為 TEAM，此處為同音誤辨。",
-      "raw_term": "Tim",
-      "suspected_term": "TEAM",
-      "timestamp": "[21:20]"
     },
     {
       "note": "搭配 Q2 GDP 暴跌 32.9%，語意應為史上最高跌幅或史上最慘紀錄，待確認原詞。",
@@ -113,34 +95,10 @@
       "timestamp": "[23:50]"
     },
     {
-      "note": "同段提及買台積電、波克夏、Google 與「龍巖」做對照，應為保險經紀公司「錠嵂保險經紀」。",
-      "raw_term": "定律保險經濟",
-      "suspected_term": "錠嵂保險經紀",
-      "timestamp": "[27:25]"
-    },
-    {
-      "note": "語境為殯葬業與塔位，應為「龍巖」，全段均同音誤辨為龍眼。",
-      "raw_term": "龍眼",
-      "suspected_term": "龍巖",
-      "timestamp": "[27:45]"
-    },
-    {
-      "note": "與《Casino》並提且為 Joe Pesci 經典代表作，應為電影《Goodfellas》（四海好傢伙）。",
-      "raw_term": "Gophelos",
-      "suspected_term": "Goodfellas",
-      "timestamp": "[28:57]"
-    },
-    {
       "note": "低信心詞顯示 然後(0.028)，語意應為閱讀馬斯克的傳記，待確認確切用詞。",
       "raw_term": "馬斯克轉軸",
       "suspected_term": "馬斯克傳記／馬斯克傳",
       "timestamp": "[32:27]"
-    },
-    {
-      "note": "語境談完蘋果拆股後類比特斯拉股東會討論拆股，原詞可能為「像特斯拉」或「下次特斯拉」。",
-      "raw_term": "夏特特斯拉",
-      "suspected_term": "像特斯拉 / 下次特斯拉",
-      "timestamp": "[33:44]"
     }
   ],
   "sections": [

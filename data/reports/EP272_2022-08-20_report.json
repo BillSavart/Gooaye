@@ -71,12 +71,6 @@
   ],
   "review_terms": [
     {
-      "note": "英文平台與迷因股代號連音誤辨，由上下文 WallStreetBets 與迷因股脈絡確認。",
-      "raw_term": "Ready / GMEMC / BVBY",
-      "suspected_term": "Reddit / GME、AMC / BBBY",
-      "timestamp": "[06:02]"
-    },
-    {
       "note": "HKD (AMTD Digital) 中文譯名與幕後傳聞人物同音字誤辨，建議回聽確認人名是否為蔡志堅。",
       "raw_term": "上層數科 / 蔡智堅",
       "suspected_term": "尚乘數科 / 蔡志堅",
@@ -89,28 +83,10 @@
       "timestamp": "[11:14]"
     },
     {
-      "note": "美股著名創投人名、Podcast 名稱與空白支票公司簡稱之英文音譯誤辨。",
-      "raw_term": "OM Podcast / Chemex Palihapitiya / Spec公司",
-      "suspected_term": "All-In Podcast / Chamath Palihapitiya / SPAC 公司",
-      "timestamp": "[11:46]"
-    },
-    {
       "note": "語境討論 Ryan Cohen 在 GME 擔任管理或董事席位，無法 100% 確定原口語詞彙，需人工回聽。",
       "raw_term": "卡丁倒置",
       "suspected_term": "掛進董事 / 卡在董事位置",
       "timestamp": "[14:07]"
-    },
-    {
-      "note": "討論碳化矽基板廠商時並稱 Wolfspeed 與環球晶，ASR 將 II-VI 誤辨為 RAVI26 與 26i VI。",
-      "raw_term": "RAVI26 / 26i VI",
-      "suspected_term": "II-VI (Two-Six)",
-      "timestamp": "[16:28]"
-    },
-    {
-      "note": "半導體化學元素名詞同音誤辨，後面 [19:52]「生化家」亦為砷化鎵。",
-      "raw_term": "碳化系 / 氮化鉀 / 磷化銀 / 生化鉀",
-      "suspected_term": "碳化矽 / 氮化鎵 / 磷化銦 / 砷化鎵",
-      "timestamp": "[16:28]"
     },
     {
       "note": "討論 Wolfspeed 大漲原因與 8 吋碳化矽晶圓進度，「自產」或「試產」僅差一字且影響語意，建議人工回聽確認。",
@@ -119,52 +95,16 @@
       "timestamp": "[18:57]"
     },
     {
-      "note": "討論台灣砷化鎵代工廠與本益比修正時提及，同音誤辨。",
-      "raw_term": "文貌",
-      "suspected_term": "穩懋",
-      "timestamp": "[19:52]"
-    },
-    {
-      "note": "ASR 低信心詞彙提示處，語境為把中國政府因素排除在外。",
-      "raw_term": "丙除掉",
-      "suspected_term": "屏除掉",
-      "timestamp": "[22:37]"
-    },
-    {
-      "note": "軟銀創辦人姓名及法說會簡稱之同音誤辨。",
-      "raw_term": "孫振義 / 法術",
-      "suspected_term": "孫正義 / 法說",
-      "timestamp": "[23:32]"
-    },
-    {
-      "note": "討論軟體業成長性停止風險，英文縮寫同音誤辨。",
-      "raw_term": "SARS公司",
-      "suspected_term": "SaaS 公司",
-      "timestamp": "[25:05]"
-    },
-    {
       "note": "提及交友軟體 Match.com 為昔日熱門股之一，ASR 辨識為「Smart股之一」，無法從上下文 100% 確定原詞，需回聽確認。",
       "raw_term": "Smart股之一",
       "suspected_term": "昔日強勢股 / 明星股 / 疫情宅經濟股",
       "timestamp": "[26:40]"
     },
     {
-      "note": "討論市場或交易策略資金承載上限之同音誤辨。",
-      "raw_term": "未納量",
-      "suspected_term": "胃納量",
-      "timestamp": "[30:39]"
-    },
-    {
       "note": "聽眾提及考機車駕照地點，ASR 誤辨為「士林羅」，無法確定原詞需回聽確認。",
       "raw_term": "士林羅",
       "suspected_term": "士林監理站 / 士林鬧區",
       "timestamp": "[39:42]"
-    },
-    {
-      "note": "ASR 低信心詞彙斷詞錯誤，應為「癌大（AIDA）理性、清晰邏輯下的看法」。",
-      "raw_term": "愛大力，性清晰",
-      "suspected_term": "癌大理性、清晰",
-      "timestamp": "[42:13]"
     }
   ],
   "sections": [

@@ -76,76 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "同音誤辨；開頭 [00:00] 正確為「宮藤新一的心靈偵探事務所」，此處誤聽為「新義」。",
-      "raw_term": "宮藤新義的心靈偵探事務所",
-      "suspected_term": "宮藤新一的心靈偵探事務所",
-      "timestamp": "[01:25]"
-    },
-    {
-      "note": "台語/國語同音誤辨；語境為十二生肖生子潮導致林口學校爆滿。",
-      "raw_term": "農年",
-      "suspected_term": "龍年",
-      "timestamp": "[03:18]"
-    },
-    {
-      "note": "同音誤辨；語境為童年回憶、PSA 10 認證卡與 1997-1999 復刻版收藏。",
-      "raw_term": "遊戲網卡",
-      "suspected_term": "遊戲王卡",
-      "timestamp": "[06:58]"
-    },
-    {
-      "note": "拼字誤辨；與博通並列的美股 AI 網通/ASIC 晶片大廠。",
-      "raw_term": "Marvel",
-      "suspected_term": "Marvell (邁威爾)",
-      "timestamp": "[10:33]"
-    },
-    {
-      "note": "音近誤辨；對比前句「美股這邊」與前文「在台股降到兩成以下」，明顯指「台股」。",
-      "raw_term": "泰國這邊",
-      "suspected_term": "台股這邊",
-      "timestamp": "[11:55]"
-    },
-    {
-      "note": "同音誤辨；指「股價創新低」。",
-      "raw_term": "創性低",
-      "suspected_term": "創新低",
-      "timestamp": "[12:12]"
-    },
-    {
-      "note": "同音誤辨；皆為傳統伺服器 Tier 1 供應鏈大廠，後文 [17:05] 亦提及 5274 BMC 晶片佐證為信驊。",
-      "raw_term": "信華 / 佳澤 / 劍策",
-      "suspected_term": "信驊 (5274) / 嘉澤 (3533) / 健策 (3653)",
-      "timestamp": "[12:45]"
-    },
-    {
       "note": "硬體業內術語拼字確認；主委說明上集稱 H100 八卡基板為 Delta Board，業內更正應為 Vulcan Board，建議確認拼寫。",
       "raw_term": "Delta Board / Vulcan Board",
       "suspected_term": "Delta Board / Vulcan Board",
       "timestamp": "[14:26]"
-    },
-    {
-      "note": "音近誤辨；指硬體物料清單成本（Bill of Materials Cost）。",
-      "raw_term": "Bone Cost",
-      "suspected_term": "BOM Cost",
-      "timestamp": "[14:43]"
-    },
-    {
-      "note": "英文同音誤辨；低信心提示亦標註 F/ell 音節，分別指輝達 BlueField DPU 與其收購的 Mellanox。",
-      "raw_term": "BlueFell DPU / Melanox",
-      "suspected_term": "BlueField DPU / Mellanox",
-      "timestamp": "[15:52]"
-    },
-    {
-      "note": "同音與英文切分誤辨；對應前段 [15:42] 之 Nomura 報告與傳統伺服器主題。",
-      "raw_term": "農業伺服器，然後Mura的報告",
-      "suspected_term": "傳統伺服器，然後 Nomura（野村）的報告",
-      "timestamp": "[18:35]"
-    },
-    {
-      "note": "語音尾音沾黏；指記憶體兩大分類 NAND 與 DRAM。",
-      "raw_term": "DRAMD",
-      "suspected_term": "DRAM",
-      "timestamp": "[22:18]"
     },
     {
       "note": "語境為買文具的家長族群，可能是「地方爸爸」或當地朋友（Local），建議人工回聽確認。",
@@ -154,46 +88,16 @@
       "timestamp": "[22:55]"
     },
     {
-      "note": "音譯誤辨；後緊接解釋「就是轉接器的部分」。",
-      "raw_term": "當購",
-      "suspected_term": "Dongle (轉接器)",
-      "timestamp": "[23:45]"
-    },
-    {
       "note": "極高機率為音近誤聽；談論 iPhone Type-C 線材上的晶片，可能為 PD 晶片、電源晶片或 E-Marker 晶片，無法 100% 確定原詞，需回聽確認。",
       "raw_term": "電鍍晶片",
       "suspected_term": "PD 晶片 / 電源晶片 / E-Marker 晶片",
       "timestamp": "[24:45]"
     },
     {
-      "note": "低信心片段；聽眾慣用梗「股癌 Ti amo（義大利文我愛你）」。",
-      "raw_term": "古埃提阿姆",
-      "suspected_term": "股癌 Ti amo",
-      "timestamp": "[29:51]"
-    },
-    {
-      "note": "同音誤辨；語境為退休或年老時需從投資組合「提領」生活費的壓力。",
-      "raw_term": "T0的一個壓力",
-      "suspected_term": "提領的一個壓力",
-      "timestamp": "[31:15]"
-    },
-    {
-      "note": "漏字誤辨；後文提及「維珍銀河老闆去搞的公司，之前 30 塊剩 2 塊」，即美股代號 SPCE。",
-      "raw_term": "SPC",
-      "suspected_term": "SPCE (維珍銀河)",
-      "timestamp": "[39:52]"
-    },
-    {
       "note": "同音誤辨；雖高度疑似工業電腦龍頭研華 (2395)，但因無更多產品業務上下文佐證（亦有炎洲等其他同音股），建議回聽確認。",
       "raw_term": "炎華",
       "suspected_term": "研華 (2395)",
       "timestamp": "[47:20]"
-    },
-    {
-      "note": "音近誤辨；談論 GTA 6 開發商預估未來 1-2 年 Bookings 跳升的財報電話會議，應為母公司 Take-Two Call。",
-      "raw_term": "2014Call",
-      "suspected_term": "Take-Two Call (財報電話會議)",
-      "timestamp": "[51:08]"
     }
   ],
   "sections": [

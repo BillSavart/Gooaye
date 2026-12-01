@@ -46,66 +46,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段（我的 0.0 / 被 0.001），依前後文西班牙超市買肉情境，應為「我都會被送肉」或「莫名其妙被送肉」。",
-      "raw_term": "我的被送肉",
-      "suspected_term": "我都會被送肉 / 莫名其妙被送肉",
-      "timestamp": "[03:27]"
-    },
-    {
-      "note": "馬德里近郊城市拼寫誤差，應為 Segovia（塞哥維亞）。",
-      "raw_term": "Sagovia",
-      "suspected_term": "Segovia（塞哥維亞）",
-      "timestamp": "[04:27]"
-    },
-    {
-      "note": "疑似人名同音誤辨，語境為 Netflix 共同創辦人暨執行長抄底自家股票。",
-      "raw_term": "Rehesting",
-      "suspected_term": "Reed Hastings",
-      "timestamp": "[10:42]"
-    },
-    {
-      "note": "ASR 低信心片段（單 0.004），金融交易語境指演算法自動觸發的程式交易委託單。",
-      "raw_term": "城市單",
-      "suspected_term": "程式單",
-      "timestamp": "[11:49]"
-    },
-    {
-      "note": "選擇權策略英文與中文名詞音譯／同音誤辨（同集亦出現「熱市」、「跨市」對應跨式 Straddle）。",
-      "raw_term": "Stringle / 勒市 / 熱市",
-      "suspected_term": "Strangle / 勒式（選擇權策略）",
-      "timestamp": "[14:21]"
-    },
-    {
-      "note": "選擇權買賣雙方約定之執行價格，同音誤辨。",
-      "raw_term": "旅業價 / 旅約價",
-      "suspected_term": "履約價",
-      "timestamp": "[14:39]"
-    },
-    {
-      "note": "ASR 低信心片段（實 0.003），期權交易玩家用語應為「爆擊單」。",
-      "raw_term": "爆擊彈 / 暴擊彈",
-      "suspected_term": "爆擊單",
-      "timestamp": "[15:19]"
-    },
-    {
-      "note": "指數股票型基金簡稱，口語誤辨。",
-      "raw_term": "ETS",
-      "suspected_term": "ETF",
-      "timestamp": "[17:38]"
-    },
-    {
-      "note": "相對於「零和市場」，指扣除券商手續費後整體參與者淨利潤為負的「負和市場」。",
-      "raw_term": "複合市場",
-      "suspected_term": "負和市場",
-      "timestamp": "[18:37]"
-    },
-    {
-      "note": "Meta 旗下 Instagram 推出對標 TikTok 的短影音功能，拼寫誤辨。",
-      "raw_term": "REALS",
-      "suspected_term": "Reels",
-      "timestamp": "[22:47]"
-    },
-    {
       "note": "語境為蘋果高階 VR 頭盔供應鏈傳聞售價，「枚」疑為「美金」之語音誤辨，待確認。",
       "raw_term": "2000到3000枚",
       "suspected_term": "2000到3000美金",
@@ -116,36 +56,6 @@
       "raw_term": "帶小",
       "suspected_term": "待確認（聽眾指定祝福對象暱稱）",
       "timestamp": "[33:55]"
-    },
-    {
-      "note": "台股封關期間觀察指標，應為新加坡交易所掛牌的「富時台灣指數期貨（富台指）」。",
-      "raw_term": "富臺值",
-      "suspected_term": "富台指",
-      "timestamp": "[34:54]"
-    },
-    {
-      "note": "台灣網路論壇名稱「PTT 股版」，誤辨為 PTE。",
-      "raw_term": "PTE版",
-      "suspected_term": "PTT 版",
-      "timestamp": "[37:44]"
-    },
-    {
-      "note": "語境為 ETF 機制「汰弱留強」，同音誤辨。",
-      "raw_term": "太弱流強",
-      "suspected_term": "汰弱留強",
-      "timestamp": "[39:11]"
-    },
-    {
-      "note": "語境為個股部位控管與加碼進場（另同音「攤品」應為「攤平」）。",
-      "raw_term": "不會控制 / 攤品",
-      "suspected_term": "部位控制 / 攤平",
-      "timestamp": "[39:26]"
-    },
-    {
-      "note": "ASR 低信心片段（實 0.002），對應前句「年薪買車」，應為「十年薪買房」。",
-      "raw_term": "實年薪買房",
-      "suspected_term": "十年薪買房",
-      "timestamp": "[41:21]"
     }
   ],
   "sections": [

@@ -71,34 +71,10 @@
   ],
   "review_terms": [
     {
-      "note": "節目開頭贊助品牌名稱，ASR 受低信心詞 ach(0.226) 影響拼寫為 Sacholia；同段另有「植萃生態」（疑為植萃胜肽）、「零細零」（零矽靈）、「直徑化」（質進化／植淨化）等音近誤聽。",
-      "raw_term": "森歐里昂Sacholia",
-      "suspected_term": "森歐黎漾 Saholea",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "主委回憶過去在南港展覽館看過、且近期又要來台灣開唱的歐美樂團，上下文無法 100% 確定原團名，建議回聽確認。",
       "raw_term": "MOON FIRE",
       "suspected_term": "（待確認歐美樂團名，如 Arcade Fire / Maroon 5 等）",
       "timestamp": "[06:24]"
-    },
-    {
-      "note": "提及 Pink Floyd 團員已七八十歲，應為吉他手 David Gilmour 之音近誤譯。",
-      "raw_term": "大胃肌肉膜",
-      "suspected_term": "大衛·吉爾摩（David Gilmour）",
-      "timestamp": "[06:51]"
-    },
-    {
-      "note": "前段 [11:26] 已正確辨識為「金阿波羅公司」，此處討論同一家台灣呼叫器與美食街震動器廠商時遭 ASR 誤轉。",
-      "raw_term": "金高坡",
-      "suspected_term": "金阿波羅（Gold Apollo）",
-      "timestamp": "[13:26]"
-    },
-    {
-      "note": "後文緊接「英特爾老闆跟你講東西」，應為英特爾執行長 Pat Gelsinger。",
-      "raw_term": "Pedro Singer",
-      "suspected_term": "Pat Gelsinger（派特·基辛格）",
-      "timestamp": "[18:57]"
     },
     {
       "note": "「連GF等等都還沒講完就崩給影韓（看）」語句明顯受 ASR 誤聽影響，推測在指聯準會過去會議問答或談話未結束股市便下殺，建議人工回聽確認原詞。",
@@ -107,40 +83,10 @@
       "timestamp": "[20:54]"
     },
     {
-      "note": "搭配台股代號 5274 與 2379 提及近期遭分析師降評之 IC 設計股。",
-      "raw_term": "鏡華 / 瑞玉",
-      "suspected_term": "信驊（5274）/ 瑞昱（2379）",
-      "timestamp": "[21:35]"
-    },
-    {
-      "note": "談論信驊估值已達「三四十倍的 4P 以上」，財經估值語境應為預估本益比 Forward P/E。",
-      "raw_term": "4P",
-      "suspected_term": "Forward P/E（預估本益比）",
-      "timestamp": "[22:11]"
-    },
-    {
-      "note": "談論 PS5 Pro 規格時提及 Zen 2 八核心 CPU 與代號 Viola 之 APU，應為 8-Core 與 Viola。",
-      "raw_term": "A-Core CPU / Viola",
-      "suspected_term": "8-Core CPU / Viola APU",
-      "timestamp": "[22:40]"
-    },
-    {
-      "note": "聽眾 QA 提及的台灣獨立遊戲角色與劇情線專有名詞同音誤字。",
-      "raw_term": "火俠傳 / 第三箱 / 夏侯縣",
-      "suspected_term": "活俠傳 / 第三香 / 夏侯線",
-      "timestamp": "[30:44]"
-    },
-    {
       "note": "聽眾暱稱「最愛五目超人的山迪老師」，缺乏上下文佐證原動畫或特攝角色名稱。",
       "raw_term": "五目超人",
       "suspected_term": "（待確認，疑為「無敵超人 / 奧特曼 / 木偶超人」等）",
       "timestamp": "[35:31]"
-    },
-    {
-      "note": "後文搭配「對你使出水鳥」，可確認為《艾爾登法環》角色瑪蓮妮亞及其招式「水鳥亂舞」。",
-      "raw_term": "Millenia公仔",
-      "suspected_term": "瑪蓮妮亞（Malenia）公仔",
-      "timestamp": "[40:30]"
     },
     {
       "note": "低信心提示詞 che(0.128)，為聽眾描述上班途中在甜點店巧遇主委與愛犬 Choco（ASR 誤聽為「秋口」）之片段，店名與動詞建議回聽確認。",

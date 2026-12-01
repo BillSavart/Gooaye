@@ -111,46 +111,10 @@
   ],
   "review_terms": [
     {
-      "note": "書名《反脆弱》（Nassim Nicholas Taleb 著），ASR 將「弱」誤辨為英文「RAW」。",
-      "raw_term": "反脆RAW",
-      "suspected_term": "反脆弱",
-      "timestamp": "[01:14]"
-    },
-    {
-      "note": "對應前文「Million dollar idea」，且具低信心詞提示（就是 0.187），疑似「百萬主意」同音誤辨。",
-      "raw_term": "百萬族裔",
-      "suspected_term": "百萬主意",
-      "timestamp": "[02:53]"
-    },
-    {
-      "note": "廣達集團副董事長姓名為「梁次震」，ASR 同音誤辨。",
-      "raw_term": "梁赤正",
-      "suspected_term": "梁次震",
-      "timestamp": "[10:30]"
-    },
-    {
       "note": "聽眾提及曾在該處聽到股癌談及藝文展，推測為台灣知名 Podcast《百靈果 News》同音誤辨，建議回聽確認。",
       "raw_term": "白領國",
       "suspected_term": "百靈果",
       "timestamp": "[21:55]"
-    },
-    {
-      "note": "語境為三大男高音，與卡列拉斯、Domingo 並列，應為 Luciano Pavarotti（帕華洛帝）。",
-      "raw_term": "Poverty",
-      "suspected_term": "Pavarotti（帕華洛帝）",
-      "timestamp": "[22:21]"
-    },
-    {
-      "note": "討論面板產業與中國廠商競爭，推測漏聽或誤辨中國面板廠「京東方（BOE）」。",
-      "raw_term": "包含東方在競爭",
-      "suspected_term": "包含京東方在競爭",
-      "timestamp": "[26:18]"
-    },
-    {
-      "note": "前文提及林口，推測聽眾 ID 原意可能為「林口 Ariana Grande」，建議核對原留言名稱。",
-      "raw_term": "Linco Ariana Grande",
-      "suspected_term": "林口 Ariana Grande",
-      "timestamp": "[31:29]"
     },
     {
       "note": "具低信心詞提示（w 0.01），為聽眾 ID 暱稱，建議人工確認原始顯示名稱。",
@@ -159,22 +123,10 @@
       "timestamp": "[32:43]"
     },
     {
-      "note": "台股半導體重組新聞語境，應為力晶轉型成立「力積電」並準備重新上市。",
-      "raw_term": "歷經成立利基電",
-      "suspected_term": "力晶成立力積電",
-      "timestamp": "[32:43]"
-    },
-    {
       "note": "主持人說明台股標的事實上會在粉專或個人文字管道撰寫，ASR 將「股癌」或特定平台名稱誤辨為「國外」，建議回聽確認原詞。",
       "raw_term": "在國外裡面寫",
       "suspected_term": "在股癌（粉專／專欄）裡面寫",
       "timestamp": "[32:57]"
-    },
-    {
-      "note": "搭配「計程車或者是客運」語境，應為「運將」（司機）同音誤辨。",
-      "raw_term": "問獎",
-      "suspected_term": "運將",
-      "timestamp": "[33:39]"
     }
   ],
   "sections": [

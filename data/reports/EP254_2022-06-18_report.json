@@ -82,22 +82,10 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "同音誤辨，劇場女神應為台灣演員「謝盈萱」。",
-      "raw_term": "謝雲軒",
-      "suspected_term": "謝盈萱",
-      "timestamp": "[00:10]"
-    },
-    {
       "note": "逐字稿中出現「前天央行又升息了半碼，加上上次的一碼所以總共是一碼」，疑為口誤或 ASR 漏字（一碼加半碼應為一碼半），建議確認原音。",
       "raw_term": "加上上次的一碼所以總共是一碼",
       "suspected_term": "一碼半",
       "timestamp": "[01:12]"
-    },
-    {
-      "note": "對沖基金經理人姓名，[05:09] 正確辨識為 Stanley Druckenmiller，此處疑為音近誤聽。",
-      "raw_term": "Dragon Mirror",
-      "suspected_term": "Stanley Druckenmiller",
-      "timestamp": "[09:20]"
     },
     {
       "note": "天然氣單週跌幅（weekly change）數據，疑似 ASR 斷句誤差（如 -21.54%），建議回聽確認。",
@@ -112,12 +100,6 @@
       "timestamp": "[18:36]"
     },
     {
-      "note": "回顧台灣過往炒作生技新藥股案例，對應同期的「中裕」與「浩鼎」。",
-      "raw_term": "忠於浩點",
-      "suspected_term": "中裕、浩鼎",
-      "timestamp": "[21:08]"
-    },
-    {
       "note": "聽眾提及被動投資配置「台股特別股以及美股 TBC」，上下文無法 100% 確認是否為特定美股代號或 ETF 誤聽，建議人工確認。",
       "raw_term": "TBC",
       "suspected_term": "未確定美股代號（待確認）",
@@ -128,12 +110,6 @@
       "raw_term": "還原權息指數...3萬多點",
       "suspected_term": "還原權息指數三萬多點",
       "timestamp": "[34:47]"
-    },
-    {
-      "note": "提及 PTT 昔日網路事件人物，應為「台菜二世祖」。",
-      "raw_term": "臺菜二世主",
-      "suspected_term": "台菜二世祖",
-      "timestamp": "[42:43]"
     }
   ],
   "sections": [

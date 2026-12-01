@@ -76,34 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "依上下文「每週上四堂課全額退費」，應為 VoiceTube Hero「零元挑戰」的 ASR 同音誤辨。",
-      "raw_term": "定員挑戰 / 臨淵挑戰",
-      "suspected_term": "零元挑戰",
-      "timestamp": "[00:29]"
-    },
-    {
       "note": "主委指上次提到「已脫離 GG 防線」，「GG」可能指特定人物或代稱（如節目友人的綽號），「起一點」亦可能是「起漲點 / 紀律點」的誤辨，無法僅憑逐字稿 100% 確認。",
       "raw_term": "GG / GG的起一點",
       "suspected_term": "待確認代稱與點位用語",
       "timestamp": "[18:10]"
-    },
-    {
-      "note": "低信心詞 IM(0.066)，語境為使用 NVIDIA Drive 自駕技術的電動卡車公司，主委曾分享其影片，應為瑞典自駕卡車廠 Einride。",
-      "raw_term": "IMRIDE",
-      "suspected_term": "Einride",
-      "timestamp": "[22:29]"
-    },
-    {
-      "note": "語境為 Mercedes-Benz EQS 搭載 NVIDIA 服務的車載系統，應為 AI Cockpit（智慧座艙），ASR 誤聽為 Carpet。",
-      "raw_term": "AI Carpet",
-      "suspected_term": "AI Cockpit",
-      "timestamp": "[22:34]"
-    },
-    {
-      "note": "語境為受惠 Clubhouse 語音技術帶動股價大漲後回檔的科技股，應為聲網 Agora（API）。",
-      "raw_term": "Agra, 升往這個科技",
-      "suspected_term": "Agora（聲網科技）",
-      "timestamp": "[27:42]"
     },
     {
       "note": "語境為需付費的國外財經新聞網站，「CNPC」極可能為 CNBC，「Ponpo」推測可能是 Bloomberg（彭博）或 Barron's 等，但無法從發音與上下文 100% 確定原詞，建議人工回聽確認。",

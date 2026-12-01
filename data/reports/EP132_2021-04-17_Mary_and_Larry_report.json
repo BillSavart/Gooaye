@@ -77,18 +77,6 @@
       "timestamp": "[01:36]"
     },
     {
-      "note": "語境為傳統與新興車廠跟進特斯拉推出電動車，可能為「中國電動車三傻」或「中國電動車廠」之同音誤辨。",
-      "raw_term": "中國電動車山長",
-      "suspected_term": "中國電動車三傻 / 中國電動車廠",
-      "timestamp": "[06:28]"
-    },
-    {
-      "note": "低信心詞彙提示處，語境為聽眾稱呼主持人「癌大」，ASR 辨識為「海大」或「AIDA」。",
-      "raw_term": "海大 / AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "[26:20]"
-    },
-    {
       "note": "語境為台股撰寫產業研究報告的帥哥研究員，推測指知名台股財經研究員「定錨（定錨投資隨筆）」，建議回聽確認。",
       "raw_term": "定毛",
       "suspected_term": "定錨",
@@ -99,36 +87,6 @@
       "raw_term": "融化",
       "suspected_term": "榮化（李長榮化工）",
       "timestamp": "[28:28]"
-    },
-    {
-      "note": "語境為財報漂亮卻爆出做假帳的公司，推測為台股「康友-KY」案。",
-      "raw_term": "康有",
-      "suspected_term": "康友（康友-KY）",
-      "timestamp": "[28:48]"
-    },
-    {
-      "note": "與 VTI、VT、VOO、0050 並列指數型 ETF，應為台股「006208（富邦台50）」之語音誤斷。",
-      "raw_term": "0062.8",
-      "suspected_term": "006208（富邦台50）",
-      "timestamp": "[34:00]"
-    },
-    {
-      "note": "低信心詞彙提示處（[37:19] 亦出現），語境為依價格回檔自動停利且台股僅少數券商支援之功能，財經術語應為 trailing stop（移動停利）。",
-      "raw_term": "trading stop",
-      "suspected_term": "trailing stop（移動停利）",
-      "timestamp": "[38:05]"
-    },
-    {
-      "note": "語境為「GG 說要買四星後遇到好幾根跌停」，對應 2021 年 4 月世芯-KY 連續跌停事件，應為「世芯」。",
-      "raw_term": "四星",
-      "suspected_term": "世芯（世芯-KY）",
-      "timestamp": "[38:19]"
-    },
-    {
-      "note": "搭配代碼 00672L 與已下市敘述，明確為「元大S&P原油正2」之同音誤辨。",
-      "raw_term": "原大原有正額",
-      "suspected_term": "元大S&P原油正2",
-      "timestamp": "[38:38]"
     }
   ],
   "sections": [

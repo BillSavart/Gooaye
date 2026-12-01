@@ -61,34 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "同音字誤辨，且處於低信心片段，實為台灣知名有機豆漿品牌「統洋」。",
-      "raw_term": "捅羊有機豆漿",
-      "suspected_term": "統洋有機豆漿",
-      "timestamp": "00:00"
-    },
-    {
       "note": "低信心片段，需人工回聽確認統洋有機豆漿宣稱使用之水源地名（如蘭陽泉水或南投泉水）。",
       "raw_term": "南洋泉水",
       "suspected_term": "蘭陽泉水（待人工確認）",
       "timestamp": "00:41"
-    },
-    {
-      "note": "語音連讀誤聽，上下文為中國YouTuber遇下跌硬凹並補保證金之案例。",
-      "raw_term": "奧德馬",
-      "suspected_term": "凹單嘛",
-      "timestamp": "06:49"
-    },
-    {
-      "note": "極低信心片段（[11:38] 亦出現相同誤聽），為巴菲特波克夏海瑟威（BRK）之嚴重ASR誤辨。",
-      "raw_term": "PokéShot還是為BRK",
-      "suspected_term": "波克夏海瑟威 BRK",
-      "timestamp": "10:40"
-    },
-    {
-      "note": "低信心片段，指2020年9月軟銀在Nasdaq大買科技股選擇權引發之「Nasdaq巨鯨事件」；[15:33] 亦誤聽為「納斯達克巨星事件」。",
-      "raw_term": "NASDAQ聚晶事件",
-      "suspected_term": "NASDAQ 巨鯨事件",
-      "timestamp": "11:45"
     },
     {
       "note": "低信心片段，原句「包含說ARK的波克夏海瑟維，波動性非常大」，疑似ASR重複前文詞彙或誤聽「波動性」。",
@@ -97,58 +73,10 @@
       "timestamp": "12:40"
     },
     {
-      "note": "同音誤辨，上下文為2020年3月美股多次觸發熔斷機制（[25:39] 亦出現相同誤辨）。",
-      "raw_term": "壟斷",
-      "suspected_term": "熔斷",
-      "timestamp": "15:33"
-    },
-    {
-      "note": "人名音譯與拼寫誤聽，為前Facebook高管與知名SPAC推手Chamath Palihapitiya（文中亦出現Chomas、Chemaus、Parley Abtia等誤聽）。",
-      "raw_term": "Chamas Palihapitiya",
-      "suspected_term": "Chamath Palihapitiya",
-      "timestamp": "19:38"
-    },
-    {
-      "note": "同音誤辨，指特殊目的收購公司（Special Purpose Acquisition Company）。",
-      "raw_term": "Spec IPO",
-      "suspected_term": "SPAC IPO",
-      "timestamp": "23:19"
-    },
-    {
-      "note": "極低信心片段，指「股票玩不好不要玩期貨，期貨玩不好不要玩權證選擇權」。",
-      "raw_term": "股兒右者齊，企業右者全",
-      "suspected_term": "股而優則期，期而優則權",
-      "timestamp": "25:21"
-    },
-    {
-      "note": "數字辨識錯誤，上下文為追蹤台灣50指數之大盤市值型ETF，且主委於 [18:31] 亦曾提及006208。",
-      "raw_term": "00500、0600吧",
-      "suspected_term": "0050、006208",
-      "timestamp": "30:32"
-    },
-    {
-      "note": "低信心片段，為聽眾對主持人謝孟恭之暱稱「癌大」（文中亦散見挨大、來大等誤寫）。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "34:41"
-    },
-    {
-      "note": "同音誤辨，上下文與NEJM並列討論生技新藥文獻，應指醫學期刊《柳葉刀》（The Lancet）。",
-      "raw_term": "流月刀",
-      "suspected_term": "柳葉刀 (The Lancet)",
-      "timestamp": "36:28"
-    },
-    {
-      "note": "同音誤辨，上下文提及台灣博弈機台隱形冠軍、EPS極高且兩張約150-160萬元，實為「鈊象」（[44:07] 亦誤聽為「先向」）。",
-      "raw_term": "星象",
+      "note": "這兩處仍在談前段提問的台股標的。",
+      "raw_term": "先向",
       "suspected_term": "鈊象 (3293)",
-      "timestamp": "40:53"
-    },
-    {
-      "note": "同音誤辨，上下文與大立光林恩平並列舉例法說會保守型老闆，實為封測廠「精材」董事長陳家湘。",
-      "raw_term": "精彩的叫什麼，陳家湘喔",
-      "suspected_term": "精材 (3374) 陳家湘",
-      "timestamp": "43:19"
+      "timestamp": "[44:22], [44:28]"
     }
   ],
   "sections": [

@@ -61,52 +61,16 @@
   ],
   "review_terms": [
     {
-      "note": "海尼根零酒精啤酒業配，全段語音辨識為「0.009斤」，應為「0.0 零酒精」。",
-      "raw_term": "0.009斤",
-      "suspected_term": "0.0 零酒精",
-      "timestamp": "00:00"
-    },
-    {
       "note": "鑽戒業配案的窗口人名或職稱，無法從上下文百分百確認英文拼寫。",
       "raw_term": "Affie",
       "suspected_term": "艾菲 / Effie / AE",
       "timestamp": "01:58"
     },
     {
-      "note": "語境為「壹傳媒，就是 Next Digital 跟鋼井，就是整個香港的事情」，疑為「港警」或相關香港事件名詞誤聽。",
-      "raw_term": "鋼井",
-      "suspected_term": "港警 / 港股",
-      "timestamp": "12:08"
-    },
-    {
       "note": "ASR 低信心片段「在資料中心跟電玩，本住的加分之下」，疑為「雙柱」、「彼此」或「輔助」之誤聽。",
       "raw_term": "本住",
       "suspected_term": "雙柱 / 本業 / 輔助",
       "timestamp": "20:53"
-    },
-    {
-      "note": "語境為「除非他老闆像是陳泰銘這種，會直接跟你套繞，套繞的時候他有接到這樣」，應為「透露」之誤聽或口誤。",
-      "raw_term": "套繞",
-      "suspected_term": "透露",
-      "timestamp": "22:48"
-    },
-    {
-      "note": "語境為雲端軟體服務概念股，多處誤辨為 SARS。",
-      "raw_term": "SARS",
-      "suspected_term": "SaaS",
-      "timestamp": "32:43"
-    },
-    {
-      "note": "聽眾提問評估未來本益比與消息面，ASR 將 P/E 誤辨為 P1。",
-      "raw_term": "P1",
-      "suspected_term": "P/E",
-      "timestamp": "36:35"
-    },
-    {
-      "note": "語境為評價尚未獲利的成長股時無法計算的指標，應為 Forward P/E。",
-      "raw_term": "4PE",
-      "suspected_term": "Forward P/E",
-      "timestamp": "38:19"
     }
   ],
   "sections": [

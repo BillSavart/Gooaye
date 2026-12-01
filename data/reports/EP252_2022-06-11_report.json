@@ -88,18 +88,6 @@
       "timestamp": "[13:47]"
     },
     {
-      "note": "聽眾提問與主持人回應「大崩盤 / 崩跌」時之 ASR 誤辨（同段落亦出現「博企」）。",
-      "raw_term": "宇宙大博盤 / 博企",
-      "suspected_term": "宇宙大崩盤 / 崩盤（或崩跌）",
-      "timestamp": "[30:22]"
-    },
-    {
-      "note": "聯發科旗下 Wi-Fi 6/6E 晶片產品線品牌名稱應為 Filogic。",
-      "raw_term": "Flogic",
-      "suspected_term": "Filogic",
-      "timestamp": "[31:34]"
-    },
-    {
       "note": "主持人推薦之產業分析研究者名稱，ASR 轉錄為「地毛站長」，不確定實際筆名或平台名稱，須人工確認。",
       "raw_term": "地毛站長",
       "suspected_term": "地茂站長 / 低調站長（待確認筆名）",
@@ -124,22 +112,10 @@
       "timestamp": "[42:40]"
     },
     {
-      "note": "依聽眾引述台詞「if you wanna stop me, you're gonna have to fucking kill me」及外觀像大賈斯汀之梗，應指美劇《黑錢勝地》(Ozark) 及其角色 Ruth。",
-      "raw_term": "歐兆 / 路斯",
-      "suspected_term": "Ozark（黑錢勝地）/ Ruth",
-      "timestamp": "[47:45]"
-    },
-    {
       "note": "「螃蟹」為瑞昱、「發哥」為聯發科，但「球經」疑為「環球晶」或其他個股代稱之誤聽，「PR10」亦可能是 P/E 10（本益比 10 倍），需人工回聽確認。",
       "raw_term": "螃蟹球經發哥在PR10",
       "suspected_term": "瑞昱(螃蟹)、環球晶(待確認)、聯發科(發哥) 在 P/E 10（或 PR10）",
       "timestamp": "[48:36]"
-    },
-    {
-      "note": "主持人評估航運股雖不會立刻跌回十幾元但會「慢慢的去可能收斂它的進製」，疑為「淨值」之同音誤辨。",
-      "raw_term": "進製",
-      "suspected_term": "淨值",
-      "timestamp": "[50:12]"
     }
   ],
   "sections": [

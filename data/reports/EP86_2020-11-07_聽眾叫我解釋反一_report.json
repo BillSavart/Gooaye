@@ -56,40 +56,10 @@
   ],
   "review_terms": [
     {
-      "note": "低信心詞提示 (0.002)，為贊助商台灣拜耳發泡錠產品「拜維佳 (Berocca)」，「兩合組」應為「兩盒組」。",
-      "raw_term": "Bayer為家",
-      "suspected_term": "拜耳拜維佳 (Berocca)",
-      "timestamp": "[00:51]"
-    },
-    {
-      "note": "低信心詞提示 (0.004)，「GO。AYE / AYE」為節目折扣碼，「PC用」為電商平台「PChome」。",
-      "raw_term": "GO。AYE / PC用",
-      "suspected_term": "GOOAYE / PChome",
-      "timestamp": "[00:58]"
-    },
-    {
       "note": "語境形容「小鬼去的店」，疑似英文或台語俗稱（如屁孩等）遭 ASR 音譯誤辨。",
       "raw_term": "Pittara",
       "suspected_term": "屁孩（或特定外來語/台語詞彙）",
       "timestamp": "[03:10]"
-    },
-    {
-      "note": "早期台北知名搖滾酒吧，「奶奶」應為數字「99」之同音誤辨。",
-      "raw_term": "Roxy奶奶",
-      "suspected_term": "Roxy 99",
-      "timestamp": "[05:13]"
-    },
-    {
-      "note": "[07:42] 指中國股市「深證成指」，[07:48] 含低信心詞提示 (0.01)，指香港「恆生指數」。",
-      "raw_term": "生成值 / 生成指數",
-      "suspected_term": "深證成指 / 恆生指數",
-      "timestamp": "[07:42]"
-    },
-    {
-      "note": "知名加拿大大麻上市公司名稱之英文拼寫誤辨。",
-      "raw_term": "Afria / Telray",
-      "suspected_term": "Aphria / Tilray",
-      "timestamp": "[09:00]"
     },
     {
       "note": "提及曾於某處聊過大麻 ETF (HMMJ)，疑似平台、節目或專有名詞誤辨，需回聽確認原詞。",
@@ -98,58 +68,10 @@
       "timestamp": "[09:15]"
     },
     {
-      "note": "低信心詞提示 (0.037)，CDN 公司名稱漏拼字母 l。",
-      "raw_term": "Cloudfare",
-      "suspected_term": "Cloudflare",
-      "timestamp": "[14:32]"
-    },
-    {
-      "note": "低信心詞提示 (0.004)，「25幫」為「富邦」同音誤辨，指 00677U 富邦 VIX。",
-      "raw_term": "25幫的VIX",
-      "suspected_term": "富邦 VIX (00677U)",
-      "timestamp": "[23:18]"
-    },
-    {
-      "note": "低信心詞提示 (0.001)，上下文講述高溢價與原油期貨，應指先前討論的 00672L 元大S&P原油正2。",
-      "raw_term": "00632L",
-      "suspected_term": "00672L（元大S&P原油正2）",
-      "timestamp": "[23:48]"
-    },
-    {
-      "note": "低信心詞提示 (0.003)，上下文講述放空台指期與兩成放空、八成附買回，應為 00632R 元大台灣50反1。",
-      "raw_term": "00632L",
-      "suspected_term": "00632R（元大台灣50反1）",
-      "timestamp": "[24:24]"
-    },
-    {
-      "note": "低信心詞提示 (0.028/0.062)，全集多處將聽眾對主持人的稱呼「癌大」誤辨為「愛大/挨大/海大」。",
-      "raw_term": "愛大 / 挨大",
-      "suspected_term": "癌大",
-      "timestamp": "[34:49]"
-    },
-    {
-      "note": "聽眾分享的西班牙文歌曲名，ASR 音譯拼寫可能不完整，疑似西班牙樂團 Vetusta Morla 之《Los Días Raros》。",
-      "raw_term": "Vertusta Mola Los Dias La Rose",
-      "suspected_term": "Vetusta Morla - Los Días Raros",
-      "timestamp": "[35:04]"
-    },
-    {
-      "note": "[36:25] 與 [38:12] 為半導體代工廠「穩懋」之同音誤辨；[37:28]「三國化工族」與 [38:03]「PA35化工族」應為「三五族（砷化鎵 PA 族群）」。",
-      "raw_term": "文貌 / 文茂 / 三國化工族",
-      "suspected_term": "穩懋 / 三五族（PA 族群）",
-      "timestamp": "[36:25]"
-    },
-    {
       "note": "低信心詞提示 (0.017)，聽眾 ID 疑似同音誤辨，需核對原留言名稱。",
       "raw_term": "心好評",
       "suspected_term": "聽眾暱稱（待確認）",
       "timestamp": "[38:42]"
-    },
-    {
-      "note": "指台灣空軍失事之老舊戰機型號，應為 F-5E 戰機。",
-      "raw_term": "F51",
-      "suspected_term": "F-5E（戰機）",
-      "timestamp": "[38:47]"
     }
   ],
   "sections": [

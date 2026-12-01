@@ -61,58 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "開頭贊助商名稱，台灣常見保健食品品牌為「米鴻生醫」(MIHONG)，ASR 誤辨為同音「米洪生醫／米洪生意」。",
-      "raw_term": "米洪生醫 / 米洪生意",
-      "suspected_term": "米鴻生醫",
-      "timestamp": "[00:00], [01:14]"
-    },
-    {
-      "note": "語境為國安基金退場或平行時空大盤最大跌幅（50%），英文應為 drawdown（最大回撤）。",
-      "raw_term": "JODON / joltdown",
-      "suspected_term": "drawdown",
-      "timestamp": "[16:18], [17:20]"
-    },
-    {
-      "note": "語境為 Intel 近期切割的記憶體業務，應為「Optane Memory Service」（Intel Optane 業務）。",
-      "raw_term": "Uptem的Memory Service",
-      "suspected_term": "Optane Memory Service",
-      "timestamp": "[21:38]"
-    },
-    {
-      "note": "語境為 Intel 切割的晶片架構業務，應為「RISC-V」。",
-      "raw_term": "Risk 5",
-      "suspected_term": "RISC-V",
-      "timestamp": "[21:41]"
-    },
-    {
-      "note": "語境為 Intel 伺服器 CPU 世代代號，應為「Sapphire Rapids」。",
-      "raw_term": "Safari Pits",
-      "suspected_term": "Sapphire Rapids",
-      "timestamp": "[22:00]"
-    },
-    {
-      "note": "「昇達」與前段「神達」、後段「神雲」搭配，台灣伺服器廠「神雲科技」母公司為「神達 (3706)」，ASR 誤辨為「昇達／昇雲」。",
-      "raw_term": "昇達 / 昇雲",
-      "suspected_term": "神達 / 神雲",
-      "timestamp": "[24:17]"
-    },
-    {
       "note": "語境為台指期稅務與槓桿部位規劃，原詞語意不通順，疑為「大額部位」或「小孩部位」誤聽，建議回聽確認。",
       "raw_term": "額指額部位",
       "suspected_term": "大額部位 / 子女部位（待確認）",
       "timestamp": "[38:22]"
-    },
-    {
-      "note": "語境為「在＿＿＿的時候不會有超級奇葩的大跌，讓你真的要用錢的時候手上是沒有錢的」，對照前段舉例 2000 年退休案例，疑為「退休附近的時候」。",
-      "raw_term": "秋季附近的時候",
-      "suspected_term": "退休附近的時候",
-      "timestamp": "[42:25]"
-    },
-    {
-      "note": "語境為伺服器交換器、銅箔基板、玻纖布規格技術分析寫手，極可能指台灣知名財經研究部落客／網站「定錨」（定錨投資隨筆）。",
-      "raw_term": "定貓",
-      "suspected_term": "定錨",
-      "timestamp": "[47:05]"
     },
     {
       "note": "語境為「因為我們臺的＿＿就是這樣子」，形容節目受眾與主持人調性相符，疑為「台柱」或「調性／主軸」。",

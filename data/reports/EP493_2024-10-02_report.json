@@ -66,66 +66,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段（BU: 0.009），語境為週二晚上美股因某外資看空蘋果而下跌，應指巴克萊 (Barclays) 下修蘋果評等或需求預期。",
-      "raw_term": "BUGLY",
-      "suspected_term": "巴克萊 (Barclays)",
-      "timestamp": "[02:32]"
-    },
-    {
-      "note": "語境為擔憂颱風連假被關廁所，選擇「台股做多、美股做空」進行跨市場避險，ASR 將「台股」誤辨為「泰國」。",
-      "raw_term": "泰國",
-      "suspected_term": "台股",
-      "timestamp": "[02:55]"
-    },
-    {
-      "note": "語境為冰島樂團演唱會購票需先至官網登錄領取碼，應為冰島樂團 Sigur Rós。",
-      "raw_term": "Cigar Rose",
-      "suspected_term": "Sigur Rós",
-      "timestamp": "[07:28]"
-    },
-    {
-      "note": "語境為任天堂 Joy-Con 與滑鼠 CMOS 感測器 (CIS) 市佔冠軍，受惠安華高退出市場，應為原相科技 (3227)。",
-      "raw_term": "原項 / 322期",
-      "suspected_term": "原相 (3227)",
-      "timestamp": "[12:20]"
-    },
-    {
-      "note": "全集多處將電源管理 IC「PMIC」誤辨為「PME」、「PIMIC」或「拼命」（如 [17:58]、[20:20]、[22:02]、[29:20]）。",
-      "raw_term": "PME / PIMIC / 拼命",
-      "suspected_term": "PMIC (電源管理IC)",
-      "timestamp": "[17:58]"
-    },
-    {
-      "note": "語境為打入 DDR5 模組的台系 PMIC 廠，Richtek（立錡）為聯發科（MTK）子公司，疑將「聯發科」與「MTK」誤辨為「聯發公司」與「MPEG」。",
-      "raw_term": "RICHTECH / 聯發公司 / MPEG",
-      "suspected_term": "立錡 (Richtek) / 聯發科 (MTK)",
-      "timestamp": "[22:25]"
-    },
-    {
-      "note": "與瑞薩、德州儀器、安森美並列的外商電源管理 IC 大廠，應為芯源系統 (MPS, Monolithic Power Systems)。",
-      "raw_term": "NPS",
-      "suspected_term": "MPS (芯源系統)",
-      "timestamp": "[23:33]"
-    },
-    {
-      "note": "語境為 Intel 向美光拉 DRAM，PMIC 可能綁定記憶體顆粒廠出貨，疑為「顆粒廠」或「記憶體廠」之誤辨。",
-      "raw_term": "精力廠",
-      "suspected_term": "記憶體顆粒廠",
-      "timestamp": "[23:57]"
-    },
-    {
-      "note": "語境為過去依賴模組廠與通路商做 Channel Check 的科技研調機構，應為 TrendForce（集邦科技）。",
-      "raw_term": "Tranforce",
-      "suspected_term": "TrendForce (集邦科技)",
-      "timestamp": "[24:46]"
-    },
-    {
-      "note": "台灣上市中系 PMIC 龍頭廠，代號 6415，英文名稱 Silergy 音近誤辨為 Siri。",
-      "raw_term": "6415 / Siri",
-      "suspected_term": "矽力-KY (6415 / Silergy)",
-      "timestamp": "[27:28]"
-    },
-    {
       "note": "Q&A 聽眾問鄰居早賣股票在自責，台股重電指標「華城 (1519)」音近誤辨為「華晨」，建議回聽確認。",
       "raw_term": "華晨",
       "suspected_term": "華城 (1519)",
@@ -136,18 +76,6 @@
       "raw_term": "給力盒子",
       "suspected_term": "給力盒子 (健康餐盒品牌)",
       "timestamp": "[36:05]"
-    },
-    {
-      "note": "聽眾點名「特大哥、恩二哥」，主持人自行猜測為恩智浦 (NXP)，亦有可能為輝達 (NVIDIA)，屬聽眾自創代稱。",
-      "raw_term": "恩二哥",
-      "suspected_term": "恩智浦 (NXP) / 輝達 (NVIDIA)",
-      "timestamp": "[39:52]"
-    },
-    {
-      "note": "ASR 低信心片段（歌: 0.017, 集: 0.002），語境為模型公仔塗裝與海賊王、Marvel/DC 角色收藏，應為「哥吉拉」。",
-      "raw_term": "歌集啦",
-      "suspected_term": "哥吉拉 (Godzilla)",
-      "timestamp": "[42:59]"
     }
   ],
   "sections": [

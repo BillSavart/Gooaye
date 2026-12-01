@@ -86,28 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "談及衰退劇本時建議拉高長天期公債部位以賺取降息價差，語境應為「長債」。",
-      "raw_term": "償債",
-      "suspected_term": "長債",
-      "timestamp": "13:02"
-    },
-    {
-      "note": "上下文提及聯準會降息至 0 與 QE 工具，應為「降息」之同音誤聽。",
-      "raw_term": "這樣洗",
-      "suspected_term": "降息",
-      "timestamp": "13:11"
-    },
-    {
       "note": "搭配「CD 好了」與「這是他的工具」語境，可能為 Fed put（聯準會賣權）或 Fed tool，需回聽確認。",
       "raw_term": "FedPool",
       "suspected_term": "Fed put / Fed tool",
       "timestamp": "13:13"
-    },
-    {
-      "note": "討論俄股兩大指數 MOEX 與 RTSI 分別以盧布與美元計價，應為「俄元計價」。",
-      "raw_term": "二元計價",
-      "suspected_term": "俄元計價",
-      "timestamp": "14:29"
     },
     {
       "note": "談論崩盤對場內投資人的衝擊與資產價格趨勢，該句出現明顯 ASR 亂碼，需人工回聽確認原意。",
@@ -120,12 +102,6 @@
       "raw_term": "嗅嗅嗅嗅的",
       "suspected_term": "爽爽的 / 笑嘻嘻的（待回聽確認）",
       "timestamp": "21:25"
-    },
-    {
-      "note": "搭配 TLT 作為抗衰退配置的 Nasdaq-100 ETF，極可能指代低費用版「QQQM」。",
-      "raw_term": "QQM",
-      "suspected_term": "QQQM",
-      "timestamp": "26:18"
     },
     {
       "note": "聽眾祝賀詞中涉及主持人寵物犬與推車互動之名詞，建議人工回聽確認寫法。",

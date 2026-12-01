@@ -83,40 +83,10 @@
       "timestamp": "[21:06]"
     },
     {
-      "note": "於 [24:22]「持續性的激增」與 [29:33]「給出一個激增的指引」，在功率半導體與車用 IC 法說會展望語境中與「季增（QoQ 成長）」同音，高度疑似為「季增」。",
-      "raw_term": "激增",
-      "suspected_term": "季增",
-      "timestamp": "[24:22] / [29:33]"
-    },
-    {
-      "note": "前後文討論英飛凌穩壓器未打在 GB200 Bianca 板上，可能出現在 Switch、AMD 或「其他的 S1」，疑似為「ASIC」或特定晶片平台代號。",
-      "raw_term": "S1",
-      "suspected_term": "ASIC（或特定平台型號）",
-      "timestamp": "[25:56]"
-    },
-    {
       "note": "「上蓋拿去給英菲林拼一拼PayMoss，然後做出來一個Module」，在 Two-Phase 穩壓器模組語境中疑似為功率元件 DrMOS 或 Power MOS。",
       "raw_term": "PayMoss",
       "suspected_term": "DrMOS / Power MOS",
       "timestamp": "[27:09]"
-    },
-    {
-      "note": "「消費性，可能Mixer佔比比較高的，他會稍微慢一點」，在 IC 設計營收結構語境中應為產品組合「Mix」。",
-      "raw_term": "Mixer",
-      "suspected_term": "Mix（產品組合）",
-      "timestamp": "[28:42]"
-    },
-    {
-      "note": "「不管是PME,功率半導體等」，前文（[28:35]）提及 Power IC 與功率半導體，PME 高度疑似電源管理晶片「PMIC」。",
-      "raw_term": "PME",
-      "suspected_term": "PMIC",
-      "timestamp": "[29:17]"
-    },
-    {
-      "note": "「我覺得我下一代也會買G Pro」，前文談到剛買 iPhone 16 Pro Max 但偏好 Pro 尺寸，下一代應指「17 Pro」或「回買 Pro」。",
-      "raw_term": "G Pro",
-      "suspected_term": "17 Pro / 基礎版 Pro",
-      "timestamp": "[30:01]"
     },
     {
       "note": "竹科聽眾請主持人祝福下個月進入竹科的女友，應為人名或暱稱的誤辨。",
@@ -129,18 +99,6 @@
       "raw_term": "活家鑽 / 飛俠 / 相解",
       "suspected_term": "活俠傳 / （飛俠待查） / 湘姐（龍湘）",
       "timestamp": "[37:41]"
-    },
-    {
-      "note": "低信心提示詞（「現在(0.0)」），聽眾擔心主持人用低沉嗓音說話傷喉嚨，上下文應為「聲帶會受損」。",
-      "raw_term": "現在會受損",
-      "suspected_term": "聲帶會受損",
-      "timestamp": "[45:18]"
-    },
-    {
-      "note": "搭配「陳靜才（陳進財）」、「養豬」、「Wi-Fi、手機PA、砷化鎵元件」與「6213（聯茂）」，高度確定為穩懋（3105）漏辨末碼「5」，標記供複核。",
-      "raw_term": "310",
-      "suspected_term": "3105（穩懋）",
-      "timestamp": "[47:20]"
     }
   ],
   "sections": [

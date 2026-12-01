@@ -96,70 +96,16 @@
   ],
   "review_terms": [
     {
-      "note": "馬斯克 2018 年著名推文原句應為 \"Funding secured\"，ASR 誤聽為 \"Found is secure\"。",
-      "raw_term": "Found is secure",
-      "suspected_term": "Funding secured",
-      "timestamp": "[01:30]"
-    },
-    {
-      "note": "指馬斯克遭 SEC 拔除特斯拉董事長職務，ASR 同音誤辨。",
-      "raw_term": "董作給白了",
-      "suspected_term": "董座給拔了",
-      "timestamp": "[01:55]"
-    },
-    {
-      "note": "指 The Boring Company 推出的火焰噴射器，英文發音 ASR 誤辨。",
-      "raw_term": "flame forward",
-      "suspected_term": "flamethrower",
-      "timestamp": "[02:58]"
-    },
-    {
-      "note": "ASR 低信心詞（他 0.126），依前文「他一直以來都非常討厭」判斷應為「他討厭空軍」。",
-      "raw_term": "那他台灣空軍",
-      "suspected_term": "那他討厭空軍",
-      "timestamp": "[03:24]"
-    },
-    {
-      "note": "ASR 低信心詞（Nat 0.111），指知名藥學／生醫期刊《Nature Reviews Drug Discovery》。",
-      "raw_term": "Natural Reviews Drug Discovery",
-      "suspected_term": "Nature Reviews Drug Discovery",
-      "timestamp": "[12:16]"
-    },
-    {
       "note": "ASR 低信心詞（G 0.08），上下文為比爾蓋茲與 CEPI 及 WHO 合作的國際組織，可能為 Gavi 或 WFP 等機構之口誤／ASR 誤辨，無法從上下文 100% 確定，建議人工回聽確認。",
       "raw_term": "WFG",
       "suspected_term": "Gavi / WFP（待回聽確認）",
       "timestamp": "[16:13]"
     },
     {
-      "note": "元大S&P原油正2 ETF 正確代號為 00672L，ASR 多辨識出一個 K。",
-      "raw_term": "00672LK",
-      "suspected_term": "00672L",
-      "timestamp": "[24:03]"
-    },
-    {
-      "note": "期貨合約月份用語，ASR 同音誤辨（另 24:14 出現之「正惡」應為「正2」）。",
-      "raw_term": "淨月期貨 / 原月期貨",
-      "suspected_term": "近月期貨 / 遠月期貨",
-      "timestamp": "[24:31]"
-    },
-    {
       "note": "談論 00672L 時提及「福利熊也護航他／大家一起唱福利熊」，疑為對特定投信或金融機構之諧音調侃（借用全聯福利熊歌），保留原詞供人工確認指代對象。",
       "raw_term": "福利熊",
       "suspected_term": "福利熊（特定機構諧音調侃，待確認）",
       "timestamp": "[29:54]"
-    },
-    {
-      "note": "ASR 低信心詞（興 0.092），疑為「現任」或「新進」一家公司當主管。",
-      "raw_term": "興建一家公司當主管",
-      "suspected_term": "現任／新進一家公司當主管",
-      "timestamp": "[30:55]"
-    },
-    {
-      "note": "財經術語「基期低」之同音誤辨。",
-      "raw_term": "積極低",
-      "suspected_term": "基期低",
-      "timestamp": "[32:07]"
     },
     {
       "note": "ASR 低信心詞（自 0.048），聽眾稱男友為「內湖的小旋風自營」，疑為人名「智穎」或「志穎」（呼應林志穎「小旋風」稱號），無法 100% 確認用字。",

@@ -96,54 +96,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 辨識為「煙花」，但上下文為參訪台灣工業電腦（IPC）大廠並見到其將 OpenAI API 串接至工業與醫療 IPC 產品，極可能為「研華」。",
-      "raw_term": "煙花",
-      "suspected_term": "研華",
-      "timestamp": "[11:41]"
-    },
-    {
-      "note": "ASR 音譯拼寫，上下文為美國 BNPL（先買後付）業者公開 AI 省下大量客服人力與成本數據，應為「Klarna」。",
-      "raw_term": "Clana",
-      "suspected_term": "Klarna",
-      "timestamp": "[12:12]"
-    },
-    {
-      "note": "低信心詞彙提示且為同音誤聽，上下文為每日買進特斯拉的金額，應為「2萬美（金）」。",
-      "raw_term": "2萬枚",
-      "suspected_term": "2萬美（美元）",
-      "timestamp": "[15:58]"
-    },
-    {
-      "note": "上下文為美股七大科技巨頭（Tesla、Apple 等），應為「七騎士」或「七巨頭」。",
-      "raw_term": "七奇事",
-      "suspected_term": "七騎士",
-      "timestamp": "[19:03]"
-    },
-    {
-      "note": "上下文提及與 Google Axion 並列打臉 ASIC 不行論的 Meta 自研晶片，應為「MTIA Artemis」（MTIA v2）。",
-      "raw_term": "MTI2 Artemis",
-      "suspected_term": "MTIA Artemis",
-      "timestamp": "[22:11]"
-    },
-    {
-      "note": "兩處音譯提及早期就指出自家 ASIC 服務因採購大量 HBM 導致毛利低於其他晶片服務的代表人物，疑似指博通（Broadcom）執行長「Hock Tan（陳福陽）」。",
-      "raw_term": "HAK / Huck",
-      "suspected_term": "Hock Tan（博通 CEO）",
-      "timestamp": "[22:55]"
-    },
-    {
-      "note": "上下文為「甚至是拉回來自家做，就像是 Intel 的高低4一樣」，疑指 Intel AI 加速器「Gaudi 4」或相關專案代號。",
-      "raw_term": "高低4",
-      "suspected_term": "Gaudi 4",
-      "timestamp": "[24:32]"
-    },
-    {
-      "note": "上下文與 6213 聯茂並列提及「賣豬賠錢賠很大，外加本業產業復甦比較久」，極可能為「穩懋」。",
-      "raw_term": "文貌",
-      "suspected_term": "穩懋",
-      "timestamp": "[28:18]"
-    },
-    {
       "note": "聽眾詢問的美股代號，主持人未展開介紹該公司業務，僅回答看隱含波動率，保留原詞待確認是否為特定美股代號（如 BICO、BIIB 或其他誤聽）。",
       "raw_term": "BICO",
       "suspected_term": "待回聽確認美股代號",
@@ -162,10 +114,10 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "岳母的巴西友人人名在逐字稿中有多種音譯拼法，為同一位人物。",
+      "note": "同一位友人在逐字稿中有多種音譯，實際姓名仍待核對。",
       "raw_term": "Sir Lee / Serlie / Sorry",
-      "suspected_term": "同一位友人名字音譯",
-      "timestamp": "[01:08]"
+      "suspected_term": "人名拼寫（待回聽確認）",
+      "timestamp": "[01:15], [06:52], [09:29]"
     }
   ],
   "sections": [

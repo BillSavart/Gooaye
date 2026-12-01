@@ -114,34 +114,10 @@
       "timestamp": "21:48"
     },
     {
-      "note": "提及美股代號 FN 及做輝達光通訊產品，應為 Fabrinet，建議統一英文拼寫",
-      "raw_term": "Farbernet / Farber & Land",
-      "suspected_term": "Fabrinet (FN)",
-      "timestamp": "23:16"
-    },
-    {
       "note": "連接器大廠產品項目之英文專有名詞誤聽，上下文無法 100% 確定原詞，需人工回聽確認",
       "raw_term": "Cultrige",
       "suspected_term": "Cartridge / Cable tray / Copper",
       "timestamp": "23:29"
-    },
-    {
-      "note": "低信心提示詞「殺(0.02), 肉(0.001)」，推測指記憶體模組規格 LPCAMM 所需之連接器插槽",
-      "raw_term": "LPCAM的殺肉",
-      "suspected_term": "LPCAMM 的插槽（Connector / Socket）",
-      "timestamp": "23:30"
-    },
-    {
-      "note": "低信心提示詞「En(0.016), yn(0.003), ol(0.078)」，與 Vertiv、Fabrinet 並列為輝達供應鏈大廠，應為 Amphenol",
-      "raw_term": "Enfynol / Enfino",
-      "suspected_term": "Amphenol (APH)",
-      "timestamp": "23:35"
-    },
-    {
-      "note": "低信心提示詞「幾(0.002)」，對應聽眾討論 EP441 結尾靜音片段，疑似誤聽為前段剛提過的「癌症」",
-      "raw_term": "癌症突然安靜的那幾秒",
-      "suspected_term": "卡痰 / 音檔突然安靜的那幾秒",
-      "timestamp": "42:45"
     }
   ],
   "sections": [

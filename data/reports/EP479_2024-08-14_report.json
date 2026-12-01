@@ -142,18 +142,6 @@
       "timestamp": "[21:08]"
     },
     {
-      "note": "討論輝達 AI 伺服器機櫃規模時提及「9萬REC」與「NVL36或是76」，應為 9 萬 Rack 與 NVL72 之 ASR 誤聽或口誤。",
-      "raw_term": "REC / NVL36或是76",
-      "suspected_term": "Rack / NVL36 或 NVL72",
-      "timestamp": "[21:30]"
-    },
-    {
-      "note": "討論 B200A 採用的台積電先進封裝技術，應為 CoWoS-S 之同音誤辨。",
-      "raw_term": "CORAS S",
-      "suspected_term": "CoWoS-S",
-      "timestamp": "[22:45]"
-    },
-    {
       "note": "前文討論被邊緣化的氣冷與特規機櫃，ASR 將對象辨識為「7個廠商」，疑似「機櫃廠商」誤聽，建議回聽確認。",
       "raw_term": "7個廠商",
       "suspected_term": "機櫃廠商（或特定氣冷廠商）",
@@ -166,40 +154,16 @@
       "timestamp": "[24:31]"
     },
     {
-      "note": "說明產品線整體往後拉，讓氣冷得以延長壽命，應為「氣冷續命」。",
-      "raw_term": "氣冷蓄密",
-      "suspected_term": "氣冷續命",
-      "timestamp": "[25:33]"
-    },
-    {
-      "note": "說明查閱外資與市場資訊的系統來源，推測為 Bloomberg 簡稱 BBG 之誤聽。",
-      "raw_term": "BPG",
-      "suspected_term": "BBG (Bloomberg)",
-      "timestamp": "[26:30]"
-    },
-    {
       "note": "ASR 低信心片段且夾雜韓文字母，語意應為不願在錄音外處理過多繁瑣雜事。",
       "raw_term": "幹영要來一堆鳥嘛",
       "suspected_term": "幹嘛要弄一堆鳥事（待回聽確認）",
       "timestamp": "[27:25]"
     },
     {
-      "note": "6741 為低信心提示片段，後續主持人確認對標公司為 9EAPP，實為台股 91APP-KY (6741)。",
-      "raw_term": "6741 / 9EAPP",
-      "suspected_term": "6741 / 91APP*-KY",
-      "timestamp": "[29:27]"
-    },
-    {
       "note": "回憶過往工作單位同事多為頂大高材生，因同音字且無更多上下文，無法 100% 確認為微星或飛行等過往單位，建議回聽確認。",
       "raw_term": "微行",
       "suspected_term": "微星（或過往任職公司名稱）",
       "timestamp": "[36:14]"
-    },
-    {
-      "note": "定期定額大盤 ETF 語境，連讀導致數字黏連誤辨，實應為 006208 與 0050。",
-      "raw_term": "016080050",
-      "suspected_term": "006208、0050",
-      "timestamp": "[39:11]"
     },
     {
       "note": "聽眾請求耳邊輕聲細語之對象名稱，不確定是否為遊戲角色或聽眾自行設定之人名，保留原詞供確認。",

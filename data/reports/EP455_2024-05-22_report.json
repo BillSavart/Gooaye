@@ -76,106 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "OpenAI 多模態新模型，節目於前一集剛介紹，ASR 將英文 o 誤辨為數字 0。",
-      "raw_term": "GPT-40",
-      "suspected_term": "GPT-4o",
-      "timestamp": "11:32"
-    },
-    {
-      "note": "微軟 Copilot+ PC 發表之螢幕畫面記憶與回溯功能，ASR 誤辨為 Recode。",
-      "raw_term": "Recode",
-      "suspected_term": "Recall",
-      "timestamp": "11:51"
-    },
-    {
-      "note": "語境為 Minecraft 遊戲中的 AI 語音助手，ASR 誤辨為同音字「火技」。",
-      "raw_term": "火技",
-      "suspected_term": "夥伴 / 伙計",
-      "timestamp": "14:00"
-    },
-    {
-      "note": "高通首發 Copilot+ PC 處理器型號，於 [16:17] 辨識為 XELITE、[19:00] 辨識為 X1D。",
-      "raw_term": "XELITE / X1D",
-      "suspected_term": "Snapdragon X Elite",
-      "timestamp": "16:17"
-    },
-    {
-      "note": "AMD 筆電處理器代號，後段 [22:07] 已正確辨識為 Strix Point。",
-      "raw_term": "StreakPoint / Hogpoint",
-      "suspected_term": "Strix Point / Hawk Point",
-      "timestamp": "16:40"
-    },
-    {
-      "note": "Intel 新世代筆電與桌機處理器代號。",
-      "raw_term": "Luna Lake / Aerolake",
-      "suspected_term": "Lunar Lake / Arrow Lake",
-      "timestamp": "16:43"
-    },
-    {
-      "note": "微軟 Windows on ARM 模擬器名稱，後段 [20:57] 已正確辨識為 Prism。",
-      "raw_term": "Prison",
-      "suspected_term": "Prism",
-      "timestamp": "17:27"
-    },
-    {
-      "note": "語境為手機市場飽和與殺價競爭，非指鴻海公司。",
-      "raw_term": "鴻海市場",
-      "suspected_term": "紅海市場",
-      "timestamp": "21:19"
-    },
-    {
-      "note": "ASR 低信心詞彙提示（PR/ation），語境為十幾倍本益比評價，後段 [26:37] 辨識為 P Ratio。",
-      "raw_term": "PRation / P Ratio",
-      "suspected_term": "P/E Ratio",
-      "timestamp": "21:23"
-    },
-    {
-      "note": "微軟定義 AI PC 的 NPU 算力門檻（TOPS），前段 [11:18] 與後段 [23:57] 為 Tops。",
-      "raw_term": "40TB以上",
-      "suspected_term": "40 TOPS 以上",
-      "timestamp": "22:13"
-    },
-    {
-      "note": "美國知名投資人 Stanley Druckenmiller，於 13F 部位討論中提及。",
-      "raw_term": "Dragon Miller",
-      "suspected_term": "Druckenmiller",
-      "timestamp": "27:25"
-    },
-    {
-      "note": "羅素 2000 ETF 買權（Call Option），ASR 將 Call 誤辨為 Co-。",
-      "raw_term": "IWM Co-Option",
-      "suspected_term": "IWM Call Option",
-      "timestamp": "27:31"
-    },
-    {
-      "note": "台灣看盤軟體資訊商「三竹資訊」。",
-      "raw_term": "三足",
-      "suspected_term": "三竹",
-      "timestamp": "30:08"
-    },
-    {
-      "note": "台積電先進封裝技術 CoWoS，搭配萬潤 6187 設備討論。",
-      "raw_term": "COOLS / COAS",
-      "suspected_term": "CoWoS",
-      "timestamp": "30:57"
-    },
-    {
-      "note": "台股 CoWoS 設備概念股，ASR 同音誤辨。",
-      "raw_term": "星雲、紅樹",
-      "suspected_term": "辛耘、弘塑",
-      "timestamp": "31:00"
-    },
-    {
       "note": "談及白色政黨選舉多空劇本玩笑，語境疑似指「新光金 (2888)」，建議人工回聽確認。",
       "raw_term": "星光晶",
       "suspected_term": "新光金",
       "timestamp": "35:29"
-    },
-    {
-      "note": "本季棒球搞笑動畫《失憶投捕》，「掛號」為「括號」之同音誤辨。",
-      "raw_term": "掛號失憶頭譜",
-      "suspected_term": "（失憶投捕）",
-      "timestamp": "37:45"
     },
     {
       "note": "語境為開證券戶後查閱券商對個股的報告，原音疑似「研究報告」或「個股報告」，建議回聽確認。",
@@ -188,12 +92,6 @@
       "raw_term": "200 slash 83",
       "suspected_term": "200% / 生命週期投資法相關數值",
       "timestamp": "48:50"
-    },
-    {
-      "note": "台指期跌深面臨保證金追繳之英文術語。",
-      "raw_term": "margin close",
-      "suspected_term": "margin call",
-      "timestamp": "49:50"
     }
   ],
   "sections": [

@@ -121,64 +121,10 @@
   ],
   "review_terms": [
     {
-      "note": "依語境為第二季加碼的美股資安標的，音近 CrowdStrike，「G 加碼」疑為「繼續加碼」或「去加碼」之誤聽。",
-      "raw_term": "Cross-Strike G",
-      "suspected_term": "CrowdStrike (CRWD)",
-      "timestamp": "[01:43]"
-    },
-    {
-      "note": "語境為蘋果晶片設計能力，應為 Apple Silicon（或 A/M 系列晶片統稱）。",
-      "raw_term": "Apple Series X",
-      "suspected_term": "Apple Silicon",
-      "timestamp": "[03:49]"
-    },
-    {
       "note": "低信心詞片段，語境為 BNPL 業者 Afterpay 母公司 Square（現 Block），疑將「Square 收購的」或「旗下的」誤聽為 Square Social。",
       "raw_term": "Square Social",
       "suspected_term": "Square (Block) 收購的 / 旗下的",
       "timestamp": "[06:03]"
-    },
-    {
-      "note": "前段 [06:05] 有正確辨識為 Affirm，此處同為 BNPL 業者列舉時 ASR 誤聽。",
-      "raw_term": "Afront",
-      "suspected_term": "Affirm",
-      "timestamp": "[08:11]"
-    },
-    {
-      "note": "語境為 Paul Pelosi 抄底微軟與蘋果使用的深度價內長期買權工具；同義誤聽亦見於 [15:52] 的「deep core」。",
-      "raw_term": "Libco / deep core",
-      "suspected_term": "LEAPs / Deep ITM Call (深度價內長期買權)",
-      "timestamp": "[13:25]"
-    },
-    {
-      "note": "低信心詞片段，對應前文深度價內長期買權與後文「遠價外、近期選擇權」之對比，應為「深度價內的遠期選擇權」。",
-      "raw_term": "原理，近期選擇權",
-      "suspected_term": "遠期選擇權",
-      "timestamp": "[13:53]"
-    },
-    {
-      "note": "語境為隔夜逆回購創新高代表市場游資充沛。",
-      "raw_term": "福茲",
-      "suspected_term": "浮資",
-      "timestamp": "[22:18]"
-    },
-    {
-      "note": "語境為引用知名投資大師提及「Cash is trash, equity is trashier」的說法，疑指 Ray Dalio（達里歐）。",
-      "raw_term": "大力有新的說法，是thrashier",
-      "suspected_term": "達里歐 (Ray Dalio) 新的說法，是 trashier",
-      "timestamp": "[22:29]"
-    },
-    {
-      "note": "語境為畢業時考量薪水高而選擇該工作。",
-      "raw_term": "遷都的地方",
-      "suspected_term": "錢多的地方",
-      "timestamp": "[26:07]"
-    },
-    {
-      "note": "語境為逢低攤平中概股的價值投資人，亦見於 [28:39]。",
-      "raw_term": "架頭人",
-      "suspected_term": "價投人（價值投資人）",
-      "timestamp": "[28:08]"
     },
     {
       "note": "聽眾 ID 或開場口號諧音梗，無法從上下文確認原字。",
@@ -191,18 +137,6 @@
       "raw_term": "仙鑽小館 / 小王子的小餐館的館 / 拉羅馬甘尼尼亞",
       "suspected_term": "待確認商號名稱與口語諧音",
       "timestamp": "[34:15]"
-    },
-    {
-      "note": "推測為網路社群梗「被 SJW 霸凌的馬投顧（馬斯克）」，字面出現嚴重同音誤辨。",
-      "raw_term": "ESG80的馬頭顧",
-      "suspected_term": "被 SJW 霸凌的馬投顧",
-      "timestamp": "[37:52]"
-    },
-    {
-      "note": "語境為「美股最主要標的就特斯拉跟輝達」，屬典型同音誤辨。",
-      "raw_term": "惠達",
-      "suspected_term": "輝達 (Nvidia)",
-      "timestamp": "[39:46]"
     },
     {
       "note": "低信心詞片段，為聽眾妹妹出版的新書書名，無法從上下文確認確切用字。",

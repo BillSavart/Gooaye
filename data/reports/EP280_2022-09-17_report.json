@@ -66,82 +66,16 @@
   ],
   "review_terms": [
     {
-      "note": "NordVPN 業配片段，疑似「Threat Protection（威脅防護）」與「彈出式廣告」、「股癌」之口誤或 ASR 誤聽。",
-      "raw_term": "Flat Protection / 彈珠式廣告 / 骨牌的優惠碼",
-      "suspected_term": "Threat Protection / 彈出式廣告 / 股癌的優惠碼",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "低信心片段提示詞，疑似「ABC 家廠商」之同音誤辨。",
-      "raw_term": "ABC加廠商",
-      "suspected_term": "ABC家廠商",
-      "timestamp": "[03:22]"
-    },
-    {
-      "note": "疑似「同捆包」之同音誤辨。",
-      "raw_term": "銅管包",
-      "suspected_term": "同捆包",
-      "timestamp": "[06:20]"
-    },
-    {
-      "note": "語境指 AMD（蘇媽）與 Intel 之執行長顯示卡業務，疑似「Pat Gelsinger」之 ASR 音譯誤聽。",
-      "raw_term": "Pedro Singer",
-      "suspected_term": "Pat Gelsinger",
-      "timestamp": "[07:31]"
-    },
-    {
-      "note": "前文提及 EVGA 執行長 Andrew Han，此處疑似音譯中文名「韓泰生」之同音誤辨。",
-      "raw_term": "韓太神",
-      "suspected_term": "韓泰生",
-      "timestamp": "[08:01]"
-    },
-    {
-      "note": "語境指 Ubiquiti 創辦人暨 NBA 曼菲斯灰熊隊老闆 Robert Pera，以及台北市信義區豪宅「琢白」。",
-      "raw_term": "Robert Perra / 曼菲斯輝雄 / 左白",
-      "suspected_term": "Robert Pera / 曼菲斯灰熊 / 琢白",
-      "timestamp": "[08:35]"
-    },
-    {
-      "note": "低信心片段提示詞（現在猜測），依 FedEx 新聞上下文應為「取消了財測，啟動撙節」。",
-      "raw_term": "現在猜測，啟動專捷",
-      "suspected_term": "財測、啟動撙節",
-      "timestamp": "[15:19]"
-    },
-    {
       "note": "低信心提示詞，聽眾 ID 英文拼寫待人工核對留言原名。",
       "raw_term": "failwicked",
       "suspected_term": "failwicked（待確認聽眾原 ID）",
       "timestamp": "[24:38]"
     },
     {
-      "note": "前段提及代號 3533 與 EVGA 事件，此處「佳澤」應為「嘉澤 (3533)」，「Africa事件」應為「EVGA 事件」。",
-      "raw_term": "佳澤 / Africa事件",
-      "suspected_term": "嘉澤 / EVGA事件",
-      "timestamp": "[26:39]"
-    },
-    {
-      "note": "語境為以期貨代替 0050 的期末報告，應為「台指期」。",
-      "raw_term": "胎子騎",
-      "suspected_term": "台指期",
-      "timestamp": "[28:52]"
-    },
-    {
-      "note": "低信心片段提示詞，語境為離職後每天打電動喝酒的頹廢生活，應為「萎靡」。",
-      "raw_term": "很微米的生活",
-      "suspected_term": "很萎靡的生活",
-      "timestamp": "[43:49]"
-    },
-    {
       "note": "聽眾留言暱稱，可能為「請大腰扭天」或特定用語，無法由上下文 100% 確定。",
       "raw_term": "情大妖牛天",
       "suspected_term": "請大腰扭天（待確認聽眾原 ID）",
       "timestamp": "[47:12]"
-    },
-    {
-      "note": "語境為「除非給你的錢很好，外加待遇很讚、有很棒的分紅你可以吞」，應為「待遇」。",
-      "raw_term": "弟友真的是很讚，有很棒的分紅，你可以囤",
-      "suspected_term": "待遇真的是很讚，有很棒的分紅，你可以吞",
-      "timestamp": "[50:33]"
     }
   ],
   "sections": [

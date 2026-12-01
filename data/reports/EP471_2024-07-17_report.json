@@ -86,40 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "台灣知名按摩椅品牌為「輝葉」，ASR 同音誤辨為「輝夜」。",
-      "raw_term": "輝夜AI追夢椅",
-      "suspected_term": "輝葉 AI 追夢椅",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "主持人於 [05:54]、[43:04]、[43:58] 多次提及給植物聽的合成器音樂專輯，實際為 Mort Garson 於 1976 年發行的《Mother Earth's Plantasia》。",
-      "raw_term": "Tim Morgerson的Plantasy / Mother Earth's Plantacy",
-      "suspected_term": "Mort Garson - Mother Earth's Plantasia",
-      "timestamp": "[05:54]"
-    },
-    {
-      "note": "討論去年 AI 伺服器加速卡與組裝廠市場口水戰及鴻海董事長時之同音誤辨。",
-      "raw_term": "偽創 / 劉昂偉",
-      "suspected_term": "緯創 / 劉揚偉",
-      "timestamp": "[12:27]"
-    },
-    {
       "note": "出現於 [12:48]、[13:25]、[14:18]、[19:27]（「GP 可能有 Delay」、「這一次的 GPT 軟板漏水偵測器」），高度疑似指輝達 GB200 / GB 系列伺服器產品，需人工回聽確認是否為口誤或 ASR 誤聽。",
       "raw_term": "GP / GPT",
       "suspected_term": "GB200 / GB 系列",
       "timestamp": "[12:48]"
     },
     {
-      "note": "出現於 [13:40]、[20:09] 及 [44:22]（低信心詞與音近誤辨），依前後文均指輝達 (NVIDIA)。",
-      "raw_term": "不明的回答 / 回答一下 / 揮打",
-      "suspected_term": "輝達 (NVIDIA)",
-      "timestamp": "[13:40]"
-    },
-    {
-      "note": "輝達 Blackwell 世代 1 CPU + 1 GPU 模組板卡代號為 Ariel，逐字稿中混用 Aerial 與 Ariel。",
-      "raw_term": "Aerial / Ariel",
-      "suspected_term": "Ariel",
-      "timestamp": "[14:43]"
+      "note": "語境提到晶片量產測試的人力，完整原句仍待確認。",
+      "raw_term": "不明的回答",
+      "suspected_term": "輝達 (NVIDIA) 的相關用語（待回聽確認）",
+      "timestamp": "[13:41]"
     },
     {
       "note": "對照微軟自研 FPGA 取代輝達網卡的語境，沒自研 FPGA 的公司改採 Intel 方案，ASR 將該型號或方案名稱誤辨為精油品牌 doTERRA，需人工回聽確認原詞。",
@@ -128,52 +104,16 @@
       "timestamp": "[16:33]"
     },
     {
-      "note": "水冷伺服器解熱元件之音譯誤辨。",
-      "raw_term": "Coplay",
-      "suspected_term": "Cold Plate（水冷板）",
-      "timestamp": "[18:18]"
-    },
-    {
       "note": "「感測神」應為「感測繩/線」；「環達」無法從上下文 100% 確定是感測器廠桓達 (4549) 或其他台股線材/連接器同音廠商，保留原詞供回聽確認。",
       "raw_term": "漏水感測神 / 環達",
       "suspected_term": "漏水感測繩 / 桓達 (4549)（待確認）",
       "timestamp": "[19:03]"
     },
     {
-      "note": "提及曾聊過的蘋果手機軟板廠應為台郡；伺服器管理控制晶片警訊接收端應為 BMC（基板管理控制器）。",
-      "raw_term": "TaiJun / BNC",
-      "suspected_term": "台郡 (6269) / BMC",
-      "timestamp": "[19:19]"
-    },
-    {
-      "note": "指台股 ABF/BT 載板族群（欣興、南電、景碩）之同音誤辨。",
-      "raw_term": "IC甲板三雄",
-      "suspected_term": "IC 載板三雄",
-      "timestamp": "[23:41]"
-    },
-    {
       "note": "低信心片段提示，依「散戶衝上來亂買、動能範疇」語境疑似為台語發音「軋空」，需回聽確認。",
       "raw_term": "GaKong",
       "suspected_term": "軋空（待確認）",
       "timestamp": "[24:55]"
-    },
-    {
-      "note": "任天堂概念股中主營滑鼠與手把感測器之廠為原相；搭配旺宏的記憶體型態為 NOR Flash 與 Read-Only Memory (ROM)。",
-      "raw_term": "元相 / Nord Flash / Re-only Memory",
-      "suspected_term": "原相 (3227) / NOR Flash / Read-Only Memory (ROM)",
-      "timestamp": "[27:55]"
-    },
-    {
-      "note": "低信心片段提示，指韓國首爾知名醬蟹餐廳 Odarijip (오다리집)。",
-      "raw_term": "Odari Jeep",
-      "suspected_term": "Odarijip (오다리집)",
-      "timestamp": "[29:19]"
-    },
-    {
-      "note": "聽眾提問甲骨文與特斯拉 AI 伺服器合作破局及自動駕駛計程車發表會延後新聞之 ASR 音譯誤辨。",
-      "raw_term": "ORACO / TESTA / Robotex",
-      "suspected_term": "Oracle / Tesla / Robotaxi",
-      "timestamp": "[37:52]"
     },
     {
       "note": "聽眾留言中自述任職的食品經銷商名稱，可能為聽眾化名或 ASR 誤辨，建議回聽確認。",

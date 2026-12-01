@@ -66,76 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "語境為蘋果 iPhone 潛望式鏡頭的四次光學反射設計，應為蘋果官方用語「Tetraprism Camera / Tetra Prism Camera」，低信心詞為 Prison(0.016)。",
-      "raw_term": "Tetra Prison Camera",
-      "suspected_term": "Tetraprism Camera / Tetra Prism Camera",
-      "timestamp": "[05:33], [06:52]"
-    },
-    {
-      "note": "語境為台積電 7 奈米 Dojo D1 晶片先進封裝方式，應為「InFO-SoW」（Integrated Fan-Out System-on-Wafer）。",
-      "raw_term": "InfoSol",
-      "suspected_term": "InFO-SoW",
-      "timestamp": "[13:14]"
-    },
-    {
-      "note": "語境為特斯拉建置 7 個 ExaPods 資料中心的地點，同音/拼寫誤聽，應為加州「Palo Alto」。",
-      "raw_term": "Polo Auto / Palo Auto",
-      "suspected_term": "Palo Alto",
-      "timestamp": "[12:55], [16:33]"
-    },
-    {
       "note": "語境為「A100 BOX 應該是指說 8 卡版本的 DeltaBall」，可能為特定伺服器架構/規格名詞（如 8-way、Delta Board 或 HGX/DGX 相關代稱）之 ASR 誤聽，建議人工回聽確認。",
       "raw_term": "DeltaBall",
       "suspected_term": "待確認（可能為 Delta Board / 8-way 等伺服器規格詞）",
       "timestamp": "[14:04]"
-    },
-    {
-      "note": "語境為比喻訓練算力單位「6 個人家的 GPU BOXX」，低信心詞為 BO(0.16), X,(0.0)，應為「GPU Box」。",
-      "raw_term": "GPU BOXX",
-      "suspected_term": "GPU Box",
-      "timestamp": "[14:33]"
-    },
-    {
-      "note": "語境為大摩特斯拉 Network Service 模型細項「Autonomy, Charging, Maintenance...」，為「Autonomy（自動駕駛/自動化）」之誤辨。",
-      "raw_term": "Automany",
-      "suspected_term": "Autonomy",
-      "timestamp": "[19:13]"
-    },
-    {
-      "note": "低信心詞為 多(0.009), 久(0.024)，語境指特斯拉「Dojo 超級電腦」，[25:42] 亦出現「多久」。",
-      "raw_term": "多久電腦 / 多久",
-      "suspected_term": "Dojo 電腦 / Dojo",
-      "timestamp": "[25:42], [26:14]"
-    },
-    {
-      "note": "語境為詐騙仔聲稱其王牌律師是某網紅的律師，應指台灣 YouTuber「勾惡」。",
-      "raw_term": "鉤二",
-      "suspected_term": "勾惡",
-      "timestamp": "[27:30]"
-    },
-    {
-      "note": "低信心詞為 德(0.008)，語境為台灣連鎖兒童英語補習班，應為「吉的堡」。",
-      "raw_term": "吉德堡",
-      "suspected_term": "吉的堡",
-      "timestamp": "[34:19], [34:37]"
-    },
-    {
-      "note": "語境為英國因同工同酬賠償案宣告破產的城市，台灣慣譯為「伯明罕」（Birmingham）。",
-      "raw_term": "博明漢",
-      "suspected_term": "伯明罕",
-      "timestamp": "[37:44]"
-    },
-    {
-      "note": "語境為「黃人的故事」且為漫威華裔英雄電影，應為「尚氣」（Shang-Chi）。",
-      "raw_term": "喪氣",
-      "suspected_term": "尚氣",
-      "timestamp": "[41:09]"
-    },
-    {
-      "note": "語境為「香港的（食物）」搭配「Sushi 是日本的」，應為「Dim Sum」（港式點心）。",
-      "raw_term": "Dinsam",
-      "suspected_term": "Dim Sum",
-      "timestamp": "[48:19]"
     }
   ],
   "sections": [

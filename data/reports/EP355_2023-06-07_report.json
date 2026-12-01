@@ -92,18 +92,6 @@
       "timestamp": "[02:57]"
     },
     {
-      "note": "光學鏡頭規格語境（搭配揚明光、玉晶光），ASR 將「3P 4P Pancake」連寫並誤辨為 4B。",
-      "raw_term": "3P4BPancake",
-      "suspected_term": "3P / 4P Pancake 鏡頭",
-      "timestamp": "[24:22]"
-    },
-    {
-      "note": "聽眾測試留言時間與密碼之詞句，「安卓載」疑為「安卓仔」，需依原留言確認。",
-      "raw_term": "GG微軟安卓載",
-      "suspected_term": "GG微軟安卓仔（聽眾留言密碼）",
-      "timestamp": "[26:19]"
-    },
-    {
       "note": "聽眾為老婆慶生段落之 ASR 明顯同音錯字亂碼，無法由上下文 100% 確定原祝賀姓名與寵物詞彙，須回聽確認。",
       "raw_term": "零碼碼，家裡有養碼費",
       "suspected_term": "林媽媽／家裡養貓狗等祝賀語（待確認）",
@@ -114,24 +102,6 @@
       "raw_term": "IEO",
       "suspected_term": "IEObserve（或其他簡稱 IEO 之粉專）",
       "timestamp": "[33:40]"
-    },
-    {
-      "note": "出現在低信心片段，語境為推薦具起承轉合的神曲（搭配 Queen），實應為樂團 Radiohead 歌曲《Paranoid Android》。",
-      "raw_term": "Radio X, 或是YOU HAD THE PARANOID ANDROID",
-      "suspected_term": "Radiohead《Paranoid Android》",
-      "timestamp": "[37:06]"
-    },
-    {
-      "note": "出現在低信心片段，後接「道瓊的道士理論，有大週期、中週期跟小週期」，為同音誤辨。",
-      "raw_term": "道士理論",
-      "suspected_term": "道氏理論 (Dow Theory)",
-      "timestamp": "[48:19]"
-    },
-    {
-      "note": "搭配台股代號 2368 說明月線走勢，應為 PCB 廠「金像電」，ASR 同音誤辨為「金牆點」。",
-      "raw_term": "金牆點2368",
-      "suspected_term": "金像電 (2368)",
-      "timestamp": "[48:26]"
     }
   ],
   "sections": [

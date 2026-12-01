@@ -103,46 +103,10 @@
       "timestamp": "02:58"
     },
     {
-      "note": "出現於 [13:52] 與 [19:03]，在市場語境中指具備資訊或研究優勢（Edge）的投資人，ASR 誤辨為 AGE。",
-      "raw_term": "有AGE的人",
-      "suspected_term": "有 Edge 的人",
-      "timestamp": "13:52"
-    },
-    {
-      "note": "同一家公司於 [19:16] 被辨識為 Mosaic AI、於 [22:52] 辨識為 MosaicML，依併購與 MLPerf 跑分語境實為 MosaicML。",
-      "raw_term": "Mosaic AI / MosaicML",
-      "suspected_term": "MosaicML",
-      "timestamp": "19:16"
-    },
-    {
-      "note": "出現於 [19:27]、[20:32]、[23:47]，語境為 AMD GPU 對標 NVIDIA CUDA 的開源軟體平台，應為 ROCm 5.4。",
-      "raw_term": "Roccon 5.4 / Rocam / ROCKEN",
-      "suspected_term": "ROCm 5.4",
-      "timestamp": "19:27"
-    },
-    {
-      "note": "出現於美國網通基建去中化受惠股舉例（與中磊、宇智並列，美國佔比五成以上），應為智易 (3596)、啟碁 (6285)、神準 (3558) 之同音誤辨。",
-      "raw_term": "智益、企基、深圳",
-      "suspected_term": "智易、啟碁、神準",
-      "timestamp": "22:17"
-    },
-    {
-      "note": "出現於消費性電子供應鏈交叉比對語境（「一些零件廠，一些電零組，然後以及代工廠」），疑為「電子零組件」或口語簡稱。",
-      "raw_term": "電零組",
-      "suspected_term": "電子零組件（或電源零組件）",
-      "timestamp": "27:16"
-    },
-    {
       "note": "ASR 低信心提示詞（「紅」信心值 0.0），前句提到電影中黃色的校車且車上一直抖一直抖，「紅色在那邊」與黃色衝突，極可能為晃動或擬聲詞誤辨，請回聽確認。",
       "raw_term": "紅色在那邊",
       "suspected_term": "晃動 / 輪子 / 擬聲詞（待確認）",
       "timestamp": "31:43"
-    },
-    {
-      "note": "國家擴張信用所蓋的低效設施語境，應為「蚊子館」之同音誤辨。",
-      "raw_term": "文資管",
-      "suspected_term": "蚊子館",
-      "timestamp": "39:45"
     },
     {
       "note": "世紀帝國遊戲戰術討論語境，ASR 辨識出現 X 佔位符，無法從上下文 100% 確定原詞（疑為插塔或塔爆）。",
@@ -155,12 +119,6 @@
       "raw_term": "奧斯卡基金",
       "suspected_term": "待確認共同基金名稱",
       "timestamp": "47:30"
-    },
-    {
-      "note": "主持人提及新聞時說「WTO 旗下的什麼鳥蛋組織」，實際將阿斯巴甜列為可能致癌物應為 WHO（世界衛生組織）旗下 IARC。",
-      "raw_term": "WTO 旗下組織...阿斯巴田",
-      "suspected_term": "WHO 旗下組織（IARC）與阿斯巴甜",
-      "timestamp": "50:48"
     }
   ],
   "sections": [

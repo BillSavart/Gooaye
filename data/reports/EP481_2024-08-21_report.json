@@ -86,64 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "凱基銀行數位帳戶正式名稱為「Karry」，音近遭 ASR 辨識為 Carry。",
-      "raw_term": "Carry數位賬戶",
-      "suspected_term": "Karry 數位帳戶",
-      "timestamp": "[00:13]"
-    },
-    {
-      "note": "位於低信心提示片段 [02:52] 附近，應指主持人求婚前往的峇裡島知名度假村 AYANA。",
-      "raw_term": "峇裡島的IANA",
-      "suspected_term": "峇裡島的 AYANA",
-      "timestamp": "[02:56]"
-    },
-    {
-      "note": "《黑神話：悟空》開發商「遊戲科學」創辦人暨製作人為馮驥（原騰訊出身）。",
-      "raw_term": "充滿了馮記",
-      "suspected_term": "創辦人馮驥",
-      "timestamp": "[04:12]"
-    },
-    {
-      "note": "鴻海集團旗下專攻雲端運算與伺服器之子公司 Ingrasys（鴻佰科技）。",
-      "raw_term": "Ingresses, 鴻百",
-      "suspected_term": "Ingrasys（鴻佰科技）",
-      "timestamp": "[12:12]"
-    },
-    {
       "note": "語境對比 NVIDIA HGX 與 ORv3 機櫃架構，無法從上下文完全確定原詞為 OAI（Open Accelerator Infrastructure）或 OCP，需回聽確認。",
       "raw_term": "OCL的架構",
       "suspected_term": "OAI / OCP 架構",
       "timestamp": "[15:32]"
     },
     {
-      "note": "位於低信心提示 [21:40]（逐字稿另有「音業達」、「音樂達」），語境為負責 L6 打板且持有 ZT Systems 10% 股權之台廠「英業達」。",
-      "raw_term": "Nieda",
-      "suspected_term": "英業達",
-      "timestamp": "[21:00]"
-    },
-    {
-      "note": "[29:54] 辨識為 FREZ、[48:28] 辨識為 Fresh，語境均為討論個股與時事的 Meta 社群平台 Threads。",
-      "raw_term": "FREZ / Fresh",
-      "suspected_term": "Threads",
-      "timestamp": "[29:54]"
-    },
-    {
       "note": "討論光洋科（1785）過往，「政證」疑似指前董事長馬堅勇在任或經營權政爭時期，需人工回聽確認確切用字。",
       "raw_term": "馬博士在政證的時候",
       "suspected_term": "馬堅勇博士在任 / 經營權之爭的時候",
       "timestamp": "[30:08]"
-    },
-    {
-      "note": "語境為 2024 年 8 月上映之 4DX 驚悚電影，應為《異形：羅穆盧斯》(Alien)。",
-      "raw_term": "新的疫情4DX",
-      "suspected_term": "《異形：羅穆盧斯》4DX",
-      "timestamp": "[36:56]"
-    },
-    {
-      "note": "語境為討論遊戲界政治正確爭議，「巖上」為「炎上」同音誤辨，指《刺客教條：暗影者》事件。",
-      "raw_term": "刺客教條巖上的事件",
-      "suspected_term": "《刺客教條：暗影者》炎上事件",
-      "timestamp": "[38:04]"
     }
   ],
   "sections": [

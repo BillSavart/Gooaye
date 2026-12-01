@@ -36,106 +36,10 @@
   ],
   "review_terms": [
     {
-      "note": "語境為旅館設施與廚房設備，ASR 疑似將「交誼空間」同音誤辨為「交易空間」。",
-      "raw_term": "交易空間",
-      "suspected_term": "交誼空間",
-      "timestamp": "[00:20]"
-    },
-    {
-      "note": "語境為台灣網路上對特定族群的歧視性俗稱，疑為「阿勞」或相近音詞彙。",
-      "raw_term": "阿撈阿撈",
-      "suspected_term": "阿勞阿勞",
-      "timestamp": "[01:13]"
-    },
-    {
-      "note": "語境為指控雙方事前勾結串通，應為「串好」。",
-      "raw_term": "串毫",
-      "suspected_term": "串好",
-      "timestamp": "[02:02]"
-    },
-    {
-      "note": "成語「上下交相賊」之同音誤辨（[05:06] 亦同）。",
-      "raw_term": "上下交鄉賊",
-      "suspected_term": "上下交相賊",
-      "timestamp": "[02:18]"
-    },
-    {
-      "note": "語境為法律定罪實務要件，應為「實務上」。",
-      "raw_term": "食物上",
-      "suspected_term": "實務上",
-      "timestamp": "[02:53]"
-    },
-    {
-      "note": "語境為通姦罪抓姦情境，應為「徵信社」。",
-      "raw_term": "真性色",
-      "suspected_term": "徵信社",
-      "timestamp": "[02:58]"
-    },
-    {
-      "note": "美國總經數據 Initial Jobless Claims，台灣財經慣用「初領失業救濟金」。",
-      "raw_term": "初點失業救濟金",
-      "suspected_term": "初領失業救濟金",
-      "timestamp": "[05:57]"
-    },
-    {
-      "note": "電影《大賣空》（The Big Short）主角 Michael Burry 所屬對沖基金為 Scion Asset Management，ASR 低信心片段誤辨為「Cyan」與「Perry」，後方 [08:25] 則有正確辨識為 Michael Burry。",
-      "raw_term": "大麥空 / Cyan基金 / Dr. Michael Perry",
-      "suspected_term": "大賣空 / Scion基金 / Dr. Michael Burry",
-      "timestamp": "[07:31-07:35]"
-    },
-    {
-      "note": "交易術語 Slippage，應為「滑價現象」。",
-      "raw_term": "滑架現象",
-      "suspected_term": "滑價現象",
-      "timestamp": "[09:11]"
-    },
-    {
-      "note": "台股投資術語，指大型「權值股」。",
-      "raw_term": "全職股",
-      "suspected_term": "權值股",
-      "timestamp": "[09:49]"
-    },
-    {
-      "note": "語境為經營粉絲專頁「寫股癌」及聽眾收聽「股癌」之音近誤辨。",
-      "raw_term": "歇股來 / 古來",
-      "suspected_term": "寫股癌 / 股癌",
-      "timestamp": "[11:11]"
-    },
-    {
-      "note": "語境為 Fed 買進高收益債（垃圾債），應為「買垃圾債」。",
-      "raw_term": "買垃圾災",
-      "suspected_term": "買垃圾債",
-      "timestamp": "[15:09]"
-    },
-    {
-      "note": "本集標題主題，典故為曹丕《典論·論文》提出「文人相輕」，ASR 低信心片段誤辨為「抄紙還抄批」。",
-      "raw_term": "文人相親 / 抄紙還抄批",
-      "suspected_term": "文人相輕 / 曹植還是曹丕",
-      "timestamp": "[15:46-15:53]"
-    },
-    {
-      "note": "台灣知名線上募資課程平台，與 PressPlay 並列提及，應為「Hahow（好學校）」。",
-      "raw_term": "哈豪",
-      "suspected_term": "Hahow",
-      "timestamp": "[18:10]"
-    },
-    {
       "note": "語境為前一日在節目開頭提及《股癌》的台灣 Podcast《百靈果 News》主持人 Ken 與 Kylie，待確認是否為 Ken。",
       "raw_term": "Kent跟Kylie",
       "suspected_term": "Ken跟Kylie",
       "timestamp": "[19:08]"
-    },
-    {
-      "note": "股票分析派別「技術線型」之同音誤辨。",
-      "raw_term": "技術現行的",
-      "suspected_term": "技術線型的",
-      "timestamp": "[20:14]"
-    },
-    {
-      "note": "台灣財經界知名外資分析師 Peter Kurz（外號台灣先生「谷月涵」），與老謝（謝金河）並列。",
-      "raw_term": "谷月寒",
-      "suspected_term": "谷月涵",
-      "timestamp": "[24:22]"
     }
   ],
   "sections": [

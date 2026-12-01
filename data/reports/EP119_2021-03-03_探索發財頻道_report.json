@@ -56,30 +56,6 @@
   ],
   "review_terms": [
     {
-      "note": "低信心詞提示（K/yn/ner 信心度 0~0.23），實為方舟投資（ARK Invest）創辦人 Cathie Wood。",
-      "raw_term": "Kathy Wynner",
-      "suspected_term": "Cathie Wood",
-      "timestamp": "08:54"
-    },
-    {
-      "note": "本集於 2021 年 3 月初錄製，且前文 08:23 剛提到只有 2020 年輸給 ARK，此處「2022 年」明顯為「2020 年」的語音誤辨。",
-      "raw_term": "2022年",
-      "suspected_term": "2020年",
-      "timestamp": "10:15"
-    },
-    {
-      "note": "低信心詞提示（就是/標 信心度 0.005~0.007），語境為美股指數比較基準 S&P 500。",
-      "raw_term": "標普不敗",
-      "suspected_term": "標普500",
-      "timestamp": "11:21"
-    },
-    {
-      "note": "低信心詞提示（要/塊 信心度 0.0~0.15），前文 15:28 討論本金腰斬後回本所需報酬率（主持人講漲 200%），此處「塊」應為「趴（%）」之誤聽。",
-      "raw_term": "要200塊",
-      "suspected_term": "要200%",
-      "timestamp": "15:56"
-    },
-    {
       "note": "介紹 Discovery 美股股票代號時的嚴重 ASR 誤聽（Discovery 當時美股代號為 DISCA / DISCB / DISCK），無法從字面 100% 確定原句唸法。",
       "raw_term": "JoyDios Disco",
       "suspected_term": "就 DISCA / Ticker DISCA",

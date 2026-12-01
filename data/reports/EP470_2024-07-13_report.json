@@ -102,22 +102,10 @@
       "timestamp": "[07:07]"
     },
     {
-      "note": "上下文指汽車製造商（「各種顏色、各種選購... 讓更多車商選擇導入」），ASR 將「BMW」誤聽為「B&W」。",
-      "raw_term": "B&W",
-      "suspected_term": "BMW",
-      "timestamp": "[11:32]"
-    },
-    {
       "note": "語境為「需要投入很多可能 RDR 或工作人員跟業務下去做」，可能指 RD（研發人員）或人力資源相關簡稱，建議回聽確認。",
       "raw_term": "RDR",
       "suspected_term": "RD（研發人員）",
       "timestamp": "[12:08]"
-    },
-    {
-      "note": "語境為「引用報告提到 AI 四個階段（輝達→Infra→軟體→終端受惠）」，ASR 音近誤辨為 GoManSex。",
-      "raw_term": "GoManSex",
-      "suspected_term": "Goldman Sachs（高盛）",
-      "timestamp": "[14:51]"
     },
     {
       "note": "語境為「ORV3 垂直式的 EU2 URAC」，指 AMD MI375 機櫃規格，應為 2OU rack 或 U2 rack 相關硬體專有名詞，建議回聽確認確切型號唸法。",
@@ -126,34 +114,10 @@
       "timestamp": "[17:21]"
     },
     {
-      "note": "語境為「對標華人芬的 GB200」，明顯為輝達執行長「黃仁勳」之 ASR 同音誤辨。",
-      "raw_term": "華人芬",
-      "suspected_term": "黃仁勳",
-      "timestamp": "[17:27]"
-    },
-    {
-      "note": "語境為軟銀與 ARM 除了硬體伺服器生意，也想切入雲端服務商生意，應為 Cloud Service Provider（CSP）。",
-      "raw_term": "call service provider",
-      "suspected_term": "Cloud Service Provider (CSP)",
-      "timestamp": "[20:16]"
-    },
-    {
       "note": "語境為「現在大家都已經背了出來裡面的豬園是什麼，各式各樣的配備什麼」，可能指硬體「諸元」（規格參數）或「組員／資源」，建議回聽確認。",
       "raw_term": "豬園",
       "suspected_term": "諸元（規格參數）",
       "timestamp": "[20:42]"
-    },
-    {
-      "note": "語境為「晶片投片生產之下，同一個 WiFi 做出來的東西有死掉或良率好的」，明顯為 Wafer（晶圓）之誤辨。",
-      "raw_term": "WiFi",
-      "suspected_term": "Wafer（晶圓）",
-      "timestamp": "[21:38]"
-    },
-    {
-      "note": "系統標記為低信心詞彙（0.0），語境為聽眾感謝論點協助解決這幾年遇到的問題，確切原詞可能為「深觸」、「收斂」或「解決」。",
-      "raw_term": "攝觸",
-      "suspected_term": "深觸 / 處理 / 解決",
-      "timestamp": "[26:22]"
     },
     {
       "note": "聽眾留言 ID 音譯，無法從上下文確認原始中文字寫法，保留原詞供參考。",
@@ -172,18 +136,6 @@
       "raw_term": "厄比亞",
       "suspected_term": "2B（《尼爾：自動人形》角色）",
       "timestamp": "[47:41]"
-    },
-    {
-      "note": "語境為陽台種植來自墨西哥、智利高原或荒漠的仙人掌與多肉植物，應為「龍舌蘭」之同音誤辨。",
-      "raw_term": "龍神蘭",
-      "suspected_term": "龍舌蘭",
-      "timestamp": "[48:08]"
-    },
-    {
-      "note": "語境為打遊戲大吼大叫的實況主，應為知名拳擊網紅/實況主「尼克星」。",
-      "raw_term": "尼克辛",
-      "suspected_term": "尼克星",
-      "timestamp": "[48:52]"
     }
   ],
   "sections": [

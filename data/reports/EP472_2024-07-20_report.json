@@ -86,112 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "語境為討論購買《尼爾：自動人形》Prime 1 Studio 雕像，「鱷鼻」高度疑似英文角色名 2B 的同音誤辨。",
-      "raw_term": "鱷鼻",
-      "suspected_term": "2B（《尼爾：自動人形》角色）",
-      "timestamp": "[04:46]"
-    },
-    {
-      "note": "語境為串接日本 Yahoo 拍賣、樂天、Rakuma 的日本代購網站，應為 Buyee。",
-      "raw_term": "BYEE",
-      "suspected_term": "Buyee",
-      "timestamp": "[05:49]"
-    },
-    {
-      "note": "ASR 低信心詞彙；語境為 2024/07/19 週五全球 Windows 更新 .sys 檔引發大規模藍屏癱瘓的雲端資安大廠，實為 CrowdStrike (CRWD)。",
-      "raw_term": "CrossTrade / CrossStrike",
-      "suspected_term": "CrowdStrike (CRWD)",
-      "timestamp": "[06:51]"
-    },
-    {
-      "note": "資安同業比較語境之英文名稱斷詞與單複數誤差。",
-      "raw_term": "Sentinel One / Palo Alto Network",
-      "suspected_term": "SentinelOne / Palo Alto Networks",
-      "timestamp": "[09:01]"
-    },
-    {
-      "note": "語境為討論 CrowdStrike 癱瘓客戶伺服器後可能面臨的損害賠償，應為「求償」。",
-      "raw_term": "糗腸",
-      "suspected_term": "求償",
-      "timestamp": "[12:40]"
-    },
-    {
-      "note": "語境為台灣槓桿型 ETF 質押額度與融資借貸現象，應為「正2商品」與「質押」。",
-      "raw_term": "正惡商品 / 指壓",
-      "suspected_term": "正2商品 / 質押",
-      "timestamp": "[14:07]"
-    },
-    {
-      "note": "語境為台積電先進封裝產能供不應求，應為「CoWoS」與「明年底」。",
-      "raw_term": "COWAS / 明天底",
-      "suspected_term": "CoWoS / 明年底",
-      "timestamp": "[20:12]"
-    },
-    {
-      "note": "語境為台積電擔心客戶未來取消訂單而不願一次把產能給滿，應為「砍單」或「Cancel」。",
-      "raw_term": "Candide",
-      "suspected_term": "砍單 / Cancel",
-      "timestamp": "[21:47]"
-    },
-    {
       "note": "語境為明年 CoWoS 產能分配，超過一半由最大客戶拿走，其餘由博通、AMD 等晶片廠分食，「荒野」疑似「輝達 (NVIDIA)」，「Mavale」應為「Marvell」，建議回聽確認。",
       "raw_term": "荒野 / Mavale",
       "suspected_term": "輝達 (NVIDIA) / Marvell",
       "timestamp": "[21:47]"
     },
     {
-      "note": "語境為台積電與 SK 海力士合作製造 HBM 晶片之基礎裸晶，應為「Base die」。",
-      "raw_term": "Base大一下",
-      "suspected_term": "Base die",
-      "timestamp": "[22:35]"
-    },
-    {
-      "note": "語境為 Intel 委由台積電 N3 製程代工的處理器架構，應為「Lunar Lake」。",
-      "raw_term": "Luna Lake",
-      "suspected_term": "Lunar Lake",
-      "timestamp": "[23:22]"
-    },
-    {
-      "note": "語境為比較 AMD 與 NVIDIA 的預估本益比，應為「Forward PE Ratio」。",
-      "raw_term": "4PE Ratio",
-      "suspected_term": "Forward PE Ratio",
-      "timestamp": "[24:56]"
-    },
-    {
-      "note": "語境為美股下跌可能引發民眾縮減消費的負向連鎖反應，應為「財富效應」。",
-      "raw_term": "財富消贏",
-      "suspected_term": "財富效應",
-      "timestamp": "[26:23]"
-    },
-    {
-      "note": "聽眾點歌提及之日本搖滾樂團與其主唱。",
-      "raw_term": "King New / 金口裡",
-      "suspected_term": "King Gnu / 井口理",
-      "timestamp": "[30:05]"
-    },
-    {
       "note": "語境為討論個人美股軟體股持股漲跌（搭配 Confluent），「Panty」可能為 Palantir 或 Unity，「Essential」可能為 Accenture 或 Atlassian 等，無法由上下文 100% 確定原股名，需人工回聽確認。",
       "raw_term": "Panty / Essential",
       "suspected_term": "待確認美股軟體股名（如 Palantir / Accenture 等）",
       "timestamp": "[32:22]"
-    },
-    {
-      "note": "ASR 低信心詞彙；語境為常應粉絲要求拍攝「掐脖子」合照的知名演員，應為丹麥演員 Mads Mikkelsen（麥斯·米科爾森）。",
-      "raw_term": "Max Mikkelsen",
-      "suspected_term": "Mads Mikkelsen",
-      "timestamp": "[38:16]"
-    },
-    {
-      "note": "語境為台灣武俠養成遊戲與其女角名稱，分別對應《活俠傳》、龍湘、崆峒四姝、上官螢。",
-      "raw_term": "玩火俠 / 龍香 / 空童四書 / 上觀影",
-      "suspected_term": "《活俠傳》 / 龍湘 / 崆峒四姝 / 上官螢",
-      "timestamp": "[49:44]"
-    },
-    {
-      "note": "語境為日本參拜抽籤捐獻的著名寺廟，應為東京「淺草寺」。",
-      "raw_term": "前草寺",
-      "suspected_term": "淺草寺",
-      "timestamp": "[50:45]"
     }
   ],
   "sections": [

@@ -66,34 +66,16 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段且語境為在歐洲開遊艇度假，疑似法國富豪遊艇勝地 Saint-Tropez（聖特羅佩）的音近誤聽。",
-      "raw_term": "Central Press",
-      "suspected_term": "Saint-Tropez (聖特羅佩)",
-      "timestamp": "[04:23]"
-    },
-    {
       "note": "語境為「現在炒這個真的是非常弱，就是挖工才會炒這個」，疑為台語或口語詞彙同音誤辨，無法單憑字面百分之百確定原詞。",
       "raw_term": "挖工",
       "suspected_term": "歪哥 / 阿公 / 外行",
       "timestamp": "[19:45]"
     },
     {
-      "note": "語境為「各企業的投資，換肉就可以全部算出來了，TAM就可以整個拉上去了」，疑為財經縮寫 ROI 或相關詞彙誤辨。",
-      "raw_term": "換肉",
-      "suspected_term": "ROI (投資報酬率)",
-      "timestamp": "[21:30]"
-    },
-    {
       "note": "ASR 極低信心片段，可能指過去某集聊研華或與特定來賓討論的集數，需回聽確認人名或副詞。",
       "raw_term": "在現任大在聊研華的那集",
       "suspected_term": "先前在聊研華的那集",
       "timestamp": "[25:46]"
-    },
-    {
-      "note": "語境為「因為我看到Many又在吹原神」，疑似特定實況主或友人英文暱稱的同音辨識。",
-      "raw_term": "Many",
-      "suspected_term": "Manny / 友人暱稱",
-      "timestamp": "[29:49]"
     },
     {
       "note": "ASR 對冷門中東機構或 AI 專案名稱疑似誤聽，無法從上下文百分之百確認正確英文拼寫。",

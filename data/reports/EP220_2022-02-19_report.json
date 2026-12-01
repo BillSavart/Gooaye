@@ -72,112 +72,16 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "ASR 低信心詞提示「路(0.216)」，依前後文從義大利返台機場採檢語境，應為「入境」。",
-      "raw_term": "路徑的時候",
-      "suspected_term": "入境的時候",
-      "timestamp": "[01:29]"
-    },
-    {
-      "note": "談論無症狀/輕症後遺症，語意應為「腦霧」，前段「藍架」亦為台語諧音詞。",
-      "raw_term": "腦汙 / 藍架",
-      "suspected_term": "腦霧 / 懶覺",
-      "timestamp": "[02:01]"
-    },
-    {
-      "note": "台灣特戰傘兵傘訓基地，應為「大武營」（位於屏東），非「大五營」。",
-      "raw_term": "大五營",
-      "suspected_term": "大武營",
-      "timestamp": "[07:03]"
-    },
-    {
-      "note": "ASR 低信心詞提示「gen(0.056) / gen(0.099)」，指高通旗艦晶片 Snapdragon 8 Gen 1 / 8 Gen 1 Plus。",
-      "raw_term": "Agen 1 / Agen 1 Plus",
-      "suspected_term": "8 Gen 1 / 8 Gen 1 Plus",
-      "timestamp": "[09:10]"
-    },
-    {
-      "note": "語境為聯發科在中低階手機市場的策略，應為「機海戰術」。",
-      "raw_term": "星骸戰術",
-      "suspected_term": "機海戰術",
-      "timestamp": "[10:00]"
-    },
-    {
-      "note": "語境緊接著「三星的獵戶座」，應為三星手機處理器「Exynos」。",
-      "raw_term": "Exxon",
-      "suspected_term": "Exynos",
-      "timestamp": "[10:59]"
-    },
-    {
-      "note": "ASR 低信心詞提示「R(0.066)」，指未來十二個月預估本益比（Forward P/E Ratio Next 12 Months）。",
-      "raw_term": "PRatioNext 12 Month",
-      "suspected_term": "P/E Ratio Next 12 Months",
-      "timestamp": "[12:39]"
-    },
-    {
       "note": "談及聯發科切入 Google 伺服器晶片領域，可能為「企業 ASIC」或「客製化 ASIC」之口語/誤辨，建議人工確認。",
       "raw_term": "企業ASIC",
       "suspected_term": "客製化 ASIC / 企業 ASIC",
       "timestamp": "[13:34]"
     },
     {
-      "note": "俄烏邊境軍事部署語境（搭配坦克），應為「武裝直升機」。",
-      "raw_term": "武裝執政機",
-      "suspected_term": "武裝直升機",
-      "timestamp": "[17:48]"
-    },
-    {
-      "note": "市場操作語境，應為「減碼」。",
-      "raw_term": "撿馬",
-      "suspected_term": "減碼",
-      "timestamp": "[18:55]"
-    },
-    {
-      "note": "前文討論 MOSFET 與 IGBT 等元件，應為美股五大「功率半導體廠」。",
-      "raw_term": "公立半導體廠",
-      "suspected_term": "功率半導體廠",
-      "timestamp": "[23:33]"
-    },
-    {
-      "note": "討論 NVIDIA 估值偏高，語意應為前瞻本益比「Forward P/E」。",
-      "raw_term": "4P",
-      "suspected_term": "Forward P/E",
-      "timestamp": "[24:09]"
-    },
-    {
-      "note": "ASR 低信心詞提示「阿(0.001), 大的(0.003)」，指退休提領率「4% Rule」（4% 法則）。",
-      "raw_term": "4%弱",
-      "suspected_term": "4% Rule (4% 法則)",
-      "timestamp": "[27:07]"
-    },
-    {
-      "note": "主持人過去任職之廉價航空，應為「威航 V Air」，飛名古屋航線。",
-      "raw_term": "微行VR / VR機師",
-      "suspected_term": "威航 V Air / V Air 機師",
-      "timestamp": "[30:01]"
-    },
-    {
       "note": "上下文為「市值型 ETF」，極可能為富邦台50（006208）之口誤或 ASR 誤辨，建議確認。",
       "raw_term": "6108",
       "suspected_term": "006208",
       "timestamp": "[31:00]"
-    },
-    {
-      "note": "ASR 低信心詞提示「位(0.092), 节(0.096)」，語意應為「大盤位階」。",
-      "raw_term": "大盤位節",
-      "suspected_term": "大盤位階",
-      "timestamp": "[42:39]"
-    },
-    {
-      "note": "ASR 低信心詞提示「去(0.002)」，與 [41:09]「去估風暴」皆指「去估風報（比）」（風險報酬比）。",
-      "raw_term": "去沽風暴 / 去估風暴",
-      "suspected_term": "去估風報比",
-      "timestamp": "[43:18]"
-    },
-    {
-      "note": "上下文為「市值型 ETF」定期定額，應為元大台灣50（0050）。",
-      "raw_term": "0150",
-      "suspected_term": "0050",
-      "timestamp": "[44:16]"
     }
   ],
   "sections": [

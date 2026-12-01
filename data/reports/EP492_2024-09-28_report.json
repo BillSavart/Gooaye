@@ -96,28 +96,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 同音誤辨，上下文為請業內友人陪同觀察 A 君參與法說會表現，應為「法人圈」。",
-      "raw_term": "法輪圈",
-      "suspected_term": "法人圈",
-      "timestamp": "[02:28]"
-    },
-    {
-      "note": "ASR 音譯誤辨，指券商賣方研究報告（Sell-side report）。",
-      "raw_term": "消賽",
-      "suspected_term": "Sell-side",
-      "timestamp": "[03:43]"
-    },
-    {
       "note": "低信心詞彙提示（時候 0.008），上下文指自己有時會被短線動能情緒帶著走，建議回聽確認原字詞。",
       "raw_term": "被帶到那個房去",
       "suspected_term": "被帶到那個方向去 / 被帶到那個坑去",
       "timestamp": "[11:39]"
-    },
-    {
-      "note": "Meta Orion AR 眼鏡早期的內部開發專案代號，音近漏拼字尾 e。",
-      "raw_term": "Project Nazar",
-      "suspected_term": "Project Nazare",
-      "timestamp": "[14:43]"
     },
     {
       "note": "疑似台語語助詞或俚語音譯，語意為要聽眾先別激動追價，建議回聽確認原詞。",
@@ -126,46 +108,10 @@
       "timestamp": "[15:40]"
     },
     {
-      "note": "以色列光學波導公司 Lumus（採用幾何光波導技術），ASR 拼寫誤植為 Lumos。",
-      "raw_term": "Lumos",
-      "suspected_term": "Lumus",
-      "timestamp": "[16:04]"
-    },
-    {
-      "note": "搭配 SRG（Surface Relief Grating）與 VHG（Volume Holographic Grating）技術脈絡，應為「繞射光波導」之誤辨。",
-      "raw_term": "顏色光波導",
-      "suspected_term": "繞射光波導 / 全息光波導",
-      "timestamp": "[16:08]"
-    },
-    {
-      "note": "Apple 收購之全息光波導公司 Akonia Holographics，音譯拼寫差異。",
-      "raw_term": "Aconia",
-      "suspected_term": "Akonia",
-      "timestamp": "[16:12]"
-    },
-    {
-      "note": "產品量產的物料清單（BOM）英文縮寫誤辨。",
-      "raw_term": "Be of Material",
-      "suspected_term": "Bill of Materials (BOM)",
-      "timestamp": "[17:22]"
-    },
-    {
       "note": "記憶體語境（「DDR5 會是一個觀察的重點，那 43 或是說 NAND」），極可能為 DDR4 與 DDR3 簡稱誤辨，建議回聽確認。",
       "raw_term": "43",
       "suspected_term": "DDR4 / DDR3",
       "timestamp": "[24:53]"
-    },
-    {
-      "note": "DDR5 記憶體模組上新增的電源管理晶片（PMIC），ASR 誤拼為 PIMIC 與 PowerManager IC。",
-      "raw_term": "PIMIC / PowerManager IC",
-      "suspected_term": "PMIC (Power Management IC)",
-      "timestamp": "[26:07]"
-    },
-    {
-      "note": "安費諾（Amphenol）高速銅纜／飛線互連方案，語境為改回使用 PCB 省錢，提供標註供核對原文。",
-      "raw_term": "Amphenol的一個飛線",
-      "suspected_term": "Amphenol 飛線 (Flyover Cable)",
-      "timestamp": "[28:38]"
     },
     {
       "note": "聽眾來信提及之友人姓名，僅保留音譯，無法確認正確漢字。",

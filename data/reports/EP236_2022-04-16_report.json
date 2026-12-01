@@ -66,52 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "節目開頭贊助商，應為「米鴻生醫（MIHONG）」，ASR 重複疊字誤辨為「米紅米紅生醫」。",
-      "raw_term": "米紅米紅生醫",
-      "suspected_term": "米鴻生醫",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "討論各行各業倖存者偏差時提到「成為那種頂尖的鋰率的合夥人」，語音脈絡應為「頂尖律所（律師事務所）的合夥人」。",
-      "raw_term": "鋰率",
-      "suspected_term": "律所",
-      "timestamp": "02:27"
-    },
-    {
-      "note": "第一季贏家策略多為「Long/Short（多空配對策略）」，前段誤辨為「longshore」或「Long Show」，後段 [08:30] 有正確辨識為「long short」。",
-      "raw_term": "longshore / Long Show",
-      "suspected_term": "Long/Short",
-      "timestamp": "05:13"
-    },
-    {
-      "note": "Hedge Fund 後緊接之詞彙（ASR 低信心 0.015），應為「對沖基金」或「避險基金」。",
-      "raw_term": "公共基金",
-      "suspected_term": "對沖基金",
-      "timestamp": "08:31"
-    },
-    {
-      "note": "敘述去年「槓上加槓流」保證金回充機制，低信心詞（0.007），依語境應為「股期（股票期貨）」。",
-      "raw_term": "古棋",
-      "suspected_term": "股期",
-      "timestamp": "10:26"
-    },
-    {
-      "note": "外資賣股併同匯出造成台幣急貶與台股下跌，語音同音誤辨，應為「股匯雙殺」。",
-      "raw_term": "國會雙殺",
-      "suspected_term": "股匯雙殺",
-      "timestamp": "17:23"
-    },
-    {
       "note": "「現在你太快進去買，會被外資拘盜」，可能為「倒貨 / 倒掉 / 狙倒 / 狙擊」，建議回聽確認原詞。",
       "raw_term": "拘盜",
       "suspected_term": "狙倒 / 倒貨",
       "timestamp": "19:54"
-    },
-    {
-      "note": "美銀經理人調查（Found Manager Survey 亦為 Fund Manager Survey 誤拼）提及地緣政治風險，應為「烏俄戰爭」。",
-      "raw_term": "烏鴉戰爭",
-      "suspected_term": "烏俄戰爭",
-      "timestamp": "21:27"
     },
     {
       "note": "「像艾希克文章寫的，這個狀況看起來很好」，可能指某位財經作家/專欄名稱或 ASIC 相關文章，無法僅從上下文 100% 確定。",
@@ -120,28 +78,10 @@
       "timestamp": "28:52"
     },
     {
-      "note": "描述聯發科除手機外亦有在做該晶片業務，應為「Corporate ASIC」或「Custom ASIC」。",
-      "raw_term": "Corporete ASIC",
-      "suspected_term": "Corporate ASIC / Custom ASIC",
-      "timestamp": "33:43"
-    },
-    {
       "note": "「前前後後真帶了三次」，結合銀行借款語境應為「增貸」；「聯發國巨電池」亦建議確認是否指「聯發科、國巨、電池產業」。",
       "raw_term": "真帶 / 聯發國巨電池",
       "suspected_term": "增貸 / 聯發科、國巨、電池產業",
       "timestamp": "34:45"
-    },
-    {
-      "note": "指 Gogoro (GGR) 上市型態，應為「DE-SPAC（透過 SPAC 合併上市後之公司）」。",
-      "raw_term": "D-SPAC",
-      "suspected_term": "DE-SPAC",
-      "timestamp": "40:40"
-    },
-    {
-      "note": "Twitter 毒藥丸條款發動條件「未經 boy member 的同意」，應為「Board member（董事會成員）」。",
-      "raw_term": "boy member",
-      "suspected_term": "Board member",
-      "timestamp": "42:22"
     },
     {
       "note": "聽眾打油詩出現「秋口」（ASR 低信心，可能為節目相關人物綽號）及「公司的榮源同事」（極可能為「冗員」同事），建議人工確認。",

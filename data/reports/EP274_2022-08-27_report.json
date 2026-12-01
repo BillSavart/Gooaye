@@ -81,24 +81,6 @@
   ],
   "review_terms": [
     {
-      "note": "精華液容量單位口誤或 ASR 誤辨，應為「30ml」。",
-      "raw_term": "30mm",
-      "suspected_term": "30ml",
-      "timestamp": "[00:33]"
-    },
-    {
-      "note": "BFAC 股癌專屬賣場組合名稱，音近「主委保濕大補帖」。",
-      "raw_term": "珠圍保濕大補貼",
-      "suspected_term": "主委保濕大補帖",
-      "timestamp": "[01:09]"
-    },
-    {
-      "note": "前文 [01:30] 亦出現「我約我們」，實為「我岳母」。",
-      "raw_term": "我越沒來這邊",
-      "suspected_term": "我岳母來這邊",
-      "timestamp": "[05:30]"
-    },
-    {
       "note": "台語語音辨識失真，疑似形容臉色或時差疲憊感，需回聽確認原台語詞彙。",
       "raw_term": "看你媽沒黑暗眼...整夜視察會視暗久",
       "suspected_term": "台語音近詞待確認",
@@ -111,28 +93,10 @@
       "timestamp": "[07:05]"
     },
     {
-      "note": "Vanguard 經典研究用語應為「Asset Allocation（資產配置）」，逐字稿誤聽為 asset location。",
-      "raw_term": "asset location",
-      "suspected_term": "Asset Allocation（資產配置）",
-      "timestamp": "[09:35]"
-    },
-    {
-      "note": "應為英文「time the market / over-time the market」（過度試圖幫市場擇時），[12:33] 亦出現「貪的Market」。",
-      "raw_term": "over time market",
-      "suspected_term": "over-time the market / try to time the market",
-      "timestamp": "[11:11]"
-    },
-    {
       "note": "與 George Soros 共事並提出「不在意勝率、只在意賺賠比」經典說法的傳奇交易員應為 Stanley Druckenmiller，ASR 音譯成 Jacquemire，需人工回聽確認主持人原發音。",
       "raw_term": "Jacquemire",
       "suspected_term": "Stanley Druckenmiller（卓肯米勒）",
       "timestamp": "[12:44]"
-    },
-    {
-      "note": "[14:23] 先說 99.9%，此處應為「99.99%」或口誤「96%、99%」。",
-      "raw_term": "96.99",
-      "suspected_term": "99.99% / 96%~99%",
-      "timestamp": "[15:11]"
     },
     {
       "note": "2018 年 2 月台指選擇權波動事件，應為「鎖漲跌停」或「鎖漲停」。",
@@ -141,64 +105,10 @@
       "timestamp": "[16:05]"
     },
     {
-      "note": "「進棺材」與「選擇權包租公」，為低信心提示片段。",
-      "raw_term": "進關財 / 選擇權爆租公",
-      "suspected_term": "進棺材 / 選擇權包租公",
-      "timestamp": "[17:02]"
-    },
-    {
-      "note": "地緣風險語境，應為「戰爭熱區」。",
-      "raw_term": "戰爭樂趣",
-      "suspected_term": "戰爭熱區",
-      "timestamp": "[18:34]"
-    },
-    {
-      "note": "會計師事務所語境應為「四大」（Deloitte/PwC/EY/KPMG）。",
-      "raw_term": "世大",
-      "suspected_term": "四大",
-      "timestamp": "[18:50]"
-    },
-    {
-      "note": "指元大 S&P 原油正2（00672L）高溢價下市事件。",
-      "raw_term": "原油增額 / 石油的正額",
-      "suspected_term": "原油正2 / 石油正2",
-      "timestamp": "[22:26]"
-    },
-    {
       "note": "語境為 ETF 規模過小遇到大額贖回/特定異常狀況，需回聽確認是「出事」或「贖回」。",
       "raw_term": "出貨狀況",
       "suspected_term": "出事狀況 / 贖回狀況",
       "timestamp": "[23:13]"
-    },
-    {
-      "note": "證券/期貨交割出金語境，應為「出金」。",
-      "raw_term": "出鏡",
-      "suspected_term": "出金",
-      "timestamp": "[25:55]"
-    },
-    {
-      "note": "[26:35][31:26] 等多處「貪品」「貪便」均為「攤平」；[08:47][33:03]「價錢碼」「加錢碼」為「加減碼」。",
-      "raw_term": "貪品 / 貪便",
-      "suspected_term": "攤平",
-      "timestamp": "[26:35]"
-    },
-    {
-      "note": "台股 2367 應為「燿華」電子。",
-      "raw_term": "2367耀華",
-      "suspected_term": "2367 燿華",
-      "timestamp": "[28:14]"
-    },
-    {
-      "note": "曾連續多日跌停鎖死的生技股，應為「康友-KY」。",
-      "raw_term": "康有",
-      "suspected_term": "康友-KY",
-      "timestamp": "[33:03]"
-    },
-    {
-      "note": "[33:51] 等多處「AIDA」為聽眾慣稱主持人的「癌大」；「古來」為「股癌」。",
-      "raw_term": "AIDA / 古來",
-      "suspected_term": "癌大 / 股癌",
-      "timestamp": "[33:51]"
     },
     {
       "note": "[34:54] 生技四雄俗稱「天國一輝」；「美國醫財掛號非藥證」應為「美國醫材（核准/代碼）（非藥證）」，待確認原文字表述。",
@@ -207,52 +117,16 @@
       "timestamp": "[34:54]"
     },
     {
-      "note": "對應前面技術派賣點 A「漲停鎖死打開」。",
-      "raw_term": "漲天縮時打開",
-      "suspected_term": "漲停鎖死打開",
-      "timestamp": "[36:27]"
-    },
-    {
       "note": "聽眾暱稱，可能是「無錫巴菲特」、「烏漆巴菲特」或「霧溪巴菲特」，需回聽確認；「五目乾梅」疑指「五木（林森北五條通/六條通附近）」或「五木乾麵」。",
       "raw_term": "無七巴菲特 / 五目乾梅",
       "suspected_term": "無錫巴菲特(?) / 五木(?)",
       "timestamp": "[38:08]"
     },
     {
-      "note": "對應前面慶祝 30 歲生日，可能為「30 而立」或「生日快樂」之語音誤辨。",
-      "raw_term": "32例",
-      "suspected_term": "30 而立 / 生日快樂",
-      "timestamp": "[39:17]"
-    },
-    {
-      "note": "富邦台50 ETF 代號應為「006208」；「省過」為「申過/核過」。",
-      "raw_term": "016208 / 省過一筆200萬的信貸",
-      "suspected_term": "006208 / 核過一筆 200 萬信貸",
-      "timestamp": "[39:54]"
-    },
-    {
-      "note": "主持人家人與愛犬名稱，通常拼作 Liza、Noah 與 Choco（音近秋口）。",
-      "raw_term": "LISA / 秋口",
-      "suspected_term": "Liza / Choco",
-      "timestamp": "[40:43]"
-    },
-    {
       "note": "聽眾暱稱待確認是否為英文 ID；「愛亞愛大」為「癌大」。",
       "raw_term": "Name of Video / 愛亞愛大",
       "suspected_term": "聽眾暱稱待確認 / 癌大",
       "timestamp": "[44:08]"
-    },
-    {
-      "note": "聽眾稱呼「癌師傅」，自稱「弟子」。",
-      "raw_term": "i師傅 / 地址目前",
-      "suspected_term": "癌師傅 / 弟子目前",
-      "timestamp": "[46:01]"
-    },
-    {
-      "note": "「戰略中心」應為「戰略縱深」（對應 [30:00] 相同用語）。",
-      "raw_term": "戰略中心",
-      "suspected_term": "戰略縱深",
-      "timestamp": "[46:27]"
     },
     {
       "note": "聽眾對女兒的自嘲註記（「(我公的)」疑為「(我講的)」或「(我公主病?)」或「(我說真的)」），需回聽確認原意；「失心太重」應為「得失心太重」。",
@@ -265,12 +139,6 @@
       "raw_term": "車庫燈是紅燈",
       "suspected_term": "前面/車道/路口是紅燈",
       "timestamp": "[50:09]"
-    },
-    {
-      "note": "分別為兒童退燒「肛塞」、台語「變傻/變笨（破代/阿搭）」以及「長庚」醫院急診。",
-      "raw_term": "鋼塞 / 變爬帶 / 送腸根",
-      "suspected_term": "肛塞 / 變笨(台語) / 送長庚",
-      "timestamp": "[51:22]"
     }
   ],
   "sections": [

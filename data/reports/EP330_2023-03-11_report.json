@@ -111,58 +111,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 英文諧音誤辨，上下文已明確提及「矽谷銀行」，後續片段亦出現「SDB」[11:25]、「SVP」[14:58]，皆指 Silicon Valley Bank (SVB)。",
-      "raw_term": "Sitcom Valley Bank",
-      "suspected_term": "Silicon Valley Bank (SVB)",
-      "timestamp": "06:43"
-    },
-    {
       "note": "主持人提及 Social Capital 創辦人時之語音辨識結果，對應 Social Capital 創辦人應為 Chamath Palihapitiya，因讀音落差大建議回聽確認。",
       "raw_term": "Patty Habity",
       "suspected_term": "Chamath Palihapitiya",
       "timestamp": "08:30"
-    },
-    {
-      "note": "銀行債券投資會計分類「持有至到期」(Held-to-Maturity, HTM)，與前詞 AFS (Available For Sale) 相對，ASR 誤辨為 HTML 與 Hotel Maturity。",
-      "raw_term": "HTML / Hotel Maturity",
-      "suspected_term": "HTM (Held-to-Maturity)",
-      "timestamp": "09:45"
-    },
-    {
-      "note": "描述 Peter Thiel 在矽谷之圈子，應為 PayPal Mafia 的 ASR 同音誤聽。",
-      "raw_term": "Pepa Mafia",
-      "suspected_term": "PayPal Mafia",
-      "timestamp": "11:58"
-    },
-    {
-      "note": "語境為台灣人常用的美股券商，後文 [19:02] 明確辨識為 Charles Schwab（嘉信理財）。",
-      "raw_term": "Charlie",
-      "suspected_term": "Charles Schwab (嘉信理財)",
-      "timestamp": "17:38"
-    },
-    {
-      "note": "指台灣投資人常用三大海外券商 Firstrade (FT)、Charles Schwab (CS)、Interactive Brokers (IB) 連讀，[19:33] 亦出現「FTIB」。",
-      "raw_term": "FTCSIB",
-      "suspected_term": "FT / CS / IB",
-      "timestamp": "17:55"
-    },
-    {
-      "note": "聽眾形容名校碩畢卻表現遲鈍、常忘記交辦事項之同事，後文 [24:41] 亦出現「池緩兒」，應為「遲緩兒」之誤聽。",
-      "raw_term": "吃飯兒",
-      "suspected_term": "遲緩兒",
-      "timestamp": "24:36"
-    },
-    {
-      "note": "低信心片段提示，上下文為只需花 20 分鐘統整的簡單運算工作，應為「加減乘除」。",
-      "raw_term": "加減懲處",
-      "suspected_term": "加減乘除",
-      "timestamp": "25:11"
-    },
-    {
-      "note": "低信心片段提示，聽眾請求模仿知名卡通角色語氣祝壽，應為「蠟筆小新」。",
-      "raw_term": "蠟筆小鮮",
-      "suspected_term": "蠟筆小新",
-      "timestamp": "28:49"
     },
     {
       "note": "主持人唸出該位聽眾 ID 時自稱不確定先前是否唸過類似暱稱，無法由上下文確認確切文字。",
@@ -181,12 +133,6 @@
       "raw_term": "優賭",
       "suspected_term": "Yoodo（或其他馬來西亞 eSIM App）",
       "timestamp": "45:31"
-    },
-    {
-      "note": "台股電子大艦隊「佳世達」(2352) 與其旗下雲端／系統整合廠「邁達特」(6112，原名聚碩)，ASR 辨識為「加世達／加士達」及「麥達特巨碩」。",
-      "raw_term": "加世達 / 麥達特巨碩",
-      "suspected_term": "佳世達 / 邁達特 (原名聚碩)",
-      "timestamp": "48:11"
     }
   ],
   "sections": [

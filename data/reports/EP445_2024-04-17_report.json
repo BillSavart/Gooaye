@@ -92,52 +92,10 @@
       "timestamp": "[00:57]"
     },
     {
-      "note": "上下文列舉冰淇淋種類（搭配 Ice Cream、Gelato），極可能為雪酪 Sorbet 之同音誤聽。",
-      "raw_term": "Salt Bread",
-      "suspected_term": "Sorbet（雪酪）",
-      "timestamp": "[04:01]"
-    },
-    {
-      "note": "上下文為義大利氣泡白酒（香檳需特定產地），應為義大利氣泡酒 Prosecco 之誤聽。",
-      "raw_term": "Porsche",
-      "suspected_term": "Prosecco",
-      "timestamp": "[10:07]"
-    },
-    {
-      "note": "上下文為律師事務所導入 AI 後人員縮減，應為英文 Headcount 之音譯誤辨。",
-      "raw_term": "黑抗",
-      "suspected_term": "Headcount（人力編制）",
-      "timestamp": "[11:13]"
-    },
-    {
-      "note": "前波修正期跌不破底的光學股範例，應為「玉晶光 (3406)」。",
-      "raw_term": "鬱金光",
-      "suspected_term": "玉晶光 (3406)",
-      "timestamp": "[15:18]"
-    },
-    {
-      "note": "上下文為 Intel 與 Tower 以色列 8 吋與 12 吋廠，應為 Wafer（晶圓）。",
-      "raw_term": "Wi-Fi",
-      "suspected_term": "Wafer（晶圓）",
-      "timestamp": "[18:22]"
-    },
-    {
       "note": "成熟製程節點描述，無法從上下文百分百確定確切數字組合（80/90nm 或 65/90nm 等）。",
       "raw_term": "89米 and up",
       "suspected_term": "80/90 奈米以上 (80/90nm and up)",
       "timestamp": "[18:28]"
-    },
-    {
-      "note": "投資研究方法，應為 bottom-up（由下而上）。",
-      "raw_term": "button up",
-      "suspected_term": "bottom-up",
-      "timestamp": "[21:13]"
-    },
-    {
-      "note": "低信心詞片段（IC 0.172, DC 0.0），搭配後續 OEM、ODM 語境，極可能為「IC設計」。",
-      "raw_term": "ICDC",
-      "suspected_term": "IC設計 (IC Design)",
-      "timestamp": "[21:43]"
     },
     {
       "note": "低信心相關硬體組件語境（搭配組裝廠合作），可能是「感測器/攝影機/立錡」等詞，無法從上下文確定原詞。",
@@ -152,34 +110,10 @@
       "timestamp": "[32:10]"
     },
     {
-      "note": "低信心詞（ET 0.001），結合上文「夢中…挪威搭船…期待再入夢中」語境，極可能為「GAY留言」。",
-      "raw_term": "GET留言",
-      "suspected_term": "GAY留言",
-      "timestamp": "[34:12]"
-    },
-    {
       "note": "聽眾提及的苗栗客家菜餐廳與地名連接詞誤聽，無法確定餐廳確切漢字店名（香圓 / 祥園 / 箱園等）。",
       "raw_term": "香圓 / 殺菌苗栗",
       "suspected_term": "香圓（或祥園等客家餐館）/ 殺去苗栗",
       "timestamp": "[34:25]"
-    },
-    {
-      "note": "集數應為 EP444，檢查項目應為核磁共振 (MRI)。",
-      "raw_term": "EP44 / 和詞共振",
-      "suspected_term": "EP444 / 核磁共振",
-      "timestamp": "[34:30]"
-    },
-    {
-      "note": "低信心詞（氣 0.0），為台灣股癌社群常見說法「氣氛仔」。",
-      "raw_term": "氣氛載",
-      "suspected_term": "氣氛仔",
-      "timestamp": "[37:10]"
-    },
-    {
-      "note": "聽眾提及講解量子力學科普之教授，極可能為台大物理系「張慶瑞」教授，ASR 姓名字序顛倒。",
-      "raw_term": "張瑞慶",
-      "suspected_term": "張慶瑞教授",
-      "timestamp": "[41:31]"
     },
     {
       "note": "主持人提及家中犬隻名稱，因屬私領域寵物暱稱無法從語境完全確定正確漢字寫法。",

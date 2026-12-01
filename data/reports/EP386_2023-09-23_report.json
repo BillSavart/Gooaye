@@ -93,12 +93,6 @@
       "timestamp": "09:18"
     },
     {
-      "note": "出現在 ASR 低信心提示清單（[09:57] 與 [10:14] 皆有低信心標記，[09:23] 亦有「positive撲梗」），依前後文演唱主題可判讀應為 Post Malone 暱稱 Posty。",
-      "raw_term": "positive",
-      "suspected_term": "Posty（Post Malone 暱稱）",
-      "timestamp": "09:57"
-    },
-    {
       "note": "談工業電腦明年能見度時表示「幾個大價的公司，他們可能有些有大價的公司，到明年的第二季」，疑似「大廠」、「大型」或「大咖」之 ASR 誤聽，無法 100% 確定原字。",
       "raw_term": "大價的公司",
       "suspected_term": "大廠 / 大型公司 / 大咖公司",
@@ -109,12 +103,6 @@
       "raw_term": "這個毛巾才會有它的作用",
       "suspected_term": "這東西／這玩意／HBM",
       "timestamp": "18:55"
-    },
-    {
-      "note": "[51:04] 列於低信心詞彙提示（ulse），且 [50:19]、[50:25] 皆出現 Pulse 機／Pulse 概念國；結合前後文「Point of Sales」與振樺電、飛捷、廣積等股名可確認為 POS 機／POS 概念股，仍留存供校對。",
-      "raw_term": "Pulse機 / Pulse概念國",
-      "suspected_term": "POS 機 / POS 概念股",
-      "timestamp": "50:25"
     }
   ],
   "sections": [

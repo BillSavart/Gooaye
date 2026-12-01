@@ -57,58 +57,10 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "ASR 低信心詞（Ser 0.0, Br 0.149），指 Google 共同創辦人謝爾蓋·布林，正確英文拼寫為 Sergey Brin。",
-      "raw_term": "Sergei Brin",
-      "suspected_term": "Sergey Brin",
-      "timestamp": "[13:10]"
-    },
-    {
-      "note": "語境為聯發科向台積電下單之網通晶片製程（對照 [14:38] Intel 16 與 [16:33] 16/22 奈米），「石油」為「十六」之同音誤辨。",
-      "raw_term": "石油奈米",
-      "suspected_term": "16 奈米",
-      "timestamp": "[15:09]"
-    },
-    {
-      "note": "台灣科技圈對大型 IC 設計公司（此指聯發科）的慣用戲稱「豬屎屋」，ASR 誤辨為「食物」。",
-      "raw_term": "五大豬食物",
-      "suspected_term": "五大豬屎屋",
-      "timestamp": "[17:04]"
-    },
-    {
-      "note": "ASR 低信心片段後出現的公司名稱，對照上下文黃國昌與謝金河追查之國發基金投資紡織廠爭議案，應為上市公司「如興」。",
-      "raw_term": "爐心／爐心紡織",
-      "suspected_term": "如興 (4414)",
-      "timestamp": "[18:36]"
-    },
-    {
-      "note": "語境為國發基金投資的生技產業且因股價大漲而使投資組合佔比顯著拉高，應為生技股「藥華藥」。",
-      "raw_term": "耀華耀",
-      "suspected_term": "藥華藥 (6446)",
-      "timestamp": "[20:03]"
-    },
-    {
-      "note": "語境為微軟收購擁有知名 IP 的遊戲大廠（前一句為 Bethesda），應為「動視暴雪」。",
-      "raw_term": "洞世報學",
-      "suspected_term": "動視暴雪 (Activision Blizzard)",
-      "timestamp": "[26:07]"
-    },
-    {
-      "note": "上下文與通膨、中國封城並列之總經衝擊事件（[30:48] 亦出現正確「烏克蘭戰爭」），「烏鴉」為「烏俄」同音誤聽。",
-      "raw_term": "烏鴉戰爭",
-      "suspected_term": "烏俄戰爭",
-      "timestamp": "[28:18]"
-    },
-    {
       "note": "語境為中國補貼與解封放水後數據可能由極差轉為強勁反彈，建議回聽確認原詞是否為「暴力級」或「暴力急拉」。",
       "raw_term": "暴利集",
       "suspected_term": "暴力級／暴力急拉",
       "timestamp": "[29:04]"
-    },
-    {
-      "note": "微軟財報縮減俄羅斯業務費用項目（asset impairment, severance and bad debt expense），應為資遣費「severance」，誤聽為監控「surveillance」。",
-      "raw_term": "surveillance",
-      "suspected_term": "severance",
-      "timestamp": "[30:45]"
     },
     {
       "note": "語境為喊出標普 500 跌至 1800 點極端劇本的看空人物，疑為 Michael Burry 或其他華爾街空頭分析師，建議回聽確認原音。",
@@ -117,34 +69,16 @@
       "timestamp": "[32:37]"
     },
     {
-      "note": "台股常見諧音梗，指「國安基金」護盤如飲用糖漿。",
-      "raw_term": "國安塘江",
-      "suspected_term": "國安糖漿",
-      "timestamp": "[33:13]"
-    },
-    {
       "note": "語境為「理論上這裡應該是低點，卻看起來還是可以一直跌，所以這波真的是還蠻＿＿」，疑為「凌遲」或「離奇」，建議回聽確認。",
       "raw_term": "臨時",
       "suspected_term": "凌遲／離奇",
       "timestamp": "[35:57]"
     },
     {
-      "note": "財經術語指市場尚未下修企業盈餘（E / EPS），僅先下修本益比（P / PE）。",
-      "raw_term": "依舊還沒有修，只有修P而已",
-      "suspected_term": "E 還沒有修，只有修 PE 而已",
-      "timestamp": "[36:25]"
-    },
-    {
       "note": "語境為提出「從業以來從來沒見過這種狀況」的投資界大咖，疑為 Stanley Druckenmiller（朱肯米勒）或 Jack 姓氏資深人物，建議回聽確認。",
       "raw_term": "Jack Miller",
       "suspected_term": "Stanley Druckenmiller（或其他華爾街大咖）",
       "timestamp": "[37:01]"
-    },
-    {
-      "note": "語境為上市科技廠先前大量徵才擴編、近期開始縮手，屬同音誤聽。",
-      "raw_term": "大闊邊",
-      "suspected_term": "大擴編",
-      "timestamp": "[44:58]"
     }
   ],
   "sections": [

@@ -66,100 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "《陰屍路》主角戴瑞（Daryl），後方 [00:34] 有正確出現「戴瑞」",
-      "raw_term": "陰屍路聯動英雄Direct",
-      "suspected_term": "陰屍路聯動英雄 Daryl（戴瑞）",
-      "timestamp": "00:11"
-    },
-    {
-      "note": "ASR 低信心詞提示，語境為中國房地產企業（同見於 [05:04]、[05:50]）",
-      "raw_term": "防棄",
-      "suspected_term": "房企",
-      "timestamp": "05:21"
-    },
-    {
-      "note": "語境為在中國的研究調查團隊（同見於 [07:03]）",
-      "raw_term": "炎掉團隊",
-      "suspected_term": "研調團隊",
-      "timestamp": "06:19"
-    },
-    {
-      "note": "Gogoro 合併上市之 SPAC 公司名稱（代碼 PPGH），ASR 漏聽字母 e",
-      "raw_term": "Poma Global Holdings",
-      "suspected_term": "Poema Global Holdings",
-      "timestamp": "10:49"
-    },
-    {
-      "note": "Bill Ackman 創立之 SPAC（Pershing Square Tontine Holdings），ASR 拼寫誤聽",
-      "raw_term": "Pershing Square Tungting",
-      "suspected_term": "Pershing Square Tontine",
-      "timestamp": "11:40"
-    },
-    {
-      "note": "ASR 低信心詞提示，語境為 SPAC 票面價值",
-      "raw_term": "Part Value",
-      "suspected_term": "Par Value",
-      "timestamp": "12:17"
-    },
-    {
-      "note": "PTW 英文全稱，指動力二輪車（Powered Two-Wheeler）",
-      "raw_term": "Power to Wheeler",
-      "suspected_term": "Powered Two-Wheeler",
-      "timestamp": "13:02"
-    },
-    {
-      "note": "語境為賣電動車帶來的營收（revenue）",
-      "raw_term": "帶來的元首",
-      "suspected_term": "帶來的營收",
-      "timestamp": "19:39"
-    },
-    {
-      "note": "Gogoro 知名投資人與機構（威盛/宏達電王雪紅、潤泰尹衍樑、新加坡淡馬錫）之同音誤辨",
-      "raw_term": "王學鴻、尹彥良、戴馬錫",
-      "suspected_term": "王雪紅、尹衍樑、淡馬錫",
-      "timestamp": "22:58"
-    },
-    {
-      "note": "ASR 低信心詞提示，後接「我愛夢工當我老公」，實為主持人名字「孟恭」",
-      "raw_term": "夢工老公",
-      "suspected_term": "孟恭老公",
-      "timestamp": "23:31"
-    },
-    {
       "note": "ASR 低信心片段，可能為聽眾暱稱「癌爸態度矯正」或原詞「癌法」，建議回聽確認",
       "raw_term": "癌法態度矯正",
       "suspected_term": "癌爸態度矯正 / 癌法態度矯正",
       "timestamp": "24:29"
-    },
-    {
-      "note": "盈透證券（Interactive Brokers），前段 [23:44] 正確辨識為 IB",
-      "raw_term": "IBE",
-      "suspected_term": "IB（Interactive Brokers）",
-      "timestamp": "24:43"
-    },
-    {
-      "note": "語境明確指用未來預估獲利計算本益比（同見於 [30:55]）",
-      "raw_term": "4P1",
-      "suspected_term": "Forward P/E",
-      "timestamp": "30:27"
-    },
-    {
-      "note": "台股常見估值圖表名稱之同音誤辨",
-      "raw_term": "本益比和流途",
-      "suspected_term": "本益比河流圖",
-      "timestamp": "30:40"
-    },
-    {
-      "note": "銀行理財專員之同音誤辨",
-      "raw_term": "壞壞禮磚",
-      "suspected_term": "壞壞理專",
-      "timestamp": "39:52"
-    },
-    {
-      "note": "前文 [39:51] 聽眾原文為「不動產有三間」，主委複述時 ASR 誤聽為「三千」",
-      "raw_term": "不動產又有三千",
-      "suspected_term": "不動產又有三間",
-      "timestamp": "41:10"
     }
   ],
   "sections": [

@@ -61,34 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "品牌正式拼寫為 yoxi（和泰集團乘車派遣服務）；同段「每趟摺一擺」為「每趟折一百」之同音誤辨。",
-      "raw_term": "Yoxy",
-      "suspected_term": "yoxi",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "資安軟體股名誤辨（Okta 誤為 Octa、CrowdStrike 誤為 Cross Strike），且該句 Zscaler 亦帶有低信心詞標記 Z(0.078)。",
-      "raw_term": "Cross Strike / Octa",
-      "suspected_term": "CrowdStrike / Okta",
-      "timestamp": "17:46"
-    },
-    {
-      "note": "全集多處（如 [12:20]、[18:18]）將軟體即服務 SaaS 誤辨為 SARS（[16:32] 另作 SAAS），且 [18:18] 附帶低信心警示 S(0.001)。",
-      "raw_term": "SARS",
-      "suspected_term": "SaaS",
-      "timestamp": "18:18"
-    },
-    {
       "note": "主持人提及在美股下跌時於群組討論隨機性的對象暱稱，無法從上下文確認全名，建議人工確認。",
       "raw_term": "GG",
       "suspected_term": "GG（友人或群友綽號，待確認）",
       "timestamp": "20:27"
-    },
-    {
-      "note": "彼得林區（Peter Lynch）曾操盤之麥哲倫基金（Magellan Fund）及投資案例 Kaiser Industries 拼寫校正。",
-      "raw_term": "Pierre Lynch / Majoran Fund / Kaiser industry",
-      "suspected_term": "Peter Lynch / Magellan Fund / Kaiser Industries",
-      "timestamp": "26:55"
     },
     {
       "note": "附帶低信心警示 大(0.075)，語境為分析師攻擊 Cathie Wood 特斯拉報告，疑似口語「他媽垃圾」或「大坨垃圾」，或原話即為「大媽垃圾」。",
@@ -109,22 +85,10 @@
       "timestamp": "36:41"
     },
     {
-      "note": "語境為美國報導產能不足與晶片荒替中國晶圓代工廠解套，應為「中芯國際（SMIC）」之同音誤辨。",
-      "raw_term": "中興",
-      "suspected_term": "中芯（SMIC）",
-      "timestamp": "41:07"
-    },
-    {
       "note": "聽眾提及之對象暱稱「秋口」，以及持股下跌原因「進入儲」（疑似「進入處置」或「進入除息」），建議人工回聽確認。",
       "raw_term": "秋口 / 進入儲",
       "suspected_term": "秋口（待確認） / 進入處置或除息",
       "timestamp": "42:49"
-    },
-    {
-      "note": "[43:30] 與 [44:44] 皆附帶低信心警示，依上下文語境分別為「市值型大盤 ETF」與「指數型 ETF」之同音誤辨。",
-      "raw_term": "四十型大盤ETF / 自主型ETF",
-      "suspected_term": "市值型大盤 ETF / 指數型 ETF",
-      "timestamp": "43:30"
     }
   ],
   "sections": [

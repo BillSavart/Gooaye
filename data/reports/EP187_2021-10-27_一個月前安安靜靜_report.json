@@ -66,22 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "主持人自嘲訂購尷尬物品被聽眾認出，前面亦有「假釣假鮑魚」，語音可能為「股癌訂假鮑魚」或「假屌/假鮑魚」之連帶口誤。",
-      "raw_term": "古白地假鮑魚",
-      "suspected_term": "股癌訂假鮑魚",
-      "timestamp": "[01:41]"
-    },
-    {
       "note": "長輩名字同音字，無法由上下文 100% 確認漢字寫法。",
       "raw_term": "阿嬤月穎",
       "suspected_term": "阿嬤月英",
       "timestamp": "[05:13]"
-    },
-    {
-      "note": "語境為 Stephen Curry 購買之知名高價 NFT 項目，應指無聊猿 Bored Ape Yacht Club (BAYC / Ape Club)。",
-      "raw_term": "App Club",
-      "suspected_term": "Bored Ape Yacht Club / Ape Club",
-      "timestamp": "[10:59]"
     },
     {
       "note": "語境指自己找設計師發行 NFT 系列的一方，可能為「造夢者」、「造局者」或「造浪者」，待回聽確認原詞。",
@@ -90,64 +78,16 @@
       "timestamp": "[12:12]"
     },
     {
-      "note": "語境為 NVIDIA 車用自動駕駛晶片，應為 NVIDIA Orin。",
-      "raw_term": "NVIDIA ORIGIN",
-      "suspected_term": "NVIDIA Orin",
-      "timestamp": "[18:10]"
-    },
-    {
-      "note": "語境為 Facebook 旗下高市佔、性價比高的 VR 頭戴裝置，應為 Oculus。",
-      "raw_term": "Arculus",
-      "suspected_term": "Oculus",
-      "timestamp": "[23:18]"
-    },
-    {
-      "note": "於 [24:00]、[25:01]、[25:40] 連續出現於微軟營收與部門成長數據前，皆為英文縮寫 YoY（年增）之 ASR 誤辨。",
-      "raw_term": "一兩一而",
-      "suspected_term": "YoY",
-      "timestamp": "[24:00]"
-    },
-    {
-      "note": "微軟 2021 年收購的兩家雲端資安公司為 CloudKnox 與 RiskIQ。",
-      "raw_term": "RISC-IQ",
-      "suspected_term": "RiskIQ",
-      "timestamp": "[26:37]"
-    },
-    {
-      "note": "語境為與 AWS 合作且主打零信任網路（Zero Trust Network）的資安龍頭，應為 CrowdStrike (CRWD)。",
-      "raw_term": "CrossTrack",
-      "suspected_term": "CrowdStrike",
-      "timestamp": "[26:53]"
-    },
-    {
       "note": "聽眾留言帳號名稱，由 ASR 轉寫可能與原 Apple Podcast 暱稱拼寫有差異。",
       "raw_term": "Parkes Klee",
       "suspected_term": "聽眾帳號名稱（待核對）",
       "timestamp": "[28:28]"
     },
     {
-      "note": "於 [29:28] 及 [32:26] 出現，語境為認證假新聞拉漲停與二極體/IGBT/MOSFET 模組題材之台股標的，應為朋程 (8255)。",
-      "raw_term": "鵬沉 / 蓬城",
-      "suspected_term": "朋程 (8255)",
-      "timestamp": "[29:28]"
-    },
-    {
       "note": "聽眾自訂搞笑暱稱，疑為「噴水嘉義雞肉飯」之諧音或原寫法，待核對。",
       "raw_term": "噴水鯨魚雞肉飯",
       "suspected_term": "噴水嘉義雞肉飯（聽眾暱稱）",
       "timestamp": "[35:06]"
-    },
-    {
-      "note": "聽眾提示「東邊的東，稻米的稻」，實際家具品牌應為「東稻家居」。",
-      "raw_term": "東道家居",
-      "suspected_term": "東稻家居",
-      "timestamp": "[40:54]"
-    },
-    {
-      "note": "於 [42:55]、[44:16]、[45:03] 出現，指台灣知名付費產業研究訂閱服務「定錨（投資隨筆/產業筆記）」。",
-      "raw_term": "定毛 / 定貓",
-      "suspected_term": "定錨",
-      "timestamp": "[42:55]"
     },
     {
       "note": "語境為需專業投資人資格的高階商品操作（與股期並列），高度可能指可轉債資產交換（CBAS）或信用違約交換（CDS），無法百分百確定，待人工回聽。",

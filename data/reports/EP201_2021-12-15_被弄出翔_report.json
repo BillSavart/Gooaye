@@ -62,42 +62,6 @@
       "timestamp": "[05:32]"
     },
     {
-      "note": "語境為 2020 年軟銀大量買進科技股買權引發市場波動之事件，台灣財經圈慣稱「納斯達克巨鯨事件」(Nasdaq Whale)，ASR 誤辨為同音的「聚晶事件」與「巨星事件」。",
-      "raw_term": "納斯達克聚晶事件 / 納斯達克巨星事件",
-      "suspected_term": "納斯達克巨鯨事件",
-      "timestamp": "[06:00] / [15:52]"
-    },
-    {
-      "note": "板卡族群聯動討論中，「華青」應為華擎、「漢訓」應為撼訊、「立臺」應為麗臺。",
-      "raw_term": "華青、漢訓、立臺",
-      "suspected_term": "華擎、撼訊、麗臺",
-      "timestamp": "[12:37]"
-    },
-    {
-      "note": "語境指形成族群效應並帶動台股大盤的強勢類股，應為 2021 年大漲的「海運」（航運族群），而非電源廠海韻電。",
-      "raw_term": "海韻",
-      "suspected_term": "海運",
-      "timestamp": "[13:34]"
-    },
-    {
-      "note": "前段提及 Square 與其並列的成長股修正重災區，應為美股資安軟體公司 CrowdStrike (CRWD)，主委過去節目亦常將 Square (SQ) 與 CrowdStrike (CRWD) 並提。",
-      "raw_term": "CrossTry",
-      "suspected_term": "CrowdStrike",
-      "timestamp": "[18:22]"
-    },
-    {
-      "note": "語境在列舉企業基本面關鍵營運指標（緊接 EPS、獲利之後，與訂閱媒體 Churn Rate 並列），應為軟體業 SaaS 與 Net Retention Rate（淨留存率 / NRR）。",
-      "raw_term": "SARS / Natal Retention Rate",
-      "suspected_term": "SaaS / Net Retention Rate",
-      "timestamp": "[18:36]"
-    },
-    {
-      "note": "與 Zoom 並列作為疫情成長股估值修正案例，應為居家健身股 Peloton (PTON)。",
-      "raw_term": "Paliton",
-      "suspected_term": "Peloton",
-      "timestamp": "[19:02]"
-    },
-    {
       "note": "提及哈雷電動重機 LiveWire 極速為「170英里」，系統標記「英」為低信心詞(0.011)，且一般 LiveWire 原廠極速約 110 mph（約 177 公里/小時），此處可能為口誤（將 177 公里說成 170 英里）或 ASR 誤聽，建議回聽確認。",
       "raw_term": "170英里",
       "suspected_term": "170公里 / 110英里",
@@ -110,28 +74,10 @@
       "timestamp": "[29:53]"
     },
     {
-      "note": "台股放空工具討論，結合「放空台積電佔比約一半」之語境，應為台灣加權指數期貨「台指期」。",
-      "raw_term": "臺子騎 / 臺子",
-      "suspected_term": "台指期",
-      "timestamp": "[33:07]"
-    },
-    {
       "note": "語境為「所謂的灰犀牛就是____，那可能有機會對我們造成危險」，疑為口語「擺在那」或英文詞彙之 ASR 誤聽，建議人工確認。",
       "raw_term": "白安納",
       "suspected_term": "擺在那",
       "timestamp": "[33:55]"
-    },
-    {
-      "note": "系統標記「種(0.004)」為低信心詞，結合「分散」對比，明確應為「重押」。",
-      "raw_term": "種芽",
-      "suspected_term": "重押",
-      "timestamp": "[42:16]"
-    },
-    {
-      "note": "系統標記「止(0.002)」為低信心詞，前後文為買進冷門低量股無法融資、買了之後拿去抵押再借錢買進，應為股票「質押」。",
-      "raw_term": "止壓",
-      "suspected_term": "質押",
-      "timestamp": "[46:15]"
     }
   ],
   "sections": [

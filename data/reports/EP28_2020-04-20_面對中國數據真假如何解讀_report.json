@@ -76,94 +76,16 @@
   ],
   "review_terms": [
     {
-      "note": "業配文句「讓您的旅宿藏寶競爭力」語意不通，疑為「常保競爭力」或「保有競爭力」之同音誤辨。",
-      "raw_term": "藏寶競爭力",
-      "suspected_term": "常保競爭力",
-      "timestamp": "[00:38]"
-    },
-    {
-      "note": "上下文為推薦柴鼠兄弟 YouTube 並說不必一定要買書，非「斷他財路」，疑為「沒有要斷他財路」漏字與同音誤辨。",
-      "raw_term": "我們要斷他柴鹿的意思",
-      "suspected_term": "沒有要斷他財路的意思",
-      "timestamp": "[01:14]"
-    },
-    {
-      "note": "上下文談論身邊的同志朋友，疑為「同性」之同音誤辨。",
-      "raw_term": "通信的朋友",
-      "suspected_term": "同性的朋友 / 同志朋友",
-      "timestamp": "[01:55]"
-    },
-    {
-      "note": "低信心詞彙（05:07 亦標註低信心詞 `呢`），語境為談論同性戀者公開性向（gaydar），「出軌」應為「出櫃」誤辨。",
-      "raw_term": "出軌",
-      "suspected_term": "出櫃",
-      "timestamp": "[02:13]"
-    },
-    {
-      "note": "低信心詞彙（`el` 0.168），上下文提到其脫口秀講「stop fucking」、射殺袋鼠控制人口/數量等段子，高度疑似美國喜劇演員 Bill Burr。",
-      "raw_term": "Belbert",
-      "suspected_term": "Bill Burr",
-      "timestamp": "[03:48]"
-    },
-    {
       "note": "低信心詞彙（`回` 0.219），上下文為討論隔壁阿寶生第五胎，語意極可能是「生第幾胎」或類似反問句，需人工回聽確認。",
       "raw_term": "你生弟弟回臺了",
       "suspected_term": "你生第幾胎 / 你生到第五胎了",
       "timestamp": "[04:21]"
     },
     {
-      "note": "低信心詞彙（`事` 0.208），語境為反彈到一定程度時「適時減碼」。",
-      "raw_term": "事實減碼",
-      "suspected_term": "適時減碼",
-      "timestamp": "[07:39]"
-    },
-    {
-      "note": "語境為企業倒閉引發的連鎖效應，「零鎖」應為「連鎖」誤辨。",
-      "raw_term": "零鎖效應",
-      "suspected_term": "連鎖效應",
-      "timestamp": "[09:49]"
-    },
-    {
       "note": "與「王伯達」並列提及之台灣財經粉專，疑為「IEObserve 國際經濟觀察」，建議確認是否口語簡稱或 ASR 漏字。",
       "raw_term": "IEO",
       "suspected_term": "IEObserve 國際經濟觀察",
       "timestamp": "[13:38]"
-    },
-    {
-      "note": "語境為中國股市與網友反應，「去許他」疑為「去噓他」。",
-      "raw_term": "會去許他會嗆他",
-      "suspected_term": "會去噓他會嗆他",
-      "timestamp": "[14:44]"
-    },
-    {
-      "note": "上下文前後皆正確出現「Howard Marks」（[16:50]、[17:39]），此處與 [18:19]（低信心詞 `all` 0.088）之「Hallmarks / Hallmark」皆為橡樹資本創辦人 Howard Marks 之誤辨。",
-      "raw_term": "Hallmarks / Hallmark",
-      "suspected_term": "Howard Marks",
-      "timestamp": "[15:52]"
-    },
-    {
-      "note": "與前文 [16:23]「無節操硬操（印鈔）」呼應，應為「無節操式的做法」。",
-      "raw_term": "無節超市的做法",
-      "suspected_term": "無節操式的做法",
-      "timestamp": "[18:15]"
-    },
-    {
-      "note": "上下文為 WTI 原油，「吸的原油」疑為「西德州原油」誤辨；後段「焦哥」亦為期貨「交割」誤辨。",
-      "raw_term": "吸的原油 / 焦哥",
-      "suspected_term": "西德州原油 / 交割",
-      "timestamp": "[20:39]"
-    },
-    {
-      "note": "低信心詞彙（`has` 0.083），人名拼寫修正為女演員 Margot Robbie（台中 Margot Robbie）。",
-      "raw_term": "margarobie",
-      "suspected_term": "Margot Robbie",
-      "timestamp": "[21:41]"
-    },
-    {
-      "note": "語境為英文檢定成績 950 分，「多於」應為「多益（TOEIC）」同音誤辨。",
-      "raw_term": "多於950",
-      "suspected_term": "多益 950",
-      "timestamp": "[26:35]"
     }
   ],
   "sections": [

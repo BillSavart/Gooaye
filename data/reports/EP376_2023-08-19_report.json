@@ -76,40 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商台灣五金廚具品牌名稱，低信心片段且同音誤辨；同段「則增募資」「生貨市場」應為「嘖嘖募資」「深獲市場」，「泰陶瓷一階層」「限速政策」「Triton」應為「鈦陶瓷易潔層」「限塑政策」「Tritan」。",
-      "raw_term": "WOKI握櫥",
-      "suspected_term": "WOKY 沃廚",
-      "timestamp": "00:00"
-    },
-    {
       "note": "前文提及輝達 Q2 guidance 為 11B、市場喊 14B，主委估 12~12.5B，此處指台灣大金主押注選擇權預期超高數字，「34billion」極可能為「13、14 billion」語音連讀誤聽，建議人工回聽確認確切數字。",
       "raw_term": "看似34billion",
       "suspected_term": "看 13、14 billion（或 14 billion）",
       "timestamp": "07:19"
-    },
-    {
-      "note": "台積電先進封裝技術 CoWoS 之語音誤辨；另 [07:57]「競選代購場」應為「晶圓代工廠」。",
-      "raw_term": "COWAS / COAS",
-      "suspected_term": "CoWoS",
-      "timestamp": "07:55"
-    },
-    {
-      "note": "NVIDIA 執行長人名同音誤辨。",
-      "raw_term": "黃瑞鑫",
-      "suspected_term": "黃仁勳",
-      "timestamp": "10:50"
-    },
-    {
-      "note": "低信心片段提示，語境指輝達既有的資料中心主流 GPU 系列。",
-      "raw_term": "A100,AH系列",
-      "suspected_term": "A100、H100 系列（或 A/H 系列）",
-      "timestamp": "11:40"
-    },
-    {
-      "note": "中國大型民營資產管理集團爆雷事件，與碧桂園、恆大並列提及。",
-      "raw_term": "中直系",
-      "suspected_term": "中植系",
-      "timestamp": "16:12"
     },
     {
       "note": "討論中國經濟崩盤時在台股可用的對沖避險工具（滬深300相關正向或反向 ETF），建議回聽確認實際標的名稱與操作方向。",
@@ -118,28 +88,10 @@
       "timestamp": "19:21"
     },
     {
-      "note": "低信心片段提示，後文對照為中國抖音網紅「瘋狂小楊哥 / 三隻羊」直播帶貨。",
-      "raw_term": "端音",
-      "suspected_term": "抖音",
-      "timestamp": "24:57"
-    },
-    {
-      "note": "低信心片段提示，指景氣或產業復甦徵兆（「春燕」）。",
-      "raw_term": "春宴回來了",
-      "suspected_term": "春燕回來了",
-      "timestamp": "25:27"
-    },
-    {
-      "note": "聽眾催促主委先前承諾要推薦的書籍清單，後續「淑女」亦為「書啦」之同音誤辨。",
-      "raw_term": "推薦蘇丹 / 淑女",
-      "suspected_term": "推薦書單 / 書啦",
-      "timestamp": "27:15"
-    },
-    {
-      "note": "台灣知名投資理財部落客，曾撰文剖析直債與債券 ETF 本質差異。",
-      "raw_term": "多拉網",
-      "suspected_term": "多拉王 / 哆啦王 (Ffaarr)",
-      "timestamp": "30:35"
+      "note": "主持人在回應聽眾索取推薦書單。",
+      "raw_term": "淑女",
+      "suspected_term": "書啦（待回聽確認）",
+      "timestamp": "[27:36]"
     },
     {
       "note": "主持人自稱屬於該陣線成員，無法從上下文 100% 確定原詞（可能為「恐龍聯盟」或某社群自嘲代稱），建議人工回聽確認。",

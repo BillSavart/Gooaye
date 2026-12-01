@@ -66,88 +66,16 @@
   ],
   "review_terms": [
     {
-      "note": "贊助廣告中重複出現「城市」均為「程式」之同音誤辨，且開頭字詞位於低信心提示清單中。",
-      "raw_term": "StandCode標準城市教育機構 / 城市課",
-      "suspected_term": "StandCode 標準程式教育機構 / 程式課",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "語境為觀察鮑威爾談話與 CPI 數據，應為「總經（總體經濟）」。",
-      "raw_term": "總監",
-      "suspected_term": "總經（總體經濟）",
-      "timestamp": "[08:11]"
-    },
-    {
-      "note": "低信心片段包含「因為」，此處指台灣中央銀行總裁楊金龍。",
-      "raw_term": "楊金榮",
-      "suspected_term": "楊金龍",
-      "timestamp": "[09:20]"
-    },
-    {
-      "note": "語境討論面板前面最慘的品項，疑似將「慘中之慘」辨識為「產中資產」。",
-      "raw_term": "產中資產的Monitor跟NB",
-      "suspected_term": "慘中之慘的 Monitor 跟 NB",
-      "timestamp": "[14:00]"
-    },
-    {
-      "note": "後方主持人緊接著唸出全名 Buy Now Pay Later，縮寫誤聽為 BMP。",
-      "raw_term": "BMP",
-      "suspected_term": "BNPL（Buy Now Pay Later）",
-      "timestamp": "[17:43]"
-    },
-    {
-      "note": "語境討論基本面差的二線化工廠股價卻先反彈，應為財經慣用語「無基之彈」。",
-      "raw_term": "無稽之談",
-      "suspected_term": "無基之彈",
-      "timestamp": "[22:02]"
-    },
-    {
       "note": "主持人提及「每次都會被炒說是蘋果股，實際上做的是智慧音箱蒙皮」，市場曾炒作供應蘋果 HomePod 織物網布者為力麗(1444)，但因逐字稿僅見同音「利利」無法 100% 確定，列入待人工回聽確認。",
       "raw_term": "利利",
       "suspected_term": "力麗（1444）或其他智慧音箱網布供應商",
       "timestamp": "[23:40]"
     },
     {
-      "note": "指台積電總裁魏哲家質押股票新聞。",
-      "raw_term": "魏哲嘉",
-      "suspected_term": "魏哲家",
-      "timestamp": "[25:15]"
-    },
-    {
-      "note": "旺宏主力記憶體產品為 NOR Flash，非 Nord。",
-      "raw_term": "Nord Flash",
-      "suspected_term": "NOR Flash",
-      "timestamp": "[28:15]"
-    },
-    {
       "note": "2022 年底台灣掛牌之光學 IPO 新股，依上下文高度對應「伯特光(6859)」與「保勝光學(6517)」，建議人工核對正式名稱。",
       "raw_term": "博特光 / 寶勝光",
       "suspected_term": "伯特光 / 保勝光學",
       "timestamp": "[30:35]"
-    },
-    {
-      "note": "低信心提示「進(0.004)」，語境為年輕人騎車「現在可能已經沒有人在騎勁戰了」，指 Yamaha 勁戰機車。",
-      "raw_term": "進站",
-      "suspected_term": "勁戰",
-      "timestamp": "[33:55]"
-    },
-    {
-      "note": "聽眾提及搭配放空期貨避險的策略，應為 Long-Short。",
-      "raw_term": "Longshore",
-      "suspected_term": "Long-Short（多空策略）",
-      "timestamp": "[40:55]"
-    },
-    {
-      "note": "低信心提示「A(0.0), ID(0.001)」，為聽眾對主持人謝孟恭之暱稱「愛大」。",
-      "raw_term": "AIDA",
-      "suspected_term": "愛大",
-      "timestamp": "[41:32]"
-    },
-    {
-      "note": "低信心提示「古(0.004)」，為聽眾提及「股癌」之誤聽（[46:40] 亦有出現）。",
-      "raw_term": "古來",
-      "suspected_term": "股癌",
-      "timestamp": "[48:03]"
     }
   ],
   "sections": [

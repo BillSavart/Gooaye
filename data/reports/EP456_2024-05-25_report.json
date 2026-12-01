@@ -101,58 +101,10 @@
   ],
   "review_terms": [
     {
-      "note": "棉豆腐為主持人特製的加硬版床墊，語境應為「主委芝麻」或「竹炭芝麻」，ASR疑同音誤辨。",
-      "raw_term": "竹尾芝麻",
-      "suspected_term": "主委芝麻",
-      "timestamp": "[00:50]"
-    },
-    {
-      "note": "ASR低信心詞(ek:0.164)，出處為Arctic Monkeys《Fluorescent Adolescent》歌詞中賓果店用的粗記號筆「Mecca dauber」。",
-      "raw_term": "Mekadubber",
-      "suspected_term": "Mecca dauber",
-      "timestamp": "[03:18]"
-    },
-    {
       "note": "提及苗栗出遊地點與練團室名稱，「醜撩」與「滾降」疑為地名或練團室店名同音誤辨，建議回聽確認。",
       "raw_term": "新東大橋醜撩 / 滾降",
       "suspected_term": "新東大橋（苗栗地名） / 滾匠（練團室）",
       "timestamp": "[04:01]"
-    },
-    {
-      "note": "美股AI伺服器與零組件標的，後段[20:02]已出現正確拼寫Amphenol，其餘為ASR音譯誤拼。",
-      "raw_term": "Dale / FarberNet / Enfino",
-      "suspected_term": "Dell / Fabrinet / Amphenol",
-      "timestamp": "[11:38]"
-    },
-    {
-      "note": "13:41-14:00解釋一拆十拆股段落連續將「輝達」辨識為「回答」。",
-      "raw_term": "回答",
-      "suspected_term": "輝達 (NVIDIA)",
-      "timestamp": "[13:41]"
-    },
-    {
-      "note": "輝達晶片架構名稱，ASR將Hopper誤拼為Harper。",
-      "raw_term": "Grace Harper",
-      "suspected_term": "Grace Hopper",
-      "timestamp": "[18:22]"
-    },
-    {
-      "note": "談及百萬台量級AI PC晶片廠，依上下文應為高通Qualcomm。",
-      "raw_term": "Quadcon",
-      "suspected_term": "Qualcomm (高通)",
-      "timestamp": "[23:44]"
-    },
-    {
-      "note": "ASR低信心詞(AI:0.004)，語境應為「AI的類股」。",
-      "raw_term": "AI的肋骨",
-      "suspected_term": "AI的類股",
-      "timestamp": "[24:07]"
-    },
-    {
-      "note": "談及機器人開發平台採用情況，應為輝達NVIDIA Jetson。",
-      "raw_term": "Jason",
-      "suspected_term": "Jetson",
-      "timestamp": "[25:47]"
     },
     {
       "note": "聽眾留言人名，姓氏「於」疑為同音字。",
@@ -165,12 +117,6 @@
       "raw_term": "ADD",
       "suspected_term": "Ed (Ed Sheeran)",
       "timestamp": "[41:12]"
-    },
-    {
-      "note": "談及深度價內遠期選擇權策略，ASR將LEAPS誤辨為LeapCode、將「履約」誤辨為「旅遊」。",
-      "raw_term": "LeapCode / 旅遊的時間",
-      "suspected_term": "LEAPS (或 LEAPS call) / 履約的時間",
-      "timestamp": "[46:40]"
     },
     {
       "note": "ASR低信心詞(雪:0.009, Andrew:0.007)，聽眾男友名字，建議人工確認中文寫法。",

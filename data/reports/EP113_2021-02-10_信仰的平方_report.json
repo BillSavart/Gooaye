@@ -97,46 +97,10 @@
       "timestamp": "[01:02]"
     },
     {
-      "note": "語意上應為「背後的機制」，疑為 ASR 同音誤聽成專有名詞「貝爾」。",
-      "raw_term": "貝爾的機制",
-      "suspected_term": "背後的機制",
-      "timestamp": "[13:26]"
-    },
-    {
-      "note": "低信心片段（left 0.0），依美國會計準則及特斯拉 10-K 原文應為 indefinite-lived intangible assets（無限耐用年限無形資產）。",
-      "raw_term": "indefiniteleft intangible assets",
-      "suspected_term": "indefinite-lived intangible assets",
-      "timestamp": "[14:10]"
-    },
-    {
       "note": "疑似聽眾暱稱（Apple Podcasts 帳號名稱）遭到 ASR 語音誤辨，建議確認原文。",
       "raw_term": "本地葡萄酒在歐安然側昂咖啡",
       "suspected_term": "聽眾暱稱待確認",
       "timestamp": "[23:30]"
-    },
-    {
-      "note": "Vanguard 價值型 ETF 常見代碼為 VTV（大型價值）搭配 VBR（小型價值），疑將 VTV 誤辨為 VTE。",
-      "raw_term": "VTE",
-      "suspected_term": "VTV",
-      "timestamp": "[24:39]"
-    },
-    {
-      "note": "前後文討論無獲利、僅能用 PS 估值的高波動科技網路股，疑將「SaaS 成長股」誤辨為「SUS 生長股」。",
-      "raw_term": "SUS生長股",
-      "suspected_term": "SaaS 成長股",
-      "timestamp": "[26:47]"
-    },
-    {
-      "note": "電動車光達（LiDAR）及 PA 代工相關元件，同音英譯對應為面射型雷射 VCSEL。",
-      "raw_term": "vixel",
-      "suspected_term": "VCSEL",
-      "timestamp": "[32:57]"
-    },
-    {
-      "note": "與 Broadcom (AVGO)、Qualcomm (QCOM)、Skyworks 並列之射頻元件大廠，應為 Qorvo (QRVO)。",
-      "raw_term": "Crovo",
-      "suspected_term": "Qorvo",
-      "timestamp": "[32:59]"
     }
   ],
   "sections": [

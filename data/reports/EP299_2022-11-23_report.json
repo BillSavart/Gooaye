@@ -76,12 +76,6 @@
   ],
   "review_terms": [
     {
-      "note": "多處出現且為台灣婚戒品牌，疑似「ALUXE 亞立詩」之 ASR 誤辨。",
-      "raw_term": "Alox亞歷斯",
-      "suspected_term": "ALUXE 亞立詩",
-      "timestamp": "00:00"
-    },
-    {
       "note": "品牌系列拼寫與主委提及的客製化人像對象「秋口」，建議回聽確認原意（是否為 Q 版或特定寵物／名字）。",
       "raw_term": "Accredo / 秋口",
       "suspected_term": "Acredo / 待確認名詞",
@@ -94,40 +88,10 @@
       "timestamp": "01:51"
     },
     {
-      "note": "ZARA 與 UNIQLO 導入的結帳與盤點技術，上下文指 RFID 晶片標籤解決方案。",
-      "raw_term": "TechChip",
-      "suspected_term": "Tag/Chip（RFID 標籤晶片）",
-      "timestamp": "05:37"
-    },
-    {
-      "note": "美股代號 PI 之 RFID 晶片大廠，正確英文應為 Impinj；「恩XP」應為恩智浦 NXP。",
-      "raw_term": "Inpinch / 恩XP",
-      "suspected_term": "Impinj (PI) / NXP (恩智浦)",
-      "timestamp": "05:50"
-    },
-    {
       "note": "談論選舉與生技股共識時的罕見搭配詞，建議確認是否為「市場既定程式」或「基本常識」等語音誤辨。",
       "raw_term": "市場機飛程式",
       "suspected_term": "市場機制／既定程式（待確認）",
       "timestamp": "10:40"
-    },
-    {
-      "note": "皆為台灣壽險／債券相關金融與傳產股，因同音字誤辨。",
-      "raw_term": "潤泰權 / 寶城 / 金城銀行 / 中債寶",
-      "suspected_term": "潤泰全 / 寶成 / 京城銀 / 中再保",
-      "timestamp": "11:46"
-    },
-    {
-      "note": "英文策略名詞誤辨，指做多與放空雙邊配置（long/short）。",
-      "raw_term": "longshore / Long Show",
-      "suspected_term": "long/short（多空策略）",
-      "timestamp": "18:01"
-    },
-    {
-      "note": "形容中小型股市值已縮水，應為 Market Cap。",
-      "raw_term": "Magic Cap",
-      "suspected_term": "Market Cap（市值）",
-      "timestamp": "20:49"
     },
     {
       "note": "低信心片段（比較 0.002），前後文皆在談 2023 Q3 庫存與景氣復甦能見度，突兀出現「比特幣」，極可能為「比較」或「比預期」等詞彙誤辨。",
@@ -136,40 +100,10 @@
       "timestamp": "21:38"
     },
     {
-      "note": "鴻海中國廠房衝突事件，「常務人員」應為「廠務人員」；「88稱陣」指台積電有巴菲特（或爸爸）撐著。",
-      "raw_term": "常務人員 / 88稱陣",
-      "suspected_term": "廠務人員 / 巴菲特撐著（或爸爸撐著）",
-      "timestamp": "21:08"
-    },
-    {
-      "note": "低信心片段含「埃大」、「剝削多文」、「股例」、「費慮」等同音誤辨。",
-      "raw_term": "埃大 / 剝削多文 / 股例 / 費慮",
-      "suspected_term": "癌大 / 博學多聞 / 股利 / 費率",
-      "timestamp": "26:38"
-    },
-    {
       "note": "未具名跌破 1 美元的美股標的，後面 [31:45] 亦將 Peter Lynch 誤辨為「P2LINK」，建議回聽確認原音。",
       "raw_term": "按摩店 / P2LINK",
       "suspected_term": "未具名標的 / Peter Lynch",
       "timestamp": "28:58"
-    },
-    {
-      "note": "低信心片段與電影《唐伯虎點秋香》台詞漏字。",
-      "raw_term": "927 / 湯伯虎",
-      "suspected_term": "9527 / 唐伯虎",
-      "timestamp": "34:47"
-    },
-    {
-      "note": "台積電赴美設廠問答中專有名詞同音誤辨。",
-      "raw_term": "戲頓 / 臺狙局 / 三代米 / 一代米",
-      "suspected_term": "矽盾 / 台積電 / 3 奈米 / 1 奈米",
-      "timestamp": "35:18"
-    },
-    {
-      "note": "金融衍生工具與人物專有名詞同音誤辨。",
-      "raw_term": "權振 / 硅磷膏 / 過臺迷 / 紅海",
-      "suspected_term": "權證 / 歸零膏 / 郭台銘 / 鴻海",
-      "timestamp": "47:30"
     }
   ],
   "sections": [

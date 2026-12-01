@@ -97,106 +97,16 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "ASR 低信心詞段，與百貨公司、藥妝店並列之通路名稱，依語境應為「選物店」。",
-      "raw_term": "玄武店",
-      "suspected_term": "選物店",
-      "timestamp": "[00:23]"
-    },
-    {
-      "note": "義大利知名精品連鎖百貨公司之音譯誤辨。",
-      "raw_term": "Rena Chante",
-      "suspected_term": "La Rinascente",
-      "timestamp": "[00:23]"
-    },
-    {
-      "note": "ASR 同音誤聽，面膜作用機制與相關用語。",
-      "raw_term": "ODT精皮吸收 / 淨化液 / 菜肌 / 獨物專家",
-      "suspected_term": "ODT經皮吸收 / 精華液 / 菜雞 / 毒物專家",
-      "timestamp": "[00:38]"
-    },
-    {
-      "note": "中環炒股賠錢之台灣半導體個股，與環球晶、國巨並列，應為「穩懋 (3105)」。",
-      "raw_term": "文貿",
-      "suspected_term": "穩懋 (3105)",
-      "timestamp": "[10:15]"
-    },
-    {
-      "note": "台灣知名殯葬業者且投資彰化銀行之企業，「龍眼 / 商上業」為 ASR 同音誤聽。",
-      "raw_term": "龍眼 / 商上業",
-      "suspected_term": "龍巖 (5530) / 殯葬業",
-      "timestamp": "[11:23]"
-    },
-    {
       "note": "上下文僅提及跨足賣牛樟芝，無法從上下文 100% 確定確切公司全名與股票代號，建議人工回聽確認。",
       "raw_term": "聖華",
       "suspected_term": "待確認（生華科 / 勝華 / 盛華 等）",
       "timestamp": "[12:30]"
     },
     {
-      "note": "ASR 低信心與同音誤聽，對應本集標題「斜槓仔宏碁」與代號 2353。",
-      "raw_term": "鴻基 / 紅機",
-      "suspected_term": "宏碁 (2353)",
-      "timestamp": "[12:47]"
-    },
-    {
-      "note": "與宏碁合作推出按摩椅之品牌音譯誤辨。",
-      "raw_term": "AllSIM",
-      "suspected_term": "OSIM",
-      "timestamp": "[14:55]"
-    },
-    {
-      "note": "宏碁董事長（前任職於台積電）姓名之同音誤聽。",
-      "raw_term": "陳君勝",
-      "suspected_term": "陳俊聖",
-      "timestamp": "[17:15]"
-    },
-    {
-      "note": "中華電信旗下代理 AWS 之子公司，ASR 同音誤聽。",
-      "raw_term": "四方電訊",
-      "suspected_term": "是方電訊 (6561)",
-      "timestamp": "[18:00]"
-    },
-    {
-      "note": "宏碁旗下小金雞，對照代號 6776 與 6690 確認為展碁國際與安碁資訊。",
-      "raw_term": "斬雞 / 安基資訊",
-      "suspected_term": "展碁國際 (6776) / 安碁資訊 (6690)",
-      "timestamp": "[18:35]"
-    },
-    {
-      "note": "密室逃脫「神不在場」與「帽子烤」工作室之同音誤聽。",
-      "raw_term": "難霸天 / 帽子考",
-      "suspected_term": "南霸天 / 帽子烤",
-      "timestamp": "[20:08]"
-    },
-    {
-      "note": "PCB 大廠名稱之 ASR 同音誤聽。",
-      "raw_term": "金項鍊 / 金項墊",
-      "suspected_term": "金像電 (2368)",
-      "timestamp": "[24:20]"
-    },
-    {
-      "note": "聽眾對主持人「股癌大」的稱呼，ASR 識別為 AIDA 或挨大。",
-      "raw_term": "AIDA / 挨大",
-      "suspected_term": "癌大",
-      "timestamp": "[32:04]"
-    },
-    {
       "note": "上下文指只有特定對象才能猜到短線頭底，英文 ASR 辨識結果異常，無法從上下文 100% 確定原詞，建議人工回聽確認。",
       "raw_term": "GGLOVE",
       "suspected_term": "待確認（God / 神 或特定人名）",
       "timestamp": "[33:30]"
-    },
-    {
-      "note": "美股 CDN 網路公司拼寫與音譯。",
-      "raw_term": "Cloudfare / 阿卡麥",
-      "suspected_term": "Cloudflare (NET) / Akamai (AKAM)",
-      "timestamp": "[36:11]"
-    },
-    {
-      "note": "上下文為提醒現在進場有點慢，須注意「追高」風險之同音誤聽。",
-      "raw_term": "最高的風險",
-      "suspected_term": "追高的風險",
-      "timestamp": "[37:40]"
     },
     {
       "note": "上下文指開戶可看多份研究報告取得目標價與成長率，ASR 辨識為「越州券商」無法 100% 確定原意，建議人工回聽確認。",

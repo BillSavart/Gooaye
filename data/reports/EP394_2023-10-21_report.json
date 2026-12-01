@@ -61,82 +61,16 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商保健品牌名稱同音誤辨，應為知名台灣品牌「米鴻生醫 (MIHONG)」",
-      "raw_term": "米紅生醫",
-      "suspected_term": "米鴻生醫",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "業配段落 ASR 低信心片段與同音誤辨，「氣座」應為「契作」，「浮」可能為「低」，「丁骨」待確認原詞（可能為「減脂／運動」等語境詞）",
       "raw_term": "熱量非常浮 / 丁骨 / 小農氣座",
       "suspected_term": "熱量非常低 / 減脂（待確認） / 小農契作",
       "timestamp": "[00:53]"
     },
     {
-      "note": "ASR 低信心片段，優惠活動用語可能為「超值組合價」或「暢銷組合價」",
-      "raw_term": "車廂組合價",
-      "suspected_term": "超值組合價（或暢銷組合價）",
-      "timestamp": "[01:23]"
-    },
-    {
-      "note": "台灣 Podcast 託管平台名稱音譯分開拼寫",
-      "raw_term": "First Story",
-      "suspected_term": "Firstory",
-      "timestamp": "[01:31]"
-    },
-    {
-      "note": "台灣 Podcast 託管平台「聲浪 SoundOn」音近誤辨",
-      "raw_term": "Soundown",
-      "suspected_term": "SoundOn",
-      "timestamp": "[04:05]"
-    },
-    {
-      "note": "特斯拉 Model X 高性能車型 Plaid 音近誤辨",
-      "raw_term": "Model X-Plug / Xplot / Plot",
-      "suspected_term": "Model X Plaid",
-      "timestamp": "[14:25]"
-    },
-    {
-      "note": "形容自動駕駛點到點測試，為「A 地到 B 地」同音誤辨",
-      "raw_term": "從AD開到BD",
-      "suspected_term": "從 A 地開到 B 地",
-      "timestamp": "[15:01]"
-    },
-    {
-      "note": "財報電話會議英文「Earnings Call」音近誤辨",
-      "raw_term": "Earnings Code",
-      "suspected_term": "Earnings Call",
-      "timestamp": "[22:25]"
-    },
-    {
-      "note": "產能爬坡英文術語「ramp up」音近誤辨",
-      "raw_term": "Rampage",
-      "suspected_term": "Ramp up",
-      "timestamp": "[23:55]"
-    },
-    {
-      "note": "特斯拉電動跑車車款「Roadster」拼寫誤差",
-      "raw_term": "roaster",
-      "suspected_term": "Roadster",
-      "timestamp": "[25:05]"
-    },
-    {
-      "note": "年複合成長率（CAGR 50%）同音誤辨",
-      "raw_term": "負額成長率",
-      "suspected_term": "複合成長率",
-      "timestamp": "[26:30]"
-    },
-    {
       "note": "QA 提問聽眾 ID，可能有語音辨識誤字",
       "raw_term": "哥該吃飯的",
       "suspected_term": "聽眾暱稱（待確認原字）",
       "timestamp": "[34:15]"
-    },
-    {
-      "note": "網路情緒低落用語「emo」同音誤辨",
-      "raw_term": "醫某爆炸",
-      "suspected_term": "emo 爆炸",
-      "timestamp": "[37:05]"
     },
     {
       "note": "ASR 低信心片段，女聽眾 ID 為 Jane14141，男友英文名原音待回聽確認（可能為 Jay 或其他）",
@@ -155,12 +89,6 @@
       "raw_term": "白色浮游",
       "suspected_term": "白色巨塔 / 其他歌名（待確認）",
       "timestamp": "[44:45]"
-    },
-    {
-      "note": "以色列與巴勒斯坦衝突同音誤辨",
-      "raw_term": "尾巴衝突",
-      "suspected_term": "以巴衝突",
-      "timestamp": "[49:23]"
     }
   ],
   "sections": [

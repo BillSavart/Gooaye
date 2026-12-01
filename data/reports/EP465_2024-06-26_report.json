@@ -106,100 +106,16 @@
   ],
   "review_terms": [
     {
-      "note": "防蚊液成分不含薄荷與樟腦的適用對象常見警語應為「蠶豆症」（G6PD 缺乏症）。",
-      "raw_term": "殘透症",
-      "suspected_term": "蠶豆症",
-      "timestamp": "[00:34]"
-    },
-    {
-      "note": "林口投資人背景描述，語境為操作基金（Fund），疑為同音誤字。",
-      "raw_term": "抄Fund",
-      "suspected_term": "操 Fund",
-      "timestamp": "[01:10]"
-    },
-    {
-      "note": "前後文為壓對 AI 並槓桿重壓而財富自由退休，[02:25]「揮打」與 [28:18]「回答」依語境皆為「輝達 (NVIDIA)」。",
-      "raw_term": "揮打 / 回答",
-      "suspected_term": "輝達 (NVIDIA)",
-      "timestamp": "[02:25]"
-    },
-    {
-      "note": "5274 應為伺服器遠端管理晶片廠「信驊」，產品應為「BMC」而非 BNC；3653 應為均熱片廠「健策」；3533 應為連接器與快接頭廠「嘉澤」。",
-      "raw_term": "信華 / BNC / 建設 / 佳澤",
-      "suspected_term": "信驊 / BMC / 健策 / 嘉澤",
-      "timestamp": "[07:19]"
-    },
-    {
-      "note": "語境為高資本支出下市場盲目追高、害怕錯過行情，與 [12:35] 低信心詞提示一致，應為「FOMO」。",
-      "raw_term": "formal",
-      "suspected_term": "FOMO",
-      "timestamp": "[12:35]"
-    },
-    {
-      "note": "前後文為 2022 年簽署 LTA 長約仍遭砍單的晶圓代工族群，與前面「成熟製程」對照應為「成熟製程」。",
-      "raw_term": "承受製程",
-      "suspected_term": "成熟製程",
-      "timestamp": "[13:33]"
-    },
-    {
-      "note": "語境為台灣券商與看盤軟體（XQ 全球贏家）機房斷線事件，應為「嘉實（嘉實資訊）」。",
-      "raw_term": "佳時",
-      "suspected_term": "嘉實 (XQ)",
-      "timestamp": "[17:20]"
-    },
-    {
       "note": "實測 ASUS VivoBook S 15 Copilot+ PC 的硬體架構組合，對應高通 Snapdragon X Elite 處理器、Adreno GPU，搭配微軟 Prism 模擬器；「AZI比電」疑為「AI筆電」或「ASUS筆電」。請回聽確認確切口語用詞。",
       "raw_term": "AZI比電 / XELETE INSIDE / ADRENAL",
       "suspected_term": "AI筆電 / X Elite Inside / Adreno",
       "timestamp": "[17:48]"
     },
     {
-      "note": "Windows 11 小畫家內建離線 AI 繪圖輔助功能之正式名稱為「Cocreator」。",
-      "raw_term": "Code Creator",
-      "suspected_term": "Cocreator",
-      "timestamp": "[23:12]"
-    },
-    {
-      "note": "微軟 Copilot+ PC 因隱私爭議暫緩推出的螢幕活動紀錄功能應為「Recall」。",
-      "raw_term": "recode的功能",
-      "suspected_term": "Recall 功能",
-      "timestamp": "[25:24]"
-    },
-    {
-      "note": "語境指 ARM PC 滲透放量速度較慢，且高通晶圓投片量數據支持此看法，應為「Ramp 速度」與「投片數字」。",
-      "raw_term": "RAM速度 / 頭片數字",
-      "suspected_term": "Ramp 速度 / 投片數字",
-      "timestamp": "[28:08]"
-    },
-    {
       "note": "晶圓代工語境下營收超越「二哥」（聯電）且對應台積電比較，應為「中芯（中芯國際）」；「史春年齊」為聽眾 ID 音譯，請回聽確認。",
       "raw_term": "史春年齊 / 中興",
       "suspected_term": "中芯 (中芯國際) / 聽眾ID待確認",
       "timestamp": "[34:59]"
-    },
-    {
-      "note": "[38:23] 低信心片段，緊接討論密碼集中管理與後續「資安重不重要」，應為「資安」。",
-      "raw_term": "自然",
-      "suspected_term": "資安",
-      "timestamp": "[38:23]"
-    },
-    {
-      "note": "主持人提及首檔翻倍股為 2015-2016 年之 CMOS 封測廠，後來被併入「同欣電」者應為「勝麗」。",
-      "raw_term": "勝利 / 同心電",
-      "suspected_term": "勝麗 / 同欣電",
-      "timestamp": "[41:09]"
-    },
-    {
-      "note": "聽眾分享小孩支氣管炎就醫地點，應為「林口長庚（醫院）」。",
-      "raw_term": "臨口腸根壞",
-      "suspected_term": "林口長庚醫院",
-      "timestamp": "[46:06]"
-    },
-    {
-      "note": "2022 年台股部位採取的對沖操作策略，應為「Long-Short（多空策略）」。",
-      "raw_term": "Longshore",
-      "suspected_term": "Long-Short",
-      "timestamp": "[47:01]"
     }
   ],
   "sections": [

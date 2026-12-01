@@ -87,88 +87,10 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "依語境「防摔快充、Philips、古海優惠價」確認應為「飛利浦行動電源」與「股癌優惠價」。",
-      "raw_term": "菲利普行動電源 / 古海優惠價",
-      "suspected_term": "飛利浦行動電源 / 股癌優惠價",
-      "timestamp": "[00:00] - [00:38]"
-    },
-    {
-      "note": "語境為動畫《葬送的芙莉蓮》第 14 話與角色修塔爾克（Stark）。",
-      "raw_term": "福利聯 / Starks",
-      "suspected_term": "《葬送的芙莉蓮》 / 修塔爾克 (Stark)",
-      "timestamp": "[04:09]"
-    },
-    {
       "note": "語境為幼兒戒奶嘴、睡著時嘴巴仍用力吸吮的畫面，「緊喘」亦可能為「狂吮/狂吸」待確認。",
       "raw_term": "奶醉 / 緊喘",
       "suspected_term": "奶嘴 / 狂吸或狂喘",
       "timestamp": "[06:43]"
-    },
-    {
-      "note": "成語引用，應為「盤中飧粒粒皆辛苦」。",
-      "raw_term": "潘忠孫歷歷皆辛苦",
-      "suspected_term": "盤中飧粒粒皆辛苦",
-      "timestamp": "[07:32]"
-    },
-    {
-      "note": "供應鏈移出中國的策略術語，應為「中國加一 (China+1)」。",
-      "raw_term": "中國嘉義",
-      "suspected_term": "中國加一 (China+1)",
-      "timestamp": "[11:18] - [12:55]"
-    },
-    {
-      "note": "網通族群代表個股與評價修復詞彙，分別為智易、啟碁、中磊、智邦與戴維斯雙擊。",
-      "raw_term": "智益 / 奇蹟 / 中壘 / 志邦 / 戴維斯雙極",
-      "suspected_term": "智易 / 啟碁 / 中磊 / 智邦 / 戴維斯雙擊",
-      "timestamp": "[12:34] - [28:15]"
-    },
-    {
-      "note": "半導體先進封裝術語與晶片結構，皆指台積電 CoWoS 與 Top Die；「Anna Perna」為 AWS 旗下晶片團隊 Annapurna Labs。",
-      "raw_term": "Koas / CoreOS / OS / COWAS / Top戴 / Anna Perna",
-      "suspected_term": "CoWoS / Top Die / Annapurna Labs",
-      "timestamp": "[13:45] - [17:25]"
-    },
-    {
-      "note": "後段封測廠名單，分別為艾克爾（Amkor）與日月光旗下矽品（SPIL）；後文「揮打」亦為「輝達」。",
-      "raw_term": "M-Core / Spiel / 細品 / 揮打",
-      "suspected_term": "Amkor / SPIL / 矽品 / 輝達",
-      "timestamp": "[15:50] - [17:41]"
-    },
-    {
-      "note": "半導體與面板產能利用率術語，應為「稼動率」。",
-      "raw_term": "加動率",
-      "suspected_term": "稼動率",
-      "timestamp": "[18:12] - [19:08]"
-    },
-    {
-      "note": "分別指特斯拉高階車型 Model X Plaid、中國乘聯會、比亞迪（BYD）與「續命」（延續免費超充方案）。",
-      "raw_term": "play / 成年會 / BRD / 續名",
-      "suspected_term": "Plaid / 乘聯會 / BYD / 續命",
-      "timestamp": "[20:02] - [23:20]"
-    },
-    {
-      "note": "汽車零組件項目，依語境（導線架、板子、MCU）應為車用「線束」。",
-      "raw_term": "限速",
-      "suspected_term": "線束",
-      "timestamp": "[22:09]"
-    },
-    {
-      "note": "對應台股半導體與 PCB 族群，「世青」為世芯-KY、「金香店」為金像電、「男店」為南電、「發個」為聯發科；「穩套」疑為「穩懋」（或聽眾諧音自嘲套牢，建議確認）。",
-      "raw_term": "世青 / 穩套 / 金香店 / 男店 / 發個",
-      "suspected_term": "世芯 / 穩懋 / 金像電 / 南電 / 聯發科",
-      "timestamp": "[26:38] - [27:30]"
-    },
-    {
-      "note": "分別為天文現象「掩星」、獵戶座「參宿四」，以及《葬送的芙莉蓮》「鏡蓮華」飾品。",
-      "raw_term": "眼星 / 參素4 / 淨蓮華",
-      "suspected_term": "掩星 / 參宿四 / 鏡蓮華",
-      "timestamp": "[29:29] - [30:10]"
-    },
-    {
-      "note": "MLB 球星大谷翔平與洛杉磯道奇隊（Dodgers）。",
-      "raw_term": "大股商品 / 大股跟祥平 / 稻妻隊",
-      "suspected_term": "大谷翔平 / 道奇隊",
-      "timestamp": "[31:00] - [31:51]"
     },
     {
       "note": "此句出現在 ASR 低信心片段提示中（「沒有(0.0)」），語意為反駁「國外的月亮比較圓」，疑似口語「沒有比較香」或「沒有比較先進」，建議回聽確認原句。",
@@ -177,22 +99,10 @@
       "timestamp": "[41:49]"
     },
     {
-      "note": "此句出現在 ASR 低信心片段提示中，應為《葬送的芙莉蓮》片尾曲。",
-      "raw_term": "藏宋的福利聯騙委曲",
-      "suspected_term": "《葬送的芙莉蓮》片尾曲",
-      "timestamp": "[44:15]"
-    },
-    {
       "note": "聽眾祝賀的對象暱稱與離職公司名稱，因無更多上下文，無法確定為「股市鹿哥 / 魯哥 / 陸哥」及「美光」或其他「明光」字樣公司，建議保留人工確認。",
       "raw_term": "股市錄歌 / 明光",
       "suspected_term": "股市鹿哥 (待確認) / 美光或明光 (待確認)",
       "timestamp": "[44:53] - [45:15]"
-    },
-    {
-      "note": "加拿大心理學家兼暢銷作家 Jordan Peterson。",
-      "raw_term": "Jordan Pearson",
-      "suspected_term": "Jordan Peterson",
-      "timestamp": "[48:15]"
     }
   ],
   "sections": [

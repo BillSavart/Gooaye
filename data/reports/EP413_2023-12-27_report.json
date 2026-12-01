@@ -86,66 +86,6 @@
   ],
   "review_terms": [
     {
-      "note": "談星際大戰《曼達洛人》黑色光劍持有者，因演員曾飾《絕命毒師》炸雞叔而被暱稱炸雞伯，為口語暱稱非誤聽",
-      "raw_term": "炸雞伯",
-      "suspected_term": "炸雞叔 / Moff Gideon（演員 Giancarlo Esposito）",
-      "timestamp": "[05:10]"
-    },
-    {
-      "note": "語境為台灣合法博弈手遊代表股，同音誤辨",
-      "raw_term": "星象",
-      "suspected_term": "鈊象 (3293)",
-      "timestamp": "[06:40]"
-    },
-    {
-      "note": "語境為中小型冷門潛力股，同音誤辨",
-      "raw_term": "小鬼谷",
-      "suspected_term": "小鬼股",
-      "timestamp": "[09:39]"
-    },
-    {
-      "note": "低信心片段，且前後文（[11:03]「一點多倍的槓桿」）皆指槓桿倍數，ASR 誤將倍數辨識為百分比",
-      "raw_term": "一1.3%左右",
-      "suspected_term": "1.3 倍左右",
-      "timestamp": "[10:23]"
-    },
-    {
-      "note": "同音詞依上下文區分：[12:19] 談開 2～3 倍槓桿應為「股期（股票期貨）」；[12:55] 談過去一兩年持續領取應為「股息」",
-      "raw_term": "鼓旗",
-      "suspected_term": "股期（[12:19]）/ 股息（[12:55]）",
-      "timestamp": "[12:19] / [12:55]"
-    },
-    {
-      "note": "電源管理 IC 英文簡稱拼寫誤差，後段 [22:55] 亦寫作 PMIC",
-      "raw_term": "PIMIC",
-      "suspected_term": "PMIC（電源管理 IC）",
-      "timestamp": "[14:37]"
-    },
-    {
-      "note": "兩處皆與茂達並稱於 PMIC 族群語境，應為矽力-KY 同音誤辨",
-      "raw_term": "系列 / 矽蒂",
-      "suspected_term": "矽力-KY (6415)",
-      "timestamp": "[14:52] / [19:57]"
-    },
-    {
-      "note": "MCU 與 BMC 晶片廠商，同音誤辨",
-      "raw_term": "4919、星塘",
-      "suspected_term": "4919 新唐",
-      "timestamp": "[19:03]"
-    },
-    {
-      "note": "低信心片段（信 0.224），伺服器 BMC 龍頭且代表產品為 AST2600，代號與名稱同音誤辨",
-      "raw_term": "52710信華",
-      "suspected_term": "5274 信驊",
-      "timestamp": "[19:13]"
-    },
-    {
-      "note": "提及美光 HBM 與新唐 BMC 皆屬高毛利業務亮點，疑為英文 margin 音譯誤辨",
-      "raw_term": "毛巾",
-      "suspected_term": "Margin（毛利率／獲利空間）",
-      "timestamp": "[19:45]"
-    },
-    {
       "note": "緊接「台灣的景氣很好再一次回到紅燈的時候」，疑為景氣對策信號／燈號音誤",
       "raw_term": "極盛出來",
       "suspected_term": "景氣信號／燈號出來",
@@ -164,12 +104,6 @@
       "timestamp": "[27:47]"
     },
     {
-      "note": "緊接後段主持人自述發音很像「明天要來抽菸諾亞」，係台語「呷薰」諧音誤辨",
-      "raw_term": "明天才嫁婚",
-      "suspected_term": "明天來呷薰（台語：抽菸）",
-      "timestamp": "[33:55]"
-    },
-    {
       "note": "低信心片段（G 0.0, 百 0.017），為聽眾自訂留言密碼與暱稱（疑為時薪188 / 板橋大雞排或大GG），建議保留確認",
       "raw_term": "10星188 / 板橋大G百",
       "suspected_term": "待確認（聽眾留言密碼與暱稱）",
@@ -180,12 +114,6 @@
       "raw_term": "威航識別證",
       "suspected_term": "待確認（威航識別證手勢）",
       "timestamp": "[36:14]"
-    },
-    {
-      "note": "談有小外星人與老闆霸凌橋段的電影（《長江七號》），同音誤辨",
-      "raw_term": "新爺",
-      "suspected_term": "星爺（周星馳）",
-      "timestamp": "[47:13]"
     }
   ],
   "sections": [

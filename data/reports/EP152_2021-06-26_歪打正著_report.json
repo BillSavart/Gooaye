@@ -62,52 +62,28 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "依前後文與勞斯萊斯對比並提及二手殘值、車款普及度，確定為汽車品牌「BMW」。",
-      "raw_term": "B-LINK / B&W",
-      "suspected_term": "BMW",
-      "timestamp": "[03:54]"
+      "note": "本段接續說明朋程與中美晶集團的關係。",
+      "raw_term": "鵬城 / 中美經濟學院",
+      "suspected_term": "朋程 (8255) / 中美晶集團",
+      "timestamp": "[12:39]"
     },
     {
-      "note": "該句位於低信心提示中；依「中美晶集團（環球晶、宏捷科）」、「車用二極體」及「碳化矽 MOSFET / IGBT」語境，應為車用二極體廠「朋程 (8255)」。另同段出現的「中美經濟學院 / 中美金」應為「中美晶」，「德國四創」應為「德國世創 (Siltronic)」，「鴻捷科 / 宏傑科」為「宏捷科」，「文貌」為「穩懋」。",
-      "raw_term": "鵬城 / 鵬沉 / 蓬城 / 蓬沉",
-      "suspected_term": "朋程 (8255)",
-      "timestamp": "[11:02]"
+      "note": "在朋程與集團公司討論中提及。",
+      "raw_term": "中美金",
+      "suspected_term": "中美晶",
+      "timestamp": "[12:43], [15:19]"
     },
     {
-      "note": "搭配「STM」與「特斯拉逆變器碳化矽 MOSFET」，應為「意法半導體 (STMicroelectronics)」。",
-      "raw_term": "液化半導體",
-      "suspected_term": "意法半導體 (STMicroelectronics)",
-      "timestamp": "[14:57]"
+      "note": "此處談到環球晶的收購案。",
+      "raw_term": "德國四創",
+      "suspected_term": "德國世創 (Siltronic)",
+      "timestamp": "[12:46]"
     },
     {
-      "note": "製作波音 737 MAX 與空中巴士引擎扣件的台股廠商，應為「豐達科 (3004)」，「空8」應為「空巴 (Airbus)」。",
-      "raw_term": "豐達克 / 空8",
-      "suspected_term": "豐達科 (3004) / 空巴 (Airbus)",
-      "timestamp": "[16:00]"
-    },
-    {
-      "note": "為同音或近音 ASR 誤辨（跳空漲停/攻漲停、單一券商分點、連漲三天到第四天）。",
-      "raw_term": "工廠庭 / 單一的分店 / 連續漲了三年，到第十四年",
-      "suspected_term": "攻漲停 / 單一分點 / 連續漲了三天，到第四天",
-      "timestamp": "[18:17]"
-    },
-    {
-      "note": "格陵蘭電台播放的鋼琴曲與樂團歌名；「格林萊」依「最遠的電台」語境疑為「格陵蘭」，「Alexandra Strelitzky / REVENTLEJOUR」疑為法裔加拿大鋼琴家 Alexandra Stréliski 的《Revient le jour》，「Dirty Pals」疑為 Of Monsters and Men 的《Dirty Paws》。",
-      "raw_term": "格林萊 / Alexandra Strelitzky / REVENTLEJOUR / Dirty Pals",
-      "suspected_term": "格陵蘭 / Alexandra Stréliski / Revient le jour / Dirty Paws",
-      "timestamp": "[29:54]"
-    },
-    {
-      "note": "美股 CDN ETF 成分股（搭配 Fastly 與 Akamai），應為「Cloudflare (NET)」。",
-      "raw_term": "Calfair / 阿卡麥",
-      "suspected_term": "Cloudflare / Akamai",
-      "timestamp": "[35:45]"
-    },
-    {
-      "note": "二三代半導體 PA 材料之同音與英文拼寫誤辨，應為「GaAs（砷化鎵）」。",
-      "raw_term": "GASA / GAS / 生化家",
-      "suspected_term": "GaAs (砷化鎵)",
-      "timestamp": "[37:30]"
+      "note": "上下文在談消息發布後的短期股價走勢，原音的天數仍待確認。",
+      "raw_term": "連續漲了三年，到第十四年",
+      "suspected_term": "連續漲了三天，到第四天（待回聽確認）",
+      "timestamp": "[21:15] - [21:16]"
     },
     {
       "note": "聽眾問二三代半導體 PA 飆股，主持人猜測為「做射頻元件（低信心提示詞：攝頻元件）且由宏捷科代工的 IC 設計傳奇飆股」，依台股背景高度疑似「立積 (4968)」，建議人工回聽確認。",

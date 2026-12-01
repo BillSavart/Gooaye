@@ -61,88 +61,16 @@
   ],
   "review_terms": [
     {
-      "note": "NordVPN 優惠碼與節目名稱「股癌」，逐字稿辨識為 gooay1 與股外，提示中 nord(0.011)、slash(0.015) 為低信心詞。",
-      "raw_term": "gooay1 / 股外",
-      "suspected_term": "gooaye / 股癌",
-      "timestamp": "[00:37]"
-    },
-    {
-      "note": "前後文提到飯店在日比谷公園隔壁且至銀座/六本木吃壽司之神，疑似將「銀座」誤聽為「營作」。",
-      "raw_term": "在日本營作",
-      "suspected_term": "在日本銀座",
-      "timestamp": "[00:50]"
-    },
-    {
-      "note": "壽司之神六本木分店二兒子店主譯名（Takashi Ono），需確認漢字寫法。",
-      "raw_term": "小野龍市",
-      "suspected_term": "小野隆士",
-      "timestamp": "[08:13]"
-    },
-    {
-      "note": "低信心提示詞「金(0.019)」，同 [10:55]「金魚還是要先下」，依上下文應為「警語」。",
-      "raw_term": "金魚",
-      "suspected_term": "警語",
-      "timestamp": "[11:37]"
-    },
-    {
-      "note": "描述公司未來幾年年複合成長率，同音英文縮寫誤辨。",
-      "raw_term": "KEGGER成長性",
-      "suspected_term": "CAGR（年複合成長率）",
-      "timestamp": "[17:27]"
-    },
-    {
-      "note": "記憶體大廠減產語境（與美光、海力士並列），應為鎧俠（Kioxia）。",
-      "raw_term": "凱蝦",
-      "suspected_term": "鎧俠",
-      "timestamp": "[19:03]"
-    },
-    {
-      "note": "說明如何決定單筆下注比例的公式，應為凱利公式（Kelly Criterion）。",
-      "raw_term": "凱莉公司",
-      "suspected_term": "凱利公式",
-      "timestamp": "[22:30]"
-    },
-    {
       "note": "主持人對比「浪子回頭金不換」自創的台語諧音俗諺，[39:05] 亦寫作「能能才進去哄幹」，建議回聽確認原詞。",
       "raw_term": "人人才進去紅幹",
       "suspected_term": "能人才進去吼幹（待確認）",
       "timestamp": "[23:45]"
     },
     {
-      "note": "提及近期電子紙明星股估值過高與成長減速破底，應為電子紙大廠元太。",
-      "raw_term": "元泰",
-      "suspected_term": "元太",
-      "timestamp": "[25:48]"
-    },
-    {
-      "note": "比較同題材公司誰的估值最低以取得安全邊際，應為預估本益比（Forward P/E Ratio）。",
-      "raw_term": "4P Ratio",
-      "suspected_term": "Forward P/E Ratio",
-      "timestamp": "[27:43]"
-    },
-    {
       "note": "指身邊朋友丟來一檔公司可以賺幾塊的投資論點或預估報告，原英文詞彙待確認。",
       "raw_term": "丟了一個quotient過來",
       "suspected_term": "case / thesis / projection / quote",
       "timestamp": "[30:27]"
-    },
-    {
-      "note": "低信心提示片段「[35:51] 市場他真的有某個阻力存在 [低信心詞: 場(0.023)]」，討論小股票拉停損吃貨語境，應為「主力」。",
-      "raw_term": "某個阻力存在",
-      "suspected_term": "某個主力存在",
-      "timestamp": "[35:51]"
-    },
-    {
-      "note": "與大戶低利融資並列的短線高利金主資金，應為「墊丙（丙種資金）」。",
-      "raw_term": "電餅",
-      "suspected_term": "墊丙（丙種資金）",
-      "timestamp": "[38:10]"
-    },
-    {
-      "note": "志願役退伍相關待遇專有名詞，應為「月退俸」、「終身俸」。",
-      "raw_term": "月退縫 / 終身縫",
-      "suspected_term": "月退俸 / 終身俸",
-      "timestamp": "[41:37]"
     },
     {
       "note": "聽眾 ID 及「目前手頭上有一筆錢」前段語音辨識異常，需回聽確認聽眾完整 ID 與敘述。",

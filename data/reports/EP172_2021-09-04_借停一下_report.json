@@ -57,46 +57,10 @@
       "timestamp": "[00:00] / [00:32]"
     },
     {
-      "note": "前後文討論以色列為疫苗接種模範生但確診數仍上升，疑似同音誤辨為「斯達綠」。",
-      "raw_term": "斯達綠",
-      "suspected_term": "施打率",
-      "timestamp": "[01:35]"
-    },
-    {
-      "note": "前後文提及美國高層拒絕戴口罩與強制防疫，「反制 / 低能額反制」疑似為「反智 / 低能兒反智」之同音誤辨。",
-      "raw_term": "低能額反制",
-      "suspected_term": "低能兒反智",
-      "timestamp": "[03:10]"
-    },
-    {
-      "note": "前後文舉例台灣 ETF 接管歷史，應為「0050」（元大台灣50，早年曾由他家業者發行後轉由元大接手），ASR 漏掉尾數「0」。",
-      "raw_term": "005",
-      "suspected_term": "0050",
-      "timestamp": "[13:26]"
-    },
-    {
-      "note": "前後文皆指四大美股券商 IB（Interactive Brokers），此處口音/連音誤辨為「Internet broker」。",
-      "raw_term": "Internet broker",
-      "suspected_term": "Interactive Brokers (IB)",
-      "timestamp": "[15:49]"
-    },
-    {
-      "note": "前後文明確提到「2020 年五六月...所有的這種軟體即服務（ASR: 軟體級服務）的公司都漲很兇」，為經典同音誤辨（SaaS 誤聽為 SARS）。",
-      "raw_term": "SARS之亂 / 軟體級服務",
-      "suspected_term": "SaaS 之亂 / 軟體即服務",
-      "timestamp": "[19:38]"
-    },
-    {
       "note": "低信心詞提示 [26:43]（IO 信心度 0.052），為聽眾暱稱，建議回聽確認正確拼寫。",
       "raw_term": "IOIOIO爺",
       "suspected_term": "聽眾暱稱（待確認）",
       "timestamp": "[26:43]"
-    },
-    {
-      "note": "前後文討論 GME/AMC 散戶（Apes 社群）對抗空頭機構與暗池交易（Dark Pool），「Apps」與「黑石交易」疑似同音誤聽。",
-      "raw_term": "Apps核心股 / 黑石交易",
-      "suspected_term": "Apes 迷因股 / 暗池交易 (Dark Pool)",
-      "timestamp": "[30:15]"
     },
     {
       "note": "多處 QA 稱呼主持人為「AIDA」，疑似「癌大」誤辨；其中 [37:33] 出現極低信心片段 [A(0.0), ID(0.001)]，「所以AIDA對我講說特斯拉在炒作」語意上更可能為「所以大家/有人/那時候對我講說...」，建議回聽確認原句。",
@@ -109,12 +73,6 @@
       "raw_term": "鮪魚 / 開市鮪魚",
       "suspected_term": "eToro（或微牛 Webull）",
       "timestamp": "[39:15]"
-    },
-    {
-      "note": "前後文舉例收到台股公司配息與股東信通知，應為 PA 廠「宏捷科 (8086)」之同音誤字。",
-      "raw_term": "宏傑科",
-      "suspected_term": "宏捷科 (8086)",
-      "timestamp": "[40:39]"
     }
   ],
   "sections": [

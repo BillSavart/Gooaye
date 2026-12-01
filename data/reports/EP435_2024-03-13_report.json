@@ -81,30 +81,6 @@
   ],
   "review_terms": [
     {
-      "note": "MOMO購物網贊助活動贈品，疑為「mo幣」或「MOMO幣」ASR誤聽",
-      "raw_term": "MOB100塊",
-      "suspected_term": "mo幣100塊 / MOMO幣100元",
-      "timestamp": "[01:13]"
-    },
-    {
-      "note": "瑞典斯德哥爾摩機場快線鐵路名稱，ASR拼寫錯誤",
-      "raw_term": "Alenda Express",
-      "suspected_term": "Arlanda Express",
-      "timestamp": "[02:58]"
-    },
-    {
-      "note": "ASR低信心片段（Voss 0.001/0.019），依上下文為飯店老闆開來接送的廂型車",
-      "raw_term": "Voss的鄉親車",
-      "suspected_term": "Voss的廂型車",
-      "timestamp": "[06:26]"
-    },
-    {
-      "note": "挪威知名旅遊套票行程「挪威縮影」及峽灣（Fjord）渡輪之ASR同音誤聽",
-      "raw_term": "Norway and Nashville / Fuel的渡輪",
-      "suspected_term": "Norway in a nutshell / Fjord的渡輪",
-      "timestamp": "[08:23]"
-    },
-    {
       "note": "提及前一天寫的供應鏈文章主題，無法從前後文100%確定原詞，需人工回聽確認",
       "raw_term": "FIA跟紅白",
       "suspected_term": "輝達跟鴻海 / FII與某代工廠",
@@ -129,28 +105,10 @@
       "timestamp": "[21:25]"
     },
     {
-      "note": "伺服器浸沒式冷卻與單相、雙相相變冷卻技術之同音誤辨",
-      "raw_term": "靜默式 / Single Face / Two Face",
-      "suspected_term": "浸沒式 / Single-phase / Two-phase",
-      "timestamp": "[21:44]"
-    },
-    {
-      "note": "ASR低信心片段，水冷散熱核心零件「水冷板」",
-      "raw_term": "Coplate",
-      "suspected_term": "Cold Plate",
-      "timestamp": "[23:05]"
-    },
-    {
       "note": "「奇鴻」確為奇鋐（AVC）；但「Kuwait」在氣冷與水冷廠商名單中兩度與AVC、雙鴻、Cooler Master並列，無法確認原指哪家散熱廠商，需回聽確認",
       "raw_term": "奇鴻 / Kuwait",
       "suspected_term": "奇鋐 / 健策、高力、廣運或Auras等散熱廠",
       "timestamp": "[25:30]"
-    },
-    {
-      "note": "對應低U數伺服器衝擊之機殼與「滑軌」廠商（如川湖等）",
-      "raw_term": "華規廠商",
-      "suspected_term": "滑軌廠商",
-      "timestamp": "[26:12]"
     },
     {
       "note": "聽眾點名祝福40歲生日之對象名稱，疑為ASR誤聽英文或中文暱稱",
@@ -163,12 +121,6 @@
       "raw_term": "PulaGear",
       "suspected_term": "聽眾自稱或特定網路用語",
       "timestamp": "[37:52]"
-    },
-    {
-      "note": "上下文探討美國總統選舉稅收與財政政策，極可能是「大減稅、大撒幣」的ASR同音誤聽",
-      "raw_term": "大將帥，大傻逼",
-      "suspected_term": "大減稅，大撒幣",
-      "timestamp": "[47:28]"
     }
   ],
   "sections": [

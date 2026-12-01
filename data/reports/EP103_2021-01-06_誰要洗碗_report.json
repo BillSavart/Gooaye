@@ -72,28 +72,10 @@
       "timestamp": "02:53"
     },
     {
-      "note": "指 2020 年底紐西蘭籍機師染疫造成台股回檔事件",
-      "raw_term": "紐西蘭基石",
-      "suspected_term": "紐西蘭機師",
-      "timestamp": "04:12"
-    },
-    {
-      "note": "低信心提示「和(0.059)」，語境為流行樂常見萬用四和弦進行",
-      "raw_term": "國際四和絃啊CMIFG",
-      "suspected_term": "流行四和弦（如 C-Am-F-G）",
-      "timestamp": "05:39"
-    },
-    {
-      "note": "再生能源離岸風電大廠同音誤辨",
-      "raw_term": "丹麥握蓄",
-      "suspected_term": "丹麥沃旭（Ørsted）",
-      "timestamp": "06:39"
-    },
-    {
-      "note": "ASR 重複轉錄為同一代號，原意應為比較兩檔不同印度 ETF 代號",
-      "raw_term": "INDA還是INDA",
-      "suspected_term": "INDA 還是 INDY（或 EPI）",
-      "timestamp": "06:53"
+      "note": "前後文在談流行歌曲常見的和弦進行。",
+      "raw_term": "國際四和絃",
+      "suspected_term": "流行四和弦（待回聽確認）",
+      "timestamp": "[05:39]"
     },
     {
       "note": "與果凍、Stanley 並列之遊戲實況主，無法從上下文 100% 確認本名",
@@ -102,82 +84,10 @@
       "timestamp": "07:32"
     },
     {
-      "note": "散裝航運兩檔代表個股同音誤辨",
-      "raw_term": "域名星星",
-      "suspected_term": "裕民（2606）、新興（2605）",
-      "timestamp": "08:06"
-    },
-    {
-      "note": "指台股加權指數摸上 15,000 點",
-      "raw_term": "萬物",
-      "suspected_term": "萬五（15,000 點）",
-      "timestamp": "10:34"
-    },
-    {
-      "note": "比特幣挖礦顯卡概念股同音誤辨",
-      "raw_term": "漢訊",
-      "suspected_term": "撼訊（6150）",
-      "timestamp": "15:52"
-    },
-    {
-      "note": "全球規模最大日本被動元件廠同音與拼字誤辨",
-      "raw_term": "春田Morata",
-      "suspected_term": "村田（Murata）",
-      "timestamp": "16:15"
-    },
-    {
-      "note": "被動元件產業規模僅次於村田的韓系大廠 Samsung Electro-Mechanics",
-      "raw_term": "SAMCO",
-      "suspected_term": "SEMCO（三星電機）",
-      "timestamp": "16:18"
-    },
-    {
-      "note": "日本被動元件大廠同音誤辨",
-      "raw_term": "太陽優電",
-      "suspected_term": "太陽誘電（Taiyo Yuden）",
-      "timestamp": "16:19"
-    },
-    {
       "note": "2018 年國巨崩跌新聞事件上下文同音誤辨",
       "raw_term": "輪輪悲劇",
       "suspected_term": "人倫悲劇 / 倫常悲劇",
       "timestamp": "20:15"
-    },
-    {
-      "note": "被動元件廠禾伸堂於 2000 年網路泡沫創高價之歷史案例",
-      "raw_term": "何生堂",
-      "suspected_term": "禾伸堂（3026）",
-      "timestamp": "20:54"
-    },
-    {
-      "note": "比喻景氣熱時一窩蜂擴產導致供過於求的台灣常見俗語",
-      "raw_term": "強重高利貸",
-      "suspected_term": "搶種高麗菜",
-      "timestamp": "21:14"
-    },
-    {
-      "note": "Netflix 創辦人著作《No Rules Rules》（零規則）之同音誤辨",
-      "raw_term": "林規哲Netflix的Rick Hastings",
-      "suspected_term": "《零規則》Reed Hastings",
-      "timestamp": "23:59"
-    },
-    {
-      "note": "《什麼才是經營最難的事》作者姓名誤辨",
-      "raw_term": "Ben Holloway",
-      "suspected_term": "Ben Horowitz",
-      "timestamp": "24:22"
-    },
-    {
-      "note": "多處低信心提示出現（如 [25:08]、[26:45]），均為聽眾對主持人「癌大」的稱呼誤辨",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "25:08"
-    },
-    {
-      "note": "追蹤台灣大盤指數的代表性 ETF 同音誤辨",
-      "raw_term": "0150",
-      "suspected_term": "0050（元大台灣50）",
-      "timestamp": "25:34"
     },
     {
       "note": "語境為期貨槓桿過大遇到極端波動遭券商處置斷頭",
@@ -190,24 +100,6 @@
       "raw_term": "喬威 奇蹟",
       "suspected_term": "僑威（3078）、啟碁（6285）",
       "timestamp": "29:02"
-    },
-    {
-      "note": "低信心提示 [30:35]「金(0.199)」，上下文為台積電旗下後端封測廠精材",
-      "raw_term": "金財",
-      "suspected_term": "精材（3374）",
-      "timestamp": "30:35"
-    },
-    {
-      "note": "台積電旗下矽智財（IP）設計服務廠同音誤辨",
-      "raw_term": "希致財產創意",
-      "suspected_term": "矽智財廠創意（3443）",
-      "timestamp": "30:17"
-    },
-    {
-      "note": "當時網路盛行之智能合約矩陣資金盤項目音譯誤辨",
-      "raw_term": "for such",
-      "suspected_term": "Forsage",
-      "timestamp": "35:23"
     }
   ],
   "sections": [

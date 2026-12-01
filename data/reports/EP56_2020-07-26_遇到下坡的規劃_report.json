@@ -76,46 +76,16 @@
   ],
   "review_terms": [
     {
-      "note": "前文提及開了一個 eToro 帳號，後段「沒有拿鮪魚的錢、我是鮪魚的 Affiliate」語音極可能為 eToro 誤聽。",
-      "raw_term": "鮪魚",
-      "suspected_term": "eToro",
-      "timestamp": "[06:48]"
-    },
-    {
-      "note": "談論 Microsoft 雲端部門 YoY 成長從 61% 降至 50% 時，ASR 將微軟雲端品牌 Azure 誤聽為 As you were（[17:50]）及 Edgar（[18:04]）。",
-      "raw_term": "As you were / Edgar",
-      "suspected_term": "Azure",
-      "timestamp": "[17:50]"
-    },
-    {
-      "note": "列舉含台積電的台股指數 ETF（0050、006208、0069、00850），疑似漏聽末碼而指富邦公司治理（00692）。",
-      "raw_term": "0069",
-      "suspected_term": "00692",
-      "timestamp": "[21:03]"
-    },
-    {
       "note": "提及「以我之前肥累的操作我有去參與過經營權之爭」，屬同音誤辨，需人工回聽確認原詞。",
       "raw_term": "肥累",
       "suspected_term": "待確認（可能為早期操作代稱或口誤）",
       "timestamp": "[27:15]"
     },
     {
-      "note": "產業研究語境中提到「研究系之後又出現新的突破生化傢」，依半導體材料演進語境推斷為「矽」與「砷化鎵」。",
-      "raw_term": "系 / 生化傢",
-      "suspected_term": "矽 / 砷化鎵",
-      "timestamp": "[32:43]"
-    },
-    {
       "note": "聽眾提及 6 月初以來買進中天等生技飆股重傷，指 2020 年中台股生技股「天國一輝」（中天、杏國、合一、杏輝）及「妖股」之誤聽；「永世」確切原詞建議回聽確認。",
       "raw_term": "永世天國一回 / 腰骨",
       "suspected_term": "天國一輝 / 妖股",
       "timestamp": "[35:38]"
-    },
-    {
-      "note": "與台積電相關公司創意並列，且描述一兩年前在 40 幾塊買進後漲到 100 多塊，依語境高度確定為台積電相關封測廠「精材」。",
-      "raw_term": "精彩 / 金財",
-      "suspected_term": "精材 (3374)",
-      "timestamp": "[36:35]"
     }
   ],
   "sections": [

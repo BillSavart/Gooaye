@@ -86,88 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "台灣募資平台名稱，Moft 預購管道之 ASR 同音誤聽",
-      "raw_term": "喆喆平台",
-      "suspected_term": "嘖嘖平台（zeczec）",
-      "timestamp": "[00:50]"
-    },
-    {
-      "note": "與台積電、聯發科並列作為大型/高價科技權值股代表，ASR 同音誤聽",
-      "raw_term": "杏華，微影",
-      "suspected_term": "信驊（5274）、緯穎（6669）",
-      "timestamp": "[01:47]"
-    },
-    {
-      "note": "半導體科技股討論段落，指從谷底翻倍之標的，ASR 同音誤聽",
-      "raw_term": "連永",
-      "suspected_term": "聯詠（3034）",
-      "timestamp": "[03:11]"
-    },
-    {
-      "note": "興櫃/上市櫃募資配售用語（同 [18:39]「尋價圈」），ASR 同音誤聽",
-      "raw_term": "尋價權",
-      "suspected_term": "詢價圈",
-      "timestamp": "[06:28]"
-    },
-    {
-      "note": "奧利資本公開信提及之投資項目（同 [15:47]「攔籌股」），ASR 同音誤聽",
-      "raw_term": "燃酬股",
-      "suspected_term": "藍籌股",
-      "timestamp": "[11:46]"
-    },
-    {
-      "note": "形容取得詢價圈額度需有特殊人脈關係，ASR 音近誤聽",
-      "raw_term": "黃金國旗",
-      "suspected_term": "皇親國戚",
-      "timestamp": "[18:45]"
-    },
-    {
-      "note": "詐騙公司用來包裝項目的英文簡介手冊與宣傳單，ASR 拼寫誤辨",
-      "raw_term": "Broadshare / Liflet",
-      "suspected_term": "brochure / leaflet",
-      "timestamp": "[20:09]"
-    },
-    {
-      "note": "冰島知名樂團，與 Of Monsters and Men 並舉",
-      "raw_term": "Siga Rose",
-      "suspected_term": "Sigur Rós",
-      "timestamp": "[28:18]"
-    },
-    {
       "note": "QA 聽眾提及「千禧姐有提到今年會看臺X店跟臺達店」，無法從上下文 100% 確定原詞，建議人工回聽確認",
       "raw_term": "千禧姐",
       "suspected_term": "待確認人名或節目名稱",
       "timestamp": "[30:01]"
-    },
-    {
-      "note": "ASR 低信心遮罩詞（低信心詞: X），與台達電並舉討論權值股，高度推測為台積電",
-      "raw_term": "臺X店",
-      "suspected_term": "台積電（2330）",
-      "timestamp": "[30:04]"
-    },
-    {
-      "note": "ASR 低信心詞，結合後續電源、車用電子與 MLCC 描述可確定為台達電",
-      "raw_term": "臺達店",
-      "suspected_term": "台達電（2308）",
-      "timestamp": "[30:04]"
-    },
-    {
-      "note": "與台達電同屬能源與車用功率半導體/二極體族群，ASR 同音誤聽",
-      "raw_term": "臺瓣，強茂，德維",
-      "suspected_term": "台半（5425）、強茂（2481）、德微（3675）",
-      "timestamp": "[31:55]"
-    },
-    {
-      "note": "ASR 低信心詞（H 信心度 0.0），承接前句波克夏 A/B 股說明，應為 BRK 或 Berkshire Hathaway",
-      "raw_term": "BHW",
-      "suspected_term": "BRK（波克夏海瑟威）",
-      "timestamp": "[34:39]"
-    },
-    {
-      "note": "美國饒舌歌手 Kendrick Lamar 及其專輯《DAMN.》，ASR 拼寫誤辨",
-      "raw_term": "Candry Lamar的Dame",
-      "suspected_term": "Kendrick Lamar 的《DAMN.》",
-      "timestamp": "[40:00]"
     }
   ],
   "sections": [

@@ -86,88 +86,16 @@
   ],
   "review_terms": [
     {
-      "note": "應為日本「兵庫」縣（134 年歷史老牌所在地），ASR 同音誤辨為「冰庫」。",
-      "raw_term": "冰庫",
-      "suspected_term": "兵庫",
-      "timestamp": "[00:08]"
-    },
-    {
       "note": "應為洗顏產品名稱「水凝光洗顏蒟蒻海綿」與「洗顏毛孔蒟蒻片」，「天宗」為「田中」，「連語機」為「臉與肌」。另姊妹品牌「香絕」需確認是否為「香覺」或特定品牌用字。",
       "raw_term": "水泥光、喜鹽、蒟蒻、海綿 / 喜鹽毛屑蒟蒻片 / 天宗義和商店 / 香絕 / 連語機",
       "suspected_term": "水凝光洗顏蒟蒻海綿 / 洗顏毛孔蒟蒻片 / 田中義和商店 / 香覺 / 臉與肌",
       "timestamp": "[00:10-01:28]"
     },
     {
-      "note": "ASR 誤辨，依「歷史最大跌點／漲點」後接著「直接軋上去」語境應為「昇龍拳」，且「股會雙殺」為「股匯雙殺」。",
-      "raw_term": "生龍拳 / 股會雙殺",
-      "suspected_term": "昇龍拳 / 股匯雙殺",
-      "timestamp": "[05:05] / [06:28]"
-    },
-    {
-      "note": "依語境「指數化投資的朋友根本不用管波動，繼續做定期定額」，ASR 同音誤聽為「紫蘇花投資」。",
-      "raw_term": "紫蘇花投資",
-      "suspected_term": "指數化投資",
-      "timestamp": "[12:31]"
-    },
-    {
       "note": "主持人提及國安基金去年動用 7.6 億、當日台股成交額 2,000 多億並口述「0.002趴」；依實際數學比例 7.6 億／2,000 億應約為 0.38%（或約 0.0038 比例），可能為主持人現場口誤（把比例 0.0038 當成百分比）或 ASR 聽寫誤差，建議保留原話或回聽確認。",
       "raw_term": "0.002趴",
       "suspected_term": "約0.38%（或主持人現場口誤）",
       "timestamp": "[13:45]"
-    },
-    {
-      "note": "美銀基金經理人調查（Fund Manager Survey），ASR 誤拼為 Found；「景區循環股」為「景氣循環股」。",
-      "raw_term": "Found Manager Survey / 景區循環股",
-      "suspected_term": "Fund Manager Survey / 景氣循環股",
-      "timestamp": "[15:09-15:23]"
-    },
-    {
-      "note": "「買乾媽」指去年市場熱捧的科技巨頭（GAMA：Google, Apple, Microsoft, Amazon）；「積高」應為「極高」。",
-      "raw_term": "積高的東西 / 買乾媽",
-      "suspected_term": "極高的東西 / 買 GAMA（科技巨頭）",
-      "timestamp": "[16:33-16:37]"
-    },
-    {
-      "note": "知名對沖基金經理人 Michael Burry（《大賣空》原型），外號為 Cassandra（卡山卓），ASR 誤辨為 Michael Bray 及卡拉三卒。",
-      "raw_term": "Michael Bray, AKA卡拉，三卒",
-      "suspected_term": "Michael Burry, AKA 卡山卓 (Cassandra)",
-      "timestamp": "[17:23] / [19:30]"
-    },
-    {
-      "note": "知名價值投資人 Mohnish Pabrai，於 2021 Q1 大買阿里巴巴約佔其美股投資組合 14%，ASR 誤辨為 Monich Public。",
-      "raw_term": "Monich Public",
-      "suspected_term": "Mohnish Pabrai",
-      "timestamp": "[18:03]"
-    },
-    {
-      "note": "低信心提示詞（實: 0.064）。前文整段都在談美國機構「13F 報告」勿當跟單依據，ASR 同音誤辨為「實戰案」。",
-      "raw_term": "實戰案",
-      "suspected_term": "13F 報告",
-      "timestamp": "[19:21]"
-    },
-    {
-      "note": "語境為 Michael Burry 當年放空次級房貸與現在放空台股／長債之對比，ASR 誤辨為「刺激防彈」及「泰國」。",
-      "raw_term": "刺激防彈 / 泰國要崩盤",
-      "suspected_term": "次級房貸 / 台股要崩盤",
-      "timestamp": "[20:09] / [20:51]"
-    },
-    {
-      "note": "低信心提示詞（L: 0.003）。前文已明確提及做空長債 ETF「TLT」買 Put 與做多兩倍放空長債「TBT」，此處列舉前五大持股 2–5 順位，應為 TLT 的重複 ASR 斷裂誤辨；「兩隻表底」應為「兩支標的」。",
-      "raw_term": "TLG, LT / 兩隻表底",
-      "suspected_term": "TLT / 兩支標的",
-      "timestamp": "[21:59-22:23]"
-    },
-    {
-      "note": "語境為那斯達克大型科技股，「建亞股」應為「尖牙股」（FAANG）；「成章國」為「成長股」；「Variation Reset」應為「Valuation Reset」（估值修正／重設）。",
-      "raw_term": "建亞股 / 成章國 / Variation Reset",
-      "suspected_term": "尖牙股 / 成長股 / Valuation Reset",
-      "timestamp": "[22:13-22:48]"
-    },
-    {
-      "note": "低信心提示詞。「四直型／40型」依文意皆指台灣50等「市值型」大盤 ETF；「太弱流強」為「汰弱留強」。",
-      "raw_term": "四直型 / 40型ETF / 太弱流強",
-      "suspected_term": "市值型 / 市值型ETF / 汰弱留強",
-      "timestamp": "[25:47] / [26:59]"
     },
     {
       "note": "聽眾 ID 疑似「健鼎公司有爛主管」（台灣知名 PCB 廠健鼎科技），亦可能是同音公司「建鼎」等，無法從上下文 100% 確定原帳號用字。另「衛航機師」應為股癌主持人過往曾任職的「威航（V Air）機師」。",
@@ -186,12 +114,6 @@
       "raw_term": "TAJ7414 / 從後照進 / 正加差或是逆加差",
       "suspected_term": "聽眾 ID（待確認） / 從後照鏡 / 正價差或是逆價差",
       "timestamp": "[34:03-34:39]"
-    },
-    {
-      "note": "「付委託」為「複委託」，「低銷」為「低消」，「AIDA」為「癌大」（低信心提示詞），「秋口」為主持人愛犬 Choko。",
-      "raw_term": "付委託 / 低銷 / AIDA / 秋口",
-      "suspected_term": "複委託 / 低消 / 癌大 / Choko（秋口）",
-      "timestamp": "[37:26-38:45]"
     },
     {
       "note": "低信心提示詞（車: 0.1, A: 0.004, ID: 0.059）。「正準備車」疑為「正妹開著車」或「正準備停車」等語句缺漏誤辨；「REA」經主持人回答「是沒錯」確認為當時特斯拉車牌英文字母代號。",

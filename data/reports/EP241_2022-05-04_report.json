@@ -61,64 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "汽車門下方側裙部件，[01:13] 辨識為「側巡」、[03:07] 辨識為「車群」",
-      "raw_term": "側巡 / 車群",
-      "suspected_term": "側裙",
-      "timestamp": "01:13"
-    },
-    {
-      "note": "花蓮和平電動車充電站與觀光園區，ASR 同音誤辨",
-      "raw_term": "臺尼達卡園區",
-      "suspected_term": "台泥 DAKA 園區",
-      "timestamp": "02:49"
-    },
-    {
-      "note": "巴菲特執掌之 Berkshire Hathaway 中文音譯誤辨",
-      "raw_term": "撲克下",
-      "suspected_term": "波克夏",
-      "timestamp": "08:23"
-    },
-    {
-      "note": "Activision Blizzard 中文譯名同音誤辨",
-      "raw_term": "動勢暴雪",
-      "suspected_term": "動視暴雪",
-      "timestamp": "10:38"
-    },
-    {
-      "note": "金融市場限制放空政策之同音誤辨",
-      "raw_term": "淨空令",
-      "suspected_term": "禁空令",
-      "timestamp": "19:12"
-    },
-    {
-      "note": "融券大於融資時需支付的借券費用，前文 [20:13] 已正確辨識為「標借」",
-      "raw_term": "標籤費用",
-      "suspected_term": "標借費用",
-      "timestamp": "20:26"
-    },
-    {
-      "note": "自動抓取 Twitter 貼文程式之同音誤辨",
-      "raw_term": "爬松機器人",
-      "suspected_term": "爬蟲機器人",
-      "timestamp": "22:33"
-    },
-    {
       "note": "指數估值倍數討論，P1 應為 PE 誤辨（第一個 P1 亦可能指 Shiller PE 或 Forward PE），建議回聽確認",
       "raw_term": "P1的16，大概是Nominal P1的9",
       "suspected_term": "PE 的 16 / Nominal PE 的 9",
       "timestamp": "25:47"
-    },
-    {
-      "note": "Benchmark 知名創投家，Jeff Bezos 轉貼其關於估值倍數與 FCF 獲利品質的 4 點推文，人名音譯遭 ASR 誤辨",
-      "raw_term": "彪哥裡",
-      "suspected_term": "Bill Gurley",
-      "timestamp": "27:51"
-    },
-    {
-      "note": "估值指標縮寫誤辨，前文 [08:16] 亦曾辨識為「FOR PE」",
-      "raw_term": "4P Ratio",
-      "suspected_term": "Forward P/E Ratio",
-      "timestamp": "29:28"
     },
     {
       "note": "談及非本業、一次性之低品質獲利來源，確切用詞建議回聽確認",
@@ -139,12 +85,6 @@
       "timestamp": "38:06"
     },
     {
-      "note": "搭配 Vanguard 科技指數討論之美股 ETF，應為那斯達克 100 ETF (QQQ)",
-      "raw_term": "QQ",
-      "suspected_term": "QQQ",
-      "timestamp": "38:51"
-    },
-    {
       "note": "聽眾自我介紹開頭詞彙，疑似「聽友」、「社畜」或「資深」等語詞誤辨，無法 100% 確定",
       "raw_term": "我是十五",
       "suspected_term": "（自稱詞彙，待確認）",
@@ -155,12 +95,6 @@
       "raw_term": "一頓大炒一幾股啊",
       "suspected_term": "一頓大吵一氣之下（待確認）",
       "timestamp": "42:37"
-    },
-    {
-      "note": "ASR 低信心片段（\"聽\"(0.002)），於 [38:21]、[43:03]、[43:20] 多次將「股癌」誤辨為「骨牌」",
-      "raw_term": "骨牌",
-      "suspected_term": "股癌",
-      "timestamp": "43:03"
     },
     {
       "note": "ASR 低信心片段（\"數\"(0.004)），建議回聽確認原詞為「基金指數」、「基準指數」或其他指數",

@@ -76,52 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段 [00:00] 提示，且內文亦有「Zen有感謝祭」，應為贊助商隱形牙套品牌 Zenyum 綻雅。",
-      "raw_term": "Zenyam、戰亞",
-      "suspected_term": "Zenyum、綻雅",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "語境為二月去高雄看的演唱會藝人，對照 [13:25] 明確提及「在高雄要再看一次 Ed Sheeran」，應為語音誤辨。",
-      "raw_term": "F7人",
-      "suspected_term": "Ed Sheeran",
-      "timestamp": "03:58"
-    },
-    {
-      "note": "語境為高雄演唱會場地（軍校路旁），應為高雄世運主場館／世運場館。",
-      "raw_term": "私運倉管",
-      "suspected_term": "世運場館",
-      "timestamp": "05:18"
-    },
-    {
-      "note": "語境為計程車司機提醒高雄世運散場往哪個方向步行叫車，應為高雄楠梓區。",
-      "raw_term": "男子方向",
-      "suspected_term": "楠梓方向",
-      "timestamp": "05:58"
-    },
-    {
-      "note": "語境為新加坡與日本演唱會藝人名稱，ASR 拼寫誤差。",
-      "raw_term": "Manskin / Terra Swift",
-      "suspected_term": "Måneskin / Taylor Swift",
-      "timestamp": "13:25"
-    },
-    {
       "note": "同 [40:13]「爵士大反彈」，形容大盤強勢反彈的口語用法，建議回聽確認原詞。",
       "raw_term": "爵士大噴",
       "suspected_term": "絕世大噴（或強勢大噴）",
       "timestamp": "15:23"
-    },
-    {
-      "note": "語境為韓國廠商率先開發、美光跟進的最新記憶體模組規格，應為 LPCAMM。",
-      "raw_term": "LPCMM",
-      "suspected_term": "LPCAMM",
-      "timestamp": "22:43"
-    },
-    {
-      "note": "語境為小型公司透過併購帶動後續 18 個月營收年增，同音誤辨為「返鄉」。",
-      "raw_term": "返鄉併購",
-      "suspected_term": "反向併購",
-      "timestamp": "30:42"
     },
     {
       "note": "ASR 低信心片段 [40:45] 提示（Lab 0.009, GG 0.006），為 QA 提問聽眾暱稱，待確認實際拼寫。",
@@ -134,12 +92,6 @@
       "raw_term": "Cosign",
       "suspected_term": "口令／喚醒詞（如 OK Google）",
       "timestamp": "45:30"
-    },
-    {
-      "note": "ASR 低信心片段 [51:46] 提示，語境為銀行行員向大額存款戶推銷金融商品，應為「理專」。",
-      "raw_term": "離磚",
-      "suspected_term": "理專",
-      "timestamp": "51:46"
     }
   ],
   "sections": [

@@ -113,28 +113,10 @@
       "timestamp": "[09:19]"
     },
     {
-      "note": "依收藏卡片、PSA/BGS 鑑定與日本買取價語境推斷為「遊戲王卡」，原詞誤寫為網卡。",
-      "raw_term": "遊戲網卡",
-      "suspected_term": "遊戲王卡",
-      "timestamp": "[09:42]"
-    },
-    {
       "note": "日本網拍與二手交易平台，Rakuma 與 Mercari（後段亦辨識為 Mockery）並稱，「Wi-Fi」疑似為 Yahoo 拍賣（Y拍）之 ASR 誤聽，建議回聽確認。",
       "raw_term": "Wi-Fi / Makari (Mockery)",
       "suspected_term": "Y拍 (Yahoo拍賣) / Mercari",
       "timestamp": "[10:23]"
-    },
-    {
-      "note": "低信心片段提示「謠傳嘛」，結合輝達 H100 與 AMD MI300 GPU 板卡供應鏈及 [16:04] 緊接提及「緯創」，應指鴻海旗下「鴻佰」與「緯創」。",
-      "raw_term": "紅白跟謠傳",
-      "suspected_term": "鴻佰跟緯創",
-      "timestamp": "[15:52]"
-    },
-    {
-      "note": "上下文緊接中文「華擎」，應為華擎科技英文名稱 ASRock。",
-      "raw_term": "SROCK",
-      "suspected_term": "ASRock (華擎)",
-      "timestamp": "[16:40]"
     },
     {
       "note": "在 AMD ABF 載板最大受惠日商語境中出現，極可能為日本載板龍頭「Ibiden（揖斐電）」遭 ASR 誤聽為財務術語 EBITDA，建議回聽確認。",
@@ -143,52 +125,16 @@
       "timestamp": "[17:17]"
     },
     {
-      "note": "在先進封裝機台與載板製程語境中，分別應為「CoWoS」與「濕製程」。",
-      "raw_term": "KOWAS / 施市製程",
-      "suspected_term": "CoWoS / 濕製程",
-      "timestamp": "[17:20]"
-    },
-    {
-      "note": "依散熱冷板語境與 [18:12] 主持人玩樂團 Coldplay 諧音梗可知原意為「cold plate（冷板）」。",
-      "raw_term": "酷玩那個 cold plate / co-play",
-      "suspected_term": "Coldplay / cold plate (冷板)",
-      "timestamp": "[18:12] / [22:27]"
-    },
-    {
-      "note": "在 MGX 水冷冷板供應商語境中應為散熱模組廠「雙鴻」。",
-      "raw_term": "雙紅",
-      "suspected_term": "雙鴻",
-      "timestamp": "[18:20]"
-    },
-    {
-      "note": "依將伺服器泡進液體、單相與雙相 3M 氟化液語境，應為「浸沒式液冷」（亦含 [22:28] 低信心片段）。",
-      "raw_term": "靜默式的夜冷 / 季末式的夜冷",
-      "suspected_term": "浸沒式液冷",
-      "timestamp": "[19:03] / [21:43] / [22:28]"
+      "note": "此處在談水冷散熱方案。",
+      "raw_term": "co-play",
+      "suspected_term": "cold plate（冷板）",
+      "timestamp": "[22:22]"
     },
     {
       "note": "對標輝達 CUDA 的 AMD GPU 軟體平台，應為「ROCm」，建議回聽確認發音。",
       "raw_term": "RCM",
       "suspected_term": "ROCm",
       "timestamp": "[26:12]"
-    },
-    {
-      "note": "[35:15] 低信心片段提示；結合「全球頭等債」、「608」與退休配置語境，應為「待退小韭菜」、「006208」與「全球投等債」。",
-      "raw_term": "帶退小韭菜 / 608 / 全球頭等債",
-      "suspected_term": "待退小韭菜 / 006208 / 全球投等債",
-      "timestamp": "[35:15] / [35:29]"
-    },
-    {
-      "note": "[39:25] 低信心片段提示；依前段聽眾提問「追蹤停損」，應為「Trailing Stop」。",
-      "raw_term": "Trading Stop",
-      "suspected_term": "Trailing Stop (追蹤停損)",
-      "timestamp": "[39:25]"
-    },
-    {
-      "note": "[46:54] 低信心片段提示；為聽眾對主持人「癌大」之稱呼誤辨，全集亦多次誤作「挨大」「愛大」「來大」。",
-      "raw_term": "AIDA / 挨大 / 愛大 / 來大",
-      "suspected_term": "癌大",
-      "timestamp": "[46:54]"
     }
   ],
   "sections": [

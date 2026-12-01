@@ -66,70 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商遊戲名稱，全文多次出現，疑為種菜手遊「瘋種菜」之同音誤辨，建議核對官方名稱。",
-      "raw_term": "風仲菜",
-      "suspected_term": "瘋種菜",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "與牧場物語、開心農場並列的早期數位種菜遊戲，結合 ASR 低信心詞，應為《Hay Day》（卡通農場）。",
-      "raw_term": "黑Day / 黑的",
+      "note": "此處再次談到早期農場遊戲，仍需核對原詞。",
+      "raw_term": "黑的",
       "suspected_term": "Hay Day（卡通農場）",
-      "timestamp": "[00:05]"
-    },
-    {
-      "note": "疫情取消台灣演出的知名女歌手。",
-      "raw_term": "Bea Eilish",
-      "suspected_term": "Billie Eilish（怪奇比莉）",
-      "timestamp": "[01:18]"
-    },
-    {
-      "note": "語境為疫情取消的電影配樂音樂會或演出，前半疑為「好萊塢...」，後半疑為配樂大師 Hans Zimmer（漢斯季默）。",
-      "raw_term": "好萊溫孝司和Simmer",
-      "suspected_term": "好萊塢電影配樂 / Hans Zimmer（漢斯季默）",
-      "timestamp": "[01:22]"
-    },
-    {
-      "note": "《火焰之舞》知名舞者與創辦人。",
-      "raw_term": "麥克弗萊迪",
-      "suspected_term": "Michael Flatley（麥可佛萊利）",
-      "timestamp": "[02:45]"
-    },
-    {
-      "note": "三大男高音之一，提及來台演唱後逝世，應為帕華洛帝。",
-      "raw_term": "Poverty",
-      "suspected_term": "Pavarotti（帕華洛帝）",
-      "timestamp": "[03:26]"
-    },
-    {
-      "note": "ASR 低信心片段與多處音近誤辨，依上下文明確指大數據公司 Palantir (PLTR) 及美股放空機構香櫞研究 (Citron Research)。",
-      "raw_term": "Penalty / Pantheon / Parentier / 香園 Side Tron",
-      "suspected_term": "Palantir / 香櫞 Citron Research",
-      "timestamp": "[11:46]"
-    },
-    {
-      "note": "語境為遭做空機構放空反被軋空五倍不止的中概股 JKS。",
-      "raw_term": "建科能源 JKS",
-      "suspected_term": "晶科能源 JKS",
-      "timestamp": "[12:35]"
-    },
-    {
-      "note": "語境為高估值個股排行榜的口語說法，疑為同音誤辨。",
-      "raw_term": "冰氣榜",
-      "suspected_term": "兵器榜",
-      "timestamp": "[14:10]"
-    },
-    {
-      "note": "語境為美股疫情受惠飛輪健身器材品牌。",
-      "raw_term": "Paliton",
-      "suspected_term": "Peloton (PTON)",
-      "timestamp": "[26:05]"
-    },
-    {
-      "note": "聽眾找到音樂同好，ASR 同音誤辨為人名。",
-      "raw_term": "童文成",
-      "suspected_term": "同溫層",
-      "timestamp": "[26:45]"
+      "timestamp": "[09:49], [09:50]"
     },
     {
       "note": "主持人補充「股癌人生」之實際用字與念法差異，建議回聽確認歌單原始命名。",
@@ -142,30 +82,6 @@
       "raw_term": "七八玉砍殺",
       "suspected_term": "2B 砍殺 / 動作砍殺遊戲",
       "timestamp": "[28:48]"
-    },
-    {
-      "note": "聽眾推薦歌曲之歌手名，ASR 將英文字母拆解成中文諧音。",
-      "raw_term": "ZAY第一的 WALK THROUGH THE FIRE",
-      "suspected_term": "ZAYDE WØLF - Walk Through the Fire",
-      "timestamp": "[32:36]"
-    },
-    {
-      "note": "ASR 低信心提示片段，依語境為聽眾對主持人稱呼「癌大」，以及與《Cyberpunk 2077》聯名推出的 T-shirt。",
-      "raw_term": "國愛委員會T / 國愛黑屌T / 愛大 / Aida",
-      "suspected_term": "股癌委員會T / 股癌黑屌T / 癌大",
-      "timestamp": "[33:30]"
-    },
-    {
-      "note": "ASR 低信心提示，應為聽眾 ID「蘆洲龍翔」。",
-      "raw_term": "盧洲龍翔",
-      "suspected_term": "蘆洲龍翔",
-      "timestamp": "[39:36]"
-    },
-    {
-      "note": "語境為在長輩面前播到粗俗用語，疑為台語「講啥小／講笑」之音近詞。",
-      "raw_term": "爪小",
-      "suspected_term": "講啥小 / 講笑（台語）",
-      "timestamp": "[40:20]"
     }
   ],
   "sections": [

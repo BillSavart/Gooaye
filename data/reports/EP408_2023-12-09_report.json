@@ -82,76 +82,16 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "語境為先前讀短線財報時曾崩跌 10% 後創新高的美股 AI 伺服器相關標的，推測為 Celestica (CLS)。",
-      "raw_term": "Celestical",
-      "suspected_term": "Celestica (CLS)",
-      "timestamp": "[09:27]"
-    },
-    {
-      "note": "語境為 AMD 在 AI 晶片上與輝達 CUDA 相比的軟體生態弱項，由科技巨頭協助彌平差距，高度推測為 AMD ROCm 軟體平台。",
-      "raw_term": "Rocket",
-      "suspected_term": "ROCm",
-      "timestamp": "[11:38]"
-    },
-    {
       "note": "語境為列舉 AMD MI300X 最大客戶「除了 Mainstream、美國國防部跟微軟之外，還有 Oracle」，推測可能是 Meta 或 Mistral AI 等客戶之 ASR 誤聽，無法百分之百確定。",
       "raw_term": "Mainstream",
       "suspected_term": "Meta 或 Mistral AI",
       "timestamp": "[12:40]"
     },
     {
-      "note": "語境為後段測試封裝廠（搭配日月光），應為京元電 (2449) 之同音誤辨。",
-      "raw_term": "晶圓電",
-      "suspected_term": "京元電 (2449)",
-      "timestamp": "[20:00]"
-    },
-    {
-      "note": "語境為載板三雄、高階載板與日本/奧地利載板廠，「新星」應為欣興 (3037)、「Ibidem」應為 Ibiden（揖斐電）、「IT載板」可能為 IC 載板或 ABF 載板。",
-      "raw_term": "新星 / IT載板 / Ibidem",
-      "suspected_term": "欣興 / IC(ABF)載板 / Ibiden",
-      "timestamp": "[20:15]"
-    },
-    {
-      "note": "語境為 AI 伺服器基板組裝，「Universal Baseball」應為 Universal Baseboard (UBB)，「紅白」應為鴻海旗下鴻佰。",
-      "raw_term": "Universal Baseball / 紅白",
-      "suspected_term": "Universal Baseboard (UBB) / 鴻佰",
-      "timestamp": "[20:30]"
-    },
-    {
-      "note": "語境為「網銀要跑去收智慣」引發的「金雲泉大戰」，應為網銀國際收購智冠 (5478) 引起的經營權大戰。",
-      "raw_term": "智慣 / 金雲泉大戰",
-      "suspected_term": "智冠 / 經營權大戰",
-      "timestamp": "[22:55]"
-    },
-    {
-      "note": "[24:37] 為低信心片段提示詞，語境為年複合成長率，確定指 CAGR（50% 上修至 70%）。",
-      "raw_term": "Kager",
-      "suspected_term": "CAGR",
-      "timestamp": "[23:35]"
-    },
-    {
       "note": "語境為討論 SK Hynix 與 Samsung 明年產量（約 400 萬顆 Cube，扣良率剩 200-240 萬顆），前文剛提過 SK Hynix，此處代稱音近「像這邊」，建議回聽確認是指三星或 Hynix。",
       "raw_term": "像這邊",
       "suspected_term": "三星 (Samsung) 或海力士 (Hynix)",
       "timestamp": "[26:10]"
-    },
-    {
-      "note": "語境為「在打 GTA6 諾亞走過來說：遊戲喵喵跟老婆叫你去洗碗」，且位於低信心片段提示，推測為聽眾名字「諾亞」或小孩名與「遊戲、貓貓/小孩跟老婆」之連讀誤聽。",
-      "raw_term": "諾亞 / 遊戲喵喵",
-      "suspected_term": "遊戲、小孩/貓咪與老婆",
-      "timestamp": "[38:55]"
-    },
-    {
-      "note": "位於低信心片段提示 [39:53]，為聽眾暱稱，推測可能為台中「豐原史瑞克」。",
-      "raw_term": "風元史瑞克",
-      "suspected_term": "豐原史瑞克",
-      "timestamp": "[39:53]"
-    },
-    {
-      "note": "位於低信心片段提示 [41:47]，即主持人習慣稱呼內線消息的「內褲線」。",
-      "raw_term": "內枯線",
-      "suspected_term": "內褲線（內線）",
-      "timestamp": "[41:47]"
     },
     {
       "note": "語境為 GPU 導入 IPC 做 10~100 台客製化小案，「這種十哥看不上的小案子」，推測為「伺服器大廠」或代工「四哥/五哥」之誤辨，建議回聽確認。",

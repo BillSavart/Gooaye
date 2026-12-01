@@ -122,58 +122,10 @@
       "timestamp": "00:00"
     },
     {
-      "note": "低信心詞彙「包(0.215)」，結合優惠折扣語境應為「八折 / 8折」",
-      "raw_term": "包折",
-      "suspected_term": "8折（八折）",
-      "timestamp": "00:39"
-    },
-    {
-      "note": "低信心詞彙「C(0.007)」，結合後續 embedding、open book 與 LLM 減少幻覺語境，確定指檢索增強生成 RAG",
-      "raw_term": "RAC",
-      "suspected_term": "RAG",
-      "timestamp": "05:48"
-    },
-    {
       "note": "聯發科自研繁中大模型系列極可能為 Breeze，但亦可能為內部模型代號，需回聽確認",
       "raw_term": "Brixie",
       "suspected_term": "Breeze",
       "timestamp": "17:19"
-    },
-    {
-      "note": "語境並列各家 LLM（GPT、Gemini、Claude 3），08:28 的 Mistro 與 17:27 的 Mistralog 皆應為 Mistral",
-      "raw_term": "Mistralog / Mistro",
-      "suspected_term": "Mistral",
-      "timestamp": "17:27"
-    },
-    {
-      "note": "語境為各大 LLM 模型供應商，應為 Anthropic Claude 3（08:25 亦辨識為 Cloud）",
-      "raw_term": "Enthropic Cloud 3",
-      "suspected_term": "Anthropic Claude 3",
-      "timestamp": "17:27"
-    },
-    {
-      "note": "指 NVIDIA GB200 機櫃架構，後段 29:04 亦辨識為 Oberon",
-      "raw_term": "Operon",
-      "suspected_term": "Oberon",
-      "timestamp": "18:03"
-    },
-    {
-      "note": "供應鏈語境中與各零組件廠商名單並列，應為物料清單 BOM list",
-      "raw_term": "BOMBDIS",
-      "suspected_term": "BOM list",
-      "timestamp": "28:18"
-    },
-    {
-      "note": "指鴻海集團旗下鴻佰科技 Ingrasys，ASR 拼寫有誤差",
-      "raw_term": "Ingresys",
-      "suspected_term": "Ingrasys（鴻佰科技）",
-      "timestamp": "29:54"
-    },
-    {
-      "note": "晶圓代工語境且指代 NVIDIA 先進製程合作夥伴，應為台積電 TSMC",
-      "raw_term": "TSN",
-      "suspected_term": "TSMC（台積電）",
-      "timestamp": "30:11"
     },
     {
       "note": "低信心詞彙（il/H 信心度低），為聽眾英文署名，無法由上下文 100% 確認正確拼法",

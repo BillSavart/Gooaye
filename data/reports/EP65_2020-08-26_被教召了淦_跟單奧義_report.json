@@ -87,58 +87,16 @@
       "timestamp": "[06:14]"
     },
     {
-      "note": "專有名詞拼寫誤辨，實為「Payment for Order Flow」（訂單流回饋／下單回饋金）。",
-      "raw_term": "Payment for Older Flow",
-      "suspected_term": "Payment for Order Flow",
-      "timestamp": "[09:22]"
-    },
-    {
-      "note": "美股高頻交易與暗池做市商名稱誤辨，搭配 Citadel 語境應為「Virtu (Virtu Financial)」。",
-      "raw_term": "Virtual",
-      "suspected_term": "Virtu Financial",
-      "timestamp": "[13:20]"
-    },
-    {
       "note": "兩處皆指主持人六月底開設的「eToro」公開示範帳號，不確定為口語戲稱或 ASR 誤聽（因 [15:52] 有明確辨識出 eToro），建議保留確認。",
       "raw_term": "鮪魚",
       "suspected_term": "eToro（或主持人戲稱）",
       "timestamp": "[15:25]、[20:43]"
     },
     {
-      "note": "美股軍工企業名稱拼寫誤辨，應為「Raytheon Technologies」（雷神技術，現 RTX）。",
-      "raw_term": "Ratian Technologies",
-      "suspected_term": "Raytheon Technologies",
-      "timestamp": "[20:59]"
-    },
-    {
-      "note": "搭配台股代號 6285 與網通族群語境，應為網通廠「啟碁科技（6285）」。",
-      "raw_term": "奇蹟科技 6285",
-      "suspected_term": "啟碁科技 (6285)",
-      "timestamp": "[25:56]"
-    },
-    {
       "note": "低信心詞彙（打 0.045），前文為「打強心針打上癮」，疑似「越打越上癮」或「假打假上癮」之口誤／ASR 誤辨，無法 100% 確定原詞。",
       "raw_term": "夾打夾上癮",
       "suspected_term": "越打越上癮（或口誤）",
       "timestamp": "[29:43]"
-    },
-    {
-      "note": "低信心詞彙（A 0.066、I 0.03），依聽眾提問語境皆為對主持人的稱呼「癌大」。",
-      "raw_term": "AIDA / Ida",
-      "suspected_term": "癌大",
-      "timestamp": "[32:45]、[37:22]"
-    },
-    {
-      "note": " Podcast 硬體（耳機、麥克風）供應鏈語境，應為「聲學元件」。",
-      "raw_term": "升學元件",
-      "suspected_term": "聲學元件",
-      "timestamp": "[35:54]"
-    },
-    {
-      "note": "低信心詞彙（所 0.013），對應英文 retail investor，應為「散戶投資人」。",
-      "raw_term": "閃過投資人",
-      "suspected_term": "散戶投資人",
-      "timestamp": "[37:54]"
     },
     {
       "note": "語境為聽眾經歷 8/20 大跌隔天反彈後回到賺錢狀態，ASR 誤辨成「逛全年」，無法從上下文 100% 確定原詞（可能為「賺錢」或「正報酬」）。",

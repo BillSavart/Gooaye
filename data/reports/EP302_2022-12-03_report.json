@@ -81,58 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 將主持人暱稱「主委」辨識為「諸位」，語境為 Vana Candles 業配推薦。",
-      "raw_term": "諸位",
-      "suspected_term": "主委",
-      "timestamp": "[00:58]"
-    },
-    {
       "note": "主委常用口語（源自台語「囂俳／昂聲」），指高調臭屁或對人嗆聲。",
       "raw_term": "昂霞",
       "suspected_term": "囂張／昂聲（台語）",
       "timestamp": "[01:41]"
-    },
-    {
-      "note": "寶可夢舊譯名「巴大蝴」與新版官方譯名「巴大蝶」之同音誤辨；[04:32]「生氣寶貝」亦為「神奇寶貝」之誤辨。",
-      "raw_term": "八大虎 / 八大蝶",
-      "suspected_term": "巴大蝴 / 巴大蝶",
-      "timestamp": "[03:27]"
-    },
-    {
-      "note": "ASR 同音誤辨，語境為美國盤前 NQ 下跌與台指期夜盤走勢。",
-      "raw_term": "臺紙期",
-      "suspected_term": "台指期",
-      "timestamp": "[06:30]"
-    },
-    {
-      "note": "財經俗語同音誤辨，指利多當利空解讀、利空當利多解讀。",
-      "raw_term": "喜事商辦、商事喜辦",
-      "suspected_term": "喜事喪辦、喪事喜辦",
-      "timestamp": "[06:41]"
-    },
-    {
-      "note": "與巴菲特並列之著名投資大師應為 Peter Lynch（彼得·林區）。",
-      "raw_term": "Pier Lynch",
-      "suspected_term": "Peter Lynch（彼得·林區）",
-      "timestamp": "[08:06]"
-    },
-    {
-      "note": "低信心詞段落，接續 Black Friday 消費季之後的下一個重要銷售檔期「中國新年」，疑似口語簡稱 CNY（Chinese New Year）被辨識為 CM。",
-      "raw_term": "CM",
-      "suspected_term": "CNY（農曆新年）",
-      "timestamp": "[09:54]"
-    },
-    {
-      "note": "2000 年網路泡沫（dot-com bubble）之音譯誤寫。",
-      "raw_term": "打抗泡沫",
-      "suspected_term": "dot-com 泡沫（網路泡沫）",
-      "timestamp": "[11:06]"
-    },
-    {
-      "note": "保險業財務指標 RBC 之中文全稱應為「資本適足率」；同段 [15:30]「韌裂回沖」應為「認列回沖」。",
-      "raw_term": "資本氏族率",
-      "suspected_term": "資本適足率（RBC）",
-      "timestamp": "[15:24]"
     },
     {
       "note": "語境為「融資有些是大戶，類似那種高品種的」，疑指台股主力常用之「丙種（墊款）」或「高頻（交易）」，建議人工回聽確認原詞。",
@@ -141,46 +93,10 @@
       "timestamp": "[16:33]"
     },
     {
-      "note": "美股農產品與商品期貨 ETF 代號同音誤辨，分別對應黃豆 SOYB、玉米 CORN、小麥 WEAT。",
-      "raw_term": "SOIB、CRN、WHET",
-      "suspected_term": "SOYB、CORN、WEAT",
-      "timestamp": "[23:10]"
-    },
-    {
-      "note": "語境為「空原油的 SEO」，對應 ProShares 兩倍放空原油 ETF「SCO」。",
-      "raw_term": "SEO",
-      "suspected_term": "SCO",
-      "timestamp": "[23:19]"
-    },
-    {
       "note": "與 UVXY、SVXY、VIXY 並列之波動率期貨 ETF，美股無 SIXY 此檔熱門標的，疑為 VIXM、VXX、ZIV 或主持人連唸時口誤／ASR 誤聽，需回聽確認。",
       "raw_term": "SIXY",
       "suspected_term": "VIXM／VXX／ZIV（待確認）",
       "timestamp": "[23:26]"
-    },
-    {
-      "note": "低信心片段數字與同音字誤辨，意指遛狗不撿狗大便。",
-      "raw_term": "6狗不食狗便",
-      "suspected_term": "遛狗不拾狗便",
-      "timestamp": "[26:53]"
-    },
-    {
-      "note": "低信心詞彙且整段 Q&A 反覆將主持人稱謂「癌大」誤辨為 AIDA、艾大、海大、捱打。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "[31:29]"
-    },
-    {
-      "note": "語境指台北士林北投區新建案區域，一般正式簡稱為「北士科」（北投士林科技園區），可能為聽眾或主持人倒裝簡稱。",
-      "raw_term": "士北科",
-      "suspected_term": "北士科（北投士林科技園區）",
-      "timestamp": "[38:38]"
-    },
-    {
-      "note": "低信心片段接續提及的台南知名小吃「阿堂鹹粥」之同音誤辨。",
-      "raw_term": "阿堂賢州",
-      "suspected_term": "阿堂鹹粥",
-      "timestamp": "[48:45]"
     }
   ],
   "sections": [

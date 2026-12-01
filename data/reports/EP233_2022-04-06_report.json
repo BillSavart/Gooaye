@@ -81,40 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "開頭業配義大利嬰幼兒安全座椅品牌「CHICCO」，ASR 將品牌讀音連帶誤辨為 CHICCO KIKO / KIKO（並伴隨低信心詞）。",
-      "raw_term": "CHICCO KIKO / KIKO",
-      "suspected_term": "CHICCO",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "歐盟嬰幼兒汽車安全座椅最新認證標準名稱。",
-      "raw_term": "ECER129-03i SIZE",
-      "suspected_term": "ECE R129/03 i-Size",
-      "timestamp": "[00:18]"
-    },
-    {
-      "note": "前文 [00:14] 介紹安全座椅型號為 C3（360 度旋轉），此處疑似將 C3 讀音誤聽為 C-FREE。",
-      "raw_term": "KIKO C-FREE",
-      "suspected_term": "CHICCO C3",
-      "timestamp": "[00:46]"
-    },
-    {
-      "note": "Peter Lynch 過去長期操盤且績效極佳之知名基金名稱。",
-      "raw_term": "Majoran Fund",
-      "suspected_term": "Magellan Fund（富達麥哲倫基金）",
-      "timestamp": "[10:21]"
-    },
-    {
       "note": "主持人提及先前曾在此處聊過美國殯葬業公司 SCI，無法從上下文 100% 確認原詞是否為特定舊節目單元或書名，保留待確認。",
       "raw_term": "飛眼",
       "suspected_term": "未知（疑似節目舊單元或特定書名）",
       "timestamp": "[11:46]"
-    },
-    {
-      "note": "低信心片段提示詞（內 0.126）；指中國崑山封城期間台廠實施宿舍與廠區閉環管理生產模式。",
-      "raw_term": "內巡",
-      "suspected_term": "內循環",
-      "timestamp": "[17:07]"
     },
     {
       "note": "討論 Gogoro 早期大股東及「看得很長、投資多家台灣早期生技股」之背景，高度符合潤泰集團尹衍樑，惟 ASR 誤辨為女性名「燕娘」且後文代名詞亦作「她」，建議回聽確認。",
@@ -123,52 +93,10 @@
       "timestamp": "[20:54]"
     },
     {
-      "note": "前後文皆在討論透過 SPAC（PPGH）上市之 Gogoro，此處應為 Gogoro 之音誤。",
-      "raw_term": "Google",
-      "suspected_term": "Gogoro",
-      "timestamp": "[22:36]"
-    },
-    {
-      "note": "指川普旗下 Truth Social 合併之 SPAC 代號，與 [27:55] 出現之正確拼寫 DWAC 對應。",
-      "raw_term": "DWS / DWSE",
-      "suspected_term": "DWAC",
-      "timestamp": "[24:54]"
-    },
-    {
-      "note": "Podcast 全球排行與數據統計平台名稱。",
-      "raw_term": "charable",
-      "suspected_term": "Chartable",
-      "timestamp": "[25:58]"
-    },
-    {
-      "note": "依台股配息 73 元與資本公積語境，應為 IC 設計大廠聯發科。",
-      "raw_term": "你發顆 / 聯發克",
-      "suspected_term": "聯發科 (2454)",
-      "timestamp": "[31:55]"
-    },
-    {
-      "note": "低信心片段提示詞（A 0.001）；聽眾 QA 結尾對主持人「癌大」之慣用稱呼。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "[36:47]"
-    },
-    {
-      "note": "含低信心片段提示詞（[38:17] 銷扣）；美股選擇權賣方英文術語音譯與誤拼。",
-      "raw_term": "CELLCALL / CELLPUT / 銷扣",
-      "suspected_term": "Sell Call / Sell Put",
-      "timestamp": "[36:58]"
-    },
-    {
       "note": "含低信心片段提示詞（[41:15] 他 0.0、最後 0.006、一 0.107、後 0.0）；疑為聽眾 ID 諧音及念讀留言時語句斷裂。",
       "raw_term": "竹立的女兒 / 那他最後一後",
       "suspected_term": "聽眾暱稱與口誤語句斷裂",
       "timestamp": "[41:15]"
-    },
-    {
-      "note": "低信心片段提示詞（那个 0.009）；指 YouTube 影片上的不喜歡（倒讚）按鈕。",
-      "raw_term": "導戰",
-      "suspected_term": "倒讚",
-      "timestamp": "[44:40]"
     }
   ],
   "sections": [

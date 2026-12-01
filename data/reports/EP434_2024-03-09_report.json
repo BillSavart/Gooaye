@@ -141,22 +141,10 @@
   ],
   "review_terms": [
     {
-      "note": "低信心且疑似 ASR 誤聽，台灣品牌正式名稱應為「米鴻生醫 (MIHONG)」。",
-      "raw_term": "咪哄生醫 / 米紅生意",
-      "suspected_term": "米鴻生醫",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "人名或品牌名稱，上下文無法 100% 確認原字（可能為 Dr.Q / Dr.情 等）。",
       "raw_term": "Dr.秦",
       "suspected_term": "待人工確認人名/品牌名",
       "timestamp": "[01:51]"
-    },
-    {
-      "note": "挪威行程 Norway in a nutshell 的終點/對應城市應為「卑爾根 (Bergen)」，疑似同音或音譯誤聽。",
-      "raw_term": "伯格蘭",
-      "suspected_term": "卑爾根 (Bergen)",
-      "timestamp": "[07:31]"
     },
     {
       "note": "Marvell 為 Amazon 雲端伺服器客製化 AI ASIC 的產量語境，極可能是先進封裝「CoWoS」之 ASR 誤聽，但無法從字面 100% 確定。",
@@ -171,58 +159,10 @@
       "timestamp": "[21:24]"
     },
     {
-      "note": "Broadcom 知名高速乙太網路交換器晶片系列名稱應為「Tomahawk」。",
-      "raw_term": "Thomahawk",
-      "suspected_term": "Tomahawk",
-      "timestamp": "[23:27]"
-    },
-    {
-      "note": "指 Broadcom 執行長陳福陽「Hock Tan」，ASR 誤辨為 Hawk。",
-      "raw_term": "Hawk",
-      "suspected_term": "Hock Tan",
-      "timestamp": "[24:12]"
-    },
-    {
-      "note": "外資券商賣方研究報告「Sell-side」之同音誤聽。",
-      "raw_term": "銷賽 / Southside",
-      "suspected_term": "Sell-side (賣方報告)",
-      "timestamp": "[24:12]"
-    },
-    {
-      "note": "對比 H100/B100 的 4-8U 機箱，輝達 Oberon (GH/GB) 垂直式機櫃單層高度應為「1U」Rack，ASR 誤聽為 EU。",
-      "raw_term": "EU Rack / EU",
-      "suspected_term": "1U Rack / 1U",
-      "timestamp": "[26:30]"
-    },
-    {
-      "note": "與機殼、氣冷、水冷並列之伺服器零組件，結合後段討論川湖語境應為「滑軌」。",
-      "raw_term": "華規",
-      "suspected_term": "滑軌",
-      "timestamp": "[26:30]"
-    },
-    {
-      "note": "提及「3036」一直併購的電子零件通路商，正確股名為「文曄 (3036)」。",
-      "raw_term": "文業",
-      "suspected_term": "文曄 (3036)",
-      "timestamp": "[30:15]"
-    },
-    {
-      "note": "搭配 VT、TQQQ、比特幣的投資組合「30萬正額」，台股兩倍槓桿 ETF 語境極可能為「正二」。",
-      "raw_term": "正額",
-      "suspected_term": "正二 (兩倍槓桿 ETF)",
-      "timestamp": "[38:48]"
-    },
-    {
       "note": "低信心提示詞 [42:41] 國(0.0)；談論紅海危機「打靶部隊」（疑為塔利班或胡塞/拖鞋部隊）被某方擺平，該句語意模糊需人工回聽確認原詞。",
       "raw_term": "打靶部隊 / 國門擺平",
       "suspected_term": "待人工回聽確認（紅海胡塞武裝與各國/歐美擺平）",
       "timestamp": "[42:41]"
-    },
-    {
-      "note": "指做「陶瓷射頻元件 LTCC」且競爭對手在日本的台廠，正確詞應為「陶瓷射頻元件」與「璟德 (3152)」。",
-      "raw_term": "陶瓷射瓶元件 / 進德",
-      "suspected_term": "陶瓷射頻元件 / 璟德 (3152)",
-      "timestamp": "[42:52]"
     },
     {
       "note": "低信心提示詞 [43:55] li(0.0)、[44:35] li(0.001)；聽眾帳號與英文拼寫（主持人亦不確定唸法），另有「送波陰療」應為「頌缽音療」。",
@@ -235,18 +175,6 @@
       "raw_term": "Cone M",
       "suspected_term": "Model Q / 未定代號（待人工回聽確認）",
       "timestamp": "[45:05]"
-    },
-    {
-      "note": "與特斯拉及小米汽車對比的中國電動車廠，應為「BYD (比亞迪)」之誤聽。",
-      "raw_term": "BRD",
-      "suspected_term": "BYD (比亞迪)",
-      "timestamp": "[46:42]"
-    },
-    {
-      "note": "兩性關係 QA 語境「跟一堆人可以泡」，應為「約砲」或「打砲」之語音誤辨。",
-      "raw_term": "可以泡",
-      "suspected_term": "約砲 / 打砲",
-      "timestamp": "[48:16]"
     }
   ],
   "sections": [

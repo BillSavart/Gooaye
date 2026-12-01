@@ -76,46 +76,10 @@
   ],
   "review_terms": [
     {
-      "note": "本集贊助商線上英文學習平台，依後方折扣碼「ENGOOAYE」確認應為「Engoo」，ASR 誤聽為「英股」。",
-      "raw_term": "英股",
-      "suspected_term": "Engoo",
-      "timestamp": "[00:08]"
-    },
-    {
       "note": "主持人描述自己一半客家一半閩南血統時引用的台語俗稱，語音辨識為「俄亜寒極」，應為台語「芋仔番薯（óo-á-han-tsî）」或相關詞彙，建議回聽確認原音。",
       "raw_term": "俄亜寒極",
       "suspected_term": "芋仔番薯（台語）",
       "timestamp": "[05:24]"
-    },
-    {
-      "note": "小資族投資與群組分享戰績語境，「靈骨」、「對張單」為「零股」、「對帳單」之同音誤辨。",
-      "raw_term": "靈骨 / 對張單",
-      "suspected_term": "零股 / 對帳單",
-      "timestamp": "[10:57]"
-    },
-    {
-      "note": "低信心提示詞（E 信心度 0.0 / 0.001）；語境為 Garena 與蝦皮母公司，正確美股交易代號為「SE」（Sea Limited）。",
-      "raw_term": "SEE",
-      "suspected_term": "SE (Sea Limited)",
-      "timestamp": "[12:44]"
-    },
-    {
-      "note": "搭配 CDN 與科技股財報族群語境（後方 [31:02] 亦辨識為「邊際運算股」），應為「邊緣運算（Edge Computing）」之誤辨。",
-      "raw_term": "編劇預算",
-      "suspected_term": "邊緣運算",
-      "timestamp": "[14:35]"
-    },
-    {
-      "note": "搭配美股代號 TEAM 提及之企業軟體公司名稱，正確拼寫應為 Atlassian。",
-      "raw_term": "Alessian",
-      "suspected_term": "Atlassian",
-      "timestamp": "[14:53]"
-    },
-    {
-      "note": "華為晶片供應商語境，為台灣 IC 設計大廠「聯發科」之同音誤辨。",
-      "raw_term": "聯發客",
-      "suspected_term": "聯發科 (2454)",
-      "timestamp": "[17:38]"
     },
     {
       "note": "原文「在大國博弈之下，CK搶下5G的話語權」，「CK」極可能是中文連音或英文詞彙誤聽，無法由上下文 100% 確定，建議人工回聽。",
@@ -130,40 +94,10 @@
       "timestamp": "[18:40]"
     },
     {
-      "note": "手機供應鏈中生產射頻晶片、受聯發科 CPU 供貨受阻連帶大跌的台股標的，應為「立積 (4968)」與「射頻」。",
-      "raw_term": "利基 / 攝頻",
-      "suspected_term": "立積 (4968) / 射頻",
-      "timestamp": "[22:45]"
-    },
-    {
-      "note": "與「美德」並列提及的台股 DR 股，為「泰金寶-DR (9105)」之同音誤辨。",
-      "raw_term": "太金寶",
-      "suspected_term": "泰金寶-DR (9105)",
-      "timestamp": "[27:22]"
-    },
-    {
       "note": "原文「昨天DAVGG直接買，我發了一個國家級警報給大家」，拼寫與語意異常，無法從上下文確認所指人物、機構或事件，需回聽確認。",
       "raw_term": "DAVGG",
       "suspected_term": "未知專有名詞/人物或事件（待確認）",
       "timestamp": "[31:20]"
-    },
-    {
-      "note": "股票崩盤與流動性語境，「幣值」應為「壁紙」，「刺激市場」應為「次級市場」。",
-      "raw_term": "幣值 / 刺激市場",
-      "suspected_term": "壁紙 / 次級市場",
-      "timestamp": "[32:30]"
-    },
-    {
-      "note": "台股代號 8070 辦理每股面額 10 元改 1 元股票分割之公司，正確名稱應為「長華*（長華電材）」。",
-      "raw_term": "昌華8070",
-      "suspected_term": "長華* (8070)",
-      "timestamp": "[34:00]"
-    },
-    {
-      "note": "聽眾詢問台灣早期知名股市作家書中技術指標與線型，應為「胡立陽」之同音誤辨。",
-      "raw_term": "狐狸羊",
-      "suspected_term": "胡立陽",
-      "timestamp": "[36:44]"
     }
   ],
   "sections": [

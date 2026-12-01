@@ -76,12 +76,6 @@
   ],
   "review_terms": [
     {
-      "note": "語境為後段委外封測代工廠商，應為 OSAT（Outsourced Semiconductor Assembly and Test），ASR 拼寫誤辨為 OSET。",
-      "raw_term": "OSET",
-      "suspected_term": "OSAT",
-      "timestamp": "14:11"
-    },
-    {
       "note": "指中東科威特一家從加密貨幣挖礦轉型 AI 算力、尚未建置完成的業者，僅憑語音與上下文無法 100% 確定其英文公司全稱與拼字，建議人工回聽確認。",
       "raw_term": "Omniva",
       "suspected_term": "中東科威特 AI 算力業者（待確認拼字）",
@@ -92,24 +86,6 @@
       "raw_term": "Samantha Laduk",
       "suspected_term": "Samantha LaDuc",
       "timestamp": "19:33"
-    },
-    {
-      "note": "語境為「台積電的營收 YoY（年對年）是下降的」，ASR 將英文字母縮寫 YoY 同音誤辨為「一人一人」。",
-      "raw_term": "一人一人",
-      "suspected_term": "YoY",
-      "timestamp": "19:36"
-    },
-    {
-      "note": "語境為「台積電的這個 YoY 是負的」、「假設輝達 YoY 多少，那台積電 YoY 就應該是多少」，ASR 將 YoY 誤辨為「ERROR」。",
-      "raw_term": "ERROR",
-      "suspected_term": "YoY",
-      "timestamp": "20:47"
-    },
-    {
-      "note": "語境為 PTT 股版知名交易者「菲比斯」（綽號菲神）出版談論股票期貨之書籍，ASR 誤辨為「PPT古板飛繩」。",
-      "raw_term": "PPT古板飛繩",
-      "suspected_term": "PTT 股版菲神（菲比斯）",
-      "timestamp": "31:19"
     },
     {
       "note": "聽眾提問的特定詞彙或迷因故事，主持人當場亦表示不清楚對方所指為何，建議回聽確認原音。",

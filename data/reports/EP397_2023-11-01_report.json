@@ -86,18 +86,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 依發音誤拼為 Pimic，依半導體循環族群脈絡（搭配面板、記憶體）應為電源管理晶片 PMIC。",
-      "raw_term": "Pimic",
-      "suspected_term": "PMIC（電源管理 IC）",
-      "timestamp": "[23:37]"
-    },
-    {
-      "note": "ASR 依發音拼寫為 Hilen，依特斯拉改款車型與中國補貼語境，應為 Model 3 煥新版 Highland。",
-      "raw_term": "Hilen",
-      "suspected_term": "Highland（Tesla Model 3 煥新版）",
-      "timestamp": "[25:33]"
-    },
-    {
       "note": "ASR 低信心片段（較 0.034），語境為透過電動車定價策略吃到補貼、刺激銷量，請人工回聽確認原詞為「較量」或「衝量」。",
       "raw_term": "較量",
       "suspected_term": "較量 / 衝量",
@@ -108,12 +96,6 @@
       "raw_term": "高地小",
       "suspected_term": "Gaudi 2 / Gaudi 系列晶片",
       "timestamp": "[30:30]"
-    },
-    {
-      "note": "ASR 低信心提示片段（高 0.001、低 0.017），與 [28:37]、[30:30] 語境一致，應為 Intel AI 加速器 Gaudi。",
-      "raw_term": "高低",
-      "suspected_term": "Gaudi（Intel AI 加速器）",
-      "timestamp": "[45:09]"
     },
     {
       "note": "聽眾詢問當時即將上市的台股代號 6933，主持人明確回答沒聽過；為防數字誤聽，建議標註核對原音。",

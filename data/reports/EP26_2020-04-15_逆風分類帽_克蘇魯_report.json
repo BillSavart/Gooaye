@@ -52,58 +52,16 @@
       "timestamp": "[00:10]"
     },
     {
-      "note": "官網折扣碼拼字疑誤，「股癌」英文品牌名應為 GOOAYE。",
-      "raw_term": "GLOAYE",
-      "suspected_term": "GOOAYE",
-      "timestamp": "[00:42]"
-    },
-    {
-      "note": "含低信心提示 雲(0.021)、過(0.001)；同集 [07:53] 辨識為「白靈果」，指台灣 Podcast《百靈果 News》。",
-      "raw_term": "白雲過 / 白雲國",
-      "suspected_term": "百靈果",
-      "timestamp": "[05:28]"
-    },
-    {
-      "note": "含低信心提示 國(0.123)，語境為回顧節目最初幾集只談股市，應為節目名稱「股癌」誤聽。",
-      "raw_term": "我一開始國外",
-      "suspected_term": "我一開始股癌",
-      "timestamp": "[10:11]"
-    },
-    {
       "note": "語境為政經連動事件，推測指新加坡淡馬錫（Temasek）執行長何晶（Ho Ching）之時事爭議，建議回聽確認。",
       "raw_term": "合金跟淡馬息",
       "suspected_term": "何晶跟淡馬錫",
       "timestamp": "[10:53]"
     },
     {
-      "note": "含低信心提示 Al(0.129)，語境為克蘇魯神話「外神」，正確英文應為 Outer Gods。",
-      "raw_term": "Alter Gods",
-      "suspected_term": "Outer Gods",
-      "timestamp": "[11:39]"
-    },
-    {
-      "note": "含低信心提示 品(0.069)，語境為將螞蟻放入觀察容器中，應為「培養皿」。",
-      "raw_term": "培養品",
-      "suspected_term": "培養皿",
-      "timestamp": "[12:14]"
-    },
-    {
-      "note": "含低信心提示 先(0.122)，聽眾留言玩梗稱號與主持人姓名同音誤辨。",
-      "raw_term": "先孟恭是不是真的義大利捧魚宴",
-      "suspected_term": "謝孟恭是不是真的義大利彭于晏",
-      "timestamp": "[18:11]"
-    },
-    {
       "note": "與希特勒、戈培爾並列提及之納粹人物，ASR 疑似音譯誤辨，建議回聽確認原詞。",
       "raw_term": "拉姆錫",
       "suspected_term": "希姆萊（待回聽確認）",
       "timestamp": "[21:44]"
-    },
-    {
-      "note": "含低信心提示 多(0.005)、公(0.014) 與 [22:11] 多(0.001)，語境為限制特定犯罪者之投票權與公職資格。",
-      "raw_term": "池多公權",
-      "suspected_term": "褫奪公權",
-      "timestamp": "[21:59]"
     }
   ],
   "sections": [

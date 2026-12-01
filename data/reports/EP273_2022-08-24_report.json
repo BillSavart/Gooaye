@@ -61,88 +61,16 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 同音誤辨，優惠碼 GOOAYE 段落中主持人口頭自稱應為「股癌」。",
-      "raw_term": "骨牌",
-      "suspected_term": "股癌",
-      "timestamp": "[00:41]"
-    },
-    {
-      "note": "ASR 低信心片段，指 Adam Neumann 與共同創辦人早年創立的兒童膝蓋護墊服飾品牌 Krawlers。",
-      "raw_term": "Crawler",
-      "suspected_term": "Krawlers",
-      "timestamp": "[09:37]"
-    },
-    {
-      "note": "ASR 同音誤辨，類比租賃業務模式時指台灣租賃公司「中租迪和」。",
-      "raw_term": "中租抵合",
-      "suspected_term": "中租迪和",
-      "timestamp": "[11:18]"
-    },
-    {
-      "note": "ASR 音近誤辨，討論孫正義溢價投資邏輯時應為「贏者全拿（或餘尾效應）」與「Fat Tail（肥尾效應）」。",
-      "raw_term": "餘韋勝 / FAT TAL",
-      "suspected_term": "贏者全拿 / Fat Tail（肥尾效應）",
-      "timestamp": "[14:16]"
-    },
-    {
-      "note": "ASR 人名誤辨（含低信心片段 [16:26]），指 WeWork 創辦人 Adam Neumann。",
-      "raw_term": "Ed Newman / Ellen Newman",
-      "suspected_term": "Adam Neumann",
-      "timestamp": "[15:32]"
-    },
-    {
-      "note": "ASR 同音誤辨，指 WeWork 公司花費 600 萬美元向創辦人買回「We」註冊商標。",
-      "raw_term": "Wii",
-      "suspected_term": "We（註冊商標）",
-      "timestamp": "[15:38]"
-    },
-    {
-      "note": "ASR 音譯誤辨，指美國知名創投 Andreessen Horowitz（簡稱 a16z）。",
-      "raw_term": "S.O.Z / Andresen Horowitz",
-      "suspected_term": "a16z / Andreessen Horowitz",
-      "timestamp": "[17:45]"
-    },
-    {
       "note": "疑似 ASR 誤聽，接續討論 WeWork 原定上市失敗後改透過 BOWX SPAC 合併上市，可能為「公開上市」或「原定上市」，建議人工回聽確認。",
       "raw_term": "周面上次",
       "suspected_term": "公開市場上市（IPO）",
       "timestamp": "[20:28]"
     },
     {
-      "note": "ASR 人名漏字與誤辨，指專訪 Adam Neumann 的美國財經記者 Andrew Ross Sorkin。",
-      "raw_term": "Andrew Shulkin / Andrew Sorkin",
-      "suspected_term": "Andrew Ross Sorkin",
-      "timestamp": "[21:34]"
-    },
-    {
-      "note": "ASR 英文片語誤辨，指 Marc Andreessen 倡議實體建設的名言「Time to Build」。",
-      "raw_term": "Stamp the Belt",
-      "suspected_term": "Time to Build",
-      "timestamp": "[22:07]"
-    },
-    {
       "note": "疑似 ASR 英文專有名詞誤聽，可能指 a16z 自家 Podcast 或其他美股/創投 Podcast（如 All-In Podcast），無法由上下文 100% 確定。",
       "raw_term": "Owen Podcast",
       "suspected_term": "待確認 Podcast 名稱",
       "timestamp": "[22:21]"
-    },
-    {
-      "note": "ASR 音近誤辨，指美國射頻元件 IDM 大廠 Qorvo（代號 QRVO）。",
-      "raw_term": "Qovo",
-      "suspected_term": "Qorvo",
-      "timestamp": "[24:20]"
-    },
-    {
-      "note": "ASR 英文術語誤辨，指中國手機市場出現 mid-teens（十幾趴中段）幅度衰退。",
-      "raw_term": "Meetings",
-      "suspected_term": "mid-teens",
-      "timestamp": "[25:47]"
-    },
-    {
-      "note": "ASR 低信心與同音誤辨，指市場預期導致的「自證預言（自我實現預言）」。",
-      "raw_term": "自正式預言",
-      "suspected_term": "自證預言",
-      "timestamp": "[28:30]"
     },
     {
       "note": "「臺尼亞尼」明顯為「台泥、亞泥」；「聯茂」雖為台股 CCL 廠，但在與水泥股並列看淨值比的語境下亦有可能是其他傳產「聯」字輩個股或確為聯茂，建議人工回聽確認。",
@@ -155,30 +83,6 @@
       "raw_term": "Ciocco",
       "suspected_term": "待確認家庭成員／寵物暱稱",
       "timestamp": "[37:52]"
-    },
-    {
-      "note": "ASR 低信心與同音誤辨，指聽眾提到的「儲蓄險」。",
-      "raw_term": "除序險",
-      "suspected_term": "儲蓄險",
-      "timestamp": "[40:20]"
-    },
-    {
-      "note": "ASR 音譯誤辨，指美國上市公司季度財報 Form 10-Q。",
-      "raw_term": "tenq",
-      "suspected_term": "10-Q",
-      "timestamp": "[41:34]"
-    },
-    {
-      "note": "ASR 低信心誤辨，指聽眾對主持人的稱呼「癌大（或愛大）」。",
-      "raw_term": "Aida",
-      "suspected_term": "癌大 / 愛大",
-      "timestamp": "[44:49]"
-    },
-    {
-      "note": "ASR 同音誤辨，分別指視光名詞「高階像差」與台灣光學鏡頭廠「玉晶光 (3406)」。",
-      "raw_term": "高階相差 / 鬱金光",
-      "suspected_term": "高階像差 / 玉晶光",
-      "timestamp": "[46:49]"
     }
   ],
   "sections": [

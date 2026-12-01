@@ -101,46 +101,10 @@
   ],
   "review_terms": [
     {
-      "note": "樟宜機場美食名店，依上下文高度應為美式漢堡品牌 Shake Shack，ASR 誤辨為 Shake Shake。",
-      "raw_term": "Shake Shake",
-      "suspected_term": "Shake Shack",
-      "timestamp": "[01:30]"
-    },
-    {
-      "note": "討論手機射頻 PA 族群時接在全新、宏捷科、穩懋之後，4968 即為立積代號，ASR 多出「或」字並將「積」聽成「機」，需確認是口誤還是另有標的。",
-      "raw_term": "4968或立機",
-      "suspected_term": "4968 立積",
-      "timestamp": "[08:30]"
-    },
-    {
-      "note": "談及 Rockstar Games 的《GTA 6》下週將釋出預告片，ASR 將 Trailer 誤辨為 Trader。",
-      "raw_term": "Trader",
-      "suspected_term": "Trailer",
-      "timestamp": "[09:30]"
-    },
-    {
       "note": "與 Pure Storage、NetApp 並列提及的美股中小型科技股，發音疑似 Cloudflare，建議回聽確認。",
       "raw_term": "Calflare",
       "suspected_term": "Cloudflare",
       "timestamp": "[18:59]"
-    },
-    {
-      "note": "詢問台灣特斯拉業務新車引進時程時出現，緊接著下一句即為 Cybertruck，疑為口誤或 ASR 誤聽。",
-      "raw_term": "Cyberlink",
-      "suspected_term": "Cybertruck",
-      "timestamp": "[22:25]"
-    },
-    {
-      "note": "聽眾提及義大利搖滾樂團與其義大利文歌曲（意思為閉嘴聽話），ASR 音譯拼寫失真。",
-      "raw_term": "Manskin / ZTA Bonnie",
-      "suspected_term": "Måneskin / Zitti e buoni",
-      "timestamp": "[43:59]"
-    },
-    {
-      "note": "主持人自建之 Spotify 公開歌單名稱，ASR 同音誤聽。",
-      "raw_term": "古埃爾人生",
-      "suspected_term": "股癌人生",
-      "timestamp": "[44:34]"
     }
   ],
   "sections": [

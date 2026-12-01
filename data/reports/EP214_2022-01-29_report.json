@@ -46,64 +46,10 @@
   ],
   "review_terms": [
     {
-      "note": "音近誤辨，外帶餐具摩擦聲語境應為「鼎泰豐」",
-      "raw_term": "頂颱風",
-      "suspected_term": "鼎泰豐",
-      "timestamp": "[01:57]"
-    },
-    {
-      "note": "ASR 低信心片段，羅馬住宅區 Parioli 之音譯用字確認",
-      "raw_term": "帕裡歐裡",
-      "suspected_term": "帕里奧利 (Parioli)",
-      "timestamp": "[02:49]"
-    },
-    {
       "note": "音譯詞，主委形容類似西班牙家樂福，無法從上下文完全確定外文品牌拼寫，建議回聽確認",
       "raw_term": "康順",
       "suspected_term": "Consum（西班牙連鎖超市）",
       "timestamp": "[08:06]"
-    },
-    {
-      "note": "環球晶收購之德國矽晶圓廠，上集誤稱「戲創」，本集口述「試創/Celtronic」，實為 Siltronic（世創），建議確認統一譯名",
-      "raw_term": "Celtronic / 試創",
-      "suspected_term": "Siltronic / 世創",
-      "timestamp": "[09:32]"
-    },
-    {
-      "note": "ASR 低信心詞（[14:20]、[14:49]、[15:36] 皆出現），語境明確為特斯拉 (Tesla)",
-      "raw_term": "特殺",
-      "suspected_term": "特斯拉 (Tesla)",
-      "timestamp": "[14:20]"
-    },
-    {
-      "note": "ASR 多次誤辨（含 [23:58] 低信心提示「稱頭自成」），語境為 8 吋晶圓與 20 幾奈米以上車用製程",
-      "raw_term": "稱收製程 / 稱頭自成",
-      "suspected_term": "成熟製程",
-      "timestamp": "[16:01]"
-    },
-    {
-      "note": "「離碳要 52 個禮拜」為英文 Lead Time（交期）音近誤辨",
-      "raw_term": "離碳",
-      "suspected_term": "Lead Time（交期）",
-      "timestamp": "[16:58]"
-    },
-    {
-      "note": "同音誤辨，討論歷史上股價曾三次腰斬的穩健大型公司應為波克夏",
-      "raw_term": "波克價",
-      "suspected_term": "波克夏 (Berkshire Hathaway)",
-      "timestamp": "[21:50]"
-    },
-    {
-      "note": "「當漲價的理由蔑視之後」，語意應為漲價理由消失或滅失",
-      "raw_term": "蔑視",
-      "suspected_term": "消失 / 滅失",
-      "timestamp": "[25:01]"
-    },
-    {
-      "note": "蘋果封閉軟體生態系專有名詞 Walled Garden 漏字誤辨",
-      "raw_term": "Wall Garden",
-      "suspected_term": "Walled Garden（圍牆花園）",
-      "timestamp": "[27:25]"
     },
     {
       "note": "「在美股其實超差未必會比較好」，建議回聽確認原話為「操作」、「做價差」或「抄底」",
@@ -122,12 +68,6 @@
       "raw_term": "KITUFKGJREHEYCCJ",
       "suspected_term": "聽眾 ID（待確認）",
       "timestamp": "[41:47]"
-    },
-    {
-      "note": "ASR 低信心片段，前文 [42:14] 提及小型價值股 ETF IJS，此處誤辨為 IGS",
-      "raw_term": "IGS",
-      "suspected_term": "IJS（iShares 小型價值股 ETF）",
-      "timestamp": "[44:39]"
     }
   ],
   "sections": [

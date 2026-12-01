@@ -71,12 +71,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段詞彙；從「台灣蘋果皮革配件品牌、義大利皮革、iPhone 14 手機殼、折扣碼 GOOAYE」可推知為品牌「Alto」，建議確認中文寫法。",
-      "raw_term": "阿斗",
-      "suspected_term": "Alto",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "指台股少年股神（MGK 所屬團體），無法由上下文 100% 確定「校聯幫」正確字詞（如孝聯幫／笑臉幫／少年幫等）；「議員」應為「一員」。",
       "raw_term": "校聯幫的議員",
       "suspected_term": "少年幫／孝聯幫／笑臉幫的一員（待確認）",
@@ -87,54 +81,6 @@
       "raw_term": "林香",
       "suspected_term": "林襄（啦啦隊員）",
       "timestamp": "[03:17]"
-    },
-    {
-      "note": "2022 年台灣政治人物學歷爭議新聞（高虹安、林靜儀與斐陶斐榮譽學會），ASR 同音誤辨。",
-      "raw_term": "高鴻安 / 林靜怡 / 匪陶匪",
-      "suspected_term": "高虹安 / 林靜儀 / 斐陶斐",
-      "timestamp": "[04:22]"
-    },
-    {
-      "note": "ASR 低信心提示片段，刑法證據排除法則「毒樹果實理論」之同音誤辨。",
-      "raw_term": "毒素國理論",
-      "suspected_term": "毒樹果實理論",
-      "timestamp": "[11:21]"
-    },
-    {
-      "note": "Steven Cohen 後續創立之避險基金「Point72」與量化基金「a Quant」，ASR 拆字與誤辨。",
-      "raw_term": "Poin 70D / 0.72 / acquaint",
-      "suspected_term": "Point72 / a Quant",
-      "timestamp": "[12:20]"
-    },
-    {
-      "note": "傳奇交易員 Jesse Livermore（傑西·李佛摩）姓名與相關著作之 ASR 音譯誤辨。",
-      "raw_term": "JC Livermore / 傑西里佛魔術",
-      "suspected_term": "Jesse Livermore / 傑西·李佛摩",
-      "timestamp": "[14:40]"
-    },
-    {
-      "note": "金融業專有名詞（賣方研究備忘錄 Sell-side Memo 與法人說明會）之 ASR 誤辨。",
-      "raw_term": "SALSAI 的 MEMO / 法碩會",
-      "suspected_term": "Sell-side 的 Memo / 法說會",
-      "timestamp": "[18:19]"
-    },
-    {
-      "note": "語境為批評聯準會稱通膨暫時性，應為台語「唬爛」被 ASR 誤辨為英文「Holland」。",
-      "raw_term": "Holland",
-      "suspected_term": "唬爛（台語）",
-      "timestamp": "[22:30]"
-    },
-    {
-      "note": "語境類比中國 2015–2016 年滬深股市之政策干預市況，ASR 同音誤辨。",
-      "raw_term": "1516的那時候做護身",
-      "suspected_term": "2015、2016 年那時候做滬深（股市）",
-      "timestamp": "[23:44]"
-    },
-    {
-      "note": "多空對沖策略「Long-Short」於全集多處被 ASR 辨識為「long show / 東秀」。",
-      "raw_term": "long show / 東秀",
-      "suspected_term": "Long-Short",
-      "timestamp": "[24:29]"
     },
     {
       "note": "談及遠月或期權保證金不足遇極端行情被砍倉，疑似指「SPAN 保證金雙 sell」或「期權雙 sell（0206 事件）」，無法 100% 確定原詞，建議回聽確認。",

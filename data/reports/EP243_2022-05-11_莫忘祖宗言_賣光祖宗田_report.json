@@ -76,48 +76,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段（所 0.097、得 0.005），上下文討論生技股連續跌停的流動性風險，應為「鎖跌停賣不掉」。",
-      "raw_term": "所得體賣不掉",
-      "suspected_term": "鎖跌停賣不掉",
-      "timestamp": "[08:22]"
-    },
-    {
-      "note": "前後文緊接台積電與聯發科兩大權值股營收表現，為同音誤辨。",
-      "raw_term": "圈支股",
-      "suspected_term": "權值股",
-      "timestamp": "[17:04]"
-    },
-    {
-      "note": "晶圓代工定價語境，指台積電取消折讓並調漲價格，應為「價格折讓」。",
-      "raw_term": "價格責讓",
-      "suspected_term": "價格折讓",
-      "timestamp": "[18:54]"
-    },
-    {
-      "note": "前句為「先行製程」（先進製程），後句以 7 奈米作為成熟與先進之分界，應為「成熟製程」。",
-      "raw_term": "承受製程",
-      "suspected_term": "成熟製程",
-      "timestamp": "[19:01]"
-    },
-    {
-      "note": "與祥碩、威鋒並列之高速傳輸介面 IC 設計廠，應為「譜瑞-KY (4966)」。",
-      "raw_term": "普瑞",
-      "suspected_term": "譜瑞-KY",
-      "timestamp": "[19:50]"
-    },
-    {
-      "note": "指高通轉回台積電下單的新一代手機晶片，疑為 Snapdragon 8 Gen 2 之音譯誤辨。",
-      "raw_term": "Agent2",
-      "suspected_term": "8 Gen 2 (Snapdragon 8 Gen 2)",
-      "timestamp": "[21:08]"
-    },
-    {
-      "note": "聯發科執行長本名應為「蔡力行」。",
-      "raw_term": "蔡立行",
-      "suspected_term": "蔡力行",
-      "timestamp": "[22:25]"
-    },
-    {
       "note": "主持人週五散心吃海鮮、樓上有代客料理之海港，依發音與地點特徵疑為桃園「竹圍港（竹圍漁港）」，建議人工回聽確認。",
       "raw_term": "卓伊港",
       "suspected_term": "竹圍港（竹圍漁港）",
@@ -134,18 +92,6 @@
       "raw_term": "秋口幹你娘",
       "suspected_term": "過往集數特定用語（待確認）",
       "timestamp": "[43:36]"
-    },
-    {
-      "note": "[48:03] 與 [49:20] 出現兩次，指 Netflix（網飛）股價破底暴跌，應為台灣股民慣用語「網飛往地心鑽」。",
-      "raw_term": "往飛往地心磚 / 網飛網地形磚",
-      "suspected_term": "網飛往地心鑽",
-      "timestamp": "[48:03]"
-    },
-    {
-      "note": "美股資安軟體公司，主持人表示今年初仍有持續買進的成長股標的，應為「CrowdStrike (CRWD)」。",
-      "raw_term": "Cross Strike",
-      "suspected_term": "CrowdStrike (CRWD)",
-      "timestamp": "[49:31]"
     }
   ],
   "sections": [

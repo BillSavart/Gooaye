@@ -113,30 +113,6 @@
       "timestamp": "[01:49]"
     },
     {
-      "note": "台積電購置群創廠房傳聞的先進封裝技術縮寫，前後依序為面板級扇出型封裝與 CoWoS-S。",
-      "raw_term": "FLPLP / COWAS S",
-      "suspected_term": "FOPLP / CoWoS-S",
-      "timestamp": "[11:51]"
-    },
-    {
-      "note": "營建股「興富發」與央行「限貸令」之同音誤辨。",
-      "raw_term": "新覆發 / 現代零",
-      "suspected_term": "興富發 / 限貸令",
-      "timestamp": "[12:55]"
-    },
-    {
-      "note": "ASR 低信心片段，上下文指在 GB200 遞延下由 H20 與 H200 補上動能。",
-      "raw_term": "GB200DN",
-      "suspected_term": "GB200 Delay（遞延）",
-      "timestamp": "[17:47]"
-    },
-    {
-      "note": "ASR 低信心片段（亦出現於 [18:24]、[19:21]），語境為輝達估值倍數與 GB200 BOM 占比。",
-      "raw_term": "回答",
-      "suspected_term": "輝達（NVIDIA）",
-      "timestamp": "[19:01]"
-    },
-    {
       "note": "聽眾提問「哪個有買 2086」，僅出現數字代號且無公司脈絡，無法確認是否為特定台股代號或實況梗。",
       "raw_term": "2086",
       "suspected_term": "2086（待確認台股代號或聽眾梗）",
@@ -149,24 +125,6 @@
       "timestamp": "[23:12]"
     },
     {
-      "note": "ASR 低信心片段，指韓國明洞知名醬蟹店烏達里家（Odarijip）。",
-      "raw_term": "烏達里加 / Odari Jeep",
-      "suspected_term": "烏達里家（Odarijip）",
-      "timestamp": "[26:44]"
-    },
-    {
-      "note": "ASR 低信心片段，語境為即使完全避險或分散部位在極端行情下仍可能爆倉。",
-      "raw_term": "Foley hedge",
-      "suspected_term": "Fully hedged（完全避險）",
-      "timestamp": "[34:35]"
-    },
-    {
-      "note": "ASR 低信心片段，本集亦多次被辨識為挨大、AIDA、愛大，皆為聽眾對主持人之稱呼。",
-      "raw_term": "idea你好",
-      "suspected_term": "癌大你好",
-      "timestamp": "[36:28]"
-    },
-    {
       "note": "提及第一屆《拳上》具運動基礎的參賽者（與 Peeta 葛格並列），主持人亦不確定地反問「是 917 嗎」，建議回聽確認人名或代稱。",
       "raw_term": "917",
       "suspected_term": "待確認《拳上》參賽者名稱",
@@ -177,18 +135,6 @@
       "raw_term": "微肉蘇兄",
       "suspected_term": "待確認聽眾暱稱",
       "timestamp": "[38:35]"
-    },
-    {
-      "note": "與 ChatGPT 比較的 Anthropic 語言模型。",
-      "raw_term": "Cloud",
-      "suspected_term": "Claude",
-      "timestamp": "[46:13]"
-    },
-    {
-      "note": "主持人推薦可紀錄現股與債務並計算槓桿倍數之 APP，口頭拼字少一個 E，實務產品名為 Percento。",
-      "raw_term": "P-R-S-E-N-T-O",
-      "suspected_term": "Percento",
-      "timestamp": "[48:07]"
     }
   ],
   "sections": [

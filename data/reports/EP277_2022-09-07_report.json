@@ -51,30 +51,6 @@
   ],
   "review_terms": [
     {
-      "note": "低信心片段（你們 0.0），語境為汽車業務員面對買車客戶的強硬話術，出現「股票」一詞疑為 ASR 誤辨或插詞。",
-      "raw_term": "你不要別人的股票你們都要",
-      "suspected_term": "你不要，別人都要",
-      "timestamp": "[23:45]"
-    },
-    {
-      "note": "網通族群提及 2023 年白牌機子與家用物聯網題材，疑似將 O-RAN 誤辨為「歐元」（因前段剛好提及歐洲電信商歐元匯損）。",
-      "raw_term": "歐元白牌 / 歐元相關的題材",
-      "suspected_term": "O-RAN 白牌（Open RAN）",
-      "timestamp": "[24:28]"
-    },
-    {
-      "note": "提及蘋果透過 Sony 下單給台積電的晶片，應為 Sony 主力供給蘋果的 CIS 影像感測器。",
-      "raw_term": "CX晶片",
-      "suspected_term": "CIS 晶片（CMOS 影像感測器）",
-      "timestamp": "[27:43]"
-    },
-    {
-      "note": "低信心片段（讓 0.0、他們 0.093），前句為「先封到底讓大家都安靜下來」，語意上應為不讓他人質疑。",
-      "raw_term": "讓他們可以質疑我",
-      "suspected_term": "讓他們沒辦法質疑我 / 不敢質疑我",
-      "timestamp": "[30:42]"
-    },
-    {
       "note": "上下文講述年初投信機構普遍極度看多（對應後方提及「覺得一定會到兩萬點」），喊「萬二」與語境明顯矛盾，疑似口誤或 ASR 誤辨。",
       "raw_term": "萬二",
       "suspected_term": "萬八 / 兩萬",
@@ -93,12 +69,6 @@
       "timestamp": "[37:36]"
     },
     {
-      "note": "聽眾詢問赴異地工作時「GI發展、保險」該如何規劃，應為「職涯發展」之 ASR 誤辨。",
-      "raw_term": "GI發展",
-      "suspected_term": "職涯發展",
-      "timestamp": "[38:30]"
-    },
-    {
       "note": "主委轉述老婆曾言「有朝一日股票不行了就去 consume 刷條碼」，台灣常見語境多為去超商或 Costco 刷條碼。",
       "raw_term": "consume",
       "suspected_term": "Costco（好市多）/ 超商",
@@ -109,30 +79,6 @@
       "raw_term": "合力",
       "suspected_term": "河豚 / 凱莉 / 何莉（職男研究社角色名）",
       "timestamp": "[45:41]"
-    },
-    {
-      "note": "回覆美股可買到的歐洲車廠標的時，與 Volkswagen 並列提及，應為跨國汽車集團 Stellantis。",
-      "raw_term": "Celantis",
-      "suspected_term": "Stellantis",
-      "timestamp": "[45:58]"
-    },
-    {
-      "note": "講解公司財測成長率用語，與前詞「Single Digit（個位數）」並列，應為財報常見英文詞彙 Mid-teens。",
-      "raw_term": "Meetings",
-      "suspected_term": "Mid-teens（中十位數百分比，約 14%-16%）",
-      "timestamp": "[51:14]"
-    },
-    {
-      "note": "對應前句「年化成長」之英文簡稱，應為 CAGR（年均複合成長率）。",
-      "raw_term": "Kager",
-      "suspected_term": "CAGR",
-      "timestamp": "[51:18]"
-    },
-    {
-      "note": "講解小型成長股缺乏自由現金流時，借不到錢可能破產或「增發」進而稀釋並打擊股價，應為「增發」而非「蒸發」。",
-      "raw_term": "蒸發",
-      "suspected_term": "增發（現金增資/發行新股）",
-      "timestamp": "[53:36]"
     }
   ],
   "sections": [

@@ -86,42 +86,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 同音誤聽，玉山證券旗下新創投資帳戶品牌應為「富果」，另 [00:53] 推薦碼「GOOAY」應為「GOOAYE」。",
-      "raw_term": "復國帳戶 / 復國幣",
-      "suspected_term": "富果帳戶 (Fugle) / 富果幣",
-      "timestamp": "[00:08]"
-    },
-    {
-      "note": "主持人特地澄清所推薦的蒙古樂團名稱為「The HU」（曲風自稱 Hunnu Rock 匈奴搖滾），ASR 將前段語音轉為英國樂團 The Who 與 Honu Rock。",
-      "raw_term": "The Who / Honu Rock",
-      "suspected_term": "The HU / Hunnu Rock",
-      "timestamp": "[02:18]"
-    },
-    {
-      "note": "ASR 同音誤聽，應為英國搖滾樂團 Arctic Monkeys 中文譯名「北極潑猴」。",
-      "raw_term": "北極波侯",
-      "suspected_term": "北極潑猴 (Arctic Monkeys)",
-      "timestamp": "[04:17]"
-    },
-    {
-      "note": "ASR 同音誤聽，語境提及查爾斯·道 (Charles Dow) 與技術分析理論，應為「道氏理論」與「道瓊」。",
-      "raw_term": "道士理論 / 道窮",
-      "suspected_term": "道氏理論 / 道瓊",
-      "timestamp": "[11:34]"
-    },
-    {
-      "note": "ASR 同音誤聽，語境為討論若馬斯克發生意外離開特斯拉的風險。",
-      "raw_term": "一年早死",
-      "suspected_term": "英年早逝",
-      "timestamp": "[13:55]"
-    },
-    {
-      "note": "ASR 低信心片段及同音變體（[17:05]、[17:39] 出現低信心標記），指 PayPal 共同創辦人與 Palantir 創辦人 Peter Thiel。",
-      "raw_term": "Peter Thayer",
-      "suspected_term": "Peter Thiel",
-      "timestamp": "[16:12]"
-    },
-    {
       "note": "語境為 Peter Thiel 借錢給祖克柏後 Facebook 發展成世界巨獸，「下載」疑為 ASR 誤聽，需回聽確認原詞。",
       "raw_term": "Facebook下載",
       "suspected_term": "Facebook 上市 / 起來（或上漲）",
@@ -146,40 +110,10 @@
       "timestamp": "[26:07]"
     },
     {
-      "note": "ASR 同音誤聽，作者為旅台美國分析師 Ben Thompson，其電子報與 Podcast 名稱為《Stratechery》。",
-      "raw_term": "Strategy",
-      "suspected_term": "Stratechery",
-      "timestamp": "[26:18]"
-    },
-    {
-      "note": "ASR 同音誤聽，對照股票代號 5609 可確認為台股貨運承攬商「中菲行」。",
-      "raw_term": "中飛行",
-      "suspected_term": "中菲行 (5609)",
-      "timestamp": "[32:12]"
-    },
-    {
-      "note": "ASR 同音誤聽，對照股票代號 6605 與汽車零組件背景，確認為車燈廠「帝寶」。",
-      "raw_term": "地寶",
-      "suspected_term": "帝寶 (6605)",
-      "timestamp": "[32:43]"
-    },
-    {
-      "note": "ASR 低信心片段 [35:22] 標記，語境指西元 2000 年網際網路泡沫。",
-      "raw_term": "Docon泡沫",
-      "suspected_term": ".com 泡沫 (dot-com bubble)",
-      "timestamp": "[35:15]"
-    },
-    {
       "note": "雲端概念股舉例（與 DDOG、FSLY、NET 並列），極可能為 Akamai 代號 AKAM 之口誤或 ASR 遺漏字母，建議確認。",
       "raw_term": "AKM",
       "suspected_term": "AKAM (Akamai Technologies)",
       "timestamp": "[37:44]"
-    },
-    {
-      "note": "語境為「GTA 的公司」遊戲股，美股代號應為 TTWO，此處缺少尾字 O，建議確認為口誤或 ASR 漏字。",
-      "raw_term": "TTW",
-      "suspected_term": "TTWO (Take-Two Interactive)",
-      "timestamp": "[38:38]"
     }
   ],
   "sections": [

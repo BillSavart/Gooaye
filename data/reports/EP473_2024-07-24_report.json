@@ -109,30 +109,6 @@
       "timestamp": "11:30"
     },
     {
-      "note": "散熱元件語境（搭配 CDU、Manifold、UQD），應為水冷板「Cold Plate」。",
-      "raw_term": "Coplate",
-      "suspected_term": "Cold Plate",
-      "timestamp": "16:14"
-    },
-    {
-      "note": "語境為新打入客戶或新切入 AI 伺服器供應鏈的市佔率增量，應為「New Gain Share」。",
-      "raw_term": "New Game Share",
-      "suspected_term": "New Gain Share",
-      "timestamp": "16:29"
-    },
-    {
-      "note": "語境為 Broadcom 與 Google 自研 TPU 晶片業務，應為「ASIC」。",
-      "raw_term": "AXIE",
-      "suspected_term": "ASIC",
-      "timestamp": "19:03"
-    },
-    {
-      "note": "語境為 Wi-Fi 7 雙通道 320MHz 帶來的資料傳輸速度表現，應為「Throughput」。",
-      "raw_term": "Full Put",
-      "suspected_term": "Throughput",
-      "timestamp": "19:45"
-    },
-    {
       "note": "低信心詞彙提示（L: 0.156），聽眾留言 ID 拼寫待確認（可能為 Leclerc1616 等）。",
       "raw_term": "Ledclerk1616",
       "suspected_term": "Leclerc1616 (聽眾ID)",
@@ -143,12 +119,6 @@
       "raw_term": "捏軟陣線",
       "suspected_term": "捏軟正太 / 捏軟戰線 (待確認)",
       "timestamp": "33:28"
-    },
-    {
-      "note": "語境為日本大型保母車款計程車，應為 Toyota「Alphard」。",
-      "raw_term": "offer",
-      "suspected_term": "Alphard",
-      "timestamp": "34:54"
     },
     {
       "note": "低信心詞彙提示（多: 0.1），聽眾留言 ID 可能有錯別字。",
@@ -167,12 +137,6 @@
       "raw_term": "成YM",
       "suspected_term": "陳YM / 程YM (聽眾ID)",
       "timestamp": "42:40"
-    },
-    {
-      "note": "群聯電子企業級 SSD 品牌名（且與主委妻子 Lisa 姓氏相同），官方名稱為「Pascari」，逐字稿誤作 Pascal 與 Poskary。",
-      "raw_term": "Pascal / Poskary",
-      "suspected_term": "Pascari",
-      "timestamp": "42:44"
     },
     {
       "note": "聽眾故意或 ASR 產生的諧音 ID（「英金腫脹」應為「陰莖腫脹」，「烏烏德」待確認原字）。",

@@ -112,52 +112,10 @@
       "timestamp": "[11:55]"
     },
     {
-      "note": "與 H100、A100、MI300 並列提及的 AMD 加速卡型號，Radeon Instinct 確有 MI50，亦可能是口誤或誤聽 MI250。",
-      "raw_term": "MI50",
-      "suspected_term": "MI50 / MI250",
-      "timestamp": "[13:18]"
-    },
-    {
-      "note": "語境為討論雙相浸沒式液冷的散熱與資料中心能耗表現，應指 PUE（Power Usage Effectiveness）。",
-      "raw_term": "PoE",
-      "suspected_term": "PUE",
-      "timestamp": "[18:27]"
-    },
-    {
-      "note": "語境為中國手機廠缺乏的磊晶片上游製造技術（Epi Wafer）。",
-      "raw_term": "APP WIFER",
-      "suspected_term": "Epi Wafer（磊晶片）",
-      "timestamp": "[23:45]"
-    },
-    {
-      "note": "台灣醫療機構名稱，聽眾轉院就診處應為「林口長庚」。",
-      "raw_term": "靈活腸根",
-      "suspected_term": "林口長庚",
-      "timestamp": "[26:12]"
-    },
-    {
-      "note": "ASR 低信心詞（小 0.122, 進 0.002）；主委提及該校為國高中混合且體育場須搭校車前往之母校，應為「苗栗建臺中學」或聽眾筆誤為「苗栗建中」。",
-      "raw_term": "苗栗劍中",
-      "suspected_term": "苗栗建臺中學 / 苗栗建中",
-      "timestamp": "[36:47]"
-    },
-    {
-      "note": "導線架族群公司名，與 SDI（順德）、長科並列，應為「界霖」。",
-      "raw_term": "借鈴",
-      "suspected_term": "界霖",
-      "timestamp": "[42:30]"
-    },
-    {
       "note": "聽眾欲買入的美股 ETF 組合（與 SMH 並列），ASR 連讀成 BOXLK，疑似 VOO 與 XLK 或其他 ETF 組合，建議回聽確認。",
       "raw_term": "BOXLK",
       "suspected_term": "VOO、XLK（待確認）",
       "timestamp": "[43:50]"
-    },
-    {
-      "note": "ASR 低信心片段提示（A 0.0, ID 0.002），實為對主持人暱稱「癌大」之誤辨。",
-      "raw_term": "AIDA",
-      "suspected_term": "癌大",
-      "timestamp": "[43:36]"
     }
   ],
   "sections": [

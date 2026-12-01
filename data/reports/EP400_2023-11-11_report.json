@@ -101,40 +101,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心片段 [02:29]，語境為聯發科機房散熱技術（下文提及 Single Face Immersion），應為「浸沒式（Immersion）」。",
-      "raw_term": "金模式",
-      "suspected_term": "浸沒式",
-      "timestamp": "[02:29]"
-    },
-    {
-      "note": "浸沒式冷卻技術語境，應為英文「單相（Single-phase）」與「雙相（Two-phase）」之同音誤辨。",
-      "raw_term": "Single Face / Two Face",
-      "suspected_term": "Single-phase / Two-phase",
-      "timestamp": "[03:09]"
-    },
-    {
       "note": "原文「像油果要推的，他們最大的問題就是易散」，上下文無法 100% 確定所指廠商或英文專有名詞（可能為 Google 或某散熱業者），建議回聽確認。",
       "raw_term": "油果",
       "suspected_term": "待人工回聽確認（疑為特定廠商名稱）",
       "timestamp": "[03:45]"
-    },
-    {
-      "note": "資料中心能源與用水效率指標，「WE」應為「WUE（Water Usage Effectiveness）」。",
-      "raw_term": "PUE跟WE",
-      "suspected_term": "PUE 與 WUE",
-      "timestamp": "[04:18]"
-    },
-    {
-      "note": "資料中心網通交換器語境，應分別為輝達旗下「Mellanox」與思科「Cisco」。",
-      "raw_term": "Malinox / Sysco",
-      "suspected_term": "Mellanox / Cisco",
-      "timestamp": "[06:19]"
-    },
-    {
-      "note": "ASR 低信心片段 [06:56] 附近，半導體晶片設計運算語境應為電子設計自動化工具「EDA tools」。",
-      "raw_term": "EDA2",
-      "suspected_term": "EDA tools",
-      "timestamp": "[06:56]"
     },
     {
       "note": "「一臺桌機加螢幕的話，它可能是 810W 吧」，與一般桌機加螢幕耗電約 80~100W（百十瓦）有差距，無法確定主持人實際說的數字，建議回聽確認。",
@@ -143,58 +113,10 @@
       "timestamp": "[08:52]"
     },
     {
-      "note": "「阿里巴巴流出的 NVIDIA 的 SPAC」，語境為晶片規格書「Spec」，非借殼上市 SPAC。",
-      "raw_term": "SPAC",
-      "suspected_term": "Spec",
-      "timestamp": "[10:19]"
-    },
-    {
-      "note": "輝達 8 卡伺服器 GPU 模組架構，與後文「H20 SXM」對應，應為「SXM」。",
-      "raw_term": "XXM",
-      "suspected_term": "SXM",
-      "timestamp": "[12:34]"
-    },
-    {
-      "note": "描述 HBM3 記憶體配置於主晶片周圍之語境，應為「Main die（主裸晶）」。",
-      "raw_term": "Mandai",
-      "suspected_term": "Main die",
-      "timestamp": "[15:59]"
-    },
-    {
-      "note": "台灣知名 YouTuber「Joeman（九妹）」大麻事件討論之同音誤辨。",
-      "raw_term": "買麵 / 久麵",
-      "suspected_term": "九妹（Joeman）",
-      "timestamp": "[24:41]"
-    },
-    {
-      "note": "研究報告與研調機構語境，應分別為「Sell-side（賣方報告）」與「TrendForce（集邦科技）」。",
-      "raw_term": "消賽 / Tranforce",
-      "suspected_term": "Sell-side / TrendForce",
-      "timestamp": "[35:45]"
-    },
-    {
       "note": "ASR 低信心片段 [41:52]「標(0.003)」，聽眾描述美股部位佔比 70% 且主持人回應為大型權值股，無法 100% 確定原字詞（可能為標普七巨頭或標普 500 企業）。",
       "raw_term": "標普七七",
       "suspected_term": "待人工回聽確認（疑為標普七巨頭或標普成分股）",
       "timestamp": "[41:52]"
-    },
-    {
-      "note": "與高通、特斯拉、輝達、Disney 並列之美股投資標的，應為晶片廠「Marvell（邁威爾科技）」。",
-      "raw_term": "Marvel",
-      "suspected_term": "Marvell",
-      "timestamp": "[44:15]"
-    },
-    {
-      "note": "海外美股券商語境，應為「TD Ameritrade」與「嘉信理財（Charles Schwab / 嘉信之亂）」。",
-      "raw_term": "TD加薪 / 加薪之亂",
-      "suspected_term": "TD / 嘉信理財（嘉信之亂）",
-      "timestamp": "[44:30]"
-    },
-    {
-      "note": "低信心片段 [46:15] 附近，手機筆電軸承族群語境應為「新日興、兆利、富世達」及「華為的單（訂單）」。",
-      "raw_term": "星日星照，照例 / 富士達 / 華為的膽",
-      "suspected_term": "新日興、兆利 / 富世達 / 華為的單",
-      "timestamp": "[45:52]"
     }
   ],
   "sections": [

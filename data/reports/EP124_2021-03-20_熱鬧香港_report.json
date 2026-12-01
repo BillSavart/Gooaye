@@ -51,60 +51,6 @@
   ],
   "review_terms": [
     {
-      "note": "語境為彭博（Bloomberg）資深 ETF 分析師，提及價值股 ETF 可能會是下一個 ARK。",
-      "raw_term": "蓬勃的分析師Eric Bolchens",
-      "suspected_term": "彭博分析師 Eric Balchunas",
-      "timestamp": "[07:17]"
-    },
-    {
-      "note": "介紹受惠台積電體系的 IP 矽智財廠，指該公司約一半營收來自台積電，應為 M31（圓創科技，6643）。",
-      "raw_term": "M3E",
-      "suspected_term": "M31",
-      "timestamp": "[11:19]"
-    },
-    {
-      "note": "聯電（聯家軍）體系下的 IP 矽智財廠，應為智原（3035）。",
-      "raw_term": "智源",
-      "suspected_term": "智原",
-      "timestamp": "[11:34]"
-    },
-    {
-      "note": "聯發科蔡明介董事長旗下投入 RISC-V 架構的 IP 廠，應為晶心科（6533）。",
-      "raw_term": "精心科",
-      "suspected_term": "晶心科",
-      "timestamp": "[11:38]"
-    },
-    {
-      "note": "與晶心科並列且當時股價飆漲的 IP／IC 相關個股，依當時台股盤面推測極可能為金麗科（3228），建議人工覆核原音。",
-      "raw_term": "精力科",
-      "suspected_term": "金麗科",
-      "timestamp": "[11:46]"
-    },
-    {
-      "note": "台灣驅動 IC 大廠，語境提及 300 元價位與法人圈討論，低信心詞亦標示「聯、永」，應為聯詠（3034）。",
-      "raw_term": "聯永",
-      "suspected_term": "聯詠",
-      "timestamp": "[12:39]"
-    },
-    {
-      "note": "指聯準會主席鮑爾（Jerome Powell）未動用扭轉操作（OT）。",
-      "raw_term": "Bauer",
-      "suspected_term": "Powell（鮑爾）",
-      "timestamp": "[17:17]"
-    },
-    {
-      "note": "美股期指與選擇權季結算日「四巫日」的同音誤辨。",
-      "raw_term": "事務日",
-      "suspected_term": "四巫日",
-      "timestamp": "[17:34]"
-    },
-    {
-      "note": "語境提及拼多多老闆「急流勇退」（辭任董事長），應為創辦人黃崢。",
-      "raw_term": "黃禎 / 肌瘤勇推",
-      "suspected_term": "黃崢 / 急流勇退",
-      "timestamp": "[25:21]"
-    },
-    {
       "note": "語境為聽眾詢問藝人為改運改名的看法（相較於壽司郎鮭魚改名），無法 100% 確定是指「夏于喬」或「夏宇童」或其他藝人，保留原詞供回聽確認。",
       "raw_term": "夏宇縣",
       "suspected_term": "夏于喬／夏宇童（待確認藝人姓名）",
@@ -117,22 +63,10 @@
       "timestamp": "[39:59]"
     },
     {
-      "note": "00877 成分股名單中的中國 A 股科技公司，分別對應歌爾股份、卓勝微、藍思科技。",
-      "raw_term": "戈爾股份、著勝為、蘭斯科技",
-      "suspected_term": "歌爾股份、卓勝微、藍思科技",
-      "timestamp": "[40:00]"
-    },
-    {
-      "note": "40:27「利訊」指立訊精密；41:37 脈絡明確延續談立訊受郭明錤報告衝擊而股價暴跌，ASR 誤將「立訊」聽成「利潤」，將分析師「郭明錤」聽成「郭明琦」。",
-      "raw_term": "利訊 / 利潤 / 郭明琦",
-      "suspected_term": "立訊（立訊精密） / 郭明錤",
-      "timestamp": "[40:27], [41:37]"
-    },
-    {
-      "note": "語境為台積電大跌時會受明顯衝擊的台股市值型 ETF，原音應為 0050、006208 等，ASR 疑似截斷數字。",
-      "raw_term": "005、006、008",
-      "suspected_term": "0050、006208",
-      "timestamp": "[41:52]"
+      "note": "段落討論股價下跌與郭明錤的報告。需確認這幾處是股名還是一般用語。",
+      "raw_term": "利潤",
+      "suspected_term": "立訊（立訊精密）",
+      "timestamp": "[41:32], [41:33], [41:43]"
     }
   ],
   "sections": [

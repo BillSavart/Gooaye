@@ -161,24 +161,6 @@
   ],
   "review_terms": [
     {
-      "note": "節目開場提及一年有幾個月在海外，低機率誤聽「幾個月」或「數個月」為「睡個月」。",
-      "raw_term": "睡個月",
-      "suspected_term": "幾個月 / 數個月",
-      "timestamp": "[00:18]"
-    },
-    {
-      "note": "低信心提示詞，實應為節目網址與優惠碼「nordvpn.com/gooaye」及「股癌的優惠碼 gooaye」。",
-      "raw_term": "nordvpn.com/.gooay1 / 股外的優惠碼gooay1",
-      "suspected_term": "nordvpn.com/gooaye / 股癌的優惠碼 gooaye",
-      "timestamp": "[00:41]"
-    },
-    {
-      "note": "口語諧音誤辨，上下文意指感謝聽眾留言鼓勵「都心領」及玩笑梗。",
-      "raw_term": "我都心靈，如果可以的話，希望可以幫大家都口一遍",
-      "suspected_term": "我都心領（與諧音玩笑）",
-      "timestamp": "[02:13]"
-    },
-    {
       "note": "校名疑似 ASR 誤辨，「20」可能為彰化縣「二林高中」或其他校名之同音誤聽，建議人工回聽確認。",
       "raw_term": "彰化縣20高中",
       "suspected_term": "彰化縣二林高中（待確認）",
@@ -191,112 +173,16 @@
       "timestamp": "[07:53]"
     },
     {
-      "note": "提問者於 [07:59] 自述月留現金 15 萬，此處「四五萬」明顯為「十五萬」或「十來萬」之 ASR 誤聽。",
-      "raw_term": "四五萬",
-      "suspected_term": "十五萬 / 十來萬",
-      "timestamp": "[09:38]"
-    },
-    {
-      "note": "模擬遊戲名稱實為《Papers, Please》，同段「路徑簽證」應為「入境簽證」。",
-      "raw_term": "Paper Please / 路徑簽證",
-      "suspected_term": "Papers, Please / 入境簽證",
-      "timestamp": "[12:28]"
-    },
-    {
-      "note": "同音誤辨，意指「要吃藥就去吃藥」。",
-      "raw_term": "要吃油就去吃油",
-      "suspected_term": "要吃藥就去吃藥",
-      "timestamp": "[13:16]"
-    },
-    {
-      "note": "台股市場別誤辨，「新櫃股」實為「興櫃股」，同段「菜肌」應為「菜雞」。",
-      "raw_term": "新櫃股 / 菜肌",
-      "suspected_term": "興櫃股 / 菜雞",
-      "timestamp": "[15:30]"
-    },
-    {
       "note": "低信心提示詞，對照後文提及「阿宅孟恭」與上週找不到新技能之內容，應為聽眾稱呼主持人「主委」或特定稱謂誤拼。",
       "raw_term": "JOEH",
       "suspected_term": "主委 / Joey（或該聽眾指涉主持人之暱稱）",
       "timestamp": "[17:45]"
     },
     {
-      "note": "財經專有名詞同音誤辨，「債平衡」、「在平衡」實為資產配置之「再平衡（Rebalance）」。",
-      "raw_term": "債平衡 / 在平衡",
-      "suspected_term": "再平衡",
-      "timestamp": "[18:40]"
-    },
-    {
-      "note": "「骨牌家」應為「股癌（節目）」之誤聽；「板轎長度」疑為粗俗諧音詞彙誤聽。",
-      "raw_term": "骨牌家 / 板轎長度",
-      "suspected_term": "股癌 / （俗稱男性生殖器長度）",
-      "timestamp": "[21:44]"
-    },
-    {
-      "note": "傳奇基金經理人 Peter Lynch 掌管之基金實為「Magellan Fund（麥哲倫基金）」，ASR 誤辨為 Major Fund。",
-      "raw_term": "Major Fund",
-      "suspected_term": "Magellan Fund (麥哲倫基金)",
-      "timestamp": "[22:55]"
-    },
-    {
-      "note": "英文慣用語誤辨，實為「Try and error / Trial and error（試錯）」。",
-      "raw_term": "Try Arrow",
-      "suspected_term": "Try and error / Trial and error",
-      "timestamp": "[23:49]"
-    },
-    {
-      "note": "台股大盤 ETF 代號，應為「006208（富邦台50）」。",
-      "raw_term": "6208",
-      "suspected_term": "006208",
-      "timestamp": "[28:47]"
-    },
-    {
-      "note": "稅務與職場詞彙同音誤辨，應為「受薪打工仔」、「抵稅額」、「台指期」。",
-      "raw_term": "壽星打工仔 / 底稅額 / 臺子息",
-      "suspected_term": "受薪打工仔 / 抵稅額 / 台指期",
-      "timestamp": "[29:29]"
-    },
-    {
-      "note": "早年知名社群平台應為「Friendster」；同段 [31:28]「先分差」應為「先分拆」。",
-      "raw_term": "Franster",
-      "suspected_term": "Friendster",
-      "timestamp": "[32:31]"
-    },
-    {
-      "note": "低信心片段及財經術語同音誤辨，分別應為「會輔以技術面的部分」及「稼動率」。",
-      "raw_term": "會服以 / 價動率",
-      "suspected_term": "會輔以 / 稼動率",
-      "timestamp": "[36:43]"
-    },
-    {
-      "note": "橡樹資本共同創辦人《掌握市場週期》作者實為「霍華德・馬克斯（Howard Marks）」；「風險益酬」應為「風險溢酬」。",
-      "raw_term": "馬克思 / 風險益酬",
-      "suspected_term": "霍華德・馬克斯 / 風險溢酬",
-      "timestamp": "[37:30]"
-    },
-    {
       "note": "低信心提示詞 [39:44]，對照上下文台積電 290 元買入後漲至 600 元以上，原話疑為「卻賣 362 / 溜賣 362 / 只賣 362」，建議回聽原音確認「6賣」之確切用字。同段「報酬股票」應為「抱住股票」。",
       "raw_term": "6賣362 / 如何報酬股票",
       "suspected_term": "卻賣 362（待確認） / 如何抱住股票",
       "timestamp": "[39:44]"
-    },
-    {
-      "note": "知名價值投資人「Mohnish Pabrai」與記憶體大廠「美光（Micron）」之 ASR 誤辨。",
-      "raw_term": "Monish Publize / 煤光",
-      "suspected_term": "Mohnish Pabrai / 美光",
-      "timestamp": "[41:32]"
-    },
-    {
-      "note": "產業與材料專有名詞誤辨，「三家半導體」實為「第三代半導體」，「氮化鉀」實為「氮化鎵（GaN）」，「Wolfsby」實為「Wolfspeed」。",
-      "raw_term": "Wolfsby / 三家半導體 / 氮化鉀",
-      "suspected_term": "Wolfspeed / 第三代半導體 / 氮化鎵 (GaN)",
-      "timestamp": "[47:37]"
-    },
-    {
-      "note": "華爾街傳奇投資人實為「史丹利・卓肯米勒（Stanley Druckenmiller）」，ASR 分別誤辨為 Dragon Mirror 與 Jock and Miriam。",
-      "raw_term": "Dragon Mirror / Jock and Miriam",
-      "suspected_term": "Druckenmiller (卓肯米勒)",
-      "timestamp": "[48:07]"
     },
     {
       "note": "「Othersystem」疑為聽眾列舉各家輔助駕駛系統時語氣詞「Other system（其他系統）」或特定系統名稱之連寫，建議回聽確認；同段 [50:01]「自動價值」應為「自動駕駛」。",

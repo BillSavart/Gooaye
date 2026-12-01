@@ -87,58 +87,10 @@
       "timestamp": "[01:53]"
     },
     {
-      "note": "討論 PTT 網友批評總經名家說法反覆，依上下文應指台灣知名總經作家「愛榭克 (izaax)」。",
-      "raw_term": "艾謝克",
-      "suspected_term": "愛榭克 (izaax)",
-      "timestamp": "[08:57]"
-    },
-    {
-      "note": "於 K 型復甦語境中與「有轉電商化的企業」並列為強勢族群，應為「SaaS（軟體即服務）」遭 ASR 同音誤聽。",
-      "raw_term": "SARS",
-      "suspected_term": "SaaS（軟體即服務）",
-      "timestamp": "[16:48]"
-    },
-    {
-      "note": "與 JC Penney 並列舉例美國破產租車公司，應為 Hertz。",
-      "raw_term": "HERZ",
-      "suspected_term": "Hertz (HTZ)",
-      "timestamp": "[17:20]"
-    },
-    {
-      "note": "電動重型卡車廠名、SPAC 及原殼公司名稱遭 ASR 拼寫誤辨（提示含低信心詞）。",
-      "raw_term": "Hylian / Spec / Tortiz Acquisition Company",
-      "suspected_term": "Hyliion (HYLN) / SPAC / Tortoise Acquisition Corp. (SHLL)",
-      "timestamp": "[19:49]"
-    },
-    {
-      "note": "ASR 低信心提示片段；經核對做空 Hyliion 之機構確為 Bonitas Research，建議確認發音與原文報告對應無誤。",
-      "raw_term": "Bonitas Research",
-      "suspected_term": "Bonitas Research",
-      "timestamp": "[20:31]"
-    },
-    {
-      "note": "總部位於上海、於 NYSE 以代號 JKS 掛牌的太陽能企業，應為「晶科能源 (JinkoSolar)」。",
-      "raw_term": "金科能源 / Ginkgo Solar",
-      "suspected_term": "晶科能源 / JinkoSolar (JKS)",
-      "timestamp": "[20:41]"
-    },
-    {
-      "note": "ASR 低信心提示片段；後文提及漲至 82 美元約「六七倍」，推測前段低點口述應為「12 塊」而非「12 萬」。",
-      "raw_term": "12萬，22塊吧",
-      "suspected_term": "12 塊、22 塊吧",
-      "timestamp": "[21:01]"
-    },
-    {
       "note": "前句提及 Howard Marks 與巴菲特、Bill Ackman，此處「Macon」疑似人名誤聽，建議回聽確認原指對象。",
       "raw_term": "Macon",
       "suspected_term": "Marks / Munger / Ackman",
       "timestamp": "[21:55]"
-    },
-    {
-      "note": "ASR 低信心提示片段；指實測 Hyliion 技術的運輸公司 PAM 與其主管姓名，建議依 Bonitas 原報告核對人名拼寫。",
-      "raw_term": "PAM / Paul Petit",
-      "suspected_term": "PAM Transportation Services / Paul Petit",
-      "timestamp": "[24:31]"
     },
     {
       "note": "Hyliion 宣稱獲獎之主辦單位與獎項名稱，建議回聽核對確切英文拼字。",
@@ -147,22 +99,10 @@
       "timestamp": "[25:10]"
     },
     {
-      "note": "形容 The Strokes 樂團風格時出現「古籍樂團」，疑似「車庫搖滾 (Garage)」之 ASR 誤聽。",
-      "raw_term": "古籍樂團",
-      "suspected_term": "車庫搖滾樂團 (Garage Rock)",
-      "timestamp": "[26:58]"
-    },
-    {
       "note": "ASR 低信心提示片段；主持人說明外媒形容買辦時不使用 comprador 而用貪腐及 engaging 等說法，建議回聽確認原英文片語。",
       "raw_term": "engaging",
       "suspected_term": "engaging (in corrupt activities 等片語)",
       "timestamp": "[35:23]"
-    },
-    {
-      "note": "回覆美股入門券商推薦時連唸三家常見免手續費券商英文簡稱。",
-      "raw_term": "FTCSTD",
-      "suspected_term": "FT (Firstrade)、CS (Charles Schwab)、TD (TD Ameritrade)",
-      "timestamp": "[39:42]"
     }
   ],
   "sections": [

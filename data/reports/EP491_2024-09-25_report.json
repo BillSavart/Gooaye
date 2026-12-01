@@ -87,24 +87,6 @@
       "timestamp": "[07:54]"
     },
     {
-      "note": "ASR 低信心片段（P 0.005, IM 0.147, IC 0.002），全文多處將電源管理晶片 PMIC 辨識為 PIMIC，請依語境統一校對為 PMIC。",
-      "raw_term": "PIMIC",
-      "suspected_term": "PMIC（電源管理晶片）",
-      "timestamp": "[14:36]"
-    },
-    {
-      "note": "前段出現「6415系列」、後段為「矽利捷615」，依代號 6415 與 Power 晶片缺貨飆股語境可確定為矽力-KY，建議標記校對。",
-      "raw_term": "矽利捷615",
-      "suspected_term": "矽力-KY (6415)",
-      "timestamp": "[15:05]"
-    },
-    {
-      "note": "提及臉書發文貼出 RTX 50 系列顯卡瓦數流出圖並引出 PSU 電源供應器研究，依電腦電源品牌語境極高機率為「海韻電」。",
-      "raw_term": "海運店",
-      "suspected_term": "海韻電 (6203)",
-      "timestamp": "[19:25]"
-    },
-    {
       "note": "市場擅長看技術線型的友人綽號，無法從上下文 100% 確認正確用字（如天傳法師或天玄法師），建議保留原詞並人工確認。",
       "raw_term": "天傳法師",
       "suspected_term": "待確認人物綽號（天傳法師／天玄法師）",
@@ -123,18 +105,6 @@
       "timestamp": "[35:57]"
     },
     {
-      "note": "語境為 AI 應用小型股，可推斷為 Palantir (PLTR) 與 Confluent (CFLT)，標記拼寫確認。",
-      "raw_term": "Pantier / confluent",
-      "suspected_term": "Palantir / Confluent",
-      "timestamp": "[37:25]"
-    },
-    {
-      "note": "韓國女團語境（「四個都好美」與牽手會），應為 (G)I-DLE 與 aespa 的音譯誤差。",
-      "raw_term": "Gidol / X把",
-      "suspected_term": "(G)I-DLE / aespa",
-      "timestamp": "[46:20]"
-    },
-    {
       "note": "市場反指標稱呼，「老蟹」應指財經名嘴老謝（謝金河），「巴尼尼」無法從上下文確認具體指涉對象。",
       "raw_term": "老蟹 / 巴尼尼",
       "suspected_term": "老謝（謝金河）／巴尼尼（待確認）",
@@ -145,12 +115,6 @@
       "raw_term": "speedbooster",
       "suspected_term": "SpeedBooster（博通 iPhone 16 Wi-Fi/PA 相關技術，待確認）",
       "timestamp": "[49:25]"
-    },
-    {
-      "note": "語境為歐美政府因被剝奪感民怨聚集而轉向政治左傾並修改囤房法規，「酌情」疑為同音誤聽。",
-      "raw_term": "酌情",
-      "suspected_term": "左傾",
-      "timestamp": "[53:18]"
     },
     {
       "note": "低信心片段附近出現「政府在做多新心安，是央行...」，對照 2024 年 9 月台灣房市時事應指政府推動「新青安」房貸而央行出手控管，請人工回聽確認。",

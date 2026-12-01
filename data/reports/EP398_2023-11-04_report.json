@@ -66,40 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "Bionic 牙膏廣告段落多次出現「髮囊質」，依牙齒修復及再礦化語境應為「琺瑯質」。",
-      "raw_term": "髮囊質",
-      "suspected_term": "琺瑯質",
-      "timestamp": "00:10"
-    },
-    {
-      "note": "談論海外大吼大叫型 Stand up 喜劇演員，依語音與風格推測應為「Bill Burr」。",
-      "raw_term": "Belber",
-      "suspected_term": "Bill Burr",
-      "timestamp": "02:32"
-    },
-    {
-      "note": "談論網紅與脫口秀圈，語境對應前句「呱吉」，應為其本名「邱威傑」。",
-      "raw_term": "秋威傑",
-      "suspected_term": "邱威傑",
-      "timestamp": "04:30"
-    },
-    {
-      "note": "談論父親政治立場轉變，依台灣政治史語境應為「倒扁」運動。",
-      "raw_term": "島匾",
-      "suspected_term": "倒扁",
-      "timestamp": "06:26"
-    },
-    {
       "note": "前文談論去參加凱莉 Stand up 可能被截圖同夥，前兩位對應「范琪斐」與凱莉，此處「憲豐國人」無法由上下文 100% 確定是哪位名人或詞彙（可能為人名誤聽），待人工確認。",
       "raw_term": "憲豐國人 / 範齊斐",
       "suspected_term": "范琪斐 / 待確認人名",
       "timestamp": "10:55"
-    },
-    {
-      "note": "段落分別將「百靈果」誤辨為「白蘼果」、「白銀果」（前段 04:20 有正確辨識為百靈果）。",
-      "raw_term": "白蘼果 / 白銀果",
-      "suspected_term": "百靈果",
-      "timestamp": "10:50, 12:20"
     },
     {
       "note": "談論市場先知早已卡位觀光股籌碼，語境推測為「追一下籌碼」或「注意一下籌碼」。",
@@ -114,46 +84,16 @@
       "timestamp": "19:22"
     },
     {
-      "note": "前文提及抄底美股「IWM」，此處對應中小型股指數「羅素兩千（Russell 2000）」。",
-      "raw_term": "羅樹梁",
-      "suspected_term": "羅素兩千",
-      "timestamp": "20:43"
-    },
-    {
       "note": "談及抄底 CLS 彈回原點後說「所以那個米酒還大家，直接還給大家」，可能為口語調侃或特定名詞（如買回/美股/名單等）誤聽，待確認。",
       "raw_term": "米酒",
       "suspected_term": "待確認（可能為口頭禪或誤聽）",
       "timestamp": "20:51"
     },
     {
-      "note": "列舉擁有自家 Edge Computing 機房的台灣電信/IDC 業者，推測「重大電信」為「中華電信」、「市房」為「是方（是方電訊）」。",
-      "raw_term": "重大電信，市房",
-      "suspected_term": "中華電信、是方",
-      "timestamp": "22:24"
-    },
-    {
       "note": "談論零散市場不願上雲的車隊管理系統，推測可能為「警消的車子」或「經銷的車子」。",
       "raw_term": "景銷的車子",
       "suspected_term": "警消的車子（待確認）",
       "timestamp": "22:42"
-    },
-    {
-      "note": "與 Stable Diffusion 並列提及的 AI 文生圖工具，應為「Midjourney」。",
-      "raw_term": "Midgerity",
-      "suspected_term": "Midjourney",
-      "timestamp": "24:26"
-    },
-    {
-      "note": "此處起多處將邊緣運算「Edge」誤辨為「AGE」（與前段 21:40 之 Edge 同一概念）。",
-      "raw_term": "AGE",
-      "suspected_term": "Edge",
-      "timestamp": "26:38, 27:32, 28:38, 30:05"
-    },
-    {
-      "note": "開頭點名第一位聽眾「竹科小韭菜」，「地位」應為「第一位」誤聽。",
-      "raw_term": "地位竹科小韭菜",
-      "suspected_term": "第一位竹科小韭菜",
-      "timestamp": "31:35"
     },
     {
       "note": "低信心片段（對(0.013)），語境為部分剛做起來的全職投資人自豪靠市場吃飯，此處「對老實」推測可能為「對，老子」或「老實說」。",
@@ -172,12 +112,6 @@
       "raw_term": "NG卡 / MAY卡",
       "suspected_term": "待確認 / 妹卡",
       "timestamp": "42:58, 43:04"
-    },
-    {
-      "note": "談論房市與股市個別案例比較，前文提及大盤勝過房市，後文舉竹北、台中、林口漲超兇，「產出房地產」依語境應為「慘輸房地產」。",
-      "raw_term": "股票是產出房地產",
-      "suspected_term": "股票是慘輸房地產",
-      "timestamp": "48:58"
     }
   ],
   "sections": [

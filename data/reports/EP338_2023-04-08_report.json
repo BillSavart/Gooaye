@@ -84,22 +84,10 @@
       "timestamp": "[20:15]"
     },
     {
-      "note": "ASR 低信心提示片段，語境為向產業人士查證穩懋稼動率，應為「Channel Check」。",
-      "raw_term": "C Check",
-      "suspected_term": "Channel Check",
-      "timestamp": "[21:55]"
-    },
-    {
       "note": "ASR 低信心提示出現西里爾字母亂碼「син(0.0)」，語境為面板已經打底，建議回聽確認原句。",
       "raw_term": "面板的面板泛 син打底了",
       "suspected_term": "面板廠已經打底了 / 面板反彈打底了",
       "timestamp": "[22:04]"
-    },
-    {
-      "note": "ASR 低信心詞提示「導(0.0)」，語境為面板、記憶體打底後緊接著輪到手機，應為「跟著打底」。",
-      "raw_term": "跟著導體",
-      "suspected_term": "跟著打底",
-      "timestamp": "[22:10]"
     },
     {
       "note": "ASR 低信心提示包含「ám(0.0)」與「transition(0.0)」，後續緊接手機庫存改善的關聯性推論，需回聽確認原英文或中文詞彙。",
@@ -112,12 +100,6 @@
       "raw_term": "那所以就可能是隱瞞的",
       "suspected_term": "意味著／隱含著",
       "timestamp": "[22:22]"
-    },
-    {
-      "note": "語境為「除非說 2024 年真的進入某種什麼大銷條件，外面有很多 YouTuber 都在喊」，應為「大蕭條」之同音誤辨。",
-      "raw_term": "大銷條件",
-      "suspected_term": "大蕭條",
-      "timestamp": "[26:05]"
     }
   ],
   "sections": [

@@ -71,30 +71,6 @@
   ],
   "review_terms": [
     {
-      "note": "ASR同音誤辨，結合前文「股癌」與後文「主委福利」，實為「股癌謝主委」與「主委福利」。",
-      "raw_term": "股癌瀉竹尾 / 豬尾福利",
-      "suspected_term": "股癌謝主委 / 主委福利",
-      "timestamp": "01:15"
-    },
-    {
-      "note": "ASR同音誤辨，形容報告淺顯易懂，原意應為「老嫗能懂」。",
-      "raw_term": "老玉能懂 / 牢獄能懂",
-      "suspected_term": "老嫗能懂",
-      "timestamp": "00:36"
-    },
-    {
-      "note": "SpaceX載人太空船正確名稱為Crew Dragon（飛龍號），非Cool Dragon。",
-      "raw_term": "Cool Dragon",
-      "suspected_term": "Crew Dragon",
-      "timestamp": "05:00"
-    },
-    {
-      "note": "對應前詞Jury，應為「陪審團」。",
-      "raw_term": "Patient團",
-      "suspected_term": "陪審團",
-      "timestamp": "08:59"
-    },
-    {
       "note": "結合語境談金融法規干預與改規定，可能為「金管會主委」；因ASR辨識偏差較大，建議人工確認原話。",
       "raw_term": "租位怎麼樣放福利",
       "suspected_term": "主委怎麼樣放福利（或改法規）",
@@ -105,30 +81,6 @@
       "raw_term": "統治部長 / 同派 / 天然毒",
       "suspected_term": "統促黨（或特定統派人士）/ 統派 / 天然獨",
       "timestamp": "12:00"
-    },
-    {
-      "note": "武俠成語，應為「七傷拳」。",
-      "raw_term": "欺商權",
-      "suspected_term": "七傷拳",
-      "timestamp": "17:04"
-    },
-    {
-      "note": "對應前文「強制技轉、被偷技術」，應為「技轉」。",
-      "raw_term": "計轉",
-      "suspected_term": "技轉",
-      "timestamp": "19:33"
-    },
-    {
-      "note": "應為對台股期貨指數「摩台指」之誤辨。",
-      "raw_term": "摩臺子",
-      "suspected_term": "摩台指",
-      "timestamp": "21:18"
-    },
-    {
-      "note": "知名電影英文片名與台灣譯名應為Trainspotting（《猜火車》）。",
-      "raw_term": "Transporting / 拆火車",
-      "suspected_term": "Trainspotting / 猜火車",
-      "timestamp": "24:01"
     },
     {
       "note": "低信心片段，可能為聽眾對「癌大」之稱呼，亦可能是聽眾自訂英文暱稱或ID，需人工確認。",
@@ -147,18 +99,6 @@
       "raw_term": "中協",
       "suspected_term": "仲介",
       "timestamp": "33:25"
-    },
-    {
-      "note": "對應環保團體與花蓮交通建設語境，應為「護樹團體」與「蘇花改」。",
-      "raw_term": "戶宿團體 / 蘇花蓋",
-      "suspected_term": "護樹團體 / 蘇花改",
-      "timestamp": "35:21"
-    },
-    {
-      "note": "金融交易術語，應為「程式單」。",
-      "raw_term": "城市單",
-      "suspected_term": "程式單",
-      "timestamp": "38:08"
     },
     {
       "note": "低信心片段，聽眾以史迪奇（強霸第626號實驗品）鋪陳的諧音笑話，原詞疑似「心悸寶貝」或「星際寶貝」相關雙關，因音訊辨識模糊待人工確認。",

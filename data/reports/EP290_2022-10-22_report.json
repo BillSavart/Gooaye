@@ -56,24 +56,6 @@
   ],
   "review_terms": [
     {
-      "note": "贊助商品牌名稱同音誤辨，緊接出現英文 Rhinoshield，可確認為犀牛盾。",
-      "raw_term": "信流頓",
-      "suspected_term": "犀牛盾 (Rhinoshield)",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "知名矽谷天使投資人，本集導讀其 2018 年置頂推特長文《How to Get Rich (without getting lucky)》，後續 [23:18] 亦轉寫為 Neville。",
-      "raw_term": "Adnaval / Neville",
-      "suspected_term": "Naval Ravikant",
-      "timestamp": "[01:48]"
-    },
-    {
-      "note": "ASR 低信心提示詞彙（S: 0.127），語境為建議聽眾上 Twitter 搜尋美國議員 AOC（Alexandria Ocasio-Cortez）。",
-      "raw_term": "Soul AOC",
-      "suspected_term": "搜 AOC",
-      "timestamp": "[05:32]"
-    },
-    {
       "note": "語境為「幫你募資…群眾募資就是一個長線的賽道」，推測為台灣群眾募資平台「嘖嘖」，而非分析師郭哲榮（哲哲），建議人工回聽確認。",
       "raw_term": "哲哲",
       "suspected_term": "嘖嘖（zeczec 群眾募資平台）",
@@ -92,64 +74,16 @@
       "timestamp": "[16:40]"
     },
     {
-      "note": "前文 Capital 與 Labor 為 Permission Leverage，此處語境為「不需要許可的槓桿」，對應 Naval 原文應為 Permissionless Leverage，ASR 漏聽字尾。",
-      "raw_term": "Permission Leverage",
-      "suspected_term": "Permissionless Leverage",
-      "timestamp": "[25:55]"
-    },
-    {
-      "note": "同音字誤辨，語境為調侃聽眾伴侶前往泰國工作。",
-      "raw_term": "泰國瘀",
-      "suspected_term": "泰國浴",
-      "timestamp": "[37:28]"
-    },
-    {
-      "note": "ASR 低信心提示詞彙（1: 0.167），主持人亦提及像化學式，推測為烷基化學通式 CnH2n+1。",
-      "raw_term": "CNH2N1",
-      "suspected_term": "CnH2n+1",
-      "timestamp": "[38:02]"
-    },
-    {
-      "note": "ASR 低信心提示（Aida），為聽眾對主持人暱稱「癌大」的同音誤辨。",
-      "raw_term": "Aida / 海大 / 挨大 / 愛大",
-      "suspected_term": "癌大",
-      "timestamp": "[38:11]"
-    },
-    {
       "note": "主持人愛犬名稱，僅憑音譯無法確認確切慣用拼字。",
       "raw_term": "秋口",
       "suspected_term": "Choko / 秋扣（犬名）",
       "timestamp": "[38:26]"
     },
     {
-      "note": "語境為台灣直飛義大利僅剩長榮航空飛往米蘭，同音誤辨。",
-      "raw_term": "昌隆的米蘭",
-      "suspected_term": "長榮的米蘭",
-      "timestamp": "[39:05]"
-    },
-    {
-      "note": "台股連鎖餐飲與消費通路品牌之同音誤辨。",
-      "raw_term": "涼色漢 / 大樹藥菊 / 鎮魚五金",
-      "suspected_term": "梁社漢 / 大樹藥局 / 振宇五金",
-      "timestamp": "[42:08]"
-    },
-    {
-      "note": "語境為「你才可能會有一些交易優勢（edge）出現」，前段 [13:55]、[29:15] 亦有類似 edge 詞彙誤辨。",
-      "raw_term": "AGE",
-      "suspected_term": "edge",
-      "timestamp": "[42:40]"
-    },
-    {
       "note": "聽眾介紹其說書 Podcast 時提及的詞彙，無法從上下文完全確定原詞（疑為「快思慢想」或「癌大的思考」），建議回聽確認。",
       "raw_term": "會計思考",
       "suspected_term": "快思慢想 / 癌大思考（待確認）",
       "timestamp": "[43:20]"
-    },
-    {
-      "note": "Podcast 節目名稱同音誤辨。",
-      "raw_term": "骨牌2.0 / 好位小姐",
-      "suspected_term": "股癌 2.0 / 好味小姐",
-      "timestamp": "[46:40]"
     }
   ],
   "sections": [

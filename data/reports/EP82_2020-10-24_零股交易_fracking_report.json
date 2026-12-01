@@ -71,28 +71,10 @@
   ],
   "review_terms": [
     {
-      "note": "與電動卡車概念股 Nikola 並提的做空標的，ASR 拼寫為 Hylian，應為電動動力系統公司 Hyliion。",
-      "raw_term": "Hylian",
-      "suspected_term": "Hyliion",
-      "timestamp": "[19:08]"
-    },
-    {
       "note": "ASR 低信心提示為 Z(0.0), o(0.101)。該段討論放空機構對跟誰學（GSX）的部位操作，疑因前段剛提過視訊股 Zoom 而導致模型誤辨，實際用語應為「重壓」或「進場去壓」，建議回聽確認。",
       "raw_term": "Zoom上去壓",
       "suspected_term": "重壓 / 進場去壓",
       "timestamp": "[20:07]"
-    },
-    {
-      "note": "ASR 低信心提示在 [29:00]、[29:38]、[30:53] 均出現 fl(0.058–0.077)。結合集數標題「EP82 | 零股交易 fracking」與美國頁岩油水平鑽探、灌水砂裂解岩層的描述，可確認原詞為「fracking（水力壓裂法）」。",
-      "raw_term": "flagging / 水利壓力",
-      "suspected_term": "fracking / 水力壓裂法",
-      "timestamp": "[29:00]"
-    },
-    {
-      "note": "上下文為介紹賓州僅次於德州的天然氣產出州地位，疑似將「產區」誤聽為「競選區」。",
-      "raw_term": "第二大競選區",
-      "suspected_term": "第二大產區",
-      "timestamp": "[31:15]"
     },
     {
       "note": "ASR 低信心提示為 還有(0.0)，該段在介紹 Pixel Jeff 操刀設計的股癌聯名 T-shirt 彩蛋元素，建議回聽確認第三個彩蛋原詞。",

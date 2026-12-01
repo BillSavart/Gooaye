@@ -66,52 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "[01:27] 為低信心片段，語境介紹中國創作歌手並提及「宋東野」（應為宋冬野）與有兩張專輯的歌手，推測應為「郭頂」。",
-      "raw_term": "郭鼎 / 宋東野",
-      "suspected_term": "郭頂 / 宋冬野",
-      "timestamp": "[01:17]"
-    },
-    {
-      "note": "[08:48] 為低信心片段（C: 0.032, ub: 0.083），指 Robinhood 創辦人與 Elon Musk 對話的語音社群平台 Clubhouse。",
-      "raw_term": "Cubhouse",
-      "suspected_term": "Clubhouse",
-      "timestamp": "[07:48]"
-    },
-    {
       "note": "與 DeepFuckingValue 並列提及的 WSB 相關人物，ASR 辨識為「Party Habitat」，無法從上下文 100% 確定原人名，需人工回聽確認。",
       "raw_term": "Party Habitat",
       "suspected_term": "待確認（疑為 Chamath Palihapitiya 或其他 GME 事件相關人物）",
       "timestamp": "[12:25]"
-    },
-    {
-      "note": "指 Michael Burry 創辦的對沖基金 Scion Asset Management，[16:45] 更被誤辨為「殺人」。",
-      "raw_term": "Sion / 殺人",
-      "suspected_term": "Scion (Scion Asset Management)",
-      "timestamp": "[14:35]"
-    },
-    {
-      "note": "[14:51] 為低信心片段，主持人用來形容過早進場放空或過早賣出獲利的俗稱（對照 [22:51]「早卸」與 [38:45]「早洩」）。",
-      "raw_term": "找蟹仔 / 找蟹",
-      "suspected_term": "早洩仔 / 早洩",
-      "timestamp": "[14:51]"
-    },
-    {
-      "note": "[18:42] 出現 Klar 低信心提示；語境指知名價值投資人 Seth Klarman 及其基金 Baupost 買進 Bill Ackman 的 SPAC（PSTH）。",
-      "raw_term": "Seth Claremont / Ball Post / Persian Square Taunting",
-      "suspected_term": "Seth Klarman / Baupost Group / Pershing Square Tontine (PSTH)",
-      "timestamp": "[18:02]"
-    },
-    {
-      "note": "[22:51] 有 ux 低信心提示；指 Oaktree Capital（橡樹資本）與常發表投資備忘錄的共同創辦人 Howard Marks。",
-      "raw_term": "Octree Capital / Harmux",
-      "suspected_term": "Oaktree Capital / Howard Marks",
-      "timestamp": "[22:25]"
-    },
-    {
-      "note": "與台積電、聯電、世界先進並列台灣晶圓代工廠，為同音誤辨。",
-      "raw_term": "立即電",
-      "suspected_term": "力積電",
-      "timestamp": "[23:44]"
     },
     {
       "note": "聽眾留言分享投資台積電獲利，原文可能是「奈米戶／零股」或「20 奈米」諧音，無法 100% 確定，建議確認。",

@@ -83,28 +83,10 @@
       "timestamp": "[00:13]"
     },
     {
-      "note": "主持人幫準備出家的朋友取法號與開戒疤玩笑的俚語梗，同音誤辨可能性高。",
-      "raw_term": "天傳法師 / 驚人寶",
-      "suspected_term": "天傳法師 / 金元寶（或諧音玩笑詞）",
-      "timestamp": "[04:01]"
-    },
-    {
       "note": "[05:23] 低信心片段提示（「就是說」低信心），上下文在講台灣電商雙十一 YoY 成長極小，突然出現「比特幣」與上下文無關，極可能為 ASR 誤辨。",
       "raw_term": "那比特幣呢",
       "suspected_term": "那比對起來呢 / 那比去年呢",
       "timestamp": "[05:23]"
-    },
-    {
-      "note": "[06:23] 低信心片段提示（「是/比較」低信心），語境指自己研究方向過於集中單一，導致演算法沒有推薦動漫，屬明顯同音字誤辨。",
-      "raw_term": "軍醫化的",
-      "suspected_term": "均一化的 / 單一化的",
-      "timestamp": "[06:23]"
-    },
-    {
-      "note": "Amazon AWS 自研 AI 晶片官方名稱拼寫修正。",
-      "raw_term": "Tranium / Inferential",
-      "suspected_term": "Trainium / Inferentia",
-      "timestamp": "[17:30]"
     },
     {
       "note": "上下文為「扣掉不良品後實際可出貨量不夠」，明顯指製造良率，屬 ASR 誤辨。",
@@ -117,18 +99,6 @@
       "raw_term": "他是一個毛巾",
       "suspected_term": "利基 / 小金雞 / 高毛利產品",
       "timestamp": "[23:44]"
-    },
-    {
-      "note": "上下文討論華為國產 AI 晶片產能排擠消費性手機晶片投片，「70」應為「麒麟」之誤辨。",
-      "raw_term": "709000S",
-      "suspected_term": "麒麟 9000S（Kirin 9000S）",
-      "timestamp": "[27:55]"
-    },
-    {
-      "note": "集數標題寫為「王姿方你email是空號」，逐字稿 ASR 辨識為「王之芳」，屬人名同音異字，須依實際投稿者姓名為準。",
-      "raw_term": "王之芳",
-      "suspected_term": "王姿方",
-      "timestamp": "[49:21]"
     }
   ],
   "sections": [

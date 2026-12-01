@@ -86,30 +86,6 @@
   ],
   "review_terms": [
     {
-      "note": "業配品牌名稱音譯，依產品描述應為台灣髮品品牌「森歐黎漾 Saholea」，低信心詞亦集中於此句開頭",
-      "raw_term": "森歐里昂、撒歐裡亞",
-      "suspected_term": "森歐黎漾 Saholea",
-      "timestamp": "[00:00]"
-    },
-    {
-      "note": "南法海濱富豪遊艇聚集地，與後文西班牙馬貝拉並列，疑似法語地名 Saint-Tropez 誤辨",
-      "raw_term": "Central Place",
-      "suspected_term": "Saint-Tropez（聖特羅佩）",
-      "timestamp": "[09:20]"
-    },
-    {
-      "note": "西班牙南部海濱富豪度假城市 Marbella 之音譯",
-      "raw_term": "馬爾貝亞",
-      "suspected_term": "Marbella（馬貝拉）",
-      "timestamp": "[09:20]"
-    },
-    {
-      "note": "前後文提及「大概就是五個以內」，應為「五支啊」之同音誤辨",
-      "raw_term": "無知啊",
-      "suspected_term": "五支啊",
-      "timestamp": "[14:15]"
-    },
-    {
       "note": "語境為與輝達關係緊密的 AI 供應商（同時同句「郵國」疑為「美國」），可能是某英文專有名詞或口語誤辨，建議回聽確認原詞",
       "raw_term": "Baseball / 郵國",
       "suspected_term": "待確認（疑似 Base / 美國）",
@@ -122,10 +98,10 @@
       "timestamp": "[19:36]"
     },
     {
-      "note": "列舉台股過去經典飆股群，疑似「天國一輝（中天、杏國、杏輝、合一）」與同音字「撼訊」之 ASR 誤辨",
-      "raw_term": "勇士天國一揮合一 / 汗汛",
-      "suspected_term": "天國一輝（合一等） / 撼訊 (6150)",
-      "timestamp": "[29:22]"
+      "note": "出現在「天國一輝」前，需核對原詞。",
+      "raw_term": "勇士",
+      "suspected_term": "前綴用語（待回聽確認）",
+      "timestamp": "[29:41]"
     },
     {
       "note": "談特斯拉超充站台廠供應商（電控、線束、充電槍與散熱），「自貿」依上下文與語意詞表應為「致茂」，「宏碩」則待確認是否為線材連接器廠「鴻碩 (3092)」或「宏碩系統 (6895)」",

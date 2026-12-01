@@ -66,46 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "永豐金證券定投平台「豐存股」與「美股定期定額」之同音誤辨",
-      "raw_term": "封存股 / 每股定期定額",
-      "suspected_term": "豐存股 / 美股定期定額",
-      "timestamp": "[00:08]"
-    },
-    {
       "note": "業配結尾固定致謝語，疑為「孟恭我的超人」或特定贊助商梗，建議回聽確認",
       "raw_term": "夢工人我的超人",
       "suspected_term": "孟恭我的超人",
       "timestamp": "[01:11]"
-    },
-    {
-      "note": "形容週四標普盤中跌2%翻紅收漲2%之強烈軋空行情",
-      "raw_term": "爵士大屌嘎",
-      "suspected_term": "絕世大軋空 / 史詩大軋空",
-      "timestamp": "[01:44]"
-    },
-    {
-      "note": "英文俚語「住在媽媽地下室的人」之 ASR 誤辨",
-      "raw_term": "Mounts basement",
-      "suspected_term": "Mom's basement",
-      "timestamp": "[07:28]"
-    },
-    {
-      "note": "美國 BIS 禁令鎖定之中國兩大記憶體製造廠",
-      "raw_term": "長江跟長興",
-      "suspected_term": "長江存儲與長鑫存儲",
-      "timestamp": "[09:30]"
-    },
-    {
-      "note": "半導體設備大廠「科林研發」之同音字",
-      "raw_term": "柯林研發",
-      "suspected_term": "科林研發 (Lam Research)",
-      "timestamp": "[09:57]"
-    },
-    {
-      "note": "晶圓代工語境下指中國中芯國際（SMIC）爆發美籍人員離職潮",
-      "raw_term": "在中心裡面的",
-      "suspected_term": "在中芯（中芯國際）裡面的",
-      "timestamp": "[10:40]"
     },
     {
       "note": "討論節目未在中國被封殺時提及曾評論政治人物綽號，需回聽確認原詞",
@@ -114,88 +78,10 @@
       "timestamp": "[14:04]"
     },
     {
-      "note": "Podcast 數據分析平台 Chartable 之英文誤辨",
-      "raw_term": "Charterball",
-      "suspected_term": "Chartable",
-      "timestamp": "[14:08]"
-    },
-    {
-      "note": "台積電財報換算採用之官方匯率基準，實務為三旬匯率",
-      "raw_term": "海關三全報價",
-      "suspected_term": "海關三旬報價 / 台銀三旬匯率",
-      "timestamp": "[15:28]"
-    },
-    {
-      "note": "指無晶圓廠 IC 設計公司，與晶圓代工廠 Foundry 相對",
-      "raw_term": "Fabulous",
-      "suspected_term": "Fabless",
-      "timestamp": "[16:04]"
-    },
-    {
-      "note": "語境為台積電明年整年成長率，YoY 被 ASR 誤聽為「一兩一」",
-      "raw_term": "不錯的一兩一",
-      "suspected_term": "不錯的 YoY（年增率）",
-      "timestamp": "[16:37]"
-    },
-    {
-      "note": "預估本益比（Forward P/E）10 倍之英文連讀誤辨",
-      "raw_term": "4P10倍",
-      "suspected_term": "Forward P/E 10 倍",
-      "timestamp": "[17:10]"
-    },
-    {
-      "note": "地緣政治語境之同音誤辨（同 [27:00]）",
-      "raw_term": "烏鴉戰爭",
-      "suspected_term": "俄烏戰爭",
-      "timestamp": "[17:20]"
-    },
-    {
-      "note": "討論不使用融資就不會被追繳保證金（Margin call / 斷頭）",
-      "raw_term": "不會被麻將",
-      "suspected_term": "不會被 Margin call（斷頭）",
-      "timestamp": "[18:14]"
-    },
-    {
-      "note": "半導體與消費電子語境（[22:18] 同見「惠達」）之誤辨",
-      "raw_term": "PCMB / 惠達",
-      "suspected_term": "PC/NB / 輝達 (NVIDIA)",
-      "timestamp": "[22:16]"
-    },
-    {
-      "note": "方舟投資（ARK Invest）創辦人英文拼寫誤辨",
-      "raw_term": "Kathy Woods",
-      "suspected_term": "Cathie Wood",
-      "timestamp": "[26:40]"
-    },
-    {
-      "note": "《烏龍派出所》角色名稱之同音誤辨",
-      "raw_term": "白鳥栗子",
-      "suspected_term": "白鳥麗次",
-      "timestamp": "[37:30]"
-    },
-    {
-      "note": "台灣總經投資作家「愛榭克」之同音字",
-      "raw_term": "艾謝克",
-      "suspected_term": "愛榭克 (IZAXX)",
-      "timestamp": "[37:49]"
-    },
-    {
       "note": "提及預言未來好幾年市場表現不佳的華爾街投資人，疑為 Stanley Druckenmiller（2022秋季公開發表類似看空論點），建議回聽確認原講者名稱",
       "raw_term": "Jacques Miller",
       "suspected_term": "Stanley Druckenmiller（朱肯米勒）",
       "timestamp": "[39:10]"
-    },
-    {
-      "note": "對應低信心片段提示 [39:32]，指馬路上改裝排氣管的飆車族",
-      "raw_term": "標宅 / 蓋棺材 / 炸機",
-      "suspected_term": "飆仔 / 改管仔 / 炸街",
-      "timestamp": "[39:32]"
-    },
-    {
-      "note": "美國經典小說《麥田捕手》書名誤辨",
-      "raw_term": "Catch You In The Rye",
-      "suspected_term": "The Catcher in the Rye（麥田捕手）",
-      "timestamp": "[40:34]"
     },
     {
       "note": "聽眾留言暱稱遭 ASR 誤辨，無法由上下文 100% 還原",

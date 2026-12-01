@@ -127,28 +127,10 @@
       "timestamp": "[01:17]"
     },
     {
-      "note": "語境為本週台股中小型股與櫃買走勢，ASR 疑將「台股」誤辨為「Type」。",
-      "raw_term": "在Type方面",
-      "suspected_term": "在台股方面",
-      "timestamp": "[09:08]"
-    },
-    {
       "note": "談及 Tesla 在 AI 算力叢集的投入規模，ASR 輸出「Equivalent Cluster」，無法從上下文百分百確認實際提及的英文專有名詞（如 GPU Cluster 或特定叢集名稱），需人工回聽。",
       "raw_term": "Equivalent Cluster",
       "suspected_term": "GPU Cluster / AI 算力叢集（待確認原文）",
       "timestamp": "[18:18]"
-    },
-    {
-      "note": "低信心片段提示詞（讓:0.0），依上下文應為「讓 Cybertruck 提早轉盈」。",
-      "raw_term": "提早讓Cybertruck去轉營",
-      "suspected_term": "提早讓Cybertruck去轉盈",
-      "timestamp": "[26:41]"
-    },
-    {
-      "note": "呼籲坐在周杰倫演唱會第一排的人點播《紐約地鐵》，ASR 將歌迷或鄉民誤聽為「iPhone」。",
-      "raw_term": "廣大iPhone點紐約地鐵",
-      "suspected_term": "廣大歌迷／粉點紐約地鐵",
-      "timestamp": "[28:55]"
     },
     {
       "note": "聽眾感謝護理與藥學系女兒後接續的語句，無法從上下文百分百確定為人名、戲劇梗或醫院諧音，建議回聽確認。",

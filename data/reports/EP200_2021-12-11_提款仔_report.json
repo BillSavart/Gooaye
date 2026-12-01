@@ -66,64 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "品牌譯名同音誤寫，對應後續「蓋美心」應為鈣鎂鋅、「寄信」應為劑型、「諸位」應為主委。",
-      "raw_term": "拜爾拜維嘉",
-      "suspected_term": "拜耳拜維嘉（Bayer Berocca）",
-      "timestamp": "00:00"
-    },
-    {
-      "note": "馬斯克弟弟英文姓名 ASR 拼字誤聽。",
-      "raw_term": "Kimbo Musk",
-      "suspected_term": "Kimbal Musk",
-      "timestamp": "02:25"
-    },
-    {
-      "note": "Google 共同創辦人英文姓名 ASR 誤聽；同段「Jason Huang」應為 Jensen Huang。",
-      "raw_term": "Sagret Brin",
-      "suspected_term": "Sergey Brin",
-      "timestamp": "05:25"
-    },
-    {
-      "note": "美國聯邦法案名稱英文 ASR 誤聽。",
-      "raw_term": "Bellback Better",
-      "suspected_term": "Build Back Better",
-      "timestamp": "07:35"
-    },
-    {
-      "note": "企業品牌同音誤寫。",
-      "raw_term": "亞斯蘭黛",
-      "suspected_term": "雅詩蘭黛（Estée Lauder）",
-      "timestamp": "08:25"
-    },
-    {
-      "note": "美股 ETF 代號口語 ASR 誤聽。",
-      "raw_term": "QEQ 與 TQEQ",
-      "suspected_term": "QQQ 與 TQQQ",
-      "timestamp": "14:25"
-    },
-    {
       "note": "低信心詞彙附近語境為「一般投資人沒花很多時間在看___，買 QQQ 就好」，語意上極可能為「看盤」或「看盤勢」之誤聽，建議回聽確認。",
       "raw_term": "看房子",
       "suspected_term": "看盤／看盤勢",
       "timestamp": "16:27"
-    },
-    {
-      "note": "台股散熱族群個股名稱同音誤寫。",
-      "raw_term": "劍車",
-      "suspected_term": "健策（3653）",
-      "timestamp": "19:49"
-    },
-    {
-      "note": "低信心詞彙，語境為追價買高三檔、殺回再賠三檔共多賠六檔，應為當沖交易。",
-      "raw_term": "做單重的",
-      "suspected_term": "做當沖的",
-      "timestamp": "25:42"
-    },
-    {
-      "note": "台股 IC 設計個股名稱同音誤寫。",
-      "raw_term": "瑞玉",
-      "suspected_term": "瑞昱（2379）",
-      "timestamp": "27:29"
     },
     {
       "note": "低信心詞彙附近片段，兩處語意皆受同音誤聽干擾（如「為了投美股」、「毒到／個股」），建議回聽確認原句。",
@@ -132,40 +78,16 @@
       "timestamp": "29:35"
     },
     {
-      "note": "射頻前端相關公司中英文名稱同音誤聽。",
-      "raw_term": "利基 / 卓盛維 / Coral",
-      "suspected_term": "立積（4968）/ 卓勝微 / Qorvo",
-      "timestamp": "31:55"
-    },
-    {
       "note": "聽眾結合《台灣通勤第一品牌》何 A 的諧音雙關梗，同音字轉換建議核對原音。",
       "raw_term": "盛須 / 補盛完 / 何必盛虧",
       "suspected_term": "腎虛 / 補腎丸 / 何必腎虧",
       "timestamp": "33:25"
     },
     {
-      "note": "低信心詞彙（海大／AIDA／來大），全集皆為聽眾與口語對「癌大」之不同音譯/同音誤聽。",
-      "raw_term": "AIDA / 海大 / 挨大 / 來大",
-      "suspected_term": "癌大",
-      "timestamp": "34:08"
-    },
-    {
       "note": "語境為「下半年因為___忍不住砍光光」，疑似「惡性循環」或「沉沒成本循環」之誤聽，建議回聽確認。",
       "raw_term": "沉默循環",
       "suspected_term": "惡性循環／沉沒循環",
       "timestamp": "38:50"
-    },
-    {
-      "note": "電子零組件族群與台股個股名稱同音誤寫。",
-      "raw_term": "食音原件 / 經濟",
-      "suspected_term": "石英元件 / 晶技（3042）",
-      "timestamp": "41:50"
-    },
-    {
-      "note": "美股券商英文與金融制度專有名詞誤聽。",
-      "raw_term": "first trade / 付委託",
-      "suspected_term": "Firstrade / 複委託",
-      "timestamp": "43:05"
     }
   ],
   "sections": [

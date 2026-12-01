@@ -102,27 +102,9 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "AIPC 處理器競爭語境，疑似將高通 Snapdragon X Elite 誤辨為 XZ。",
-      "raw_term": "高通的XZ",
-      "suspected_term": "高通 Snapdragon X Elite",
-      "timestamp": "[09:19]"
-    },
-    {
-      "note": "低信心片段（於 [16:01]-[19:11] 亦拼為 FabriNet / FARBITNET），搭配 800G/1.6T 光通設備與 CPO 語境應指光通訊大廠 Fabrinet。",
-      "raw_term": "FEBRON",
-      "suspected_term": "Fabrinet (FN)",
-      "timestamp": "[17:06]"
-    },
-    {
       "note": "水冷散熱語境，AVERTIV 應為 Vertiv；XTU 是否為液冷相關型號 XDU 或口誤待人工回聽確認。",
       "raw_term": "AVERTIV的CDU,XTU",
       "suspected_term": "Vertiv 的 CDU、XDU",
-      "timestamp": "[19:11]"
-    },
-    {
-      "note": "輝達伺服器高速連接器與銅線語境（前文亦拼為 ENFONO、Cottridge），應指 Amphenol 的 Cartridge 與銅線。",
-      "raw_term": "AMPHENOL的CUTTRAGE,以及通線",
-      "suspected_term": "Amphenol 的 Cartridge 以及銅線",
       "timestamp": "[19:11]"
     },
     {
@@ -130,12 +112,6 @@
       "raw_term": "蹲TGV",
       "suspected_term": "深蹲 / TGU (土耳其起身)",
       "timestamp": "[28:35]"
-    },
-    {
-      "note": "做 FEM 被美商 Skyworks 提告的中國射頻前端公司，應為同音字誤辨。",
-      "raw_term": "康熙通訊",
-      "suspected_term": "康希通訊",
-      "timestamp": "[31:27]"
     },
     {
       "note": "介紹《皮克敏3 豪華版》遊戲類型與美術風格，「萎縮」應為「微縮」，「簡保」原詞建議回聽確認。",
@@ -148,18 +124,6 @@
       "raw_term": "成語100上，五星鬼有聲，老婆也進階有聲",
       "suspected_term": "誠意奉上 / 聽股癌有聲 / 老婆也進階有身 (懷孕)",
       "timestamp": "[33:55]"
-    },
-    {
-      "note": "討論鴻海持有子公司及獲利預估語境，高度疑似將工業富聯英文簡稱 FII 誤辨為 FIA。",
-      "raw_term": "FIA",
-      "suspected_term": "FII (工業富聯)",
-      "timestamp": "[40:30]"
-    },
-    {
-      "note": "介紹華語與台灣獨立樂團語境，應為 Tizzy Bac 與先知瑪莉 (Mary See the Future) 的語音誤辨。",
-      "raw_term": "TZ Back / Merry See Your Future",
-      "suspected_term": "Tizzy Bac / Mary See the Future (先知瑪莉)",
-      "timestamp": "[48:01]"
     }
   ],
   "sections": [

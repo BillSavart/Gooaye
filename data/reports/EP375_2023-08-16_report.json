@@ -93,30 +93,6 @@
       "timestamp": "[00:00]"
     },
     {
-      "note": "台積電製程與代工服務語境下疑為專業術語誤聽，非交通接駁車 shuttle bus",
-      "raw_term": "shuttle bus出去",
-      "suspected_term": "Shuttle（共乘晶圓 / MPW）或 tape-out 相關術語",
-      "timestamp": "[10:07]"
-    },
-    {
-      "note": "鴻海法說會檢視消費電子與電腦終端打底語境，當時 NVIDIA AI 業務極旺，極可能是將 NB（筆電）誤辨為 NVIDIA",
-      "raw_term": "PC跟NVIDIA的狀況也不太好",
-      "suspected_term": "PC 跟 NB（筆電）的狀況也不太好",
-      "timestamp": "[18:23]"
-    },
-    {
-      "note": "輝達 AI 伺服器 GPU 加速卡模組常見規格為 SXM 或 OAM，SRM 疑為同音誤辨",
-      "raw_term": "SRM的GPU模組",
-      "suspected_term": "SXM（或 OAM）GPU 模組",
-      "timestamp": "[22:40]"
-    },
-    {
-      "note": "ASR 低信心詞彙（IM: 0.242, IC: 0.007），依過去缺貨漲價族群語境應為電源管理 IC（PMIC）",
-      "raw_term": "PIMIC",
-      "suspected_term": "PMIC（電源管理 IC）",
-      "timestamp": "[26:31]"
-    },
-    {
       "note": "ASR 低信心片段附近之聽眾暱稱，無法由上下文確認正確用字",
       "raw_term": "匪虛",
       "suspected_term": "非虛 / 飛絮 / 肥鬚（聽眾暱稱待確認）",

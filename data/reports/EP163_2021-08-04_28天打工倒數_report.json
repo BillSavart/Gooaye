@@ -61,40 +61,10 @@
   ],
   "review_terms": [
     {
-      "note": "白蘭氏雞精促銷段落提到的電商回饋點數，「MoB」應為「momo幣」（Mo幣）之同音誤辨。",
-      "raw_term": "MoB888元",
-      "suspected_term": "momo幣888元 / Mo幣888元",
-      "timestamp": "00:58"
-    },
-    {
       "note": "感謝禾馨醫療生產團隊時提到「遇到的醫師，護醫師，還有一系列的這些護理師」，無法 100% 確定為「住院醫師」、「副醫師」或「護理師」口誤/ASR 誤辨。",
       "raw_term": "護醫師",
       "suspected_term": "住院醫師 / 主治醫師 / 副醫師",
       "timestamp": "04:24"
-    },
-    {
-      "note": "對應低信心提示；由 PayPal 幫背景與 BNPL 業務可確認為美股 Affirm (AFRM)，但逐字稿多處拼寫與讀音漂移（AFRON、Afer），建議編輯校對時統一正名。",
-      "raw_term": "A firm / AFRON / Afer",
-      "suspected_term": "Affirm (AFRM)",
-      "timestamp": "13:23"
-    },
-    {
-      "note": "對應低信心提示；瑞典知名先買後付業者 Klarna，逐字稿另有 Clona、Clana 等拼寫變體。",
-      "raw_term": "Karna / Clona / Clana",
-      "suspected_term": "Klarna",
-      "timestamp": "13:52"
-    },
-    {
-      "note": "指 Affirm 創辦人、前 PayPal 成員 Max Levchin，為人名音譯誤寫。",
-      "raw_term": "Leftchin",
-      "suspected_term": "Max Levchin",
-      "timestamp": "14:16"
-    },
-    {
-      "note": "提及德國大型自建先買後付服務之電商平台，應為 Zalando，拼寫略有誤差。",
-      "raw_term": "Zelando",
-      "suspected_term": "Zalando",
-      "timestamp": "18:25"
     },
     {
       "note": "指 PChome 與日本公司合作之先買後付服務，依市場事實應為日商恩沛科技旗下之「AFTEE」，因 ASR 僅留縮寫「FT」，建議人工回聽確認。",

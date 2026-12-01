@@ -111,34 +111,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 拼寫誤差，應為台積電位於美國華盛頓州卡馬斯市的 8 吋晶圓廠子公司 WaferTech。",
-      "raw_term": "WofferTech",
-      "suspected_term": "WaferTech",
-      "timestamp": "[11:15]"
-    },
-    {
-      "note": "ASR 同音誤聽，應為供應 F-35 戰機 FPGA 晶片並下單台積電製造的美國半導體公司賽靈思（Xilinx）。",
-      "raw_term": "賽林斯",
-      "suspected_term": "賽靈思（Xilinx）",
-      "timestamp": "[12:25]"
-    },
-    {
-      "note": "ASR 誤聽，講者隨後亦說出「就是艾克爾啦」，指總部位於亞利桑那州的封測大廠艾克爾（Amkor）。",
-      "raw_term": "Encore",
-      "suspected_term": "Amkor（艾克爾）",
-      "timestamp": "[18:25]"
-    },
-    {
       "note": "對照前後文「美國經濟狀況崩盤…零售數據開出來跟死一樣」，極可能是「失業數據」之同音誤聽，建議人工回聽確認。",
       "raw_term": "世界數據",
       "suspected_term": "失業數據",
       "timestamp": "[21:40]"
-    },
-    {
-      "note": "2020 年 5 月正逢內閣改組，主持人回覆「他沒有留任吧，他跑去國安會了不是嗎」，極可能為前金管會主委「顧立雄」轉任國安會秘書長之同音誤辨。",
-      "raw_term": "福利熊",
-      "suspected_term": "顧立雄",
-      "timestamp": "[27:16]"
     },
     {
       "note": "ASR 低信心片段提示，建議確認聽眾帳號或姓名拼寫。",
@@ -151,18 +127,6 @@
       "raw_term": "wowow0515",
       "suspected_term": "wowow0515（低信心聽眾帳號）",
       "timestamp": "[28:48]"
-    },
-    {
-      "note": "ASR 低信心及同音誤聽，前台北暗殺星（TPA）《英雄聯盟》輔助選手為 MiSTakE（摸使），「打Low」指打 LoL。",
-      "raw_term": "DaiDaiBer / 打Low / 摩死",
-      "suspected_term": "DaiDaiBer / 打 LoL（英雄聯盟）/ 摸使（MiSTakE）",
-      "timestamp": "[33:13]"
-    },
-    {
-      "note": "在「沒有什麼東西是可以線性思考」語境下之口誤或 ASR 誤辨，推測為「非 A 即 B」或「非黑即白」。",
-      "raw_term": "飛幾B",
-      "suspected_term": "非 A 即 B（或非黑即白）",
-      "timestamp": "[35:26]"
     }
   ],
   "sections": [

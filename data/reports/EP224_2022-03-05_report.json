@@ -76,94 +76,16 @@
   ],
   "review_terms": [
     {
-      "note": "前文為「台灣的大成鋼跟大果鋼」，語境討論具備 3–5 個月低價庫存的鋼鐵加工廠，應為大成鋼集團旗下大國鋼。",
-      "raw_term": "大果鋼",
-      "suspected_term": "大國鋼 (8415)",
-      "timestamp": "04:05"
-    },
-    {
-      "note": "緊接「在美國有一個 TSM ADR」，語境指台灣 2330 台積電及其美國存託憑證。",
-      "raw_term": "233品牌",
-      "suspected_term": "2330（台積電）",
-      "timestamp": "07:49"
-    },
-    {
-      "note": "含低信心詞「美國(0.002)」，語境討論在倫敦與美國上市的俄股及台積電 TSM ADR，應為存託憑證。",
-      "raw_term": "穿脫憑證",
-      "suspected_term": "存託憑證 (DR / ADR)",
-      "timestamp": "07:52"
-    },
-    {
-      "note": "與「MSCI 跟 FTSE」及「富時指數」並列，應為 MSCI 明晟指數。",
-      "raw_term": "名城指數",
-      "suspected_term": "明晟指數 (MSCI)",
-      "timestamp": "09:30"
-    },
-    {
-      "note": "語境指白俄羅斯總統簡報背後地圖暗示俄軍打完烏克蘭後的下一目標，對應當時新聞指的摩爾多瓦。",
-      "raw_term": "摩托",
-      "suspected_term": "摩爾多瓦 (Moldova)",
-      "timestamp": "10:49"
-    },
-    {
-      "note": "對照 [07:03] 與 [15:35] 提及衰退劇本「做空原物料並做多黃金」，此處應為「做多黃金」。",
-      "raw_term": "做多黃料",
-      "suspected_term": "做多黃金",
-      "timestamp": "22:13"
-    },
-    {
-      "note": "與 Charles Schwab 並列介紹海外期貨券商，對照 [02:21]「我自己是用 IB 在交易」，應為 IB。",
-      "raw_term": "IBE",
-      "suspected_term": "IB (Interactive Brokers 盈透證券)",
-      "timestamp": "22:28"
-    },
-    {
-      "note": "含低信心詞「發(0.004)」，語境指聯發科公布未來 3 年 CAGR 指引的場合；[46:53] 聯電同一詞亦誤辨為「法術會」。",
-      "raw_term": "發售位",
-      "suspected_term": "法說會",
-      "timestamp": "25:07"
-    },
-    {
-      "note": "含低信心詞「ato,(0.003)」，為曾獲 John Mayer 讚賞的巴西新生代吉他手，正確拼寫應為 Mateus Asato。",
-      "raw_term": "Matthias Asato",
-      "suspected_term": "Mateus Asato",
-      "timestamp": "36:51"
-    },
-    {
-      "note": "股癌節目常用代表詞彙，聽眾詢問自己應對路怒的思考模式是否屬於「灰階思考」。",
-      "raw_term": "回接思考",
-      "suspected_term": "灰階思考",
-      "timestamp": "37:40"
-    },
-    {
       "note": "含低信心詞「A(0.049)、他說,(0.005)」，為提問台美股配置與電匯成本的聽眾帳號名稱，建議人工確認拼寫。",
       "raw_term": "Ara Chen",
       "suspected_term": "聽眾帳號（待確認拼寫）",
       "timestamp": "39:38"
     },
     {
-      "note": "含低信心詞「就是(0.0)、何(0.041)」，語境為特斯拉概念股與長期盤整標的，應為和大工業。",
-      "raw_term": "何大",
-      "suspected_term": "和大 (1536)",
-      "timestamp": "42:31"
-    },
-    {
-      "note": "語境為成熟製程、Memory 代工、董事長黃崇仁與力晶重新上市，應為力積電（[47:41] 後段正確轉寫為力積電）。",
-      "raw_term": "利基電",
-      "suspected_term": "力積電 (6770)",
-      "timestamp": "45:37"
-    },
-    {
       "note": "含低信心詞「台(0.0)」。前一句才建議晶圓代工看「台積電與 GFS」，緊接著卻稱「台積電跟聯電處在相對逆風、改用殖利率錨定」，依上下文討論力積電與聯電成熟製程逆風，極可能為「力積電」之 ASR 誤聽（或主持人一時口誤），強烈建議人工回聽確認。",
       "raw_term": "台積電",
       "suspected_term": "力積電 (6770)",
       "timestamp": "47:27"
-    },
-    {
-      "note": "語境形容黃崇仁讓力晶重新上市成為力積電的過程，屬慣用語 ASR 誤聽。",
-      "raw_term": "匯圖轉身",
-      "suspected_term": "華麗轉身／浴火重生",
-      "timestamp": "48:05"
     }
   ],
   "sections": [

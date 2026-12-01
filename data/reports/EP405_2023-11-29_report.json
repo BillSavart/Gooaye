@@ -101,94 +101,16 @@
   ],
   "review_terms": [
     {
-      "note": "義大利搖滾樂團名稱，主唱與現場粉絲發音差異導致逐字稿出現兩種拼寫。",
-      "raw_term": "Manskin / Mane Skin",
-      "suspected_term": "Måneskin",
-      "timestamp": "[01:58]"
-    },
-    {
-      "note": "AWS 自研 AI 訓練與推論晶片之正確英文拼寫。",
-      "raw_term": "Tranium 1 / Tranium 2 / Inferential 1",
-      "suspected_term": "Trainium 1 / Trainium 2 / Inferentia 1",
-      "timestamp": "[11:30]"
-    },
-    {
-      "note": "台灣 ASIC 設計服務廠，音近導致轉錄漏掉開頭字母 A。",
-      "raw_term": "Lchip",
-      "suspected_term": "Alchip（世芯-KY）",
-      "timestamp": "[11:42]"
-    },
-    {
-      "note": "美系 IC 設計與網通晶片大廠，正確英文拼寫為 Marvell。",
-      "raw_term": "Marvel",
-      "suspected_term": "Marvell（邁威爾）",
-      "timestamp": "[11:50]"
-    },
-    {
       "note": "語境為「幾個大型的IC設計公司，像是Fargo,像是Marvel,像是博通」，Avago 為博通前身而後文又接博通，亦可能為 Faraday（智原）或主持人/ASR 誤差，無法從上下文 100% 確認，需人工回聽。",
       "raw_term": "Fargo",
       "suspected_term": "Avago 或其他 IC 設計公司（需回聽確認）",
       "timestamp": "[12:08]"
     },
     {
-      "note": "同音誤辨，後文亦明確提及股號 3661。",
-      "raw_term": "世新",
-      "suspected_term": "世芯（世芯-KY, 3661）",
-      "timestamp": "[12:15]"
-    },
-    {
-      "note": "微軟自研 AI 加速器晶片正確英文拼寫為 Maia。",
-      "raw_term": "Maya",
-      "suspected_term": "Maia（微軟 Azure Maia）",
-      "timestamp": "[13:13]"
-    },
-    {
-      "note": "位於低信心片段提示 `[13:42]`，半導體晶圓流片/投片語境之同音誤辨。",
-      "raw_term": "頭片",
-      "suspected_term": "投片（Tape-out）",
-      "timestamp": "[13:42]"
-    },
-    {
-      "note": "結合前段立端與後文「資安業者」、「IPC 大族群」，應為「資安公司」之同音誤辨。",
-      "raw_term": "資產公司",
-      "suspected_term": "資安公司",
-      "timestamp": "[22:16]"
-    },
-    {
       "note": "語境討論美股資安業者財報電話會議重啟拉貨趨勢，極可能為 Zscaler 等資安大廠遭 ASR 誤聽為 Discount，無法從上下文 100% 確認，需人工回聽。",
       "raw_term": "Discount",
       "suspected_term": "Zscaler 或特定美股資安股（需回聽確認）",
       "timestamp": "[23:29]"
-    },
-    {
-      "note": "美股財報電話會議（Earnings Call）之音近誤寫。",
-      "raw_term": "Earnings Code",
-      "suspected_term": "Earnings Call",
-      "timestamp": "[23:31]"
-    },
-    {
-      "note": "中國客戶超乎預期之拉貨動能，應為「急單」之同音誤辨。",
-      "raw_term": "積單",
-      "suspected_term": "急單",
-      "timestamp": "[23:59]"
-    },
-    {
-      "note": "知名主廚姓名拼寫誤辨（新加坡餐廳）。",
-      "raw_term": "Golden Ramsey",
-      "suspected_term": "Gordon Ramsay",
-      "timestamp": "[29:23]"
-    },
-    {
-      "note": "位於低信心片段提示 `[30:34]`，統計分數分位名詞之同音誤辨。",
-      "raw_term": "軍標跟錢標",
-      "suspected_term": "均標跟前標",
-      "timestamp": "[30:30]"
-    },
-    {
-      "note": "位於低信心片段提示 `[36:50]`，為聽眾誤聽與主委唸法轉寫，實指財經指標 YoY。",
-      "raw_term": "一讓睿 / 一讓一而",
-      "suspected_term": "Year-over-Year (YoY)",
-      "timestamp": "[36:50]"
     },
     {
       "note": "語境討論台灣購物節促銷，疑為「1111光棍節」或聽眾諧音詞之 ASR 誤辨，需回聽確認。",

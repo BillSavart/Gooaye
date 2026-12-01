@@ -99,12 +99,6 @@
       "timestamp": "[29:45]"
     },
     {
-      "note": "ASR 低信心提示詞 INS(0.009)，結合後文『INSIDER NEWS』語境，此處『INSIDE』應指『Insight（產業洞見）』。",
-      "raw_term": "INSIDE",
-      "suspected_term": "Insight（專業洞見）",
-      "timestamp": "[30:50]"
-    },
-    {
       "note": "談及軟銀孫正義籌錢要自行發展 IC 設計時提到『要搞那個 ENR期』，同期新聞為軟銀千億美元 AI 晶片計畫『Izanagi』或指『NRE（委託設計）』，建議回聽確認原詞。",
       "raw_term": "ENR期",
       "suspected_term": "Izanagi（伊邪那岐計畫）/ NRE",
@@ -121,12 +115,6 @@
       "raw_term": "Jeff才到丁",
       "suspected_term": "Jeff財到丁 / 聽眾暱稱",
       "timestamp": "[42:07]"
-    },
-    {
-      "note": "同一位聽眾於 [43:35] 辨識為『中和馮元珍』，此處 ASR 誤聽為『中和逢源真』，供校對參考。",
-      "raw_term": "中和逢源真",
-      "suspected_term": "中和馮元珍",
-      "timestamp": "[43:53]"
     }
   ],
   "sections": [

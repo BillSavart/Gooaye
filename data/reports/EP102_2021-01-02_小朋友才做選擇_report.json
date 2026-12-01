@@ -37,46 +37,16 @@
       "timestamp": "[02:51]"
     },
     {
-      "note": "低信心詞提示（投 0.075）。上下文為「個人在閱讀的東西…不會只看什麼價值投資、投資者輸」，依語意應為「投資的書」。",
-      "raw_term": "投資者輸",
-      "suspected_term": "投資的書",
-      "timestamp": "[07:20]"
-    },
-    {
       "note": "形容 ARK 投資尚未獲利但具破壞式創新公司的風格，疑似 ASR 同音誤聽，無法完全確定原詞為「另類」、「非類」或其他詞彙。",
       "raw_term": "比較肥累的投資",
       "suspected_term": "比較另類的投資 / 非主流的投資",
       "timestamp": "[07:27]"
     },
     {
-      "note": "低信心詞提示（son 0.06, D 0.02）。後接 Square 改變現金支付與中小企業生態，應指 Twitter 與 Square 創辦人 Jack Dorsey（可能為主持人連音口誤或 ASR 誤辨）。",
-      "raw_term": "Jackson, 或是Dorsey",
-      "suspected_term": "Jack Dorsey",
-      "timestamp": "[13:06]"
-    },
-    {
-      "note": "低信心詞提示（加 0.029, 指 0.15）。上下文說明台灣 50 指數編製規則，應為「台灣最大的 50 家市值的公司」。",
-      "raw_term": "50加4指",
-      "suspected_term": "50 家市值",
-      "timestamp": "[19:38]"
-    },
-    {
-      "note": "地緣政治潛在戰爭熱點語境，搭配「最近因為川普（推動）大和解」，應指中東以阿地區，因同音誤辨為「以亞」。",
-      "raw_term": "以亞",
-      "suspected_term": "以阿（以色列與阿拉伯國家）",
-      "timestamp": "[20:42]"
-    },
-    {
       "note": "介紹買 VT 一檔即完成全球配置時之口語反問，疑似 ASR 誤聽（可能為「夠不夠懶人」或主持人慣用語「低能」），無法 100% 確定原字。",
       "raw_term": "夠不夠第一人",
       "suspected_term": "夠不夠懶人 / 夠不夠低能",
       "timestamp": "[26:26]"
-    },
-    {
-      "note": "前段 [28:18] 已明確介紹追蹤美國以外市場之 ETF 為 VXUS 與 VEU，此處「VU」應為 VEU 之漏音誤辨。",
-      "raw_term": "VXUS或是VU",
-      "suspected_term": "VXUS 或是 VEU",
-      "timestamp": "[31:15]"
     }
   ],
   "sections": [

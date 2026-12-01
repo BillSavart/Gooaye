@@ -91,12 +91,6 @@
   ],
   "review_terms": [
     {
-      "note": "出現在 [20:15]（另於 [22:17] 作 RAC、[23:51] 作 REC），為低信心提示點名片段附近之同音誤聽，AI 伺服器機櫃語境下應為「Rack」。",
-      "raw_term": "RAC / REC",
-      "suspected_term": "Rack（伺服器機櫃）",
-      "timestamp": "20:15"
-    },
-    {
       "note": "在 GB200 NVL72 採購元件語境中與 GPU、DPU、Switch 並列（「Cottridge 也是要跟它買」），疑為背板銅纜模組「Cartridge（如 Cable Cartridge）」，建議回聽確認。",
       "raw_term": "Cottridge",
       "suspected_term": "Cartridge（如 NVLink 銅纜背板模組 Cable Cartridge）",
@@ -109,28 +103,10 @@
       "timestamp": "24:48"
     },
     {
-      "note": "於 [25:05]-[25:38] 多次出現，結合 5/30 公布財報及 CoreWeave 擴大投資下單語境，極可能為「Dell（戴爾）」，建議複核確認。",
-      "raw_term": "DALE",
-      "suspected_term": "Dell（戴爾）",
-      "timestamp": "25:05"
-    },
-    {
-      "note": "為 ASR 低信心詞彙提示所點名之名詞（「VER(0.008)」），在電源/散熱競爭者變多但股價不跌反漲語境下，應為美股電源散熱大廠「Vertiv（VRT）」。",
-      "raw_term": "VERTIF",
-      "suspected_term": "Vertiv（VRT）",
-      "timestamp": "27:10"
-    },
-    {
       "note": "出現在「3661 這邊，其實在後面 Intel 的高低上面，也是有很不錯的發揮」，在世芯-KY 與 Intel 合作 AI 晶片語境下極可能為「Gaudi（Intel Gaudi 加速器）」，建議回聽確認。",
       "raw_term": "高低",
       "suspected_term": "Gaudi（Intel Gaudi AI 加速器）",
       "timestamp": "27:55"
-    },
-    {
-      "note": "出現於「如果說 AI 已經進入一個高度 E 反應的狀態」，結合前文競爭白熱化與股價表現，應為同音誤聽「高度已反應（Priced in）」。",
-      "raw_term": "高度E反應",
-      "suspected_term": "高度已反應（Priced in）",
-      "timestamp": "28:53"
     },
     {
       "note": "為聽眾請求祝福的好友姓名（「厚妝治學」），音譯漢字可能與本名不同，列供參考。",

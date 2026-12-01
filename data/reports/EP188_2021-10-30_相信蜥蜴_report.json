@@ -51,22 +51,10 @@
   ],
   "review_terms": [
     {
-      "note": "語境為臉書 VR 頭盔品牌，後文 [04:55] 正確辨識為 Oculus，此處應為同音誤辨。",
-      "raw_term": "Accuracy",
-      "suspected_term": "Oculus",
-      "timestamp": "04:19"
-    },
-    {
       "note": "語境為「上下游做整合，好像國際集團在做的事情」，推測可能為積極併購整合的「國巨集團」（[16:50] 亦有提及國巨），需回聽確認。",
       "raw_term": "國際集團",
       "suspected_term": "國巨集團",
       "timestamp": "08:21"
-    },
-    {
-      "note": "ASR 低信心片段且辨識為 Trading Stop / Challenge Stop，依前後文移動停利機制實為 Trailing Stop。",
-      "raw_term": "Challenge Stop / Trading Stop",
-      "suspected_term": "Trailing Stop（移動停利）",
-      "timestamp": "27:59"
     },
     {
       "note": "接續「我還蠻建議大家去細拆財報的」，「緊張」疑似口誤或 ASR 誤辨。",
@@ -79,18 +67,6 @@
       "raw_term": "金融股就不可以看ROE, 他就要看ROE",
       "suspected_term": "金融股就不可以看 ROE，他就要看 ROA",
       "timestamp": "36:38"
-    },
-    {
-      "note": "ASR 低信心片段，語境為衝擊信用卡業務的先買後付服務，正確縮寫應為 BNPL。",
-      "raw_term": "BMPL",
-      "suspected_term": "BNPL (Buy Now, Pay Later)",
-      "timestamp": "39:15"
-    },
-    {
-      "note": "語境為空頭時把個股換成挑最強公司編列指數的大盤 ETF，應為前文多次提及之「市值型 ETF」同音誤辨。",
-      "raw_term": "40型ETF",
-      "suspected_term": "市值型 ETF",
-      "timestamp": "40:55"
     }
   ],
   "sections": [

@@ -86,34 +86,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心提示與同音誤聽，NordVPN 阻絕廣告功能語境應為彈出式廣告。",
-      "raw_term": "彈珠式廣告",
-      "suspected_term": "彈出式廣告",
-      "timestamp": "[00:28]"
-    },
-    {
-      "note": "Meta 實際宣布每股配發 0.50 美元股息，ASR 疑誤聽多出「M」。",
-      "raw_term": "0.5M美元的股息",
-      "suspected_term": "0.5 美元的股息",
-      "timestamp": "[23:01]"
-    },
-    {
       "note": "討論 AMD MI300 拉貨狀況時出現明顯 ASR 誤聽，建議回聽確認原句。",
       "raw_term": "300個時鐘幫的客戶是微軟",
       "suspected_term": "MI300 目前主要的客戶是微軟",
       "timestamp": "[24:50]"
-    },
-    {
-      "note": "與 Reels 並列提及之 Meta 新產品，前文正確辨識為 Threads，此處疑同音誤聽為 Fresh。",
-      "raw_term": "類似Fresh這樣的一個新產品",
-      "suspected_term": "Threads",
-      "timestamp": "[26:28]"
-    },
-    {
-      "note": "與 AI 伺服器、邊緣運算並列，對照前文應指「傳統伺服器」之投入。",
-      "raw_term": "創造伺服器的投入",
-      "suspected_term": "傳統伺服器的投入",
-      "timestamp": "[29:06]"
     },
     {
       "note": "Podcast 節目與主持人／來賓名稱同音誤聽，建議確認正確用字。",
@@ -144,12 +120,6 @@
       "raw_term": "Auto pasta classic",
       "suspected_term": "Alto / Otto / Auto Pasta Classic",
       "timestamp": "[48:22]"
-    },
-    {
-      "note": "主委推薦參考選址之林口餐廳名稱，建議核對實際店名拼寫。",
-      "raw_term": "Salt",
-      "suspected_term": "Salt（林口餐廳名）",
-      "timestamp": "[50:22]"
     }
   ],
   "sections": [

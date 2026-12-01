@@ -83,30 +83,6 @@
       "timestamp": "[10:28]"
     },
     {
-      "note": "描述三星 Galaxy S24 Ultra 均熱板（Vapor Chamber）散熱器比 S23 大兩倍，Color 應為 Cooler 誤辨。",
-      "raw_term": "Color",
-      "suspected_term": "Cooler（散熱面積）",
-      "timestamp": "[14:12]"
-    },
-    {
-      "note": "多接取邊緣運算伺服器，於 [18:23]、[23:03]、[23:31] 誤辨為 NVC / MVC，於 [19:40] 則正確辨識為 MEC。",
-      "raw_term": "NVC / MVC",
-      "suspected_term": "MEC (Multi-Access Edge Computing)",
-      "timestamp": "[18:23]"
-    },
-    {
-      "note": "與超哥發生餐廳直播衝突之實況主，上下文確指 Toyz，ASR 多處誤聽為「退子／退職」。",
-      "raw_term": "退子 / 退職",
-      "suspected_term": "Toyz",
-      "timestamp": "[24:32]"
-    },
-    {
-      "note": "搭配「車用」與「順德」討論左側接刀標的，發音應為二極體廠台半（5425）。",
-      "raw_term": "臺辦",
-      "suspected_term": "台半 (5425)",
-      "timestamp": "[29:43]"
-    },
-    {
       "note": "描述套牢後不賣放著等待解套，台股市場常用諧音「隔代沖」或口語「擱著」，建議回聽確認。",
       "raw_term": "隔袋中",
       "suspected_term": "隔代沖 / 擱著",

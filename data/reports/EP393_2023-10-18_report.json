@@ -81,22 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "業配品牌名稱，ASR 重複為「簡單簡單」，實為台灣植萃保養品牌「簡單 JAN DAN」，且「簡單」出現在低信心詞提示中。",
-      "raw_term": "簡單簡單",
-      "suspected_term": "簡單 (JAN DAN)",
-      "timestamp": "[00:00]"
-    },
-    {
       "note": "流浪狗處理與動保執行相關語境，疑為特定人名（如姓楊者）或動保單位簡稱之 ASR 誤聽，無法從上下文 100% 確認。",
       "raw_term": "交給羊",
       "suspected_term": "交給楊（特定人士或動保單位）",
       "timestamp": "[02:58]"
-    },
-    {
-      "note": "討論中國可能透過海外算力租賃業者取得晶片資源，英語專有名詞經 ASR 轉寫極可能為 CoreWeave。",
-      "raw_term": "CoreWeb",
-      "suspected_term": "CoreWeave",
-      "timestamp": "[13:30]"
     },
     {
       "note": "並列提及之海外 GPU 算力租賃業者名稱，無法從語境 100% 確定原詞，需人工回聽確認。",
@@ -117,28 +105,10 @@
       "timestamp": "[13:35]"
     },
     {
-      "note": "低信心詞提示區段（蝦 0.076, 多 0.003, 啊 0.219），語境為主持人太太出生地摩爾多瓦首都 Chișinău 與 Moldovan roots，而「蝦多啊」疑為「瞎透了」之口語誤辨。",
-      "raw_term": "Kishinei / 蝦多啊 / Mordovan roots",
-      "suspected_term": "Chișinău（基希訥烏）/ 瞎透了 / Moldovan roots",
-      "timestamp": "[27:49]"
-    },
-    {
       "note": "聽眾來信提及協助將總經教學帶入國中的師大老師姓名，同音字無法由上下文確認，建議人工確認正確姓名寫法。",
       "raw_term": "鄭昌老師",
       "suspected_term": "鄭昌 / 正昌老師（待確認）",
       "timestamp": "[44:45]"
-    },
-    {
-      "note": "與美股軍工大廠洛克希德馬丁並列提及，應為諾斯洛普·格魯曼（Northrop Grumman）之口誤或 ASR 誤辨。",
-      "raw_term": "洛克薩斯格魯曼",
-      "suspected_term": "諾斯洛普·格魯曼 (Northrop Grumman)",
-      "timestamp": "[48:45]"
-    },
-    {
-      "note": "提及「Skin in the game」概念作者，《隨機騙局》、《黑天鵝效應》作者塔雷伯之 ASR 音譯偏差。",
-      "raw_term": "塔埃伯",
-      "suspected_term": "納西姆·塔雷伯 (Nassim Taleb)",
-      "timestamp": "[52:07]"
     }
   ],
   "sections": [

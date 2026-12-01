@@ -66,46 +66,10 @@
   ],
   "review_terms": [
     {
-      "note": "低信心詞彙提示出現於「TA4980現省5000元」，對比前句「上市售價19,980，贊助預購只要14,000元」，應為金額或早鳥專案名稱之ASR誤聽。",
-      "raw_term": "TA4980",
-      "suspected_term": "早鳥預購14,980 / 特價14,980",
-      "timestamp": "[00:57]"
-    },
-    {
-      "note": "安全邊際（Safety Margin）概念提及之大師姓名誤聽。",
-      "raw_term": "Seth Coleman",
-      "suspected_term": "Seth Klarman（賽斯·卡拉曼）",
-      "timestamp": "[04:20]"
-    },
-    {
       "note": "與Meta、Nvidia並列提及凍結人事預算之對象，語音辨識為「八塊」，可能為特定科技大廠或「Google / Apple / ByteDance」等詞誤聽，無法由上下文完全確認。",
       "raw_term": "八塊",
       "suspected_term": "待人工確認之科技公司或組織名稱",
       "timestamp": "[04:56]"
-    },
-    {
-      "note": "語境為「台灣50反一」與高資產避險案例之壽險公司，另一處 [19:21] 亦誤聽為「山上獸」。",
-      "raw_term": "三商售 / 山上獸",
-      "suspected_term": "三商壽（三商美邦人壽）",
-      "timestamp": "[16:59]"
-    },
-    {
-      "note": "語境為放空台股指數期貨，正確寫法應為「台指期」。",
-      "raw_term": "臺紙期 / 臺子期",
-      "suspected_term": "台指期",
-      "timestamp": "[17:58]"
-    },
-    {
-      "note": "語境為多空對沖策略，同處亦有「Longshore」。",
-      "raw_term": "Long Show / Longshore",
-      "suspected_term": "Long-Short（多空策略）",
-      "timestamp": "[20:42]"
-    },
-    {
-      "note": "低信心片段。語境為塔雷伯（Taleb，文中誤作臺博）提倡之買進深度價外Put以對沖黑天鵝的「尾部風險避險」。",
-      "raw_term": "terrorist cajun / 微步風險 / 臺博",
-      "suspected_term": "Tail Hedging（尾部風險避險）/ Taleb（塔雷伯）",
-      "timestamp": "[25:12]"
     },
     {
       "note": "歐洲海邊度假城市（與Ibiza並列），依發音與度假脈絡推測為Saint-Tropez與Marbella，待人工回聽確認。",
@@ -120,28 +84,10 @@
       "timestamp": "[31:52]"
     },
     {
-      "note": "與0050並列「不用打廣告的穩健標的」，台股無6508此熱門ETF，極可能為富邦台50（006208）之誤聽。",
-      "raw_term": "6508",
-      "suspected_term": "006208（富邦台50）",
-      "timestamp": "[35:11]"
-    },
-    {
       "note": "聽眾每月定期定額之台股ETF代號，台股並無00678，可能為006208、00878或00679B之誤聽，待確認。",
       "raw_term": "00678",
       "suspected_term": "006208 / 00878 / 00679B",
       "timestamp": "[36:39]"
-    },
-    {
-      "note": "與VTI並列於Firstrade開戶買進之美股大盤ETF，應為VOO。",
-      "raw_term": "VO",
-      "suspected_term": "VOO",
-      "timestamp": "[42:02]"
-    },
-    {
-      "note": "同句提及PE 10，於 [45:57] 正確辨識為Shiller PE，此處為同音誤聽。",
-      "raw_term": "Sheeter PE",
-      "suspected_term": "Shiller PE（席勒本益比）",
-      "timestamp": "[44:48]"
     }
   ],
   "sections": [

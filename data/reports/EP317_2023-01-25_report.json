@@ -81,46 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "ASR 低信心詞提示 (slash 0.007)，NordVPN 節目專屬優惠碼應為 gooaye，且「股外」為「股癌」之同音誤辨。",
-      "raw_term": "gooay1 / 股外",
-      "suspected_term": "gooaye / 股癌",
-      "timestamp": "00:38"
-    },
-    {
-      "note": "本集於 2023-01-25（大年初四）發布，「出事」應為「初四」之諧音/同音誤辨。",
-      "raw_term": "阿北出事了，終於來到出事",
-      "suspected_term": "阿北初四了，終於來到初四",
-      "timestamp": "01:00"
-    },
-    {
       "note": "評論台股交易所系統不願改版時提及的專有名詞，上下文無法 100% 確定原詞（可能為 T+2 或特定交割/交易制度用語），建議人工回聽確認。",
       "raw_term": "提價額",
       "suspected_term": "T+2（或交易／交割制度用語）",
       "timestamp": "01:55"
-    },
-    {
-      "note": "紐交所報價系統故障受影響的大型權值股，依發音與當次事件標的推斷為麥當勞（McDonald's）與埃克森美孚（ExxonMobil）。",
-      "raw_term": "McDonnell, Axon Mobile",
-      "suspected_term": "McDonald's, ExxonMobil",
-      "timestamp": "05:56"
-    },
-    {
-      "note": "ASR 低信心詞提示 (rad 0.0 / 0.001)，主持人緊接著以「移動停利」解釋該工具，確認為 Trailing Stop 之誤辨。",
-      "raw_term": "Trading Stop",
-      "suspected_term": "Trailing Stop（移動停利／移動停損）",
-      "timestamp": "07:22"
-    },
-    {
-      "note": "描述交易所誤敲或異常錯價事件，應為「肥手指（Fat Finger）」之同音誤辨。",
-      "raw_term": "非收子",
-      "suspected_term": "肥手指（Fat Finger）",
-      "timestamp": "08:04"
-    },
-    {
-      "note": "描述沒有基本面好消息但股價反彈的現象，財經慣用語為「無基之彈」。",
-      "raw_term": "無稽之談",
-      "suspected_term": "無基之彈",
-      "timestamp": "11:02"
     },
     {
       "note": "提及印尼曾關閉交易所躲避下跌、開盤後照樣下跌的語境，原詞可能為「落難了」、「完蛋了」或「崩盤了」，建議回聽確認。",
@@ -129,40 +93,10 @@
       "timestamp": "14:58"
     },
     {
-      "note": "比較歷史與現今股市估值時的專有名詞，依發音與財經語境推斷為席勒本益比（Shiller PE）。",
-      "raw_term": "shear PE",
-      "suspected_term": "Shiller PE（席勒本益比）",
-      "timestamp": "19:40"
-    },
-    {
-      "note": "ASR 低信心詞提示 (的 0.001)，此段為圍棋圈戰鷹與女子圍甲二勝十六負的網路梗，多處人名與專有名詞同音誤辨。",
-      "raw_term": "二級廚師 / 其聖 / 聯肖 / 柯傑甲級 / 二聖十六賦",
-      "suspected_term": "二段棋士（戰鷹）/ 棋聖 / 連笑 / 柯潔 / 二勝十六負",
-      "timestamp": "27:00"
-    },
-    {
-      "note": "討論 130/30 多空比與 Beta 值對沖，明顯為 Long-Short 策略之音近誤辨。",
-      "raw_term": "Longshore 策略 / Long Show",
-      "suspected_term": "Long-Short 策略（多空策略）",
-      "timestamp": "38:10"
-    },
-    {
-      "note": "舉例現代 40 歲男性代表的網紅與公眾人物，為邱威傑（呱吉）與陳之漢（館長）之同音誤辨。",
-      "raw_term": "秋味姐 / 陳芝海",
-      "suspected_term": "邱威傑（呱吉）/ 陳之漢（館長）",
-      "timestamp": "40:30"
-    },
-    {
       "note": "聽眾留言提及的創作者「LUBGG」及「全部 IEO 的持股」（可能為口誤、特定縮寫或「all in」之誤辨），上下文線索有限，建議回聽確認。",
       "raw_term": "LUBGG / IEO",
       "suspected_term": "待確認粉專名稱 / all in（或特定標的代號）",
       "timestamp": "42:15"
-    },
-    {
-      "note": "討論降低台股曝險的外資主權基金，應為新加坡淡馬錫（Temasek）控股之同音誤辨。",
-      "raw_term": "戴馬錫",
-      "suspected_term": "淡馬錫（Temasek）",
-      "timestamp": "45:37"
     }
   ],
   "sections": [

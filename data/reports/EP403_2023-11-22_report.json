@@ -81,22 +81,10 @@
   ],
   "review_terms": [
     {
-      "note": "衛福部補助50至75歲民眾每兩年一次「定量免疫法糞便潛血檢查」，ASR誤聽為「前期檢查」",
-      "raw_term": "前期檢查",
-      "suspected_term": "潛血檢查",
-      "timestamp": "[00:30]"
-    },
-    {
       "note": "描述盤中表現「小龜股又開兩顆」，台股實務與節目慣用語境應為「小鬼股」，建議回聽確認",
       "raw_term": "小龜股",
       "suspected_term": "小鬼股",
       "timestamp": "[01:36]"
-    },
-    {
-      "note": "補牙醫師詢問是否吃太硬食物咬斷門牙，語境疑似零食「多力多滋」",
-      "raw_term": "多一多隻",
-      "suspected_term": "多力多滋",
-      "timestamp": "[07:53]"
     },
     {
       "note": "形容蘋果員工謹慎程度「在塞康裡面沒有放什麼監聽器」，無法從上下文100%確認原詞，需人工回聽",
@@ -109,30 +97,6 @@
       "raw_term": "西月中",
       "suspected_term": "11月中（或12月中）",
       "timestamp": "[24:34]"
-    },
-    {
-      "note": "談及中國除晶圓先進製造外也往「Core」封裝領域努力，依後文「在封裝的地方」推測可能為CoWoS或特定封裝技術名詞",
-      "raw_term": "Core",
-      "suspected_term": "CoWoS（或特定先進封裝術語）",
-      "timestamp": "[24:48]"
-    },
-    {
-      "note": "前段討論輝達中國降規晶片H20延遲與禁令風險，此處「H24被封掉」極可能為H20口語誤聽",
-      "raw_term": "H24",
-      "suspected_term": "H20",
-      "timestamp": "[25:47]"
-    },
-    {
-      "note": "前文為Networking資料中心傳輸速度、SmartNIC/SuperNIC與光通線材，此處「未來的CPU封裝」極可能為「CPO（共同封裝光學）」誤聽",
-      "raw_term": "CPU封裝",
-      "suspected_term": "CPO封裝",
-      "timestamp": "[30:51]"
-    },
-    {
-      "note": "結合前文台灣資安股走強與Cisco展望，應指網通資安大廠Fortinet與Palo Alto Networks",
-      "raw_term": "ForeignNet / Posato Network",
-      "suspected_term": "Fortinet / Palo Alto Networks",
-      "timestamp": "[31:57]"
     },
     {
       "note": "聽眾來信自稱「身為捏卵聯盟的父親」，可能為聽眾自創諧音或ASR誤聽，建議回聽確認",

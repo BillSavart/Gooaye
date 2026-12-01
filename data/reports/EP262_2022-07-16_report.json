@@ -92,40 +92,10 @@
       "timestamp": "[01:17]"
     },
     {
-      "note": "前蘇聯貧窮小國且提及唱「Maya He」之團體，語境明確為摩爾多瓦，ASR 轉寫漏字。",
-      "raw_term": "莫德瓦",
-      "suspected_term": "摩爾多瓦 (Moldova)",
-      "timestamp": "[06:24]"
-    },
-    {
-      "note": "緊接「精神分裂」一詞，屬外語醫療名詞音譯轉寫誤差。",
-      "raw_term": "Kistofrenia",
-      "suspected_term": "Schizophrenia（精神分裂症／思覺失調症）",
-      "timestamp": "[11:12]"
-    },
-    {
       "note": "Bonitas Research 過去出名做空打假之電動卡車廠為 Hyliion，而非未上市核融合公司 Helion，建議回聽確認。",
       "raw_term": "Helion",
       "suspected_term": "Hyliion (HYLN)",
       "timestamp": "[12:40]"
-    },
-    {
-      "note": "ASR 低信心片段提示詞（pt 0.011），上下文緊接解釋為摩托車銷量，應為 Powered Two-Wheeler。",
-      "raw_term": "ptw sales / power2well",
-      "suspected_term": "PTW (Powered Two-Wheeler) sales",
-      "timestamp": "[14:13]"
-    },
-    {
-      "note": "Gogoro 換電聯盟應為 PBGN，車媒為 U-CAR，外資報告券商為 Citi（花旗）。",
-      "raw_term": "ppgn / Ucard / city",
-      "suspected_term": "PBGN / U-CAR / Citi (花旗)",
-      "timestamp": "[15:00]"
-    },
-    {
-      "note": "英文財報專有名詞（20.9% 毛利率）遭 ASR 音近誤聽為 parfait。",
-      "raw_term": "parfait margin",
-      "suspected_term": "gross profit margin（毛利率）",
-      "timestamp": "[16:36]"
     },
     {
       "note": "並列於「輝達、AMD、聯發科、聯詠、瑞瑞」台灣 IC 設計名單中，高度疑似瑞昱，建議回聽確認是否為瑞昱或其他瑞字輩廠。",
@@ -146,18 +116,6 @@
       "timestamp": "[28:18]"
     },
     {
-      "note": "ASR 低信心片段提示詞（退 0.019），屬進入聽眾五星留言環節之慣用語「推文」。",
-      "raw_term": "退位的部分",
-      "suspected_term": "推文的部分",
-      "timestamp": "[30:43]"
-    },
-    {
-      "note": "[33:42]「白山和地方賢達跳光光」與[35:50]「白賽大資金法人」，語境明確指買方法人機構，建議統一確認為 Buy-side。",
-      "raw_term": "白山 / 白賽",
-      "suspected_term": "Buy-side（買方法人機構）",
-      "timestamp": "[33:42]"
-    },
-    {
       "note": "同語境為「智原跟創為都是之前的投信認養股」，讀音近「創惟」，但當時亦常與同屬 IP 族群的「創意」並稱，無法完全確定，建議回聽確認。",
       "raw_term": "創為",
       "suspected_term": "創惟 (6104) 或 創意 (3443)",
@@ -168,12 +126,6 @@
       "raw_term": "鏡頭",
       "suspected_term": "光學鏡頭族群或特定諧音個股（如精測／晶豪科／建準等）",
       "timestamp": "[36:25]"
-    },
-    {
-      "note": "聽眾 ID 疑似同音誤辨，建議對照原始五星留言清單確認完整帳號名稱。",
-      "raw_term": "拿樹的死神",
-      "suspected_term": "維納斯的死神（聽眾 ID 確認）",
-      "timestamp": "[37:00]"
     },
     {
       "note": "「成為一個第二供應商的角色可以套灰街思考來參照」，上下文談聯發科對比高通的競爭思考，無法從上下文百分百確定「灰街」原詞，需人工回聽。",

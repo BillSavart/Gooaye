@@ -98,34 +98,16 @@
       "timestamp": "[17:19]"
     },
     {
-      "note": "低信心片段，語境為飛輪健身器材股 Peloton (PTON)，雖可由上下文推知但系統辨識為 Paliton，標註供校對。",
-      "raw_term": "Paliton",
-      "suspected_term": "Peloton (PTON)",
-      "timestamp": "[21:07]"
-    },
-    {
       "note": "低信心片段，語境為進入 QA 環節並念出聽眾帳號，且提示 Q(0.156)、4(0.0)、men(0.179) 極低信心，疑似聽眾 ID 誤辨。",
       "raw_term": "Q4的部分是地位menadilu110101",
       "suspected_term": "QA 的部分是這位 (聽眾 ID 待確認)",
       "timestamp": "[30:35]"
     },
     {
-      "note": "語音連讀誤辨，依前面台積電「韭菜」語境推測為帳號「2330韭菜」。",
-      "raw_term": "23309猜",
-      "suspected_term": "2330韭菜",
-      "timestamp": "[39:42]"
-    },
-    {
       "note": "聽眾祝福語結尾，ASR 辨識為「秋口繼續幹你娘」，無法確定「秋口」原詞為何（可能為特定人名、暱稱或詞彙誤辨）。",
       "raw_term": "秋口",
       "suspected_term": "（人名或特定名詞待確認）",
       "timestamp": "[41:23]"
-    },
-    {
-      "note": "低信心片段（後 [48:13]）且為機師落地術語，後面接著解釋「只用後面的兩個輪胎落」，推測為 Rear gear landing / 兩輪 landing 之音譯誤辨。",
-      "raw_term": "Liagoland落地",
-      "suspected_term": "Rear gear landing（主輪落地）",
-      "timestamp": "[48:11]"
     }
   ],
   "sections": [

@@ -87,64 +87,10 @@
       "timestamp": "[01:16]"
     },
     {
-      "note": "與 Coldplay（逐字稿誤植 Coplay）並列討論抱吉他穿 T 恤開唱的男藝人，依發音與語境應為紅髮艾德（Ed Sheeran）。",
-      "raw_term": "Asheron",
-      "suspected_term": "Ed Sheeran",
-      "timestamp": "[05:57]"
-    },
-    {
-      "note": "逐字稿將「小野二郎」誤植為「宵夜二郎」，其於六本木開立分店之子應為「小野隆士（Takashi Ono）」。",
-      "raw_term": "宵夜龍氏",
-      "suspected_term": "小野隆士",
-      "timestamp": "[10:34]"
-    },
-    {
-      "note": "提及「上一集聊到的 Oberon，ARM Base CPU 配上輝達自己的 GPU」，Oberon 為 NVIDIA GB200 機櫃架構代號，亦可能指前集提及的 Grace Hopper／Grace Blackwell 平台，建議核對前集用語。",
-      "raw_term": "Oberon",
-      "suspected_term": "Oberon（NVIDIA 伺服器架構代號）／Grace Hopper",
-      "timestamp": "[14:04]"
-    },
-    {
-      "note": "資安大廠同音誤聽，與 Fortinet、Zscaler（逐字稿為 Zscaller）、CrowdStrike（逐字稿為 CrossTrack）並列比較。",
-      "raw_term": "Polo Auto Network",
-      "suspected_term": "Palo Alto Networks",
-      "timestamp": "[15:46]"
-    },
-    {
-      "note": "前後文討論買進戴爾（Dell）之估值與 AI Server 佈局，ASR 將 Dell 誤辨為 DAO。",
-      "raw_term": "DAO",
-      "suspected_term": "Dell（戴爾）",
-      "timestamp": "[18:30]"
-    },
-    {
-      "note": "討論 Long-Only 基金部位與資金流向資料來源，通常引用美銀（Bank of America）基金經理人調查數據。",
-      "raw_term": "BLFA",
-      "suspected_term": "BofA（美國銀行）",
-      "timestamp": "[25:38]"
-    },
-    {
       "note": "描述台積電 ADR 於台股休市期間強漲表現，語音上應為形容漲幅極大的口語誤聽。",
       "raw_term": "直接拿到市場上去",
       "suspected_term": "直接飛到天上去／漲到天上去",
       "timestamp": "[26:30]"
-    },
-    {
-      "note": "討論股票質押標的時之同音誤聽。",
-      "raw_term": "大型基歐股",
-      "suspected_term": "大型績優股",
-      "timestamp": "[34:47]"
-    },
-    {
-      "note": "討論韓劇《歡迎來到三達里》（逐字稿為歡迎回到三達裡）女主角及其代表作之同音誤聽。",
-      "raw_term": "責任皇后 / 深善會",
-      "suspected_term": "《哲仁王后》／申惠善",
-      "timestamp": "[37:21]"
-    },
-    {
-      "note": "主持人緊接著自行翻譯為「安慰劑的效應」，可確認為 Placebo effect 之誤聽。",
-      "raw_term": "Plasma effect",
-      "suspected_term": "Placebo effect（安慰劑效應）",
-      "timestamp": "[46:21]"
     },
     {
       "note": "前文提及高價普洱茶磚與拍賣洗錢話題，應指拍賣市場的高價「冠軍茶」，建議回聽確認。",
@@ -153,10 +99,10 @@
       "timestamp": "[48:13]"
     },
     {
-      "note": "QA 聽眾 ID 與開頭打招呼用語，ASR 辨識可能不精確。",
+      "note": "聽眾帳號及打招呼用語的寫法仍待核對。",
       "raw_term": "力友qo501 / choco mate",
-      "suspected_term": "聽眾帳號／ちょこめいと或招呼語",
-      "timestamp": "[48:36]"
+      "suspected_term": "聽眾帳號／ちょこめいと（待回聽確認）",
+      "timestamp": "[48:30]"
     }
   ],
   "sections": [
