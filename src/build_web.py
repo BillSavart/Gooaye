@@ -643,7 +643,10 @@ def build_site(
         <input type="search" id="global-search" aria-label="搜尋逐字稿與報告" aria-describedby="search-hint"
           placeholder="搜尋標的、主題或集數">
       </div>
-      <p id="search-hint" class="search-hint" role="status">以空白分隔多個關鍵字，例如「台積電 CoWoS」。</p>
+      <p class="search-hint">
+        <span id="search-hint" role="status">以空白分隔多個關鍵字，例如「台積電 CoWoS」。</span>
+        <button type="button" id="retry-search" class="search-retry" hidden>重試載入</button>
+      </p>
     </section>
 
     <section class="library" id="episodes" aria-labelledby="library-heading">

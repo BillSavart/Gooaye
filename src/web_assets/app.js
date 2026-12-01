@@ -215,9 +215,9 @@
     const allItems = window.__EP_INDEX__.filter((item) => item.has_transcript);
     const chunkFiles = window.__FT_CHUNKS__ || {};
     window.__FT_DATA__ = window.__FT_DATA__ || {};
-    const loadedChunks = new Set();
-    const failedChunks = new Set();
-    const loadingPromises = new Map();
+    const chunkStates = new Map();
+    const fulltextHits = new Map();
+    let lastQuery = "";
 
     const searchInput = document.getElementById("global-search");
     const yearFilter = document.getElementById("year-filter");
@@ -225,6 +225,7 @@
     const resultInfo = document.getElementById("result-info");
     const searchHint = document.getElementById("search-hint");
     const idleSearchHint = searchHint?.textContent || "";
+    const retrySearch = document.getElementById("retry-search");
     const listEnd = document.getElementById("list-end");
     const PAGE_SIZE = 48;
     let visibleLimit = PAGE_SIZE;
@@ -237,24 +238,32 @@
         }, { rootMargin: "0px 0px 320px" })
       : null;
 
-    function loadChunk(yearKey) {
-      if (loadingPromises.has(yearKey)) return loadingPromises.get(yearKey);
-      const p = new Promise((resolve) => {
-        const s = document.createElement("script");
-        s.src = chunkFiles[yearKey];
-        s.async = true;
-        s.onload = () => {
-          loadedChunks.add(yearKey);
-          resolve();
-        };
-        s.onerror = () => {
-          failedChunks.add(yearKey);
-          resolve();
-        };
-        document.body.appendChild(s);
-      });
-      loadingPromises.set(yearKey, p);
-      return p;
+    function loadChunk(yearKey, retry = false) {
+      chunkStates.set(yearKey, "loading");
+      const url = new URL(chunkFiles[yearKey], document.baseURI);
+      if (retry) url.searchParams.set("retry", Date.now().toString());
+      const script = document.createElement("script");
+      script.src = url.href;
+      script.async = true;
+
+      function settleChunk(state) {
+        chunkStates.set(yearKey, state);
+        script.remove();
+        const selectedYear = yearFilter?.value || "all";
+        if (debounceTimer === null && searchInput?.value.trim() &&
+            (selectedYear === "all" || selectedYear === yearKey)) {
+          render();
+        }
+      }
+
+      script.onload = () => {
+        const hasEntries = allItems.some((item) =>
+          item.year === yearKey && Array.isArray(window.__FT_DATA__[item.slug])
+        );
+        settleChunk(hasEntries ? "loaded" : "failed");
+      };
+      script.onerror = () => settleChunk("failed");
+      document.body.appendChild(script);
     }
 
     function makeSnippet(text, terms) {
@@ -271,11 +280,8 @@
       return prefix + highlightTerms(text.slice(start, end), terms) + suffix;
     }
 
-    function findFulltextHits(slug, terms, termsLower) {
-      const entries = window.__FT_DATA__[slug];
-      if (!entries) return null;
+    function findFulltextHits(entries, termsLower) {
       const hits = [];
-      let allTextMatched = false;
 
       // First try paragraph-level AND matches (most precise)
       for (let i = 0; i < entries.length; i++) {
@@ -306,8 +312,7 @@
             candidateHits.push({ sec, txt });
           }
         }
-        allTextMatched = found.size === termsLower.length;
-        if (allTextMatched) return candidateHits;
+        if (found.size === termsLower.length) return candidateHits;
       }
       return [];
     }
@@ -327,30 +332,40 @@
     function render() {
       const rawQ = (searchInput?.value || "").trim();
       const terms = parseTerms(rawQ);
-      const termsLower = terms.map((t) => t.toLowerCase());
+      const searching = terms.length > 0;
+      const termsLower = [...new Set(terms.map((t) => t.toLowerCase()))];
       const year = yearFilter?.value || "all";
       const sortOrder = sortSelect?.value || "desc";
 
-      const targetYears = year === "all" ? Object.keys(chunkFiles) : (chunkFiles[year] ? [year] : []);
-      const pending = terms.length
-        ? targetYears.filter((y) => !loadedChunks.has(y) && !failedChunks.has(y))
-        : [];
-      if (pending.length) Promise.all(pending.map(loadChunk)).then(render);
+      if (rawQ !== lastQuery) {
+        fulltextHits.clear();
+        lastQuery = rawQ;
+      }
+      const targetYears = searching ? Object.keys(chunkFiles).filter((y) => year === "all" || y === year) : [];
+      for (const yearKey of targetYears) {
+        if (!chunkStates.has(yearKey)) loadChunk(yearKey);
+      }
+      const loadedCount = targetYears.filter((y) => chunkStates.get(y) === "loaded").length;
+      const pending = targetYears.some((y) => chunkStates.get(y) === "loading");
+      const failed = targetYears.some((y) => chunkStates.get(y) === "failed");
+      const incomplete = pending || failed;
 
+      // Match the full catalogue before applying the card display limit.
       const matchedRecords = [];
       for (const item of allItems) {
         if (year !== "all" && item.year !== year) continue;
         if (activeTag && !(item.tags || []).includes(activeTag)) continue;
 
         let ftHits = [];
-        if (terms.length > 0) {
-          const metaHay = `${item.title} ${item.published} ${item.summary} ${(item.tags || []).join(" ")} ${item.search_text}`.toLowerCase();
-          const metaMatch = termsLower.every((t) => metaHay.includes(t));
-          const ftResult = findFulltextHits(item.slug, terms, termsLower);
-          if (ftResult && ftResult.length > 0) {
-            ftHits = ftResult;
-          } else if (!metaMatch) {
-            continue;
+        if (searching) {
+          const entries = window.__FT_DATA__[item.slug];
+          if (!fulltextHits.has(item.slug) && Array.isArray(entries)) {
+            fulltextHits.set(item.slug, findFulltextHits(entries, termsLower));
+          }
+          ftHits = fulltextHits.get(item.slug) || [];
+          if (!ftHits.length) {
+            const metaHay = `${item.title} ${item.published} ${item.summary} ${(item.tags || []).join(" ")} ${item.search_text}`.toLowerCase();
+            if (!termsLower.every((t) => metaHay.includes(t))) continue;
           }
         }
         matchedRecords.push({ item, ftHits });
@@ -363,21 +378,27 @@
       });
 
       if (resultInfo) {
-        const count = matchedRecords.length.toLocaleString("zh-TW");
-        resultInfo.textContent = terms.length ? `找到 ${count} 集` : "";
+        let status = "";
+        if (searching) {
+          const count = matchedRecords.length.toLocaleString("zh-TW");
+          if (matchedRecords.length || !incomplete) {
+            status = `${incomplete ? "目前" : ""}找到 ${count} 集`;
+          } else {
+            status = pending ? "搜尋中…" : "全文搜尋未完成";
+          }
+        }
+        if (resultInfo.textContent !== status) resultInfo.textContent = status;
       }
       if (searchHint) {
-        if (pending.length) {
-          searchHint.textContent = "正在載入全文索引…";
-        } else if (terms.length && targetYears.some((y) => failedChunks.has(y))) {
-          searchHint.textContent = "部分全文索引載入失敗，仍可搜尋標題與摘要。";
-        } else {
-          searchHint.textContent = idleSearchHint;
-        }
+        let hint = idleSearchHint;
+        if (pending) hint = `正在載入全文索引（${loadedCount} / ${targetYears.length}）…`;
+        else if (failed) hint = "部分全文索引載入失敗，搜尋結果可能不完整。";
+        if (searchHint.textContent !== hint) searchHint.textContent = hint;
       }
+      if (retrySearch) retrySearch.hidden = !failed;
 
       let displayed = listObserver ? Math.min(visibleLimit, matchedRecords.length) : matchedRecords.length;
-      grid.classList.toggle("is-searching", terms.length > 0);
+      grid.classList.toggle("is-searching", searching);
       const renderCard = ({ item, ftHits }) => {
         const badge = item.has_report
           ? '<span class="badge badge-report">分析報告</span>'
@@ -391,9 +412,10 @@
         if (ftHits.length) {
           const rows = ftHits.map((h) => {
             const isReport = h.sec < 0;
+            const hitTerms = terms.filter((term) => h.txt.toLowerCase().includes(term.toLowerCase()));
             const jumpHref = isReport
               ? `${epHref}`
-              : `${epHref}?t=${h.sec}&q=${encodeURIComponent(rawQ)}`;
+              : `${epHref}?t=${h.sec}&q=${encodeURIComponent(hitTerms.join(" "))}`;
             const badgeText = isReport ? "報告" : formatSec(h.sec);
             return (
               `<div class="hit-item">` +
@@ -418,8 +440,11 @@
           </article>
         `;
       };
+      let emptyMessage = "找不到符合條件的集數。";
+      if (pending) emptyMessage = "正在搜尋逐字稿與報告…";
+      else if (failed) emptyMessage = "全文搜尋未完成，請重試載入索引。";
       grid.innerHTML = matchedRecords.slice(0, displayed).map(renderCard).join("")
-        || `<p class="empty-results">${pending.length ? "正在搜尋完整內容…" : "找不到符合條件的集數。"}</p>`;
+        || `<p class="empty-results">${emptyMessage}</p>`;
 
       if (listObserver) {
         function watchListEnd() {
@@ -446,9 +471,19 @@
         appendNextBatch = null;
         visibleLimit = PAGE_SIZE;
         clearTimeout(debounceTimer);
-        debounceTimer = setTimeout(render, 150);
+        debounceTimer = setTimeout(() => {
+          debounceTimer = null;
+          render();
+        }, 150);
       });
     }
+    retrySearch?.addEventListener("click", () => {
+      const year = yearFilter?.value || "all";
+      for (const [yearKey, state] of chunkStates) {
+        if (state === "failed" && (year === "all" || yearKey === year)) loadChunk(yearKey, true);
+      }
+      render();
+    });
     [yearFilter, sortSelect].forEach((el) => {
       if (el) {
         el.addEventListener("change", () => {

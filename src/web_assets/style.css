@@ -287,6 +287,15 @@ button, summary, select { cursor: pointer; }
   font-size: 0.82rem;
 }
 
+.search-retry {
+  margin-inline-start: 6px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+}
+
 .library {
   margin-top: 32px;
   scroll-margin-top: calc(var(--header-height) + 18px);
