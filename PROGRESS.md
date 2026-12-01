@@ -1,80 +1,136 @@
-# 《Gooaye 股癌》RTX 3090 轉錄與知識庫建置進度紀錄
+# 《Gooaye 股癌》全系列轉錄、Stage 4 財經分析與知識庫進度與後續計畫
 
-> **最後更新**：2026-11-30 17:27 (+08:00)  
-> **目前狀態**：**全系列 718 / 718 集轉錄完成；Stage 4 財經分析完成 501 / 718 集（69.8%）**（GitHub Pages 已部署上線，RTX 3090 與 `/dev/shm` 完全釋放）
-
----
-
-## 1. 總體進度總覽
-
-| 階段 | 目前進度 | 涵蓋範圍 | 備註 |
-| :--- | :--- | :--- | :--- |
-| **環境與管線升級** | **100% 完成** | 全模組 + 14 項單元測試 | `uv` Python 3.12 `.venv`、`faster-whisper 1.2.1` + `ctranslate2 4.9.1`；含單次 `>=30s` 空白稽核、`--repair-warnings`、`--no-hallucination-skip`、多區間 `[mm:ss]` 時間戳正規化與跳轉按鈕支援 |
-| **Stage 1–3 音檔下載與轉錄** | **718 / 718 集（100.0%）**<br>`567.69 / 567.69 小時` | `EP1`（2020-02-27）～ `EP718`（2026-11-28）全數連續無缺 | 全程 0 失敗；總計 **1,076,713 段**、**13,931,911 字** |
-| **Stage 4 財經分析報告** | **501 / 718 集（69.8%）** | 已完成：`EP1`～`EP500`（連續無缺）＋ `EP717`<br>剩餘：`EP501`～`EP716` ＋ `EP718`（217 集） | 全部 501 份報告驗證有效、0 筆壞檔、0 筆表格錯位、0 筆非配額錯誤；含 429 自動停損機制，可隨時從 `EP501` 續跑 |
-| **Stage 5 全文搜尋靜態網站 & GitHub Pages** | **已部署至 GitHub Pages** | 2020–2026 全 7 年（718 集逐字稿＋501 份報告） | 純文字版（驗證 0 筆 `<audio>` / `soundon.fm` / `.mp3` 殘留）；由 `.github/workflows/deploy-pages.yml` 於推送 `main` 時自動編譯發佈至 `https://billsavart.github.io/Gooaye/` |
+> **最後更新**：2026-12-01 00:28 (+08:00)  
+> **遠端同步狀態**：GitHub `origin/main` 已同步至 `bbb5c82`（全歷史與本機設定均已切換為 GitHub noreply 隱私信箱，0 筆音檔）  
+> **硬體與空間狀態**：RTX 3090 完全閒置（可用於其他訓練任務）；本地 MP3 已清空，磁碟剩餘 **70.2 GiB**
 
 ---
 
-## 2. 執行紀錄與最終統計
+## 1. 目前總體進度總覽
 
-### 批次執行摘要
-- **Run #1（2026-11-28 01:39 ～ 13:02）**：`EP1`～`EP233` + `EP717`（234 集，速率 13.7x，0 失敗）。
-- **Run #2（2026-11-28 15:37 ～ 2026-11-29 22:21）**：`EP234`～`EP716`（483 集，約 30 小時 44 分，穩定速率 **13.3x**，0 失敗），日誌：[batch_3090_20261128_153729.log](data/logs/batch_3090_20261128_153729.log)。
-- **最新集補轉（2026-11-29 22:23 ～ 22:27）**：`EP718 | 🦝`（51:09，耗時 258.1s，1,746 段，覆蓋率 99.9%，0 警告）。
-- **異常集數集中修復（2026-11-29 22:32 ～ 23:34）**：以 `--repair-warnings`（`condition_on_previous_text=False` + `hallucination_silence_threshold=None`）雙 worker 重跑全部 20 集異常/漏段集數（耗時約 62 分鐘，速率 **15.8x**，0 失敗），日誌：[repair_warnings_20261129.log](data/logs/repair_warnings_20261129.log)。
-
-### 全系列 718 集品質指標
-- **總音訊時長**：**567.69 小時**
-- **總語音分段 / 總字數**：**1,076,713 段** / **13,931,911 字**
-- **時間軸覆蓋率**：中位數 **99.94%**（第 5 百分位 **99.88%**、最低 **99.23%**，零截斷）
-- **語速密度（字/分）**：中位數 **409.7**（274.3 ~ 461.3）
-- **低信心段落比例**：中位數 **10.3%**（第 95 百分位 **31.7%**）
-- **最大段間間隔**：中位數 **3.06 秒**
-- **品質修復成果**：
-  - 全部 3 集重複幻覺（`EP28`、`EP626`、`EP664`）已 100% 清除。
-  - 全部 16 集確認為語音漏段的 `>=30s` 集數（含 `EP681` 原漏掉的 419.6 秒／7 分鐘，救回 2,795 字、最大間隔降至 2.5 秒；以及 `EP572`、`EP392`、`EP515`、`EP631`、`EP384`、`EP531` 等）已 100% 修復歸零警告。
-  - 唯一留存的稽核提示 `EP248_2022-05-28`（`01:19–02:13`，55.1 秒空白）：已以無濾鏡／不限語言實測確認 `no_speech_prob=0.83–0.86`，該段為節目開頭業配後的純音樂無人聲區段，非漏段。
+| 階段 | 完成進度 | 涵蓋範圍 | 狀態說明 |
+| :--- | :---: | :--- | :--- |
+| **環境與管線建設** | **100%** | 全模組＋14 項單元測試 | `uv` Python 3.12 `.venv`、`faster-whisper 1.2.1` + `ctranslate2 4.9.1`；含單次 `>=30s` 空白稽核、`--repair-warnings`、`--no-hallucination-skip`、多區間 `[mm:ss]` 時間戳正規化與跳轉按鈕 |
+| **Stage 1–3 音檔下載與轉錄** | **718 / 718 集<br>（100.0%）** | `EP1`（2020-02-27）～ `EP718`（2026-11-28）全數連續無缺 | 總音長 **567.69 小時**、**1,076,713 段**、**13,931,911 字**、0 失敗；本地 39 GB MP3 已清空釋放磁碟 |
+| **Stage 4 財經分析報告** | **501 / 718 集<br>（69.8%）** | 已完成：`EP1`～`EP500`（連續無缺）＋ `EP717`<br>剩餘：`EP501`～`EP716` ＋ `EP718`（**217 集**） | 全部 501 份報告通過全量結構與品質稽核（0 壞檔、0 缺漏、0 表格錯位、0 簡體外洩、0 未配對時間戳） |
+| **Stage 5 靜態網站與 GitHub Pages** | **已部署上線** | 718 集逐字稿＋501 份報告（2020–2026 全 7 年全文搜尋） | 純文字版（驗證 0 筆 `<audio>` / `soundon.fm` / `.mp3`）；保留改版樣式（`src/web_assets/`），推送 `main` 即由 `.github/workflows/deploy-pages.yml` 自動編譯發佈至 <https://billsavart.github.io/Gooaye/> |
+| **Git 隱私與版控清理** | **100%** | 全部 8 筆 Commit（`644ec70`～`bbb5c82`） | 已重寫全部 Commit 作者／提交者信箱為 `26144629+BillSavart@users.noreply.github.com`，並清理本機 reflog 與舊物件 |
 
 ---
 
-## 3. 硬碟與硬體狀態
+## 2. Stage 1–3 語音轉錄成果摘要（已完成）
 
-- **RTX 3090**：已完全釋放（`330 MiB / 24576 MiB`，無任何計算進程，溫度 48°C，功耗 36.7W）
-- **`/dev/shm`**：已清空（0 筆殘留暫存檔）
-- **硬碟占用**：
-  - `.venv/`：`2.5 GB`
-  - `~/.cache/huggingface`（`large-v3` 模型）：`2.9 GB`
-  - `data/audio/`（718 集完整 MP3，已設 `.gitignore` 絕不入庫）：`39 GB`
-  - `data/transcripts/`（718 集 `.json` + `.md`）：`440 MB`
-  - `site/`（純文字靜態網站＋718 集分年全文索引）：`89 MB`
-  - **磁碟剩餘可用空間**：**34 GB**
+- **執行歷程**：
+  - **Run #1（2026-11-28 01:39～13:02）**：`EP1`～`EP233` + `EP717`（234 集，穩定速率 13.7x，0 失敗）。
+  - **Run #2（2026-11-28 15:37～11-29 22:21）**：`EP234`～`EP716`（483 集，穩定速率 13.3x，0 失敗）。
+  - **新集補轉（2026-11-29 22:23～22:27）**：`EP718 | 🦝`（51:09，耗時 258.1s，1,746 段，0 警告）。
+  - **異常集中修復（2026-11-29 22:32～23:34）**：以 `--repair-warnings`（`condition_on_previous_text=False` + 關閉 `hallucination_silence_threshold`）雙 worker 重跑全系列 20 集品質警告集數（速率 15.8x，耗時 62 分鐘）：
+    - 3 集長重複幻覺（`EP28`、`EP626`、`EP664`）100% 清除。
+    - 16 集 `>=30s` 語音漏段全數救回（含 `EP681` 原漏掉的 419.6 秒／7 分鐘，救回 2,795 字、最大間隔降至 2.5 秒）。
+    - 唯一留存的 `EP248`（`01:19–02:13`，55.1 秒空白）已以無濾鏡實測確認 `no_speech_prob=0.83–0.86`，屬片頭純音樂無人聲區段。
+- **全系列品質指標**：時間軸覆蓋率中位數 **99.94%**（最低 **99.23%**，零截斷）、語速密度中位數 **409.7 字/分**、最大段間間隔中位數 **3.06 秒**。
+- **已決議維持版本之微瑕疵**：全量深掃另發現 62 集存在單次 15–29.9 秒短空白（佔總時長 <0.07%，部分為靜音或停頓）及極少數 4–5 次短重複／2 集單句字幕幻覺詞，對閱讀與 AI 分析影響極微，已決議維持現有高品質版本不再全面重轉。
 
 ---
 
-## 4. 後續步驟參考指令
+## 3. Stage 4 財經分析報告：做了什麼、怎麼做的
 
-### 4.1 推送最新 718 集成果至 GitHub（不含音檔）
+### 3.1 做了什麼（產出格式與內容規格）
+針對每一集已完成轉錄的逐字稿，自動產出對應的兩份檔案（`EP1` 與 `EP717` 保留原本手寫高標報告）：
+- `data/reports/<slug>_report.json`：嚴格符合 JSON Schema 的結構化資料（便於未來二次檢索、統計或重繪排版）。
+- `data/reports/<slug>_report.md`：供閱讀與靜態網站編譯使用的完整財經報告，包含 **6 大標準章節**：
+  1. **一句話總結、主題標籤與單集基本資訊**：40–90 字核心摘要、3–6 個族群／主題標籤，以及與逐字稿聯動的元資料表。
+  2. **節目結構分段索引**：區分業配、生活閒聊、投資心法、正片、供應鏈、族群輪動、美股焦點、QA 等段落與時間區間。
+  3. **總經、政策與大盤觀點**：逐條整理市場節奏、總經政策、地緣政治與資金控管觀點，並附 `[mm:ss]` 時間戳。
+  4. **個股、產業與供應鏈拆解表**：列出本集提及的標的／產業、核心邏輯、多空立場／風險提示與對應時間戳。
+  5. **QA 聽眾問答重點**：保留聽眾暱稱、提問主題與主持人回覆重點及時間區間。
+  6. **語音辨識待複核清單**：結合 ASR 低信心訊號與財經上下文，自動標出同音誤辨與推測正確詞彙（例如 `M3E → M31 (6643)`、`茂聯 → 貿聯`、`優勢的劉董 → 優式資本劉董`、`在Type方面 → 在台股方面`）。
+
+### 3.2 怎麼做的（技術架構、執行方式與防呆設計）
+1. **雲端並行工作流架構（零 GPU 佔用）**：
+   - 因本機環境未設定 `GEMINI_API_KEY` / `OPENAI_API_KEY`，我們採用 Antigravity 內建的 `run_workflow` 動態工作流（腳本位於本對話暫存區 `scratch/stage4_workflow.py`，與專案 [src/analyze.py](src/analyze.py) 採用完全一致的 Prompt 規範、JSON Schema 與 Markdown 渲染邏輯）。
+   - 使用 **`model="flash"`**（Gemini Flash 等級輕中量雲端模型，消耗 Antigravity 帳號配額）搭配 `asyncio.Semaphore(8)` **8 路並行**，每 40 集切為一個階段，全程只使用網路與少量 CPU，**完全不碰本機 RTX 3090**。
+2. **高精準度輸入組裝與強制 Schema 驗證**：
+   - 直接讀取 `data/transcripts/<slug>.json`，以 `group_segments_into_paragraphs()` 壓縮成帶時間戳的自然段落。
+   - 自動在 Prompt 內注入兩項高價值校對輔助資訊：
+     - `context_watch_terms`（財經語境同音詞對照表，如廣大／廣達、紅海／鴻海、卸貨／現貨）。
+     - **Top 30 最低信心 ASR 片段**（依 `min_word_prob` 與 `avg_logprob` 排序，附上詞級信心機率），讓模型能精準揪出潛在誤聽。
+   - 透過工作流 `schema=STAGE4_SCHEMA` 強制代理在單一回合內直接以合法結構化 JSON 回傳（不呼叫額外讀檔或終端工具），並以原子寫入（暫存檔 + `os.replace`）即時保存 `.json` 與 `.md`。
+3. **斷點續跑與 HTTP 429 自動停損**：
+   - 每次啟動前會自動檢查既有 `_report.md` 與 `_report.json` 完整性，已完成的集數（含 `EP1`、`EP717` 與先前跑完的批次）一律自動跳過。
+   - 加入 **429 / `RESOURCE_EXHAUSTED` 自動停損機制**：一旦任一並行 worker 撞到個人配額上限，立刻旗標停損、停止派發後續新集數且不重試浪費額度，同時讓已在執行中的同批集數安全寫檔收尾並記錄配額重置倒數；非配額偶發異常則單集自動重試 1 次並隔離記錄至 `data/logs/analyze_failures.jsonl`，不會拖垮整批。
+4. **時間戳多格式修復與網站改版整合**：
+   - 全量抽檢 501 份報告時，發現舊版時間戳正則遇到逗號多區間（如 `[23:05-23:30, 28:40-29:00]`）會產生巢狀括號（如 `[23:05-[23:30]`）。
+   - 已於 [src/analyze.py](src/analyze.py)（及工作流腳本）改寫 `normalize_bracketed_timestamps()`，並直接由既有 499 份 `_report.json` **確定性重新渲染 331 份 `.md`**（0 額外 AI 成本），讓全 501 份報告未配對括號時間戳降為 **0 筆**。
+   - 合併遠端網頁改版時完整保留 `src/web_assets/style.css`、`src/web_assets/app.js` 與 `.github/workflows/deploy-pages.yml`，並微調 [src/build_web.py](src/build_web.py) 的 `inject_timestamp_buttons()`，使單點、區間與逗號多區間方括號時間戳皆可轉為同頁逐字稿跳轉按鈕（`ts-btn`）。
+
+### 3.3 已完成批次執行紀錄與品管驗證
+
+| 批次 | 時間與耗時 | 涵蓋集數 | 完成數 / 非配額失敗 | 報告大小中位數（最小 ~ 最大） | 中位數（分段 / 總經 / 個股 / QA / 複核） |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| **單集驗證** | 11-29 23:54（67s） | `EP2` | 1 / 0 | 14.8 KB | 6 / 5 / 10 / 5 / 4 |
+| **Batch 1** | 11-29 23:57～00:31（34m） | `EP3`–`EP175` + `EP191` | 174 / 0 | **15.3 KB**（7.9 ~ 22.6 KB） | 6 / 5 / 10 / 8 / 11 |
+| **Batch 2** | 11-30 10:31～11:05（33m） | `EP176`–`EP344` | 168 / 0（429 停損） | **16.1 KB**（11.6 ~ 23.5 KB） | 6 / 5 / 11 / 9 / 12 |
+| **Batch 3** | 11-30 12:02～12:35（33m） | `EP345`–`EP500` | 156 / 0（無停損） | **16.4 KB**（12.5 ~ 23.6 KB） | 6 / 4 / 10 / 11 / 11 |
+
+- **全量 501 份報告自動化稽核結果**：`EP1`～`EP500` 缺漏 **0 集**、損毀 JSON **0 筆**、過短報告（`<6 KB` 或缺欄位）**0 筆**、Markdown 表格錯位 **0 筆**、簡體中文外洩 **0 筆**、未配對括號時間戳 **0 筆**。
+
+---
+
+## 4. 目前空間與資源配置
+
+- **RTX 3090**：完全閒置（0 運算進程），可隨時進行其他模型訓練。
+- **專案磁碟占用**：
+  - `data/audio/`：**0 GB**（718 集 MP3 已清空；所有原始連結仍保存於 `data/episodes_manifest.json`，需要時可單集重抓）
+  - `data/transcripts/`（718 集 `.json` + `.md`）：**437.0 MiB**
+  - `data/reports/`（501 份 `.md` + 499 份 `.json`）：**16.7 MiB**（全 718 集跑完預估總計僅 ~24 MiB）
+  - `site/`（本機建置產物，已列入 `.gitignore`）：**108.5 MiB**
+  - `.venv/`：`2.5 GB`、`~/.cache/huggingface`（`large-v3` 模型）：`2.9 GB`
+  - **磁碟剩餘可用空間**：**70.2 GiB**
+
+---
+
+## 5. 後續執行計畫（Roadmap）
+
+### Phase 1：補齊剩餘 217 集 Stage 4 財經分析（`EP501`–`EP716` + `EP718`）
+考量單一雲端配額週期實測可穩定完成 **155～170 集（約 30–33 分鐘）**，建議分為 **2 輪**乾淨收尾（全程不佔用 GPU，且具備 429 自動停損與斷點續跑）：
+1. **Round 4**：執行 `EP501`～`EP650`（**150 集**，預估約 **30–33 分鐘**，單一配額週期內可一次跑完不觸發 429）。
+2. **Round 5（收官）**：配額重置後執行 `EP651`～`EP716` ＋ `EP718`（**67 集**，預估約 **14 分鐘**），達成 **718 / 718（100%）** 全數完成。
+
+*(備選方案：若不想消耗 Antigravity 配額，[src/analyze.py](src/analyze.py) 亦已完整支援 `--provider gemini` 搭配 `GEMINI_API_KEY`、`--provider codex` 搭配本機 Codex CLI，或 `--provider openai --base-url ...` 串接本機開源模型。)*
+
+### Phase 2：全系列 718 / 718 終檢與 GitHub Pages 正式發佈
+1. 針對全系列 **718 份報告**執行全量自動化品質稽核（缺漏檢查、JSON 合法性、報告豐富度、表格欄位一致性、繁簡檢查、未配對括號時間戳檢查）。
+2. 執行單元測試與本機建站驗證：
+   ```bash
+   .venv/bin/pytest -v
+   .venv/bin/python -m src.build_web
+   ```
+   確認 14 / 14 測試全過、網站內 0 筆 `<audio>` / `soundon.fm` / `.mp3` 殘留。
+3. 提交並推送至 `origin/main`（確認 `git config user.email` 維持 `26144629+BillSavart@users.noreply.github.com`、0 筆音檔），觸發 `.github/workflows/deploy-pages.yml` 自動更新全 718 集網站至 <https://billsavart.github.io/Gooaye/>。
+
+### Phase 3：長期每週新集數增量維護（`EP719+`）
+《股癌》固定每週三、六更新，未來有新集數時僅需執行輕量增量流程（約 4–5 分鐘／集，不重跑舊集）：
 ```bash
-git status
-git add -A
-git commit -m "Complete full-series transcription (EP1-EP718) and rebuild 718-episode site"
+# 1. 抓取並轉錄最新集數（加上 --delete-audio 可於品質驗證通過後自動刪除 MP3 省空間）
+./scripts/run_3090.sh --delete-audio
+
+# 2. 驗證最新集數品質（若出現警告，加跑 --repair-warnings --offline-manifest）
+.venv/bin/python -m src.pipeline --audit --offline-manifest
+
+# 3. 針對最新一集執行 Stage 4 報告分析（工作流或 src.analyze --ep EP719）
+
+# 4. 推送至 main，GitHub Actions 自動編譯發佈 GitHub Pages
+git add data/episodes_manifest.json data/transcripts/ data/reports/ PROGRESS.md
+git commit -m "Add EP719 transcript and Stage 4 financial report"
 git push origin main
 ```
 
-### 4.2 Stage 4 批次產出剩餘 716 集財經分析報告
-```bash
-# 方案 A：Gemini API（速度最快）
-export GEMINI_API_KEY="your-key"
-.venv/bin/python -m src.analyze --all --provider gemini --workers 8
-
-# 方案 B：本機 Codex CLI
-.venv/bin/python -m src.analyze --all --provider codex --workers 4
-```
-
-### 4.3 未來有新集數上架時（例如 EP719+）一鍵增量更新
-```bash
-./scripts/run_3090.sh
-.venv/bin/python -m src.pipeline --audit --offline-manifest
-.venv/bin/python -m src.build_web
-```
+### Phase 4（可選長期優化）
+- **詞庫回饋強化**：從 Stage 4 報告第 6 節「語音辨識待複核清單」中挑出高頻穩定誤辨詞，定期補充進 [glossary.json](glossary.json)，持續提高未來 `EP719+` 的一次轉錄準確率。
+- **他機同步備忘**：若在 Mac 或其他裝置開啟此 Repo，請先同步隱私信箱與重寫後的歷史，避免舊 Commit 或個人信箱回流：
+  ```bash
+  git config user.email "26144629+BillSavart@users.noreply.github.com"
+  git fetch origin && git reset --hard origin/main
+  ```
+- **極致零漏段補跑（可選）**：未來若想把先前深掃出的 65 集微瑕疵（15–29 秒短空白等）也清零，可在 GPU 閒置時以 `--no-condition-on-prev --no-hallucination-skip --force` 針對性補跑（約 3.5 小時）。
