@@ -184,7 +184,12 @@ def preload_nvidia_cuda_libs() -> list[Path]:
     LD_LIBRARY_PATH was not exported by a wrapper shell script.
     """
     global _CUDA_LIBS_PRELOADED
-    if _CUDA_LIBS_PRELOADED or platform.system() != "Linux":
+    if _CUDA_LIBS_PRELOADED:
+        return []
+    if platform.system() == "Windows":
+        _CUDA_LIBS_PRELOADED = True
+        return _add_windows_nvidia_dll_dirs()
+    if platform.system() != "Linux":
         return []
 
     search_roots: list[Path] = []
@@ -222,6 +227,24 @@ def preload_nvidia_cuda_libs() -> list[Path]:
                     pass
     _CUDA_LIBS_PRELOADED = True
     return loaded
+
+
+def _add_windows_nvidia_dll_dirs() -> list[Path]:
+    """Windows: make pip-installed cuBLAS/cuDNN DLLs (site-packages/nvidia/*/bin) findable.
+
+    CTranslate2 loads cublas64_12.dll / cudnn*64_9.dll lazily, so the directories go on both
+    the DLL search path and PATH before faster_whisper is imported.
+    """
+    dirs: list[Path] = []
+    for sp in [*site.getsitepackages(), str(Path(sys.prefix) / "Lib" / "site-packages")]:
+        for bin_dir in sorted(Path(sp).glob("nvidia/*/bin")):
+            if bin_dir.is_dir() and bin_dir not in dirs:
+                dirs.append(bin_dir)
+    for bin_dir in dirs:
+        os.add_dll_directory(str(bin_dir))
+    if dirs:
+        os.environ["PATH"] = os.pathsep.join([*map(str, dirs), os.environ.get("PATH", "")])
+    return dirs
 
 
 def cleanup_stale_shm_wavs(shm_dir: Path = Path("/dev/shm")) -> list[Path]:

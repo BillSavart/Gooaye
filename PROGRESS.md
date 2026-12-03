@@ -1,8 +1,8 @@
 # 《Gooaye 股癌》全系列轉錄、Stage 4 財經分析與知識庫進度與後續計畫
 
-> **最後更新**：2026-12-02 (+08:00)  
+> **最後更新**：2026-12-03 (+08:00)  
 > **🔄 進行中**：逐字稿全面修正計畫（修正紀錄層、全集字典、詞庫比對、Qwen 受限修正），**接手前請先讀 [HANDOFF_CORRECTIONS.md](HANDOFF_CORRECTIONS.md)**  
-> **遠端同步狀態**：全系列 **718 / 718 集（100%）** 逐字稿與 Stage 4 報告皆已推送至 `origin/main`（全歷史與本機設定均維持 GitHub noreply 隱私信箱，0 筆音檔）  
+> **遠端同步狀態**：**719 集**逐字稿（`EP1`～`EP719`）與 **718 份** Stage 4 報告（`EP719` 報告待補）皆已推送至 `origin/main`（全歷史與本機設定均維持 GitHub noreply 隱私信箱，0 筆音檔）  
 > **硬體與空間狀態**：RTX 3090 目前被其他 Qwen（ollama）工作佔用，需要 GPU 的步驟先等它跑完；本地 MP3 已清空，磁碟剩餘 **69.1 GiB**
 
 ---
@@ -12,9 +12,9 @@
 | 階段 | 完成進度 | 涵蓋範圍 | 狀態說明 |
 | :--- | :---: | :--- | :--- |
 | **環境與管線建設** | **100%** | 全模組＋14 項單元測試 | `uv` Python 3.12 `.venv`、`faster-whisper 1.2.1` + `ctranslate2 4.9.1`；含單次 `>=30s` 空白稽核、`--repair-warnings`、`--no-hallucination-skip`、多區間 `[mm:ss]` 時間戳正規化與跳轉按鈕 |
-| **Stage 1–3 音檔下載與轉錄** | **718 / 718 集<br>（100.0%）** | `EP1`（2020-02-27）～ `EP718`（2026-11-28）全數連續無缺 | 總音長 **567.69 小時**、**1,076,713 段**、**13,931,911 字**、0 失敗；已完成首批校對回寫（`bc19257`）；本地 39 GB MP3 已清空釋放磁碟 |
-| **Stage 4 財經分析報告** | **718 / 718 集<br>（100.0%）** | `EP1`～`EP718` 全系列 **100% 連續無缺**（含手寫原版 `EP1`、`EP717`） | 全部 718 份報告通過全量結構與品質終檢（0 缺漏、0 孤立檔、0 壞 JSON、0 表格錯位、0 未配對／巢狀時間戳） |
-| **Stage 5 靜態網站與 GitHub Pages** | **已部署上線<br>（100.0%）** | 718 集逐字稿＋718 份報告（2020–2026 全 7 年全文搜尋） | 純文字版（驗證 0 筆 `<audio>` / `soundon.fm` / `.mp3`）；保留改版樣式（`src/web_assets/`），推送 `main` 即由 `.github/workflows/deploy-pages.yml` 自動編譯發佈至 <https://billsavart.github.io/Gooaye/> |
+| **Stage 1–3 音檔下載與轉錄** | **719 / 719 集<br>（100.0%）** | `EP1`（2020-02-27）～ `EP719`（2026-12-02）全數連續無缺 | 總音長 **567.69 小時**、**1,076,713 段**、**13,931,911 字**、0 失敗；已完成首批校對回寫（`bc19257`）；本地 39 GB MP3 已清空釋放磁碟 |
+| **Stage 4 財經分析報告** | **718 / 719 集<br>（`EP719` 待補）** | `EP1`～`EP718` 全系列 **100% 連續無缺**（含手寫原版 `EP1`、`EP717`） | 全部 718 份報告通過全量結構與品質終檢（0 缺漏、0 孤立檔、0 壞 JSON、0 表格錯位、0 未配對／巢狀時間戳） |
+| **Stage 5 靜態網站與 GitHub Pages** | **已部署上線<br>（100.0%）** | 719 集逐字稿＋718 份報告（2020–2026 全 7 年全文搜尋；`EP719` 先只有逐字稿） | 純文字版（驗證 0 筆 `<audio>` / `soundon.fm` / `.mp3`）；保留改版樣式（`src/web_assets/`），推送 `main` 即由 `.github/workflows/deploy-pages.yml` 自動編譯發佈至 <https://billsavart.github.io/Gooaye/> |
 | **Git 隱私與版控清理** | **100%** | 全部 8 筆 Commit（`644ec70`～`bbb5c82`） | 已重寫全部 Commit 作者／提交者信箱為 `26144629+BillSavart@users.noreply.github.com`，並清理本機 reflog 與舊物件 |
 
 ---
@@ -25,6 +25,7 @@
   - **Run #1（2026-11-28 01:39～13:02）**：`EP1`～`EP233` + `EP717`（234 集，穩定速率 13.7x，0 失敗）。
   - **Run #2（2026-11-28 15:37～11-29 22:21）**：`EP234`～`EP716`（483 集，穩定速率 13.3x，0 失敗）。
   - **新集補轉（2026-11-29 22:23～22:27）**：`EP718 | 🦝`（51:09，耗時 258.1s，1,746 段，0 警告）。
+  - **新集補轉（2026-12-03，Windows RTX 3080 10GB）**：`EP719 | garmin run 21k 02:08:28`（50:37，耗時 542.4s，1,527 段，0 警告）。設定與 3090 相同（`large-v3` FP16、beam 5、VAD、年份 prompt），`--workers 1`。同設定在 3080 重轉 `EP718` 與 3090 版比對：去標點後 96.7% 字相同，差異多為標點與單字；3080 版最長空白 3.3s（3090 版 6.1s），而且沒有 3090 版 44:27 那段約 100 個「呃」的幻覺（正式版未取代）。Windows 需要：`uv pip install --python .venv "faster-whisper>=1.1.0" "av<17" nvidia-cublas-cu12 "nvidia-cudnn-cu12>=9,<10"`、`winget install Gyan.FFmpeg`；`transcribe.py` 會自動把 `site-packages/nvidia/*/bin` 加進 DLL 搜尋路徑。
   - **異常集中修復（2026-11-29 22:32～23:34）**：以 `--repair-warnings`（`condition_on_previous_text=False` + 關閉 `hallucination_silence_threshold`）雙 worker 重跑全系列 20 集品質警告集數（速率 15.8x，耗時 62 分鐘）：
     - 3 集長重複幻覺（`EP28`、`EP626`、`EP664`）100% 清除。
     - 16 集 `>=30s` 語音漏段全數救回（含 `EP681` 原漏掉的 419.6 秒／7 分鐘，救回 2,795 字、最大間隔降至 2.5 秒）。
@@ -132,3 +133,4 @@ git push origin main
 - 完整計畫、目前進度與接手規則見 **[HANDOFF_CORRECTIONS.md](HANDOFF_CORRECTIONS.md)**。
 - 新增 `src/corrections.py`（修正紀錄層）與 `src/config.py` 的 `CORRECTIONS_DIR`。
 - **第 1 步完成（2026-12-02，Windows）**：8,115 段人工校對轉成 `data/corrections/` 的 690 個檔案、8,750 筆修正；`transcribe.py` 的重建與重轉都會先套用修正紀錄，`rebuild --check` 0 變動、0 conflict，`pytest` 39 passed。現在修改逐字稿請寫進 `data/corrections/`，再執行 `python -m src.corrections rebuild`。
+- **第 2 步進行中（2026-12-03）**：全集字串規則已撤回（分不出「微影技術」和「緯穎」），改成 `src/qwen_judge.py` 用本機 Qwen 逐處判斷。第一輪 6,048 處已判完；帶詞義提示（`data/corrections/queue/qwen_hints.json`）的補問已驗證，驗證集選對的從 245/300 升到 299/300，等使用者在自己的終端機跑。結果都要先經過人工審核才會寫進 `data/corrections/`，細節見 HANDOFF 第 5 節第 2 步。
