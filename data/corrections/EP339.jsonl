@@ -6,8 +6,12 @@
 {"start": 1171.4, "pos": 7, "before": "zon的", "from": "Anapurna", "to": "Annapurna", "after": "", "source": "git:bc19257"}
 {"start": 1285.26, "pos": 2, "before": "讓國", "from": "際遲", "to": "巨吃", "after": "到", "source": "git:bc19257"}
 {"start": 1472.8, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 1477.92, "pos": 6, "before": "從開始聽", "from": "AIDA", "to": "癌大", "after": "節目之後", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1490.94, "pos": 4, "before": "因為得到", "from": "AIDA", "to": "癌大", "after": "的開示後", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 1494.32, "pos": 3, "before": "也想請", "from": "AIDA", "to": "癌大", "after": "替我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1595.04, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大去冰島", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1670.7, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1740.28, "pos": 2, "before": "想問", "from": "矮", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1891.45, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1899.53, "pos": 2, "before": "想借", "from": "挨", "to": "癌", "after": "大的親口", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1906.57, "pos": 5, "before": "弟也祝福", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -17,10 +21,17 @@
 {"start": 1956.33, "pos": 3, "before": "總經聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2025.16, "pos": 2, "before": "可能", "from": "Global Fundries", "to": "GlobalFoundries", "after": "", "source": "git:bc19257"}
 {"start": 2153.07, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2480.11, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "秋口會推", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2490.45, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "常", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2496.23, "pos": 4, "before": "講的一副", "from": "AIDA", "to": "癌大", "after": "除了賺錢", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2501.17, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會不會相", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 2507.93, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "有對麗莎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2519.99, "pos": 2, "before": "但被", "from": "AIDA", "to": "癌大", "after": "罵髒話", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2522.55, "pos": 8, "before": "有錯惹到", "from": "AIDA", "to": "癌大", "after": "不開心", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2881.66, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2884.02, "pos": 2, "before": "一請", "from": "AIDA", "to": "癌大", "after": "開導住在", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2890.22, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以給他", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 2891.84, "pos": 8, "before": "在美股如", "from": "AIDA", "to": "癌大", "after": "得dol", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2898.52, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2906.54, "pos": 3, "before": "那希望", "from": "AIDA", "to": "癌大", "after": "可以給新", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2921.04, "pos": 5, "before": "後最後說", "from": "AIDA", "to": "癌大", "after": "在西巴牙", "source": "qwen:qwen/qwen3.8-27b", "note": "說AIDA→說癌大"}

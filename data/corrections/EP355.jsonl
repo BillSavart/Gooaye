@@ -13,6 +13,7 @@
 {"start": 1667.4, "pos": 3, "before": "可以把", "from": "挨", "to": "癌", "after": "大弄到高", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1669.86, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1783.3, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "唸叨，", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1784.16, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家大小", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2170.06, "pos": 4, "before": "五星吹吹", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2172.66, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大最喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2180.44, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大有最愛", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
@@ -21,6 +22,9 @@
 {"start": 2226.53, "pos": 4, "before": "然後或是", "from": "Radio X", "to": "Radiohead", "after": ",", "source": "git:bc19257"}
 {"start": 2228.23, "pos": 2, "before": "或是", "from": "YOU HAD THE PARANOID ANDROID", "to": "Radiohead 的 Paranoid Android", "after": ",", "source": "git:bc19257"}
 {"start": 2381.49, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率都整", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 2507.62, "pos": 1, "before": "聽", "from": "Ida", "to": "癌大", "after": "講話常有", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2513.72, "pos": 2, "before": "預祝", "from": "Ida", "to": "癌大", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2516.22, "pos": 2, "before": "也請", "from": "Ida", "to": "癌大", "after": "跟我兒開", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2840.28, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大大諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2843.1, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2855.78, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -11,6 +11,9 @@
 {"start": 2388.98, "pos": 7, "before": "聽到ZT", "from": "", "to": " Systems", "after": "這家公司", "source": "git:bc19257"}
 {"start": 2398.04, "pos": 3, "before": "想詢問", "from": "Aida", "to": "癌大", "after": "的看法謝", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
 {"start": 2491.99, "pos": 9, "before": "夠說可能", "from": "ZTE", "to": "ZT Systems", "after": "有機會給", "source": "git:bc19257"}
+{"start": 2542.32, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "知道為什", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2550.24, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2556.34, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家地震", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2913.46, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "的Clo", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
+{"start": 2950.5, "pos": 8, "before": "代不要寫", "from": "AIDA", "to": "癌大", "after": "夢攻大家", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2962.1, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "的加持戶", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 希望AIDA→希望癌大; 望AIDA→望癌大"}

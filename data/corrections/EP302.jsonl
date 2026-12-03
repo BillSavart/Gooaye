@@ -14,7 +14,11 @@
 {"start": 1392.99, "pos": 2, "before": "玉米", "from": "CRN", "to": "CORN", "after": "", "source": "git:bc19257"}
 {"start": 1394.41, "pos": 2, "before": "小麥", "from": "WHET", "to": "WEAT", "after": "，天然氣", "source": "git:bc19257"}
 {"start": 1403.35, "pos": 0, "before": "", "from": "SEO", "to": "SCO", "after": "，那或是", "source": "git:bc19257"}
+{"start": 1538.61, "pos": 2, "before": "相信", "from": "AIDA", "to": "癌大", "after": "在未來五", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1543.31, "pos": 31, "before": "資，還請", "from": "AIDA", "to": "癌大", "after": "指點迷津", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1604.27, "pos": 36, "before": "，想藉由", "from": "AIDA", "to": "癌大", "after": "的影響力", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 1604.27, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好先線", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA的→癌大的"}
+{"start": 1604.27, "pos": 14, "before": "捧，知道", "from": "AIDA", "to": "癌大", "after": "愛狗也對", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA的→癌大的"}
 {"start": 1613.35, "pos": 18, "before": "堆狗主人", "from": "6", "to": "遛", "after": "狗不食狗", "source": "git:bc19257"}
 {"start": 1613.35, "pos": 21, "before": "人遛狗不", "from": "食", "to": "拾", "after": "狗便，實", "source": "git:bc19257"}
 {"start": 1697.7, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
@@ -22,5 +26,12 @@
 {"start": 1864.32, "pos": 12, "before": "er嗎？", "from": "AIDA", "to": "癌大", "after": "你好，菜", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1873.78, "pos": 3, "before": "想要問", "from": "AIDA", "to": "癌大", "after": "會怎麼評", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1889.98, "pos": 3, "before": "那謝謝", "from": "AIDA", "to": "癌大", "after": "祝全家開", "source": "git:bc19257"}
+{"start": 2016.42, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大除了大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2016.42, "pos": 35, "before": "另外想問", "from": "艾", "to": "癌", "after": "大跟Li", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2316.98, "pos": 2, "before": "想買", "from": "士北", "to": "北士", "after": "科總價3", "source": "git:bc19257"}
+{"start": 2712.64, "pos": 7, "before": "姐留言，", "from": "愛", "to": "癌", "after": "大安五星", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2725.84, "pos": 7, "before": "快樂，祝", "from": "愛", "to": "癌", "after": "大跟聽眾", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2742.98, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大近期大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2746.54, "pos": 11, "before": "想問一下", "from": "愛", "to": "癌", "after": "大對於黃", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2781.66, "pos": 5, "before": "以想知道", "from": "愛", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2928.78, "pos": 20, "before": "一個阿堂", "from": "賢州", "to": "鹹粥", "after": "", "source": "git:bc19257"}

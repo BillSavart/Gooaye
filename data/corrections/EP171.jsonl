@@ -19,8 +19,15 @@
 {"start": 1575.83, "pos": 1, "before": "通", "from": "貨", "to": "路", "after": "商去降價", "source": "git:bc19257"}
 {"start": 1738.77, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1751.79, "pos": 16, "before": "諸位，祝", "from": "挨", "to": "癌", "after": "大、理財", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1982.15, "pos": 1, "before": "那", "from": "來", "to": "癌", "after": "大念這個", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1996.03, "pos": 17, "before": "了，希望", "from": "AIDA", "to": "癌大", "after": "助我學測", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
+{"start": 2002.23, "pos": 4, "before": "那想起來", "from": "AIDA", "to": "癌大", "after": "說過最好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2004.77, "pos": 12, "before": "，想請問", "from": "AIDA", "to": "癌大", "after": "是怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2261.37, "pos": 11, "before": "oom跟", "from": "Paliton", "to": "Peloton", "after": "", "source": "git:bc19257"}
+{"start": 2396.46, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "安安五星", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2396.46, "pos": 35, "before": "的我不像", "from": "AIDA", "to": "癌大", "after": "喜歡看書", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2405.28, "pos": 26, "before": "萬分感謝", "from": "AIDA", "to": "癌大", "after": "的無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2420.2, "pos": 11, "before": "眾留言問", "from": "AIDA", "to": "癌大", "after": "英文怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2430.66, "pos": 19, "before": "，最後祝", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2512.16, "pos": 12, "before": "CB啊、", "from": "瓶蓋", "to": "蘋概", "after": "股啊，就", "source": "git:bc19257"}
 {"start": 2553.72, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達，就", "source": "git:bc19257"}

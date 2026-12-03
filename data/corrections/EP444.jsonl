@@ -6,12 +6,18 @@
 {"start": 1388.1, "pos": 10, "before": "從最早是", "from": "HAK", "to": "Hock Tan", "after": "出來跟大", "source": "git:bc19257"}
 {"start": 1464.68, "pos": 30, "before": "tel的", "from": "高低", "to": "Gaudi ", "after": "4一樣", "source": "git:bc19257"}
 {"start": 1489.68, "pos": 1, "before": "像", "from": "Huck", "to": "Hock Tan", "after": "跟你講，", "source": "git:bc19257"}
+{"start": 1556.04, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，我", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 1556.04, "pos": 29, "before": "牙，希望", "from": "艾", "to": "癌", "after": "大可以請", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 1567.4, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大吉水不", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1581.14, "pos": 24, "before": "不要再叫", "from": "竹尾", "to": "主委", "after": "或是艾大", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 1581.14, "pos": 28, "before": "主委或是", "from": "艾", "to": "癌", "after": "大，因為", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委; 艾大→癌大"}
 {"start": 1660.76, "pos": 2, "before": "要寫", "from": "沉靜才", "to": "陳進財", "after": "是嗎", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：聽眾在拿陳進財開玩笑"}
 {"start": 1671.86, "pos": 2, "before": "要讓", "from": "沉靜才", "to": "陳進財", "after": "還錢的決", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：聽眾在拿陳進財開玩笑"}
 {"start": 1698.08, "pos": 45, "before": "然後他的", "from": "文貌", "to": "穩懋", "after": "是", "source": "git:bc19257"}
 {"start": 1865.96, "pos": 6, "before": "我會紅，", "from": "挨", "to": "癌", "after": "大懶叫大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2024.98, "pos": 23, "before": "能夠聽到", "from": "古來", "to": "股癌", "after": "大大的聲", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2172.22, "pos": 4, "before": "羅卡斯，", "from": "AIDA", "to": "癌大", "after": "公務員離", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2235.07, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大陳伯王", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2926.33, "pos": 12, "before": "XJE，", "from": "挨大挨", "to": "癌大癌", "after": "大愛最大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2926.33, "pos": 20, "before": "愛最大，", "from": "挨", "to": "癌", "after": "大好一直", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2948.01, "pos": 5, "before": "最後感謝", "from": "挨", "to": "癌", "after": "大無私的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

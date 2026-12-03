@@ -8,6 +8,8 @@
 {"start": 1264.26, "pos": 10, "before": "ing ", "from": "Coal", "to": "Cold", "after": " Pla", "source": "git:d43172a"}
 {"start": 1312.16, "pos": 4, "before": "還是用 ", "from": "Coal", "to": "Cold", "after": " Pla", "source": "git:d43172a"}
 {"start": 1363.48, "pos": 5, "before": "後有一天", "from": "偽", "to": "緯", "after": "創自己是", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1565.72, "pos": 2, "before": "想請", "from": "來", "to": "癌", "after": "大家從科", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1858.42, "pos": 1, "before": "最", "from": "愛", "to": "癌", "after": "大家以及", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2074.74, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2163.6, "pos": 10, "before": "M觀點的", "from": "Mula", "to": "Miula", "after": "就很不錯", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula; 的Mula→的Miula; 點的Mula→點的Miula"}
 {"start": 2171.08, "pos": 5, "before": "是台股的", "from": "Polson", "to": "Paulson", "after": ",", "source": "git:d43172a"}

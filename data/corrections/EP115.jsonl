@@ -8,10 +8,16 @@
 {"start": 977.36, "pos": 2, "before": "叫做", "from": "Monish Pablai", "to": "Mohnish Pabrai", "after": ",", "source": "git:bc19257"}
 {"start": 1111.82, "pos": 11, "before": "到的這個", "from": "Charmis Palahapti", "to": "Chamath Palihapitiya", "after": ",", "source": "git:bc19257"}
 {"start": 1557.45, "pos": 0, "before": "", "from": "Monich Public", "to": "Mohnish Pabrai", "after": "的一些看", "source": "git:bc19257"}
+{"start": 1639.15, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1816.87, "pos": 6, "before": "最後面的", "from": "SPC", "to": "SPCE", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SPC→SPCE"}
 {"start": 1835.19, "pos": 1, "before": "那", "from": "SPC", "to": "SPCE", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "SPC→SPCE"}
 {"start": 1994.17, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1999.89, "pos": 2, "before": "閱讀", "from": "AIDA", "to": "癌大", "after": "的書，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2004.17, "pos": 4, "before": "也可以跟", "from": "AIDA", "to": "癌大", "after": "一樣的能", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2006.23, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2018.56, "pos": 3, "before": "那個定", "from": "毛", "to": "錨", "after": "，", "source": "git:bc19257"}
 {"start": 2127.28, "pos": 0, "before": "", "from": "WSC", "to": "WSJ", "after": ",", "source": "git:bc19257"}
 {"start": 2127.78, "pos": 0, "before": "", "from": "JFT", "to": "FT", "after": ",", "source": "git:bc19257"}
+{"start": 2209.9, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2261.7, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "覺得這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2267.44, "pos": 3, "before": "最後祝", "from": "AIDA", "to": "癌大", "after": "一家新年", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

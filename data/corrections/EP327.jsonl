@@ -20,3 +20,6 @@
 {"start": 2783.36, "pos": 4, "before": "他說高雄", "from": "名城", "to": "明誠", "after": "中學教數", "source": "git:bc19257"}
 {"start": 2803.84, "pos": 6, "before": "這位高雄", "from": "名城", "to": "明誠", "after": "中學教數", "source": "git:bc19257"}
 {"start": 2898.06, "pos": 5, "before": "一下那個", "from": "conor o'brien", "to": "Conan O'Brien", "after": "他跟他的", "source": "git:bc19257"}
+{"start": 2932.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2935.84, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2960.86, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大我跟妹", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

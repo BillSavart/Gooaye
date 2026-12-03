@@ -6,9 +6,16 @@
 {"start": 789.51, "pos": 6, "before": "丰是在麻", "from": "生", "to": "省", "after": "理工畢業", "source": "git:bc19257"}
 {"start": 952.21, "pos": 6, "before": "四季要追", "from": "幾", "to": "急", "after": "單，", "source": "git:bc19257"}
 {"start": 1123.95, "pos": 14, "before": "跟高通的", "from": "Agent1", "to": "8 Gen 1", "after": "是並駕齊", "source": "git:bc19257"}
+{"start": 1614.35, "pos": 2, "before": "記得", "from": "AIDA", "to": "癌大", "after": "之前有說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1639.11, "pos": 2, "before": "另外", "from": "AIDA", "to": "癌大", "after": "用海外券", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1766.81, "pos": 5, "before": "菲林恩智", "from": "普", "to": "浦", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1838.11, "pos": 2, "before": "它的", "from": "SP", "to": "ASP", "after": "是很好的", "source": "git:bc19257"}
 {"start": 1869.69, "pos": 5, "before": "外想請教", "from": "Aida", "to": "癌大", "after": "的問題是", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
+{"start": 2107.78, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "是不是有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2110.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2191.3, "pos": 2, "before": "再來", "from": "IR", "to": "IRR", "after": "也要去算", "source": "git:bc19257"}
 {"start": 2266.96, "pos": 2, "before": "就是", "from": "避", "to": "碧", "after": "血狂殺的", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
+{"start": 2292.56, "pos": 2, "before": "他說", "from": "艾", "to": "癌", "after": "大拜託唸", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2294.6, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2313.08, "pos": 4, "before": "懇請主委", "from": "艾", "to": "癌", "after": "大唱生日", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2321.44, "pos": 1, "before": "祝", "from": "艾", "to": "癌", "after": "大Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

@@ -1,4 +1,7 @@
 {"start": 972.41, "pos": 2, "before": "像是", "from": "Global Market", "to": "GlobalFoundries", "after": ",", "source": "git:bc19257"}
 {"start": 973.11, "pos": 0, "before": "", "from": "或Foundries", "to": "global market of foundries", "after": ",", "source": "git:bc19257"}
+{"start": 1989.15, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "在EP2", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1995.83, "pos": 3, "before": "但是像", "from": "AIDA", "to": "癌大", "after": "這種人應", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2234.04, "pos": 4, "before": "一個就是", "from": "蓬城", "to": "朋程", "after": "事件，", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 2236.16, "pos": 2, "before": "就是", "from": "蓬城", "to": "朋程", "after": "翻倍那一", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
+{"start": 2932.26, "pos": 3, "before": "最後請", "from": "來", "to": "癌", "after": "大家一起", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

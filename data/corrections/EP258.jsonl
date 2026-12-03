@@ -10,6 +10,13 @@
 {"start": 1782.81, "pos": 12, "before": "都是透過", "from": "QQM", "to": "QQQM", "after": ",", "source": "git:bc19257"}
 {"start": 2017.56, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "唸到留言", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2122.82, "pos": 9, "before": "在買什麼", "from": "VTVO0050", "to": "VT、VOO、0050", "after": ",", "source": "git:bc19257"}
+{"start": 2309.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好第一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2320.36, "pos": 3, "before": "想感謝", "from": "愛", "to": "癌", "after": "大分享投", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2325.38, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2529.24, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是追繳不", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2744.93, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2752.77, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "有空可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2762.21, "pos": 4, "before": "非常謝謝", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2933.82, "pos": 6, "before": "好想問三", "from": "幅畫", "to": "福化", "after": "這個產業", "source": "git:bc19257"}
 {"start": 2945.9, "pos": 8, "before": "做了很多", "from": "閒答", "to": "賢達", "after": "，", "source": "git:bc19257"}
 {"start": 2967.9, "pos": 2, "before": "常聽", "from": "古來", "to": "股癌", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}

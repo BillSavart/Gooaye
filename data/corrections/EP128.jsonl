@@ -9,6 +9,7 @@
 {"start": 1497.24, "pos": 12, "before": "電的就是", "from": "B&W", "to": "BMW", "after": "贊助的，", "source": "git:bc19257"}
 {"start": 1767.6, "pos": 6, "before": "想問一下", "from": "挨", "to": "癌", "after": "大對於N", "source": "git:bc19257"}
 {"start": 1887.2, "pos": 1, "before": "聽", "from": "AIDA", "to": "癌大", "after": "的講古也", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 1888.72, "pos": 11, "before": "想希望被", "from": "AIDA", "to": "癌大", "after": "看到，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1891.16, "pos": 15, "before": "85追蹤", "from": "-10", "to": "富時", "after": "越南30", "source": "git:bc19257"}
 {"start": 1891.16, "pos": 2, "before": "這個", "from": "AIDA", "to": "癌大", "after": "對於00", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於; 個AIDA→個癌大; 這個AIDA→這個癌大"}
 {"start": 2033.37, "pos": 6, "before": "00就是", "from": "bare", "to": "bear", "after": " cas", "source": "git:bc19257"}
@@ -17,6 +18,7 @@
 {"start": 2322.24, "pos": 10, "before": "A對於元", "from": "金", "to": "晶", "after": "6443", "source": "git:bc19257"}
 {"start": 2322.24, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "對於元晶", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2350.12, "pos": 5, "before": "現在這個", "from": "AIDA", "to": "癌大", "after": "對於辦公", "source": "git:bc19257"}
+{"start": 2365.58, "pos": 4, "before": "五星吹祝", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2378.12, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "的金魚和", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2385.34, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "git:bc19257"}
 {"start": 2397.38, "pos": 15, "before": "丟1萬在", "from": "016208", "to": "006208", "after": ",", "source": "git:bc19257"}

@@ -15,5 +15,7 @@
 {"start": 2257.45, "pos": 6, "before": "看到英國", "from": "博明漢", "to": "伯明罕", "after": "破產的新", "source": "git:bc19257"}
 {"start": 2471.68, "pos": 4, "before": "明明就是", "from": "喪", "to": "尚", "after": "氣，", "source": "git:bc19257"}
 {"start": 2472.28, "pos": 0, "before": "", "from": "喪", "to": "尚", "after": "氣是我們", "source": "git:bc19257"}
+{"start": 2659.67, "pos": 4, "before": "他說感恩", "from": "愛", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2661.21, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2845.52, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "愛您，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2902.86, "pos": 2, "before": "一個", "from": "Dinsam", "to": "Dim Sum", "after": "一個Su", "source": "git:bc19257"}

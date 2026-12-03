@@ -11,3 +11,7 @@
 {"start": 1670.3, "pos": 1, "before": "那", "from": "TC-TZF", "to": "TCEZF", "after": "就是一個", "source": "git:bc19257"}
 {"start": 1740.83, "pos": 2, "before": "就是", "from": "Paliton", "to": "Peloton", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
 {"start": 1874.29, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "製作", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1882.23, "pos": 2, "before": "雖然", "from": "AIDA", "to": "癌大", "after": "說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1887.07, "pos": 2, "before": "好險", "from": "AIDA", "to": "癌大", "after": "沒有考上", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2254.49, "pos": 4, "before": "五星吹吹", "from": "來", "to": "癌", "after": "大出品必", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2264.69, "pos": 3, "before": "都必聽", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

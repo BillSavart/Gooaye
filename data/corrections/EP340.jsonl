@@ -31,7 +31,13 @@
 {"start": 1895.5, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2049.79, "pos": 3, "before": "香港群", "from": "海", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2051.83, "pos": 3, "before": "那祝福", "from": "海", "to": "癌", "after": "大永遠都", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2201.44, "pos": 7, "before": "一次聽到", "from": "AIDA", "to": "癌大", "after": "無法控制", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2207.2, "pos": 2, "before": "但是", "from": "AIDA", "to": "癌大", "after": "笑成這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2549.62, "pos": 1, "before": "在", "from": "秋季", "to": "退休", "after": "附近的時", "source": "git:bc19257"}
+{"start": 2600.38, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安安你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2608.26, "pos": 2, "before": "相信", "from": "愛", "to": "癌", "after": "大在閱讀", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2712.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2722.14, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大這邊提", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2831.43, "pos": 4, "before": "你去看定", "from": "貓", "to": "錨", "after": "的分析就", "source": "git:bc19257"}
 {"start": 2833.21, "pos": 2, "before": "就定", "from": "貓", "to": "錨", "after": "都已經寫", "source": "git:bc19257"}
 {"start": 2834.29, "pos": 3, "before": "所以定", "from": "貓", "to": "錨", "after": "的東西我", "source": "qwen:qwen/qwen3.8-27b", "note": "定貓→定錨"}

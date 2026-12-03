@@ -5,8 +5,13 @@
 {"start": 1320.22, "pos": 17, "before": "放下一些", "from": "鵝", "to": "餌", "after": "，", "source": "git:bc19257"}
 {"start": 1550.19, "pos": 15, "before": "大家聊個", "from": "PIMIC", "to": "PMIC", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC,→PMIC,; PIMIC→PMIC; 個PIMIC,→個PMIC,; 個PIMIC→個PMIC"}
 {"start": 1552.85, "pos": 16, "before": "原來都是", "from": "PIMIC", "to": "PMIC", "after": "的專家，", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC; 是PIMIC→是PMIC"}
+{"start": 1568.93, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "我文組剛", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1586.35, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "對於社會", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 1780.62, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大家講持", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2085.96, "pos": 3, "before": "想請問", "from": "外大陸", "to": "I大如果", "after": "追求長期", "source": "git:bc19257"}
 {"start": 2213.91, "pos": 10, "before": "2印錢的", "from": "Kager", "to": "CAGR", "after": "將近是8", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 2224.49, "pos": 18, "before": "會其實跟", "from": "vamo", "to": "Waymo", "after": "不同？", "source": "qwen:qwen/qwen3.8-27b", "note": "vamo→Waymo"}
+{"start": 2599.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2601.76, "pos": 3, "before": "想知道", "from": "愛", "to": "癌", "after": "大累積財", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2620.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2891.66, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

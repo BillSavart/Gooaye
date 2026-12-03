@@ -4,6 +4,11 @@
 {"start": 1253.76, "pos": 0, "before": "", "from": "LIPS", "to": "LEAPS", "after": "就是Lo", "source": "git:bc19257"}
 {"start": 1258.54, "pos": 6, "before": "都還是寫", "from": "LIPS", "to": "LEAPS", "after": "", "source": "git:bc19257"}
 {"start": 1479.38, "pos": 6, "before": "使用這些", "from": "Lip Code", "to": "LEAP Call", "after": "的做法呢", "source": "git:bc19257"}
+{"start": 1629.48, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大開市", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2141.9, "pos": 5, "before": "什麼郭明", "from": "琦", "to": "錤", "after": "蘋果的第", "source": "git:bc19257"}
 {"start": 2290.74, "pos": 0, "before": "", "from": "鋼", "to": "岡", "after": "山吳清風", "source": "git:bc19257"}
+{"start": 2293.74, "pos": 2, "before": "聽了", "from": "AIDA", "to": "癌大", "after": " Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2297.8, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2298.44, "pos": 2, "before": "也祝", "from": "AIDA跟AIDA", "to": "癌大跟癌大", "after": " Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2502.17, "pos": 5, "before": "闆正在播", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2506.03, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大還有L", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -21,9 +21,14 @@
 {"start": 1840.86, "pos": 4, "before": "想聽聽看", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2090.06, "pos": 4, "before": "有些人是", "from": "架頭", "to": "價投", "after": "宅嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2139.96, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對於美國", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2144.66, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2220.3, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2220.7, "pos": 3, "before": "小弟聽", "from": "AIDA", "to": "癌大", "after": "也快2.", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2224.34, "pos": 12, "before": "日可以請", "from": "AIDA", "to": "癌大", "after": "祝我，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 2229.5, "pos": 3, "before": "那祝福", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2312.12, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝他", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 2317.74, "pos": 2, "before": "如果", "from": "AIDA", "to": "癌大", "after": "您哪天搬", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2323.26, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2451.08, "pos": 1, "before": "嗨", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2532.05, "pos": 5, "before": "也想聽聽", "from": "愛大力", "to": "癌大理性", "after": "，", "source": "git:bc19257"}
 {"start": 2533.23, "pos": 0, "before": "", "from": "性", "to": "", "after": "清晰，", "source": "git:bc19257"}

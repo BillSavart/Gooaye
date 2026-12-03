@@ -17,7 +17,9 @@
 {"start": 1518.85, "pos": 6, "before": "前就是以", "from": "BRAKON", "to": "Broadcom", "after": "為主嘛，", "source": "git:a4277a0"}
 {"start": 1522.85, "pos": 0, "before": "", "from": "Lchip", "to": "Alchip", "after": "啊，", "source": "git:a4277a0"}
 {"start": 1570.86, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有使用螢", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 1602.76, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1632.8, "pos": 4, "before": "能不能請", "from": "AIDA", "to": "癌大", "after": "祝福6月", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
+{"start": 1637.32, "pos": 5, "before": "祝同月的", "from": "AIDA", "to": "癌大", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1639.02, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2294.4, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以祝胡", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
 {"start": 2296.86, "pos": 4, "before": "一樣透過", "from": "Aida", "to": "癌大", "after": "跟他說，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
@@ -25,6 +27,9 @@
 {"start": 2347.66, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2363.06, "pos": 12, "before": "邊蹭一下", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2370.08, "pos": 6, "before": "各位也謝", "from": "Aida", "to": "癌大", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2671.7, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2677.5, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大生日大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2732.61, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "蛋蛋大，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2805.83, "pos": 7, "before": "我都在做", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 2807.15, "pos": 6, "before": "不代表你", "from": "架頭", "to": "價投", "after": "買的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2822.87, "pos": 5, "before": "有幸娶了", "from": "挨", "to": "癌", "after": "大的姊姊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

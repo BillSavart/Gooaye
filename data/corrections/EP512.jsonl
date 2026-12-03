@@ -19,4 +19,6 @@
 {"start": 2728.49, "pos": 10, "before": "ne它的", "from": "Bone", "to": "BOM", "after": " Cos", "source": "git:a4277a0"}
 {"start": 2769.31, "pos": 7, "before": "去上什麼", "from": "FREDs", "to": "Threads", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDs→Threads"}
 {"start": 2788.31, "pos": 3, "before": "安打王", "from": "普隆", "to": "朴龍", "after": "澤，", "source": "git:a4277a0"}
+{"start": 2872.78, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2894.48, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以用", "source": "git:a4277a0"}
+{"start": 2900.54, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -14,6 +14,10 @@
 {"start": 1163.65, "pos": 6, "before": "這個金屬", "from": "價格", "to": "交易", "after": "所協調好", "source": "git:bc19257"}
 {"start": 1762.46, "pos": 14, "before": "是應該是", "from": "Dial ", "to": "Dell、", "after": "HP這些", "source": "git:bc19257"}
 {"start": 1802.42, "pos": 6, "before": "體有在做", "from": "NBA", "to": "NB ", "after": "相關的可", "source": "git:bc19257"}
+{"start": 1810.46, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1811.48, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大好感謝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1816.84, "pos": 3, "before": "也謝謝", "from": "愛", "to": "癌", "after": "大分享書", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1822.68, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1836.26, "pos": 3, "before": "那感謝", "from": "愛", "to": "癌", "after": "大一直替", "source": "git:bc19257"}
 {"start": 1898.62, "pos": 4, "before": "那我知道", "from": "Aida", "to": "癌大", "after": "推崇新勇", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1905.64, "pos": 5, "before": "問如果是", "from": "Aida", "to": "癌大", "after": "會怎麼解", "source": "git:bc19257"}
@@ -33,6 +37,7 @@
 {"start": 2602.03, "pos": 4, "before": "像什麼茂", "from": "熙", "to": "矽", "after": "，", "source": "git:bc19257"}
 {"start": 2603.33, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "，", "source": "git:bc19257"}
 {"start": 2604.17, "pos": 7, "before": "面講的宏", "from": "傑克", "to": "捷科", "after": "，", "source": "git:bc19257"}
+{"start": 2652.87, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2693.99, "pos": 5, "before": "者說這個", "from": "鑷鰭", "to": "鎳期", "after": "，", "source": "git:bc19257"}
 {"start": 2701.91, "pos": 4, "before": "這個就叫", "from": "食", "to": "實", "after": "物交割，", "source": "git:bc19257"}
 {"start": 2714.35, "pos": 5, "before": "就是跑去", "from": "酷刑", "to": "庫欣", "after": "交割，", "source": "git:bc19257"}

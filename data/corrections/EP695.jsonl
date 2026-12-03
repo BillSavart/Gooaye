@@ -11,6 +11,8 @@
 {"start": 1586.5, "pos": 5, "before": "是台積電", "from": "COOP", "to": "COUPE", "after": "本身的平", "source": "git:d43172a"}
 {"start": 1590.12, "pos": 12, "before": "ENT跟", "from": "LUMINTON", "to": "Lumentum", "after": "的光引擎", "source": "git:d43172a"}
 {"start": 1616.2, "pos": 2, "before": "就像", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
+{"start": 1769.55, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1781.81, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大有幾個", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1949.78, "pos": 0, "before": "", "from": "Pragmeta", "to": "Pragmata", "after": ",", "source": "git:d43172a"}
 {"start": 1953.82, "pos": 0, "before": "", "from": "Welson", "to": "Wilson", "after": " Cla", "source": "git:d43172a"}
 {"start": 2081.18, "pos": 3, "before": "推薦您", "from": "新", "to": "星", "after": "野度假村", "source": "git:d43172a"}

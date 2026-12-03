@@ -16,10 +16,15 @@
 {"start": 1593.39, "pos": 6, "before": "可能就是", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:d43172a"}
 {"start": 1595.15, "pos": 2, "before": "只是", "from": "BRAKON", "to": "Broadcom", "after": "這邊的有", "source": "git:d43172a"}
 {"start": 1611.97, "pos": 0, "before": "", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:d43172a"}
+{"start": 1958.96, "pos": 4, "before": "但是覺得", "from": "AIDA", "to": "癌大", "after": "講的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1968.66, "pos": 3, "before": "那想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1971.42, "pos": 5, "before": "還有想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2128.76, "pos": 4, "before": "那想透過", "from": "愛", "to": "癌", "after": "大的金口", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2263.76, "pos": 0, "before": "", "from": "NP", "to": "MP", "after": "等等的知", "source": "git:d43172a"}
 {"start": 2284.46, "pos": 1, "before": "那", "from": "NP", "to": "MP", "after": "就是說，", "source": "git:d43172a"}
+{"start": 2295.92, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2306.58, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "是否也覺", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2313.54, "pos": 2, "before": "謝謝", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2591.78, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2601.9, "pos": 2, "before": "感恩", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2602.94, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大尿尿不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

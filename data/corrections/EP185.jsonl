@@ -13,6 +13,7 @@
 {"start": 865.0, "pos": 2, "before": "就是", "from": "Patrick Singer", "to": "Pat Gelsinger", "after": "", "source": "git:bc19257"}
 {"start": 957.58, "pos": 6, "before": "去比一下", "from": "Invidia", "to": "NVIDIA", "after": "", "source": "git:bc19257"}
 {"start": 1203.98, "pos": 5, "before": "是要多聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 1206.46, "pos": 2, "before": "學習", "from": "來", "to": "癌", "after": "大的批判", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1283.56, "pos": 2, "before": "什麼", "from": "宜天", "to": "倚天 ", "after": "710晶", "source": "git:bc19257"}
 {"start": 1283.56, "pos": 8, "before": " 710", "from": "", "to": " ", "after": "晶片", "source": "git:bc19257"}
 {"start": 1708.72, "pos": 2, "before": "房貸", "from": "受", "to": "壽", "after": "險一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}

@@ -11,7 +11,13 @@
 {"start": 1177.67, "pos": 2, "before": "像是", "from": "ONST", "to": "ON、ST", "after": ",", "source": "git:bc19257"}
 {"start": 1196.21, "pos": 2, "before": "那狼", "from": "數", "to": "速", "after": "的話可能", "source": "git:bc19257"}
 {"start": 1363.39, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "的AMD", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 他說AIDA→他說癌大; 說AIDA→說癌大"}
+{"start": 1365.29, "pos": 4, "before": "一想請問", "from": "AIDA", "to": "癌大", "after": "在買進一", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1374.83, "pos": 1, "before": "二", "from": "AIDA", "to": "癌大", "after": "在選擇股", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1386.85, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "回覆，", "source": "git:bc19257"}
 {"start": 1511.91, "pos": 12, "before": "算是投資", "from": "文", "to": "聞", "after": "人，", "source": "git:bc19257"}
 {"start": 1869.79, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的懶覺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1871.61, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2436.09, "pos": 3, "before": "謝謝祝", "from": "來", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2497.25, "pos": 2, "before": "看起", "from": "來", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2844.53, "pos": 3, "before": "那再請", "from": "來", "to": "癌", "after": "大家幫忙", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2846.03, "pos": 3, "before": "最後請", "from": "來", "to": "癌", "after": "大家幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

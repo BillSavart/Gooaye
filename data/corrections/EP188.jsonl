@@ -3,6 +3,7 @@
 {"start": 1614.78, "pos": 7, "before": "會把這個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 1679.78, "pos": 0, "before": "", "from": "Challenge", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 1937.19, "pos": 3, "before": "小弟聽", "from": "古來", "to": "股癌", "after": "一陣子，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 1981.29, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2323.3, "pos": 12, "before": "先買後付", "from": "BMPL", "to": "BNPL", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BMPL,→BNPL,; BMPL→BNPL"}
 {"start": 2355.54, "pos": 26, "before": "開始去切", "from": "BMPL", "to": "BNPL", "after": ",", "source": "git:bc19257"}
 {"start": 2454.38, "pos": 2, "before": "轉往", "from": "40型", "to": "市值型 ", "after": "ETF,", "source": "git:bc19257"}

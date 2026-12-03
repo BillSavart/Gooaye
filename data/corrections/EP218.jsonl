@@ -10,6 +10,11 @@
 {"start": 1884.42, "pos": 5, "before": "是不要用", "from": "食", "to": "石", "after": "材，", "source": "git:bc19257"}
 {"start": 1885.64, "pos": 6, "before": "要不要用", "from": "食", "to": "石", "after": "材，", "source": "git:bc19257"}
 {"start": 2070.13, "pos": 7, "before": "金先去買", "from": "植樹", "to": "指數", "after": "型的，", "source": "git:bc19257"}
+{"start": 2133.71, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2134.45, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2158.81, "pos": 2, "before": "懇請", "from": "愛", "to": "癌", "after": "大幫忙，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2159.79, "pos": 5, "before": "外想請問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2163.63, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2461.61, "pos": 2, "before": "台股", "from": "2022年", "to": " 2020 年無腦噴", "after": "，", "source": "git:bc19257"}
 {"start": 2462.35, "pos": 0, "before": "", "from": "20", "to": "2020-2021 年", "after": "無腦噴，", "source": "git:bc19257"}
 {"start": 2515.21, "pos": 2, "before": "中環", "from": "跟萊", "to": " 、錸", "after": "德是熱門", "source": "git:bc19257"}
@@ -24,4 +29,8 @@
 {"start": 2712.61, "pos": 2, "before": "不是", "from": "利基", "to": "力積", "after": "電，", "source": "git:bc19257"}
 {"start": 2713.37, "pos": 1, "before": "是", "from": "利基", "to": "立積", "after": "，", "source": "git:bc19257"}
 {"start": 2743.61, "pos": 0, "before": "", "from": "資價", "to": "自駕", "after": "越來越多", "source": "git:bc19257"}
+{"start": 2794.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2810.13, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以跟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2818.69, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2818.69, "pos": 7, "before": "大，祝福", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2833.91, "pos": 5, "before": "該有那種", "from": "dead", "to": "dad", "after": " bod", "source": "git:bc19257"}

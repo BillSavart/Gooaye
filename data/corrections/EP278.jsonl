@@ -5,9 +5,16 @@
 {"start": 1136.47, "pos": 0, "before": "", "from": "Gset", "to": "GSAT", "after": "這家公司", "source": "git:bc19257"}
 {"start": 1144.47, "pos": 1, "before": "像", "from": "Gset", "to": "GSAT", "after": ",", "source": "git:bc19257"}
 {"start": 1557.74, "pos": 7, "before": "高的一個", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:bc19257"}
+{"start": 1791.86, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大最帥，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1795.06, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1798.24, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大說過跟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1880.16, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2330.09, "pos": 5, "before": "有健康的", "from": "骨骸", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 2331.31, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大長期以", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2339.59, "pos": 3, "before": "想請問", "from": "Aida", "to": "癌大", "after": "在有限的", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2531.63, "pos": 2, "before": "然後", "from": "6108", "to": "006208", "after": ",", "source": "git:bc19257"}
+{"start": 2623.39, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2899.3, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好棒棒，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2914.34, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "git:bc19257"}
 {"start": 2917.94, "pos": 3, "before": "想起來", "from": "AIDA", "to": "癌大", "after": "比較推薦", "source": "git:bc19257"}
 {"start": 2921.38, "pos": 2, "before": "最愛", "from": "AIDA", "to": "癌大", "after": "的投資，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

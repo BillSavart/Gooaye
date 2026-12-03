@@ -1,7 +1,16 @@
 {"start": 665.52, "pos": 35, "before": "H&M,", "from": "Picturely", "to": "Pictory", "after": "", "source": "git:a4277a0"}
 {"start": 669.94, "pos": 13, "before": "men,", "from": "Flicky", "to": "Fliki", "after": "，一堆東", "source": "git:a4277a0"}
 {"start": 1411.28, "pos": 16, "before": "早，今天", "from": "Cloud", "to": "Claude", "after": "做什麼東", "source": "git:a4277a0"}
+{"start": 1492.56, "pos": 24, "before": "兒，請問", "from": "愛", "to": "癌", "after": "大跟Li", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1601.33, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大用哆啦", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1606.5, "pos": 38, "before": "愛，推薦", "from": "愛", "to": "癌", "after": "大一定要", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1809.78, "pos": 14, "before": "吧，感謝", "from": "AIDA", "to": "癌大", "after": "不論在哪", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 1825.94, "pos": 7, "before": "下，一聽", "from": "AIDA", "to": "癌大", "after": "主要是配", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1837.04, "pos": 9, "before": "ISA跟", "from": "AIDA", "to": "癌大", "after": "照顧下好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2055.95, "pos": 4, "before": "子男喬我", "from": "矮", "to": "癌", "after": "大安，今", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2055.95, "pos": 37, "before": "但是希望", "from": "矮", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2067.49, "pos": 2, "before": "想問", "from": "矮", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2072.97, "pos": 3, "before": "那預祝", "from": "矮", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2087.07, "pos": 38, "before": "到，就叫", "from": "Vanchi", "to": "Venchi", "after": "", "source": "git:a4277a0"}
 {"start": 2093.11, "pos": 0, "before": "", "from": "Vanchi", "to": "Venchi", "after": "就吃得到", "source": "git:a4277a0"}
 {"start": 2395.99, "pos": 5, "before": "我選我，", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -13,3 +22,8 @@
 {"start": 2851.41, "pos": 24, "before": "就只會講", "from": "商業", "to": "生日", "after": "快樂，你", "source": "git:a4277a0"}
 {"start": 2889.51, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2896.25, "pos": 2, "before": "因為", "from": "挨", "to": "癌", "after": "大還有他", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2986.09, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "小心變態", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2986.09, "pos": 24, "before": "聽眾要求", "from": "AIDA", "to": "癌大", "after": "用川普的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2991.81, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "心情要特", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2993.99, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "用川普的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 3005.13, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "小弟我只", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

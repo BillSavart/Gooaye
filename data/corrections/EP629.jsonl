@@ -16,6 +16,7 @@
 {"start": 1261.14, "pos": 4, "before": "你總共打", "from": "RunAir", "to": "Ryanair", "after": ",", "source": "git:d43172a"}
 {"start": 1324.72, "pos": 0, "before": "", "from": "值", "to": "直", "after": "得，全球", "source": "git:d43172a"}
 {"start": 1991.65, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2286.56, "pos": 1, "before": "感", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2480.96, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大拜託拜", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2483.38, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2492.12, "pos": 2, "before": "想請", "from": "挨", "to": "癌", "after": "大幫我跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

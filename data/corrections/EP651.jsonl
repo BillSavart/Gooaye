@@ -15,6 +15,10 @@
 {"start": 1474.04, "pos": 2, "before": "就是", "from": "Accident", "to": "Axion ", "after": "系列", "source": "git:d43172a"}
 {"start": 1541.58, "pos": 2, "before": "像是", "from": "彈", "to": "鉭", "after": "電容", "source": "git:d43172a"}
 {"start": 1611.9, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "好像比其", "source": "git:d43172a"}
+{"start": 2039.16, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2041.08, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2052.56, "pos": 4, "before": "像前幾集", "from": "愛", "to": "癌", "after": "大有分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2062.42, "pos": 2, "before": "想聽", "from": "愛", "to": "癌", "after": "大怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2112.56, "pos": 8, "before": "就從一個", "from": "炎掉", "to": "研調", "after": "的朋友那", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
 {"start": 2213.14, "pos": 0, "before": "", "from": "Kyberac", "to": "Kyber", "after": "要用到的", "source": "git:d43172a"}
 {"start": 2261.7, "pos": 12, "before": "去買一些", "from": "Marvel", "to": "Marvell", "after": "", "source": "git:d43172a"}

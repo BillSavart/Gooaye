@@ -6,6 +6,8 @@
 {"start": 977.9, "pos": 3, "before": "現在對", "from": "Gamma", "to": "乾媽", "after": "應該是嗤", "source": "git:bc19257"}
 {"start": 1244.8, "pos": 5, "before": "買我們家", "from": "CNP", "to": "CMP ", "after": "礦卡去挖", "source": "git:bc19257"}
 {"start": 1785.13, "pos": 5, "before": "是一般的", "from": "boss", "to": "Bose", "after": "而已", "source": "git:bc19257"}
+{"start": 1796.19, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1813.71, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大可以稍", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1912.53, "pos": 9, "before": "以前是特", "from": "職", "to": "指", "after": "部", "source": "git:bc19257"}
 {"start": 1921.89, "pos": 10, "before": "任選去當", "from": "迎", "to": "營", "after": "戰兵這樣", "source": "git:bc19257"}
 {"start": 2251.05, "pos": 1, "before": "瑞", "from": "譽", "to": "昱", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
@@ -18,5 +20,7 @@
 {"start": 2669.36, "pos": 0, "before": "", "from": "骨骸", "to": "股癌", "after": "怎麼樣怎", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2703.16, "pos": 1, "before": "那", "from": "阿里巴巴", "to": "癌大", "after": "你好", "source": "git:bc19257"}
 {"start": 2707.44, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "給大家的", "source": "git:bc19257"}
+{"start": 2716.1, "pos": 3, "before": "感恩跟", "from": "AIDA", "to": "癌大", "after": "讚嘆AI", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2716.1, "pos": 7, "before": "癌大讚嘆", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2733.2, "pos": 4, "before": "那想要請", "from": "竹尾", "to": "主委", "after": "幫我的女", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2744.46, "pos": 0, "before": "", "from": "竹尾", "to": "主委", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}

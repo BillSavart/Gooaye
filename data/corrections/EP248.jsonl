@@ -13,11 +13,16 @@
 {"start": 1795.58, "pos": 7, "before": "不想一下", "from": "捐聲晃", "to": "黃仁勳", "after": "", "source": "git:bc19257"}
 {"start": 1845.5, "pos": 0, "before": "", "from": "考貝布萊恩", "to": "Kobe Bryant", "after": "", "source": "git:bc19257"}
 {"start": 1846.72, "pos": 2, "before": "他說", "from": "考貝布萊恩", "to": "Kobe Bryant", "after": "", "source": "git:bc19257"}
+{"start": 1995.8, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2071.62, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大有這種", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2221.89, "pos": 5, "before": "他是一個", "from": "Kimoji", "to": "奇檬子", "after": "的問題", "source": "git:bc19257"}
 {"start": 2311.34, "pos": 6, "before": "撿500", "from": "", "to": " 美元", "after": "的特特", "source": "git:bc19257"}
 {"start": 2311.34, "pos": 11, "before": "美元的特", "from": "特", "to": "斯拉", "after": "", "source": "git:bc19257"}
+{"start": 2448.12, "pos": 2, "before": "搭配", "from": "AIDA", "to": "癌大", "after": "說的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2450.88, "pos": 3, "before": "想請教", "from": "AIDA", "to": "癌大", "after": "這樣要怎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2452.22, "pos": 6, "before": "最後祝福", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2459.38, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2636.14, "pos": 3, "before": "來 請", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2800.18, "pos": 0, "before": "", "from": "B of Material", "to": "", "after": "是整個變", "source": "git:bc19257"}
 {"start": 2888.14, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2963.35, "pos": 14, "before": "來跟你談", "from": "DL", "to": " Deal", "after": "", "source": "git:bc19257"}

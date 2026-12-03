@@ -7,7 +7,9 @@
 {"start": 1633.76, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 1634.3, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1827.26, "pos": 7, "before": "要請教谷", "from": "海", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1827.26, "pos": 6, "before": "想要請教", "from": "谷", "to": "股", "after": "癌大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 谷癌→股癌"}
 {"start": 1833.84, "pos": 3, "before": "謝謝谷", "from": "海", "to": "癌", "after": "大大解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1833.84, "pos": 2, "before": "謝謝", "from": "谷", "to": "股", "after": "癌大大解", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 谷癌→股癌"}
 {"start": 2142.0, "pos": 2, "before": "他說", "from": "挨大挨", "to": "癌大癌", "after": "大我老大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2143.12, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2157.4, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大我要怎", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

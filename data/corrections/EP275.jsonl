@@ -7,8 +7,11 @@
 {"start": 556.05, "pos": 10, "before": "050跟", "from": "6508", "to": "006208", "after": "", "source": "git:bc19257"}
 {"start": 596.1, "pos": 4, "before": "像是中美", "from": "金", "to": "晶", "after": "集團放進", "source": "git:bc19257"}
 {"start": 734.68, "pos": 0, "before": "", "from": "6608", "to": "006208", "after": "或者00", "source": "git:bc19257"}
+{"start": 2176.63, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好最近", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2179.35, "pos": 1, "before": "從", "from": "愛", "to": "癌", "after": "大上股爆", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2185.41, "pos": 0, "before": "", "from": "往", "to": "網", "after": "飛往地上", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}
 {"start": 2298.39, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大名字謝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2336.65, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2489.03, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2682.88, "pos": 0, "before": "", "from": "臺達店", "to": "台達電", "after": "的三代半", "source": "git:bc19257"}
 {"start": 2684.94, "pos": 0, "before": "", "from": "豬食屋", "to": "子公司", "after": "", "source": "git:bc19257"}

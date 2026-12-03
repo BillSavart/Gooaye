@@ -16,6 +16,9 @@
 {"start": 1583.14, "pos": 7, "before": "你今天拿", "from": "建亞", "to": "尖牙", "after": "股來看好", "source": "git:bc19257"}
 {"start": 1584.8, "pos": 1, "before": "那", "from": "建亞", "to": "尖牙", "after": "股裡面，", "source": "git:bc19257"}
 {"start": 1935.86, "pos": 0, "before": "", "from": "IGPT", "to": "IGBT", "after": "相關可以", "source": "git:bc19257"}
+{"start": 2081.36, "pos": 4, "before": "大安感謝", "from": "來", "to": "癌", "after": "大教學，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2105.38, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大相不相", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2114.2, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大財富自", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2224.86, "pos": 2, "before": "到年", "from": "輕", "to": "薪", "after": "上來，", "source": "git:bc19257"}
 {"start": 2250.56, "pos": 3, "before": "你到年", "from": "輕", "to": "薪", "after": "500,", "source": "git:bc19257"}
 {"start": 2250.56, "pos": 7, "before": "薪500", "from": "", "to": "萬", "after": ",", "source": "git:bc19257"}

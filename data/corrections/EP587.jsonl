@@ -24,6 +24,9 @@
 {"start": 1187.68, "pos": 0, "before": "", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 1515.64, "pos": 5, "before": "後或者是", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:a4277a0"}
 {"start": 1532.14, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 1534.04, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "把資金打", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1535.66, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "怎麼樣決", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1543.04, "pos": 2, "before": "以及", "from": "AIDA", "to": "癌大", "after": "除了街刀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1547.08, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1626.28, "pos": 2, "before": "像是", "from": "建設", "to": "健策", "after": "啊，", "source": "git:a4277a0"}
 {"start": 1631.34, "pos": 0, "before": "", "from": "太光店", "to": "台光電", "after": "啊，", "source": "git:a4277a0"}
@@ -35,6 +38,9 @@
 {"start": 1763.7, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2293.36, "pos": 5, "before": "們去外帶", "from": "頂颱風", "to": "鼎泰豐", "after": "，", "source": "git:a4277a0"}
 {"start": 2294.44, "pos": 2, "before": "然後", "from": "頂颱風", "to": "鼎泰豐", "after": "盒子摩擦", "source": "git:a4277a0"}
+{"start": 2465.46, "pos": 2, "before": "想請", "from": "Ida", "to": "癌大", "after": "祝我順利", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2470.02, "pos": 2, "before": "想問", "from": "Ida", "to": "癌大", "after": "有去過西", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2473.86, "pos": 5, "before": "最後想請", "from": "Ida", "to": "癌大", "after": "祝我跟好", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2488.84, "pos": 10, "before": "那麼好的", "from": "central pay", "to": "Saint-Tropez", "after": ",", "source": "git:a4277a0"}
 {"start": 2932.74, "pos": 8, "before": "前直接拿", "from": "泥雞", "to": "妮姬", "after": "，", "source": "git:a4277a0"}
 {"start": 2943.64, "pos": 10, "before": "也有在玩", "from": "泥雞", "to": "妮姬", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}

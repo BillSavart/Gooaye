@@ -14,6 +14,11 @@
 {"start": 1678.8, "pos": 6, "before": "認為像是", "from": "Crossstrike", "to": "CrowdStrike", "after": "或像是D", "source": "git:bc19257"}
 {"start": 1678.8, "pos": 20, "before": "e或像是", "from": "DScaller", "to": "Zscaler", "after": ",", "source": "git:bc19257"}
 {"start": 1779.48, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "好，", "source": "git:bc19257"}
+{"start": 1801.88, "pos": 2, "before": "請問", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1802.52, "pos": 4, "before": "如果要請", "from": "Ida", "to": "癌大", "after": "打一場拳", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1808.2, "pos": 3, "before": "可以請", "from": "Ida", "to": "癌大", "after": "拍一張，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1838.39, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1850.33, "pos": 4, "before": "最後希望", "from": "Ida", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2050.27, "pos": 0, "before": "", "from": "阿達", "to": "癌大", "after": "安，", "source": "git:bc19257"}
 {"start": 2122.13, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "大大怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2386.44, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安我菜", "source": "git:bc19257"}

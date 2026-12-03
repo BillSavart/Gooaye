@@ -8,6 +8,12 @@
 {"start": 1238.33, "pos": 13, "before": "IC的智", "from": "源", "to": "原", "after": "，", "source": "git:bc19257"}
 {"start": 1323.91, "pos": 1, "before": "當", "from": "經驗", "to": "晶圓", "after": "量過多的", "source": "git:bc19257"}
 {"start": 1720.35, "pos": 10, "before": "長期在報", "from": "揮打", "to": "輝達", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1752.31, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會用財", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1757.27, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大對於這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1759.63, "pos": 2, "before": "另外", "from": "愛", "to": "癌", "after": "大會想去", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2198.86, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2406.68, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大要怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2412.74, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2506.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2509.26, "pos": 2, "before": "挨死", "from": "挨", "to": "癌", "after": "大了，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2510.2, "pos": 4, "before": "五星吹吹", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -18,6 +24,8 @@
 {"start": 2554.3, "pos": 6, "before": "就很喜歡", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2556.68, "pos": 2, "before": "聽到", "from": "挨", "to": "癌", "after": "大也玩，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2566.92, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2848.07, "pos": 2, "before": "聽子", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2985.53, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "的幽默跟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2991.53, "pos": 3, "before": "如果是", "from": "AIDA", "to": "癌大", "after": "會選擇放", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 3008.53, "pos": 3, "before": "最後祝", "from": "AIDA", "to": "愛大", "after": "好人一家", "source": "git:bc19257"}
+{"start": 3008.53, "pos": 3, "before": "最後祝", "from": "愛", "to": "癌", "after": "大好人一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

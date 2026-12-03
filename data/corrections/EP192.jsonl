@@ -2,6 +2,14 @@
 {"start": 619.99, "pos": 7, "before": "ric ", "from": "Bolchanos", "to": "Balchunas", "after": ",", "source": "git:bc19257"}
 {"start": 932.85, "pos": 3, "before": "一個是", "from": "Upstar", "to": "Upstart", "after": ",", "source": "git:bc19257"}
 {"start": 1538.47, "pos": 2, "before": "叫做", "from": "CBS", "to": "CBAS", "after": ",", "source": "git:bc19257"}
+{"start": 1624.33, "pos": 6, "before": "五星吹爛", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1626.09, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1626.65, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大是否有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1651.85, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1655.27, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2007.89, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大隊菜雞", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2011.57, "pos": 2, "before": "請問", "from": "來", "to": "癌", "after": "大會不會", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2161.45, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2309.73, "pos": 3, "before": "或是買", "from": "Rorstown", "to": "Lordstown Motors", "after": ",", "source": "git:bc19257"}
 {"start": 2350.93, "pos": 13, "before": "cid ", "from": "Motor", "to": "Motors", "after": ",", "source": "git:bc19257"}
 {"start": 2497.24, "pos": 7, "before": "一天我在", "from": "領域", "to": "臉書", "after": "上寫宏達", "source": "git:bc19257"}

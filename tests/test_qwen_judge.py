@@ -128,6 +128,27 @@ def test_apply_writes_reviewed_changes_as_overlay_edits(tmp_path: Path) -> None:
     assert [s["text"] for s in segments] == ["緯穎和緯穎", "微影技術", "還有緯穎", "不再股海茫茫"]
 
 
+def test_apply_twice_does_not_reapply_an_answer_that_extends_the_old_text(tmp_path: Path) -> None:
+    from opencc import OpenCC
+
+    transcripts, corrections = tmp_path / "t", tmp_path / "c"
+    transcripts.mkdir()
+    json_path = transcripts / "EP7_2020-01-01_測試.json"
+    _write(json_path, ["他買了Upstar"])
+    row = _judgment("Upstar", 0.0, 3, "他買了", "", "Upstart")
+    judgments = corrections / "queue" / "qwen_judgments.jsonl"
+    judgments.parent.mkdir(parents=True)
+    judgments.write_text(json.dumps(row, ensure_ascii=False) + "\n", encoding="utf-8")
+    review = judgments.with_name("qwen_review.json")
+    review.write_text('{"overrides": {}}', encoding="utf-8")
+    glossary = Glossary(initial_prompt="", exact_replacements={}, context_watch_terms=[])
+    for _ in range(2):
+        apply_judgments(judgments, review, transcripts, corrections, write=True)
+        rebuild_transcript_files(json_path, glossary=glossary, converter=OpenCC("s2tw"), corrections_dir=corrections)
+    segments = json.loads(json_path.read_text(encoding="utf-8"))["segments"]
+    assert [s["text"] for s in segments] == ["他買了Upstart"]
+
+
 def _unit(before: str, old: str, options: list[str], after: str, ep: str = "EP7") -> Unit:
     return Unit(f"{ep}@0.00#0:{old}", ep, 0.0, len(before), before, old, options, after, f"{before}【{old}】{after}")
 
@@ -189,3 +210,13 @@ def test_rechecked_answers_override_the_first_round_and_review_overrides_both(tm
         (None, "微影"),  # the re-ask failed: the first answer stands
         ("unsure", "微影"),
     ]
+
+
+def test_recheck_skips_answers_that_already_had_glosses() -> None:
+    from src.qwen_judge import needs_recheck
+
+    row = {"old": "AIDA", "answer": "AIDA", "hints": []}
+    assert needs_recheck(row)
+    assert not needs_recheck(row | {"hints": ["癌大：主持人的暱稱"]})  # asked by run --hints already
+    assert not needs_recheck(row | {"answer": "癌大"})
+    assert needs_recheck(row | {"answer": "unsure"})

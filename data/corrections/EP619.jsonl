@@ -1,5 +1,6 @@
 {"start": 372.31, "pos": 23, "before": "去美國的", "from": "法馬", "to": "Pharma", "after": "上班，法", "source": "git:d43172a"}
 {"start": 372.31, "pos": 32, "before": "a上班，", "from": "法馬", "to": "Pharma", "after": "相關的公", "source": "git:d43172a"}
+{"start": 1265.33, "pos": 2, "before": "欸，", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1978.99, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2285.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大還記得", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2966.43, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "是什麼東", "source": "git:d43172a"}

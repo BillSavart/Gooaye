@@ -8,12 +8,16 @@
 {"start": 1179.42, "pos": 4, "before": "所以其實", "from": "ARG", "to": "ARK", "after": "他整體表", "source": "git:bc19257"}
 {"start": 1579.33, "pos": 1, "before": "砍", "from": "先好", "to": "鮮花", "after": "，", "source": "git:bc19257"}
 {"start": 1579.75, "pos": 2, "before": "然後", "from": "他", "to": "去", "after": "補雜草，", "source": "git:bc19257"}
+{"start": 1647.23, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1654.33, "pos": 10, "before": "題要請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1683.63, "pos": 4, "before": "那不知道", "from": "AIDA", "to": "癌大", "after": "是否可以", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1686.07, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 1813.07, "pos": 10, "before": "跟苗栗南", "from": "村", "to": "庄", "after": "，", "source": "git:bc19257"}
 {"start": 1817.35, "pos": 12, "before": "好苗栗南", "from": "村", "to": "庄", "after": "的很差，", "source": "git:bc19257"}
 {"start": 1973.13, "pos": 9, "before": "些所謂的", "from": "架頭", "to": "價投", "after": "大師可能", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2120.19, "pos": 6, "before": "熱身原油", "from": "鎮餓", "to": "正二", "after": "自救會的", "source": "git:bc19257"}
+{"start": 2127.69, "pos": 4, "before": "那想請教", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2149.95, "pos": 3, "before": "那謝謝", "from": "來", "to": "癌", "after": "大爺，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2240.68, "pos": 5, "before": "說我有買", "from": "回接", "to": "《灰階", "after": "思考，", "source": "git:bc19257"}
 {"start": 2240.68, "pos": 10, "before": "灰階思考", "from": "", "to": "》", "after": "，", "source": "git:bc19257"}
 {"start": 2451.57, "pos": 19, "before": "在做這個", "from": "BNP票", "to": "BNPL", "after": "，", "source": "git:bc19257"}

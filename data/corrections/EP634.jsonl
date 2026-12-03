@@ -26,6 +26,8 @@
 {"start": 2301.61, "pos": 11, "before": "一些新的", "from": "GI9", "to": "G.I. Joe", "after": ",", "source": "git:d43172a"}
 {"start": 2305.15, "pos": 2, "before": "可是", "from": "GI9", "to": "G.I. Joe", "after": "真的帶給", "source": "git:d43172a"}
 {"start": 2363.8, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2393.1, "pos": 2, "before": "也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2561.01, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2843.44, "pos": 4, "before": "只好買張", "from": "芝麻", "to": "眠", "after": "豆腐作為", "source": "git:d43172a"}
 {"start": 2846.18, "pos": 8, "before": "感謝支持", "from": "綿", "to": "眠", "after": "豆腐，", "source": "git:d43172a"}
 {"start": 2848.12, "pos": 0, "before": "", "from": "綿", "to": "眠", "after": "豆腐的老", "source": "git:d43172a"}

@@ -19,6 +19,8 @@
 {"start": 1613.9, "pos": 3, "before": "或者是", "from": "偽", "to": "緯", "after": "創跟鴻海", "source": "git:a4277a0"}
 {"start": 1645.52, "pos": 5, "before": "好比像是", "from": "VRubin", "to": "Vera Rubin", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin,→Vera Rubin,; VRubin→Vera Rubin"}
 {"start": 1820.54, "pos": 2, "before": "今天", "from": "音樂", "to": "營業", "after": "員來跟我", "source": "git:a4277a0"}
+{"start": 2340.42, "pos": 5, "before": "說這不是", "from": "愛", "to": "癌", "after": "大早期推", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2344.46, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大現在還", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2407.8, "pos": 1, "before": "愛", "from": "挨", "to": "癌", "after": "大的普樹", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2412.12, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2447.22, "pos": 2, "before": "就是", "from": "Grak", "to": "Grok", "after": "的Ann", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}

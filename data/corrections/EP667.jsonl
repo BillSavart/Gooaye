@@ -18,7 +18,10 @@
 {"start": 1728.14, "pos": 1, "before": "如", "from": "Owen跟Pimic", "to": "ON跟PMIC", "after": ",", "source": "git:d43172a"}
 {"start": 1744.61, "pos": 12, "before": "像覺得說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
 {"start": 1923.1, "pos": 8, "before": "DA推薦", "from": "TZBag", "to": "Tizzy Bac", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
+{"start": 1923.1, "pos": 2, "before": "聽到", "from": "AIDA", "to": "癌大", "after": "推薦Ti", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; TZBag→Tizzy Bac"}
 {"start": 1926.0, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "有沒有去", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 1931.94, "pos": 5, "before": "一集聽到", "from": "AIDA", "to": "癌大", "after": "說，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1940.04, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "提到的這", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1973.82, "pos": 4, "before": "那再來對", "from": "TZBag", "to": "Tizzy Bac", "after": "的演唱會", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
 {"start": 2273.92, "pos": 5, "before": "蠻喜歡新", "from": "鎮", "to": "政", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "新鎮→新政"}
 {"start": 2837.07, "pos": 8, "before": "是一大堆", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}

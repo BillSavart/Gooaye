@@ -14,6 +14,7 @@
 {"start": 1558.62, "pos": 8, "before": "三的今天", "from": "跪滿", "to": "櫃買", "after": "網上噴噴", "source": "git:bc19257"}
 {"start": 1600.7, "pos": 4, "before": "就是本來", "from": "跪滿", "to": "櫃買", "after": "在上禮拜", "source": "git:bc19257"}
 {"start": 2156.77, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有收到獵", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2173.83, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2183.67, "pos": 4, "before": "可以麻煩", "from": "AIDA", "to": "癌大", "after": "祝我12", "source": "git:bc19257"}
 {"start": 2234.43, "pos": 6, "before": "教夢工對", "from": "質疑", "to": "智易", "after": "的看法，", "source": "git:bc19257"}
 {"start": 2433.48, "pos": 10, "before": "部分的正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}

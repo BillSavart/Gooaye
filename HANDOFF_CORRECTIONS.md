@@ -226,7 +226,27 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
    - 預設選擇的試算：`apply` 會在 687 集寫 5,978 筆，40 處是同一位置的重複題目（overlap，自動略過），0 處 stale
 4. **套用**：✅ 2026-12-03。使用者說「你覺得是什麼就是什麼」，所以全部照 Claude 的建議（審核頁上只有 EP127 填了自訂文字「股海大哉問」，照意思改成整詞修正）。`apply --write` 在 687 集寫入 5,978 處（40 處 overlap 略過），另外 4 處整詞修正（`source: review`：EP127 股海大哉問、EP478 股海大怒神、EP444 陳進財×2），因為錯字跨出 Qwen 題目的範圍。`rebuild --check`：14,715 筆全部套上、0 conflict；pytest 59 passed
    - 剩下的大宗是還沒進範圍的稱呼變體（審核分級 `review`）：`AIDA` 619 處／251 集、`愛大` 1,918、`艾大` 300、`矮大` 97、`A大` 79、`Ida` 138、`來大` 864。其中「愛大家」「未來大」這類是真詞，一定要逐處判。下一輪可以用 `run --pair AIDA=癌大 --pair 艾大=癌大 ...` 加進來
-5. **問使用者後再 commit 和 push**。補問結果（`qwen_judgments_hinted.jsonl`）、`qwen_review.json`、寫進 `data/corrections/EP*.jsonl` 的修正和重建後的逐字稿都還沒進版控。push 到 `main` 會觸發 GitHub Pages 重新部署
+4b. **下一輪：主持人稱呼的變體**：✅ 2026-12-03 跑完並套用。`run --hints` 第一輪就附詞義說明（不用再補問；`recheck` 會跳過已經帶過說明的列）。`癌大` 的說明加了 Ida、A大、艾大、矮大（沒有加「來大」：「本來大家」「後來大家」很多，列出來怕像當初的海大一樣把真詞改掉）。`--dry-run` 算出 3,904 處沒判過，每處約 3.7 秒：
+   ```powershell
+   cd D:\Bill\BillSavart\Gooaye
+   nvidia-smi
+   lms load qwen/qwen3.8-27b --context-length 8192 --gpu max -y
+   $env:PYTHONUTF8="1"; $env:PYTHONPATH="."; $env:LMSTUDIO_URL="http://localhost:1235/v1"
+   # A 段：拉丁字母和少見寫法，約 1,180 處、75 分鐘
+   .venv\Scripts\python -m src.qwen_judge run --hints --pair AIDA=癌大 --pair Aida=癌大 --pair Ida=癌大 --pair A大=癌大 --pair 艾大=癌大 --pair 矮大=癌大
+   # B 段：愛大 1,913、來大 811，大多是「我愛大家」「本來大家」，約 2 小時 50 分鐘
+   .venv\Scripts\python -m src.qwen_judge run --hints --pair 愛大=癌大 --pair 來大=癌大
+   lms unload --all
+   ```
+   兩段都可以中斷後重跑同一行接著跑。跑完照這一輪的做法：Claude 抽查「改」（尤其「愛大家」「來大家」後面接的是不是真詞）→ 審核頁 → `apply --write` → `rebuild` → `rebuild --check` → pytest
+   - **結果**：Qwen 對 3,904 處回答：愛大 1,913 全改、來大 811 改 446、AIDA 606 改 601、艾大 300 全改、Ida 138 改 137、矮大 97 全改、A大 36 改 31（另有上一輪剩下的 谷癌→股癌 ×2、肥累→匪類）
+   - **抽查**（使用者說照 Claude 判斷，沒開審核頁）：`qwen_review.json` 多 63 筆覆寫，總數 203
+     - 駁回 52 處，保留原字：主持人自己講的「本來大家」「原來大家」「看得出來大家」「講出來大家都聽得懂」「未來大家」「將來大家」「做出來大概」「出來大撒幣」「看來大獲全勝」，「我愛大家」「愛您愛大家」，`Q&A大家`、大A大V、「A大個人研究觀察記錄」（別人的部落格），「我叫Ida」，還有意思不明的幾處（接下來大家祝…、請關愛大愛…）
+     - 補改 11 處 Qwen 沒改的：「請來大家祝我」「啃起來大截貨（懇請癌大解惑）」「想起來大家幫忙推廣」等 5 處→癌大；「AIDA知道…嗎」、推坑 AIDA ×3、「跟Ida多元的生活分享」→癌大；`AIDA Lovelace`→`Ada Lovelace`
+     - 「愛大家一家平安」「來大家」大多是 ASR 把「癌大」後面多聽一個「家」，改成「癌大家」雖然多一個字但意思對了；早期聽眾叫「股癌大」（股來大、鼓來大大），改完是「股癌大」，正確
+   - **套用**：`apply --write` 寫入 3,487 處（5,897 處上一輪已套用、121 stale），`rebuild` 改到 573 集，`rebuild --check`：18,195 筆全部套上、0 conflict；pytest 61 passed
+   - **修了 `apply` 重跑的 bug**：新字包含舊字而且在段尾時（`Upstar→Upstart`），舊字還是比對得到，第二次 `apply` 會變成 `Upstartt`。現在先檢查答案是否已經在原位，是就算 `already`（`test_apply_twice_does_not_reapply_an_answer_that_extends_the_old_text`）。這輪寫入前就發現了，逐字稿裡沒有 `Upstartt`
+5. **問使用者後再 commit 和 push**。第一輪已在 `6125eec` 推上去；第 4b 輪（`qwen_judgments.jsonl` 新增的 3,904 列、`qwen_review.json`、`data/corrections/EP*.jsonl`、重建後的逐字稿、`run --hints` 和 `apply` 的修正）還沒進版控。push 到 `main` 會觸發 GitHub Pages 重新部署
 6. 第 2 步完成後，依序接第 4 步（評估基準）→ 第 3 步（詞庫加拼音）→ 第 5 步 → 第 6 步
 
 **之後可以擴大的範圍**：審核分級裡 `review` 的候選（例如 `AIDA/愛大→癌大`、`CPU→CPO`、`回答→輝達`、`Code→Call`），出現在 3 集以上的有 298 組，常見詞出現次數很多（例如「回答」1,081 處），全部跑大約要幾十個小時。要跑的話用 `--pair K=V` 逐組加入，或者在 `load_pairs` 加一個門檻

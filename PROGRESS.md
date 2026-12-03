@@ -134,4 +134,4 @@ git push origin main
 - 完整計畫、目前進度與接手規則見 **[HANDOFF_CORRECTIONS.md](HANDOFF_CORRECTIONS.md)**。
 - 新增 `src/corrections.py`（修正紀錄層）與 `src/config.py` 的 `CORRECTIONS_DIR`。
 - **第 1 步完成（2026-12-02，Windows）**：8,115 段人工校對轉成 `data/corrections/` 的 690 個檔案、8,750 筆修正；`transcribe.py` 的重建與重轉都會先套用修正紀錄，`rebuild --check` 0 變動、0 conflict，`pytest` 39 passed。現在修改逐字稿請寫進 `data/corrections/`，再執行 `python -m src.corrections rebuild`。
-- **第 2 步完成（2026-12-03）**：全集字串規則已撤回（分不出「微影技術」和「緯穎」），改成 `src/qwen_judge.py` 用本機 Qwen 逐處判斷 6,098 處（第一輪 + 帶詞義提示的補問），Claude 抽查後在 687 集套用 5,978 處修正（`data/corrections/`，0 conflict）。另外：最近幾集的 Castle 改成 Kessel（NVIDIA × SpaceX 太空運算平台），轉錄提示詞也加了 Kessel。剩下的稱呼變體（AIDA、愛大、艾大…）待下一輪，細節見 HANDOFF 第 5 節第 2 步。
+- **第 2 步完成（2026-12-03）**：全集字串規則已撤回（分不出「微影技術」和「緯穎」），改成 `src/qwen_judge.py` 用本機 Qwen 逐處判斷 6,098 處（第一輪 + 帶詞義提示的補問），Claude 抽查後在 687 集套用 5,978 處修正（`data/corrections/`，0 conflict）。另外：最近幾集的 Castle 改成 Kessel（NVIDIA × SpaceX 太空運算平台），轉錄提示詞也加了 Kessel。第二輪（2026-12-03）判主持人稱呼的變體 3,904 處（AIDA、愛大、艾大、矮大、Ida、A大、來大），Claude 抽查後駁回 52 處真詞（本來大家、我愛大家、Q&A大家…）、補改 11 處，在 573 集再套用 3,487 處（累計 18,195 筆修正，0 conflict）。細節見 HANDOFF 第 5 節第 2 步 4b。

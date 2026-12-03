@@ -22,6 +22,7 @@ CLI (needs LM Studio serving the model; check ``nvidia-smi`` first, the GPU is s
     python -m src.qwen_judge validate --hints        # same spots with glosses, compared to the above
     python -m src.qwen_judge run --dry-run           # how many occurrences are in scope
     python -m src.qwen_judge run                     # resumable; appends to the queue file
+    python -m src.qwen_judge run --hints --pair AIDA=癌大   # new pairs, glosses from the start
     python -m src.qwen_judge recheck --dry-run       # kept/unsure answers to re-ask; hint coverage
     python -m src.qwen_judge recheck                 # resumable; writes qwen_judgments_hinted.jsonl
 """
@@ -324,7 +325,8 @@ def hinted_units(rows: list[dict[str, Any]], hints: dict[str, str], tickers: dic
 
 
 def needs_recheck(row: dict[str, Any]) -> bool:
-    return row["answer"] in (row["old"], UNSURE)
+    """Kept or unsure, and not already asked with glosses (``run --hints``)."""
+    return row["answer"] in (row["old"], UNSURE) and not row.get("hints")
 
 
 def prompt(unit: Unit) -> str:
@@ -463,6 +465,16 @@ def apply_judgments(
             for row, answer in sorted(items, key=lambda x: -x[0]["pos"]):
                 pos, old = row["pos"], row["old"]
                 end = pos + len(old)
+                fixed_end = pos + len(answer)
+                # already applied: checked first, because Upstar -> Upstart at the end of a segment
+                # still matches the old text and would otherwise become Upstartt on every run
+                if (
+                    original[pos:fixed_end] == answer
+                    and original[:pos].endswith(row["before"])
+                    and original[fixed_end:].startswith(row["after"])
+                ):
+                    totals["already"] += 1
+                    continue
                 if (
                     original[pos:end] != old
                     or not original[:pos].endswith(row["before"])
@@ -532,7 +544,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--pair", action="append", default=[], help="extra K=V pair to judge (repeatable)")
     parser.add_argument("--dry-run", action="store_true", help="only count what is in scope")
     parser.add_argument("--limit", type=int, default=None, help="ask at most this many this time (resumable)")
-    parser.add_argument("--hints", action="store_true", help="validate: re-ask the first validation with glosses")
+    parser.add_argument(
+        "--hints", action="store_true", help="run: ask with glosses from the start; validate: re-ask with glosses"
+    )
     parser.add_argument("--sample", type=int, default=300)
     parser.add_argument("--per-pair", type=int, default=2)
     parser.add_argument("--seed", type=int, default=0)
@@ -553,7 +567,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             args.write,
             queue_dir / HINTED,
         )
-    hinted = args.command == "recheck" or args.hints
+    hinted = args.command == "recheck" or (args.command == "validate" and args.hints)
     if hinted:
         # same ids and contexts as the first round; only the glosses are new
         first_path = queue_dir / (JUDGMENTS if args.command == "recheck" else VALIDATION)
@@ -569,12 +583,20 @@ def main(argv: Sequence[str] | None = None) -> int:
         corpus = Corpus(args.transcripts_dir)
         if args.command == "run":
             units = occurrence_units(corpus, pairs)
+            if args.hints:
+                glosses, tickers = load_hints(queue_dir / HINTS), load_report_tickers(args.reports_dir)
+                for unit in units:
+                    unit.hints = hints_for(unit, glosses, tickers)
             out = args.out or queue_dir / JUDGMENTS
         else:
             units = validation_units(corpus, pairs, args.corrections_dir, args.sample, args.per_pair, args.seed)
             out = args.out or queue_dir / VALIDATION
         print(f"{len(pairs)} pairs -> {len(units)} occurrences ({args.command})", flush=True)
     if args.dry_run:
+        done = {row["id"] for row in read_rows(out) if row.get("answer") != "error"}
+        todo = [u for u in units if u.id not in done]
+        print(f"{len(todo)} not judged yet; by first pair: "
+              + ", ".join(f"{p}×{n}" for p, n in Counter(u.pairs[0] for u in todo).most_common(12)))
         return 0
     counts = judge(units, out, args.url, args.model, args.workers, args.limit)
     if args.command == "validate" and args.hints:

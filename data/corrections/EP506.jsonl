@@ -28,4 +28,8 @@
 {"start": 2353.04, "pos": 17, "before": "一些那種", "from": "架頭", "to": "價投", "after": "朋友爆炸", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2573.37, "pos": 2, "before": "請問", "from": "Pairtiner", "to": "Palantir", "after": "從28入", "source": "git:a4277a0"}
 {"start": 2594.73, "pos": 0, "before": "", "from": "SARS", "to": "SaaS ", "after": "之亂的時", "source": "git:a4277a0"}
+{"start": 2767.26, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "模仿川普", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2776.24, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2915.0, "pos": 3, "before": "親愛的", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2919.56, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2932.44, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大強調的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

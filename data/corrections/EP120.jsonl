@@ -9,17 +9,23 @@
 {"start": 1393.31, "pos": 7, "before": "就是一個", "from": "Spec", "to": "SPAC", "after": " IPO", "source": "git:bc19257"}
 {"start": 1520.25, "pos": 1, "before": "股", "from": "兒右者齊", "to": "而優則期", "after": "，", "source": "git:bc19257"}
 {"start": 1521.03, "pos": 0, "before": "", "from": "企業右者全", "to": "期而優則權", "after": "，", "source": "git:bc19257"}
+{"start": 1771.33, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "選我，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1772.05, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "傳導正確", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1779.85, "pos": 3, "before": "我請問", "from": "AIDA", "to": "癌大", "after": "對於去年", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 1862.09, "pos": 11, "before": "0指數的", "from": "00500、0600吧", "to": "0050、006208", "after": "，", "source": "git:bc19257"}
 {"start": 1910.97, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大的內容", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2059.13, "pos": 4, "before": "他說恭喜", "from": "AIDA", "to": "癌大", "after": "當霸五星", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2063.55, "pos": 3, "before": "可能是", "from": "AIDA", "to": "癌大", "after": "的觀念分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2065.89, "pos": 2, "before": "相信", "from": "AIDA", "to": "癌大", "after": "兩個問題", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2073.09, "pos": 3, "before": "也謹記", "from": "AIDA", "to": "癌大", "after": "之前提過", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2081.45, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會用什麼", "source": "git:bc19257"}
 {"start": 2125.91, "pos": 1, "before": "欸", "from": "AIDA", "to": "癌大", "after": "你不是說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你"}
+{"start": 2173.48, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2211.84, "pos": 0, "before": "", "from": "流月", "to": "柳葉", "after": "刀是什麼", "source": "git:bc19257"}
 {"start": 2317.99, "pos": 4, "before": "然後感謝", "from": "AIDA", "to": "癌大", "after": "好節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2322.05, "pos": 4, "before": "但是喜歡", "from": "AIDA", "to": "癌大", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2331.41, "pos": 8, "before": "繼續聽到", "from": "AIDA", "to": "癌大", "after": "的分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2333.37, "pos": 2, "before": "也祝", "from": "AIDA", "to": "癌大", "after": "一家人健", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2480.25, "pos": 9, "before": "DA對於", "from": "星", "to": "鈊", "after": "象這支股", "source": "git:bc19257"}
 {"start": 2480.25, "pos": 3, "before": "想知道", "from": "AIDA", "to": "癌大", "after": "對於鈊象", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2496.82, "pos": 7, "before": "道我講到", "from": "星", "to": "鈊", "after": "象我會笑", "source": "qwen:qwen/qwen3.8-27b", "note": "星象→鈊象"}

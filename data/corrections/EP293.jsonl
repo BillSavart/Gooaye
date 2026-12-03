@@ -18,7 +18,26 @@
 {"start": 1469.88, "pos": 3, "before": "簽一堆", "from": "場", "to": "長", "after": "約，", "source": "git:bc19257"}
 {"start": 1471.46, "pos": 0, "before": "", "from": "場", "to": "長", "after": "約絕對不", "source": "git:bc19257"}
 {"start": 1506.02, "pos": 5, "before": "1月3號", "from": "Chinion", "to": "Cheniere", "after": " Ene", "source": "git:bc19257"}
+{"start": 1631.13, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1646.81, "pos": 2, "before": "請問", "from": "Ida", "to": "癌大", "after": "有沒有什", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1649.19, "pos": 2, "before": "感謝", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1738.07, "pos": 2, "before": "啃起", "from": "來", "to": "癌", "after": "大拿起腹", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1745.47, "pos": 1, "before": "做", "from": "來", "to": "癌", "after": "大股票長", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1814.07, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 1966.28, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2254.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼亞五", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2366.45, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2384.23, "pos": 1, "before": "求", "from": "愛", "to": "癌", "after": "大幫我止", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2385.97, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2593.74, "pos": 6, "before": "中間聽到", "from": "愛", "to": "癌", "after": "大美股存", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2598.56, "pos": 4, "before": "掛號抱歉", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2608.86, "pos": 3, "before": "也祝福", "from": "愛", "to": "癌", "after": "大與家人", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2617.08, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大美股的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2672.64, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大感謝優", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2677.08, "pos": 3, "before": "我知道", "from": "愛", "to": "癌", "after": "大一直對", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2680.02, "pos": 2, "before": "想聽", "from": "愛", "to": "癌", "after": "大分析一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2696.22, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大說過資", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2712.02, "pos": 9, "before": "想要知道", "from": "愛", "to": "癌", "after": "大怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2760.04, "pos": 0, "before": "", "from": "臺辦", "to": "台半", "after": "的佈局也", "source": "git:bc19257"}
 {"start": 2762.58, "pos": 0, "before": "", "from": "臺辦", "to": "台半", "after": "的估值下", "source": "git:bc19257"}
 {"start": 2764.48, "pos": 2, "before": "不過", "from": "臺辦", "to": "台半", "after": "應該算是", "source": "git:bc19257"}

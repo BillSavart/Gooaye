@@ -22,6 +22,7 @@
 {"start": 1869.92, "pos": 1, "before": "炯", "from": "歌", "to": "哥", "after": "今年衰老", "source": "git:a4277a0"}
 {"start": 1881.3, "pos": 1, "before": "炯", "from": "歌", "to": "哥", "after": "雖然生病", "source": "git:a4277a0"}
 {"start": 1893.1, "pos": 8, "before": "望這個炯", "from": "歌", "to": "哥", "after": "可以，", "source": "git:a4277a0"}
+{"start": 2198.66, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2752.95, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大年輕的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2762.21, "pos": 3, "before": "那請問", "from": "挨", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2768.51, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大全家幸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

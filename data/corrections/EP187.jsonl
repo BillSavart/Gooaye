@@ -1,4 +1,5 @@
 {"start": 98.6, "pos": 79, "before": "道了，啊", "from": "古白地", "to": "股癌訂", "after": "假鮑魚。", "source": "git:bc19257"}
+{"start": 630.66, "pos": 4, "before": "主委或是", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 680.64, "pos": 16, "before": "rry的", "from": "App", "to": "Ape", "after": " Clu", "source": "git:bc19257"}
 {"start": 1107.09, "pos": 14, "before": "DIA ", "from": "ORIGIN", "to": "Orin", "after": ",", "source": "git:bc19257"}
 {"start": 1398.37, "pos": 2, "before": "所以", "from": "Arculus", "to": "Oculus", "after": "就是一個", "source": "git:bc19257"}
@@ -13,6 +14,7 @@
 {"start": 1616.17, "pos": 4, "before": "我不知道", "from": "CrossTrack", "to": "CrowdStrike", "after": "是不是因", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
 {"start": 1619.87, "pos": 2, "before": "但是", "from": "CrossTrack", "to": "CrowdStrike", "after": "我們一直", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
 {"start": 1628.07, "pos": 1, "before": "看", "from": "CrossTrack", "to": "CrowdStrike", "after": "應該是一", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
+{"start": 1681.15, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會建議", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1771.91, "pos": 4, "before": "就像當初", "from": "鵬沉", "to": "朋程", "after": "去放了一", "source": "git:bc19257"}
 {"start": 1963.07, "pos": 5, "before": "例來說像", "from": "蓬城", "to": "朋程", "after": "，", "source": "git:bc19257"}
 {"start": 1964.25, "pos": 0, "before": "", "from": "蓬城", "to": "朋程", "after": "也是我們", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
@@ -21,12 +23,17 @@
 {"start": 1978.33, "pos": 1, "before": "那", "from": "蓬城", "to": "朋程", "after": "我大概是", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 1992.49, "pos": 2, "before": "因為", "from": "蓬城", "to": "朋程", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 2069.97, "pos": 11, "before": "電吉他的", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2071.81, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "不能不買", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2078.49, "pos": 3, "before": "他會讓", "from": "AIDA", "to": "癌大", "after": "重拾音樂", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2082.39, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有興趣的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2091.27, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2100.67, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以繼續", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2126.81, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "有什麼建", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2128.83, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "酸民的聲", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2304.99, "pos": 6, "before": "五星吹捧", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2426.19, "pos": 10, "before": "是很喜歡", "from": "AIDA", "to": "癌大", "after": "推薦過的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2434.49, "pos": 5, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
+{"start": 2439.19, "pos": 5, "before": "號很期待", "from": "AIDA", "to": "癌大", "after": "未來能夠", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2451.95, "pos": 1, "before": "東", "from": "道", "to": "稻", "after": "家居，", "source": "git:bc19257"}
 {"start": 2552.95, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大前幾天", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2571.89, "pos": 2, "before": "或是", "from": "挨", "to": "癌", "after": "大還推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

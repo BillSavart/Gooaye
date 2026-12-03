@@ -5,7 +5,17 @@
 {"start": 1149.22, "pos": 0, "before": "", "from": "RAC", "to": "RAG", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 1215.08, "pos": 3, "before": "一個是", "from": "RAC", "to": "RAG", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 1229.14, "pos": 5, "before": "哥這邊的", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,; 的RAC,→的Rack,; 的RAC→的Rack"}
+{"start": 1764.81, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大LP超", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1767.03, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大在節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1772.71, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大績效比", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1828.12, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1848.6, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大如何剋", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1896.63, "pos": 5, "before": "手想請教", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1938.85, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大每週兩", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1944.85, "pos": 2, "before": "麻煩", "from": "愛", "to": "癌", "after": "大祝他生", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1953.11, "pos": 3, "before": "也祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2247.02, "pos": 10, "before": "題想要問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2484.3, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2485.81, "pos": 4, "before": "嗨，愛您", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2493.51, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
 {"start": 2498.85, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

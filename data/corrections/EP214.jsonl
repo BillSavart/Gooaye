@@ -15,7 +15,16 @@
 {"start": 1438.03, "pos": 0, "before": "", "from": "稱頭自成", "to": "成熟製程", "after": "一定會大", "source": "git:bc19257"}
 {"start": 1510.15, "pos": 8, "before": "價的理由", "from": "蔑視", "to": "滅失", "after": "之後，", "source": "git:bc19257"}
 {"start": 1644.77, "pos": 7, "before": "部分它的", "from": "Wall", "to": "Walled", "after": " Gar", "source": "git:bc19257"}
+{"start": 1967.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2039.16, "pos": 0, "before": "", "from": "骨骸", "to": "股癌", "after": "小魯哥跟", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 2151.53, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2159.09, "pos": 2, "before": "希望", "from": "Ida", "to": "癌大", "after": "可以勸他", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2164.71, "pos": 4, "before": "另外請問", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2175.35, "pos": 2, "before": "感謝", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2176.09, "pos": 2, "before": "祝福", "from": "Ida", "to": "癌大", "after": "一家大小", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2274.95, "pos": 1, "before": "那", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2365.7, "pos": 2, "before": "希望", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2510.55, "pos": 9, "before": "年開始聽", "from": "古來", "to": "股癌", "after": "也對投資", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2540.29, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於這件", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2541.93, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2673.86, "pos": 2, "before": "你說", "from": "IGS", "to": "IJS", "after": "像我之前", "source": "git:bc19257"}
