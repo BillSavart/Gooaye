@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import ctypes
+import functools
 import hashlib
 import importlib.util
 import json
@@ -65,6 +66,7 @@ class Glossary:
     era_initial_prompts: list[dict[str, Any]] = field(default_factory=list)
     hotwords: list[str] = field(default_factory=list)
     era_hotwords: list[dict[str, Any]] = field(default_factory=list)
+    word_replacements: dict[str, str] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -94,6 +96,7 @@ def load_glossary(path: Path = GLOSSARY_PATH) -> Glossary:
         era_initial_prompts=list(data.get("era_initial_prompts", [])),
         hotwords=list(data.get("hotwords", [])),
         era_hotwords=list(data.get("era_hotwords", [])),
+        word_replacements=dict(data.get("word_replacements", {})),
     )
 
 
@@ -328,12 +331,47 @@ _SENTENCE_END_CHARS = ("。", "！", "？", ".", "!", "?")
 _SOFT_BREAK_CHARS = ("，", "、", "：", "；", ",", ":", ";")
 
 
+def _is_word_char(ch: str) -> bool:
+    return ch.isascii() and ch.isalnum()
+
+
+@functools.lru_cache(maxsize=8)
+def _word_rule_pattern(keys: tuple[str, ...]) -> re.Pattern[str]:
+    parts = []
+    for key in sorted(keys, key=len, reverse=True):
+        part = re.escape(key)
+        if _is_word_char(key[0]):
+            part = r"(?<![A-Za-z0-9])" + part
+        if _is_word_char(key[-1]):
+            part += r"(?![A-Za-z0-9])"
+        parts.append(part)
+    return re.compile("|".join(parts))
+
+
+def apply_word_replacements(text: str, replacements: dict[str, str]) -> str:
+    """Apply ``K -> V`` rules in one left-to-right pass, longest key first.
+
+    A key that starts or ends with a Latin letter/digit only matches where that edge is not
+    glued to another Latin letter/digit (``Ida`` never matches inside ``Florida``). Output of
+    one rule is never rescanned, so ``Marvel -> Marvell`` cannot cascade.
+    """
+    keys = tuple(k for k in replacements if k)
+    if not keys or not text:
+        return text
+    return _word_rule_pattern(keys).sub(lambda m: replacements[m.group(0)], text)
+
+
 def normalize_segment_text(
     text: str,
     converter: OpenCC,
     exact_replacements: dict[str, str],
+    word_replacements: dict[str, str] | None = None,
 ) -> str:
-    """Convert text to Taiwan Traditional Chinese, normalize punctuation, and apply replacements."""
+    """Convert text to Taiwan Traditional Chinese, normalize punctuation, and apply replacements.
+
+    ``exact_replacements`` are hand-curated plain substring swaps; ``word_replacements`` are the
+    dictionary rules mined from accepted corrections (see ``src/mine_rules.py``).
+    """
     cleaned = text.strip()
     if not cleaned:
         return ""
@@ -343,12 +381,27 @@ def normalize_segment_text(
     converted = _HALF_EXCLAIM_CJK.sub("！", converted)
     if _HAS_CJK_RE.search(converted) and "://" not in converted:
         converted = _TRAILING_QUESTION_IN_CJK.sub(r"？\1", converted)
+    return apply_replacements(converted, exact_replacements, word_replacements)
+
+
+def apply_replacements(
+    text: str,
+    exact_replacements: dict[str, str],
+    word_replacements: dict[str, str] | None = None,
+) -> str:
+    """The glossary's substitution step of ``normalize_segment_text`` on its own."""
     # Apply longest keys first to avoid partial substring collisions.
     for wrong in sorted(exact_replacements, key=len, reverse=True):
-        right = exact_replacements[wrong]
-        if wrong in converted:
-            converted = converted.replace(wrong, right)
-    return converted
+        if wrong in text:
+            text = text.replace(wrong, exact_replacements[wrong])
+    if word_replacements:
+        text = apply_word_replacements(text, word_replacements)
+    return text
+
+
+def glossary_rebase(glossary: Glossary):
+    """Rebase function for ``corrections.apply_overlay``: the glossary replacements as text -> text."""
+    return lambda text: apply_replacements(text, glossary.exact_replacements, glossary.word_replacements)
 
 
 def postprocess_segments(
@@ -365,7 +418,9 @@ def postprocess_segments(
             continue
         start = float(seg.get("start", 0.0))
         end = float(seg.get("end", start))
-        normalized = normalize_segment_text(raw_text, cc, glossary.exact_replacements)
+        normalized = normalize_segment_text(
+            raw_text, cc, glossary.exact_replacements, glossary.word_replacements
+        )
         if not normalized:
             continue
         entry: dict[str, Any] = {
@@ -856,7 +911,9 @@ def transcribe_episode(
 
     elapsed = time.perf_counter() - started
     segments = postprocess_segments(raw_segments, glossary)
-    overlay = apply_overlay(segments, load_edits(episode_key(episode.slug), corrections_dir))
+    overlay = apply_overlay(
+        segments, load_edits(episode_key(episode.slug), corrections_dir), rebase=glossary_rebase(glossary)
+    )
     _report_overlay(episode.slug, overlay)
     low_conf = extract_low_confidence_segments(segments)
     full_text = "\n".join(seg["text"] for seg in segments)
@@ -1044,6 +1101,15 @@ def _raw_inputs_from_payload(payload: dict[str, Any]) -> list[dict[str, Any]]:
     return raw_inputs
 
 
+def derive_segments(
+    payload: dict[str, Any], glossary: Glossary, converter: OpenCC, edits: list[Any]
+) -> tuple[list[dict[str, Any]], OverlayReport]:
+    """Segments as published: raw_text -> OpenCC/punctuation/glossary -> correction overlay."""
+    segments = postprocess_segments(_raw_inputs_from_payload(payload), glossary, converter)
+    overlay = apply_overlay(segments, edits, rebase=glossary_rebase(glossary))
+    return segments, overlay
+
+
 def rebuild_transcript_files(
     json_path: Path,
     md_path: Path | None = None,
@@ -1066,8 +1132,8 @@ def rebuild_transcript_files(
     old_json = json_path.read_text(encoding="utf-8")
     payload = json.loads(old_json)
 
-    segments = postprocess_segments(_raw_inputs_from_payload(payload), glossary, cc)
-    overlay = apply_overlay(segments, load_edits(episode_key(payload["slug"]), corrections_dir))
+    edits = load_edits(episode_key(payload["slug"]), corrections_dir)
+    segments, overlay = derive_segments(payload, glossary, cc, edits)
     low_conf = extract_low_confidence_segments(segments)
 
     payload["context_watch_terms"] = glossary.context_watch_terms

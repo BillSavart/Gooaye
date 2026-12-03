@@ -265,3 +265,111 @@ def test_forced_retranscription_keeps_hand_fixes(tmp_path: Path, capsys: pytest.
     err = capsys.readouterr().err
     assert "retimed=1" in err and "conflict=1" in err and "'回答' -> '輝達'" in err
     assert len(load_edits("EP6", corrections)) == 2  # conflicting edit is kept for review
+
+
+# ---------------------------------------------------------------------------
+# Step 2: word_replacements, glossary rebase, prune
+# ---------------------------------------------------------------------------
+
+
+def test_word_replacements_respect_latin_word_edges() -> None:
+    from src.transcribe import apply_word_replacements
+
+    rules = {"Ida": "癌大", "COWAS": "CoWoS", "COWAS S": "CoWoS-S", "Marvel": "Marvell", "文貌": "穩懋"}
+    assert apply_word_replacements("我在Florida看到Ida你好", rules) == "我在Florida看到癌大你好"
+    assert apply_word_replacements("用COWAS S封裝跟COWAS", rules) == "用CoWoS-S封裝跟CoWoS"
+    assert apply_word_replacements("Marvel跟Marvell", rules) == "Marvell跟Marvell"  # no cascade
+    assert apply_word_replacements("文貌很強", rules) == "穩懋很強"
+
+
+def test_postprocess_applies_word_replacements() -> None:
+    glossary = Glossary(initial_prompt="", exact_replacements={}, context_watch_terms=[], word_replacements={"Ida": "癌大"})
+    from src.transcribe import postprocess_segments
+
+    segs = postprocess_segments([{"start": 0.0, "end": 1.0, "text": "Ida你好,Florida"}], glossary)
+    assert segs[0]["text"] == "癌大你好，Florida"
+
+
+@pytest.mark.parametrize(
+    "old_base, target, rules",
+    [
+        # A new rule fixes part of a merged historical edit (春田Morata -> 村田 Murata).
+        ("最大的是春田Morata跟TDK", "最大的是村田 Murata跟TDK", {"Morata": "Murata"}),
+        # The rule spans the edit's left context and its old text (米 + 洪生意).
+        ("那米洪生意在上次的廣告之後", "那米鴻生醫在上次的廣告之後", {"米洪": "米鴻"}),
+        # Rule fixes both copies; the edit must still delete the duplicate, not count as "already".
+        ("本集節目由米紅米紅生醫贊助。", "本集節目由米鴻生醫贊助。", {"米紅": "米鴻"}),
+        # Rule fixes both spots; the edit's deletion of 的 must still land on the first one.
+        ("介紹過那個定毛的站長，之前那個定毛站長", "介紹過那個定錨站長，之前那個定毛站長", {"定毛": "定錨"}),
+    ],
+)
+def test_overlay_survives_new_glossary_rules(old_base: str, target: str, rules: dict[str, str]) -> None:
+    from src.transcribe import apply_word_replacements
+
+    edits = diff_to_edits(old_base, target, 5.0, "human")
+    segments = [_seg(5.0, apply_word_replacements(old_base, rules))]
+    report = apply_overlay(segments, edits, rebase=lambda t: apply_word_replacements(t, rules))
+    assert report.ok, report.conflicts
+    # Invariant: rebuilding with the rule equals applying the rule to the hand-corrected text.
+    assert segments[0]["text"] == apply_word_replacements(target, rules)
+
+
+def test_overlay_statuses_follow_input_order() -> None:
+    edits = diff_to_edits("我覺得文貌很強", "我覺得穩懋很強", 1.0, "t") + diff_to_edits("今天聊回答", "今天聊輝達", 0.0, "t")
+    segments = [_seg(0.0, "今天聊回答"), _seg(1.0, "我覺得穩懋很強")]
+    report = apply_overlay(segments, edits)
+    assert report.statuses == ["already", "applied"]
+
+
+def test_prune_drops_only_redundant_edits(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    from src import corrections, transcribe
+
+    json_path = tmp_path / "EP5_2020-01-01_測試.json"
+    _write_transcript(json_path)  # segment 0 raw: 今天聊文貌
+    corr = tmp_path / "corrections"
+    edits = diff_to_edits("今天聊文貌", "今天聊穩懋", 0.0, "git:x") + diff_to_edits("台積電很強", "台積電超強", 3.0, "git:x")
+    save_edits("EP5", edits, corr)
+    glossary = Glossary(
+        initial_prompt="", exact_replacements={"臺機店": "台積電"}, context_watch_terms=[], word_replacements={"文貌": "穩懋"}
+    )
+    monkeypatch.setattr(transcribe, "load_glossary", lambda *a, **k: glossary)
+
+    assert corrections.prune(tmp_path, corr, write=True) == 0
+    assert [(e.old, e.new) for e in load_edits("EP5", corr)] == [("很", "超")]
+
+
+def test_mined_rule_expansions_never_cut_latin_words() -> None:
+    from src.mine_rules import expansions
+
+    edit = Edit(start=0.0, pos=4, before="AMD跟", old="Marvel", new="Marvell", after="還有", source="git:x")
+    keys = {k for k, _, _ in expansions(edit)}
+    assert "Marvel" in keys and "跟Marvel還" in keys
+    assert not any(k.startswith("D跟") for k in keys)  # would start inside "AMD"
+
+
+def test_review_veto_scope(tmp_path: Path) -> None:
+    from src.mine_rules import Candidate, Review
+
+    def cand(key: str, value: str, core: tuple[str, str]) -> Candidate:
+        return Candidate(key, value, core, (0, len(core[0])))
+
+    cands = {
+        ("微影", "緯穎"): cand("微影", "緯穎", ("微影", "緯穎")),
+        ("新野", "星野"): cand("新野", "星野", ("新", "星")),
+    }
+    review_path = tmp_path / "dict_review.json"
+    review_path.write_text(
+        json.dumps(
+            {
+                "rejected": [{"from": "微影", "to": "緯穎"}, {"from": "新野", "to": "星野"}],
+                "accepted": [{"from": "6669微影", "to": "6669緯穎"}],
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+    review = Review(review_path, cands)
+    assert review.veto(cand("微影，", "緯穎，", ("微影", "緯穎")))  # whole multi-char core vetoed
+    assert review.veto(cand("6669微影", "6669緯穎", ("微影", "緯穎"))) is None  # explicitly accepted
+    assert review.veto(cand("新野，", "星野，", ("新", "星")))  # contains the rejected key
+    assert review.veto(cand("新宇", "星宇", ("新", "星"))) is None  # same 1-char core, different word

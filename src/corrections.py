@@ -15,12 +15,14 @@ CLI (CPU only)::
     python -m src.corrections migrate      # one-off: capture current hand corrections as edits
     python -m src.corrections rebuild      # regenerate transcripts from raw_text + glossary + edits
     python -m src.corrections rebuild --check   # verify without writing (non-zero exit on drift)
+    python -m src.corrections prune [--write]   # drop edits the glossary now makes by itself
     python -m src.corrections stats
 """
 
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import difflib
 import json
 import re
@@ -29,7 +31,7 @@ import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Iterable, Sequence
+from typing import Any, Callable, Iterable, Sequence
 
 from src.config import CORRECTIONS_DIR, PROJECT_ROOT, TRANSCRIPTS_DIR
 
@@ -209,12 +211,14 @@ def _already_applied(text: str, edit: Edit, before: str, after: str) -> bool:
     )
 
 
-def apply_edit(text: str, edit: Edit) -> tuple[str, str]:
+def apply_edit(text: str, edit: Edit, weak_already: bool = True) -> tuple[str, str]:
     """Apply one edit; returns (new_text, status): applied / applied_relaxed / already / conflict.
 
     A full-context match of the corrected text is checked before any relaxed match of the old
     text, so an edit that is already in place (e.g. now fixed by the glossary) is never applied
     twice, and matches never start or end inside a Latin word (``Ida`` in ``Florida``).
+    ``weak_already`` allows the last-resort "already" test with one character of context, which
+    can be fooled by a nearby repetition; callers with a better fallback turn it off.
     """
     status = "applied"
     s = _locate(text, edit, edit.before, edit.after, relaxed=False)
@@ -227,16 +231,77 @@ def apply_edit(text: str, edit: Edit) -> tuple[str, str]:
             if s is not None:
                 break
     if s is None:
-        if _already_applied(text, edit, edit.before[-1:], edit.after[:1]):
+        if weak_already and _already_applied(text, edit, edit.before[-1:], edit.after[:1]):
             return text, "already"
         return text, "conflict"
     return text[:s] + edit.new + text[s + len(edit.old) :], status
 
 
-def apply_edits(text: str, edits: Sequence[Edit]) -> tuple[str, list[str]]:
+Rebase = Callable[[str], str]
+
+
+def rebase_edit(edit: Edit, rebase: Rebase) -> Edit | None:
+    """The edit re-expressed on glossary-normalized text, or None if the glossary does not touch it.
+
+    When a newer glossary rule fixes part of what an edit replaces (``春田Morata`` after
+    ``Morata -> Murata``, or ``米`` + ``洪生意`` after ``米洪 -> 米鴻``), the edit no longer
+    matches. The whole window ``before + old + after`` and its corrected counterpart are run
+    through the glossary and swapped as one unit. The human's ``new`` text must survive
+    verbatim, otherwise the edit is left alone (and reported as a conflict).
+    """
+    window_old = edit.before + edit.old + edit.after
+    window_new = edit.before + edit.new + edit.after
+    old, new = rebase(window_old), rebase(window_new)
+    if old == window_old or (edit.new and edit.new not in new):
+        return None
+    # Split the rebased windows back into context + change on Latin word boundaries.
+    p = 0
+    while p < min(len(old), len(new)) and old[p] == new[p]:
+        p += 1
+    while 0 < p < len(old) and _is_word_char(old[p - 1]) and _is_word_char(old[p]):
+        p -= 1
+    s = 0
+    while s < min(len(old), len(new)) - p and old[-1 - s] == new[-1 - s]:
+        s += 1
+    while 0 < s < len(old) - p and _is_word_char(old[-s]) and _is_word_char(old[-s - 1]):
+        s -= 1
+    return dataclasses.replace(
+        edit,
+        pos=max(0, edit.pos - len(edit.before) + p),
+        before=old[:p],
+        old=old[p : len(old) - s],
+        new=new[p : len(new) - s],
+        after=old[len(old) - s :],
+    )
+
+
+def apply_edit_rebased(text: str, edit: Edit, rebase: Rebase | None) -> tuple[str, str]:
+    """``apply_edit``, retrying a conflict against the glossary-rebased edit (status ``rebased``).
+
+    The rebased retry comes before the weak one-character "already" test, which a nearby
+    repetition can fool (米鴻米鴻生醫 would otherwise count as already fixed).
+    """
+    if rebase is None:
+        return apply_edit(text, edit)
+    new_text, status = apply_edit(text, edit, weak_already=False)
+    if status != "conflict":
+        return new_text, status
+    rebased = rebase_edit(edit, rebase)
+    if rebased is not None:
+        if rebased.old == rebased.new:  # the glossary now makes this whole fix by itself
+            if rebased.old in text:
+                return text, "already"
+        else:
+            new_text, status = apply_edit(text, rebased, weak_already=False)
+            if status != "conflict":
+                return new_text, ("rebased" if status.startswith("applied") else status)
+    return apply_edit(text, edit)
+
+
+def apply_edits(text: str, edits: Sequence[Edit], rebase: Rebase | None = None) -> tuple[str, list[str]]:
     statuses: list[str] = []
     for edit in edits:
-        text, status = apply_edit(text, edit)
+        text, status = apply_edit_rebased(text, edit, rebase)
         statuses.append(status)
     return text, statuses
 
@@ -281,6 +346,7 @@ def save_edits(key: str, edits: Sequence[Edit], corrections_dir: Path = CORRECTI
 class OverlayReport:
     counts: Counter
     conflicts: list[dict[str, Any]]
+    statuses: list[str] = dataclasses.field(default_factory=list)  # aligned with the input edits
 
     @property
     def ok(self) -> bool:
@@ -291,50 +357,60 @@ def apply_overlay(
     segments: list[dict[str, Any]],
     edits: Sequence[Edit],
     retime_window: float = RETIME_WINDOW_SECONDS,
+    rebase: Rebase | None = None,
 ) -> OverlayReport:
     """Apply overlay edits to postprocessed segments in place.
 
     Edits are matched to the segment with the same start time. If none exists (the episode was
     re-transcribed and re-segmented), nearby segments are tried with strict context only.
+    ``rebase`` (the glossary replacements) lets edits survive rules that fix part of them.
     """
     by_start: dict[float, int] = {round(float(seg["start"]), 3): i for i, seg in enumerate(segments)}
-    grouped: dict[float, list[Edit]] = defaultdict(list)
-    for edit in edits:
-        grouped[edit.start].append(edit)
+    grouped: dict[float, list[int]] = defaultdict(list)
+    for n, edit in enumerate(edits):
+        grouped[edit.start].append(n)
 
     counts: Counter = Counter()
     conflicts: list[dict[str, Any]] = []
-    for start, group in grouped.items():
+    statuses: list[str] = [""] * len(edits)
+    for start, members in grouped.items():
+        group = [edits[n] for n in members]
         idx = by_start.get(start)
         if idx is not None:
-            text, statuses = apply_edits(segments[idx]["text"], group)
+            text, group_statuses = apply_edits(segments[idx]["text"], group, rebase)
             segments[idx]["text"] = text
-            for edit, status in zip(group, statuses):
-                counts[status] += 1
-                if status == "conflict":
-                    conflicts.append({**edit.to_json(), "segment_text": segments[idx]["text"]})
-            continue
-        nearby = sorted(
-            (i for i, seg in enumerate(segments) if abs(float(seg["start"]) - start) <= retime_window),
-            key=lambda i: abs(float(segments[i]["start"]) - start),
-        )
-        for edit in group:
-            status = "conflict"
-            for i in nearby:
-                seg_text = segments[i]["text"]
-                s = _locate(seg_text, edit, edit.before, edit.after, relaxed=False)
-                if s is not None:
-                    segments[i]["text"] = seg_text[:s] + edit.new + seg_text[s + len(edit.old) :]
-                    status = "retimed"
-                    break
-            if status == "conflict" and any(
-                _already_applied(segments[i]["text"], edit, edit.before, edit.after) for i in nearby
-            ):
-                status = "already"
+            seg_text: str | None = text
+        else:
+            nearby = sorted(
+                (i for i, seg in enumerate(segments) if abs(float(seg["start"]) - start) <= retime_window),
+                key=lambda i: abs(float(segments[i]["start"]) - start),
+            )
+            group_statuses = [_retime_edit(segments, nearby, edit, rebase) for edit in group]
+            seg_text = None
+        for n, edit, status in zip(members, group, group_statuses):
+            statuses[n] = status
             counts[status] += 1
             if status == "conflict":
-                conflicts.append({**edit.to_json(), "segment_text": None})
-    return OverlayReport(counts=counts, conflicts=conflicts)
+                conflicts.append({**edit.to_json(), "segment_text": seg_text})
+    return OverlayReport(counts=counts, conflicts=conflicts, statuses=statuses)
+
+
+def _retime_edit(segments: list[dict[str, Any]], nearby: list[int], edit: Edit, rebase: Rebase | None) -> str:
+    """Place an edit whose segment start vanished into the closest nearby segment (strict context)."""
+    variants = [edit]
+    rebased = rebase_edit(edit, rebase) if rebase else None
+    if rebased is not None:
+        variants.append(rebased)
+    for variant in variants:
+        for i in nearby:
+            seg_text = segments[i]["text"]
+            s = _locate(seg_text, variant, variant.before, variant.after, relaxed=False)
+            if s is not None:
+                segments[i]["text"] = seg_text[:s] + variant.new + seg_text[s + len(variant.old) :]
+                return "retimed"
+    if any(_already_applied(segments[i]["text"], edit, edit.before, edit.after) for i in nearby):
+        return "already"
+    return "conflict"
 
 
 def record_change(
@@ -415,7 +491,7 @@ def migrate(transcripts_dir: Path, corrections_dir: Path, dry_run: bool, force: 
         for seg in payload["segments"]:
             total_segments += 1
             base = transcribe.normalize_segment_text(
-                seg.get("raw_text", seg["text"]), cc, glossary.exact_replacements
+                seg.get("raw_text", seg["text"]), cc, glossary.exact_replacements, glossary.word_replacements
             )
             if base == seg["text"]:
                 continue
@@ -474,6 +550,46 @@ def rebuild(transcripts_dir: Path, corrections_dir: Path, only: set[str], check:
     return 1 if (check and (drift or md_drift)) or conflicts else 0
 
 
+def prune(transcripts_dir: Path, corrections_dir: Path, write: bool) -> int:
+    """Drop edits the glossary now makes by itself (status ``already``).
+
+    An edit is only dropped when rebuilding the episode without it yields exactly the same
+    segment texts, so pruning can never change a transcript. Note that pruned fixes then depend
+    on the glossary rule that made them redundant.
+    """
+    transcribe, cc = _load_transcribe()
+    glossary = transcribe.load_glossary()
+    dropped_total = episodes = 0
+    for json_path in sorted(transcripts_dir.glob("EP*.json")):
+        payload = json.loads(json_path.read_text(encoding="utf-8"))
+        key = episode_key(payload["slug"])
+        edits = load_edits(key, corrections_dir)
+        if not edits:
+            continue
+        segments, report = transcribe.derive_segments(payload, glossary, cc, edits)
+        target = [seg["text"] for seg in segments]
+
+        def same_without(drop: set[int]) -> bool:
+            kept = [e for i, e in enumerate(edits) if i not in drop]
+            again, _ = transcribe.derive_segments(payload, glossary, cc, kept)
+            return [seg["text"] for seg in again] == target
+
+        drop = {i for i, status in enumerate(report.statuses) if status == "already"}
+        if drop and not same_without(drop):
+            drop = {i for i in sorted(drop) if same_without({i})}
+            if not same_without(drop):
+                drop = set()
+        if not drop:
+            continue
+        episodes += 1
+        dropped_total += len(drop)
+        if write:
+            save_edits(key, [e for i, e in enumerate(edits) if i not in drop], corrections_dir)
+    verb = "dropped" if write else "would drop"
+    print(f"{verb} {dropped_total} redundant edits in {episodes} episodes")
+    return 0
+
+
 def stats(corrections_dir: Path) -> int:
     by_source: Counter = Counter()
     episodes = 0
@@ -499,12 +615,16 @@ def main(argv: Sequence[str] | None = None) -> int:
     p_rebuild.add_argument("--ep", nargs="*", default=[], help="limit to episode keys, e.g. EP12 EP345")
     p_rebuild.add_argument("--check", action="store_true", help="verify only; exit 1 on drift or conflicts")
     sub.add_parser("stats", help="summarize overlay edits by source")
+    p_prune = sub.add_parser("prune", help="drop edits the glossary now makes by itself")
+    p_prune.add_argument("--write", action="store_true", help="rewrite overlay files (default: report only)")
     args = parser.parse_args(argv)
 
     if args.command == "migrate":
         return migrate(args.transcripts_dir, args.corrections_dir, args.dry_run, args.force)
     if args.command == "rebuild":
         return rebuild(args.transcripts_dir, args.corrections_dir, set(args.ep), args.check)
+    if args.command == "prune":
+        return prune(args.transcripts_dir, args.corrections_dir, args.write)
     return stats(args.corrections_dir)
 
 

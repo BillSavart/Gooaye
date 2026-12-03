@@ -103,7 +103,7 @@ segment.text = apply_edits( normalize_segment_text(raw_text, OpenCC, glossary), 
 ### 實際採用（2026-12-02）：Windows 原生 Python + LM Studio
 
 - `uv venv --python 3.12 .venv` 後 `uv pip install --python .venv -r requirements-web.txt pytest`；指令一律加 `PYTHONUTF8=1`（Git Bash：`export PYTHONUTF8=1`；或 `setx PYTHONUTF8 1` 後重開終端機），執行檔在 `.venv/Scripts/python`
-- 不需要 WSL，也不用另裝 ollama：Qwen 用已裝好的 **LM Studio**（模型 `qwen/qwen3.8-27b`，17.7 GB）。用 `lms server start` 開啟 OpenAI 相容 API（`http://localhost:1234/v1`），第 5 步的「只輸出 JSON」用 `response_format: {"type": "json_schema", ...}`，對應 ollama 的 `format`
+- 不需要 WSL，也不用另裝 ollama：Qwen 用已裝好的 **LM Studio**（模型 `qwen/qwen3.8-27b`，17.7 GB）。用 `lms server start` 開啟 OpenAI 相容 API（預設 `http://localhost:1234/v1`；這台機器實際開在 **1235**，`src/qwen_judge.py` 用環境變數 `LMSTUDIO_URL` 指定），第 5 步的「只輸出 JSON」用 `response_format: {"type": "json_schema", ...}`，對應 ollama 的 `format`
 - LM Studio 載入模型時就會佔住約 9.5 GB 顯示記憶體；不用 Qwen 的時候可以 `lms unload --all` 釋放
 
 ### 替代方案：WSL2（Ubuntu）
@@ -122,7 +122,7 @@ segment.text = apply_edits( normalize_segment_text(raw_text, OpenCC, glossary), 
 - `requirements.txt` 裡有 macOS 專用的 `mlx-whisper`，在 Windows／Linux 上裝不起來。CPU 工作只需要：
   ```bash
   pip install -r requirements-web.txt pytest
-  # 第 2、3 步再加：pypinyin wordfreq
+  # 第 2 步（src/mine_rules.py、src/qwen_judge.py）再加：wordfreq jieba；第 3 步再加 pypinyin
   ```
 - Git 身分設定見 `PROGRESS.md` 的「他機同步備忘」（要用 noreply 信箱）
 
@@ -161,7 +161,107 @@ segment.text = apply_edits( normalize_segment_text(raw_text, OpenCC, glossary), 
    ```
 6. 一起 commit：`data/corrections/`、`src/`、`tests/`
 
-### 第 2 步：從歷史校對挖出全集字典（CPU，CP 值最高）
+### 第 2 步：從歷史校對挖出全集字典（CPU，CP 值最高）— 🔄 改成「Qwen 逐處判斷」；第一輪 6,048 處已判完，補問程式和詞義檔已寫好並驗證（2026-12-03），等使用者在自己的終端機跑補問
+
+**方向變更（2026-12-02，使用者指出）**：全集字串規則分不出上下文。例如「微影」在全集出現 47 次，46 次是緯穎（伺服器、6669），只有 EP333「半導體製程上的微影技術」是真的微影。原本挑出的 257 條規則也有同樣的風險（`龍眼→龍巖`、`智源→智原`、`Morata→Murata`）。所以：
+
+- **257 條全域規則撤回，沒有寫進 glossary**：`glossary.json` 的 `word_replacements` 仍是空的，逐字稿也沒動。`word_replacements` 機制和重建時的 rebase 保留，留給以後確定「錯的那側永遠不會是正確詞」的規則
+- 挖出的 `K→V` 配對改當**候選**：K 每出現一次，就把前約 90 字、後約 60 字交給 Qwen 判斷，選項是保留 K、改成 V，或 `unsure`。程式在 `src/qwen_judge.py`
+- Qwen 只提議。結果先放在佇列，使用者在審核頁確認後才寫成 overlay 的逐處修正（`source: qwen:<model>`），不是全域規則
+
+**小規模實測（答案由人工標註）**：微影 47 處 47 對；微創 20 處 19 對（錯的那處是「該改沒改」）。兩個做法實測後不採用：
+
+- 一次問 10 處：同一批的上下文互相干擾，連 EP333 的「微影技術」都被改成緯穎
+- 讓 Qwen 先寫理由：沒有比較準，而且每處慢一倍（7 秒對 3.3 秒）
+
+**第一輪跑的指令**（2026-12-02 開始，2026-12-03 跑完）
+
+```bash
+export PYTHONUTF8=1 PYTHONPATH=. LMSTUDIO_URL=http://localhost:1235/v1
+.venv/Scripts/python -m src.qwen_judge validate --pair 海大=癌大 && .venv/Scripts/python -m src.qwen_judge run --pair 海大=癌大
+```
+
+1. `validate`：抽 300 處人工修過的位置，還原成錯字後問 Qwen，看它會不會選人工改的答案 → `data/corrections/queue/qwen_validation.jsonl`。跑到 50 處時，44 處選對、4 處保留、2 處無法判斷
+2. `run`：候選範圍是 auto、likely、redundant 規則，加上 `dict_review.json` 裡駁回和放行的配對，再加上 `海大=癌大`。共 573 組配對、**6,048 處**；同一位置的多個配對會合併成一題。結果寫到 `data/corrections/queue/qwen_judgments.jsonl`，每處 3–4 秒，全部約 6 小時
+
+**2026-12-02 16:20 狀態**：驗證跑完了，300 處中 245 處選對（82%）、49 處保留、6 處無法判斷。漏掉的幾乎都是 Qwen 不認得的正確詞，例如冷門台股和「癌大」這類節目用語。`run` 跑到 **1,476 / 6,048** 時，因為系統記憶體不足被 Claude Code 中止。LM Studio 載入模型會吃掉約 20 GB 系統記憶體（顯示記憶體放不下的部分），機器只有 32 GB。檔案完整，可以直接續跑。前 1,476 處全是 `挨大→癌大`，判成保留的都判錯了，原因是 Qwen 不知道「癌大」是主持人的暱稱。所以計畫在 `run` 跑完後補問一輪：把詞義放進提示，只重問判成保留或無法判斷的。建議在自己的終端機跑 `run`，避免被 Claude Code 的記憶體回收中止；或者啟動 Claude Code 時設定 `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1`。
+
+**2026-12-03 狀態**：使用者在自己的終端機把 `run` 跑完了，`qwen_judgments.jsonl` 共 6,048 列，0 筆損壞。結果是改 4,663、保留 1,313、無法判斷 72。保留或無法判斷的分布在 104 組，大宗是「癌大」的各種寫法（Aida、AIDA的、AIDA,、海大、挨大…）和 Qwen 不認得的專名（Mula→Miula、米紅→米鴻、艾謝→愛榭）。模型已經卸載。下一步是帶詞義提示的補問，要先重新載入模型；跑完記得 `lms unload --all`，否則 llama-server 會一直佔著約 20 GB 系統記憶體。
+
+**2026-12-03 補問準備完成**：
+
+- `src/qwen_judge.py` 新增 `recheck` 和 `validate --hints`。題目直接從第一輪的結果檔重建，id 和上下文都跟第一輪一樣，只多了「參考資料」。提示的來源有兩個：
+  - `data/corrections/queue/qwen_hints.json`：手寫的詞義，共 85 條。詞出現在某個選項或它旁邊 4 個字內就放進去，所以「鴻【海大】漲」會帶出「鴻海」的說明。錯字那側如果也是真詞（微影、微創、莫德納），兩邊都寫
+  - 那一集報告的 `tickers_and_sectors`：括號外有提到選項的名稱，例如「本集重點整理列出的標的：嘉澤 (3533)」
+  - 沒有任何提示的題目不重問，因為題目跟第一輪一模一樣。補問的 1,385 處裡 1,358 處有提示；沒有的 27 處大多本來就不該改，例如「三教九流」
+- **驗證（有提示）**：300 處裡選對的從 245 處升到 **299 處**。這次重問了有提示的 171 處：原本選對的 116 處全部維持，保留 48 處和無法判斷 6 處都改對了。結果在 `qwen_validation_hinted.jsonl`。**這個數字偏樂觀**：寫詞義檔時看過驗證漏掉的清單，所以只能說明「給了正確詞的說明，Qwen 會用」
+- **對照題（本來就是對的字）**：15 處守住 14 處（EP333 微影技術、EP133 微創手術、鴻海大漲、鴻海大聯盟、莫德納、骨骸、壽星）。唯一被改錯的是 EP718「祝我的寶貝，東海大學…」，被改成「癌大」。補問改判的在審核頁要重點看
+- 「癌大」的說明試了四種寫法。只要列出「海大」，「鴻海大漲」就會被改成癌大；完全不列錯字形式也一樣。最後的版本列出 AIDA、Aida、愛大、挨大，再加一句「只有在稱呼主持人的時候才是癌大；跟前後的字連起來本來就是別的詞就不是」。用 3 處對照加 21 處真的是癌大的測，結果 2/3、21/21
+- `final_choices` 現在三層：第一輪 → 補問（覆蓋第一輪，第一輪的答案留在 `first_answer`）→ 使用者的 override。`apply` 會自動讀 `qwen_judgments_hinted.jsonl`
+- `pytest` 59 passed
+
+**中斷後怎麼續跑**：兩個指令都可以從中斷處接著跑。重跑同一行指令時，已經有答案的 id 會跳過；`error` 的那幾筆會重問。重跑前先確認：
+
+```bash
+nvidia-smi                       # GPU 是共用的，先確認沒有別人在用
+lms server status                # 這台機器的 server 開在 1235 埠，不是 1234
+lms ps                           # 沒有模型的話：lms load qwen/qwen3.8-27b --context-length 8192 --gpu max -y
+wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_judgments.jsonl
+```
+
+注意：LM Studio 的 Qwen 預設會先思考，`/no_think` 沒用，要在請求裡帶 `"reasoning_effort": "none"`（`src/qwen_judge.py` 已經處理）。
+
+**接下來要做的事（依序）**——重開 Claude Code 後從這裡接
+
+0. **開工前**：`git pull`；用 `wc -l` 確認 `qwen_judgments.jsonl` 是 6,048 列（到補問準備為止的程式、測試、`data/corrections/queue/` 和文件已在 2026-12-03 推上 `main`）
+1. **補問**：✅ 程式、詞義檔、驗證都完成了（見上方「2026-12-03 補問準備完成」），**還沒跑的是正式的補問**，1,358 處，每處約 3.5 秒，大約 80 分鐘。**在使用者自己的終端機跑**（PowerShell）：
+   ```powershell
+   cd D:\Bill\BillSavart\Gooaye
+   nvidia-smi                      # GPU 是共用的，先確認沒有別人在用
+   lms load qwen/qwen3.8-27b --context-length 8192 --gpu max -y
+   $env:PYTHONUTF8="1"; $env:PYTHONPATH="."; $env:LMSTUDIO_URL="http://localhost:1235/v1"
+   .venv\Scripts\python -m src.qwen_judge recheck   # 中斷了就重跑同一行，會接著跑
+   lms unload --all                # 一定要卸載，否則會一直佔著約 20 GB 系統記憶體
+   ```
+   跑完確認 `qwen_judgments_hinted.jsonl` 有 1,358 列、沒有 `error`。想補詞義的話，先改 `qwen_hints.json`，再用 `recheck --dry-run` 看涵蓋率。注意：已經有答案的 id 不會重問，改了詞義要重問的話，得先把那些列從結果檔刪掉
+2. **抽查「改」的準確度**：現在只量過漏改（驗證召回 82%），還沒量過錯改。每組配對抽幾處 Qwen 判「改」的，看有沒有像 EP333「微影技術」這種不該改的。錯的多的配對，整組改成逐處人工審
+3. **做審核頁（artifact）**：依配對分組，保留、無法判斷和補問改判的排在最前面，「改」的可以展開抽查。像 `挨大→癌大` 這種 K 根本不是詞的配對，可以標成「整組可直接採用」，減少使用者要點的次數。使用者的修改存成 `data/corrections/queue/qwen_review.json`：
+   ```json
+   {"overrides": {"<unit id>": "<最後的答案：K、某個 V，或 unsure>"}}
+   ```
+   `final_choices` 已經會讀補問的結果：補問的答案覆蓋第一輪，使用者的 override 再覆蓋補問。補問改判的列有 `first_answer` 欄位，可以用它在審核頁標出來；每一列的 `hints` 欄位就是當時給 Qwen 的參考資料，也可以顯示出來
+4. **使用者確認後套用**：
+   ```bash
+   .venv/Scripts/python -m src.qwen_judge apply            # 只報告：applied / stale / overlap
+   .venv/Scripts/python -m src.qwen_judge apply --write    # 寫進 data/corrections/EP*.jsonl
+   .venv/Scripts/python -m src.corrections rebuild
+   .venv/Scripts/python -m src.corrections rebuild --check # 預期 0 變動、0 conflict
+   .venv/Scripts/python -m pytest -q                       # 目前 59 passed
+   ```
+5. **問使用者後再 commit 和 push**。補問結果（`qwen_judgments_hinted.jsonl`）、審核頁的 `qwen_review.json` 和寫進 `data/corrections/EP*.jsonl` 的修正都還沒進版控。push 到 `main` 會觸發 GitHub Pages 重新部署
+6. 第 2 步完成後，依序接第 4 步（評估基準）→ 第 3 步（詞庫加拼音）→ 第 5 步 → 第 6 步
+
+**之後可以擴大的範圍**：審核分級裡 `review` 的候選（例如 `AIDA/愛大→癌大`、`CPU→CPO`、`回答→輝達`、`Code→Call`），出現在 3 集以上的有 298 組，常見詞出現次數很多（例如「回答」1,081 處），全部跑大約要幾十個小時。要跑的話用 `--pair K=V` 逐組加入，或者在 `load_pairs` 加一個門檻
+
+**舊流程（全域規則，已撤回，留作參考）**
+
+- `python -m src.mine_rules` → `data/corrections/queue/dict_candidates.jsonl`：3,380 條候選，每條附統計、樣本和不通過的理由。曾挑出 257 條，其中 auto 129、likely 128
+- 人工駁回 42 條，寫在 `data/corrections/queue/dict_review.json`。舊審核頁：<https://claude.ai/artifact/STm6abveKD4iQNoLVJa8Vz>
+- 曾試算套用（沒有寫檔）：682 集、5,412 段，0 conflict
+
+**和原計畫不同的地方（實測後的調整）**
+
+1. **比例 ≥ 0.95 會失準**：Stage 4 只改了報告點名的地方，`PIMIC→PMIC`、`偽創→緯創` 這種根本不是詞的錯，比例也只有 0.3–0.6。所以只差這一條的規則列為 `likely`，不是直接丟掉
+2. **前後文擴展會湊出跨詞的二字組**（`是假→是gay` 會改壞「是假設」），所以加了三道檢查：
+   - 至少在 2 集修過
+   - 只改一個字的規則，結果必須是已知詞
+   - 逐處檢查全集，有一處會切開常用詞就不收
+3. 「已知正確詞」來自 glossary 和報告的 `tickers_and_sectors`：要去掉括號內容，而且至少 2 份報告用過。`review_terms` 和括號裡常寫著 ASR 的錯字，不能當正確詞
+4. **重建時，修正紀錄會先套用 glossary 規則再比對**（`corrections.rebase_edit`）：新規則改到某筆歷史修正的一部分時（`春田Morata`、`米`+`洪生意`），會整段套規則後重新對齊，而且人工改好的文字必須原封不動。沒有這一步會有 63 筆 conflict、3 段錯誤
+5. 沒過的候選（`status: review`）**不寫進 `context_watch_terms`**，因為那個欄位會被寫進每一集的 JSON 和 `.md`。它們留在 `dict_candidates.jsonl`，給第 5 步的 Qwen 當輸入
+6. `prune` 只刪「拿掉之後重建結果完全一樣」的修正。刪掉之後，那些修正就靠 glossary 規則維持，所以建議等規則穩定再 `--write`
+
+**原始規劃（留作參考）**
 
 歷史校對大多只修了 Stage 4 報告點名的那幾集，**其他集數裡還有一模一樣的錯**。從 `source` 為 `git:*` 的修正挖出規則，套用到全集。
 
