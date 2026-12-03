@@ -4,12 +4,14 @@
 {"start": 1219.78, "pos": 8, "before": "眾說他買", "from": "Navius", "to": "Nebius", "after": ",", "source": "git:d43172a"}
 {"start": 1221.1, "pos": 17, "before": "ave跟", "from": "Navius", "to": "Nebius", "after": "是沒那麼", "source": "git:d43172a"}
 {"start": 1262.28, "pos": 8, "before": "看一下那", "from": "CoreVid", "to": "CoreWeave", "after": "跟Nav", "source": "git:d43172a"}
+{"start": 1262.28, "pos": 18, "before": "ave跟", "from": "Navius", "to": "Nebius", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius,→Nebius,; Navius→Nebius; 跟Navius→跟Nebius"}
 {"start": 1384.84, "pos": 26, "before": "ess ", "from": "Action Brainerd", "to": "Aschenbrenner", "after": "的一個爆", "source": "git:d43172a"}
 {"start": 1389.16, "pos": 15, "before": "不好又是", "from": "Action Brainerd", "to": "Aschenbrenner", "after": ",", "source": "git:d43172a"}
 {"start": 1461.12, "pos": 27, "before": "ess ", "from": "Action Plan", "to": "Aschenbrenner", "after": ",", "source": "git:d43172a"}
 {"start": 1510.12, "pos": 11, "before": "AMD ", "from": "SUMA", "to": "蘇姿丰", "after": "有講話嘛", "source": "git:d43172a"}
 {"start": 1513.9, "pos": 5, "before": "再來就是", "from": "Huck", "to": "Hock", "after": "也有講話", "source": "git:d43172a"}
 {"start": 1957.06, "pos": 0, "before": "", "from": "Nabeus", "to": "Nebius", "after": "都疊得稀", "source": "git:d43172a"}
+{"start": 2550.0, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2721.6, "pos": 7, "before": "問你美股", "from": "ABACO", "to": "Broadcom", "after": "買蠻多的", "source": "git:d43172a"}
 {"start": 2747.46, "pos": 5, "before": "就代表說", "from": "BRACOM", "to": "Broadcom", "after": "他一定會", "source": "git:d43172a"}
 {"start": 2791.0, "pos": 2, "before": "那下", "from": "BRACOM", "to": "Broadcom", "after": "我就是有", "source": "git:d43172a"}

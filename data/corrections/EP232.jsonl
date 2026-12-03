@@ -2,6 +2,13 @@
 {"start": 1019.11, "pos": 7, "before": "這些人去", "from": "報測試", "to": "抱特斯拉", "after": "應該受不", "source": "git:bc19257"}
 {"start": 1172.61, "pos": 2, "before": "就是", "from": "飛瓶", "to": "非蘋", "after": "跟蘋果都", "source": "git:bc19257"}
 {"start": 1172.61, "pos": 11, "before": "都有一個", "from": "Meetings", "to": " miss", "after": ",", "source": "git:bc19257"}
+{"start": 1182.49, "pos": 8, "before": "一些在做", "from": "攝", "to": "射", "after": "頻元件做", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
+{"start": 1396.71, "pos": 8, "before": "支出跟年", "from": "負額", "to": "複合", "after": "成長是沒", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
 {"start": 1452.01, "pos": 8, "before": "自己對於", "from": "BuckelessG", "to": "Barclays", "after": "降頻AM", "source": "git:bc19257"}
 {"start": 1496.67, "pos": 2, "before": "就是", "from": "JustSinger", "to": "Gelsinger", "after": "去提出說", "source": "git:bc19257"}
 {"start": 1638.67, "pos": 3, "before": "我們在", "from": "DAO", "to": "Dell ", "after": "的，", "source": "git:bc19257"}
+{"start": 2820.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2849.62, "pos": 7, "before": "他媽把你", "from": "吉", "to": "集", "after": "保庫存貼", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
+{"start": 2895.16, "pos": 10, "before": "FX戰士", "from": "九流", "to": "久留", "after": "美，", "source": "qwen:qwen/qwen3.8-27b", "note": "九流→久留; 九流美→久留美; 士九流→士久留; 士九流美→士久留美; 戰士九流→戰士久留; 戰士九流美→戰士久留美"}
+{"start": 2924.4, "pos": 4, "before": "那最後做", "from": "AIDA", "to": "癌大", "after": "的標的都", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2947.65, "pos": 11, "before": "FX三四", "from": "九流", "to": "久留", "after": "美就是G", "source": "qwen:qwen/qwen3.8-27b", "note": "九流→久留; 九流美→久留美"}

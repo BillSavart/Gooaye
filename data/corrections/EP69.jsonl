@@ -21,5 +21,13 @@
 {"start": 1477.56, "pos": 9, "before": "去吃下中", "from": "興", "to": "芯國際", "after": "掉下來的", "source": "git:bc19257"}
 {"start": 1538.14, "pos": 4, "before": "聯電、智", "from": "源", "to": "原", "after": "等等，", "source": "git:bc19257"}
 {"start": 1565.32, "pos": 5, "before": "的會把中", "from": "興", "to": "芯國際", "after": "也掐死嗎", "source": "git:bc19257"}
+{"start": 1913.01, "pos": 1, "before": "菜", "from": "肌", "to": "雞", "after": "中的菜肌", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
+{"start": 1913.01, "pos": 5, "before": "雞中的菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
+{"start": 1917.23, "pos": 3, "before": "推薦菜", "from": "肌", "to": "雞", "after": "入坑嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 1926.77, "pos": 8, "before": "們是人工", "from": "觀測說", "to": "關廁所", "after": "，", "source": "git:bc19257"}
 {"start": 1931.03, "pos": 10, "before": "很多是用", "from": "CFDI", "to": "CFD", "after": "交易的，", "source": "git:bc19257"}
+{"start": 1949.31, "pos": 6, "before": "真的是菜", "from": "肌", "to": "雞", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
+{"start": 1967.22, "pos": 1, "before": "菜", "from": "肌", "to": "雞", "after": "提問，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
+{"start": 1977.7, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "會選擇怎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
+{"start": 2101.68, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於ET", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2451.53, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大怎麼辦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

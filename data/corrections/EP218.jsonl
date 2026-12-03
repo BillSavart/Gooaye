@@ -1,5 +1,7 @@
 {"start": 1029.4, "pos": 2, "before": "一些", "from": "中", "to": "終", "after": "端商品開", "source": "git:bc19257"}
 {"start": 1244.52, "pos": 1, "before": "馬", "from": "斯", "to": "士", "after": "基跟你講", "source": "git:bc19257"}
+{"start": 1633.53, "pos": 0, "before": "", "from": "稱收", "to": "成熟", "after": "製程越來", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
+{"start": 1641.41, "pos": 2, "before": "因為", "from": "稱收", "to": "成熟", "after": "製程跟聯", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
 {"start": 1653.05, "pos": 10, "before": "講了這個", "from": "稱收", "to": "成熟", "after": "製程，", "source": "git:bc19257"}
 {"start": 1763.07, "pos": 2, "before": "英飛", "from": "，", "to": "凌", "after": "", "source": "git:bc19257"}
 {"start": 1763.31, "pos": 0, "before": "", "from": "林恩，", "to": "、恩", "after": "", "source": "git:bc19257"}
@@ -11,8 +13,13 @@
 {"start": 2461.61, "pos": 2, "before": "台股", "from": "2022年", "to": " 2020 年無腦噴", "after": "，", "source": "git:bc19257"}
 {"start": 2462.35, "pos": 0, "before": "", "from": "20", "to": "2020-2021 年", "after": "無腦噴，", "source": "git:bc19257"}
 {"start": 2515.21, "pos": 2, "before": "中環", "from": "跟萊", "to": " 、錸", "after": "德是熱門", "source": "git:bc19257"}
+{"start": 2596.92, "pos": 3, "before": "他說住", "from": "海", "to": "癌", "after": "大一家都", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2598.94, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大聲音常", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2613.42, "pos": 2, "before": "如果", "from": "海", "to": "癌", "after": "大太忙沒", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2679.42, "pos": 16, "before": "基材跟宏", "from": "傑", "to": "捷", "after": "科的後事", "source": "git:bc19257"}
+{"start": 2699.84, "pos": 8, "before": "基材跟宏", "from": "傑", "to": "捷", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 傑科，→捷科，; 宏傑科→宏捷科; 宏傑科，→宏捷科，"}
 {"start": 2703.25, "pos": 1, "before": "宏", "from": "傑", "to": "捷", "after": "科是做4", "source": "git:bc19257"}
+{"start": 2703.25, "pos": 8, "before": "做4G的", "from": "攝", "to": "射", "after": "頻元件代", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 2711.49, "pos": 3, "before": "然後跟", "from": "利基", "to": "立積", "after": "，", "source": "git:bc19257"}
 {"start": 2712.61, "pos": 2, "before": "不是", "from": "利基", "to": "力積", "after": "電，", "source": "git:bc19257"}
 {"start": 2713.37, "pos": 1, "before": "是", "from": "利基", "to": "立積", "after": "，", "source": "git:bc19257"}

@@ -1,7 +1,9 @@
+{"start": 59.57, "pos": 20, "before": "投資不在", "from": "骨骸", "to": "股海", "after": "茫茫。", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 226.76, "pos": 8, "before": "大家聊到", "from": "智盛", "to": "志聖", "after": "嘛，", "source": "git:d43172a"}
 {"start": 238.8, "pos": 11, "before": "一些這種", "from": "COAS", "to": "CoWoS", "after": "相關的訂", "source": "git:d43172a"}
 {"start": 760.54, "pos": 9, "before": "分享那個", "from": "自慎", "to": "志聖", "after": "的案子，", "source": "git:d43172a"}
 {"start": 953.6, "pos": 12, "before": "他去收購", "from": "Grok", "to": "Groq", "after": ",", "source": "git:d43172a"}
+{"start": 961.82, "pos": 3, "before": "有五種", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 981.76, "pos": 4, "before": "那現在我", "from": "prefer", "to": "prefill", "after": ",", "source": "git:d43172a"}
 {"start": 983.9, "pos": 0, "before": "", "from": "prefer", "to": "prefill", "after": "可能就是", "source": "git:d43172a"}
 {"start": 986.3, "pos": 13, "before": "就是有跟", "from": "Grok", "to": "Groq", "after": "合作的L", "source": "git:d43172a"}
@@ -14,5 +16,10 @@
 {"start": 1593.39, "pos": 6, "before": "可能就是", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:d43172a"}
 {"start": 1595.15, "pos": 2, "before": "只是", "from": "BRAKON", "to": "Broadcom", "after": "這邊的有", "source": "git:d43172a"}
 {"start": 1611.97, "pos": 0, "before": "", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:d43172a"}
+{"start": 1968.66, "pos": 3, "before": "那想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1971.42, "pos": 5, "before": "還有想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2263.76, "pos": 0, "before": "", "from": "NP", "to": "MP", "after": "等等的知", "source": "git:d43172a"}
 {"start": 2284.46, "pos": 1, "before": "那", "from": "NP", "to": "MP", "after": "就是說，", "source": "git:d43172a"}
+{"start": 2591.78, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2601.9, "pos": 2, "before": "感恩", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2602.94, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大尿尿不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -3,9 +3,17 @@
 {"start": 743.44, "pos": 61, "before": "一點，那", "from": "安芝普", "to": "恩智浦", "after": "跟英菲林", "source": "git:bc19257"}
 {"start": 772.35, "pos": 0, "before": "", "from": "GPT", "to": "IGBT", "after": "廠他們也", "source": "git:bc19257"}
 {"start": 999.53, "pos": 28, "before": "，像是在", "from": "COWAS", "to": "CoWoS", "after": "之外，在", "source": "git:bc19257"}
+{"start": 1007.15, "pos": 27, "before": "，像是在", "from": "COWAS", "to": "CoWoS", "after": "之外，在", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 在COWAS→在CoWoS"}
 {"start": 1181.54, "pos": 11, "before": "人在討論", "from": "CPU", "to": "CPO", "after": "", "source": "git:bc19257"}
 {"start": 1183.48, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "在過去幾", "source": "git:bc19257"}
 {"start": 1637.28, "pos": 9, "before": "7的那種", "from": "CPU", "to": "CPO", "after": "", "source": "git:bc19257"}
 {"start": 1800.45, "pos": 3, "before": "就像是", "from": "Panetti的", "to": "Palantir 的 ", "after": "Onto", "source": "git:bc19257"}
+{"start": 2211.12, "pos": 5, "before": "說別再叫", "from": "挨", "to": "癌", "after": "大了", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2213.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有看過", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2442.48, "pos": 7, "before": "叫做皮諾", "from": "球", "to": "丘", "after": "", "source": "git:bc19257"}
+{"start": 2576.66, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大我跟朋", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2588.84, "pos": 4, "before": "但他想聽", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2590.08, "pos": 5, "before": "的答案請", "from": "挨", "to": "癌", "after": "大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2591.38, "pos": 4, "before": "那另外請", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2597.82, "pos": 3, "before": "也祝福", "from": "挨", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2899.62, "pos": 10, "before": "薦電影日", "from": "曆", "to": "麗", "after": "", "source": "git:bc19257"}

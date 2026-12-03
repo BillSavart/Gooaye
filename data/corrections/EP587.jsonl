@@ -9,7 +9,9 @@
 {"start": 812.03, "pos": 0, "before": "", "from": "Overpass", "to": "OverPass", "after": "的這些線", "source": "git:a4277a0"}
 {"start": 860.83, "pos": 0, "before": "", "from": "安菲諾", "to": "Amphenol", "after": "的東西是", "source": "git:a4277a0"}
 {"start": 897.08, "pos": 7, "before": "是日本的", "from": "Nitobo", "to": "Nittobo", "after": ",", "source": "git:a4277a0"}
+{"start": 899.9, "pos": 3, "before": "那最近", "from": "Nitobo", "to": "Nittobo", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Nitobo→Nittobo"}
 {"start": 913.1, "pos": 6, "before": "都是使用", "from": "Qbook", "to": "Q布", "after": ",", "source": "git:a4277a0"}
+{"start": 915.96, "pos": 3, "before": "那因為", "from": "Nitobo", "to": "Nittobo", "after": "的Qgl", "source": "qwen:qwen/qwen3.8-27b", "note": "Nitobo→Nittobo"}
 {"start": 920.64, "pos": 4, "before": "也就是在", "from": "虛化城", "to": "旭化成", "after": "這裡，", "source": "git:a4277a0"}
 {"start": 927.24, "pos": 1, "before": "就", "from": "Nitobo", "to": "Nittobo", "after": "跟Asa", "source": "git:a4277a0"}
 {"start": 928.86, "pos": 8, "before": "子就要把", "from": "Nitobo", "to": "Nittobo", "after": "給丟掉，", "source": "git:a4277a0"}
@@ -21,9 +23,19 @@
 {"start": 1173.58, "pos": 6, "before": "然像他的", "from": "CX87", "to": "CX8", "after": ",", "source": "git:a4277a0"}
 {"start": 1187.68, "pos": 0, "before": "", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 1515.64, "pos": 5, "before": "後或者是", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:a4277a0"}
+{"start": 1532.14, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 1547.08, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1626.28, "pos": 2, "before": "像是", "from": "建設", "to": "健策", "after": "啊，", "source": "git:a4277a0"}
 {"start": 1631.34, "pos": 0, "before": "", "from": "太光店", "to": "台光電", "after": "啊，", "source": "git:a4277a0"}
+{"start": 1734.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大講這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1749.98, "pos": 3, "before": "奧萬大", "from": "股詳評", "to": "谷翔平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "大股詳評→大谷翔平; 股詳評→谷翔平"}
+{"start": 1751.28, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大推推，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1752.04, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大看好H", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1754.18, "pos": 3, "before": "上集聽", "from": "挨", "to": "癌", "after": "大說，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1763.7, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2293.36, "pos": 5, "before": "們去外帶", "from": "頂颱風", "to": "鼎泰豐", "after": "，", "source": "git:a4277a0"}
 {"start": 2294.44, "pos": 2, "before": "然後", "from": "頂颱風", "to": "鼎泰豐", "after": "盒子摩擦", "source": "git:a4277a0"}
 {"start": 2488.84, "pos": 10, "before": "那麼好的", "from": "central pay", "to": "Saint-Tropez", "after": ",", "source": "git:a4277a0"}
 {"start": 2932.74, "pos": 8, "before": "前直接拿", "from": "泥雞", "to": "妮姬", "after": "，", "source": "git:a4277a0"}
+{"start": 2943.64, "pos": 10, "before": "也有在玩", "from": "泥雞", "to": "妮姬", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}
+{"start": 2945.16, "pos": 4, "before": "他有那個", "from": "泥雞", "to": "妮姬", "after": "的角色，", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬; 泥雞的→妮姬的"}

@@ -1,7 +1,18 @@
 {"start": 719.85, "pos": 3, "before": "那這個", "from": "做燈", "to": "佐登", "after": "做美容的", "source": "git:bc19257"}
 {"start": 721.85, "pos": 1, "before": "那", "from": "利", "to": "麗", "after": "豐，", "source": "git:bc19257"}
 {"start": 997.95, "pos": 1, "before": "這", "from": "未", "to": "蔚", "after": "來他目前", "source": "git:bc19257"}
+{"start": 1619.99, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 1626.59, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1630.67, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1675.27, "pos": 10, "before": "報酬指數", "from": "，", "to": "還", "after": "", "source": "git:bc19257"}
 {"start": 1676.51, "pos": 0, "before": "", "from": "來殺", "to": "是啥", "after": "小的，", "source": "git:bc19257"}
+{"start": 1870.52, "pos": 8, "before": "偶然聽了", "from": "Aida", "to": "癌大", "after": "你的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你"}
+{"start": 1877.04, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": "因為你給", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 1905.0, "pos": 5, "before": "星大推股", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
+{"start": 1906.46, "pos": 4, "before": "自從追完", "from": "Aida", "to": "癌大", "after": "所有節目", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1913.56, "pos": 9, "before": "ida以", "from": "備用", "to": "被動", "after": "投資來說", "source": "git:bc19257"}
+{"start": 1913.56, "pos": 4, "before": "他說請問", "from": "Aida", "to": "癌大", "after": "以被動投", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 1923.26, "pos": 3, "before": "謝謝股", "from": "Aida", "to": "癌大", "after": "好節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2270.42, "pos": 6, "before": "一推薦聽", "from": "古來", "to": "股癌", "after": "後，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2271.74, "pos": 3, "before": "每天聽", "from": "古來", "to": "股癌", "after": "的時間比", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2349.9, "pos": 0, "before": "", "from": "家", "to": "嘉", "after": "信的就是", "source": "git:bc19257"}

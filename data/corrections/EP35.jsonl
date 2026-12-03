@@ -1,7 +1,15 @@
 {"start": 0.4, "pos": 123, "before": "會要跑去", "from": "豪斯", "to": "好市", "after": "多一趟，", "source": "git:bc19257"}
+{"start": 0.4, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 39.26, "pos": 33, "before": "你介紹的", "from": "MULA", "to": "Miula", "after": "我都快聽", "source": "git:bc19257"}
 {"start": 39.26, "pos": 70, "before": "不要再聽", "from": "MULA", "to": "Miula", "after": "了，", "source": "git:bc19257"}
+{"start": 50.22, "pos": 5, "before": "大家講到", "from": "MULA", "to": "Miula", "after": "也蠻有意", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula"}
+{"start": 50.22, "pos": 19, "before": "的，因為", "from": "MULA", "to": "Miula", "after": "其實我覺", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula"}
+{"start": 79.2, "pos": 1, "before": "那", "from": "MULA", "to": "Miula", "after": "的業配呢", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula; MULA的→Miula的"}
+{"start": 89.32, "pos": 32, "before": "然後灌到", "from": "MULA", "to": "Miula", "after": "這邊去，", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula; MULA的→Miula的"}
+{"start": 89.32, "pos": 52, "before": "呢，就是", "from": "MULA", "to": "Miula", "after": "的節目從", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula; MULA的→Miula的"}
+{"start": 154.58, "pos": 33, "before": "可以分享", "from": "Mula", "to": "Miula", "after": "的東西給", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 215.68, "pos": 14, "before": "人進來，", "from": "MULA", "to": "Miula", "after": "可以帶著", "source": "git:bc19257"}
+{"start": 222.58, "pos": 8, "before": "他人看到", "from": "MULA", "to": "Miula", "after": "的經驗之", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula; MULA的→Miula的"}
 {"start": 257.37, "pos": 52, "before": "前面講的", "from": "MULA", "to": "Miula", "after": "就在裡面", "source": "git:bc19257"}
 {"start": 523.98, "pos": 14, "before": "ear,", "from": "YOI", "to": "YoY", "after": "是，", "source": "git:bc19257"}
 {"start": 529.12, "pos": 7, "before": "是講說，", "from": "事", "to": "失", "after": "業人口很", "source": "git:bc19257"}
@@ -19,6 +27,7 @@
 {"start": 1853.69, "pos": 0, "before": "", "from": "新", "to": "星", "after": "宇真的像", "source": "git:bc19257"}
 {"start": 1917.19, "pos": 1, "before": "那", "from": "新", "to": "星", "after": "宇航空，", "source": "git:bc19257"}
 {"start": 1918.69, "pos": 0, "before": "", "from": "新", "to": "星", "after": "宇航空飛", "source": "git:bc19257"}
+{"start": 1940.43, "pos": 9, "before": "朋友有在", "from": "新", "to": "星", "after": "宇裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 1978.23, "pos": 9, "before": "你對於學", "from": "代", "to": "貸", "after": "的看法，", "source": "git:bc19257"}
 {"start": 1981.71, "pos": 2, "before": "有學", "from": "代", "to": "貸", "after": "，", "source": "git:bc19257"}
 {"start": 1982.29, "pos": 3, "before": "在想學", "from": "代", "to": "貸", "after": "應該要一", "source": "git:bc19257"}

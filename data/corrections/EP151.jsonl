@@ -1,7 +1,14 @@
 {"start": 66.26, "pos": 25, "before": "跟芬蘭的", "from": "4KIND", "to": "Fourkind", "after": "認知服務", "source": "git:bc19257"}
 {"start": 653.5, "pos": 10, "before": "邊有這種", "from": "錠毛", "to": "定錨", "after": "站長這種", "source": "git:bc19257"}
+{"start": 1491.88, "pos": 10, "before": "持股富邦", "from": "煤", "to": "媒", "after": "以及航運", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}
+{"start": 1501.34, "pos": 2, "before": "富邦", "from": "煤", "to": "媒", "after": "是我的持", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}
+{"start": 1512.82, "pos": 7, "before": "ES富邦", "from": "煤", "to": "媒", "after": "那華碩嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}
+{"start": 1533.38, "pos": 10, "before": "有像富邦", "from": "煤", "to": "媒", "after": "這麼滋潤", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}
 {"start": 1648.58, "pos": 4, "before": "然後這個", "from": "乙", "to": "以", "after": "星航運，", "source": "git:bc19257"}
+{"start": 1695.6, "pos": 3, "before": "他這個", "from": "AIDA", "to": "癌大", "after": "你沒有上", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; 個AIDA→個癌大; 這個AIDA→這個癌大"}
 {"start": 1710.12, "pos": 9, "before": "那個財報", "from": "局的", "to": "狗", "after": "創辦人J", "source": "git:bc19257"}
 {"start": 1710.12, "pos": 13, "before": "狗創辦人", "from": "", "to": " ", "after": "Jeff", "source": "git:bc19257"}
+{"start": 1851.33, "pos": 12, "before": "個車用跟", "from": "瓶蓋", "to": "蘋概", "after": "的風險，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1863.71, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2369.42, "pos": 1, "before": "用", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 2442.09, "pos": 2, "before": "這種", "from": "正經", "to": "證金", "after": "公司，", "source": "git:bc19257"}

@@ -8,7 +8,9 @@
 {"start": 1820.31, "pos": 5, "before": "去查一下", "from": "臨近", "to": "稜鏡", "after": "計劃，", "source": "git:bc19257"}
 {"start": 1827.95, "pos": 6, "before": "爆出一個", "from": "臨近", "to": "稜鏡", "after": "計劃，", "source": "git:bc19257"}
 {"start": 1979.38, "pos": 6, "before": "在多一個", "from": "新", "to": "星", "after": "宇航空，", "source": "git:bc19257"}
+{"start": 1983.28, "pos": 0, "before": "", "from": "新", "to": "星", "after": "宇，", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 2012.46, "pos": 7, "before": "想到就寶", "from": "城", "to": "成", "after": "，", "source": "git:bc19257"}
+{"start": 2014.64, "pos": 3, "before": "但是寶", "from": "城", "to": "成", "after": "最近又有", "source": "qwen:qwen/qwen3.8-27b", "note": "寶城→寶成"}
 {"start": 2130.29, "pos": 0, "before": "", "from": "隱隱良", "to": "尹衍樑", "after": "良，", "source": "git:bc19257"}
 {"start": 2146.25, "pos": 6, "before": "買那個潤", "from": "太泉", "to": "泰全", "after": "，", "source": "git:bc19257"}
 {"start": 2147.35, "pos": 1, "before": "潤", "from": "太鑫", "to": "泰新", "after": "，", "source": "git:bc19257"}

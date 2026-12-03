@@ -3,3 +3,6 @@
 {"start": 622.9, "pos": 4, "before": "大概只有", "from": "2022", "to": "2020", "after": "年是輸的", "source": "git:bc19257"}
 {"start": 681.12, "pos": 4, "before": "就是標普", "from": "不敗", "to": "500", "after": "，", "source": "git:bc19257"}
 {"start": 956.98, "pos": 4, "before": "要200", "from": "塊", "to": "%", "after": "，", "source": "git:bc19257"}
+{"start": 1741.52, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1743.56, "pos": 2, "before": "懇請", "from": "挨", "to": "癌", "after": "大繼續製", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1769.14, "pos": 2, "before": "魏哲", "from": "嘉", "to": "家", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}

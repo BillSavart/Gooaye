@@ -1,3 +1,15 @@
 {"start": 263.68, "pos": 57, "before": "啊，是去", "from": "Central Press", "to": "Saint-Tropez", "after": "開遊艇，", "source": "git:bc19257"}
+{"start": 1016.77, "pos": 5, "before": "亞馬遜是", "from": "Tranium", "to": "Trainium", "after": "跟Inf", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium; 是Tranium→是Trainium"}
+{"start": 1018.49, "pos": 12, "before": "vel跟", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip"}
 {"start": 1292.28, "pos": 0, "before": "", "from": "換肉", "to": "ROI", "after": "就可以全", "source": "git:bc19257"}
+{"start": 1565.68, "pos": 4, "before": "3533", "from": "佳", "to": "嘉", "after": "澤，", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 佳澤，→嘉澤，"}
+{"start": 1713.28, "pos": 5, "before": "後可以請", "from": "AIDA", "to": "癌大", "after": "祝女友斐", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
+{"start": 1718.96, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1790.61, "pos": 5, "before": "為我看到", "from": "Many", "to": "Manny", "after": "又在吹原", "source": "git:bc19257"}
+{"start": 1883.14, "pos": 6, "before": "開始就是", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 2033.51, "pos": 2, "before": "他說", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2068.45, "pos": 3, "before": "那請問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2072.33, "pos": 2, "before": "原來", "from": "挨", "to": "癌", "after": "大一直在", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2077.69, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2078.63, "pos": 14, "before": "猛男看到", "from": "挨", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2084.57, "pos": 1, "before": "有", "from": "挨", "to": "癌", "after": "大的十分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

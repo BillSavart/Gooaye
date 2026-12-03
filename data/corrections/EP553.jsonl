@@ -8,4 +8,5 @@
 {"start": 1500.34, "pos": 7, "before": "的GB的", "from": "REG", "to": "Rack", "after": "數在今年", "source": "git:a4277a0"}
 {"start": 1520.4, "pos": 5, "before": "意到說在", "from": "ODN", "to": "ODM", "after": "這邊的產", "source": "git:a4277a0"}
 {"start": 1542.24, "pos": 4, "before": "就是說在", "from": "Cohoss", "to": "CoWoS", "after": "這邊還是", "source": "git:a4277a0"}
+{"start": 1609.64, "pos": 2, "before": "這個", "from": "COWAS", "to": "CoWoS", "after": "的數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 2039.05, "pos": 2, "before": "南屯", "from": "客家宴", "to": "柯佳嬿", "after": "，", "source": "git:a4277a0"}

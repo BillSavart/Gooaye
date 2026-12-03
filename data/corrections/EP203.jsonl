@@ -1,3 +1,19 @@
 {"start": 1174.91, "pos": 5, "before": "我們這種", "from": "Nord跟", "to": "NOR 跟 ", "after": "NAND", "source": "git:bc19257"}
 {"start": 1386.81, "pos": 0, "before": "", "from": "臺耀", "to": "台燿", "after": "，", "source": "git:bc19257"}
 {"start": 1506.17, "pos": 9, "before": "n下面的", "from": "KyperSystems", "to": "Kuiper Systems", "after": ",", "source": "git:bc19257"}
+{"start": 1564.69, "pos": 4, "before": "他說請教", "from": "挨", "to": "癌", "after": "大全職新", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1567.67, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1597.57, "pos": 3, "before": "之前聽", "from": "挨", "to": "癌", "after": "大說過，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1618.79, "pos": 3, "before": "那請教", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1623.49, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2048.29, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2069.07, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2081.31, "pos": 4, "before": "想問問看", "from": "海", "to": "癌", "after": "大技術分", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2092.71, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2442.59, "pos": 6, "before": "要先感恩", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2443.57, "pos": 2, "before": "讚嘆", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2444.17, "pos": 1, "before": "鼓", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2470.47, "pos": 11, "before": "題想請教", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2483.49, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大跳空缺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2488.31, "pos": 4, "before": "再次感恩", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2489.25, "pos": 2, "before": "讚嘆", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

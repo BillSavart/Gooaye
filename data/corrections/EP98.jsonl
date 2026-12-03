@@ -3,6 +3,11 @@
 {"start": 119.2, "pos": 0, "before": "", "from": "A Nero", "to": "Anel 360", "after": " 那個也", "source": "git:bc19257"}
 {"start": 209.04, "pos": 1, "before": "那", "from": "Alivedici", "to": "Arrivederci", "after": "就單純的", "source": "git:bc19257"}
 {"start": 271.68, "pos": 3, "before": "或是講", "from": "Alleveteci", "to": "Arrivederci", "after": "", "source": "git:bc19257"}
+{"start": 572.82, "pos": 6, "before": "來你也會", "from": "找蟹", "to": "早洩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
+{"start": 575.12, "pos": 13, "before": "urry", "from": "找蟹", "to": "早洩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
+{"start": 624.44, "pos": 0, "before": "", "from": "卡山卓", "to": "Cassandra", "after": "博士", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
 {"start": 759.69, "pos": 2, "before": "因為", "from": "捕風", "to": "卜蜂", "after": "在前陣子", "source": "git:bc19257"}
 {"start": 1664.2, "pos": 5, "before": "是一個是", "from": "TC-TZF", "to": "TCEZF", "after": "", "source": "git:bc19257"}
 {"start": 1670.3, "pos": 1, "before": "那", "from": "TC-TZF", "to": "TCEZF", "after": "就是一個", "source": "git:bc19257"}
+{"start": 1740.83, "pos": 2, "before": "就是", "from": "Paliton", "to": "Peloton", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
+{"start": 1874.29, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "製作", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

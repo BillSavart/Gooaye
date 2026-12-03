@@ -10,15 +10,21 @@
 {"start": 1227.85, "pos": 2, "before": "因為", "from": "COWAS", "to": "CoWoS", "after": "是供不應", "source": "git:bc19257"}
 {"start": 1229.31, "pos": 0, "before": "", "from": "COWAS", "to": "CoWoS", "after": "可能到明", "source": "git:bc19257"}
 {"start": 1229.31, "pos": 9, "before": "可能到明", "from": "天", "to": "年", "after": "底，", "source": "git:bc19257"}
+{"start": 1240.77, "pos": 4, "before": "然後除了", "from": "COWAS", "to": "CoWoS", "after": "之外，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1317.34, "pos": 4, "before": "人家會有", "from": "Candide", "to": "砍單", "after": "的狀況出", "source": "git:bc19257"}
+{"start": 1319.6, "pos": 3, "before": "也就算", "from": "COWAS", "to": "CoWoS", "after": "明年，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 1331.32, "pos": 3, "before": "所以在", "from": "COWAS", "to": "CoWoS", "after": "的下一波", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 在COWAS→在CoWoS"}
 {"start": 1379.5, "pos": 10, "before": "Base", "from": "大一下", "to": " die", "after": "，", "source": "git:bc19257"}
 {"start": 1389.26, "pos": 9, "before": "tel的", "from": "Luna", "to": "Lunar", "after": " Lak", "source": "git:bc19257"}
 {"start": 1481.98, "pos": 6, "before": "按照它的", "from": "4PE", "to": "Forward PE", "after": " Rat", "source": "git:bc19257"}
 {"start": 1606.06, "pos": 8, "before": "注意財富", "from": "消贏", "to": "效應", "after": "的問題，", "source": "git:bc19257"}
 {"start": 1806.4, "pos": 12, "before": "ing ", "from": "New", "to": "Gnu", "after": "的歌嗎", "source": "git:bc19257"}
 {"start": 1822.04, "pos": 0, "before": "", "from": "金口裡", "to": "井口理", "after": "的聲音", "source": "git:bc19257"}
+{"start": 1942.36, "pos": 2, "before": "然後", "from": "Panty", "to": "Palantir", "after": "也是上漲", "source": "qwen:qwen/qwen3.8-27b", "note": "Panty→Palantir"}
 {"start": 2296.34, "pos": 0, "before": "", "from": "Max", "to": "Mads", "after": " Mik", "source": "git:bc19257"}
+{"start": 2971.39, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大是小師", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2973.49, "pos": 0, "before": "", "from": "玩火俠", "to": "活俠傳", "after": "一週目", "source": "git:bc19257"}
+{"start": 2976.71, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大比較喜", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2977.99, "pos": 3, "before": "師妹龍", "from": "香", "to": "湘", "after": "師傅", "source": "git:bc19257"}
 {"start": 2979.59, "pos": 0, "before": "", "from": "空童四書", "to": "崆峒四姝", "after": "", "source": "git:bc19257"}
 {"start": 3023.66, "pos": 3, "before": "那個上", "from": "觀影", "to": "官螢", "after": "", "source": "git:bc19257"}

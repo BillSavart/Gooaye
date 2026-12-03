@@ -1,17 +1,29 @@
 {"start": 0.0, "pos": 19, "before": "節目由米", "from": "紅", "to": "鴻", "after": "生醫贊助", "source": "git:bc19257"}
+{"start": 11.04, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "生醫全新", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻; 紅生醫→鴻生醫"}
+{"start": 16.52, "pos": 18, "before": "好評，米", "from": "紅", "to": "鴻", "after": "生醫再度", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻; 紅生醫→鴻生醫"}
 {"start": 33.22, "pos": 9, "before": "濃縮南非", "from": "最邪、相聲", "to": "醉茄、西洋參", "after": "與人聲，", "source": "git:bc19257"}
 {"start": 33.22, "pos": 17, "before": "洋參與人", "from": "聲", "to": "參", "after": "，一包就", "source": "git:bc19257"}
+{"start": 79.04, "pos": 2, "before": "那米", "from": "紅", "to": "鴻", "after": "這次改版", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
+{"start": 83.72, "pos": 11, "before": "給長期米", "from": "紅", "to": "鴻", "after": "的粉絲。", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 853.36, "pos": 2, "before": "就是", "from": "OEM", "to": "OAM", "after": ",", "source": "git:bc19257"}
 {"start": 859.76, "pos": 4, "before": "應該也是", "from": "微", "to": "緯", "after": "創做的啦", "source": "git:bc19257"}
 {"start": 862.5, "pos": 2, "before": "所以", "from": "微", "to": "緯", "after": "創你就發", "source": "git:bc19257"}
 {"start": 961.03, "pos": 13, "before": "re他的", "from": "co-op", "to": "CoWoS", "after": " ups", "source": "git:bc19257"}
+{"start": 986.79, "pos": 0, "before": "", "from": "惠", "to": "輝", "after": "達大概是", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
 {"start": 991.65, "pos": 1, "before": "跟", "from": "M-CORE", "to": "Amkor", "after": "的一部分", "source": "git:bc19257"}
+{"start": 993.11, "pos": 2, "before": "所以", "from": "惠", "to": "輝", "after": "達直接拿", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
 {"start": 1005.28, "pos": 0, "before": "", "from": "L-CHIP", "to": "Alchip", "after": ",", "source": "git:bc19257"}
+{"start": 1050.04, "pos": 6, "before": "差不多是", "from": "揮打", "to": "輝達", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1065.84, "pos": 3, "before": "所以像", "from": "揮打", "to": "輝達", "after": "的數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1089.29, "pos": 2, "before": "這個", "from": "揮打", "to": "輝達", "after": "的股票很", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1307.45, "pos": 6, "before": "一些可能", "from": "IPC制裁", "to": "IP 智財", "after": "公司，", "source": "git:bc19257"}
 {"start": 1406.52, "pos": 12, "before": "一些人的", "from": "能耗", "to": " know-how", "after": "，", "source": "git:bc19257"}
 {"start": 1677.44, "pos": 5, "before": "愛說謊的", "from": "未報", "to": "偽爸", "after": "，", "source": "git:bc19257"}
 {"start": 1811.15, "pos": 7, "before": "這個海倫", "from": "先弄師", "to": "仙度絲", "after": "，", "source": "git:bc19257"}
 {"start": 2042.46, "pos": 0, "before": "", "from": "姓竹緯", "to": "新竹瑋", "after": "，", "source": "git:bc19257"}
 {"start": 2043.08, "pos": 0, "before": "", "from": "德永生", "to": "曾竹緯", "after": "，", "source": "git:bc19257"}
+{"start": 2057.8, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2071.91, "pos": 4, "before": "很純血的", "from": "架頭", "to": "價投", "after": "仔啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2429.9, "pos": 6, "before": "就是那種", "from": "瘤皮物質", "to": "流痞無恥", "after": "，", "source": "git:bc19257"}
 {"start": 2431.16, "pos": 6, "before": "話我們講", "from": "瘤皮物質", "to": "流痞無恥", "after": "，", "source": "git:bc19257"}
+{"start": 2864.85, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}

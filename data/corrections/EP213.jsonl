@@ -2,6 +2,7 @@
 {"start": 771.36, "pos": 8, "before": "變德國的", "from": "Celtronic", "to": "Siltronic", "after": "", "source": "git:bc19257"}
 {"start": 773.22, "pos": 3, "before": "他去變", "from": "矽", "to": "世", "after": "創", "source": "git:bc19257"}
 {"start": 799.72, "pos": 2, "before": "然後", "from": "IIVI", "to": "II-VI", "after": "這家公司", "source": "git:bc19257"}
+{"start": 819.4, "pos": 7, "before": "說他並的", "from": "Celtronic", "to": "Siltronic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Celtronic→Siltronic; 的Celtronic→的Siltronic"}
 {"start": 869.35, "pos": 2, "before": "根據", "from": "Tranforce", "to": "TrendForce", "after": "的調查", "source": "git:bc19257"}
 {"start": 893.23, "pos": 5, "before": "來就是華", "from": "為", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 893.93, "pos": 0, "before": "", "from": "華興", "to": "新", "after": "科華興科", "source": "git:bc19257"}
@@ -16,6 +17,15 @@
 {"start": 1265.77, "pos": 3, "before": "一個是", "from": "翼", "to": "億", "after": "光", "source": "git:bc19257"}
 {"start": 1339.99, "pos": 2, "before": "就是", "from": "Kree", "to": "Cree", "after": " LED", "source": "git:bc19257"}
 {"start": 1341.35, "pos": 0, "before": "", "from": "Kree", "to": "Cree", "after": "", "source": "git:bc19257"}
+{"start": 1347.95, "pos": 17, "before": "前就叫做", "from": "Kree", "to": "Cree", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Kree→Cree"}
+{"start": 1350.91, "pos": 0, "before": "", "from": "Kree", "to": "Cree", "after": "最早是一", "source": "qwen:qwen/qwen3.8-27b", "note": "Kree→Cree"}
+{"start": 1364.55, "pos": 8, "before": "不是買到", "from": "Kree", "to": "Cree", "after": "的LED", "source": "qwen:qwen/qwen3.8-27b", "note": "Kree→Cree"}
+{"start": 1366.23, "pos": 0, "before": "", "from": "Kree", "to": "Cree", "after": "的LED", "source": "qwen:qwen/qwen3.8-27b", "note": "Kree→Cree"}
+{"start": 1370.83, "pos": 1, "before": "那", "from": "Kree", "to": "Cree", "after": "的LED", "source": "qwen:qwen/qwen3.8-27b", "note": "Kree→Cree"}
+{"start": 1432.71, "pos": 3, "before": "那想問", "from": "海", "to": "癌", "after": "大怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1526.51, "pos": 4, "before": "有些在做", "from": "架頭", "to": "價投", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
+{"start": 1561.27, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 1594.01, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "也祝福您", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1604.53, "pos": 12, "before": "tly跟", "from": "Cloudfare", "to": "Cloudflare", "after": "的時候", "source": "git:bc19257"}
 {"start": 1787.05, "pos": 2, "before": "雖然", "from": "Calfair", "to": "Cloudflare", "after": "最近也下", "source": "git:bc19257"}
 {"start": 1829.84, "pos": 6, "before": "問愛達對", "from": "原態", "to": "元太", "after": "電子紙的", "source": "git:bc19257"}
@@ -27,8 +37,19 @@
 {"start": 2074.47, "pos": 0, "before": "", "from": "打抗", "to": "達康", "after": "泡沫", "source": "git:bc19257"}
 {"start": 2275.15, "pos": 2, "before": "你就", "from": "now", "to": "孬", "after": "", "source": "git:bc19257"}
 {"start": 2301.85, "pos": 5, "before": "面有位大", "from": "股詳評", "to": "谷翔平", "after": "的師傅", "source": "git:bc19257"}
+{"start": 2391.93, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大好五星", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2393.71, "pos": 3, "before": "每集聽", "from": "挨", "to": "癌", "after": "大pod", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2397.15, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大有推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2450.1, "pos": 3, "before": "華爾街", "from": "建文", "to": "見聞", "after": "", "source": "git:bc19257"}
 {"start": 2451.0, "pos": 3, "before": "華爾街", "from": "建文", "to": "見聞", "after": "是中國這", "source": "git:bc19257"}
+{"start": 2614.94, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2635.12, "pos": 3, "before": "除了聽", "from": "挨", "to": "癌", "after": "大節目培", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2644.18, "pos": 4, "before": "萬分感謝", "from": "挨", "to": "癌", "after": "大無私的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2646.72, "pos": 3, "before": "節目中", "from": "挨", "to": "癌", "after": "大也有分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2648.66, "pos": 0, "before": "", "from": "Catalyst", "to": "Cash", "after": "", "source": "git:bc19257"}
 {"start": 2649.0, "pos": 0, "before": "", "from": "Cash ", "to": "", "after": "Drag", "source": "git:bc19257"}
+{"start": 2683.16, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2691.52, "pos": 6, "before": "也有聽到", "from": "挨", "to": "癌", "after": "大幫小孩", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2694.26, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大來說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2700.9, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大祝股還", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2851.34, "pos": 0, "before": "", "from": "Harmony Max", "to": "Howard Marks", "after": "的Mem", "source": "git:bc19257"}

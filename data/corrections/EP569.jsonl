@@ -1,6 +1,7 @@
 {"start": 70.56, "pos": 11, "before": "開了卡米", "from": "蒂", "to": "地", "after": "的股東會", "source": "git:a4277a0"}
 {"start": 203.78, "pos": 47, "before": "藝人像是", "from": "Belle", "to": "Bill", "after": " Bur", "source": "git:a4277a0"}
 {"start": 961.5, "pos": 3, "before": "應該是", "from": "Bisite", "to": "Buy-side", "after": "或是一些", "source": "git:a4277a0"}
+{"start": 976.22, "pos": 10, "before": "伺服器的", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,; 的RAC,→的Rack,; 的RAC→的Rack"}
 {"start": 1113.7, "pos": 14, "before": "上都有華", "from": "晨", "to": "城", "after": "，", "source": "git:a4277a0"}
 {"start": 1167.34, "pos": 7, "before": "有拉這個", "from": "紅白", "to": "鴻佰", "after": "，", "source": "git:a4277a0"}
 {"start": 1169.44, "pos": 0, "before": "", "from": "Ingresses", "to": "Ingrasys", "after": "跟鴻海進", "source": "git:a4277a0"}
@@ -8,5 +9,11 @@
 {"start": 1384.63, "pos": 3, "before": "以英飛", "from": "聯", "to": "凌", "after": "來講，", "source": "git:a4277a0"}
 {"start": 1431.1, "pos": 8, "before": "也是有做", "from": "powerwhip", "to": "Power Whip", "after": ",", "source": "git:a4277a0"}
 {"start": 1434.38, "pos": 4, "before": "就是電源", "from": "邊", "to": "鞭", "after": "，", "source": "git:a4277a0"}
+{"start": 1895.21, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
+{"start": 1895.81, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2702.14, "pos": 7, "before": "體的整個", "from": "Kager", "to": "CAGR", "after": "五年的一", "source": "git:a4277a0"}
+{"start": 2727.02, "pos": 4, "before": "就是反正", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 2742.94, "pos": 2, "before": "很多", "from": "受", "to": "壽", "after": "險在賣東", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 2753.22, "pos": 5, "before": "是說就當", "from": "受", "to": "壽", "after": "險這樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 2777.4, "pos": 5, "before": "望可以借", "from": "AIDA", "to": "癌大", "after": "的能量，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 3033.14, "pos": 6, "before": "說什麼豬", "from": "食", "to": "屎", "after": "屋，", "source": "git:a4277a0"}

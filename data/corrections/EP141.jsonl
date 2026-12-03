@@ -11,6 +11,7 @@
 {"start": 1087.11, "pos": 2, "before": "像是", "from": "Monich Public", "to": "Mohnish Pabrai", "after": ",", "source": "git:bc19257"}
 {"start": 1161.19, "pos": 0, "before": "", "from": "實戰案", "to": "13F 報告", "after": "的報告盡", "source": "git:bc19257"}
 {"start": 1165.91, "pos": 10, "before": "ael ", "from": "Bray", "to": "Burry", "after": "之所以叫", "source": "git:bc19257"}
+{"start": 1165.91, "pos": 19, "before": "之所以叫", "from": "卡山卓", "to": "Cassandra", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
 {"start": 1212.71, "pos": 10, "before": "時空這個", "from": "刺激防彈", "to": "次級房貸", "after": "還來的可", "source": "git:bc19257"}
 {"start": 1249.93, "pos": 10, "before": "今天講說", "from": "泰國", "to": "台股", "after": "要崩盤，", "source": "git:bc19257"}
 {"start": 1319.88, "pos": 4, "before": "就是這兩", "from": "隻表底", "to": "支標的", "after": "，", "source": "git:bc19257"}
@@ -22,6 +23,8 @@
 {"start": 1545.54, "pos": 0, "before": "", "from": "四直", "to": "市值", "after": "型大盤E", "source": "git:bc19257"}
 {"start": 1545.54, "pos": 13, "before": "好處就是", "from": "太弱流", "to": "汰弱留", "after": "強，", "source": "git:bc19257"}
 {"start": 1628.3, "pos": 7, "before": "接買大盤", "from": "40", "to": "市值", "after": "型ETF", "source": "git:bc19257"}
+{"start": 1731.6, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大五星吹", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1747.42, "pos": 5, "before": "好險聽了", "from": "挨", "to": "癌", "after": "大的告誡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2260.2, "pos": 2, "before": "就是", "from": "付", "to": "複", "after": "委託他要", "source": "git:bc19257"}
 {"start": 2260.2, "pos": 10, "before": "要注意低", "from": "銷", "to": "消", "after": "，", "source": "git:bc19257"}
 {"start": 2262.5, "pos": 10, "before": "注意到低", "from": "銷", "to": "消", "after": "這件事情", "source": "git:bc19257"}

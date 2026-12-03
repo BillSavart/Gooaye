@@ -18,6 +18,7 @@
 {"start": 1698.31, "pos": 9, "before": "好媽子，", "from": "伊朗", "to": "Elon ", "after": "要打火箭", "source": "git:a4277a0"}
 {"start": 1915.16, "pos": 10, "before": "7，膽大", "from": "，膽", "to": "黨", "after": "大膽，膽", "source": "git:a4277a0"}
 {"start": 1915.16, "pos": 16, "before": "膽，膽大", "from": "膽", "to": "黨", "after": "", "source": "git:a4277a0"}
+{"start": 1949.96, "pos": 36, "before": "砍倉變成", "from": "架頭", "to": "價投", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 1975.15, "pos": 15, "before": "麼說服老", "from": "九", "to": "韭菜", "after": "", "source": "git:a4277a0"}
 {"start": 1978.27, "pos": 0, "before": "", "from": "夢光", "to": "、孟恭", "after": "安，有同", "source": "git:a4277a0"}
 {"start": 2009.61, "pos": 8, "before": "沒多久，", "from": "金", "to": "京", "after": "華城案就", "source": "git:a4277a0"}
@@ -27,6 +28,9 @@
 {"start": 2096.24, "pos": 23, "before": "比較偏向", "from": "Dial", "to": "Data", "after": " Cen", "source": "git:a4277a0"}
 {"start": 2126.24, "pos": 8, "before": "太一樣，", "from": "Pratio", "to": "P/E ratio", "after": "的乘數也", "source": "git:a4277a0"}
 {"start": 2260.48, "pos": 8, "before": "趕快去看", "from": "Dualipa", "to": "Dua Lipa", "after": " Tin", "source": "git:a4277a0"}
+{"start": 2265.76, "pos": 16, "before": "，為了抽", "from": "挨", "to": "癌", "after": "大的電玩", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2279.22, "pos": 2, "before": "還望", "from": "挨", "to": "癌", "after": "大評分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2280.4, "pos": 14, "before": "就可以讓", "from": "挨", "to": "癌", "after": "大兌現抽", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2960.8, "pos": 9, "before": "有八成是", "from": "全職", "to": "權值", "after": "，兩成小", "source": "git:a4277a0"}
 {"start": 3006.3, "pos": 2, "before": "那種", "from": "全職", "to": "權值", "after": "ETF，", "source": "git:a4277a0"}
 {"start": 3012.12, "pos": 28, "before": "算你是挑", "from": "全職", "to": "權值", "after": "股，你要", "source": "git:a4277a0"}

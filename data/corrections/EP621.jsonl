@@ -1,5 +1,11 @@
+{"start": 0.05, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌，我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 45.83, "pos": 31, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
+{"start": 164.13, "pos": 1, "before": "跟", "from": "Grak", "to": "Grok", "after": "的這個，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
 {"start": 475.99, "pos": 10, "before": "一些小鬼", "from": "谷", "to": "股", "after": "的組合，", "source": "git:d43172a"}
+{"start": 1159.16, "pos": 6, "before": "是在小鬼", "from": "谷", "to": "股", "after": "這邊呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 1162.18, "pos": 7, "before": "往的小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1501.79, "pos": 5, "before": "個今年小", "from": "股", "to": "鬼", "after": "股的表現", "source": "git:d43172a"}
+{"start": 1551.75, "pos": 5, "before": "像有一些", "from": "架頭", "to": "價投", "after": "窄，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 1625.63, "pos": 4, "before": "在這個小", "from": "哥哥", "to": "鬼股", "after": "部分呢，", "source": "git:d43172a"}
 {"start": 1817.75, "pos": 2, "before": "我是", "from": "來", "to": "癌", "after": "大多年的", "source": "git:d43172a"}
 {"start": 1852.99, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "git:d43172a"}

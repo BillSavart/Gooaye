@@ -1,5 +1,9 @@
 {"start": 256.24, "pos": 28, "before": "非常感謝", "from": "TZBag", "to": "Tizzy Bac", "after": "", "source": "git:a4277a0"}
 {"start": 261.96, "pos": 3, "before": "的鼓手", "from": "千元", "to": "前源", "after": "老師，就", "source": "git:a4277a0"}
+{"start": 268.58, "pos": 53, "before": "好看，那", "from": "TZBag", "to": "Tizzy Bac", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
+{"start": 275.7, "pos": 41, "before": "長大，但", "from": "TZBag", "to": "Tizzy Bac", "after": "真的是陪", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
+{"start": 283.0, "pos": 5, "before": "從小就看", "from": "TZBag", "to": "Tizzy Bac", "after": "看到大，", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
+{"start": 283.0, "pos": 37, "before": "部分都是", "from": "TZBag", "to": "Tizzy Bac", "after": "，不然說", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
 {"start": 406.72, "pos": 22, "before": "貝斯手哲", "from": "宇", "to": "毓", "after": "，", "source": "git:a4277a0"}
 {"start": 410.86, "pos": 29, "before": "來那個哲", "from": "宇", "to": "毓", "after": "就過世了", "source": "git:a4277a0"}
 {"start": 419.22, "pos": 5, "before": "以很感謝", "from": "TZBAG", "to": "Tizzy Bac", "after": "，很感謝", "source": "git:a4277a0"}
@@ -26,9 +30,19 @@
 {"start": 1185.15, "pos": 27, "before": "架，那空", "from": "吧", "to": "巴", "after": "可能甚至", "source": "git:a4277a0"}
 {"start": 1199.43, "pos": 47, "before": "就轉去空", "from": "吧", "to": "巴", "after": "", "source": "git:a4277a0"}
 {"start": 1236.07, "pos": 36, "before": "787跟", "from": "717X", "to": "777X", "after": "", "source": "git:a4277a0"}
+{"start": 1503.65, "pos": 5, "before": "OEN、", "from": "ODN", "to": "ODM", "after": "這邊可能", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM; ODN這→ODM這; ODN這邊→ODM這邊"}
+{"start": 2132.46, "pos": 13, "before": "蛋蛋，請", "from": "挨", "to": "癌", "after": "大勸勸我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2132.46, "pos": 21, "before": "我朋友，", "from": "挨", "to": "癌", "after": "大好，小", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2151.64, "pos": 3, "before": "麻煩請", "from": "挨", "to": "癌", "after": "大給他點", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2372.71, "pos": 4, "before": "推薦您找", "from": "星", "to": "新", "after": "光醫院的", "source": "git:a4277a0"}
 {"start": 2372.71, "pos": 9, "before": "光醫院的", "from": "長", "to": "常", "after": "敏之醫生", "source": "git:a4277a0"}
 {"start": 2372.71, "pos": 13, "before": "常敏之醫", "from": "生", "to": "師", "after": "，是台灣", "source": "git:a4277a0"}
 {"start": 2605.55, "pos": 5, "before": "去看一下", "from": "星", "to": "鈊", "after": "象嘛，你", "source": "git:a4277a0"}
 {"start": 2605.55, "pos": 13, "before": "你看那個", "from": "星", "to": "鈊", "after": "象的營收", "source": "git:a4277a0"}
 {"start": 2827.99, "pos": 2, "before": "如果", "from": "AG", "to": "A君", "after": "那時候這", "source": "git:a4277a0"}
+{"start": 2897.91, "pos": 10, "before": "我老公，", "from": "AIDA", "to": "癌大", "after": "你好，小", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2903.13, "pos": 27, "before": "其實在聽", "from": "AIDA", "to": "癌大", "after": "的pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2913.45, "pos": 13, "before": "日，想請", "from": "AIDA", "to": "癌大", "after": "祝小弟生", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2913.45, "pos": 25, "before": "樂，謝謝", "from": "AIDA", "to": "癌大", "after": "祝AID", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2941.61, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以開金", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 2978.65, "pos": 16, "before": "幫幫我，", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}

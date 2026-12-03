@@ -1,1 +1,3 @@
 {"start": 1241.78, "pos": 3, "before": "不管是", "from": "Encore", "to": "Amkor", "after": ",", "source": "git:d43172a"}
+{"start": 1408.46, "pos": 8, "before": "像是一些", "from": "炎掉", "to": "研調", "after": "的單位，", "source": "qwen:qwen/qwen3.8-27b", "note": "一些炎掉→一些研調; 些炎掉→些研調; 炎掉→研調"}
+{"start": 2656.98, "pos": 0, "before": "", "from": "炎掉", "to": "研調", "after": "機構跑去", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}

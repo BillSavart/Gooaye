@@ -3,6 +3,14 @@
 {"start": 887.66, "pos": 10, "before": "RTX ", "from": "Pro6前", "to": "Pro 6000", "after": "，其實是", "source": "git:a4277a0"}
 {"start": 898.64, "pos": 8, "before": "可能像是", "from": "音", "to": "英", "after": "業達或是", "source": "git:a4277a0"}
 {"start": 1524.73, "pos": 0, "before": "", "from": "Hawking", "to": "Joaquin", "after": " Pho", "source": "git:a4277a0"}
+{"start": 1568.71, "pos": 24, "before": "的女子，", "from": "Aida", "to": "癌大", "after": "你好，媽", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
+{"start": 1583.05, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以給她", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
+{"start": 1593.41, "pos": 13, "before": "，再麻煩", "from": "Aida", "to": "癌大", "after": "鼓勵媽媽", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida一→癌大一; Aida一家→癌大一家"}
+{"start": 1593.41, "pos": 27, "before": "，也祝福", "from": "Aida", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida一→癌大一; Aida一家→癌大一家"}
 {"start": 1849.8, "pos": 0, "before": "", "from": "連", "to": "鎌", "after": "倉幕府滅", "source": "git:a4277a0"}
 {"start": 1849.8, "pos": 11, "before": "後，北條", "from": "實", "to": "時", "after": "行如何利", "source": "git:a4277a0"}
 {"start": 2011.36, "pos": 12, "before": "3708", "from": "上尾", "to": " 上緯投控", "after": "", "source": "git:a4277a0"}
+{"start": 2209.6, "pos": 0, "before": "", "from": "Grak", "to": "Grok", "after": "的這個A", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
+{"start": 2522.12, "pos": 52, "before": "品，像是", "from": "避", "to": "碧", "after": "血狂殺也", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
+{"start": 2864.87, "pos": 14, "before": "準時收聽", "from": "AIDA", "to": "癌大", "after": "的節目深", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2876.87, "pos": 2, "before": "想接", "from": "AIDA", "to": "癌大", "after": "的頻道分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

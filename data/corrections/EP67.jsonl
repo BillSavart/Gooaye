@@ -1,6 +1,19 @@
 {"start": 4.18, "pos": 9, "before": "由海尼根", "from": "0.009斤", "to": "0.0 零酒精", "after": "贊助。", "source": "git:bc19257"}
+{"start": 286.39, "pos": 6, "before": "先呢這個", "from": "TZBag", "to": "Tizzy Bac", "after": "我喜歡他", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
+{"start": 600.59, "pos": 8, "before": "創辦人袁", "from": "真", "to": "征", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "袁真→袁征; 袁真，→袁征，"}
 {"start": 736.75, "pos": 14, "before": "tal跟", "from": "鋼井", "to": "港警", "after": "，", "source": "git:bc19257"}
 {"start": 1378.7, "pos": 5, "before": "直接跟你", "from": "套繞", "to": "透露", "after": "，", "source": "git:bc19257"}
+{"start": 1815.15, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1815.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大節目一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1824.41, "pos": 3, "before": "想透過", "from": "挨", "to": "癌", "after": "大來祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1829.23, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大一生平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1959.23, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有在看哪", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1965.11, "pos": 7, "before": "提到這個", "from": "SARS", "to": "SaaS", "after": "相關的概", "source": "git:bc19257"}
+{"start": 2107.92, "pos": 2, "before": "感恩", "from": "挨", "to": "癌", "after": "大讚嘆挨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2107.92, "pos": 6, "before": "癌大讚嘆", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2110.38, "pos": 11, "before": "天要不是", "from": "挨", "to": "癌", "after": "大及時分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2167.98, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "對於投資", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2189.67, "pos": 6, "before": "請問一下", "from": "AIDA", "to": "癌大", "after": "你是怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你"}
 {"start": 2194.25, "pos": 6, "before": "評估未來", "from": "P1", "to": "P/E", "after": "及消息面", "source": "git:bc19257"}
+{"start": 2250.43, "pos": 2, "before": "這些", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}
 {"start": 2350.09, "pos": 11, "before": "去算這個", "from": "4PE", "to": "Forward P/E", "after": "的話，", "source": "git:bc19257"}

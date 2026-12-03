@@ -1,3 +1,10 @@
+{"start": 578.3, "pos": 14, "before": "以像什麼", "from": "Robotex", "to": "Robotaxi", "after": "的發表會", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
+{"start": 615.5, "pos": 21, "before": "WER,", "from": "PIMIC", "to": "PMIC", "after": "相關，或", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
+{"start": 787.66, "pos": 6, "before": "一些什麼", "from": "PIMIC", "to": "PMIC", "after": "晶片啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
+{"start": 797.14, "pos": 25, "before": "體，一些", "from": "PIMIC", "to": "PMIC", "after": "其實都在", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC; 一些PIMIC→一些PMIC; 些PIMIC→些PMIC"}
+{"start": 810.2, "pos": 14, "before": "真的針對", "from": "PIMIC", "to": "PMIC", "after": "或是一些", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
+{"start": 835.44, "pos": 47, "before": "沒有在看", "from": "PIMIC", "to": "PMIC", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
+{"start": 848.16, "pos": 4, "before": "那個一個", "from": "PIMIC", "to": "PMIC", "after": "甚至是幾", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC; 一個PIMIC→一個PMIC; 個PIMIC→個PMIC"}
 {"start": 876.28, "pos": 11, "before": "系的一些", "from": "PIMIC", "to": "PMIC", "after": "業者", "source": "git:bc19257"}
 {"start": 912.6, "pos": 13, "before": "那時候矽", "from": "利捷615", "to": "力-KY", "after": "噴上去的", "source": "git:bc19257"}
 {"start": 1172.54, "pos": 12, "before": "文貼到海", "from": "運店", "to": "韻電", "after": "，就是他", "source": "git:bc19257"}
@@ -5,4 +12,6 @@
 {"start": 2260.25, "pos": 8, "before": "疊的像是", "from": "confluent", "to": "Confluent", "after": "所以其實", "source": "git:bc19257"}
 {"start": 2765.8, "pos": 20, "before": "命下週末", "from": "Gidol", "to": "(G)I-DLE", "after": "就要來台", "source": "git:bc19257"}
 {"start": 2778.8, "pos": 7, "before": "年爆看了", "from": "X把", "to": "aespa", "after": "的演唱會", "source": "git:bc19257"}
+{"start": 2993.75, "pos": 0, "before": "", "from": "壽星", "to": "受薪", "after": "階級來講", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
+{"start": 3096.64, "pos": 9, "before": "就不是給", "from": "壽星", "to": "受薪", "after": "階級買的", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 3193.52, "pos": 6, "before": "為什麼會", "from": "酌情", "to": "左傾", "after": "", "source": "git:bc19257"}

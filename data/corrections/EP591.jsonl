@@ -9,7 +9,10 @@
 {"start": 1469.79, "pos": 11, "before": "有蠻多的", "from": "CAN", "to": "砍", "after": "單出現", "source": "git:a4277a0"}
 {"start": 1520.49, "pos": 4, "before": "但他去對", "from": "Navius", "to": "Nebius", "after": "買了這個", "source": "git:a4277a0"}
 {"start": 1596.93, "pos": 2, "before": "那種", "from": "簡", "to": "砍", "after": "單的狀況", "source": "git:a4277a0"}
+{"start": 1606.67, "pos": 1, "before": "那", "from": "Navius", "to": "Nebius", "after": "在台灣這", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius→Nebius"}
 {"start": 1612.39, "pos": 3, "before": "像是技", "from": "崗", "to": "鋼", "after": "", "source": "git:a4277a0"}
+{"start": 1618.81, "pos": 7, "before": "一波這個", "from": "Navius", "to": "Nebius", "after": "的大膽", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius→Nebius; Navius的→Nebius的"}
+{"start": 1651.35, "pos": 2, "before": "除了", "from": "Navius", "to": "Nebius", "after": "之外", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius→Nebius"}
 {"start": 1655.29, "pos": 7, "before": "直接看到", "from": "微影", "to": "緯穎", "after": "6669", "source": "git:a4277a0"}
 {"start": 1678.77, "pos": 11, "before": "就就此轉", "from": "股", "to": "骨", "after": "", "source": "git:a4277a0"}
 {"start": 1686.54, "pos": 2, "before": "其實", "from": "茂", "to": "貿", "after": "聯本來也", "source": "git:a4277a0"}
@@ -28,3 +31,4 @@
 {"start": 2674.34, "pos": 6, "before": "一定先把", "from": "泥雞", "to": "妮姬", "after": "的每日任", "source": "git:a4277a0"}
 {"start": 2676.56, "pos": 7, "before": "每天打開", "from": "泥雞", "to": "妮姬", "after": "", "source": "git:a4277a0"}
 {"start": 2689.0, "pos": 4, "before": "但先玩看", "from": "泥雞", "to": "妮姬", "after": "好不好", "source": "git:a4277a0"}
+{"start": 2690.46, "pos": 3, "before": "說不定", "from": "泥雞", "to": "妮姬", "after": "可以自豪", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}

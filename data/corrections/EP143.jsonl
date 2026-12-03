@@ -10,11 +10,15 @@
 {"start": 898.65, "pos": 4, "before": "就是像是", "from": "Chemaspati Habiti", "to": "Chamath Palihapitiya", "after": "", "source": "git:bc19257"}
 {"start": 912.77, "pos": 21, "before": "usk跟", "from": "Pali Habiti", "to": "Chamath Palihapitiya", "after": "", "source": "git:bc19257"}
 {"start": 997.75, "pos": 1, "before": "那", "from": "帕裡哈伯提亞", "to": "Palihapitiya", "after": "就是在", "source": "git:bc19257"}
+{"start": 1064.54, "pos": 7, "before": "跌的時候", "from": "挨", "to": "癌", "after": "大獎的話", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1359.14, "pos": 2, "before": "還有", "from": "CarMic", "to": "Carmike Cinemas", "after": "", "source": "git:bc19257"}
 {"start": 1360.12, "pos": 2, "before": "傳奇", "from": "營", "to": "影", "after": "業", "source": "git:bc19257"}
 {"start": 1442.44, "pos": 2, "before": "現在", "from": "要加", "to": "萬達", "after": "剩下0.", "source": "git:bc19257"}
 {"start": 1442.44, "pos": 6, "before": "萬達剩下", "from": "", "to": " ", "after": "0.00", "source": "git:bc19257"}
 {"start": 1626.25, "pos": 5, "before": "方說像是", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
 {"start": 1635.67, "pos": 7, "before": "eler", "from": " and Monger Company", "to": ", Munger & Co.", "after": "", "source": "git:bc19257"}
+{"start": 1699.35, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大念我念", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2020.24, "pos": 5, "before": "最後想請", "from": "AIDA", "to": "癌大", "after": "祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
+{"start": 2026.42, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "、LIS", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2483.97, "pos": 3, "before": "瞎雞巴", "from": "ShakeCoin", "to": "Shitcoin", "after": "", "source": "git:bc19257"}
 {"start": 2512.97, "pos": 3, "before": "比方說", "from": "巴", "to": "八", "after": "德路上問", "source": "git:bc19257"}

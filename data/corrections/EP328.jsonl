@@ -11,6 +11,8 @@
 {"start": 474.62, "pos": 36, "before": "多的一些", "from": "IC", "to": "ICT", "after": "設備。", "source": "git:bc19257"}
 {"start": 505.74, "pos": 5, "before": "根據一些", "from": "炎掉", "to": "研調", "after": "的資料呢", "source": "git:bc19257"}
 {"start": 532.88, "pos": 16, "before": "是一個強", "from": "吹話", "to": "催化", "after": "。", "source": "git:bc19257"}
+{"start": 651.91, "pos": 4, "before": "也是身邊", "from": "架頭", "to": "價投", "after": "派蠻常做", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 659.59, "pos": 4, "before": "對於這種", "from": "架頭", "to": "價投", "after": "來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 684.38, "pos": 2, "before": "張國", "from": "維", "to": "煒", "after": "，", "source": "git:bc19257"}
 {"start": 686.6, "pos": 1, "before": "現", "from": "徵", "to": "增", "after": "，", "source": "git:bc19257"}
 {"start": 780.99, "pos": 6, "before": "須要設置", "from": "治", "to": "資", "after": "安長。", "source": "git:bc19257"}
@@ -20,11 +22,16 @@
 {"start": 1096.84, "pos": 1, "before": "像", "from": "Wall Speed", "to": "Wolfspeed", "after": "我自己也", "source": "git:bc19257"}
 {"start": 1135.66, "pos": 2, "before": "他在", "from": "sitcom", "to": "Silicon", "after": " Car", "source": "git:bc19257"}
 {"start": 1184.24, "pos": 5, "before": "用了碳化", "from": "氣", "to": "矽", "after": "的材料，", "source": "git:bc19257"}
+{"start": 1185.64, "pos": 5, "before": "也讓碳化", "from": "氣", "to": "矽", "after": "直接快速", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化氣→碳化矽"}
+{"start": 1190.26, "pos": 11, "before": "這個碳化", "from": "氣", "to": "矽", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化氣→碳化矽"}
+{"start": 1248.49, "pos": 11, "before": "就用碳化", "from": "氣", "to": "矽", "after": "的材料，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化氣→碳化矽"}
+{"start": 1285.91, "pos": 14, "before": "蠻多碳化", "from": "氣", "to": "矽", "after": "的應用，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化氣→碳化矽"}
 {"start": 1386.87, "pos": 11, "before": "電的封裝", "from": "Info", "to": "InFO ", "after": "或是Co", "source": "git:bc19257"}
 {"start": 1386.87, "pos": 18, "before": "O 或是", "from": "Coas", "to": " CoWoS", "after": ",", "source": "git:bc19257"}
 {"start": 1394.63, "pos": 9, "before": "家看一些", "from": "OSET", "to": "OSAT", "after": "廠，", "source": "git:bc19257"}
 {"start": 1444.81, "pos": 2, "before": "除了", "from": "SEACON CARBIDE", "to": "Silicon Carbide", "after": "縮掉75", "source": "git:bc19257"}
 {"start": 1458.31, "pos": 11, "before": "含稀土的", "from": "泳池", "to": "永磁", "after": "馬達，", "source": "git:bc19257"}
+{"start": 1767.62, "pos": 4, "before": "最後祝福", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2086.34, "pos": 10, "before": "怕會變成", "from": "荷葉", "to": "河爺", "after": "他爸，", "source": "git:bc19257"}
 {"start": 2273.43, "pos": 5, "before": "弟30歲", "from": "柯柯", "to": "科科", "after": "人，", "source": "git:bc19257"}
 {"start": 2299.71, "pos": 5, "before": "前持股是", "from": "旱壘附頂，", "to": "漢磊、富鼎、", "after": "", "source": "git:bc19257"}

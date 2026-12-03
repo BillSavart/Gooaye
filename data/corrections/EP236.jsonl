@@ -1,4 +1,8 @@
 {"start": 0.0, "pos": 19, "before": "節目由米", "from": "紅米紅", "to": "鴻", "after": "生醫贊助", "source": "git:bc19257"}
+{"start": 3.58, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "生醫是台", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻; 紅生醫→鴻生醫"}
+{"start": 15.76, "pos": 5, "before": "他介紹米", "from": "紅", "to": "鴻", "after": "高效益生", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
+{"start": 59.56, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "也謝謝大", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
+{"start": 59.56, "pos": 24, "before": "優惠，米", "from": "紅", "to": "鴻", "after": "上次的合", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 147.9, "pos": 42, "before": "種頂尖的", "from": "鋰率", "to": "律所", "after": "的合夥人", "source": "git:bc19257"}
 {"start": 313.61, "pos": 17, "before": "用所謂的", "from": "longshore", "to": "Long/Short", "after": "策略。", "source": "git:bc19257"}
 {"start": 511.13, "pos": 0, "before": "", "from": "公共", "to": "對沖", "after": "基金，", "source": "git:bc19257"}
@@ -7,6 +11,11 @@
 {"start": 1055.67, "pos": 8, "before": "個典型的", "from": "國會", "to": "股匯", "after": "雙殺，", "source": "git:bc19257"}
 {"start": 1284.34, "pos": 5, "before": "顯示是烏", "from": "鴉", "to": "俄", "after": "戰爭是他", "source": "git:bc19257"}
 {"start": 1288.14, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭的部", "source": "git:bc19257"}
+{"start": 1759.02, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大五星吹", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1760.3, "pos": 2, "before": "吹到", "from": "挨", "to": "癌", "after": "大昇天，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2011.21, "pos": 9, "before": "又有在做", "from": "Corporete", "to": "Corporate", "after": " ASI", "source": "git:bc19257"}
 {"start": 2427.52, "pos": 7, "before": "就是一個", "from": "D-SPAC", "to": "DE-SPAC", "after": "的公司，", "source": "git:bc19257"}
+{"start": 2505.2, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2551.08, "pos": 8, "before": "人在未經", "from": "boy", "to": "Board", "after": " mem", "source": "git:bc19257"}
+{"start": 2657.32, "pos": 3, "before": "他說聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2757.78, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}

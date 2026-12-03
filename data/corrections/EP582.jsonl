@@ -3,3 +3,7 @@
 {"start": 1395.7, "pos": 3, "before": "就類似", "from": "Bellburn", "to": "Bill Burr", "after": "模仿St", "source": "git:a4277a0"}
 {"start": 1538.96, "pos": 7, "before": "果你不是", "from": "八折", "to": "霸者", "after": "，", "source": "git:a4277a0"}
 {"start": 1585.82, "pos": 1, "before": "那", "from": "Perna", "to": "Annapurna", "after": "其實也是", "source": "git:a4277a0"}
+{"start": 2167.49, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "想請教你", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2169.47, "pos": 5, "before": "請教一下", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
+{"start": 2257.07, "pos": 3, "before": "就是有", "from": "吉", "to": "集", "after": "保，", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
+{"start": 2357.13, "pos": 5, "before": "是希望借", "from": "挨", "to": "癌", "after": "大的金口", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -2,28 +2,58 @@
 {"start": 243.7, "pos": 11, "before": "INK在", "from": "B&W", "to": "BMW", "after": "到底有沒", "source": "git:bc19257"}
 {"start": 671.3, "pos": 4, "before": "第一個是", "from": "鵬城", "to": "朋程", "after": "，", "source": "git:bc19257"}
 {"start": 672.5, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "這家公司", "source": "git:bc19257"}
+{"start": 680.02, "pos": 2, "before": "還有", "from": "鵬城", "to": "朋程", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程; 鵬城，→朋程，"}
 {"start": 759.08, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "這家公司", "source": "git:d43172a"}
 {"start": 759.08, "pos": 12, "before": "算是中美", "from": "經濟學院", "to": "晶集團", "after": "裡面，", "source": "git:d43172a"}
 {"start": 763.96, "pos": 7, "before": "看到中美", "from": "金", "to": "晶", "after": "，", "source": "git:d43172a"}
 {"start": 766.26, "pos": 11, "before": "收購德國", "from": "四", "to": "世", "after": "創，", "source": "git:d43172a"}
+{"start": 770.14, "pos": 9, "before": "上很常跟", "from": "文貌", "to": "穩懋", "after": "綁在一起", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
+{"start": 772.2, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "是大家很", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
+{"start": 780.8, "pos": 7, "before": "技術沒有", "from": "文貌", "to": "穩懋", "after": "這麼先進", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌這→穩懋這"}
 {"start": 785.38, "pos": 2, "before": "但是", "from": "鵬城", "to": "朋程", "after": "就比較少", "source": "git:d43172a"}
 {"start": 787.9, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "是車用相", "source": "git:d43172a"}
+{"start": 848.81, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "的營收主", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
 {"start": 901.99, "pos": 0, "before": "", "from": "液化", "to": "意法", "after": "半導體的", "source": "git:bc19257"}
 {"start": 919.65, "pos": 5, "before": "像是中美", "from": "金", "to": "晶", "after": "的盧董之", "source": "git:d43172a"}
+{"start": 948.15, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "有做佈局", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
 {"start": 962.09, "pos": 12, "before": "什麼豐達", "from": "克", "to": "科", "after": "，", "source": "git:bc19257"}
 {"start": 964.01, "pos": 7, "before": "做這個空", "from": "8", "to": "巴", "after": "的，", "source": "git:bc19257"}
 {"start": 1069.79, "pos": 1, "before": "那", "from": "鵬沉", "to": "朋程", "after": "就是要去", "source": "git:bc19257"}
 {"start": 1086.41, "pos": 2, "before": "這個", "from": "鵬沉", "to": "朋程", "after": "的碳化矽", "source": "git:bc19257"}
 {"start": 1097.05, "pos": 5, "before": "到他直接", "from": "工廠庭", "to": "攻漲停", "after": "鎖上去，", "source": "git:bc19257"}
+{"start": 1102.49, "pos": 1, "before": "你", "from": "鵬沉", "to": "朋程", "after": "長上去了", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬沉→朋程"}
 {"start": 1155.68, "pos": 2, "before": "單一", "from": "的分店", "to": "分點", "after": "，", "source": "git:bc19257"}
 {"start": 1206.3, "pos": 0, "before": "", "from": "蓬城", "to": "朋程", "after": "這家公司", "source": "git:bc19257"}
 {"start": 1275.16, "pos": 3, "before": "我覺得", "from": "蓬城", "to": "朋程", "after": "是連續漲", "source": "git:bc19257"}
+{"start": 1372.02, "pos": 0, "before": "", "from": "鵬沉", "to": "朋程", "after": "會不會之", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬沉→朋程"}
+{"start": 1504.3, "pos": 7, "before": "個臺郡跟", "from": "鵬城", "to": "朋程", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程; 鵬城，→朋程，"}
+{"start": 1524.6, "pos": 1, "before": "像", "from": "鵬城", "to": "朋程", "after": "是本來沒", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
+{"start": 1572.3, "pos": 3, "before": "特別是", "from": "鵬城", "to": "朋程", "after": "這個真的", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
+{"start": 1649.1, "pos": 5, "before": "最後謝謝", "from": "AIDA", "to": "癌大", "after": "給的投資", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1654.3, "pos": 5, "before": "後都祝福", "from": "AIDA", "to": "癌大", "after": "以及矮寶", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
+{"start": 1758.12, "pos": 9, "before": "把錢丟到", "from": "骨骸", "to": "股海", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 1762.0, "pos": 6, "before": "突然丟到", "from": "骨骸", "to": "股海", "after": "裡面還是", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 1768.68, "pos": 4, "before": "他說我愛", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1770.94, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大推薦鹿", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1773.76, "pos": 4, "before": "但是只有", "from": "挨", "to": "癌", "after": "大推我才", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1778.02, "pos": 16, "before": "rty ", "from": "Pals", "to": "Paws", "after": ",", "source": "git:bc19257"}
+{"start": 1778.02, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大去年就", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1783.42, "pos": 2, "before": "不過", "from": "挨", "to": "癌", "after": "大最近加", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1808.64, "pos": 3, "before": "就是格", "from": "林萊", "to": "陵蘭", "after": "那邊，", "source": "git:bc19257"}
 {"start": 1809.54, "pos": 4, "before": "我發現格", "from": "林萊", "to": "陵蘭", "after": "那邊有一", "source": "git:bc19257"}
 {"start": 1815.34, "pos": 16, "before": "dra ", "from": "Strelitzky", "to": "Stréliski", "after": ",", "source": "git:bc19257"}
 {"start": 1823.98, "pos": 0, "before": "", "from": "REVENTLEJOUR", "to": "Revient le jour", "after": ",", "source": "git:bc19257"}
+{"start": 1865.3, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以看見", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 1866.56, "pos": 8, "before": "才開始聽", "from": "AIDA", "to": "癌大", "after": "的Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 1907.14, "pos": 6, "before": "想要請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1952.3, "pos": 4, "before": "真心謝謝", "from": "AIDA", "to": "癌大", "after": "持續的讓", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1972.68, "pos": 14, "before": "講到這個", "from": "蓬城", "to": "朋程", "after": "跟臺郡，", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
+{"start": 1981.9, "pos": 8, "before": "是我看到", "from": "蓬城", "to": "朋程", "after": "有可能轉", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 2150.86, "pos": 0, "before": "", "from": "Calfair跟阿卡麥", "to": "Cloudflare跟Akamai", "after": "，", "source": "git:bc19257"}
+{"start": 2154.28, "pos": 2, "before": "那留", "from": "Calfair", "to": "Cloudflare", "after": "跟阿卡麥", "source": "qwen:qwen/qwen3.8-27b", "note": "Calfair→Cloudflare"}
 {"start": 2250.1, "pos": 7, "before": "現確實比", "from": "GASA", "to": "GaAs", "after": ",", "source": "git:bc19257"}
 {"start": 2252.74, "pos": 3, "before": "應該說", "from": "GAS", "to": "GaAs", "after": ",", "source": "git:bc19257"}
 {"start": 2253.98, "pos": 0, "before": "", "from": "生化家", "to": "GaAs", "after": "等二三代", "source": "git:bc19257"}
+{"start": 2333.8, "pos": 6, "before": "不是在講", "from": "利基", "to": "立積", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基，→立積，"}
+{"start": 2343.5, "pos": 2, "before": "就是", "from": "攝", "to": "射", "after": "頻元件，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
+{"start": 2344.6, "pos": 7, "before": "是交由宏", "from": "傑", "to": "捷", "after": "科代工，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}

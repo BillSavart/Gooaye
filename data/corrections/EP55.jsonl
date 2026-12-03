@@ -9,6 +9,13 @@
 {"start": 684.76, "pos": 1, "before": "龍", "from": "眼", "to": "巖", "after": "大家應該", "source": "git:bc19257"}
 {"start": 684.76, "pos": 11, "before": "很熟就做", "from": "商上", "to": "殯葬", "after": "業的龍眼", "source": "git:bc19257"}
 {"start": 684.76, "pos": 16, "before": "葬業的龍", "from": "眼", "to": "巖", "after": "，", "source": "git:bc19257"}
+{"start": 687.52, "pos": 1, "before": "龍", "from": "眼", "to": "巖", "after": "他在彰化", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
+{"start": 703.82, "pos": 9, "before": "我覺得龍", "from": "眼", "to": "巖", "after": "在，", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
+{"start": 714.3, "pos": 1, "before": "龍", "from": "眼", "to": "巖", "after": "比較像是", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
+{"start": 722.38, "pos": 6, "before": "該是像龍", "from": "眼", "to": "巖", "after": "這種玩法", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
+{"start": 729.34, "pos": 3, "before": "就說龍", "from": "眼", "to": "巖", "after": "其實是一", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
+{"start": 743.58, "pos": 1, "before": "龍", "from": "眼", "to": "巖", "after": "都可以賺", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
+{"start": 745.72, "pos": 3, "before": "除了龍", "from": "眼", "to": "巖", "after": "之外，", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 764.44, "pos": 4, "before": "主要就講", "from": "鴻基", "to": "宏碁", "after": "這一家公", "source": "git:bc19257"}
 {"start": 767.32, "pos": 5, "before": "實老實講", "from": "鴻基", "to": "宏碁", "after": "他當斜槓", "source": "git:bc19257"}
 {"start": 869.09, "pos": 0, "before": "", "from": "紅機", "to": "宏碁", "after": "是裡面四", "source": "git:bc19257"}
@@ -17,12 +24,27 @@
 {"start": 1084.26, "pos": 16, "before": "S代理的", "from": "四", "to": "是", "after": "方電訊，", "source": "git:bc19257"}
 {"start": 1121.68, "pos": 6, "before": "一個叫做", "from": "斬雞", "to": "展碁國際", "after": "，", "source": "git:bc19257"}
 {"start": 1126.62, "pos": 10, "before": "90的安", "from": "基", "to": "碁", "after": "資訊，", "source": "git:bc19257"}
+{"start": 1141.7, "pos": 6, "before": "些是還在", "from": "新", "to": "興", "after": "櫃啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 1143.14, "pos": 3, "before": "那還在", "from": "新", "to": "興", "after": "櫃的股票", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 1145.66, "pos": 0, "before": "", "from": "新", "to": "興", "after": "櫃他的水", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 1203.3, "pos": 3, "before": "密室界", "from": "難", "to": "南", "after": "霸天的神", "source": "git:bc19257"}
 {"start": 1205.96, "pos": 7, "before": "中的帽子", "from": "考", "to": "烤", "after": "工作室所", "source": "git:bc19257"}
+{"start": 1274.32, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1287.22, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大再次呼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1320.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大aka", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1372.96, "pos": 6, "before": "吹捧請問", "from": "AIDA", "to": "癌大", "after": "對於傳統", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 1375.86, "pos": 2, "before": "小菜", "from": "肌", "to": "雞", "after": "由目前持", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
+{"start": 1400.96, "pos": 10, "before": "設他是有", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 1403.9, "pos": 7, "before": "控假設有", "from": "受", "to": "壽", "after": "險的話我", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 1457.53, "pos": 1, "before": "金", "from": "項鍊", "to": "像電", "after": "應該做的", "source": "git:bc19257"}
 {"start": 1457.53, "pos": 10, "before": "的就是金", "from": "項墊", "to": "像電", "after": "，", "source": "git:bc19257"}
+{"start": 1716.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1732.87, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大解惑，", "source": "git:bc19257"}
+{"start": 1898.88, "pos": 3, "before": "超愛聽", "from": "AIDA", "to": "癌大", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 1902.64, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1924.0, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "的節目，", "source": "git:bc19257"}
+{"start": 2159.72, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大講話流", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2166.26, "pos": 2, "before": "許願", "from": "挨", "to": "癌", "after": "大開一集", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2177.48, "pos": 1, "before": "如", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "git:bc19257"}
 {"start": 2178.44, "pos": 0, "before": "", "from": "阿卡麥", "to": "Akamai", "after": "，", "source": "git:bc19257"}
 {"start": 2262.31, "pos": 16, "before": "注意一些", "from": "最", "to": "追", "after": "高的風險", "source": "git:bc19257"}

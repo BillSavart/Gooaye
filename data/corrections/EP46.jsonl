@@ -6,4 +6,10 @@
 {"start": 1889.03, "pos": 4, "before": "下面這個", "from": "Linco", "to": "林口", "after": " Ari", "source": "git:bc19257"}
 {"start": 1969.49, "pos": 8, "before": "外大對於", "from": "歷經", "to": "力晶", "after": "成立利基", "source": "git:bc19257"}
 {"start": 1969.49, "pos": 12, "before": "力晶成立", "from": "利基", "to": "力積", "after": "電，", "source": "git:bc19257"}
+{"start": 1982.13, "pos": 0, "before": "", "from": "利基", "to": "力積", "after": "電我還沒", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電"}
+{"start": 1993.93, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大對於旅", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2001.31, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大是否覺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2043.39, "pos": 4, "before": "跟比方說", "from": "問獎", "to": "運將", "after": "、計程車", "source": "git:bc19257"}
+{"start": 2060.79, "pos": 2, "before": "他說", "from": "古來", "to": "股癌", "after": "大真的是", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2064.81, "pos": 7, "before": "面說請問", "from": "古來", "to": "股癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2272.08, "pos": 5, "before": "說覺得股", "from": "挨", "to": "癌", "after": "大在市場", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

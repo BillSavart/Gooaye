@@ -1,7 +1,26 @@
 {"start": 480.24, "pos": 52, "before": "面有一個", "from": "Swassel", "to": "Sulwhasoo", "after": "的Spa", "source": "git:bc19257"}
 {"start": 487.2, "pos": 11, "before": "，那那個", "from": "Swassel", "to": "Sulwhasoo", "after": "的Spa", "source": "git:bc19257"}
+{"start": 1068.43, "pos": 12, "before": "會使用瑞", "from": "譽", "to": "昱", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
+{"start": 1276.57, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "這邊在下", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
 {"start": 1453.97, "pos": 0, "before": "", "from": "靈異", "to": "零壹", "after": "就是台灣", "source": "git:bc19257"}
 {"start": 1453.97, "pos": 13, "before": "一個國內", "from": "網", "to": "廠", "after": "，", "source": "git:bc19257"}
 {"start": 1459.31, "pos": 6, "before": "覺得這些", "from": "SIA", "to": "SI", "after": "或是說代", "source": "git:bc19257"}
+{"start": 1492.27, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "有沒有在", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1556.87, "pos": 6, "before": "是用台股", "from": "行", "to": "期", "after": "，", "source": "git:bc19257"}
+{"start": 2105.26, "pos": 1, "before": "在", "from": "古", "to": "股", "after": "海大怒神", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：股海大怒神"}
+{"start": 2568.94, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大提供客", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2582.32, "pos": 2, "before": "希望", "from": "海", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2593.92, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2594.66, "pos": 3, "before": "也祝福", "from": "海", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2659.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2669.58, "pos": 2, "before": "懇請", "from": "挨", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2860.26, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
+{"start": 2866.4, "pos": 5, "before": "為男友是", "from": "Aida", "to": "癌大", "after": "的忠實粉", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
+{"start": 2869.98, "pos": 1, "before": "請", "from": "Aida", "to": "癌大", "after": "幫我祝男", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2875.84, "pos": 2, "before": "就請", "from": "Aida", "to": "癌大", "after": "順便祝8", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2889.36, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
+{"start": 2909.45, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "會畫懶教", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2924.25, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "以前怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2949.75, "pos": 9, "before": "沒有壞掉", "from": "比較秀", "to": "不要修", "after": "，", "source": "git:bc19257"}
+{"start": 2965.69, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
+{"start": 2989.77, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}

@@ -2,3 +2,10 @@
 {"start": 815.05, "pos": 3, "before": "那這個", "from": "Grok", "to": "Groq", "after": "呢，", "source": "git:d43172a"}
 {"start": 986.47, "pos": 2, "before": "處理", "from": "會計", "to": "灰階", "after": "的，", "source": "git:d43172a"}
 {"start": 1068.81, "pos": 5, "before": "為那時候", "from": "Gruck", "to": "Groq", "after": "就是跑出", "source": "git:d43172a"}
+{"start": 1616.99, "pos": 1, "before": "嗨", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2309.68, "pos": 2, "before": "那請", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2466.51, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大讚讚讚", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2470.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2536.84, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
+{"start": 2902.62, "pos": 5, "before": "前有提到", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch,→Impinj,; Inpinch→Impinj"}
+{"start": 2917.44, "pos": 6, "before": "其實像是", "from": "Inpinch", "to": "Impinj", "after": "的RFI", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch→Impinj"}

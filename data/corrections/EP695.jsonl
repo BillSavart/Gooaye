@@ -4,6 +4,7 @@
 {"start": 1124.54, "pos": 8, "before": "是我們在", "from": "BlogCon", "to": "Broadcom", "after": "的電話會", "source": "git:d43172a"}
 {"start": 1128.3, "pos": 0, "before": "", "from": "Hack", "to": "Hock", "after": "現在已經", "source": "git:d43172a"}
 {"start": 1135.68, "pos": 6, "before": "如果今天", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "git:d43172a"}
+{"start": 1154.86, "pos": 8, "before": "道說可能", "from": "VRubin", "to": "Vera Rubin", "after": "丟出來，", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 1277.34, "pos": 15, "before": "nAI或", "from": "Zenprofit", "to": "Anthropic", "after": ",", "source": "git:d43172a"}
 {"start": 1573.92, "pos": 5, "before": "請教您對", "from": "CPU", "to": "CPO", "after": "供應鏈的", "source": "git:d43172a"}
 {"start": 1577.1, "pos": 7, "before": "的是未來", "from": "CPU", "to": "CPO", "after": "真正高價", "source": "git:d43172a"}
@@ -15,6 +16,8 @@
 {"start": 2081.18, "pos": 3, "before": "推薦您", "from": "新", "to": "星", "after": "野度假村", "source": "git:d43172a"}
 {"start": 2114.68, "pos": 10, "before": "會跑去二", "from": "次鼓", "to": "世古", "after": "，", "source": "git:d43172a"}
 {"start": 2116.04, "pos": 7, "before": "來知道二", "from": "次鼓", "to": "世古", "after": "就是一個", "source": "git:d43172a"}
+{"start": 2125.14, "pos": 10, "before": "跟我推薦", "from": "新", "to": "星", "after": "野，", "source": "qwen:qwen/qwen3.8-27b", "note": "新野→星野"}
+{"start": 2127.18, "pos": 2, "before": "而且", "from": "新", "to": "星", "after": "野是不是", "source": "qwen:qwen/qwen3.8-27b", "note": "新野→星野"}
 {"start": 2344.27, "pos": 12, "before": "臺東大學", "from": "見證", "to": "健身", "after": "房，", "source": "git:d43172a"}
 {"start": 2347.33, "pos": 3, "before": "反正往", "from": "見證", "to": "健身", "after": "房的路上", "source": "git:d43172a"}
 {"start": 2348.99, "pos": 5, "before": "有一個大", "from": "牌", "to": "排", "after": "，", "source": "git:d43172a"}

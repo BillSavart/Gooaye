@@ -5,6 +5,12 @@
 {"start": 922.66, "pos": 1, "before": "但", "from": "NobleGalaxy", "to": "NotebookLM", "after": "至少我去", "source": "git:a4277a0"}
 {"start": 1242.84, "pos": 4, "before": "或是一些", "from": "Cube", "to": "Q布", "after": ",", "source": "git:a4277a0"}
 {"start": 1243.94, "pos": 2, "before": "就是", "from": "拾音", "to": "石英", "after": "布，", "source": "git:a4277a0"}
+{"start": 2213.08, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
+{"start": 2387.26, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2438.52, "pos": 3, "before": "也希望", "from": "AIDA", "to": "癌大", "after": "給妹妹一", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
+{"start": 2440.32, "pos": 5, "before": "時也祝福", "from": "AIDA", "to": "癌大", "after": "以及家人", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2576.29, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "git:a4277a0"}
 {"start": 2621.67, "pos": 7, "before": "在跟他玩", "from": "ashowbar", "to": "Astro Bot", "after": "的時候，", "source": "git:a4277a0"}
+{"start": 2668.61, "pos": 4, "before": "五星推推", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2682.31, "pos": 3, "before": "想問說", "from": "挨", "to": "癌", "after": "大是為什", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2883.51, "pos": 4, "before": "或是說他", "from": "Astrobar", "to": "Astro Bot", "after": "這一關，", "source": "git:a4277a0"}

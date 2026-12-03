@@ -7,12 +7,23 @@
 {"start": 468.53, "pos": 0, "before": "", "from": "生成", "to": "恆生", "after": "指數，", "source": "git:bc19257"}
 {"start": 531.55, "pos": 2, "before": "像是", "from": "Afria", "to": "Aphria", "after": ",", "source": "git:bc19257"}
 {"start": 532.95, "pos": 3, "before": "那或是", "from": "Telray", "to": "Tilray", "after": ",", "source": "git:bc19257"}
+{"start": 760.95, "pos": 3, "before": "那時候", "from": "Mula", "to": "Miula", "after": "就基本上", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 763.35, "pos": 0, "before": "", "from": "Mula", "to": "Miula", "after": "就講說，", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 848.15, "pos": 5, "before": "或是像是", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare,→Cloudflare,; Cloudfare→Cloudflare"}
+{"start": 850.77, "pos": 0, "before": "", "from": "Cloudfare", "to": "Cloudflare", "after": "也是直接", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare→Cloudflare"}
+{"start": 853.75, "pos": 5, "before": "讓我下的", "from": "Cloudfare", "to": "Cloudflare", "after": "盤中，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare→Cloudflare"}
 {"start": 872.04, "pos": 1, "before": "跟", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "git:bc19257"}
+{"start": 900.18, "pos": 2, "before": "換去", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare,→Cloudflare,; Cloudfare→Cloudflare"}
+{"start": 904.48, "pos": 4, "before": "然後換去", "from": "Cloudfare", "to": "Cloudflare", "after": "上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare→Cloudflare"}
+{"start": 906.84, "pos": 3, "before": "最後面", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare,→Cloudflare,; Cloudfare→Cloudflare"}
+{"start": 916.92, "pos": 3, "before": "會不會", "from": "Cloudfare", "to": "Cloudflare", "after": "也開完財", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare→Cloudflare"}
 {"start": 1398.12, "pos": 0, "before": "", "from": "25幫的", "to": "富邦 ", "after": "VIX,", "source": "git:bc19257"}
 {"start": 1428.74, "pos": 1, "before": "那", "from": "00632L", "to": "00672L", "after": ",", "source": "git:bc19257"}
 {"start": 1464.94, "pos": 9, "before": "來聊這個", "from": "00632L", "to": "00632R", "after": ",", "source": "git:bc19257"}
 {"start": 1466.7, "pos": 0, "before": "", "from": "00632L", "to": "00632R", "after": "呢，", "source": "git:bc19257"}
+{"start": 1905.57, "pos": 9, "before": "五星吹爆", "from": "挨", "to": "癌", "after": "大的，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1907.45, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大所有都", "source": "git:bc19257"}
+{"start": 2004.51, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大讓我在", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2089.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大一歲，", "source": "git:bc19257"}
 {"start": 2091.05, "pos": 1, "before": "跟", "from": "愛", "to": "癌", "after": "大聽的類", "source": "git:bc19257"}
 {"start": 2103.39, "pos": 0, "before": "", "from": "Vertusta Mola", "to": "Vetusta Morla -", "after": " Los", "source": "git:bc19257"}
@@ -22,5 +33,17 @@
 {"start": 2245.0, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "就是三國", "source": "git:bc19257"}
 {"start": 2245.0, "pos": 5, "before": "懋就是三", "from": "國化工", "to": "五", "after": "族大頭嘛", "source": "git:bc19257"}
 {"start": 2248.24, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "這個代工", "source": "git:bc19257"}
+{"start": 2250.08, "pos": 10, "before": "是投資宏", "from": "傑", "to": "捷", "after": "科啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
+{"start": 2254.66, "pos": 2, "before": "就是", "from": "文貌", "to": "穩懋", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "就是文貌→就是穩懋; 文貌→穩懋; 文貌，→穩懋，; 是文貌→是穩懋"}
+{"start": 2256.12, "pos": 1, "before": "宏", "from": "傑", "to": "捷", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 傑科，→捷科，; 宏傑科→宏捷科; 宏傑科，→宏捷科，"}
+{"start": 2260.24, "pos": 6, "before": "己投資宏", "from": "傑", "to": "捷", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 傑科，→捷科，; 宏傑科→宏捷科; 宏傑科，→宏捷科，"}
+{"start": 2261.54, "pos": 2, "before": "那宏", "from": "傑", "to": "捷", "after": "科被我看", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
 {"start": 2292.6, "pos": 1, "before": "那", "from": "文茂", "to": "穩懋", "after": "這家公司", "source": "git:bc19257"}
 {"start": 2326.36, "pos": 4, "before": "挨大對於", "from": "F51", "to": "F-5E", "after": "墜機的看", "source": "git:bc19257"}
+{"start": 2326.36, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大對於F", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2418.5, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大常常說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2425.22, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2450.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2467.9, "pos": 1, "before": "被", "from": "挨", "to": "癌", "after": "大讀到這", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2472.32, "pos": 2, "before": "也是", "from": "挨", "to": "癌", "after": "大粉絲，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2473.24, "pos": 2, "before": "趕請", "from": "挨", "to": "癌", "after": "大祝他生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

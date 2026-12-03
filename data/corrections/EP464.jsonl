@@ -4,5 +4,15 @@
 {"start": 750.28, "pos": 0, "before": "", "from": "加Mic", "to": "與 Maia", "after": ",", "source": "git:bc19257"}
 {"start": 796.68, "pos": 7, "before": "是最多在", "from": "Smonic", "to": "SmartNIC", "after": ",", "source": "git:bc19257"}
 {"start": 800.82, "pos": 1, "before": "以", "from": "Wire", "to": "微軟", "after": "來講，", "source": "git:bc19257"}
+{"start": 1102.7, "pos": 8, "before": "謂的小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 1104.7, "pos": 16, "before": "SaaS", "from": "谷來", "to": "股癌", "after": "做押注，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 1140.98, "pos": 8, "before": "本來就有", "from": "Cross-Trade", "to": "CrowdStrike", "after": "持股，", "source": "git:bc19257"}
+{"start": 1342.3, "pos": 0, "before": "", "from": "微", "to": "緯", "after": "創軟體麥", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
+{"start": 1768.49, "pos": 3, "before": "打擾到", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1771.69, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有600", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2115.12, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
+{"start": 2127.86, "pos": 1, "before": "請", "from": "Aida", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2135.48, "pos": 4, "before": "那最後就", "from": "Aida", "to": "癌大", "after": "全家快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2189.42, "pos": 11, "before": "FX戰士", "from": "九流", "to": "久留", "after": "美，", "source": "qwen:qwen/qwen3.8-27b", "note": "九流→久留; 九流美→久留美; 士九流→士久留; 士九流美→士久留美; 戰士九流→戰士久留; 戰士九流美→戰士久留美"}
 {"start": 2829.43, "pos": 16, "before": "接連動到", "from": "FREDs", "to": "Threads", "after": "上面，", "source": "git:bc19257"}
+{"start": 2832.71, "pos": 1, "before": "就", "from": "FREDs", "to": "Threads", "after": "跟Ins", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDs→Threads"}

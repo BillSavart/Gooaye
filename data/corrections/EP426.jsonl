@@ -1,9 +1,18 @@
 {"start": 362.38, "pos": 11, "before": "ay或是", "from": "Asheron", "to": "Ed Sheeran", "after": ",", "source": "git:bc19257"}
 {"start": 637.78, "pos": 4, "before": "然後這個", "from": "宵夜龍氏", "to": "小野隆士", "after": "啊，", "source": "git:bc19257"}
 {"start": 943.98, "pos": 14, "before": "盤勒一下", "from": "Polo Auto Network", "to": "Palo Alto Networks", "after": ",", "source": "git:bc19257"}
+{"start": 948.18, "pos": 17, "before": "ler跟", "from": "CrossTrack", "to": "CrowdStrike", "after": "之後呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
+{"start": 964.76, "pos": 24, "before": "ork跟", "from": "CrossTrack", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
 {"start": 1106.8, "pos": 5, "before": "我認為說", "from": "DAO", "to": "Dell", "after": "在後面應", "source": "git:bc19257"}
 {"start": 1540.81, "pos": 2, "before": "你從", "from": "BLFA", "to": "BofA", "after": "的資料就", "source": "git:bc19257"}
+{"start": 1781.67, "pos": 3, "before": "每次聽", "from": "挨", "to": "癌", "after": "大分享爸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2095.64, "pos": 15, "before": "那種大型", "from": "基歐", "to": "績優", "after": "股，", "source": "git:bc19257"}
 {"start": 2241.47, "pos": 6, "before": "愛大分享", "from": "責任皇", "to": "哲仁王", "after": "后，", "source": "git:bc19257"}
 {"start": 2243.39, "pos": 0, "before": "", "from": "深善會", "to": "申惠善", "after": "超會演，", "source": "git:bc19257"}
+{"start": 2654.03, "pos": 2, "before": "就是", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2655.13, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2659.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大久是我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2660.83, "pos": 11, "before": "以找到跟", "from": "挨", "to": "癌", "after": "大一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2760.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2775.89, "pos": 9, "before": "那個就是", "from": "Plasma", "to": "Placebo", "after": " eff", "source": "git:bc19257"}
+{"start": 2913.62, "pos": 6, "before": "多年老菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}

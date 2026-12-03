@@ -1,4 +1,7 @@
 {"start": 659.8, "pos": 21, "before": "一下他的", "from": "TEAM", "to": "TIM", "after": "，就是他", "source": "git:d43172a"}
+{"start": 714.96, "pos": 6, "before": "候有發生", "from": "COWAS", "to": "CoWoS", "after": "停線的一", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 855.06, "pos": 6, "before": "近的這個", "from": "Calflare", "to": "Cloudflare", "after": "他就是去", "source": "qwen:qwen/qwen3.8-27b", "note": "Calflare→Cloudflare"}
+{"start": 1075.51, "pos": 30, "before": "也看到瑞", "from": "玉", "to": "昱", "after": "、聯詠都", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 1097.85, "pos": 50, "before": "會注意到", "from": "M-Market", "to": "End-market", "after": "的數字會", "source": "git:d43172a"}
 {"start": 1195.06, "pos": 9, "before": "前的那個", "from": "京", "to": "金", "after": "居吧，就", "source": "git:d43172a"}
 {"start": 1603.22, "pos": 9, "before": "pon ", "from": "chemical", "to": "Chemi-Con", "after": "，這個其", "source": "git:d43172a"}
@@ -7,3 +10,4 @@
 {"start": 1649.06, "pos": 3, "before": "鉭電，", "from": "拔", "to": "鉭", "after": "電，因為", "source": "git:d43172a"}
 {"start": 1652.94, "pos": 16, "before": "，喔對，", "from": "Ten", "to": "Tant", "after": " Cap", "source": "git:d43172a"}
 {"start": 1732.08, "pos": 30, "before": "一些大回", "from": "答", "to": "檔", "after": "，但我覺", "source": "git:d43172a"}
+{"start": 2251.4, "pos": 10, "before": "的，謝謝", "from": "AIDA", "to": "癌大", "after": "祝您全家", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

@@ -1,5 +1,6 @@
 {"start": 4.68, "pos": 2, "before": "藍的", "from": "法尼法拉", "to": "髮泥髮蠟", "after": "不同於市", "source": "git:bc19257"}
 {"start": 283.98, "pos": 6, "before": "只要跑去", "from": "吉", "to": "集", "after": "保中心，", "source": "git:bc19257"}
+{"start": 292.62, "pos": 2, "before": "因為", "from": "吉", "to": "集", "after": "保中心一", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
 {"start": 294.9, "pos": 12, "before": "己手上的", "from": "吉保益存者", "to": "集保e存摺", "after": "，", "source": "git:bc19257"}
 {"start": 331.38, "pos": 8, "before": "沒有使用", "from": "付", "to": "複", "after": "委託的，", "source": "git:bc19257"}
 {"start": 598.29, "pos": 12, "before": "處在一個", "from": "正義之", "to": "睜一隻", "after": "眼、", "source": "git:bc19257"}
@@ -17,15 +18,29 @@
 {"start": 1375.93, "pos": 3, "before": "德國的", "from": "Celtronic", "to": "Siltronic", "after": ",", "source": "git:bc19257"}
 {"start": 1388.69, "pos": 0, "before": "", "from": "GN", "to": "GaN", "after": ",", "source": "git:bc19257"}
 {"start": 1389.13, "pos": 0, "before": "", "from": "SIC", "to": "SiC", "after": "去做一個", "source": "git:bc19257"}
+{"start": 1391.85, "pos": 1, "before": "那", "from": "文貿", "to": "穩懋", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
 {"start": 1401.55, "pos": 9, "before": "是沒有廠", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "git:bc19257"}
+{"start": 1403.19, "pos": 9, "before": "就是下給", "from": "文貿", "to": "穩懋", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋; 文貿，→穩懋，"}
+{"start": 1409.31, "pos": 5, "before": "會下單給", "from": "文貿", "to": "穩懋", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋; 文貿，→穩懋，"}
+{"start": 1411.47, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "就是化合", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
+{"start": 1426.49, "pos": 2, "before": "其實", "from": "文貿", "to": "穩懋", "after": "就是當初", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
+{"start": 1435.03, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "也有買一", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋; 文貿也→穩懋也"}
+{"start": 1435.97, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "我覺得最", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
 {"start": 1480.53, "pos": 2, "before": "爆出", "from": "超重", "to": "操縱", "after": "股價的評", "source": "git:bc19257"}
 {"start": 1555.54, "pos": 10, "before": "堆金融巨", "from": "鷹", "to": "嬰", "after": "，", "source": "git:bc19257"}
+{"start": 1631.76, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大開示啊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1772.17, "pos": 14, "before": "ple ", "from": "Card", "to": "Car", "after": "的消息推", "source": "git:bc19257"}
 {"start": 1774.27, "pos": 1, "before": "佳", "from": "麟", "to": "凌", "after": "和美股的", "source": "git:bc19257"}
 {"start": 1780.87, "pos": 13, "before": "可以追上", "from": "雅", "to": "亞", "after": "光，", "source": "git:bc19257"}
+{"start": 1785.59, "pos": 8, "before": "R相關的", "from": "文貌", "to": "穩懋", "after": "也沒有大", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1789.27, "pos": 0, "before": "", "from": "無", "to": "五", "after": "日線像是", "source": "git:bc19257"}
+{"start": 1793.71, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以開市", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 1831.3, "pos": 0, "before": "", "from": "AIDA", "to": "LiDAR ", "after": "相關的文", "source": "git:bc19257"}
 {"start": 1831.3, "pos": 9, "before": " 相關的", "from": "文貿", "to": "穩懋", "after": "也沒有大", "source": "git:bc19257"}
+{"start": 1834.06, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "從350", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
+{"start": 1835.62, "pos": 2, "before": "因為", "from": "文貿", "to": "穩懋", "after": "是有持過", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
+{"start": 1863.12, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "大暴漲，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
+{"start": 1865.08, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "他確實是", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
 {"start": 1866.82, "pos": 2, "before": "他是", "from": "LUMENTON", "to": "Lumentum", "after": "的供應商", "source": "git:bc19257"}
 {"start": 1868.6, "pos": 4, "before": "就是在做", "from": "VIXO", "to": "VCSEL", "after": "的，", "source": "git:bc19257"}
 {"start": 1925.16, "pos": 0, "before": "", "from": "LIDAR", "to": "愛大", "after": "你好，", "source": "git:bc19257"}

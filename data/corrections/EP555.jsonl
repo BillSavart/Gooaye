@@ -10,10 +10,12 @@
 {"start": 1090.11, "pos": 15, "before": "在講說是", "from": "受損", "to": "壽險", "after": "業，這個", "source": "git:a4277a0"}
 {"start": 1090.11, "pos": 38, "before": "，就可能", "from": "受損", "to": "壽險", "after": "業也稍微", "source": "git:a4277a0"}
 {"start": 1384.3, "pos": 32, "before": "一些可能", "from": "受", "to": "壽", "after": "險就是啊", "source": "git:a4277a0"}
+{"start": 1401.62, "pos": 34, "before": "這麼大，", "from": "受", "to": "壽", "after": "險業者是", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 1464.32, "pos": 2, "before": "像是", "from": "次加", "to": "自家", "after": "的案例是", "source": "git:a4277a0"}
 {"start": 1497.76, "pos": 18, "before": "這次的升", "from": "息", "to": "值", "after": "可能造成", "source": "git:a4277a0"}
 {"start": 1826.08, "pos": 7, "before": "波克夏海", "from": "社會", "to": "瑟威", "after": "這家公司", "source": "git:a4277a0"}
 {"start": 1873.06, "pos": 10, "before": "超級強的", "from": "fabulous", "to": "fabless", "after": "，他那堆", "source": "git:a4277a0"}
+{"start": 1920.1, "pos": 14, "before": "嘿疑惑，", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1972.06, "pos": 11, "before": "會有一個", "from": "煉骨", "to": "練蠱", "after": "的行為，", "source": "git:a4277a0"}
 {"start": 1976.5, "pos": 9, "before": "去拉一個", "from": "惡", "to": "二", "after": "供，然後", "source": "git:a4277a0"}
 {"start": 1976.5, "pos": 17, "before": "後去把一", "from": "公", "to": "供", "after": "的價格給", "source": "git:a4277a0"}
@@ -22,3 +24,6 @@
 {"start": 2400.4, "pos": 30, "before": "一下，維", "from": "新的", "to": "持", "after": "肌力，你", "source": "git:a4277a0"}
 {"start": 2407.08, "pos": 2, "before": "繼續", "from": "藤參", "to": "登山", "after": "，繼續過", "source": "git:a4277a0"}
 {"start": 2597.06, "pos": 3, "before": "發一堆", "from": "愁陰厭骸", "to": "仇嬰厭孩", "after": "的東西，", "source": "git:a4277a0"}
+{"start": 2679.64, "pos": 4, "before": "金城武，", "from": "挨", "to": "癌", "after": "大我老大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2680.92, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2691.12, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大每日情", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

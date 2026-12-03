@@ -11,4 +11,6 @@
 {"start": 1884.32, "pos": 3, "before": "像那個", "from": "Marvel", "to": "Marvell", "after": "不就是嗎", "source": "git:bc19257"}
 {"start": 1886.94, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "我們就已", "source": "git:bc19257"}
 {"start": 2387.58, "pos": 9, "before": "能過去的", "from": "Hack on", "to": "Hiring", "after": " Fre", "source": "git:bc19257"}
+{"start": 2735.15, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2735.71, "pos": 5, "before": "權交易所", "from": "BINX", "to": "BingX", "after": "是合法的", "source": "git:bc19257"}
+{"start": 2747.49, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}

@@ -161,7 +161,7 @@ segment.text = apply_edits( normalize_segment_text(raw_text, OpenCC, glossary), 
    ```
 6. 一起 commit：`data/corrections/`、`src/`、`tests/`
 
-### 第 2 步：從歷史校對挖出全集字典（CPU，CP 值最高）— 🔄 改成「Qwen 逐處判斷」；第一輪 6,048 處已判完，補問程式和詞義檔已寫好並驗證（2026-12-03），等使用者在自己的終端機跑補問
+### 第 2 步：從歷史校對挖出全集字典（CPU，CP 值最高）— ✅ 改成「Qwen 逐處判斷」；第一輪 + 補問 6,098 處判完、Claude 抽查、2026-12-03 套用 5,978 處
 
 **方向變更（2026-12-02，使用者指出）**：全集字串規則分不出上下文。例如「微影」在全集出現 47 次，46 次是緯穎（伺服器、6669），只有 EP333「半導體製程上的微影技術」是真的微影。原本挑出的 257 條規則也有同樣的風險（`龍眼→龍巖`、`智源→智原`、`Morata→Murata`）。所以：
 
@@ -211,34 +211,22 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
 
 注意：LM Studio 的 Qwen 預設會先思考，`/no_think` 沒用，要在請求裡帶 `"reasoning_effort": "none"`（`src/qwen_judge.py` 已經處理）。
 
+**2026-12-03 Kessel**：使用者說明，最近幾集的「Castle」指的是 Kessel（NVIDIA 跟 SpaceX 的太空運算平台）。EP713–718 的 6 處（`CASL`、`Castle`）和 EP719 的 2 處 `Colon→Codename`（主持人在講 Kessel 是內部代號）都逐處看過前後文，直接寫成 overlay 修正（`source: user`），沒有用全集字串規則。`glossary.json` 2024 年起的 `initial_prompt` 加了 `Kessel`（186 token，上限 223），之後新集轉錄應該會直接寫對；`qwen_hints.json` 也加了 Kessel 的說明，以後新集如果又出現 Castle，可以用 `run --pair Castle=Kessel` 讓 Qwen 逐處判。沒有改的：EP713「不是兩點KESSEL」、EP714「KSS醫藥」（可能是主持人在拼字，沒有音檔無法確認）；EP713–719 的報告裡還把 Castle 列為「待確認」
+
 **接下來要做的事（依序）**——重開 Claude Code 後從這裡接
 
 0. **開工前**：`git pull`；用 `wc -l` 確認 `qwen_judgments.jsonl` 是 6,048 列（到補問準備為止的程式、測試、`data/corrections/queue/` 和文件已在 2026-12-03 推上 `main`）
-1. **補問**：✅ 程式、詞義檔、驗證都完成了（見上方「2026-12-03 補問準備完成」），**還沒跑的是正式的補問**，1,358 處，每處約 3.5 秒，大約 80 分鐘。**在使用者自己的終端機跑**（PowerShell）：
-   ```powershell
-   cd D:\Bill\BillSavart\Gooaye
-   nvidia-smi                      # GPU 是共用的，先確認沒有別人在用
-   lms load qwen/qwen3.8-27b --context-length 8192 --gpu max -y
-   $env:PYTHONUTF8="1"; $env:PYTHONPATH="."; $env:LMSTUDIO_URL="http://localhost:1235/v1"
-   .venv\Scripts\python -m src.qwen_judge recheck   # 中斷了就重跑同一行，會接著跑
-   lms unload --all                # 一定要卸載，否則會一直佔著約 20 GB 系統記憶體
-   ```
-   跑完確認 `qwen_judgments_hinted.jsonl` 有 1,358 列、沒有 `error`。想補詞義的話，先改 `qwen_hints.json`，再用 `recheck --dry-run` 看涵蓋率。注意：已經有答案的 id 不會重問，改了詞義要重問的話，得先把那些列從結果檔刪掉
-2. **抽查「改」的準確度**：現在只量過漏改（驗證召回 82%），還沒量過錯改。每組配對抽幾處 Qwen 判「改」的，看有沒有像 EP333「微影技術」這種不該改的。錯的多的配對，整組改成逐處人工審
-3. **做審核頁（artifact）**：依配對分組，保留、無法判斷和補問改判的排在最前面，「改」的可以展開抽查。像 `挨大→癌大` 這種 K 根本不是詞的配對，可以標成「整組可直接採用」，減少使用者要點的次數。使用者的修改存成 `data/corrections/queue/qwen_review.json`：
-   ```json
-   {"overrides": {"<unit id>": "<最後的答案：K、某個 V，或 unsure>"}}
-   ```
-   `final_choices` 已經會讀補問的結果：補問的答案覆蓋第一輪，使用者的 override 再覆蓋補問。補問改判的列有 `first_answer` 欄位，可以用它在審核頁標出來；每一列的 `hints` 欄位就是當時給 Qwen 的參考資料，也可以顯示出來
-4. **使用者確認後套用**：
-   ```bash
-   .venv/Scripts/python -m src.qwen_judge apply            # 只報告：applied / stale / overlap
-   .venv/Scripts/python -m src.qwen_judge apply --write    # 寫進 data/corrections/EP*.jsonl
-   .venv/Scripts/python -m src.corrections rebuild
-   .venv/Scripts/python -m src.corrections rebuild --check # 預期 0 變動、0 conflict
-   .venv/Scripts/python -m pytest -q                       # 目前 59 passed
-   ```
-5. **問使用者後再 commit 和 push**。補問結果（`qwen_judgments_hinted.jsonl`）、審核頁的 `qwen_review.json` 和寫進 `data/corrections/EP*.jsonl` 的修正都還沒進版控。push 到 `main` 會觸發 GitHub Pages 重新部署
+1. **第一輪補跑 + 補問**：✅ 2026-12-03 使用者跑完。`qwen_judgments.jsonl` 6,098 列、`qwen_judgments_hinted.jsonl` 1,381 列，都沒有 `error`。合併後：改 6,008、保留 72、無法判斷 18；補問把 1,264 處保留和 54 處無法判斷改判成「改」
+2. **抽查「改」的準確度**：✅ 2026-12-03 Claude 逐組看過 K 本身是真詞的配對（海大、骨骸、微影、瓶蓋、龍眼、竹尾、壽星、利基、星象、地寶、金財、九流、青黃、SARS 等），K 不是詞的配對（挨大、AIDA、偽創、Enthropic…）抽樣看。結論：
+   - 大多數正確。錯的集中在兩種：K 和前後字合起來是別的詞（`股海大哉問`、`股海大怒神`、`東海大學`、`今彩539`、`末日地堡`、Fallout 的`撿瓶蓋`），以及**正確答案不在選項裡**：`骨骸` 很多其實是「股海」（股海茫茫、踏入股海、股海中的聖杯），Qwen 只有「股癌」可選
+   - 保養品業配的「菜肌」（菜肌抗痘組、菜肌常鮮組）是產品名，要保留
+   - 因此 `apply` 改成接受審核時填的任意文字（不只 Qwen 的選項），測試已補
+3. **審核頁**：✅ 已發佈 https://claude.ai/artifact/PwXvsgQmWZoph2FYPh8obD （slug `b9c64651-d16b-4286-a918-8c9f88377350`，用 artifact 資料庫存選擇）。列出 138 處：84 處 Claude 標記（附建議和理由）、54 處 Qwen 保留／拿不準；另有 262 組、5,918 處「整組放行」可以整組退回。使用者沒動的項目用 Claude 的建議
+   - 讀回：用 `db_list` 讀 `picks`（文件 `i<n>` 含 `choice`、`id`、`ids`）和 `rejects`（`g<n>` 含 `form`、`reject`）兩個集合，存成 `{"picks": {...}, "rejects": {...}}`，再用 scratchpad 的 `review_apply.py data.json group_ids.json <dump> --write` 寫出 `qwen_review.json`（scratchpad 被清掉的話，`review_build.py` 可以從佇列檔重建同樣的 data.json）
+   - 預設選擇的試算：`apply` 會在 687 集寫 5,978 筆，40 處是同一位置的重複題目（overlap，自動略過），0 處 stale
+4. **套用**：✅ 2026-12-03。使用者說「你覺得是什麼就是什麼」，所以全部照 Claude 的建議（審核頁上只有 EP127 填了自訂文字「股海大哉問」，照意思改成整詞修正）。`apply --write` 在 687 集寫入 5,978 處（40 處 overlap 略過），另外 4 處整詞修正（`source: review`：EP127 股海大哉問、EP478 股海大怒神、EP444 陳進財×2），因為錯字跨出 Qwen 題目的範圍。`rebuild --check`：14,715 筆全部套上、0 conflict；pytest 59 passed
+   - 剩下的大宗是還沒進範圍的稱呼變體（審核分級 `review`）：`AIDA` 619 處／251 集、`愛大` 1,918、`艾大` 300、`矮大` 97、`A大` 79、`Ida` 138、`來大` 864。其中「愛大家」「未來大」這類是真詞，一定要逐處判。下一輪可以用 `run --pair AIDA=癌大 --pair 艾大=癌大 ...` 加進來
+5. **問使用者後再 commit 和 push**。補問結果（`qwen_judgments_hinted.jsonl`）、`qwen_review.json`、寫進 `data/corrections/EP*.jsonl` 的修正和重建後的逐字稿都還沒進版控。push 到 `main` 會觸發 GitHub Pages 重新部署
 6. 第 2 步完成後，依序接第 4 步（評估基準）→ 第 3 步（詞庫加拼音）→ 第 5 步 → 第 6 步
 
 **之後可以擴大的範圍**：審核分級裡 `review` 的候選（例如 `AIDA/愛大→癌大`、`CPU→CPO`、`回答→輝達`、`Code→Call`），出現在 3 集以上的有 298 組，常見詞出現次數很多（例如「回答」1,081 處），全部跑大約要幾十個小時。要跑的話用 `--pair K=V` 逐組加入，或者在 `load_pairs` 加一個門檻

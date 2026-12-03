@@ -3,6 +3,7 @@
 {"start": 321.62, "pos": 8, "before": "有很多的", "from": "防棄", "to": "房企", "after": "，在那個", "source": "git:bc19257"}
 {"start": 350.08, "pos": 6, "before": "當然這些", "from": "防棄", "to": "房企", "after": "的股價，", "source": "git:bc19257"}
 {"start": 380.94, "pos": 13, "before": "國這邊有", "from": "炎掉", "to": "研調", "after": "團隊的朋", "source": "git:bc19257"}
+{"start": 431.0, "pos": 12, "before": "那邊有做", "from": "炎掉", "to": "研調", "after": "的朋友分", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
 {"start": 643.8, "pos": 2, "before": "叫做", "from": "Poma", "to": "Poema", "after": " Glo", "source": "git:bc19257"}
 {"start": 699.36, "pos": 18, "before": "are ", "from": "Tungting", "to": "Tontine", "after": ",", "source": "git:bc19257"}
 {"start": 737.28, "pos": 4, "before": "你是買在", "from": "Part", "to": "Par", "after": " Val", "source": "git:bc19257"}
@@ -14,8 +15,16 @@
 {"start": 1381.7, "pos": 11, "before": "新加坡的", "from": "戴", "to": "淡", "after": "馬錫，", "source": "git:bc19257"}
 {"start": 1411.7, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "老公，", "source": "git:bc19257"}
 {"start": 1484.48, "pos": 8, "before": "是說開了", "from": "IBE", "to": "IB", "after": ",", "source": "git:bc19257"}
+{"start": 1486.6, "pos": 2, "before": "對，", "from": "IBE", "to": "IB", "after": "是目前最", "source": "qwen:qwen/qwen3.8-27b", "note": "IBE→IB"}
+{"start": 1496.88, "pos": 0, "before": "", "from": "IBE", "to": "IB", "after": "也是1%", "source": "qwen:qwen/qwen3.8-27b", "note": "IBE→IB"}
+{"start": 1500.04, "pos": 12, "before": "美元轉到", "from": "IBE", "to": "IB", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "IBE→IB"}
+{"start": 1720.66, "pos": 3, "before": "然後說", "from": "Aida", "to": "癌大", "after": " hi,", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 1722.16, "pos": 2, "before": "請問", "from": "Aida", "to": "癌大", "after": "可以介紹", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以"}
+{"start": 1732.1, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "應該有看", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1824.58, "pos": 9, "before": "算出它的", "from": "4P1", "to": "Forward P/E", "after": "這樣，", "source": "git:bc19257"}
 {"start": 1842.12, "pos": 7, "before": "個本益比", "from": "和流途", "to": "河流圖", "after": "，", "source": "git:bc19257"}
 {"start": 1854.74, "pos": 11, "before": "於用這個", "from": "4P1", "to": "Forward P/E", "after": ",", "source": "git:bc19257"}
+{"start": 2276.4, "pos": 12, "before": "戴耳機聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2383.58, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2395.94, "pos": 5, "before": "除了壞壞", "from": "禮磚", "to": "理專", "after": "的保險定", "source": "git:bc19257"}
 {"start": 2472.22, "pos": 6, "before": "產又有三", "from": "千", "to": "間", "after": "，", "source": "git:bc19257"}

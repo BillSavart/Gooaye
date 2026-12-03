@@ -1,4 +1,5 @@
 {"start": 139.54, "pos": 12, "before": "很喜歡看", "from": "Belber", "to": "Bill Burr", "after": "", "source": "git:bc19257"}
+{"start": 141.62, "pos": 8, "before": "沒有看過", "from": "Belber", "to": "Bill Burr", "after": "去道歉", "source": "qwen:qwen/qwen3.8-27b", "note": "Belber→Bill Burr"}
 {"start": 219.1, "pos": 3, "before": "苗栗人", "from": "他吃十壺", "to": "吃石虎", "after": "", "source": "git:bc19257"}
 {"start": 437.43, "pos": 9, "before": "動卡車跟", "from": "Roaster", "to": "Roadster", "after": " 2", "source": "git:bc19257"}
 {"start": 549.81, "pos": 5, "before": "們會進入", "from": "相", "to": "廂", "after": "型車的市", "source": "git:bc19257"}
@@ -11,9 +12,20 @@
 {"start": 1111.49, "pos": 6, "before": "會擴大公", "from": "車", "to": "測", "after": "", "source": "git:bc19257"}
 {"start": 1173.57, "pos": 8, "before": "保險就是", "from": "user based", "to": "Usage-based", "after": " ins", "source": "git:bc19257"}
 {"start": 1350.77, "pos": 0, "before": "", "from": "Upstar", "to": "Upstart", "after": "及時停歷", "source": "git:bc19257"}
+{"start": 1356.85, "pos": 8, "before": "GG看到", "from": "Upstar", "to": "Upstart", "after": "的股東都", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
+{"start": 1362.59, "pos": 5, "before": "一買這個", "from": "Upstar", "to": "Upstart", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
+{"start": 1370.11, "pos": 0, "before": "", "from": "Upstar", "to": "Upstart", "after": "是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
 {"start": 1402.77, "pos": 5, "before": "家提到的", "from": "後翼氣筆", "to": "后翼棄兵", "after": "女主角", "source": "git:bc19257"}
+{"start": 1412.95, "pos": 3, "before": "那感謝", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 1642.18, "pos": 3, "before": "那感謝", "from": "AIDA", "to": "癌大", "after": "幫我唸出", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 1644.06, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "身強體壯", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
+{"start": 1868.99, "pos": 4, "before": "他說哈囉", "from": "海", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1884.59, "pos": 0, "before": "", "from": "邱", "to": "求", "after": "主委開示", "source": "git:bc19257"}
 {"start": 1951.63, "pos": 6, "before": "FO換到", "from": "ATB", "to": "ADBE", "after": " Ado", "source": "git:bc19257"}
 {"start": 1995.29, "pos": 2, "before": "就是", "from": "硬財", "to": "應材", "after": "這家公司", "source": "git:bc19257"}
 {"start": 2101.54, "pos": 4, "before": "像臉書跟", "from": "Reben", "to": "Ray-Ban", "after": "他們出的", "source": "git:bc19257"}
+{"start": 2216.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2220.48, "pos": 2, "before": "拜託", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2257.36, "pos": 0, "before": "", "from": "海獅", "to": "還是", "after": "借錢開槓", "source": "git:bc19257"}
+{"start": 2419.5, "pos": 10, "before": "收聽的菜", "from": "肌", "to": "雞", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
+{"start": 2438.52, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大開始住", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

@@ -99,19 +99,22 @@ def test_apply_writes_reviewed_changes_as_overlay_edits(tmp_path: Path) -> None:
     transcripts, corrections = tmp_path / "t", tmp_path / "c"
     transcripts.mkdir()
     json_path = transcripts / "EP7_2020-01-01_測試.json"
-    _write(json_path, ["微影和微影", "微影技術", "還有微影"])
+    _write(json_path, ["微影和微影", "微影技術", "還有微影", "不再骨骸茫茫"])
     rows = [
         _judgment("微影", 0.0, 0, "", "和微影", "緯穎"),
         _judgment("微影", 0.0, 3, "微影和", "", "緯穎"),
         _judgment("微影", 3.0, 0, "", "技術", "微影"),  # Qwen keeps the lithography one
         _judgment("微影", 6.0, 2, "還有", "", "unsure"),  # a human resolves it below
         _judgment("微影", 6.0, 2, "還要", "", "緯穎") | {"id": "stale"},  # text no longer matches
+        _judgment("骨骸", 9.0, 2, "不再", "茫茫", "緯穎") | {"options": ["股癌"], "answer": "股癌"},
     ]
     judgments = corrections / "queue" / "qwen_judgments.jsonl"
     judgments.parent.mkdir(parents=True)
     judgments.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     review = judgments.with_name("qwen_review.json")
-    review.write_text(json.dumps({"overrides": {"EP7@6.00#2:微影": "緯穎"}}), encoding="utf-8")
+    # the reviewer resolves the unsure one and writes text that was not an option (股海)
+    overrides = {"EP7@6.00#2:微影": "緯穎", "EP7@9.00#2:骨骸": "股海"}
+    review.write_text(json.dumps({"overrides": overrides}, ensure_ascii=False), encoding="utf-8")
 
     apply_judgments(judgments, review, transcripts, corrections, write=False)
     assert load_edits("EP7", corrections) == []
@@ -122,7 +125,7 @@ def test_apply_writes_reviewed_changes_as_overlay_edits(tmp_path: Path) -> None:
     result = rebuild_transcript_files(json_path, glossary=glossary, converter=OpenCC("s2tw"), corrections_dir=corrections)
     assert not result["overlay"].conflicts
     segments = json.loads(json_path.read_text(encoding="utf-8"))["segments"]
-    assert [s["text"] for s in segments] == ["緯穎和緯穎", "微影技術", "還有緯穎"]
+    assert [s["text"] for s in segments] == ["緯穎和緯穎", "微影技術", "還有緯穎", "不再股海茫茫"]
 
 
 def _unit(before: str, old: str, options: list[str], after: str, ep: str = "EP7") -> Unit:

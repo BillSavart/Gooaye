@@ -14,6 +14,13 @@
 {"start": 1411.85, "pos": 7, "before": "就是泡到", "from": "浮", "to": "氟", "after": "化液裡面", "source": "git:bc19257"}
 {"start": 1479.3, "pos": 2, "before": "因為", "from": "FREEM", "to": "3M", "after": "現在在歐", "source": "git:bc19257"}
 {"start": 1610.44, "pos": 13, "before": "到當年的", "from": "Morata", "to": "Murata", "after": "事件，", "source": "git:bc19257"}
+{"start": 1613.78, "pos": 2, "before": "就是", "from": "Morata", "to": "Murata", "after": "他們不要", "source": "qwen:qwen/qwen3.8-27b", "note": "Morata→Murata"}
 {"start": 1699.33, "pos": 7, "before": "一個供需", "from": "試痕", "to": "失衡", "after": "的地方，", "source": "git:bc19257"}
+{"start": 1837.48, "pos": 7, "before": "輩子想當", "from": "挨", "to": "癌", "after": "大的幼高", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1839.96, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2346.52, "pos": 4, "before": "他說謝謝", "from": "AIDA", "to": "癌大", "after": "每週固定", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2348.66, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "對於曬太", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2396.78, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大的是，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2443.14, "pos": 2, "before": "現況", "from": "把自己自己", "to": "巴斯基", "after": "強大成這", "source": "git:bc19257"}
 {"start": 2874.88, "pos": 7, "before": "5萬片的", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "git:bc19257"}
+{"start": 2896.52, "pos": 7, "before": "K的一個", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}

@@ -14,5 +14,18 @@
 {"start": 2219.57, "pos": 6, "before": "賺取這個", "from": "CELLCALL", "to": "Sell Call", "after": "的一個權", "source": "git:bc19257"}
 {"start": 2258.03, "pos": 4, "before": "你就去做", "from": "CELLPUT", "to": "Sell Put", "after": ",", "source": "git:bc19257"}
 {"start": 2297.27, "pos": 9, "before": "太建議做", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "git:bc19257"}
+{"start": 2304.33, "pos": 12, "before": "的做一個", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
+{"start": 2315.87, "pos": 8, "before": "當時你有", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
+{"start": 2324.13, "pos": 4, "before": "所以這個", "from": "銷扣", "to": "Sell Call", "after": "跟銷pu", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
+{"start": 2329.23, "pos": 1, "before": "那", "from": "銷扣", "to": "Sell Call", "after": "就是你要", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
+{"start": 2380.23, "pos": 6, "before": "腦袋都是", "from": "骨骸", "to": "股癌", "after": "的形狀，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 2388.49, "pos": 4, "before": "都是依靠", "from": "海", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2389.61, "pos": 8, "before": "腦袋都是", "from": "骨骸", "to": "股癌", "after": "的形狀，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 2393.93, "pos": 2, "before": "希望", "from": "海", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2395.59, "pos": 2, "before": "也祝", "from": "海", "to": "癌", "after": "大一家身", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2407.87, "pos": 4, "before": "他說夢到", "from": "竹尾", "to": "主委", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2411.21, "pos": 5, "before": "問一下小", "from": "竹尾", "to": "主委", "after": "長大，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2422.45, "pos": 6, "before": "哥希望小", "from": "竹尾", "to": "主委", "after": "長大後，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2616.29, "pos": 3, "before": "最後祝", "from": "挨", "to": "癌", "after": "大一家大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2680.7, "pos": 2, "before": "那個", "from": "導戰", "to": "倒讚", "after": "", "source": "git:bc19257"}
 {"start": 2680.82, "pos": 0, "before": "", "from": "導戰", "to": "倒讚", "after": "", "source": "git:bc19257"}

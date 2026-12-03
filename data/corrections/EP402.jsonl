@@ -1,6 +1,18 @@
 {"start": 253.8, "pos": 10, "before": "接刺一個", "from": "驚人", "to": "金元", "after": "寶出來喔", "source": "git:bc19257"}
 {"start": 383.61, "pos": 3, "before": "是比較", "from": "軍醫", "to": "均一", "after": "化的，", "source": "git:bc19257"}
+{"start": 927.46, "pos": 9, "before": "大家聊到", "from": "Enthropic", "to": "Anthropic", "after": "也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 933.9, "pos": 9, "before": "能要仰賴", "from": "Enthropic", "to": "Anthropic", "after": "去打一些", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1049.04, "pos": 10, "before": "zon的", "from": "Tranium", "to": "Trainium", "after": "晶片，", "source": "git:bc19257"}
 {"start": 1051.66, "pos": 3, "before": "或是說", "from": "Inferential", "to": "Inferentia", "after": "晶片，", "source": "git:bc19257"}
+{"start": 1183.92, "pos": 2, "before": "然後", "from": "Tranium跟Inferential", "to": "Trainium跟Inferentia", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Inferential→Inferentia; Tranium→Trainium"}
+{"start": 1198.01, "pos": 7, "before": "協助去做", "from": "CoreOS", "to": "CoWoS", "after": "前後段的", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS"}
+{"start": 1546.0, "pos": 9, "before": "從本來的", "from": "COWAS", "to": "CoWoS", "after": "然後開始", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 的COWAS→的CoWoS"}
+{"start": 1556.94, "pos": 10, "before": "家講說是", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1691.4, "pos": 5, "before": "擠到它的", "from": "709000S", "to": "麒麟 9000S", "after": "的一個頭", "source": "git:bc19257"}
+{"start": 2044.54, "pos": 4, "before": "他說謝謝", "from": "AIDA", "to": "癌大", "after": "慰助林口", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2529.66, "pos": 16, "before": "臺旁邊等", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2533.92, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2537.1, "pos": 5, "before": "完才知道", "from": "挨", "to": "癌", "after": "大那麼晚", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2855.85, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "雌性的嗓", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2863.11, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2962.79, "pos": 5, "before": "為他叫王", "from": "之芳", "to": "姿方", "after": "，", "source": "git:bc19257"}

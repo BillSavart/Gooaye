@@ -10,6 +10,9 @@
 {"start": 1416.7, "pos": 2, "before": "那像", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 1457.78, "pos": 2, "before": "或是", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 2156.88, "pos": 4, "before": "世界偉人", "from": "鍾子", "to": "中指", "after": "通，", "source": "git:a4277a0"}
+{"start": 2165.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大未來，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2174.64, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2198.26, "pos": 4, "before": "他真的是", "from": "寶獨師叔", "to": "飽讀詩書", "after": "啊，", "source": "git:a4277a0"}
+{"start": 2908.27, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "祝被我一", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 2925.07, "pos": 2, "before": "就是", "from": "火", "to": "活", "after": "俠傳，", "source": "git:a4277a0"}
 {"start": 2925.89, "pos": 1, "before": "那", "from": "火", "to": "活", "after": "俠傳是一", "source": "git:a4277a0"}

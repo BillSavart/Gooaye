@@ -2,11 +2,28 @@
 {"start": 331.4, "pos": 17, "before": "供應鏈，", "from": "鬱金", "to": "玉晶", "after": "光，那個", "source": "git:bc19257"}
 {"start": 431.26, "pos": 40, "before": "其他什麼", "from": "M3E", "to": "M31", "after": "啊，智源", "source": "git:bc19257"}
 {"start": 431.26, "pos": 46, "before": "1啊，智", "from": "源", "to": "原", "after": "啊，全部", "source": "git:bc19257"}
+{"start": 454.66, "pos": 14, "before": "年的這個", "from": "COWAS", "to": "CoWoS", "after": "的頭片數", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
+{"start": 461.2, "pos": 7, "before": "要的幾個", "from": "COWAS", "to": "CoWoS", "after": "的Big", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 林斯→靈思; 賽林斯→賽靈思"}
+{"start": 461.2, "pos": 47, "before": "MD，賽", "from": "林斯", "to": "靈思", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 林斯→靈思; 賽林斯→賽靈思"}
+{"start": 503.12, "pos": 10, "before": "該是在做", "from": "CoreOS", "to": "CoWoS", "after": "的後段，", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS; CoreOS的→CoWoS的"}
 {"start": 513.86, "pos": 16, "before": "啦，像是", "from": "Tranium", "to": "Trainium", "after": "跟Inf", "source": "git:bc19257"}
 {"start": 513.86, "pos": 40, "before": "AWS、", "from": "Anaprena", "to": "Annapurna Labs", "after": "晶片", "source": "git:bc19257"}
+{"start": 673.16, "pos": 47, "before": "可能就是", "from": "Lchip", "to": "Alchip", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
+{"start": 714.24, "pos": 46, "before": "那到底是", "from": "Lchip", "to": "Alchip", "after": "還是Me", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 731.9, "pos": 11, "before": "問我那個", "from": "金星", "to": "晶心", "after": "科嘛，就", "source": "git:bc19257"}
 {"start": 731.9, "pos": 20, "before": "就是他在", "from": "RiskFi", "to": "RISC-V", "after": "是有合作", "source": "git:bc19257"}
 {"start": 760.32, "pos": 21, "before": "在明年的", "from": "Trenium", "to": "Trainium", "after": " 2，然", "source": "git:bc19257"}
 {"start": 760.32, "pos": 36, "before": "然後這個", "from": "無", "to": "5", "after": "奈米的晶", "source": "git:bc19257"}
+{"start": 781.54, "pos": 12, "before": "MD，賽", "from": "林斯", "to": "靈思", "after": "，然後跟", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思; 賽林斯→賽靈思"}
 {"start": 1661.3, "pos": 0, "before": "", "from": "Glock", "to": "Grok", "after": "就是在X", "source": "git:bc19257"}
+{"start": 2148.34, "pos": 22, "before": "請問小鬼", "from": "谷", "to": "股", "after": "是怎麼找", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 2194.78, "pos": 7, "before": "講說小鬼", "from": "谷", "to": "股", "after": "怎麼找的", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 2196.44, "pos": 17, "before": "找到小鬼", "from": "谷", "to": "股", "after": "的5隻，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 2196.44, "pos": 24, "before": "隻，小鬼", "from": "谷", "to": "股", "after": "有一個很", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 2326.5, "pos": 6, "before": "這個小鬼", "from": "谷", "to": "股", "after": "，他就問", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 2759.12, "pos": 18, "before": "資心得，", "from": "AIDA", "to": "癌大", "after": "你好，我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2792.38, "pos": 22, "before": "利，謝謝", "from": "AIDA", "to": "癌大", "after": "陪伴，投", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2879.79, "pos": 0, "before": "", "from": "Connested", "to": "Sorcery: Contested", "after": " Rea", "source": "git:bc19257"}
+{"start": 2885.65, "pos": 38, "before": "覺得會是", "from": "AIDA", "to": "癌大", "after": "的菜", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2900.71, "pos": 25, "before": "最後感謝", "from": "AIDA", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2937.58, "pos": 3, "before": "他說，", "from": "AIDA", "to": "癌大", "after": "你好，在", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}

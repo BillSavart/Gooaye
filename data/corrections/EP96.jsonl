@@ -3,3 +3,9 @@
 {"start": 710.63, "pos": 0, "before": "", "from": "Harvard", "to": "Howard", "after": " Mar", "source": "git:bc19257"}
 {"start": 1470.57, "pos": 0, "before": "", "from": "HLTE", "to": "Hilton", "after": "集團", "source": "git:bc19257"}
 {"start": 1475.87, "pos": 1, "before": "那", "from": "CZL", "to": "CCL", "after": "呢", "source": "git:bc19257"}
+{"start": 1589.37, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大拜託念", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1661.55, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大看到這", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1707.59, "pos": 5, "before": "外想請問", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2183.62, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2379.66, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大分享有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2501.2, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

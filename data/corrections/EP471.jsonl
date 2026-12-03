@@ -1,5 +1,6 @@
 {"start": 0.0, "pos": 19, "before": "節目由輝", "from": "夜", "to": "葉 ", "after": "AI追夢", "source": "git:bc19257"}
 {"start": 0.0, "pos": 23, "before": "葉 AI", "from": "", "to": " ", "after": "追夢椅贊", "source": "git:bc19257"}
+{"start": 84.94, "pos": 25, "before": "賣也享有", "from": "骨骸", "to": "股癌", "after": "的專屬折", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 354.2, "pos": 16, "before": "再來就是", "from": "Tim Morgerson的Plantasy", "to": "Mort Garson - Mother Earth's Plantasia", "after": "啊，然後", "source": "git:bc19257"}
 {"start": 739.83, "pos": 3, "before": "就是有", "from": "偽", "to": "緯", "after": "創跟鴻海", "source": "git:bc19257"}
 {"start": 745.39, "pos": 4, "before": "像最早劉", "from": "昂", "to": "揚", "after": "偉出來講", "source": "git:bc19257"}
@@ -9,6 +10,7 @@
 {"start": 1183.03, "pos": 10, "before": "個警示到", "from": "BNC", "to": "BMC", "after": "通知，", "source": "git:bc19257"}
 {"start": 1207.47, "pos": 3, "before": "只是說", "from": "回答", "to": "輝達", "after": "一下就是", "source": "git:bc19257"}
 {"start": 1418.6, "pos": 10, "before": "在看IC", "from": "甲", "to": " 載", "after": "板三雄的", "source": "git:bc19257"}
+{"start": 1637.66, "pos": 5, "before": "關的一些", "from": "攝", "to": "射", "after": "頻跟代工", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1674.78, "pos": 4, "before": "一個就是", "from": "元", "to": "原", "after": "相，", "source": "git:bc19257"}
 {"start": 1680.08, "pos": 8, "before": "說裡面的", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:bc19257"}
 {"start": 1683.52, "pos": 7, "before": "偏向那個", "from": "Re-only", "to": "Read-Only", "after": " Mem", "source": "git:bc19257"}
@@ -20,4 +22,8 @@
 {"start": 2348.9, "pos": 4, "before": "本來講說", "from": "Robotex", "to": "Robotaxi", "after": "要8月，", "source": "git:bc19257"}
 {"start": 2579.5, "pos": 13, "before": "公推薦的", "from": "", "to": "Mort Garson - ", "after": "Moth", "source": "git:bc19257"}
 {"start": 2579.5, "pos": 42, "before": "h's ", "from": "Plantacy", "to": "Plantasia", "after": ",", "source": "git:bc19257"}
+{"start": 2658.78, "pos": 4, "before": "美股只聽", "from": "古來", "to": "股癌", "after": "的偉銅，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2660.64, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2664.16, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "過兩年全", "source": "git:bc19257"}
+{"start": 2673.48, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2807.97, "pos": 10, "before": "嚕嚕咪被", "from": "挨", "to": "癌", "after": "大唸到直", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

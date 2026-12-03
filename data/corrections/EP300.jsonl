@@ -2,3 +2,15 @@
 {"start": 799.41, "pos": 3, "before": "你就得", "from": "這樣洗", "to": "降息", "after": "，", "source": "git:bc19257"}
 {"start": 873.34, "pos": 3, "before": "一個是", "from": "二", "to": "俄", "after": "元計價，", "source": "git:bc19257"}
 {"start": 1582.38, "pos": 2, "before": "我配", "from": "QQM", "to": "QQQM", "after": "加TLT", "source": "git:bc19257"}
+{"start": 1669.82, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大祝我生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1685.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1707.08, "pos": 6, "before": "出來恭喜", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1725.14, "pos": 7, "before": "別推薦給", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1726.72, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大會喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1745.3, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1757.5, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大對歐洲", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1921.86, "pos": 2, "before": "也被", "from": "AIDA", "to": "癌大", "after": "開導乖乖", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
+{"start": 2072.78, "pos": 2, "before": "若是", "from": "AIDA", "to": "癌大", "after": "會如何調", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
+{"start": 2076.02, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2179.94, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": " EP2", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2200.85, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

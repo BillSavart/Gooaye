@@ -1,4 +1,12 @@
 {"start": 28.02, "pos": 1, "before": "銀", "from": "保50家", "to": "寶善存 50+", "after": "女性綜合", "source": "git:bc19257"}
 {"start": 415.74, "pos": 0, "before": "", "from": "ASMO", "to": "ASML", "after": ",", "source": "git:bc19257"}
 {"start": 1430.92, "pos": 0, "before": "", "from": "AI的", "to": "AAII 情緒", "after": "調查，", "source": "git:bc19257"}
+{"start": 2160.18, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2163.2, "pos": 4, "before": "之前聽到", "from": "挨", "to": "癌", "after": "大說最簡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2264.12, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大覺得群", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2292.16, "pos": 12, "before": "一家叫做", "from": "麥林威", "to": "邁凌科技", "after": "MaxL", "source": "git:bc19257"}
+{"start": 2487.04, "pos": 4, "before": "他說歡迎", "from": "挨", "to": "癌", "after": "大到宜蘭", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2488.88, "pos": 2, "before": "聽到", "from": "挨", "to": "癌", "after": "大想來，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2492.8, "pos": 2, "before": "歡迎", "from": "挨", "to": "癌", "after": "大到宜蘭", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2574.69, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大好想請", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2807.02, "pos": 1, "before": "瑞", "from": "玉", "to": "昱", "after": "2379", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}

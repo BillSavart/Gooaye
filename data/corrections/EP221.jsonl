@@ -6,17 +6,26 @@
 {"start": 1209.3, "pos": 6, "before": "搞不清楚", "from": "D-RAN", "to": "DRAM", "after": "跟NAN", "source": "git:bc19257"}
 {"start": 1220.12, "pos": 0, "before": "", "from": "凱蝦", "to": "鎧俠", "after": "的汙染事", "source": "git:bc19257"}
 {"start": 1225.28, "pos": 2, "before": "像潘", "from": "建", "to": "健", "after": "成應該最", "source": "git:bc19257"}
+{"start": 1244.98, "pos": 1, "before": "那", "from": "稱收", "to": "成熟", "after": "製程這一", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
 {"start": 1321.72, "pos": 18, "before": "one ", "from": "RFSAMS", "to": "RF Semis", "after": "", "source": "git:bc19257"}
 {"start": 1326.5, "pos": 8, "before": "裡面又以", "from": "紅街科跟文貌", "to": "宏捷科與穩懋", "after": "", "source": "git:bc19257"}
 {"start": 1329.34, "pos": 4, "before": "他是放在", "from": "on the way", "to": "Underweight", "after": "這邊", "source": "git:bc19257"}
+{"start": 1341.58, "pos": 7, "before": "紅街科跟", "from": "文貌", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
+{"start": 1354.84, "pos": 5, "before": "算是變成", "from": "文貌", "to": "穩懋", "after": "的局", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌的→穩懋的"}
+{"start": 1356.66, "pos": 2, "before": "因為", "from": "文貌", "to": "穩懋", "after": "產能會開", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
+{"start": 1358.2, "pos": 2, "before": "但是", "from": "文貌", "to": "穩懋", "after": "目前的營", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 是文貌→是穩懋"}
+{"start": 1367.4, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "是相對看", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1400.6, "pos": 11, "before": "k的庫存", "from": "填", "to": "天", "after": "數的部分", "source": "git:bc19257"}
 {"start": 1418.68, "pos": 5, "before": "引一下智", "from": "源", "to": "原", "after": "的法說會", "source": "git:bc19257"}
 {"start": 1479.72, "pos": 8, "before": "華區域的", "from": "Waffle", "to": "Wafer", "after": " Fou", "source": "git:bc19257"}
 {"start": 1495.42, "pos": 3, "before": "雖然說", "from": "伊朗葉爾", "to": "YoY", "after": "的產能成", "source": "git:bc19257"}
 {"start": 1504.86, "pos": 4, "before": "有注意到", "from": "駕", "to": "稼", "after": "動率的部", "source": "git:bc19257"}
+{"start": 1515.44, "pos": 10, "before": "到九成的", "from": "駕", "to": "稼", "after": "動率", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1732.54, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1916.37, "pos": 0, "before": "", "from": "融", "to": "榮", "after": "成一直狀", "source": "git:bc19257"}
 {"start": 1921.09, "pos": 0, "before": "", "from": "陣容", "to": "正隆", "after": "就是龍頭", "source": "git:bc19257"}
 {"start": 1923.71, "pos": 2, "before": "永豐", "from": "於", "to": "餘", "after": "水處理教", "source": "git:bc19257"}
 {"start": 1934.35, "pos": 2, "before": "舅舅", "from": "呆", "to": "台", "after": "泥", "source": "git:bc19257"}
 {"start": 1935.11, "pos": 0, "before": "", "from": "雅尼", "to": "亞泥", "after": "都破冰了", "source": "git:bc19257"}
 {"start": 1937.61, "pos": 3, "before": "舅舅飛", "from": "紅", "to": "宏", "after": "", "source": "git:bc19257"}
+{"start": 2302.61, "pos": 4, "before": "或是像讓", "from": "挨", "to": "癌", "after": "大一樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

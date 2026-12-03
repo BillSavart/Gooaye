@@ -1,3 +1,6 @@
+{"start": 124.77, "pos": 1, "before": "那", "from": "骨骸", "to": "股癌", "after": "專屬的2", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 154.45, "pos": 1, "before": "那", "from": "骨骸", "to": "股癌", "after": "專屬又會", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 167.21, "pos": 1, "before": "那", "from": "骨骸", "to": "股癌", "after": "的專屬賣", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 316.79, "pos": 4, "before": "那他也是", "from": "Cofax", "to": "Cofacts", "after": "真的假的", "source": "git:bc19257"}
 {"start": 316.79, "pos": 15, "before": "真的假的", "from": "40茶盒", "to": "事實查核", "after": "平台的一", "source": "git:bc19257"}
 {"start": 470.05, "pos": 0, "before": "", "from": "Pointer", "to": "Poynter", "after": "底下的I", "source": "git:bc19257"}
@@ -12,3 +15,8 @@
 {"start": 1485.65, "pos": 0, "before": "", "from": "有時機形式", "to": "見機行事", "after": "，", "source": "git:bc19257"}
 {"start": 1630.87, "pos": 4, "before": "一個是單", "from": "機", "to": "集", "after": "排名，", "source": "git:bc19257"}
 {"start": 1631.77, "pos": 2, "before": "那單", "from": "機", "to": "集", "after": "排名我都", "source": "git:bc19257"}
+{"start": 1682.01, "pos": 4, "before": "比方說聽", "from": "古來", "to": "股癌", "after": "的人，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 1925.78, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "也祝您業", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1939.36, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好; 他說AIDA→他說癌大; 說AIDA→說癌大"}
+{"start": 2019.66, "pos": 2, "before": "信仰", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2283.96, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大剛出社", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

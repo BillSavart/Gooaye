@@ -5,8 +5,10 @@
 {"start": 1069.83, "pos": 2, "before": "就是", "from": "OPEC,", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 1187.13, "pos": 3, "before": "好像是", "from": "GlowFound", "to": "GlobalFoundries", "after": "或是台積", "source": "git:bc19257"}
 {"start": 1316.25, "pos": 0, "before": "", "from": "IPC制裁", "to": "IP 矽智財", "after": "公司也可", "source": "git:bc19257"}
+{"start": 1329.21, "pos": 1, "before": "智", "from": "源", "to": "原", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原; 智源，→智原，"}
 {"start": 1465.35, "pos": 1, "before": "那", "from": "Operatings", "to": "Operating margin", "after": "可以有一", "source": "git:bc19257"}
 {"start": 1607.51, "pos": 14, "before": "是躲在聖", "from": "魁", "to": "盔", "after": "谷，", "source": "git:bc19257"}
+{"start": 1809.09, "pos": 6, "before": "後來到大", "from": "五", "to": "武", "after": "營的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 1886.93, "pos": 2, "before": "在大", "from": "五營售閃訊", "to": "武營受傘訓", "after": "的，", "source": "git:bc19257"}
 {"start": 2623.46, "pos": 2, "before": "那個", "from": "vulcan", "to": "Volcker", "after": " mom", "source": "git:bc19257"}
 {"start": 2652.74, "pos": 9, "before": "美股少數", "from": "SARS", "to": "SaaS ", "after": "股，", "source": "git:bc19257"}

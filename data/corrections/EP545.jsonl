@@ -3,6 +3,7 @@
 {"start": 608.36, "pos": 7, "before": "nAI的", "from": "GPT 4.0", "to": "GPT-4o", "after": "的一個生", "source": "git:a4277a0"}
 {"start": 608.36, "pos": 17, "before": "的一個生", "from": "徒", "to": "圖", "after": "，", "source": "git:a4277a0"}
 {"start": 681.54, "pos": 2, "before": "接著", "from": "Grak", "to": "Grok", "after": ",", "source": "git:a4277a0"}
+{"start": 690.32, "pos": 2, "before": "聽說", "from": "Grak", "to": "Grok", "after": "也不錯，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
 {"start": 779.83, "pos": 11, "before": "是走一個", "from": "Cangaroo式", "to": "Kangaroo 市", "after": "的話，", "source": "git:a4277a0"}
 {"start": 785.97, "pos": 7, "before": "掉到可能", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 850.13, "pos": 9, "before": "時候給的", "from": "PV", "to": "P/E", "after": " Rat", "source": "git:a4277a0"}
@@ -11,6 +12,12 @@
 {"start": 940.11, "pos": 24, "before": "低的一個", "from": "PV", "to": "P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 984.24, "pos": 6, "before": "可能過去", "from": "delay", "to": "de-rate", "after": "到很低的", "source": "git:a4277a0"}
 {"start": 1171.09, "pos": 10, "before": "%的一個", "from": "陷阱", "to": "現金", "after": "，", "source": "git:a4277a0"}
+{"start": 1302.57, "pos": 4, "before": "他要買正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 1307.87, "pos": 8, "before": "上是握正", "from": "額", "to": "二", "after": "的，", "source": "git:a4277a0"}
 {"start": 1314.53, "pos": 0, "before": "", "from": "Vidia", "to": "Nvidia", "after": "或是Te", "source": "git:a4277a0"}
 {"start": 1364.49, "pos": 3, "before": "或是說", "from": "Grack", "to": "Grok", "after": ",", "source": "git:a4277a0"}
+{"start": 1957.77, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1994.45, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "對股票是", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
+{"start": 2535.14, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
+{"start": 2545.3, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以多說", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
+{"start": 2864.18, "pos": 3, "before": "想請問", "from": "古來", "to": "股癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}

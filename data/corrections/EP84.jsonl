@@ -3,7 +3,13 @@
 {"start": 1092.04, "pos": 9, "before": "在次世代", "from": "佳績", "to": "主機", "after": "，", "source": "git:bc19257"}
 {"start": 1700.98, "pos": 8, "before": "放棄加入", "from": "備用", "to": "被動", "after": "投資的行", "source": "git:bc19257"}
 {"start": 1703.48, "pos": 5, "before": "像講好像", "from": "備用", "to": "被動", "after": "投資專門", "source": "git:bc19257"}
+{"start": 1797.71, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "陪我度過", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1803.05, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1962.37, "pos": 0, "before": "", "from": "打理由", "to": "達里歐", "after": "，", "source": "git:bc19257"}
 {"start": 1962.83, "pos": 0, "before": "", "from": "打理由", "to": "達里歐", "after": "今年被笑", "source": "git:bc19257"}
 {"start": 1966.33, "pos": 1, "before": "那", "from": "打理由", "to": "達里歐", "after": "被笑得要", "source": "git:bc19257"}
 {"start": 1968.35, "pos": 2, "before": "你看", "from": "喬", "to": "橋", "after": "水貴為最", "source": "git:bc19257"}
+{"start": 2223.33, "pos": 4, "before": "五星吹捧", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2224.13, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2242.55, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2403.69, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

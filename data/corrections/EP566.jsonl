@@ -9,3 +9,6 @@
 {"start": 1298.74, "pos": 7, "before": "出來這個", "from": "S", "to": "Spot", "after": " pri", "source": "git:a4277a0"}
 {"start": 1427.68, "pos": 5, "before": "像AMD", "from": "的一個時鐘", "to": " 的死忠", "after": "幫，", "source": "git:a4277a0"}
 {"start": 1642.75, "pos": 6, "before": "他的一個", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:a4277a0"}
+{"start": 2223.51, "pos": 4, "before": "你是不是", "from": "Astrobar", "to": "Astro Bot", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar,→Astro Bot,; Astrobar→Astro Bot"}
+{"start": 2847.33, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2855.75, "pos": 12, "before": "職男巧虎", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}

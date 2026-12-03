@@ -1,7 +1,23 @@
 {"start": 101.4, "pos": 9, "before": "ake ", "from": "Shake", "to": "Shack", "after": ",", "source": "git:bc19257"}
+{"start": 503.55, "pos": 5, "before": "本來那個", "from": "駕", "to": "稼", "after": "動率是跟", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 505.49, "pos": 5, "before": "現在那個", "from": "駕", "to": "稼", "after": "動率算是", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 510.73, "pos": 2, "before": "他的", "from": "駕", "to": "稼", "after": "動率還不", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 512.29, "pos": 9, "before": "4968", "from": "或立機", "to": " 立積", "after": "也是，", "source": "git:bc19257"}
+{"start": 547.29, "pos": 6, "before": "以及這個", "from": "攝", "to": "射", "after": "頻相關，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 572.73, "pos": 1, "before": "有", "from": "Trader", "to": "Trailer", "after": "出來了，", "source": "git:bc19257"}
+{"start": 1141.47, "pos": 2, "before": "像是", "from": "Calflare", "to": "Cloudflare", "after": "算吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "Calflare→Cloudflare"}
 {"start": 1346.45, "pos": 9, "before": "台灣要有", "from": "Cyberlink", "to": "Cybertruck", "after": ",", "source": "git:bc19257"}
+{"start": 1664.62, "pos": 6, "before": "或是一些", "from": "攝", "to": "射", "after": "頻，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
+{"start": 1665.74, "pos": 11, "before": "到天上的", "from": "攝", "to": "射", "after": "頻，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
+{"start": 2446.61, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大上次說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2456.77, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大吃什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2532.37, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
+{"start": 2542.05, "pos": 1, "before": "祝", "from": "Aida", "to": "癌大", "after": "一生平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida一→癌大一; 祝Aida→祝癌大; 祝Aida一→祝癌大一"}
+{"start": 2547.77, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2562.65, "pos": 5, "before": "望可以被", "from": "Aida", "to": "癌大", "after": "唸到，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2567.47, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2638.19, "pos": 5, "before": "到您推薦", "from": "Manskin", "to": "Måneskin", "after": ",", "source": "git:bc19257"}
 {"start": 2644.11, "pos": 5, "before": "大利歌曲", "from": "ZTA Bonnie", "to": "Zitti e buoni", "after": ",", "source": "git:bc19257"}
 {"start": 2674.73, "pos": 4, "before": "然後叫做", "from": "古埃爾", "to": "股癌", "after": "人生，", "source": "git:bc19257"}
+{"start": 2736.93, "pos": 4, "before": "他說不聽", "from": "古來", "to": "股癌", "after": "不會開車", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2936.32, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "創作優質", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}

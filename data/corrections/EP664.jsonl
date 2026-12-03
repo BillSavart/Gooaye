@@ -2,5 +2,12 @@
 {"start": 687.97, "pos": 1, "before": "是", "from": "AmpliPick", "to": "Anthropic", "after": "", "source": "git:d43172a"}
 {"start": 740.75, "pos": 5, "before": "以我覺得", "from": "Enthropic", "to": "Anthropic", "after": "這個獲利", "source": "git:d43172a"}
 {"start": 767.31, "pos": 5, "before": "以這個跟", "from": "Enthropic", "to": "Anthropic", "after": "本身獲利", "source": "git:d43172a"}
+{"start": 878.25, "pos": 7, "before": "外銷給了", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1109.54, "pos": 2, "before": "因為", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1246.16, "pos": 3, "before": "反正在", "from": "VRubin", "to": "Vera Rubin", "after": "換代之後", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
+{"start": 1269.26, "pos": 8, "before": "DIA的", "from": "VRubin", "to": "Vera Rubin", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 1291.2, "pos": 8, "before": "一些被動", "from": "眼鏡", "to": "元件", "after": "", "source": "git:d43172a"}
 {"start": 2001.66, "pos": 6, "before": "至連這種", "from": "Pastic", "to": "Passive", "after": " Com", "source": "git:d43172a"}
+{"start": 2377.88, "pos": 7, "before": "是那個漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
+{"start": 2379.68, "pos": 3, "before": "因為漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
+{"start": 2492.02, "pos": 4, "before": "先感感謝", "from": "AIDA", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}

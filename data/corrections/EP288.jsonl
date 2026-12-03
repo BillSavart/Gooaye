@@ -18,8 +18,11 @@
 {"start": 1341.62, "pos": 10, "before": "看高通、", "from": "惠", "to": "輝", "after": "達跟AM", "source": "git:bc19257"}
 {"start": 1599.48, "pos": 4, "before": "馬斯克跟", "from": "Kathy Woods", "to": "Cathie Wood", "after": "說的是對", "source": "git:bc19257"}
 {"start": 1621.0, "pos": 10, "before": "去影響到", "from": "烏鴉", "to": "俄烏", "after": "戰爭就就", "source": "git:bc19257"}
+{"start": 1996.5, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大要如何", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1998.04, "pos": 5, "before": "後最後做", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2247.34, "pos": 11, "before": "的是白鳥", "from": "栗子", "to": "麗次", "after": "，", "source": "git:bc19257"}
 {"start": 2275.42, "pos": 6, "before": "最流行罵", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "git:bc19257"}
+{"start": 2276.52, "pos": 5, "before": "實我覺得", "from": "艾謝", "to": "愛榭", "after": "克你要好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 2372.3, "pos": 9, "before": "社會上的", "from": "標宅", "to": "飆仔", "after": "，", "source": "git:bc19257"}
 {"start": 2376.98, "pos": 6, "before": "討厭那種", "from": "蓋棺材", "to": "改管仔", "after": "，", "source": "git:bc19257"}
 {"start": 2378.3, "pos": 5, "before": "是那邊炸", "from": "機", "to": "街", "after": "的，", "source": "git:bc19257"}

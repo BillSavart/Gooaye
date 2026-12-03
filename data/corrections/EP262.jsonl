@@ -1,5 +1,12 @@
 {"start": 402.9, "pos": 3, "before": "他是在", "from": "莫德", "to": "摩爾多", "after": "瓦出生", "source": "git:bc19257"}
 {"start": 404.72, "pos": 2, "before": "然後", "from": "莫德", "to": "摩爾多", "after": "瓦就是一", "source": "git:bc19257"}
+{"start": 412.22, "pos": 3, "before": "他們是", "from": "莫德", "to": "摩爾多", "after": "瓦人", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
+{"start": 413.78, "pos": 5, "before": "該這個是", "from": "莫德", "to": "摩爾多", "after": "瓦這個國", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
+{"start": 427.12, "pos": 5, "before": "是要攻打", "from": "莫德", "to": "摩爾多", "after": "瓦什麼的", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
+{"start": 430.68, "pos": 5, "before": "從小是在", "from": "莫德", "to": "摩爾多", "after": "瓦長大", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
+{"start": 554.08, "pos": 16, "before": "是有離開", "from": "莫德", "to": "摩爾多", "after": "瓦", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
+{"start": 558.98, "pos": 2, "before": "離開", "from": "莫德", "to": "摩爾多", "after": "瓦的原因", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
+{"start": 573.1, "pos": 3, "before": "因為在", "from": "莫德", "to": "摩爾多", "after": "瓦沒有高", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
 {"start": 675.0, "pos": 2, "before": "得了", "from": "Kistofrenia", "to": "Schizophrenia", "after": "", "source": "git:bc19257"}
 {"start": 853.26, "pos": 0, "before": "", "from": "ptw ", "to": "PTW  ", "after": "sale", "source": "git:bc19257"}
 {"start": 857.62, "pos": 2, "before": "就是", "from": "power2well", "to": "PTW  sales", "after": "", "source": "git:bc19257"}
@@ -7,7 +14,28 @@
 {"start": 951.86, "pos": 0, "before": "", "from": "ppgn", "to": "PBGN", "after": "的", "source": "git:bc19257"}
 {"start": 958.76, "pos": 8, "before": "OTC跟", "from": "Ucard", "to": "U-CAR", "after": "的數據", "source": "git:bc19257"}
 {"start": 1011.66, "pos": 2, "before": "一個", "from": "parfait", "to": "gross profit", "after": " mar", "source": "git:bc19257"}
+{"start": 1314.12, "pos": 8, "before": "能是一些", "from": "PCMB", "to": "PC/NB", "after": " GPU", "source": "qwen:qwen/qwen3.8-27b", "note": "PCMB→PC/NB"}
+{"start": 1397.64, "pos": 4, "before": "像是他的", "from": "社評", "to": "射頻", "after": "供應鏈", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
 {"start": 1843.56, "pos": 4, "before": "我們來看", "from": "退位", "to": "推文", "after": "的部分", "source": "git:bc19257"}
+{"start": 1966.52, "pos": 11, "before": "說我要聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 1983.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大無安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2007.82, "pos": 9, "before": "麼樣看智", "from": "源", "to": "原", "after": "呢", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2009.58, "pos": 1, "before": "智", "from": "源", "to": "原", "after": "的成熟製", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2015.18, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大祝全家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2017.66, "pos": 5, "before": "那這個智", "from": "源", "to": "原", "after": "的部分", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
 {"start": 2020.82, "pos": 6, "before": "源很多的", "from": "白山", "to": "Buy-side", "after": "", "source": "git:bc19257"}
+{"start": 2020.82, "pos": 2, "before": "是智", "from": "源", "to": "原", "after": "很多的B", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2048.85, "pos": 3, "before": "其實智", "from": "源", "to": "原", "after": "很多是在", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2056.89, "pos": 9, "before": "就透過智", "from": "源", "to": "原", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2059.19, "pos": 4, "before": "我去找智", "from": "源", "to": "原", "after": "設計", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2060.95, "pos": 6, "before": "因為你智", "from": "源", "to": "原", "after": "跟聯電是", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2063.09, "pos": 3, "before": "然後智", "from": "源", "to": "原", "after": "就會幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2065.53, "pos": 9, "before": "跑去找智", "from": "源", "to": "原", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2067.33, "pos": 1, "before": "智", "from": "源", "to": "原", "after": "在去年還", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2144.31, "pos": 8, "before": "要透過智", "from": "源", "to": "原", "after": "投片", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2147.51, "pos": 12, "before": "要透過智", "from": "源", "to": "原", "after": "投片", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
 {"start": 2152.51, "pos": 3, "before": "跟這些", "from": "白賽", "to": "Buy-side", "after": "大資金法", "source": "git:bc19257"}
+{"start": 2157.11, "pos": 4, "before": "其實像智", "from": "源", "to": "原", "after": "跟創為", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
 {"start": 2212.39, "pos": 4, "before": "下面有位", "from": "拿樹", "to": "維納斯", "after": "的死神", "source": "git:bc19257"}
+{"start": 2827.86, "pos": 4, "before": "想問一下", "from": "挨", "to": "癌", "after": "大心目中", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2831.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大選擇營", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

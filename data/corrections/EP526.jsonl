@@ -1,6 +1,7 @@
 {"start": 653.17, "pos": 4, "before": "就是王雪", "from": "龍", "to": "紅", "after": "或是他的", "source": "git:a4277a0"}
 {"start": 668.11, "pos": 5, "before": "現在可能", "from": "十步泥雨", "to": "時不我予", "after": "啊，", "source": "git:a4277a0"}
 {"start": 691.85, "pos": 15, "before": "賣給了藍", "from": "絲", "to": "思", "after": "，", "source": "git:a4277a0"}
+{"start": 702.27, "pos": 1, "before": "呃", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 871.48, "pos": 3, "before": "用他的", "from": "Vibe", "to": "Vive", "after": "的品牌，", "source": "git:a4277a0"}
 {"start": 1063.44, "pos": 7, "before": "Z的老闆", "from": "Mark Andresen", "to": "Marc Andreessen", "after": ",", "source": "git:a4277a0"}
 {"start": 1179.16, "pos": 11, "before": "可能像是", "from": "Metalama", "to": "Meta Llama", "after": " 70B", "source": "git:a4277a0"}
@@ -12,6 +13,10 @@
 {"start": 1489.64, "pos": 2, "before": "這個", "from": "Train", "to": "Trailing", "after": " Sto", "source": "git:a4277a0"}
 {"start": 1656.94, "pos": 4, "before": "0050", "from": "瞎", "to": " 現在", "after": "的費用率", "source": "git:a4277a0"}
 {"start": 1752.74, "pos": 0, "before": "", "from": "Wild", "to": "White", "after": " Des", "source": "git:a4277a0"}
+{"start": 2092.92, "pos": 1, "before": "聽", "from": "古來", "to": "股癌", "after": "的人很多", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2263.5, "pos": 5, "before": "覺得像家", "from": "福", "to": "扶", "after": "照顧小朋", "source": "git:a4277a0"}
 {"start": 2266.48, "pos": 1, "before": "家", "from": "福", "to": "扶", "after": "你可以考", "source": "git:a4277a0"}
 {"start": 2595.85, "pos": 4, "before": "他有飛去", "from": "馬拉狗", "to": "Mar-a-Lago", "after": "，", "source": "git:a4277a0"}
+{"start": 2607.41, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大單大T", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2685.63, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大祝1月", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2808.47, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

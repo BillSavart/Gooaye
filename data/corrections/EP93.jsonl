@@ -13,4 +13,8 @@
 {"start": 2074.66, "pos": 4, "before": "應該是長", "from": "頓哥", "to": "恨歌", "after": "，", "source": "git:bc19257"}
 {"start": 2085.8, "pos": 6, "before": "我把琵琶", "from": "琴", "to": "行", "after": "背完，", "source": "git:bc19257"}
 {"start": 2255.9, "pos": 0, "before": "", "from": "Sitron", "to": "Citron", "after": "真的WS", "source": "git:bc19257"}
+{"start": 2280.44, "pos": 2, "before": "感恩", "from": "AIDA", "to": "癌大", "after": "的投資觀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2314.02, "pos": 5, "before": "兩首歌給", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2353.2, "pos": 1, "before": "聽", "from": "海", "to": "癌", "after": "大節目快", "source": "git:bc19257"}
+{"start": 2373.88, "pos": 5, "before": "險現在聽", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2392.3, "pos": 7, "before": "畢竟比較", "from": "肥累", "to": "匪類", "after": "的人，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}

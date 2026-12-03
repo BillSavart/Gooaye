@@ -5,7 +5,11 @@
 {"start": 28.96, "pos": 26, "before": "茶感，中", "from": "貝", "to": "焙", "after": "三號可以", "source": "git:bc19257"}
 {"start": 51.48, "pos": 37, "before": "人共同選", "from": "鬥", "to": "豆", "after": "烘焙合。", "source": "git:bc19257"}
 {"start": 51.48, "pos": 40, "before": "選豆烘焙", "from": "合", "to": "盒", "after": "。", "source": "git:bc19257"}
+{"start": 82.36, "pos": 28, "before": "使用我們", "from": "骨牌", "to": "股癌", "after": "給我五分", "source": "qwen:qwen/qwen3.8-27b", "note": "們骨牌→們股癌; 我們骨牌→我們股癌"}
+{"start": 878.4, "pos": 2, "before": "因為", "from": "Kager", "to": "CAGR", "after": "就是50", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}
 {"start": 1076.02, "pos": 2, "before": "像是", "from": "奇仰", "to": "其陽", "after": "，", "source": "git:bc19257"}
+{"start": 1505.77, "pos": 9, "before": "F加大型", "from": "圈支", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
+{"start": 1594.27, "pos": 5, "before": "是在一些", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 2345.5, "pos": 5, "before": "說第一次", "from": "女人霜", "to": "處女秀", "after": "被唸到，", "source": "git:bc19257"}
 {"start": 2655.53, "pos": 2, "before": "皇家", "from": "戲頓", "to": "矽盾", "after": "國家隊，", "source": "git:bc19257"}
 {"start": 2763.22, "pos": 6, "before": "這個改成", "from": "戲", "to": "矽", "after": "盾，", "source": "git:bc19257"}

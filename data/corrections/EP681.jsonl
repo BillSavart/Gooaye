@@ -9,4 +9,15 @@
 {"start": 70.6, "pos": 2, "before": "尼古", "from": "琴", "to": "清", "after": "戒巖噴霧", "source": "git:d43172a"}
 {"start": 70.6, "pos": 7, "before": "戒巖噴霧", "from": "胃", "to": "衛", "after": "部藥書字", "source": "git:d43172a"}
 {"start": 70.6, "pos": 10, "before": "霧衛部藥", "from": "書", "to": "輸", "after": "字第02", "source": "git:d43172a"}
+{"start": 639.44, "pos": 3, "before": "特別是", "from": "VRubin", "to": "Vera Rubin", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
+{"start": 678.66, "pos": 7, "before": "們知道說", "from": "Trenium", "to": "Trainium", "after": "系列也是", "source": "qwen:qwen/qwen3.8-27b", "note": "Trenium→Trainium"}
+{"start": 696.7, "pos": 4, "before": "我有一些", "from": "架頭", "to": "價投", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
+{"start": 698.0, "pos": 1, "before": "但", "from": "架頭", "to": "價投", "after": "的東西不", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
+{"start": 699.58, "pos": 9, "before": "今天有去", "from": "架頭", "to": "價投", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 742.12, "pos": 4, "before": "如果是在", "from": "ODN", "to": "ODM", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM; ODN這→ODM這; ODN這邊→ODM這邊"}
+{"start": 1121.74, "pos": 5, "before": "後前面笑", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1275.88, "pos": 4, "before": "像模型商", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1569.5, "pos": 6, "before": "包含像是", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1572.6, "pos": 2, "before": "除了", "from": "Enthropic", "to": "Anthropic", "after": "之外的其", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 2016.28, "pos": 4, "before": "祝推我聽", "from": "古來", "to": "股癌", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2334.28, "pos": 0, "before": "", "from": "諸位隊", "to": "主委對", "after": "2327", "source": "git:d43172a"}

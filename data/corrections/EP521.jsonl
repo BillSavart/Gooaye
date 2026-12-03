@@ -1,3 +1,8 @@
 {"start": 651.6, "pos": 12, "before": "聯的那個", "from": "Adaptive", "to": "aiDAPTIV+", "after": ",", "source": "git:a4277a0"}
+{"start": 693.7, "pos": 6, "before": "去買一個", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
+{"start": 751.78, "pos": 12, "before": "選項也是", "from": "揮打", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 789.44, "pos": 25, "before": "全部就是", "from": "NVZ", "to": "NV", "after": "的東西，", "source": "git:a4277a0"}
 {"start": 840.48, "pos": 6, "before": "可以掛在", "from": "Adult Oplus", "to": "Ada Lovelace", "after": "下面的一", "source": "git:a4277a0"}
+{"start": 1514.77, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "開光開示", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
+{"start": 1515.91, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 1969.61, "pos": 5, "before": "請您用陳", "from": "靜才", "to": "進財", "after": "的口吻，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}

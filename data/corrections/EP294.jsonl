@@ -1,4 +1,5 @@
 {"start": 1.0, "pos": 10, "before": "期節目由", "from": "Mihon米紅", "to": "MIHONG 米鴻", "after": "生醫贊助", "source": "git:bc19257"}
+{"start": 121.48, "pos": 44, "before": "麼樣收聽", "from": "古來", "to": "股癌", "after": "，剛好就", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 320.43, "pos": 10, "before": "望說藉由", "from": "生命", "to": "神明", "after": "的力量相", "source": "git:bc19257"}
 {"start": 323.41, "pos": 8, "before": "很相信看", "from": "生命", "to": "神明", "after": "會不會幫", "source": "git:bc19257"}
 {"start": 325.37, "pos": 7, "before": "在就覺得", "from": "生命", "to": "神明", "after": "沒有屌用", "source": "git:bc19257"}
@@ -14,15 +15,31 @@
 {"start": 1165.84, "pos": 16, "before": "看的就是", "from": "源泰", "to": "元太", "after": "，", "source": "git:bc19257"}
 {"start": 1168.68, "pos": 0, "before": "", "from": "源泰", "to": "元太", "after": "是一個電", "source": "git:bc19257"}
 {"start": 1172.4, "pos": 15, "before": "有做電子", "from": "製", "to": "紙", "after": "，", "source": "git:bc19257"}
+{"start": 1195.44, "pos": 2, "before": "所以", "from": "源泰", "to": "元太", "after": "的狀況會", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
+{"start": 1198.44, "pos": 2, "before": "因為", "from": "源泰", "to": "元太", "after": "是一個在", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
 {"start": 1224.9, "pos": 19, "before": "公司叫做", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "git:bc19257"}
+{"start": 1245.24, "pos": 5, "before": "其實就是", "from": "源泰", "to": "元太", "after": "的上游，", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
 {"start": 1361.9, "pos": 0, "before": "", "from": "心理", "to": "行李", "after": "工非常的", "source": "git:bc19257"}
 {"start": 1368.86, "pos": 5, "before": "主要就在", "from": "心理", "to": "行李", "after": "端，", "source": "git:bc19257"}
 {"start": 1370.06, "pos": 2, "before": "這邊", "from": "心理", "to": "行李", "after": "大亂，", "source": "git:bc19257"}
 {"start": 1736.18, "pos": 2, "before": "關於", "from": "iDOT", "to": "愛大", "after": "上一集說", "source": "git:bc19257"}
+{"start": 1860.94, "pos": 3, "before": "那感謝", "from": "AIDA", "to": "癌大", "after": "解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 1960.04, "pos": 2, "before": "他說", "from": "挨大挨", "to": "癌大癌", "after": "大帥到吊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1967.84, "pos": 5, "before": "望可以讓", "from": "挨", "to": "癌", "after": "大唸到，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1977.8, "pos": 6, "before": "有要請問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1998.18, "pos": 6, "before": "有想了解", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2003.58, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2082.24, "pos": 10, "before": "AT就是", "from": "硬", "to": "應", "after": "材裡面工", "source": "git:d43172a"}
 {"start": 2085.08, "pos": 2, "before": "就是", "from": "硬", "to": "應", "after": "材裡面工", "source": "git:d43172a"}
 {"start": 2093.52, "pos": 5, "before": "覺得像是", "from": "LCRX", "to": "LRCX", "after": ",", "source": "git:bc19257"}
 {"start": 2100.0, "pos": 1, "before": "那", "from": "硬", "to": "應", "after": "材可能佔", "source": "git:d43172a"}
+{"start": 2136.32, "pos": 4, "before": "主要是問", "from": "AIDA", "to": "癌大", "after": "對於財報", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2140.56, "pos": 6, "before": "集又聽到", "from": "AIDA", "to": "癌大", "after": "會把QC", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
+{"start": 2148.5, "pos": 9, "before": "是要想問", "from": "AIDA", "to": "癌大", "after": "對於Mo", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2163.82, "pos": 11, "before": "領口遇到", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2609.72, "pos": 17, "before": "時間都靠", "from": "AIDA", "to": "癌大", "after": "的聲音哄", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2627.5, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2629.1, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2900.24, "pos": 5, "before": "要一直去", "from": "嫖", "to": "領", "after": "他的固定", "source": "git:bc19257"}
 {"start": 2913.18, "pos": 11, "before": "去買一些", "from": "跌窗價物", "to": "疊床架屋", "after": "的商品，", "source": "git:bc19257"}
 {"start": 2941.78, "pos": 6, "before": "會變成被", "from": "霸道", "to": "巴到", "after": "，", "source": "git:bc19257"}

@@ -2,11 +2,38 @@
 {"start": 3.66, "pos": 40, "before": "y 數位", "from": "賬", "to": "帳", "after": "戶和雙幣", "source": "git:bc19257"}
 {"start": 175.91, "pos": 48, "before": "峇裡島的", "from": "IANA", "to": " AYANA", "after": "，然後之", "source": "git:bc19257"}
 {"start": 247.85, "pos": 43, "before": "戲科學的", "from": "充滿了馮記", "to": "創辦人馮驥", "after": "呢，以前", "source": "git:bc19257"}
+{"start": 732.5, "pos": 3, "before": "那像是", "from": "微", "to": "緯", "after": "創啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
+{"start": 734.3, "pos": 0, "before": "", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 735.9, "pos": 0, "before": "", "from": "Ingresses", "to": "Ingrasys", "after": ",", "source": "git:bc19257"}
 {"start": 736.54, "pos": 1, "before": "鴻", "from": "百", "to": "佰", "after": "，", "source": "git:bc19257"}
+{"start": 738.9, "pos": 5, "before": "當然還有", "from": "音", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
+{"start": 740.04, "pos": 2, "before": "因為", "from": "音", "to": "英", "after": "業達本身", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
+{"start": 1136.25, "pos": 5, "before": "是說可能", "from": "惠", "to": "輝", "after": "達這邊要", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
+{"start": 1178.47, "pos": 7, "before": "目前去追", "from": "惠", "to": "輝", "after": "達除了這", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
+{"start": 1188.03, "pos": 4, "before": "其實就連", "from": "惠", "to": "輝", "after": "達有這麼", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
+{"start": 1240.95, "pos": 29, "before": "tem跟", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 1262.14, "pos": 5, "before": "剛剛聊到", "from": "Nieda", "to": "英業達", "after": "因為他本", "source": "git:bc19257"}
 {"start": 1300.46, "pos": 5, "before": "以我認為", "from": "Nieda", "to": "英業達", "after": "應該會受", "source": "git:bc19257"}
+{"start": 1356.68, "pos": 14, "before": "人在討論", "from": "微影", "to": "緯穎", "after": "他的Me", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1374.82, "pos": 1, "before": "像", "from": "微影", "to": "緯穎", "after": "這邊或是", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
+{"start": 1374.82, "pos": 7, "before": "這邊或是", "from": "偽", "to": "緯", "after": "創這邊去", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
+{"start": 1377.36, "pos": 1, "before": "那", "from": "偽", "to": "緯", "after": "創這裡的", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1380.38, "pos": 2, "before": "因為", "from": "偽", "to": "緯", "after": "創做的東", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1392.08, "pos": 11, "before": "單跑回去", "from": "微影", "to": "緯穎", "after": "手上的話", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1401.44, "pos": 6, "before": "因為他跟", "from": "微影", "to": "緯穎", "after": "的關係，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1403.22, "pos": 2, "before": "假設", "from": "微影", "to": "緯穎", "after": "有一些收", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1622.82, "pos": 2, "before": "想請", "from": "挨", "to": "癌", "after": "大講我男", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1627.68, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大哪裡可", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1634.03, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大也能夠", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1635.75, "pos": 3, "before": "最後祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1794.36, "pos": 0, "before": "", "from": "FREZ", "to": "Threads", "after": "上面人手", "source": "git:bc19257"}
+{"start": 1800.86, "pos": 3, "before": "你就是", "from": "FREZ", "to": "Threads", "after": "裡面的其", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads"}
+{"start": 2041.98, "pos": 13, "before": "HCC陳", "from": "靜才", "to": "進財", "after": "開始還錢", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2217.33, "pos": 5, "before": "後推新的", "from": "疫情", "to": "異形", "after": "4DX超", "source": "git:bc19257"}
 {"start": 2285.7, "pos": 15, "before": "刺客教條", "from": "巖", "to": "炎", "after": "上的事件", "source": "git:bc19257"}
+{"start": 2430.06, "pos": 5, "before": "最近收到", "from": "谷", "to": "股", "after": "癌log", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 2433.76, "pos": 7, "before": "發現都是", "from": "谷", "to": "股", "after": "癌上看到", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 2439.16, "pos": 5, "before": "鮮孟恭跟", "from": "谷", "to": "股", "after": "癌的都有", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 2808.82, "pos": 4, "before": "大概只有", "from": "挨", "to": "癌", "after": "大的話能", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2830.54, "pos": 2, "before": "坑姓", "from": "挨", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2913.08, "pos": 5, "before": "去看那個", "from": "Fresh", "to": "Threads", "after": "上面不是", "source": "git:bc19257"}

@@ -1,3 +1,5 @@
+{"start": 0.0, "pos": 18, "before": "集節目由", "from": "Mihon米紅", "to": "MIHONG 米鴻", "after": "生衣贊助", "source": "qwen:qwen/qwen3.8-27b", "note": "Mihon米紅→MIHONG 米鴻; Mihon米紅生→MIHONG 米鴻生; 由Mihon米紅→由MIHONG 米鴻; 由Mihon米紅生→由MIHONG 米鴻生; 目由Mihon米紅→目由MIHONG 米鴻; 目由Mihon米紅生→目由MIHONG 米鴻生; 米紅→米鴻"}
+{"start": 4.04, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "生衣是台", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 181.52, "pos": 41, "before": "沒有住在", "from": "莫德", "to": "摩爾多", "after": "瓦了，小", "source": "git:bc19257"}
 {"start": 548.12, "pos": 4, "before": "會不會把", "from": "莫多", "to": "摩爾多瓦", "after": "，", "source": "git:bc19257"}
 {"start": 713.08, "pos": 0, "before": "", "from": "Foxwagon", "to": "Volkswagen", "after": ",", "source": "git:bc19257"}
@@ -11,9 +13,20 @@
 {"start": 1290.32, "pos": 15, "before": "050跟", "from": "0060", "to": "006208", "after": "吧，", "source": "git:bc19257"}
 {"start": 1333.26, "pos": 6, "before": "我是使用", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "git:bc19257"}
 {"start": 1335.12, "pos": 0, "before": "", "from": "銷扣", "to": "Sell Call", "after": "這個東西", "source": "git:bc19257"}
+{"start": 1339.56, "pos": 4, "before": "我說其實", "from": "銷扣", "to": "Sell Call", "after": "是一個垃", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
+{"start": 1342.58, "pos": 7, "before": "為了去賺", "from": "銷扣", "to": "Sell Call", "after": "的權利金", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
+{"start": 1346.54, "pos": 0, "before": "", "from": "銷扣", "to": "Sell Call", "after": "的風險就", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 1351.42, "pos": 6, "before": "在做一個", "from": "卡關", "to": "Covered Call", "after": "，", "source": "git:bc19257"}
+{"start": 1367.08, "pos": 6, "before": "同時你去", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
+{"start": 1370.22, "pos": 8, "before": "銷4口的", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
+{"start": 1382.7, "pos": 0, "before": "", "from": "銷扣", "to": "Sell Call", "after": "的部位會", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
+{"start": 1390.0, "pos": 10, "before": "不要摸到", "from": "銷扣", "to": "Sell Call", "after": "的旅約價", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
+{"start": 1466.76, "pos": 4, "before": "那同時去", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
+{"start": 1479.72, "pos": 15, "before": "置的這個", "from": "銷扣", "to": "Sell Call", "after": "給解除掉", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 1581.3, "pos": 1, "before": "像", "from": "Darryl", "to": "Ray Dalio", "after": "講說Ca", "source": "git:bc19257"}
 {"start": 2115.37, "pos": 2, "before": "這個", "from": "私優", "to": "USO", "after": "的部分，", "source": "git:bc19257"}
+{"start": 2357.24, "pos": 19, "before": "50或是", "from": "6508", "to": "006208", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "6508→006208"}
+{"start": 2439.67, "pos": 11, "before": "850跟", "from": "0608", "to": "006208", "after": "跟005", "source": "qwen:qwen/qwen3.8-27b", "note": "0608→006208"}
 {"start": 2703.27, "pos": 12, "before": "0有一條", "from": "黏", "to": "年", "after": "線，", "source": "git:bc19257"}
 {"start": 2853.58, "pos": 6, "before": "電的這個", "from": "KEGGER", "to": "CAGR", "after": ",", "source": "git:bc19257"}
 {"start": 2855.28, "pos": 2, "before": "他的", "from": "CAG", "to": "CAGR", "after": ",", "source": "git:bc19257"}

@@ -5,11 +5,20 @@
 {"start": 267.13, "pos": 20, "before": "闆就是張", "from": "玉", "to": "育", "after": "豪，他就", "source": "git:bc19257"}
 {"start": 356.88, "pos": 11, "before": "前以我跟", "from": "白銀狗", "to": "百靈果", "after": "來講，就", "source": "git:bc19257"}
 {"start": 356.88, "pos": 30, "before": "以一直在", "from": "網", "to": "往", "after": "上調的，", "source": "git:bc19257"}
+{"start": 597.34, "pos": 7, "before": "有一個叫", "from": "地", "to": "帝", "after": "寶", "source": "qwen:qwen/qwen3.8-27b", "note": "地寶→帝寶"}
+{"start": 598.58, "pos": 0, "before": "", "from": "地", "to": "帝", "after": "寶不是賣", "source": "qwen:qwen/qwen3.8-27b", "note": "地寶→帝寶"}
 {"start": 624.28, "pos": 1, "before": "從", "from": "", "to": " ", "after": "20塊漲", "source": "git:bc19257"}
 {"start": 624.28, "pos": 4, "before": "從 20", "from": "", "to": " ", "after": "塊漲到了", "source": "git:bc19257"}
 {"start": 624.28, "pos": 9, "before": "塊漲到了", "from": "1萬塊", "to": "約", "after": "", "source": "git:bc19257"}
 {"start": 626.06, "pos": 0, "before": "", "from": "到", "to": "", "after": "193", "source": "git:bc19257"}
 {"start": 626.06, "pos": 3, "before": "193", "from": "", "to": " 元", "after": "", "source": "git:bc19257"}
 {"start": 774.28, "pos": 2, "before": "所以", "from": "香港", "to": "台灣", "after": "政府才會", "source": "git:bc19257"}
+{"start": 1016.93, "pos": 8, "before": "要排這種", "from": "壽星", "to": "受薪", "after": "階級的富", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
+{"start": 1073.87, "pos": 1, "before": "你", "from": "壽星", "to": "受薪", "after": "階級", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
+{"start": 1075.59, "pos": 2, "before": "你排", "from": "壽星", "to": "受薪", "after": "階級很蠢", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 1133.06, "pos": 9, "before": "M觀點的", "from": "Mula", "to": "Miula", "after": "", "source": "git:bc19257"}
+{"start": 1135.48, "pos": 0, "before": "", "from": "Mula", "to": "Miula", "after": "在我們社", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1321.29, "pos": 7, "before": "大對元大", "from": "0087又", "to": "00876 與 ", "after": "0086", "source": "git:bc19257"}
+{"start": 1583.1, "pos": 3, "before": "請問股", "from": "挨", "to": "癌", "after": "大對於廣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1921.48, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對於劍虎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2228.31, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "大有機會", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}

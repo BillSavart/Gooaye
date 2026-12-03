@@ -7,10 +7,18 @@
 {"start": 1345.4, "pos": 6, "before": "下去就是", "from": "CHAT GBT", "to": "ChatGPT", "after": "可以跟你", "source": "git:bc19257"}
 {"start": 1554.29, "pos": 6, "before": "以及就是", "from": "SARS", "to": "SaaS", "after": ",", "source": "git:bc19257"}
 {"start": 1555.19, "pos": 0, "before": "", "from": "SARS", "to": "SaaS", "after": "這個是我", "source": "git:bc19257"}
+{"start": 1587.09, "pos": 16, "before": "注意一下", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}
 {"start": 1595.19, "pos": 16, "before": "V去除以", "from": "FTM", "to": "NTM", "after": ",", "source": "git:bc19257"}
 {"start": 1598.83, "pos": 0, "before": "", "from": "412 Month", "to": "Forward 12 Months", "after": ",", "source": "git:bc19257"}
+{"start": 1665.34, "pos": 14, "before": "RS就是", "from": "Crossstrike", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Crossstrike→CrowdStrike"}
 {"start": 1678.8, "pos": 6, "before": "認為像是", "from": "Crossstrike", "to": "CrowdStrike", "after": "或像是D", "source": "git:bc19257"}
 {"start": 1678.8, "pos": 20, "before": "e或像是", "from": "DScaller", "to": "Zscaler", "after": ",", "source": "git:bc19257"}
 {"start": 1779.48, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "好，", "source": "git:bc19257"}
 {"start": 2050.27, "pos": 0, "before": "", "from": "阿達", "to": "癌大", "after": "安，", "source": "git:bc19257"}
+{"start": 2122.13, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "大大怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2386.44, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安我菜", "source": "git:bc19257"}
+{"start": 2387.6, "pos": 3, "before": "請教一", "from": "挨", "to": "癌", "after": "大記的人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2396.84, "pos": 1, "before": "四", "from": "挨", "to": "癌", "after": "大的策略", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2402.3, "pos": 5, "before": "最後祝福", "from": "挨", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2404.04, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大今年績", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2787.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大出社會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

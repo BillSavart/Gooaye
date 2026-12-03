@@ -435,12 +435,14 @@ def apply_judgments(
     write: bool,
     hinted_path: Path | None = None,
 ) -> int:
-    """Turn reviewed "change" answers into overlay edits (source ``qwen:<model>``); rebuild separately."""
+    """Turn reviewed "change" answers into overlay edits (source ``qwen:<model>``); rebuild separately.
+
+    A review override may also be text that was not an option (骨骸 -> 股海 where Qwen only had 股癌)."""
     from src.corrections import record_change, save_edits
 
     by_ep: dict[str, list[tuple[dict[str, Any], str]]] = defaultdict(list)
     for row, answer in final_choices(judgments_path, review_path, hinted_path).values():
-        if answer in row["options"]:
+        if answer not in (row["old"], UNSURE):
             by_ep[row["ep"]].append((row, answer))
     totals: Counter = Counter()
     for ep in sorted(by_ep, key=lambda k: int(k[2:]) if k[2:].isdigit() else 0):

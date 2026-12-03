@@ -28,6 +28,8 @@
 {"start": 1298.03, "pos": 10, "before": "讓大家續", "from": "名", "to": "命", "after": "，", "source": "git:bc19257"}
 {"start": 1346.95, "pos": 5, "before": "用的什麼", "from": "限速", "to": "線束", "after": "啊，", "source": "git:bc19257"}
 {"start": 1404.33, "pos": 2, "before": "因為", "from": "BRD", "to": "BYD", "after": "看起來真", "source": "git:bc19257"}
+{"start": 1415.39, "pos": 9, "before": "可能屌輸", "from": "BRD", "to": "BYD", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}
+{"start": 1554.43, "pos": 10, "before": "ex戰士", "from": "九流", "to": "久留", "after": "美，", "source": "qwen:qwen/qwen3.8-27b", "note": "九流→久留; 九流美→久留美; 士九流→士久留; 士九流美→士久留美; 戰士九流→戰士久留; 戰士九流美→戰士久留美"}
 {"start": 1616.99, "pos": 6, "before": "0元的世", "from": "青", "to": "芯", "after": "在100", "source": "git:bc19257"}
 {"start": 1619.11, "pos": 7, "before": "0元的穩", "from": "套", "to": "懋", "after": "現在還套", "source": "git:bc19257"}
 {"start": 1643.11, "pos": 1, "before": "世", "from": "青", "to": "芯", "after": "300塊", "source": "git:bc19257"}
@@ -45,5 +47,6 @@
 {"start": 1875.48, "pos": 9, "before": "下現在大", "from": "股商品", "to": "谷翔平", "after": "就是，", "source": "git:bc19257"}
 {"start": 1896.08, "pos": 1, "before": "大", "from": "股跟祥", "to": "谷翔", "after": "平兩個人", "source": "git:bc19257"}
 {"start": 1905.44, "pos": 6, "before": "給他媽的", "from": "稻妻", "to": "道奇", "after": "隊，", "source": "git:bc19257"}
+{"start": 2161.86, "pos": 9, "before": "些會玩鬼", "from": "谷", "to": "股", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "鬼谷→鬼股"}
 {"start": 2655.09, "pos": 4, "before": "他說談談", "from": "藏宋的福利聯騙委", "to": "《葬送的芙莉蓮》片尾", "after": "曲，", "source": "git:bc19257"}
 {"start": 2902.83, "pos": 9, "before": "dan ", "from": "Pearson", "to": "Peterson", "after": ",", "source": "git:bc19257"}

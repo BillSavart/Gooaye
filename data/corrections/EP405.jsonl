@@ -1,11 +1,18 @@
 {"start": 118.68, "pos": 8, "before": "跑去看了", "from": "Manskin", "to": "Måneskin", "after": "的演唱會", "source": "git:bc19257"}
 {"start": 118.68, "pos": 29, "before": "到底是唸", "from": "Manskin", "to": "Måneskin", "after": "還是Ma", "source": "git:bc19257"}
 {"start": 118.68, "pos": 39, "before": "in還是", "from": "Mane Skin", "to": "Måneskin", "after": "。", "source": "git:bc19257"}
+{"start": 124.44, "pos": 17, "before": "候講說是", "from": "Manskin", "to": "Måneskin", "after": "，他可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
+{"start": 135.0, "pos": 13, "before": "它稱為是", "from": "Manskin", "to": "Måneskin", "after": "，那真的", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
+{"start": 687.73, "pos": 19, "before": "了最新的", "from": "Tranium", "to": "Trainium", "after": "晶片，", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium"}
 {"start": 691.35, "pos": 3, "before": "然後叫", "from": "Tranium", "to": "Trainium", "after": " 2,", "source": "git:bc19257"}
+{"start": 693.63, "pos": 1, "before": "那", "from": "Tranium", "to": "Trainium", "after": " 2呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium"}
 {"start": 706.39, "pos": 1, "before": "那", "from": "Tranium", "to": "Trainium", "after": " 1跟I", "source": "git:bc19257"}
 {"start": 706.39, "pos": 12, "before": "m 1跟", "from": "Inferential", "to": "Inferentia", "after": " 1,", "source": "git:bc19257"}
 {"start": 708.67, "pos": 5, "before": "是有台灣", "from": "Lchip", "to": "Alchip", "after": "有在做，", "source": "git:bc19257"}
+{"start": 711.41, "pos": 4, "before": "然後到了", "from": "Tranium", "to": "Trainium", "after": " 2呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium"}
 {"start": 712.83, "pos": 3, "before": "應該是", "from": "Marvel", "to": "Marvell", "after": "這邊的生", "source": "git:bc19257"}
+{"start": 714.35, "pos": 4, "before": "只是你說", "from": "Lchip", "to": "Alchip", "after": "會不會後", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
+{"start": 721.21, "pos": 7, "before": "來的可能", "from": "Tranium", "to": "Trainium", "after": " 2的一", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium"}
 {"start": 739.21, "pos": 2, "before": "以世", "from": "新", "to": "芯", "after": "就是裡面", "source": "git:bc19257"}
 {"start": 789.85, "pos": 1, "before": "那", "from": "Maya", "to": "Maia", "after": "就是對應", "source": "git:bc19257"}
 {"start": 822.74, "pos": 15, "before": "t這邊的", "from": "頭", "to": "投", "after": "片，", "source": "git:bc19257"}
@@ -17,5 +24,9 @@
 {"start": 1830.42, "pos": 13, "before": "的均標跟", "from": "錢", "to": "前", "after": "標，", "source": "git:bc19257"}
 {"start": 1834.16, "pos": 3, "before": "不知道", "from": "軍", "to": "均", "after": "標跟錢標", "source": "git:bc19257"}
 {"start": 1834.16, "pos": 6, "before": "道均標跟", "from": "錢", "to": "前", "after": "標，", "source": "git:bc19257"}
+{"start": 2164.36, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2172.5, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "音檔的音", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2210.08, "pos": 7, "before": "來口中的", "from": "一讓睿", "to": "Year-over-Year", "after": "是什麼，", "source": "git:bc19257"}
 {"start": 2221.13, "pos": 0, "before": "", "from": "一讓一而", "to": "Year-over-Year", "after": "是不是，", "source": "git:bc19257"}
+{"start": 2336.15, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大一聲推", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2338.93, "pos": 2, "before": "想借", "from": "挨", "to": "癌", "after": "大金口，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

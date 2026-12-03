@@ -1,5 +1,12 @@
 {"start": 1324.12, "pos": 6, "before": "我很常當", "from": "寄屏", "to": "祭品", "after": "這樣", "source": "git:bc19257"}
+{"start": 1420.32, "pos": 2, "before": "然後", "from": "瓶蓋", "to": "蘋概", "after": "股可能炒", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1426.32, "pos": 6, "before": "本不知道", "from": "瓶蓋", "to": "蘋概", "after": "股是啥小", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1428.28, "pos": 5, "before": "是誰會炒", "from": "瓶蓋", "to": "蘋概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1437.22, "pos": 6, "before": "就是什麼", "from": "MI", "to": "MIH", "after": "", "source": "git:bc19257"}
+{"start": 1723.48, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大太貴", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2184.93, "pos": 3, "before": "那感謝", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2186.29, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2338.21, "pos": 7, "before": "講那個佳", "from": "麟", "to": "凌", "after": "吧", "source": "git:bc19257"}
 {"start": 2542.4, "pos": 11, "before": "斯的空中", "from": "羅格", "to": "樓閣", "after": "理論", "source": "git:bc19257"}
 {"start": 2544.22, "pos": 0, "before": "", "from": "學", "to": "、選", "after": "美理論", "source": "git:bc19257"}
+{"start": 2635.38, "pos": 6, "before": "是做那個", "from": "瓶蓋", "to": "蘋概", "after": "股的", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}

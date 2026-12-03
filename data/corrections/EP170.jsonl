@@ -1,11 +1,21 @@
 {"start": 193.08, "pos": 5, "before": "之前住在", "from": "中澳", "to": "忠孝", "after": "新生那邊", "source": "git:bc19257"}
 {"start": 200.56, "pos": 8, "before": "就是那個", "from": "山", "to": "三", "after": "創嘛，", "source": "git:bc19257"}
+{"start": 619.61, "pos": 3, "before": "然後年", "from": "負額", "to": "複合", "after": "成長上修", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
+{"start": 758.93, "pos": 9, "before": "電旗下智", "from": "源", "to": "原", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原; 智源，→智原，"}
+{"start": 768.63, "pos": 13, "before": "個是在講", "from": "RiskFi", "to": "RISC-V", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "RiskFi→RISC-V; RiskFi的→RISC-V的"}
 {"start": 777.89, "pos": 4, "before": "然後以及", "from": "M3E", "to": "M31", "after": ",", "source": "git:bc19257"}
 {"start": 779.31, "pos": 2, "before": "就是", "from": "圓心", "to": "円星", "after": "，", "source": "git:bc19257"}
 {"start": 964.07, "pos": 14, "before": "kes ", "from": "Welfare", "to": "Wafer", "after": " Pri", "source": "git:bc19257"}
+{"start": 1093.19, "pos": 6, "before": "6669", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1094.61, "pos": 0, "before": "", "from": "微影", "to": "緯穎", "after": "是在做組", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1102.07, "pos": 4, "before": "然後以及", "from": "佳", "to": "嘉", "after": "澤353", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 1186.23, "pos": 7, "before": "應該就是", "from": "Pfizer", "to": "Phison", "after": ",", "source": "git:bc19257"}
+{"start": 1398.36, "pos": 10, "before": "個思路給", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1400.94, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "創一個基", "source": "git:bc19257"}
 {"start": 1472.17, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "git:bc19257"}
+{"start": 1506.29, "pos": 5, "before": "另外想問", "from": "海", "to": "癌", "after": "大是在何", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1515.13, "pos": 2, "before": "麻煩", "from": "海", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1747.27, "pos": 5, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": "幫俊宇祝", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 1984.7, "pos": 4, "before": "後來跑去", "from": "古崖", "to": "國外", "after": "念書，", "source": "git:bc19257"}
 {"start": 2018.83, "pos": 0, "before": "", "from": "找卸載空肝嗎", "to": "早洩仔空乾媽", "after": "？", "source": "git:bc19257"}
 {"start": 2022.83, "pos": 15, "before": "ry做空", "from": "肝嗎", "to": "乾媽", "after": "？", "source": "git:bc19257"}

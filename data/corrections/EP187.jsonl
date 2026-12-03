@@ -3,14 +3,38 @@
 {"start": 1107.09, "pos": 14, "before": "DIA ", "from": "ORIGIN", "to": "Orin", "after": ",", "source": "git:bc19257"}
 {"start": 1398.37, "pos": 2, "before": "所以", "from": "Arculus", "to": "Oculus", "after": "就是一個", "source": "git:bc19257"}
 {"start": 1400.37, "pos": 5, "before": "果說他的", "from": "Arculus", "to": "Oculus", "after": ",", "source": "git:bc19257"}
+{"start": 1401.25, "pos": 3, "before": "因為他", "from": "Arculus", "to": "Oculus", "after": "真的賣超", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
+{"start": 1407.75, "pos": 2, "before": "可能", "from": "Arculus", "to": "Oculus", "after": "變成很多", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
+{"start": 1421.69, "pos": 2, "before": "假設", "from": "Arculus", "to": "Oculus", "after": "的試戰又", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
 {"start": 1501.97, "pos": 7, "before": "分是年增", "from": "一兩一而31", "to": "YoY31", "after": "%到了1", "source": "git:bc19257"}
 {"start": 1540.31, "pos": 3, "before": "營收是", "from": "一兩一而", "to": "YoY", "after": "年增12", "source": "git:bc19257"}
 {"start": 1597.51, "pos": 9, "before": "NOX跟", "from": "RISC-IQ", "to": "RiskIQ", "after": ",", "source": "git:bc19257"}
 {"start": 1613.43, "pos": 9, "before": "WS也跟", "from": "CrossTrack", "to": "CrowdStrike", "after": "合作，", "source": "git:bc19257"}
+{"start": 1616.17, "pos": 4, "before": "我不知道", "from": "CrossTrack", "to": "CrowdStrike", "after": "是不是因", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
+{"start": 1619.87, "pos": 2, "before": "但是", "from": "CrossTrack", "to": "CrowdStrike", "after": "我們一直", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
+{"start": 1628.07, "pos": 1, "before": "看", "from": "CrossTrack", "to": "CrowdStrike", "after": "應該是一", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
 {"start": 1771.91, "pos": 4, "before": "就像當初", "from": "鵬沉", "to": "朋程", "after": "去放了一", "source": "git:bc19257"}
 {"start": 1963.07, "pos": 5, "before": "例來說像", "from": "蓬城", "to": "朋程", "after": "，", "source": "git:bc19257"}
+{"start": 1964.25, "pos": 0, "before": "", "from": "蓬城", "to": "朋程", "after": "也是我們", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
+{"start": 1968.79, "pos": 2, "before": "講到", "from": "蓬城", "to": "朋程", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
+{"start": 1969.47, "pos": 1, "before": "那", "from": "蓬城", "to": "朋程", "after": "我的成本", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
+{"start": 1978.33, "pos": 1, "before": "那", "from": "蓬城", "to": "朋程", "after": "我大概是", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
+{"start": 1992.49, "pos": 2, "before": "因為", "from": "蓬城", "to": "朋程", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
+{"start": 2069.97, "pos": 11, "before": "電吉他的", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2082.39, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有興趣的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2091.27, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2100.67, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以繼續", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 2126.81, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "有什麼建", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2304.99, "pos": 6, "before": "五星吹捧", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2434.49, "pos": 5, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2451.95, "pos": 1, "before": "東", "from": "道", "to": "稻", "after": "家居，", "source": "git:bc19257"}
+{"start": 2552.95, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大前幾天", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2571.89, "pos": 2, "before": "或是", "from": "挨", "to": "癌", "after": "大還推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2574.83, "pos": 6, "before": "有訂閱定", "from": "毛", "to": "錨", "after": "的報告了", "source": "git:bc19257"}
+{"start": 2650.88, "pos": 7, "before": "的那個定", "from": "毛", "to": "錨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨; 定毛，→定錨，"}
+{"start": 2651.74, "pos": 3, "before": "因為定", "from": "毛", "to": "錨", "after": "是我太鼓", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
 {"start": 2655.04, "pos": 3, "before": "因為定", "from": "毛", "to": "錨", "after": "的報告真", "source": "git:bc19257"}
 {"start": 2657.62, "pos": 2, "before": "那定", "from": "毛", "to": "錨", "after": "的東西，", "source": "git:bc19257"}
+{"start": 2666.38, "pos": 10, "before": "一次看定", "from": "毛", "to": "錨", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
 {"start": 2704.98, "pos": 11, "before": "閱的就定", "from": "貓", "to": "錨", "after": "啦，", "source": "git:bc19257"}
+{"start": 2711.56, "pos": 7, "before": "你覺得定", "from": "貓", "to": "錨", "after": "都已經不", "source": "qwen:qwen/qwen3.8-27b", "note": "定貓→定錨"}

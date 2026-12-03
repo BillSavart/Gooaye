@@ -4,8 +4,11 @@
 {"start": 224.9, "pos": 14, "before": "啊，或是", "from": "市值", "to": "士紙", "after": "啊，", "source": "git:a4277a0"}
 {"start": 253.32, "pos": 17, "before": "就是他媽", "from": "賣", "to": "麥", "after": "帥橋啊，", "source": "git:a4277a0"}
 {"start": 470.68, "pos": 5, "before": "後越大的", "from": "HPM", "to": "HBM", "after": "的容量，", "source": "git:a4277a0"}
+{"start": 479.04, "pos": 20, "before": "l，或是", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip"}
 {"start": 570.8, "pos": 0, "before": "", "from": "Lchip", "to": "Alchip", "after": ",", "source": "git:a4277a0"}
+{"start": 575.42, "pos": 0, "before": "", "from": "Lchip", "to": "Alchip", "after": "跟Med", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 589.4, "pos": 4, "before": "應該還是", "from": "BRAKON", "to": "Broadcom", "after": "這邊做，", "source": "git:a4277a0"}
+{"start": 597.18, "pos": 10, "before": "ell跟", "from": "Lchip", "to": "Alchip", "after": "這邊的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 599.38, "pos": 14, "before": "zon的", "from": "Anapurna Traneon", "to": "Annapurna Trainium", "after": "晶片，", "source": "git:a4277a0"}
 {"start": 603.26, "pos": 24, "before": "oft的", "from": "Maiya", "to": "Maia", "after": ",", "source": "git:a4277a0"}
 {"start": 668.86, "pos": 19, "before": "誘因去做", "from": "NB-Link", "to": "NVLink", "after": " Fus", "source": "git:a4277a0"}
@@ -19,4 +22,17 @@
 {"start": 930.71, "pos": 0, "before": "", "from": "TEM", "to": "TAM ", "after": "的敘事丟", "source": "git:a4277a0"}
 {"start": 1010.69, "pos": 9, "before": "它變成是", "from": "Sucky", "to": "Socket", "after": "的形式的", "source": "git:a4277a0"}
 {"start": 2040.65, "pos": 4, "before": "我更喜歡", "from": "硬", "to": "應", "after": "材，", "source": "git:a4277a0"}
+{"start": 2047.13, "pos": 6, "before": "果想要跳", "from": "硬", "to": "應", "after": "材的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
+{"start": 2184.97, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2189.83, "pos": 2, "before": "還有", "from": "AIDA", "to": "癌大", "after": "對於美股", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2259.73, "pos": 14, "before": "世界感恩", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2306.55, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大也有對", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2312.01, "pos": 9, "before": "己的小鬼", "from": "谷", "to": "股", "after": "的配置很", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 2462.73, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2463.11, "pos": 2, "before": "聽了", "from": "Aida", "to": "癌大", "after": "介紹的《", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2489.45, "pos": 10, "before": "集有聽到", "from": "Aida", "to": "癌大", "after": "有ADH", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2494.41, "pos": 2, "before": "還有", "from": "Aida", "to": "癌大", "after": "克服AD", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2507.59, "pos": 3, "before": "不知道", "from": "Aida", "to": "癌大", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可"}
+{"start": 2805.23, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2820.47, "pos": 3, "before": "最後祝", "from": "海", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2929.27, "pos": 11, "before": "蠻多交易", "from": "師", "to": "室", "after": "，", "source": "git:a4277a0"}

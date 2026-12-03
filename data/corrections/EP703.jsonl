@@ -18,5 +18,7 @@
 {"start": 1900.75, "pos": 0, "before": "", "from": "聖", "to": "昇", "after": "達科這種", "source": "git:d43172a"}
 {"start": 2077.95, "pos": 5, "before": "明年要用", "from": "Grak", "to": "Grok", "after": " Ima", "source": "git:d43172a"}
 {"start": 2080.01, "pos": 5, "before": "出最忠於", "from": "援助", "to": "原著", "after": "的AI版", "source": "git:d43172a"}
+{"start": 2134.45, "pos": 11, "before": "克的那個", "from": "Grak", "to": "Grok", "after": " Ima", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
 {"start": 2391.97, "pos": 2, "before": "參加", "from": "夫人", "to": "扶輪", "after": "社，", "source": "git:d43172a"}
 {"start": 2394.07, "pos": 3, "before": "什麼青", "from": "山社", "to": "商會", "after": "，", "source": "git:d43172a"}
+{"start": 3030.34, "pos": 2, "before": "或是", "from": "Navius", "to": "Nebius", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius,→Nebius,; Navius→Nebius"}

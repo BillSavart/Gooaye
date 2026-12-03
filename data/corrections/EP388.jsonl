@@ -1,4 +1,6 @@
 {"start": 0.0, "pos": 18, "before": "期節目由", "from": "Alox亞歷斯", "to": "ALUXE 亞立詩", "after": "贊助。", "source": "git:bc19257"}
+{"start": 360.88, "pos": 6, "before": "都有那種", "from": "駕", "to": "稼", "after": "動率的問", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 399.28, "pos": 2, "before": "那個", "from": "駕", "to": "稼", "after": "動率掉下", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 587.4, "pos": 7, "before": "著那個財", "from": "寶", "to": "報", "after": "狗的老闆", "source": "git:bc19257"}
 {"start": 1026.22, "pos": 15, "before": "拿他的法", "from": "術", "to": "說", "after": "資料，", "source": "git:bc19257"}
 {"start": 1031.22, "pos": 8, "before": "了一個法", "from": "術", "to": "說", "after": "會，", "source": "git:bc19257"}
@@ -9,16 +11,32 @@
 {"start": 1373.8, "pos": 8, "before": "晶片就是", "from": "Enapurna", "to": "Annapurna", "after": ",", "source": "git:bc19257"}
 {"start": 1377.94, "pos": 6, "before": "跟台灣的", "from": "Lchip", "to": "Alchip", "after": ",", "source": "git:bc19257"}
 {"start": 1379.4, "pos": 16, "before": "tia跟", "from": "Tranium", "to": "Trainium", "after": "的晶片，", "source": "git:bc19257"}
+{"start": 1387.84, "pos": 11, "before": "跟台灣的", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip; 的Lchip→的Alchip"}
+{"start": 1396.26, "pos": 2, "before": "但是", "from": "Lchip", "to": "Alchip", "after": "在台灣，", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 1690.32, "pos": 4, "before": "在不管是", "from": "試戰", "to": "市占", "after": "，", "source": "git:bc19257"}
 {"start": 1851.21, "pos": 11, "before": "你去下載", "from": "Bud", "to": "Bard", "after": ",", "source": "git:bc19257"}
 {"start": 1969.05, "pos": 2, "before": "然後", "from": "廢紙", "to": "痱子", "after": "粉，", "source": "git:bc19257"}
 {"start": 1973.35, "pos": 0, "before": "", "from": "文貌跟球巾", "to": "穩懋與全新", "after": "看似N底", "source": "git:bc19257"}
+{"start": 2012.71, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "就是，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2019.75, "pos": 9, "before": "是在這個", "from": "畫板", "to": "化合物半導體", "after": "代工廠，", "source": "git:bc19257"}
+{"start": 2019.75, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "其實就是", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
+{"start": 2038.15, "pos": 1, "before": "但", "from": "文貌", "to": "穩懋", "after": "可以做到", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
+{"start": 2049.33, "pos": 4, "before": "因為那個", "from": "駕", "to": "稼", "after": "動率真的", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 2050.67, "pos": 2, "before": "他的", "from": "駕", "to": "稼", "after": "動率是有", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 2183.99, "pos": 5, "before": "後可能做", "from": "baseball", "to": "Baseboard", "after": "的廠商，", "source": "git:bc19257"}
+{"start": 2420.24, "pos": 4, "before": "因為這個", "from": "挨", "to": "癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2446.92, "pos": 6, "before": "最後祝福", "from": "挨", "to": "癌", "after": "大持股報", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2456.44, "pos": 0, "before": "", "from": "波性", "to": "投信", "after": "真的很厲", "source": "git:bc19257"}
+{"start": 2644.1, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有提到", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2648.78, "pos": 3, "before": "想請教", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2692.4, "pos": 5, "before": "會選拉克", "from": "斯", "to": "絲", "after": "，", "source": "git:bc19257"}
 {"start": 2864.84, "pos": 2, "before": "請教", "from": "男店", "to": "南電", "after": "產品應用", "source": "git:bc19257"}
+{"start": 2872.2, "pos": 0, "before": "", "from": "男店", "to": "南電", "after": "的東西目", "source": "qwen:qwen/qwen3.8-27b", "note": "男店→南電"}
 {"start": 2907.72, "pos": 7, "before": "做到這個", "from": "AH100", "to": "H100 ", "after": "系列，", "source": "git:bc19257"}
+{"start": 2919.14, "pos": 2, "before": "就是", "from": "男店", "to": "南電", "after": "講是你說", "source": "qwen:qwen/qwen3.8-27b", "note": "男店→南電"}
 {"start": 2950.7, "pos": 4, "before": "那男店跟", "from": "星星", "to": "欣興", "after": "跟景碩，", "source": "git:bc19257"}
+{"start": 2950.7, "pos": 1, "before": "那", "from": "男店", "to": "南電", "after": "跟欣興跟", "source": "qwen:qwen/qwen3.8-27b", "note": "男店→南電"}
+{"start": 2974.88, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": ", Hi", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 3020.6, "pos": 3, "before": "他是有", "from": "儲", "to": "除", "after": "下去的，", "source": "git:bc19257"}
 {"start": 3021.26, "pos": 3, "before": "他是有", "from": "儲", "to": "除", "after": "息的，", "source": "git:bc19257"}
+{"start": 3117.48, "pos": 7, "before": "去買那個", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}

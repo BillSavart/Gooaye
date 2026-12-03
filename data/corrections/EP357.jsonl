@@ -1,9 +1,25 @@
 {"start": 764.14, "pos": 2, "before": "什麼", "from": "捲的話", "to": "Genoa", "after": "，", "source": "git:bc19257"}
 {"start": 765.28, "pos": 2, "before": "什麼", "from": "Bragamo", "to": "Bergamo", "after": ",", "source": "git:bc19257"}
+{"start": 881.85, "pos": 10, "before": "包含了賽", "from": "林斯", "to": "靈思", "after": "在裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思; 賽林斯→賽靈思"}
+{"start": 986.19, "pos": 5, "before": "游的又是", "from": "微", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
+{"start": 987.73, "pos": 0, "before": "", "from": "微", "to": "緯", "after": "創真的在", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
+{"start": 1000.47, "pos": 3, "before": "可能是", "from": "微", "to": "緯", "after": "創做的，", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
+{"start": 1004.23, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
+{"start": 1037.45, "pos": 17, "before": "作為制衡", "from": "揮打", "to": "輝達", "after": "的一個手", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1052.03, "pos": 9, "before": "應鏈會跟", "from": "揮打", "to": "輝達", "after": "的是重疊", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1074.07, "pos": 6, "before": "還是相信", "from": "AIC", "to": "AI", "after": "是一個大", "source": "git:bc19257"}
+{"start": 1124.49, "pos": 14, "before": "成以上的", "from": "揮打", "to": "輝達", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1154.29, "pos": 2, "before": "其實", "from": "揮打", "to": "輝達", "after": "的量還是", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1183.71, "pos": 6, "before": "去可能他", "from": "jodown", "to": "drawdown", "after": "的時候，", "source": "git:bc19257"}
+{"start": 1222.71, "pos": 9, "before": "是有獲得", "from": "揮打", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1521.55, "pos": 5, "before": "持有富邦", "from": "真額", "to": "正二", "after": "約1.5", "source": "git:bc19257"}
 {"start": 1523.81, "pos": 0, "before": "", "from": "01692", "to": "00692", "after": "約16%", "source": "git:bc19257"}
 {"start": 1525.09, "pos": 4, "before": "原本想用", "from": "真額", "to": "正二", "after": "作為大盤", "source": "git:bc19257"}
+{"start": 1585.9, "pos": 10, "before": "多股吹正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
+{"start": 1857.66, "pos": 7, "before": "太感謝有", "from": "AIDA", "to": "癌大", "after": "的節目無", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1866.16, "pos": 8, "before": "EHY跟", "from": "TCTCF", "to": "TCTZF", "after": ",", "source": "git:bc19257"}
 {"start": 1869.7, "pos": 0, "before": "", "from": "LVMUI", "to": "LVMUY", "after": "和LVM", "source": "git:bc19257"}
+{"start": 2108.67, "pos": 5, "before": "多一點正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
+{"start": 2529.66, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "優質節目", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2531.52, "pos": 4, "before": "好奇想問", "from": "AIDA", "to": "癌大", "after": "有在固定", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2551.8, "pos": 3, "before": "也好奇", "from": "AIDA", "to": "癌大", "after": "有在幫秋", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}

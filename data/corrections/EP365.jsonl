@@ -4,11 +4,28 @@
 {"start": 741.91, "pos": 33, "before": "很差，那", "from": "PIMIC POWER", "to": "PMIC", "after": "也沒有太", "source": "git:bc19257"}
 {"start": 761.89, "pos": 4, "before": "那不然說", "from": "COWAS", "to": "CoWoS", "after": "的機臺數", "source": "git:bc19257"}
 {"start": 761.89, "pos": 24, "before": "能由這個", "from": "宏樹、星雲", "to": "弘塑 、辛耘", "after": "他們供應", "source": "git:bc19257"}
+{"start": 771.89, "pos": 36, "before": "始聽到說", "from": "COWAS", "to": "CoWoS", "after": "到明年會", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 820.01, "pos": 11, "before": "意到這個", "from": "COWAS", "to": "CoWoS", "after": "的數字呢", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
+{"start": 835.89, "pos": 22, "before": "啦，一個", "from": "揮打", "to": "輝達", "after": "的DGX", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 852.6, "pos": 40, "before": "就是等到", "from": "揮打", "to": "輝達", "after": "爸爸，", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達"}
+{"start": 910.04, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "的上次開", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1091.38, "pos": 26, "before": "，就像說", "from": "微影", "to": "緯穎", "after": "，或者說", "source": "git:bc19257"}
+{"start": 1249.24, "pos": 9, "before": "很唬爛的", "from": "COWAS", "to": "CoWoS", "after": "數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 的COWAS→的CoWoS"}
 {"start": 1429.3, "pos": 3, "before": "我們在", "from": "COWAS", "to": "CoWoS", "after": "這邊有注", "source": "git:bc19257"}
 {"start": 1439.72, "pos": 7, "before": "台灣兩個", "from": "私事", "to": "濕", "after": "製程的廠", "source": "git:bc19257"}
+{"start": 1471.38, "pos": 10, "before": "拖一堆的", "from": "COWAS", "to": "CoWoS", "after": "的製程，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 的COWAS→的CoWoS"}
 {"start": 1487.6, "pos": 4, "before": "然後外加", "from": "AMCORE", "to": "Amkor", "after": "的一個產", "source": "git:bc19257"}
+{"start": 1841.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大無安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1867.34, "pos": 2, "before": "還請", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1868.28, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大彈吉他", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2172.94, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2180.78, "pos": 4, "before": "但很喜歡", "from": "挨", "to": "癌", "after": "大聊小孩", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2184.14, "pos": 6, "before": "邊想要請", "from": "挨", "to": "癌", "after": "大祝我7", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2190.86, "pos": 3, "before": "也祝福", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2359.83, "pos": 2, "before": "喊陳", "from": "靜才", "to": "進財", "after": "還我錢，", "source": "git:bc19257"}
+{"start": 2387.99, "pos": 1, "before": "陳", "from": "靜才", "to": "進財", "after": "還錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
+{"start": 2389.91, "pos": 3, "before": "我在陳", "from": "靜才", "to": "進財", "after": "的股票上", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
+{"start": 2421.27, "pos": 3, "before": "所以陳", "from": "靜才", "to": "進財", "after": "的股票，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2423.61, "pos": 1, "before": "聯", "from": "貿", "to": "茂", "after": "，", "source": "git:bc19257"}
 {"start": 2424.57, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "，", "source": "git:bc19257"}
 {"start": 2430.71, "pos": 7, "before": "跑去什麼", "from": "臺光店", "to": "台光電", "after": "，", "source": "git:bc19257"}

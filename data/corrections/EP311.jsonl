@@ -1,4 +1,13 @@
 {"start": 20.48, "pos": 12, "before": "威脅防護", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:bc19257"}
 {"start": 303.18, "pos": 19, "before": "司叫做長", "from": "益", "to": "異", "after": "嘛。", "source": "git:bc19257"}
+{"start": 841.75, "pos": 16, "before": "於台積電", "from": "駕", "to": "稼", "after": "動率數字", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 855.03, "pos": 5, "before": "果說我在", "from": "Fabulous", "to": "Fabless", "after": "這邊有掌", "source": "git:bc19257"}
 {"start": 1121.73, "pos": 6, "before": "類似說在", "from": "PD", "to": "PTT", "after": "上有一個", "source": "git:bc19257"}
+{"start": 1419.66, "pos": 4, "before": "按照那種", "from": "架頭", "to": "價投", "after": "的壓法，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
+{"start": 1564.08, "pos": 7, "before": "麼樣做好", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 1578.22, "pos": 5, "before": "外一個做", "from": "架頭", "to": "價投", "after": "是賺錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 1579.66, "pos": 3, "before": "那個做", "from": "架頭", "to": "價投", "after": "以為是他", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 1579.66, "pos": 13, "before": "自己在做", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 1607.24, "pos": 10, "before": "自己在做", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 1664.94, "pos": 8, "before": "少比例是", "from": "架頭", "to": "價投", "after": "債，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 2644.69, "pos": 3, "before": "很羨慕", "from": "AIDA", "to": "癌大", "after": "的特戰營", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

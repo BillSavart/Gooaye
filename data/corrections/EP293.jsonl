@@ -1,14 +1,24 @@
 {"start": 553.71, "pos": 7, "before": "在進來卡", "from": "威", "to": "位", "after": "，", "source": "git:bc19257"}
+{"start": 752.63, "pos": 5, "before": "控下面有", "from": "受", "to": "壽", "after": "險的你要", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 788.63, "pos": 0, "before": "", "from": "受", "to": "壽", "after": "險公司去", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 838.59, "pos": 6, "before": "看到這個", "from": "受", "to": "壽", "after": "險受災，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 842.33, "pos": 8, "before": "康下面有", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 874.19, "pos": 11, "before": "東就是潤", "from": "城", "to": "成", "after": "投資，", "source": "git:bc19257"}
 {"start": 876.75, "pos": 3, "before": "這個潤", "from": "城", "to": "成", "after": "投資，", "source": "git:bc19257"}
 {"start": 880.39, "pos": 10, "before": "股東是潤", "from": "太泉", "to": "泰全", "after": "，", "source": "git:bc19257"}
+{"start": 882.47, "pos": 5, "before": "太興跟寶", "from": "城", "to": "成", "after": "工業，", "source": "qwen:qwen/qwen3.8-27b", "note": "寶城→寶成"}
+{"start": 886.63, "pos": 4, "before": "這三家潤", "from": "太泉", "to": "泰全", "after": "是比較純", "source": "qwen:qwen/qwen3.8-27b", "note": "太泉→泰全; 潤太泉→潤泰全"}
+{"start": 896.53, "pos": 1, "before": "寶", "from": "城", "to": "成", "after": "工業是做", "source": "qwen:qwen/qwen3.8-27b", "note": "寶城→寶成"}
 {"start": 903.73, "pos": 6, "before": "比起來潤", "from": "太泉", "to": "泰全", "after": "可能是裡", "source": "git:bc19257"}
 {"start": 906.79, "pos": 9, "before": "能才是寶", "from": "城", "to": "成", "after": "工業", "source": "git:bc19257"}
 {"start": 910.39, "pos": 1, "before": "潤", "from": "太興", "to": "泰新", "after": "，", "source": "git:bc19257"}
 {"start": 913.95, "pos": 6, "before": "是要看潤", "from": "太泉", "to": "泰全", "after": "，", "source": "git:bc19257"}
+{"start": 915.99, "pos": 1, "before": "潤", "from": "太泉", "to": "泰全", "after": "應該是假", "source": "qwen:qwen/qwen3.8-27b", "note": "太泉→泰全; 潤太泉→潤泰全"}
+{"start": 1311.28, "pos": 2, "before": "這些", "from": "受", "to": "壽", "after": "險公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 1469.88, "pos": 3, "before": "簽一堆", "from": "場", "to": "長", "after": "約，", "source": "git:bc19257"}
 {"start": 1471.46, "pos": 0, "before": "", "from": "場", "to": "長", "after": "約絕對不", "source": "git:bc19257"}
 {"start": 1506.02, "pos": 5, "before": "1月3號", "from": "Chinion", "to": "Cheniere", "after": " Ene", "source": "git:bc19257"}
+{"start": 1814.07, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2760.04, "pos": 0, "before": "", "from": "臺辦", "to": "台半", "after": "的佈局也", "source": "git:bc19257"}
 {"start": 2762.58, "pos": 0, "before": "", "from": "臺辦", "to": "台半", "after": "的估值下", "source": "git:bc19257"}
 {"start": 2764.48, "pos": 2, "before": "不過", "from": "臺辦", "to": "台半", "after": "應該算是", "source": "git:bc19257"}

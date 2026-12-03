@@ -1,3 +1,8 @@
 {"start": 410.36, "pos": 184, "before": "，go ", "from": "dodge", "to": "Dutch", "after": "，就超累", "source": "git:bc19257"}
 {"start": 610.47, "pos": 27, "before": "期，然後", "from": "00685", "to": "00685L", "after": "，還有一", "source": "git:bc19257"}
 {"start": 1240.93, "pos": 4, "before": "然後還有", "from": "QVC", "to": "QQQ", "after": ",", "source": "git:bc19257"}
+{"start": 1507.47, "pos": 2, "before": "請教", "from": "AIDA", "to": "癌大", "after": "有關融資", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 1509.35, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 1796.86, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1801.88, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2291.9, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大釣魚嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

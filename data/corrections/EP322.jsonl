@@ -15,7 +15,11 @@
 {"start": 1640.02, "pos": 12, "before": "講說什麼", "from": "古IA", "to": "股癌", "after": ",", "source": "git:bc19257"}
 {"start": 1831.89, "pos": 6, "before": "那個什麼", "from": "杏華", "to": "信驊", "after": "的一月一", "source": "git:bc19257"}
 {"start": 1831.89, "pos": 11, "before": "驊的一月", "from": "一輪一輪", "to": "營收", "after": "幹他什麼", "source": "git:bc19257"}
+{"start": 1839.79, "pos": 1, "before": "像", "from": "杏華", "to": "信驊", "after": "的BMC", "source": "qwen:qwen/qwen3.8-27b", "note": "杏華→信驊"}
 {"start": 1868.21, "pos": 2, "before": "你說", "from": "哈蘭頂", "to": "Hard Landing", "after": "硬著陸就", "source": "git:bc19257"}
+{"start": 1977.22, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 1990.88, "pos": 4, "before": "另外想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1997.5, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2132.06, "pos": 8, "before": "意到它的", "from": "銀行", "to": "隱含", "after": "波動率是", "source": "git:bc19257"}
 {"start": 2135.34, "pos": 11, "before": "做一個雙", "from": "敗", "to": "買", "after": "，", "source": "git:bc19257"}
 {"start": 2146.94, "pos": 0, "before": "", "from": "Joy", "to": "Joel", "after": " Gre", "source": "git:bc19257"}
@@ -23,5 +27,7 @@
 {"start": 2147.74, "pos": 18, "before": "Call", "from": "", "to": " ", "after": "策略，", "source": "git:bc19257"}
 {"start": 2174.16, "pos": 7, "before": "免諾亞跟", "from": "秋口", "to": "Choko", "after": "吵到鄰居", "source": "git:bc19257"}
 {"start": 2177.28, "pos": 2, "before": "其實", "from": "秋口", "to": "Choko", "after": "在吵的時", "source": "git:bc19257"}
+{"start": 2344.94, "pos": 4, "before": "希望透過", "from": "AIDA", "to": "癌大", "after": "的聲量，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2359.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2577.25, "pos": 9, "before": "差別就是", "from": "未", "to": "胃", "after": "納量，", "source": "git:bc19257"}
 {"start": 2733.19, "pos": 4, "before": "那個跟蒙", "from": "哥", "to": "格", "after": "一樣，", "source": "git:bc19257"}

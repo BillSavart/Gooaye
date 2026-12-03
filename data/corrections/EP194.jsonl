@@ -1,1 +1,9 @@
 {"start": 266.91, "pos": 3, "before": "有一點", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:bc19257"}
+{"start": 763.71, "pos": 3, "before": "韓國的", "from": "SAMCO", "to": "SEMCO", "after": "三合", "source": "qwen:qwen/qwen3.8-27b", "note": "SAMCO→SEMCO; 國的SAMCO→國的SEMCO; 的SAMCO→的SEMCO"}
+{"start": 898.16, "pos": 4, "before": "因為根據", "from": "Tranforce", "to": "TrendForce", "after": "的調查", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranforce→TrendForce; Tranforce的→TrendForce的"}
+{"start": 1267.35, "pos": 5, "before": "像是恩智", "from": "普", "to": "浦", "after": " 硬飛靈", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
+{"start": 1601.23, "pos": 7, "before": "小弟說要", "from": "挨", "to": "癌", "after": "大的影響", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1613.85, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大助挨大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1613.85, "pos": 5, "before": "謝癌大助", "from": "挨", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2123.46, "pos": 1, "before": "那", "from": "Aida", "to": "癌大", "after": "你好聽了", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
+{"start": 2135.52, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}

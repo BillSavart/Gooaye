@@ -11,9 +11,21 @@
 {"start": 1345.88, "pos": 5, "before": "為我中美", "from": "金", "to": "晶", "after": "集團太多", "source": "git:bc19257"}
 {"start": 1350.4, "pos": 3, "before": "像是宏", "from": "傑", "to": "捷", "after": "科。", "source": "git:bc19257"}
 {"start": 1357.36, "pos": 6, "before": "換去了瑞", "from": "譽", "to": "昱", "after": "。", "source": "git:bc19257"}
+{"start": 1361.76, "pos": 4, "before": "乾換去瑞", "from": "譽", "to": "昱", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
+{"start": 1362.4, "pos": 3, "before": "然後瑞", "from": "譽", "to": "昱", "after": "隔天又漲", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
 {"start": 1394.1, "pos": 4, "before": "在做金融", "from": "SARS的NC農", "to": " SaaS 的 nCino", "after": "。", "source": "git:bc19257"}
+{"start": 1480.3, "pos": 0, "before": "", "from": "卡山卓", "to": "Cassandra", "after": "就是Mi", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
+{"start": 1482.08, "pos": 4, "before": "果然他又", "from": "找蟹", "to": "早洩", "after": "了。", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
+{"start": 1483.76, "pos": 6, "before": "然每次都", "from": "找蟹", "to": "早洩", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
+{"start": 1499.72, "pos": 4, "before": "他自稱是", "from": "卡山卓", "to": "Cassandra", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra; 是卡山卓→是Cassandra"}
+{"start": 1618.34, "pos": 2, "before": "難怪", "from": "挨", "to": "癌", "after": "大回覆留", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1627.3, "pos": 5, "before": "面說請教", "from": "挨", "to": "癌", "after": "大一個投", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1632.02, "pos": 5, "before": "號買下金", "from": "礦公司", "to": "鑛咖啡", "after": "。", "source": "git:bc19257"}
 {"start": 1769.1, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "博主大大", "source": "git:bc19257"}
+{"start": 1776.62, "pos": 3, "before": "股林跟", "from": "海", "to": "癌", "after": "大差不多", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1784.4, "pos": 3, "before": "想請問", "from": "海", "to": "癌", "after": "大對於m", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1792.2, "pos": 2, "before": "知道", "from": "海", "to": "癌", "after": "大都是等", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1795.06, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1813.64, "pos": 5, "before": "管是在炒", "from": "麵", "to": "面", "after": "板還是炒", "source": "git:bc19257"}
 {"start": 1877.72, "pos": 15, "before": "是沉默之", "from": "秋", "to": "丘", "after": ".", "source": "git:bc19257"}
 {"start": 1900.62, "pos": 11, "before": "常沉默之", "from": "秋", "to": "丘", "after": "氣氛的態", "source": "git:bc19257"}
@@ -23,7 +35,11 @@
 {"start": 2022.68, "pos": 3, "before": "好像叫", "from": "酒", "to": "九", "after": "降風.", "source": "git:bc19257"}
 {"start": 2038.5, "pos": 5, "before": "幾次押到", "from": "", "to": "壓到", "after": "下市兼託", "source": "git:bc19257"}
 {"start": 2038.5, "pos": 10, "before": "到下市兼", "from": "託庫", "to": "脫褲", "after": ".", "source": "git:bc19257"}
+{"start": 2048.8, "pos": 3, "before": "現在聽", "from": "海", "to": "癌", "after": "大節目.", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2061.02, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大.", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2061.68, "pos": 2, "before": "讚嘆", "from": "海", "to": "癌", "after": "大.", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2062.18, "pos": 1, "before": "讓", "from": "谷海", "to": "股癌", "after": "小菜肌.", "source": "git:bc19257"}
+{"start": 2062.18, "pos": 5, "before": "股癌小菜", "from": "肌", "to": "雞", "after": ".", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2072.08, "pos": 4, "before": "壓到下市", "from": "間", "to": "兼", "after": "脫褲.", "source": "git:bc19257"}
 {"start": 2179.26, "pos": 3, "before": "是會假", "from": "銷", "to": "肖", "after": "的.", "source": "git:bc19257"}
 {"start": 2202.94, "pos": 6, "before": "上修他的", "from": "猜", "to": "財", "after": "測.", "source": "git:bc19257"}

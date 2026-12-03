@@ -15,4 +15,8 @@
 {"start": 1716.4, "pos": 0, "before": "", "from": "AGE", "to": "Edge", "after": "的一個公", "source": "git:bc19257"}
 {"start": 1716.4, "pos": 10, "before": "個公司，", "from": "AGE", "to": "Edge", "after": "的公司其", "source": "git:bc19257"}
 {"start": 1894.32, "pos": 16, "before": "的部分，", "from": "地", "to": "第一", "after": "位", "source": "git:bc19257"}
+{"start": 2430.32, "pos": 13, "before": "翰，感謝", "from": "AIDA", "to": "癌大", "after": "每週固定", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2430.32, "pos": 25, "before": "享，請問", "from": "AIDA", "to": "癌大", "after": "會讓諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2623.3, "pos": 20, "before": "聽後感，", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2645.48, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
 {"start": 2940.17, "pos": 0, "before": "", "from": "產出", "to": "慘輸", "after": "房地產嘛", "source": "git:bc19257"}

@@ -1,3 +1,12 @@
 {"start": 0.0, "pos": 19, "before": "節目由森", "from": "奧里昂Sacholia", "to": "歐黎漾 Saholea", "after": "贊助。", "source": "git:bc19257"}
 {"start": 65.78, "pos": 1, "before": "森", "from": "羅里昂", "to": "歐黎漾", "after": "全系列洗", "source": "git:bc19257"}
+{"start": 362.72, "pos": 62, "before": "損沒，你", "from": "惠", "to": "輝", "after": "達停損沒", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
 {"start": 1076.14, "pos": 2, "before": "你在", "from": "Edge是24", "to": "S24", "after": ",", "source": "git:bc19257"}
+{"start": 1149.22, "pos": 0, "before": "", "from": "RAC", "to": "RAG", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
+{"start": 1215.08, "pos": 3, "before": "一個是", "from": "RAC", "to": "RAG", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
+{"start": 1229.14, "pos": 5, "before": "哥這邊的", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,; 的RAC,→的Rack,; 的RAC→的Rack"}
+{"start": 2247.02, "pos": 10, "before": "題想要問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2485.81, "pos": 4, "before": "嗨，愛您", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2493.51, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
+{"start": 2498.85, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2576.3, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大分享發", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

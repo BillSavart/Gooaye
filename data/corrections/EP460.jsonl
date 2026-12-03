@@ -7,4 +7,10 @@
 {"start": 1092.53, "pos": 0, "before": "", "from": "Operon", "to": "Oberon", "after": "它是一個", "source": "git:bc19257"}
 {"start": 1703.99, "pos": 5, "before": "是在他的", "from": "BOMBDIS", "to": "BOM list", "after": "上面", "source": "git:bc19257"}
 {"start": 1793.21, "pos": 7, "before": "FII跟", "from": "Ingresys", "to": "Ingrasys", "after": "", "source": "git:bc19257"}
+{"start": 1797.03, "pos": 7, "before": "FII ", "from": "Ingresys", "to": "Ingrasys", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Ingresys→Ingrasys"}
 {"start": 1817.45, "pos": 5, "before": "部都是在", "from": "TSN", "to": "TSMC", "after": "這邊", "source": "git:bc19257"}
+{"start": 2296.52, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2741.83, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2759.35, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大買個貨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2869.36, "pos": 7, "before": "以在完美", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2874.22, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

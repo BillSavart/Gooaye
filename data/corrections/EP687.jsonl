@@ -1,6 +1,9 @@
 {"start": 975.4, "pos": 24, "before": "不是那個", "from": "Gray Apple", "to": "Greg Abel", "after": "的一個決", "source": "git:d43172a"}
 {"start": 981.3, "pos": 3, "before": "那等到", "from": "Apple", "to": "Abel ", "after": "上了CE", "source": "git:d43172a"}
 {"start": 981.3, "pos": 10, "before": "l 上了", "from": "", "to": " ", "after": "CEO之", "source": "git:d43172a"}
+{"start": 1027.21, "pos": 22, "before": "，一個是", "from": "Enthropic", "to": "Anthropic", "after": "，那特別", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1027.21, "pos": 36, "before": "那特別是", "from": "Enthropic", "to": "Anthropic", "after": "算是在過", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1047.39, "pos": 20, "before": "在換成是", "from": "Enthropic", "to": "Anthropic", "after": "，但是應", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1166.59, "pos": 0, "before": "", "from": "Motidario", "to": "Dario Amodei", "after": "，他都曾", "source": "git:d43172a"}
 {"start": 1370.77, "pos": 19, "before": "就連這個", "from": "TheMix", "to": "Demis", "after": "現在", "source": "git:d43172a"}
 {"start": 1703.19, "pos": 12, "before": "蠻想去當", "from": "Core Reef", "to": "CoreWeave", "after": "這樣的一", "source": "git:d43172a"}
@@ -8,3 +11,5 @@
 {"start": 1769.33, "pos": 21, "before": "完朋友的", "from": "FREDZ", "to": "Threads", "after": "貼文，影", "source": "git:d43172a"}
 {"start": 1836.13, "pos": 15, "before": "啊，就在", "from": "FREZ", "to": "Threads", "after": "上面有一", "source": "git:d43172a"}
 {"start": 2186.71, "pos": 0, "before": "", "from": "Bangalash", "to": "Bangladesh", "after": "的影片，", "source": "git:d43172a"}
+{"start": 2533.53, "pos": 13, "before": "很鐵血的", "from": "架頭", "to": "價投", "after": "，但過去", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 2533.53, "pos": 22, "before": "去鐵血的", "from": "架頭", "to": "價投", "after": "其實不會", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}

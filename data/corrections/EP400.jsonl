@@ -11,11 +11,17 @@
 {"start": 962.15, "pos": 4, "before": "那在一個", "from": "Mandai", "to": "Main die", "after": "上面會外", "source": "git:bc19257"}
 {"start": 1480.71, "pos": 2, "before": "對於", "from": "買麵", "to": "九妹", "after": "這次燒的", "source": "git:bc19257"}
 {"start": 1494.61, "pos": 11, "before": "麵應該講", "from": "久麵", "to": "九妹", "after": "，", "source": "git:bc19257"}
+{"start": 1970.59, "pos": 4, "before": "他說太愛", "from": "挨", "to": "癌", "after": "大的口調", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1973.97, "pos": 2, "before": "還有", "from": "挨", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1979.83, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2138.08, "pos": 2, "before": "先從", "from": "消賽", "to": "Sell-side", "after": "報告跟新", "source": "git:bc19257"}
 {"start": 2142.68, "pos": 0, "before": "", "from": "Tranforce", "to": "TrendForce", "after": ",", "source": "git:bc19257"}
+{"start": 2503.3, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2656.64, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": ",", "source": "git:bc19257"}
 {"start": 2665.28, "pos": 8, "before": "加辦TD", "from": "加薪", "to": "", "after": "，", "source": "git:bc19257"}
 {"start": 2671.5, "pos": 0, "before": "", "from": "加薪之亂", "to": "嘉信理財", "after": "，", "source": "git:bc19257"}
+{"start": 2738.12, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有頭緒嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2741.22, "pos": 3, "before": "也希望", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2774.62, "pos": 0, "before": "", "from": "星日星照，", "to": "新日興、", "after": "", "source": "git:bc19257"}
 {"start": 2775.64, "pos": 0, "before": "", "from": "照例", "to": "兆利", "after": "，", "source": "git:bc19257"}
 {"start": 2777.64, "pos": 2, "before": "就富", "from": "士", "to": "世", "after": "達吧，", "source": "git:bc19257"}

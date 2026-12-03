@@ -5,11 +5,20 @@
 {"start": 283.01, "pos": 13, "before": "月前看到", "from": "A0C的Mark Andresen", "to": "a16z 的 Marc Andreessen", "after": ",", "source": "git:bc19257"}
 {"start": 356.31, "pos": 5, "before": "是聯動在", "from": "拿", "to": "放", "after": "一些無薪", "source": "git:bc19257"}
 {"start": 873.73, "pos": 11, "before": "22這種", "from": "臨時", "to": "凌遲", "after": "盤也是一", "source": "git:bc19257"}
+{"start": 1374.65, "pos": 0, "before": "", "from": "艾謝", "to": "愛榭", "after": "克還是誰", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
+{"start": 1707.24, "pos": 15, "before": "列文在罵", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 1789.96, "pos": 0, "before": "", "from": "私生", "to": "資深", "after": "老股民哥", "source": "git:bc19257"}
 {"start": 1789.96, "pos": 5, "before": "深老股民", "from": "哥", "to": "老", "after": "爸說，", "source": "git:bc19257"}
 {"start": 1819.96, "pos": 2, "before": "就像", "from": "", "to": "股", "after": "海小魯哥", "source": "git:bc19257"}
 {"start": 2714.4, "pos": 7, "before": "波動率的", "from": "VXY", "to": " SVXY", "after": "來回抽差", "source": "git:bc19257"}
+{"start": 2754.02, "pos": 6, "before": "ARK的", "from": "產", "to": "散", "after": "戶，", "source": "qwen:qwen/qwen3.8-27b", "note": "產戶→散戶"}
+{"start": 2812.64, "pos": 3, "before": "你在跟", "from": "FedTel", "to": "Fat Tail", "after": "做一個對", "source": "qwen:qwen/qwen3.8-27b", "note": "FedTel→Fat Tail"}
 {"start": 2818.92, "pos": 2, "before": "你跟", "from": "FedTel", "to": "Fat Tail", "after": "對賭其實", "source": "git:bc19257"}
+{"start": 2932.48, "pos": 2, "before": "想跟", "from": "海", "to": "癌", "after": "大請教，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2941.56, "pos": 3, "before": "想請問", "from": "海", "to": "癌", "after": "大對於I", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2947.18, "pos": 5, "before": "後想請問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2954.02, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2954.76, "pos": 2, "before": "祝福", "from": "海", "to": "癌", "after": "大帶著臺", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 3167.31, "pos": 0, "before": "", "from": "4PE", "to": "Forward PE", "after": "或是一個", "source": "git:bc19257"}
 {"start": 3167.31, "pos": 14, "before": "或是一個", "from": "4PS", "to": "Forward PS", "after": "來估", "source": "git:bc19257"}
 {"start": 3169.51, "pos": 0, "before": "", "from": "4PE", "to": "Forward PE", "after": "來估的話", "source": "git:bc19257"}

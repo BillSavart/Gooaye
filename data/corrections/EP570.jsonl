@@ -4,16 +4,20 @@
 {"start": 144.82, "pos": 0, "before": "", "from": "Anapurna", "to": "Annapurna", "after": "設計出來", "source": "git:a4277a0"}
 {"start": 146.08, "pos": 6, "before": "後來走到", "from": "TSN", "to": "TSMC", "after": "這邊去做", "source": "git:a4277a0"}
 {"start": 149.9, "pos": 13, "before": "灣的一些", "from": "CCR", "to": "CCL", "after": "或者說P", "source": "git:a4277a0"}
+{"start": 161.14, "pos": 25, "before": "WS以及", "from": "Anapurna", "to": "Annapurna", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
 {"start": 211.5, "pos": 2, "before": "就是", "from": "辟邪", "to": "碧血", "after": "狂殺2的", "source": "git:a4277a0"}
 {"start": 443.46, "pos": 9, "before": "玩的什麼", "from": "三三原生", "to": "33號遠征", "after": "隊啊，", "source": "git:a4277a0"}
 {"start": 566.26, "pos": 1, "before": "在", "from": "新", "to": "興", "after": "櫃這邊呢", "source": "git:a4277a0"}
 {"start": 567.26, "pos": 7, "before": "各式的鬼", "from": "谷", "to": "股", "after": "跑出來喔", "source": "git:a4277a0"}
+{"start": 571.64, "pos": 5, "before": "有注意到", "from": "新", "to": "興", "after": "櫃有些蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 582.26, "pos": 0, "before": "", "from": "新", "to": "興", "after": "櫃谷的一", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 633.58, "pos": 7, "before": "一個什麼", "from": "sell it man,", "to": "Sell in May and", "after": "", "source": "git:a4277a0"}
 {"start": 691.76, "pos": 9, "before": "那個仙人", "from": "植入", "to": "指路", "after": "那個角會", "source": "git:a4277a0"}
 {"start": 1190.06, "pos": 8, "before": "致會有些", "from": "deep", "to": "dip", "after": "的產生，", "source": "git:a4277a0"}
 {"start": 1282.54, "pos": 3, "before": "它在功", "from": "力", "to": "率", "after": "半導體，", "source": "git:a4277a0"}
 {"start": 1283.86, "pos": 0, "before": "", "from": "持有", "to": "車用", "after": "零組件這", "source": "git:a4277a0"}
 {"start": 1322.2, "pos": 6, "before": "然在一些", "from": "IDN", "to": "IDM", "after": "這邊，", "source": "git:a4277a0"}
+{"start": 1369.78, "pos": 5, "before": "是我覺得", "from": "Robotex", "to": "Robotaxi", "after": "目前看起", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1398.52, "pos": 14, "before": "l X ", "from": "Plate", "to": "Plaid", "after": ",", "source": "git:a4277a0"}
 {"start": 1477.84, "pos": 5, "before": "說可能像", "from": "vamo", "to": "Waymo", "after": "是用很多", "source": "git:a4277a0"}
 {"start": 1528.31, "pos": 11, "before": "l X ", "from": "Play", "to": "Plaid", "after": "的話，", "source": "git:a4277a0"}
@@ -21,8 +25,11 @@
 {"start": 1642.61, "pos": 13, "before": "l X ", "from": "Play", "to": "Plaid", "after": "可能大概", "source": "git:a4277a0"}
 {"start": 1753.83, "pos": 0, "before": "", "from": "回答費", "to": "輝達新", "after": "高高，", "source": "git:a4277a0"}
 {"start": 1755.15, "pos": 16, "before": "直聽您提", "from": "回答", "to": "輝達", "after": "，", "source": "git:a4277a0"}
+{"start": 2342.34, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "分享跟美", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2358.1, "pos": 13, "before": "ing ", "from": "The", "to": "in the", "after": " Nam", "source": "git:a4277a0"}
 {"start": 2369.96, "pos": 2, "before": "就跟", "from": "拖音", "to": "托嬰", "after": "中心很像", "source": "git:a4277a0"}
+{"start": 2488.6, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2489.38, "pos": 9, "before": "2號準備", "from": "受", "to": "碩", "after": "班口試，", "source": "git:a4277a0"}
+{"start": 2491.68, "pos": 6, "before": "可以獲得", "from": "挨", "to": "癌", "after": "大祝福，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2498.6, "pos": 6, "before": "希望你的", "from": "受", "to": "碩", "after": "班口試順", "source": "git:a4277a0"}
 {"start": 2563.14, "pos": 6, "before": "來也有送", "from": "投影", "to": "托嬰", "after": "中心，", "source": "git:a4277a0"}

@@ -7,5 +7,11 @@
 {"start": 1281.76, "pos": 8, "before": "去跟那個", "from": "星", "to": "鈊", "after": "象嘛，", "source": "git:bc19257"}
 {"start": 1322.98, "pos": 0, "before": "", "from": "Monique Poplight", "to": "Mohnish Pabrai", "after": "幹你給我", "source": "git:bc19257"}
 {"start": 1472.5, "pos": 4, "before": "就是卡米", "from": "第二點零", "to": "地 2.0", "after": "，", "source": "git:bc19257"}
+{"start": 1692.52, "pos": 8, "before": "20%的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 2209.16, "pos": 10, "before": "ack ", "from": "Age", "to": "Edge", "after": ",", "source": "git:bc19257"}
+{"start": 2598.3, "pos": 9, "before": "提到希望", "from": "AIDA", "to": "癌大", "after": "可以宣傳", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 2608.0, "pos": 6, "before": "感謝當時", "from": "AIDA", "to": "癌大", "after": "的分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2779.97, "pos": 8, "before": "幾個什麼", "from": "Maurice Chung", "to": "Morris Chang", "after": "的演講，", "source": "git:bc19257"}
+{"start": 2863.59, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "無私的分", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2970.13, "pos": 8, "before": "個免費的", "from": "架頭", "to": "價投", "after": "派的投資", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 2977.45, "pos": 17, "before": "還不錯的", "from": "架頭", "to": "價投", "after": "基本知識", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}

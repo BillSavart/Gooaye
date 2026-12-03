@@ -5,8 +5,16 @@
 {"start": 843.43, "pos": 2, "before": "那像", "from": "元柏", "to": "遠百", "after": "呢，", "source": "git:bc19257"}
 {"start": 844.73, "pos": 0, "before": "", "from": "元柏", "to": "遠百", "after": "可能在台", "source": "git:bc19257"}
 {"start": 921.43, "pos": 0, "before": "", "from": "Tech2", "to": "Take-Two", "after": " Int", "source": "git:bc19257"}
+{"start": 1202.13, "pos": 6, "before": "可以買地", "from": "寶", "to": "堡", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "地寶→帝寶"}
 {"start": 1249.27, "pos": 8, "before": "一款叫做", "from": "避", "to": "碧", "after": "血狂殺，", "source": "git:bc19257"}
+{"start": 1259.71, "pos": 0, "before": "", "from": "避", "to": "碧", "after": "血狂殺有", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
+{"start": 1267.87, "pos": 0, "before": "", "from": "避", "to": "碧", "after": "血狂殺裡", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
+{"start": 1275.39, "pos": 1, "before": "在", "from": "避", "to": "碧", "after": "血狂殺就", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
 {"start": 1480.13, "pos": 2, "before": "就是", "from": "OTGRY", "to": "OTGLY", "after": ",", "source": "git:bc19257"}
 {"start": 1605.51, "pos": 2, "before": "想問", "from": "AIDA", "to": "艾大", "after": "一個困擾", "source": "git:bc19257"}
+{"start": 1897.24, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "的投資觀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 1904.1, "pos": 2, "before": "那問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1953.74, "pos": 6, "before": "只有做原", "from": "項", "to": "相", "after": "，", "source": "git:bc19257"}
+{"start": 2393.77, "pos": 3, "before": "默默聽", "from": "海", "to": "癌", "after": "大一年多", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2399.27, "pos": 11, "before": "基金追高", "from": "藥燈", "to": "耀登", "after": "，", "source": "git:bc19257"}
+{"start": 2409.23, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}

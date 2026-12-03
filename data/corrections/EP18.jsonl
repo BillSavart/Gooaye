@@ -12,3 +12,5 @@
 {"start": 1219.35, "pos": 5, "before": "超喜歡看", "from": "果凍", "to": "國動", "after": "的，統神", "source": "git:bc19257"}
 {"start": 1365.35, "pos": 39, "before": "去好像是", "from": "89", "to": "八、九", "after": "年，我記", "source": "git:bc19257"}
 {"start": 1448.8, "pos": 7, "before": "跑去買蘋", "from": "蓋", "to": "概", "after": "股，", "source": "git:bc19257"}
+{"start": 1474.34, "pos": 1, "before": "蘋", "from": "蓋", "to": "概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "蘋蓋→蘋概"}
+{"start": 1475.08, "pos": 30, "before": "你講的蘋", "from": "蓋", "to": "概", "after": "股，其實", "source": "qwen:qwen/qwen3.8-27b", "note": "蘋蓋→蘋概"}
