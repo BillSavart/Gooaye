@@ -23,6 +23,7 @@ CLI (needs LM Studio serving the model; check ``nvidia-smi`` first, the GPU is s
     python -m src.qwen_judge run --dry-run           # how many occurrences are in scope
     python -m src.qwen_judge run                     # resumable; appends to the queue file
     python -m src.qwen_judge run --hints --pair AIDA=癌大   # new pairs, glosses from the start
+    python -m src.qwen_judge run --hints --lexicon likely   # company sound-alikes (src.lexicon match)
     python -m src.qwen_judge recheck --dry-run       # kept/unsure answers to re-ask; hint coverage
     python -m src.qwen_judge recheck                 # resumable; writes qwen_judgments_hinted.jsonl
 """
@@ -68,6 +69,7 @@ VALIDATION = "qwen_validation.jsonl"
 VALIDATION_HINTED = "qwen_validation_hinted.jsonl"
 HINTS = "qwen_hints.json"
 REVIEW = "qwen_review.json"
+LEXICON = "lexicon.jsonl"
 
 
 @dataclass
@@ -106,6 +108,42 @@ def load_pairs(queue_dir: Path, extra: Sequence[str]) -> dict[tuple[str, str], i
             raise SystemExit(f"--pair expects K=V, got {item!r}")
         pairs[(k, v)] = max(fixed.get((k, v), 0), 1)
     return {p: n for p, n in pairs.items() if p[0].strip() and p[0] != p[1]}
+
+
+def load_lexicon(
+    queue_dir: Path, tiers: Sequence[str], min_support: int
+) -> tuple[dict[tuple[str, str], int], dict[tuple[str, str], set[str]], dict[str, str]]:
+    """Sound-alike pairs from ``src.lexicon`` (handoff step 3): (pairs -> priority, episode limits, glosses).
+
+    ``likely`` pairs are judged everywhere. Other tiers are judged only in the episodes whose report
+    names the company (``supported_eps``), and only with at least ``min_support`` of them: 回答 is
+    an everyday word, so it is worth asking about only where 輝達 is being discussed."""
+    pairs: dict[tuple[str, str], int] = {}
+    only: dict[tuple[str, str], set[str]] = {}
+    glosses: dict[str, str] = {}
+    for line in (queue_dir / LEXICON).read_text(encoding="utf-8").splitlines():
+        row = json.loads(line)
+        if row["tier"] not in tiers:
+            continue
+        pair = (row["from"], row["to"])
+        if row["tier"] != "likely":
+            if len(row["supported_eps"]) < min_support:
+                continue
+            only[pair] = set(row["supported_eps"])
+        pairs[pair] = len(row["supported_eps"])
+        if row.get("about"):
+            glosses.setdefault(row["to"], row["about"])
+    return pairs, only, glosses
+
+
+def within_limits(units: list[Unit], only: dict[tuple[str, str], set[str]]) -> list[Unit]:
+    """Drop units whose every pair is limited to other episodes."""
+    kept = []
+    for unit in units:
+        limits = [only.get(tuple(p.split("→", 1))) for p in unit.pairs]  # type: ignore[arg-type]
+        if any(lim is None or unit.ep in lim for lim in limits):
+            kept.append(unit)
+    return kept
 
 
 def core_bounds(k: str, v: str) -> tuple[int, int]:
@@ -542,6 +580,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--pair", action="append", default=[], help="extra K=V pair to judge (repeatable)")
+    parser.add_argument(
+        "--lexicon", default="", help="run: judge src.lexicon pairs of these tiers (likely / likely,review) instead"
+    )
+    parser.add_argument("--min-support", type=int, default=2, help="--lexicon: supported episodes a review pair needs")
     parser.add_argument("--dry-run", action="store_true", help="only count what is in scope")
     parser.add_argument("--limit", type=int, default=None, help="ask at most this many this time (resumable)")
     parser.add_argument(
@@ -580,11 +622,19 @@ def main(argv: Sequence[str] | None = None) -> int:
         out = args.out or queue_dir / (HINTED if args.command == "recheck" else VALIDATION_HINTED)
     else:
         pairs = load_pairs(queue_dir, args.pair)
+        limits: dict[tuple[str, str], set[str]] = {}
+        lexicon_glosses: dict[str, str] = {}
+        if args.lexicon:
+            # only the lexicon pairs (and --pair): the mined ones are judged already
+            pairs = {p: n for p, n in pairs.items() if f"{p[0]}={p[1]}" in args.pair}
+            lex_pairs, limits, lexicon_glosses = load_lexicon(queue_dir, args.lexicon.split(","), args.min_support)
+            pairs.update(lex_pairs)
         corpus = Corpus(args.transcripts_dir)
         if args.command == "run":
-            units = occurrence_units(corpus, pairs)
+            units = within_limits(occurrence_units(corpus, pairs), limits)
             if args.hints:
                 glosses, tickers = load_hints(queue_dir / HINTS), load_report_tickers(args.reports_dir)
+                glosses = {**lexicon_glosses, **glosses}
                 for unit in units:
                     unit.hints = hints_for(unit, glosses, tickers)
             out = args.out or queue_dir / JUDGMENTS

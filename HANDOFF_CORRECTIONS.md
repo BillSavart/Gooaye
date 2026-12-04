@@ -246,8 +246,9 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
      - 「愛大家一家平安」「來大家」大多是 ASR 把「癌大」後面多聽一個「家」，改成「癌大家」雖然多一個字但意思對了；早期聽眾叫「股癌大」（股來大、鼓來大大），改完是「股癌大」，正確
    - **套用**：`apply --write` 寫入 3,487 處（5,897 處上一輪已套用、121 stale），`rebuild` 改到 573 集，`rebuild --check`：18,195 筆全部套上、0 conflict；pytest 61 passed
    - **修了 `apply` 重跑的 bug**：新字包含舊字而且在段尾時（`Upstar→Upstart`），舊字還是比對得到，第二次 `apply` 會變成 `Upstartt`。現在先檢查答案是否已經在原位，是就算 `already`（`test_apply_twice_does_not_reapply_an_answer_that_extends_the_old_text`）。這輪寫入前就發現了，逐字稿裡沒有 `Upstartt`
-5. **問使用者後再 commit 和 push**。第一輪已在 `6125eec` 推上去；第 4b 輪（`qwen_judgments.jsonl` 新增的 3,904 列、`qwen_review.json`、`data/corrections/EP*.jsonl`、重建後的逐字稿、`run --hints` 和 `apply` 的修正）還沒進版控。push 到 `main` 會觸發 GitHub Pages 重新部署
-6. 第 2 步完成後，依序接第 4 步（評估基準）→ 第 3 步（詞庫加拼音）→ 第 5 步 → 第 6 步
+5. **commit 和 push**：✅ 第一輪 `6125eec`、第 4b 輪 `47a4467`（2026-12-04）
+5b. **CrowdStrike**（2026-12-04，使用者提示「最近很多的錯誤是 crowdstrike」）：逐處看過上下文後改了 16 集 41 處（`source: user`）：CrossTrade（EP472 停機事件那集 13 處）、CrossStrike、CloudStrike、Cross Strike、Cross-Strike、CrossRide、CrossTrial、Crawl Strike、Cross track，以及 EP659 軟體股清單裡的 Crossfire。沒改：EP537 全大寫的 `CROWDSTRIKE`（那段整串都是大寫代號）、EP399 `Cross-Tracking`、EP405 `Crowd Work`、EP605 `Crovo`（意思不明）。2024 年以後的轉錄提示詞加了 CrowdStrike、Cloudflare（熱詞本來就有）。`rebuild --check`：18,235 筆、0 conflict
+6. 使用者不想人工校對，所以跳過第 4 步、先做第 3 步（2026-12-04）→ 第 5 步 → 第 6 步；第 4 步等有空再補
 
 **之後可以擴大的範圍**：審核分級裡 `review` 的候選（例如 `AIDA/愛大→癌大`、`CPU→CPO`、`回答→輝達`、`Code→Call`），出現在 3 集以上的有 298 組，常見詞出現次數很多（例如「回答」1,081 處），全部跑大約要幾十個小時。要跑的話用 `--pair K=V` 逐組加入，或者在 `load_pairs` 加一個門檻
 
@@ -297,6 +298,24 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
 5. 輸出候選清單給使用者看，附上每條規則會改到的地方的前後文範例。使用者確認後寫進 glossary → `rebuild` → 再寫一個 `prune` 指令，把狀態變成 `already` 的多餘修正清掉
 
 ### 第 3 步：外部詞庫加拼音比對（CPU，產出待審清單，先不自動套用）
+
+**實作（2026-12-04）**：`src/lexicon.py`，只產出待判清單，修正一樣走 Qwen → Claude 抽查 → `apply`
+
+- **詞庫**：`python -I -X utf8 src/lexicon.py fetch` 再 `build`（只用標準函式庫，所以能在隔離模式解析下載檔），產生 `data/lexicon/companies.json`（進版控；原始下載在 `data/lexicon/raw/`，已 gitignore）
+  - 台股：證交所 `t187ap03_L` 1,098 家 + 櫃買 `mopsfin_t187ap03_O` 900 家；簡稱的 `-KY`、`*`、`-創` 會去掉（貿聯-KY → 貿聯）
+  - 美股：SEC 的 `company_tickers.json` 要求在 User-Agent 放聯絡信箱（403），不放個人資料，所以改用 Nasdaq Trader 的 `nasdaqlisted.txt`／`otherlisted.txt`：5,894 家，大小寫也是對的（CrowdStrike）。ETF、權證、特別股不收，ETF 代號另外記著用來排除
+- **比對**：`python -m src.lexicon match`（約 4 分半）→ `data/corrections/queue/lexicon.jsonl`
+  - 中文：2–4 字的視窗，不看聲調的拼音和台股簡稱或已知詞相同，並合併台灣口音的 zh/z、ch/c、sh/s、eng/en、ing/in
+  - 英文：1–3 個字的片語，拼字加粗略的子音鍵和「這集報告提到的」美股名稱相近（`spelling_score ≥ 0.72`）
+  - 排除：切到常用詞中間的位置（為什|麼→威盛、你們|公司→孟恭，用 jieba 斷詞判斷）、只差 臺/台 的寫法、本身包含正確名稱的片語（Agentic AI、CoWoS-S）、股票或 ETF 代號本身（MRVL、ARKW）
+  - 證據是**這集的報告有沒有提到那家公司**；沒有任何報告佐證的組合直接丟掉。分層：`likely`（至少 2 集有佐證、大多出現在有佐證的集數、錯字本身罕見 zipf < 3）、`review`（錯字是一般詞 zipf < 4，或以前人工修過）、`common`（日常用語，只留參考不送 Qwen）
+- **送 Qwen**：`qwen_judge run --hints --lexicon likely` 判全部出現位置；`--lexicon review` 只判報告有提到那家公司的集數，而且至少 2 集（`--min-support`）。題目會附上公司說明（「台股上市公司 6669 緯穎科技服務股份有限公司」）和這集報告列的標的
+- **第一次比對結果（2026-12-04）**：1,198 組。likely 172 組、1,452 處；review 952 組，其中有報告佐證、而且至少 2 集的 182 組、2,520 處；common 74 組不送。likely 抽看品質不錯：臺子期→台指期、儲值股→處置股、市值型、茂聯→貿聯、文茂／穩茂→穩懋、Invidia→NVIDIA、Amthropic→Anthropic、PowerAuto Network→Palo Alto Networks、Plantier→Palantir、Cowas→CoWoS
+- **抽查時要特別看的誤報**：SOIC→ASIC（SoIC 是台積電真的技術）、CoPoS→CoWoS（CoPoS 也是真的）、EP120 的 Navidia（主持人在講自己怎麼念）、成份股→成分股（只是寫法不同）、Agentive→Agentic；review 的 回答→輝達（634 處）和 未來→蔚來（98 處）大多是一般詞
+- `qwen_hints.json` 補了 37 條說明（`_詞庫` 那段），沒有公司資料可附的正確詞都寫了，錯字本身也是常用詞的兩邊都寫。附上說明的題目：likely 1,351/1,452、review 2,378/2,520
+- **待做**：使用者在自己的終端機跑 `run --hints --lexicon likely`（約 1.5 小時）和 `--lexicon review`（約 2.5 小時），答案接在 `qwen_judgments.jsonl` 後面 → Claude 抽查、把要推翻的寫進 `qwen_review.json` → `apply --write` → `rebuild`
+
+原始規劃：
 
 1. 詞庫來源（都是公開資料，使用前先確認網址還有效）：
    - 證交所上市公司：TWSE OpenAPI `t187ap03_L`，或 `isin.twse.com.tw` 的 `C_public.jsp?strMode=2`
