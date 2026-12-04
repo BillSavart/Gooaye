@@ -14,6 +14,7 @@
 {"start": 1201.58, "pos": 4, "before": "他也不是", "from": "Eunice Co-Found", "to": "Earnings Call", "after": ",", "source": "git:a4277a0"}
 {"start": 1260.94, "pos": 3, "before": "就像是", "from": "BRAKON", "to": "Broadcom", "after": "一直給人", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; 是BRAKON→是Broadcom"}
 {"start": 1301.24, "pos": 4, "before": "不像一些", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1311.98, "pos": 8, "before": "西大家回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1519.69, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1566.73, "pos": 2, "before": "另外", "from": "愛", "to": "癌", "after": "大說會偷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1803.6, "pos": 8, "before": "你成為了", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

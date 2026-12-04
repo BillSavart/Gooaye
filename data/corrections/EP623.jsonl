@@ -19,6 +19,8 @@
 {"start": 1642.17, "pos": 0, "before": "", "from": "海外", "to": "航海", "after": "王沒有做", "source": "git:d43172a"}
 {"start": 1651.05, "pos": 5, "before": "為那時候", "from": "薩斯", "to": "SaaS ", "after": "之亂幹狂", "source": "git:d43172a"}
 {"start": 1693.67, "pos": 0, "before": "", "from": "COWAS", "to": "CoWoS", "after": "什麼那都", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 1722.79, "pos": 6, "before": "他各種回", "from": "答", "to": "檔", "after": "各種，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
+{"start": 1737.45, "pos": 10, "before": "麼大的回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1913.15, "pos": 10, "before": "口的那種", "from": "竹尾", "to": "主委", "after": "的衣服上", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 1963.63, "pos": 2, "before": "今年", "from": "每", "to": "美", "after": "股表現最", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1965.31, "pos": 10, "before": "全相關的", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}

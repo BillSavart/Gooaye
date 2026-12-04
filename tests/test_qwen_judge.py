@@ -19,6 +19,7 @@ from src.qwen_judge import (
     load_report_tickers,
     occurrence_units,
     prompt,
+    round_paths,
     validation_units,
 )
 from src.transcribe import Glossary, rebuild_transcript_files
@@ -211,6 +212,24 @@ def test_rechecked_answers_override_the_first_round_and_review_overrides_both(tm
         ("unsure", "微影"),
     ]
 
+
+
+def test_follow_up_rounds_replace_earlier_answers_in_name_order(tmp_path: Path) -> None:
+    first = [_judgment("回答", 0.0, 0, "", "大家", "回答"), _judgment("回答", 3.0, 2, "一個大", "", "回答")]
+    judgments, review = tmp_path / "j.jsonl", tmp_path / "r.json"
+    judgments.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in first), encoding="utf-8")
+    new_spot = _judgment("回答", 6.0, 0, "", "了", "回檔")
+    rounds = [tmp_path / "qwen_judgments_round_20261204-a.jsonl", tmp_path / "qwen_judgments_round_20261205-b.jsonl"]
+    rounds[0].write_text(
+        "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in (first[1] | {"answer": "輝達"}, new_spot)),
+        encoding="utf-8",
+    )
+    rounds[1].write_text(json.dumps(first[1] | {"answer": "回檔"}, ensure_ascii=False) + "\n", encoding="utf-8")
+    review.write_text(json.dumps({"overrides": {new_spot["id"]: "回答"}}, ensure_ascii=False), encoding="utf-8")
+    assert round_paths(tmp_path) == rounds
+    choices = final_choices(judgments, review, None, round_paths(tmp_path))
+    assert [answer for _, answer in choices.values()] == ["回答", "回檔", "回答"]
+    assert choices[first[1]["id"]][0]["first_answer"] == "輝達"
 
 def test_recheck_skips_answers_that_already_had_glosses() -> None:
     from src.qwen_judge import needs_recheck

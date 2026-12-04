@@ -10,6 +10,9 @@
 {"start": 1243.94, "pos": 2, "before": "就是", "from": "拾音", "to": "石英", "after": "布，", "source": "git:a4277a0"}
 {"start": 1901.28, "pos": 9, "before": "DE之前", "from": "AIDA", "to": "癌大", "after": "買了些遊", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1912.32, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "外型這麼", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2004.24, "pos": 9, "before": "就是要回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
+{"start": 2005.16, "pos": 7, "before": "覺得要回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
+{"start": 2005.92, "pos": 11, "before": "都不會回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 2044.0, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大祝全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2213.08, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 2387.26, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

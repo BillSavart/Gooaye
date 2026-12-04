@@ -248,7 +248,7 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
    - **修了 `apply` 重跑的 bug**：新字包含舊字而且在段尾時（`Upstar→Upstart`），舊字還是比對得到，第二次 `apply` 會變成 `Upstartt`。現在先檢查答案是否已經在原位，是就算 `already`（`test_apply_twice_does_not_reapply_an_answer_that_extends_the_old_text`）。這輪寫入前就發現了，逐字稿裡沒有 `Upstartt`
 5. **commit 和 push**：✅ 第一輪 `6125eec`、第 4b 輪 `47a4467`、CrowdStrike `cd1c336`、第 3 步工具與 Qwen 答案 `2f2018e`（2026-12-04）
 5b. **CrowdStrike**（2026-12-04，使用者提示「最近很多的錯誤是 crowdstrike」）：逐處看過上下文後改了 16 集 41 處（`source: user`）：CrossTrade（EP472 停機事件那集 13 處）、CrossStrike、CloudStrike、Cross Strike、Cross-Strike、CrossRide、CrossTrial、Crawl Strike、Cross track，以及 EP659 軟體股清單裡的 Crossfire。沒改：EP537 全大寫的 `CROWDSTRIKE`（那段整串都是大寫代號）、EP399 `Cross-Tracking`、EP405 `Crowd Work`、EP605 `Crovo`（意思不明）。2024 年以後的轉錄提示詞加了 CrowdStrike、Cloudflare（熱詞本來就有）。`rebuild --check`：18,235 筆、0 conflict
-6. 使用者不想人工校對，所以跳過第 4 步、先做第 3 步（2026-12-04，✅ 第一輪已套用，見第 3 步）→ 第 5 步 → 第 6 步；第 4 步等有空再補
+6. 使用者不想人工校對，所以跳過第 4 步、先做第 3 步（2026-12-04，✅ 第一輪和「回答／回檔」補問都已套用，見第 3 步）→ 第 5 步 → 第 6 步；第 4 步等有空再補
 
 **之後可以擴大的範圍**：審核分級裡 `review` 的候選（例如 `AIDA/愛大→癌大`、`CPU→CPO`、`回答→輝達`、`Code→Call`），出現在 3 集以上的有 298 組，常見詞出現次數很多（例如「回答」1,081 處），全部跑大約要幾十個小時。要跑的話用 `--pair K=V` 逐組加入，或者在 `load_pairs` 加一個門檻
 
@@ -319,7 +319,13 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
   - 「蟹夢工」4 處：同段的「夢工→孟恭」先套會變成「蟹孟恭」，所以那 4 個「夢工」設成保留，讓「蟹夢工→謝孟恭」生效
   - 「頂太風／點太風」7 處是鼎泰豐，Qwen 只能改【】裡的「太風」，另外用 `source: review` 整詞改
   - 套用：`apply --write` 寫入 3,085 處（另 23 處和同段答案重疊，結果相同，例如 生計／生計股），`rebuild --check`：21,318 筆全部套上、0 conflict；pytest 68 passed
-  - 沒處理：「回答」被 Qwen 保留的 496 處裡應該還有不少是「回檔」，不在這次的組合裡，之後可以另外問 `回答→回檔`
+- **補問「回答／回檔／輝達」（2026-12-04）**：第一輪只問「回答 or 輝達」，被保留的「回答」裡還有「回檔」。新增 `run --round NAME`：只重問 `--pair` 的組合（包含先前已經答過的位置），答案寫到 `qwen_judgments_round_NAME.jsonl`，套用時蓋過同 id 的舊答案（多輪依檔名排序，所以名稱用日期開頭），`qwen_review.json` 仍然最後決定。`qwen_hints.json` 補了「回檔」的說明
+  - 指令：`run --hints --round 20261204-huidang --pair 回答=回檔 --pair 回答=輝達`，976 題（0 error），約 1 小時
+  - Qwen 答：保留 933、回檔 15、輝達 27、1 題選了合併題的怪選項（EP296「回答回答」，等於保留）。Claude 看過全部 42 處「改」，保留的 933 處篩出沒有「回答一下／回答你／先回答…」這類搭配的 168 處和附近有股市用詞的 56 處逐筆看過，全部真的是「回答」
+  - `qwen_review.json` 新增 21 筆、改 2 筆（共 308）：答錯的 17 處設成保留（15 處輝達，例如「上面回答過了」「不太喜歡回答小型的標的」「AI 回答的東西」；2 處回檔）；上一輪的 9 筆保留仍然有效（7 處輝達、2 處回檔）；改成「回檔」的 6 處：EP588「從上次的回檔之後把指數部位賣出」（前一集 EP587 一直在講週三下殺的回檔，上一輪存疑先保留的就是這處）、EP648「等他稍微有回檔再跟大家聊」（原本設成保留，改掉）、EP596「股價劇烈震盪…蠻多東西大家回檔」、EP623「梭哈一支標的…各種回檔」、EP571 同一句後兩處「我一直覺得要回檔…到現在都不會回檔」
+  - 照 Qwen 的：回檔 11 處、輝達 2 處（EP364「發哥輝達合作」、EP717「對黃仁勳、輝達…調查」）
+  - 套用：`apply --write` 寫入 18 處，`rebuild --check`：21,336 筆全部套上、0 conflict；pytest 69 passed
+  - 存疑保留原字：EP497「你看，回答這個就是 overbooking」、EP718「把仁勳請回 回答 右手又舉起關稅大棒」、EP329「視為一包回答」，三個選項都不通，留給第 5 步
 
 原始規劃：
 

@@ -26,6 +26,12 @@ CLI (needs LM Studio serving the model; check ``nvidia-smi`` first, the GPU is s
     python -m src.qwen_judge run --hints --lexicon likely   # company sound-alikes (src.lexicon match)
     python -m src.qwen_judge recheck --dry-run       # kept/unsure answers to re-ask; hint coverage
     python -m src.qwen_judge recheck                 # resumable; writes qwen_judgments_hinted.jsonl
+    python -m src.qwen_judge run --hints --round 20261204-huidang --pair 回答=回檔 --pair 回答=輝達
+
+A follow-up round (``--round NAME``) asks only its ``--pair`` pairs again, including spots an earlier
+round already answered with other options (回答 was asked as 回答/輝達, then as 回答/回檔/輝達). Its
+answers go to ``qwen_judgments_round_NAME.jsonl`` and replace earlier answers with the same id; rounds
+apply in name order, so start names with the date. The human review still overrides everything.
 """
 
 from __future__ import annotations
@@ -70,6 +76,7 @@ VALIDATION_HINTED = "qwen_validation_hinted.jsonl"
 HINTS = "qwen_hints.json"
 REVIEW = "qwen_review.json"
 LEXICON = "lexicon.jsonl"
+ROUND_PREFIX = "qwen_judgments_round_"
 
 
 @dataclass
@@ -446,11 +453,20 @@ def judge(units: list[Unit], out_path: Path, url: str, model: str, workers: int,
     return counts
 
 
+def round_paths(queue_dir: Path) -> list[Path]:
+    """Follow-up rounds (``run --round``), in the order they apply."""
+    return sorted(queue_dir.glob(f"{ROUND_PREFIX}*.jsonl"))
+
+
 def final_choices(
-    judgments_path: Path, review_path: Path, hinted_path: Path | None = None
+    judgments_path: Path,
+    review_path: Path,
+    hinted_path: Path | None = None,
+    rounds: Sequence[Path] = (),
 ) -> dict[str, tuple[dict[str, Any], str]]:
     """id -> (judgment row, final answer). The re-asked answer with hints replaces the first one
-    (kept as ``first_answer``), and the human review overrides both."""
+    (kept as ``first_answer``), follow-up rounds replace both (and may add new spots), and the human
+    review overrides everything."""
     rows = {row["id"]: row for row in read_rows(judgments_path) if row["answer"] != "error"}
     for row in read_rows(hinted_path) if hinted_path else []:
         if row["answer"] == "error":
@@ -458,6 +474,12 @@ def final_choices(
         if row["id"] not in rows:
             raise SystemExit(f"re-asked id not in the first round: {row['id']}")
         rows[row["id"]] = {**row, "first_answer": rows[row["id"]]["answer"]}
+    for path in rounds:
+        for row in read_rows(path):
+            if row["answer"] == "error":
+                continue
+            earlier = rows.get(row["id"])
+            rows[row["id"]] = {**row, "first_answer": earlier["answer"]} if earlier else row
     overrides: dict[str, str] = {}
     if review_path.exists():
         overrides = json.loads(review_path.read_text(encoding="utf-8")).get("overrides", {})
@@ -474,6 +496,7 @@ def apply_judgments(
     corrections_dir: Path,
     write: bool,
     hinted_path: Path | None = None,
+    rounds: Sequence[Path] = (),
 ) -> int:
     """Turn reviewed "change" answers into overlay edits (source ``qwen:<model>``); rebuild separately.
 
@@ -481,7 +504,7 @@ def apply_judgments(
     from src.corrections import record_change, save_edits
 
     by_ep: dict[str, list[tuple[dict[str, Any], str]]] = defaultdict(list)
-    for row, answer in final_choices(judgments_path, review_path, hinted_path).values():
+    for row, answer in final_choices(judgments_path, review_path, hinted_path, rounds).values():
         if answer not in (row["old"], UNSURE):
             by_ep[row["ep"]].append((row, answer))
     totals: Counter = Counter()
@@ -584,6 +607,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         "--lexicon", default="", help="run: judge src.lexicon pairs of these tiers (likely / likely,review) instead"
     )
     parser.add_argument("--min-support", type=int, default=2, help="--lexicon: supported episodes a review pair needs")
+    parser.add_argument(
+        "--round", default="", help="run: a follow-up round: ask only --pair again, into qwen_judgments_round_NAME.jsonl"
+    )
     parser.add_argument("--dry-run", action="store_true", help="only count what is in scope")
     parser.add_argument("--limit", type=int, default=None, help="ask at most this many this time (resumable)")
     parser.add_argument(
@@ -598,6 +624,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--out", type=Path, default=None)
     parser.add_argument("--write", action="store_true", help="apply: save overlay edits (default: report only)")
     args = parser.parse_args(argv)
+    if args.round and not re.fullmatch(r"[\w.-]+", args.round):
+        parser.error("--round: letters, digits, '.', '-' and '_' only")
 
     queue_dir = args.corrections_dir / "queue" if args.corrections_dir != CORRECTIONS_DIR else QUEUE_DIR
     if args.command == "apply":
@@ -608,6 +636,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             args.corrections_dir,
             args.write,
             queue_dir / HINTED,
+            round_paths(queue_dir),
         )
     hinted = args.command == "recheck" or (args.command == "validate" and args.hints)
     if hinted:
@@ -624,9 +653,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         pairs = load_pairs(queue_dir, args.pair)
         limits: dict[tuple[str, str], set[str]] = {}
         lexicon_glosses: dict[str, str] = {}
-        if args.lexicon:
+        if args.lexicon or args.round:
             # only the lexicon pairs (and --pair): the mined ones are judged already
             pairs = {p: n for p, n in pairs.items() if f"{p[0]}={p[1]}" in args.pair}
+        if args.lexicon:
             lex_pairs, limits, lexicon_glosses = load_lexicon(queue_dir, args.lexicon.split(","), args.min_support)
             pairs.update(lex_pairs)
         corpus = Corpus(args.transcripts_dir)
@@ -637,7 +667,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                 glosses = {**lexicon_glosses, **glosses}
                 for unit in units:
                     unit.hints = hints_for(unit, glosses, tickers)
-            out = args.out or queue_dir / JUDGMENTS
+            out = args.out or queue_dir / (f"{ROUND_PREFIX}{args.round}.jsonl" if args.round else JUDGMENTS)
         else:
             units = validation_units(corpus, pairs, args.corrections_dir, args.sample, args.per_pair, args.seed)
             out = args.out or queue_dir / VALIDATION
