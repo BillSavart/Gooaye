@@ -8,6 +8,8 @@
 {"start": 1247.42, "pos": 14, "before": "了5年的", "from": "Kager", "to": "CAGR", "after": "是45%", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; Kager是→CAGR是; 的Kager→的CAGR"}
 {"start": 1260.52, "pos": 5, "before": "套它給的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 1278.56, "pos": 6, "before": "體營收的", "from": "Kager", "to": "CAGR", "after": "是給一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; Kager是→CAGR是; 的Kager→的CAGR"}
+{"start": 1389.02, "pos": 3, "before": "5年的", "from": "K格", "to": "CAGR", "after": "啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
+{"start": 1418.9, "pos": 10, "before": "的5年的", "from": "K格", "to": "CAGR", "after": "這麼高，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 1481.66, "pos": 8, "before": "是去針對", "from": "COWAS", "to": "CoWoS", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1487.08, "pos": 8, "before": "者去訪問", "from": "華人訊", "to": "黃仁勳", "after": "，", "source": "git:a4277a0"}
 {"start": 1497.1, "pos": 9, "before": "把東西從", "from": "COWAS", "to": "CoWoS", "after": " S,", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
@@ -15,6 +17,7 @@
 {"start": 1589.35, "pos": 15, "before": "I市場的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 1617.13, "pos": 22, "before": "樣的一個", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 一個Kager→一個CAGR; 個Kager→個CAGR"}
 {"start": 1756.72, "pos": 4, "before": "想問台灣", "from": "青年", "to": "氫能", "after": "有什麼營", "source": "git:a4277a0"}
+{"start": 1763.58, "pos": 6, "before": "我能夠跟", "from": "古來", "to": "股癌", "after": "一樣幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1765.62, "pos": 3, "before": "台灣的", "from": "青年", "to": "氫能", "after": "可能比較", "source": "git:a4277a0"}
 {"start": 1828.24, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1882.0, "pos": 0, "before": "", "from": "SAPNOTICA", "to": "Subnautica", "after": "戴耳機玩", "source": "git:a4277a0"}
@@ -22,7 +25,9 @@
 {"start": 2111.91, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2126.17, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大會不會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2136.31, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2889.22, "pos": 11, "before": "怎麼樣做", "from": "Longshore", "to": "Long-Short", "after": "呢？", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 2891.64, "pos": 2, "before": "做空", "from": "臺子棋", "to": "台指期", "after": "？", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
+{"start": 2895.26, "pos": 4, "before": "正要去做", "from": "Longshore", "to": "Long-Short", "after": "都會是以", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 2897.56, "pos": 4, "before": "不會去用", "from": "臺子棋", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
 {"start": 2898.46, "pos": 2, "before": "因為", "from": "臺子棋", "to": "台指期", "after": "你等於是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
 {"start": 2907.12, "pos": 7, "before": "貨不會是", "from": "臺子棋", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}

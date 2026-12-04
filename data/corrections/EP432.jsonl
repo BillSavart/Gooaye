@@ -1,9 +1,15 @@
 {"start": 40.64, "pos": 27, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
+{"start": 40.64, "pos": 51, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 353.66, "pos": 15, "before": "嘛，然後", "from": "秋口", "to": "Choco", "after": "又是他媽", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說; 秋口→Choco"}
+{"start": 353.66, "pos": 70, "before": "聽一下法", "from": "術", "to": "說", "after": "會。", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說; 秋口→Choco"}
+{"start": 647.78, "pos": 215, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面算是", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 677.78, "pos": 31, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，他", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 980.74, "pos": 2, "before": "應該", "from": "COWAS", "to": "CoWoS", "after": "這邊是順", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
 {"start": 980.74, "pos": 57, "before": "能本來在", "from": "COWAS", "to": "CoWoS", "after": "這邊，然", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
 {"start": 1682.16, "pos": 5, "before": "像說一個", "from": "G12", "to": "G42", "after": ",", "source": "git:bc19257"}
 {"start": 1775.56, "pos": 18, "before": "再做一波", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1778.84, "pos": 6, "before": "底誰會是", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1790.92, "pos": 15, "before": "va或是", "from": "Crawlweave", "to": "CoreWeave", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Crawlweave→CoreWeave"}
 {"start": 1837.34, "pos": 8, "before": "妒為什麼", "from": "愛", "to": "癌", "after": "大跟我一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1847.62, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大還是繼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1919.78, "pos": 16, "before": "非常喜歡", "from": "揮打", "to": "輝達", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -16,8 +22,14 @@
 {"start": 2733.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2733.72, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大感覺的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2742.74, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大每次要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2846.04, "pos": 5, "before": "285是", "from": "奇蹟", "to": "啟碁", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
+{"start": 2847.52, "pos": 5, "before": "388中", "from": "雷", "to": "磊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中雷→中磊"}
+{"start": 2848.48, "pos": 1, "before": "中", "from": "雷跟奇蹟", "to": "磊跟啟碁", "after": "比的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "中雷→中磊; 奇蹟→啟碁"}
+{"start": 2849.84, "pos": 6, "before": "較喜歡中", "from": "雷", "to": "磊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中雷→中磊"}
+{"start": 2850.62, "pos": 6, "before": "579是", "from": "炎陽", "to": "研揚", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "炎陽→研揚"}
 {"start": 2852.1, "pos": 5, "before": "166是", "from": "零", "to": "凌", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "零華→凌華"}
 {"start": 2852.94, "pos": 5, "before": "395是", "from": "炎", "to": "研", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "炎華→研華"}
 {"start": 2855.04, "pos": 0, "before": "", "from": "炎", "to": "研", "after": "華就裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "炎華→研華"}
+{"start": 2856.84, "pos": 0, "before": "", "from": "炎陽", "to": "研揚", "after": "最近有在", "source": "qwen:qwen/qwen3.8-27b", "note": "炎陽→研揚"}
 {"start": 2859.56, "pos": 0, "before": "", "from": "零", "to": "凌", "after": "華就是比", "source": "qwen:qwen/qwen3.8-27b", "note": "零華→凌華"}
 {"start": 2955.16, "pos": 7, "before": "就看到像", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}

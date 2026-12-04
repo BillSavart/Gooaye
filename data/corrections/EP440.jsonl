@@ -1,8 +1,19 @@
 {"start": 668.21, "pos": 16, "before": "近在那個", "from": "FREZ", "to": "Threads", "after": "上面就看", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面"}
+{"start": 923.35, "pos": 1, "before": "就", "from": "新", "to": "欣", "after": "興景碩跟", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興"}
+{"start": 951.73, "pos": 7, "before": "場健康的", "from": "K格", "to": "CAGR", "after": "又可以被", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
+{"start": 1002.25, "pos": 43, "before": "可能在法", "from": "術", "to": "說", "after": "會裡面看", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1042.21, "pos": 4, "before": "最近的信", "from": "華", "to": "驊", "after": "其實就是", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
+{"start": 1166.09, "pos": 9, "before": "幾顆一個", "from": "RAC", "to": "Rack", "after": "，然後現", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
+{"start": 1166.09, "pos": 28, "before": "幾顆一個", "from": "RAC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
+{"start": 1230.55, "pos": 8, "before": "我們聊到", "from": "Marvel", "to": "Marvell", "after": "跟博通的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1243.71, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "只回到7", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1356.57, "pos": 32, "before": "一個就是", "from": "四星", "to": "世芯", "after": "3661", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
+{"start": 1356.57, "pos": 48, "before": "一個就是", "from": "Marvel", "to": "Marvell", "after": "，然後另", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell; 四星→世芯"}
+{"start": 1376.95, "pos": 17, "before": "是台灣世", "from": "行", "to": "芯", "after": "啦", "source": "qwen:qwen/qwen3.8-27b", "note": "世行→世芯"}
+{"start": 1400.99, "pos": 1, "before": "世", "from": "行", "to": "芯", "after": "可能是最", "source": "qwen:qwen/qwen3.8-27b", "note": "世行→世芯"}
 {"start": 1486.79, "pos": 34, "before": "又是採用", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1498.01, "pos": 17, "before": "片去生產", "from": "Cowas", "to": "CoWoS", "after": "，一樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1498.01, "pos": 12, "before": "是幫微軟", "from": "頭", "to": "投", "after": "片去生產", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS; 頭片→投片"}
 {"start": 1632.9, "pos": 0, "before": "", "from": "五分", "to": "", "after": "母親永和", "source": "git:bc19257"}
 {"start": 2091.69, "pos": 12, "before": "了，感謝", "from": "AIDA", "to": "癌大", "after": "每週分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2091.69, "pos": 24, "before": "內容，藉", "from": "AIDA", "to": "癌大", "after": "金口祝3", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
@@ -19,6 +30,7 @@
 {"start": 2700.47, "pos": 14, "before": "再講說宏", "from": "傑", "to": "捷", "after": "科", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
 {"start": 2702.91, "pos": 1, "before": "跟", "from": "文貌", "to": "穩懋", "after": "，其實我", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科; 文貌→穩懋; 文貌，→穩懋，"}
 {"start": 2702.91, "pos": 39, "before": "說就是宏", "from": "傑", "to": "捷", "after": "科吃到了", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科; 文貌→穩懋; 文貌，→穩懋，"}
+{"start": 2709.55, "pos": 6, "before": "現在可能", "from": "加", "to": "稼", "after": "動率是買", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 2713.15, "pos": 4, "before": "狀況是比", "from": "文貌", "to": "穩懋", "after": "好一點，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2713.15, "pos": 16, "before": "還是相信", "from": "文貌", "to": "穩懋", "after": "在後面是", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2790.23, "pos": 5, "before": "望有幸請", "from": "挨", "to": "癌", "after": "大來嘗鮮", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

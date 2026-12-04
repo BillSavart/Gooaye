@@ -1,5 +1,6 @@
 {"start": 186.46, "pos": 3, "before": "是那個", "from": "Magzilla", "to": "Mechazilla", "after": "，就是最", "source": "git:d43172a"}
 {"start": 327.88, "pos": 14, "before": "去走那種", "from": "NPA", "to": "NPI", "after": ",", "source": "git:d43172a"}
+{"start": 556.6, "pos": 11, "before": "&A跟法", "from": "術", "to": "說", "after": "會的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 670.38, "pos": 6, "before": "tel的", "from": "e-MIB-T", "to": "EMIB-T", "after": ",", "source": "git:d43172a"}
 {"start": 671.68, "pos": 3, "before": "那這個", "from": "e-MIB-T", "to": "EMIB-T", "after": "如果說有", "source": "git:d43172a"}
 {"start": 819.15, "pos": 9, "before": "我的這個", "from": "禁止", "to": "淨值", "after": "呢，", "source": "git:d43172a"}
@@ -10,7 +11,13 @@
 {"start": 1032.2, "pos": 18, "before": "edo跟", "from": "Strat", "to": "Astera", "after": " Lab", "source": "git:d43172a"}
 {"start": 1126.68, "pos": 3, "before": "欸這個", "from": "KVCASH", "to": "KV Cache", "after": "用少一點", "source": "git:d43172a"}
 {"start": 1128.38, "pos": 6, "before": "這個就是", "from": "GFM", "to": "Jevons", "after": " Par", "source": "git:d43172a"}
+{"start": 1219.1, "pos": 7, "before": "一下那個", "from": "XOXX", "to": "SOXX", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "XOXX→SOXX"}
+{"start": 1223.98, "pos": 9, "before": "一些什麼", "from": "CPU", "to": "CPO", "after": "或是AS", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1335.62, "pos": 2, "before": "那個", "from": "P1", "to": "PE", "after": "在修的時", "source": "git:d43172a"}
+{"start": 1373.68, "pos": 6, "before": "些人會用", "from": "4P", "to": "Forward P/E", "after": "去看，", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
+{"start": 1375.58, "pos": 4, "before": "但我覺得", "from": "4P", "to": "Forward P/E", "after": "反而不是", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
+{"start": 1429.12, "pos": 17, "before": "CC在法", "from": "術", "to": "說", "after": "會裡面所", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 1487.05, "pos": 0, "before": "", "from": "波仙", "to": "玻纖", "after": "布，", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙布→玻纖布"}
 {"start": 1512.29, "pos": 10, "before": "個平均的", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:d43172a"}
 {"start": 1547.05, "pos": 7, "before": "以去把P", "from": "", "to": "/E", "after": " Rat", "source": "git:d43172a"}
 {"start": 1643.63, "pos": 2, "before": "那個", "from": "JODON", "to": "Drawdown", "after": "都是在5", "source": "git:d43172a"}

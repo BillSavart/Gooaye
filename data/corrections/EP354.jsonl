@@ -1,5 +1,6 @@
 {"start": 26.28, "pos": 14, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:bc19257"}
 {"start": 37.26, "pos": 20, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
+{"start": 37.26, "pos": 44, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，購買兩", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 243.84, "pos": 4, "before": "我放小鬼", "from": "谷", "to": "股", "after": "，那我也", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 243.84, "pos": 39, "before": "期，我放", "from": "臺子", "to": "台指", "after": "期。", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 臺子期→台指期; 鬼谷→鬼股"}
 {"start": 250.02, "pos": 19, "before": "導體期跟", "from": "臺子", "to": "台指", "after": "期還是帶", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
@@ -22,13 +23,29 @@
 {"start": 765.44, "pos": 8, "before": "面就會回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 804.12, "pos": 9, "before": "提到說在", "from": "COWAS", "to": "CoWoS", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
 {"start": 865.34, "pos": 15, "before": "公司叫做", "from": "佳", "to": "嘉", "after": "澤353", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
+{"start": 936.48, "pos": 9, "before": "部位是有", "from": "加責", "to": "嘉澤", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "加責→嘉澤"}
+{"start": 949.42, "pos": 2, "before": "因為", "from": "加責", "to": "嘉澤", "after": "本身估值", "source": "qwen:qwen/qwen3.8-27b", "note": "加責→嘉澤"}
 {"start": 1017.5, "pos": 4, "before": "所以像是", "from": "佳", "to": "嘉", "after": "澤這種在", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
+{"start": 1050.24, "pos": 6, "before": "一隻標的", "from": "姓華", "to": "信驊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "姓華→信驊"}
+{"start": 1051.92, "pos": 0, "before": "", "from": "姓華", "to": "信驊", "after": "他的BM", "source": "qwen:qwen/qwen3.8-27b", "note": "姓華→信驊"}
+{"start": 1096.67, "pos": 6, "before": "就是你的", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
+{"start": 1138.45, "pos": 5, "before": "除了這個", "from": "性華", "to": "信驊", "after": "之外，", "source": "qwen:qwen/qwen3.8-27b", "note": "性華→信驊"}
+{"start": 1293.27, "pos": 4, "before": "這一點跟", "from": "Marvel", "to": "Marvell", "after": "給出來的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1336.1, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1416.73, "pos": 3, "before": "在注意", "from": "Marvel", "to": "Marvell", "after": "跟博通的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1428.08, "pos": 14, "before": "在討論說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:bc19257"}
+{"start": 1440.92, "pos": 9, "before": "的一些法", "from": "術", "to": "說", "after": "會資料跟", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 1482.24, "pos": 2, "before": "所以", "from": "CPU", "to": "CPO", "after": "的道理是", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1501.5, "pos": 2, "before": "所以", "from": "CPU", "to": "CPO", "after": "可能要稍", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1634.14, "pos": 7, "before": "雅我女婿", "from": "古愛", "to": "股癌", "after": "我親家，", "source": "qwen:qwen/qwen3.8-27b", "note": "古愛→股癌"}
 {"start": 1805.92, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好久不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1818.68, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1848.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大平常會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2282.57, "pos": 6, "before": "心壓到華", "from": "服", "to": "孚", "after": "就一路3", "source": "qwen:qwen/qwen3.8-27b", "note": "華服→華孚"}
+{"start": 2290.65, "pos": 3, "before": "也希望", "from": "秋口", "to": "Choco", "after": "不要亂叫", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2292.49, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大事事順", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2298.63, "pos": 5, "before": "個壓到華", "from": "服", "to": "孚", "after": "的蠻爽的", "source": "qwen:qwen/qwen3.8-27b", "note": "華服→華孚"}
+{"start": 2300.39, "pos": 1, "before": "華", "from": "服", "to": "孚", "after": "就是等那", "source": "qwen:qwen/qwen3.8-27b", "note": "華服→華孚"}
 {"start": 2383.58, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": " Cor", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2399.46, "pos": 0, "before": "", "from": "星星", "to": "欣興", "after": "直接他媽", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 2400.88, "pos": 7, "before": "接跑去拉", "from": "劍頂", "to": "健鼎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "劍頂→健鼎"}
@@ -36,6 +53,7 @@
 {"start": 2452.7, "pos": 0, "before": "", "from": "靜默式的夜", "to": "浸沒式液", "after": "冷，", "source": "git:bc19257"}
 {"start": 2559.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大美極結", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2562.24, "pos": 5, "before": "是從EP", "from": "往", "to": "網", "after": "飛往天上", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}
+{"start": 2573.0, "pos": 0, "before": "", "from": "全職", "to": "權值", "after": "股像是A", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2784.1, "pos": 2, "before": "請問", "from": "每", "to": "美", "after": "股指數投", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2812.14, "pos": 4, "before": "那另外請", "from": "AIDA", "to": "癌大", "after": "幫我跟誤", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2816.26, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

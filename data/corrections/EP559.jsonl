@@ -5,6 +5,7 @@
 {"start": 253.32, "pos": 17, "before": "就是他媽", "from": "賣", "to": "麥", "after": "帥橋啊，", "source": "git:a4277a0"}
 {"start": 470.68, "pos": 5, "before": "後越大的", "from": "HPM", "to": "HBM", "after": "的容量，", "source": "git:a4277a0"}
 {"start": 479.04, "pos": 20, "before": "l，或是", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip"}
+{"start": 479.04, "pos": 11, "before": "Tek,", "from": "Marvel", "to": "Marvell", "after": "，或是A", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip; Marvel→Marvell"}
 {"start": 570.8, "pos": 0, "before": "", "from": "Lchip", "to": "Alchip", "after": ",", "source": "git:a4277a0"}
 {"start": 575.42, "pos": 0, "before": "", "from": "Lchip", "to": "Alchip", "after": "跟Med", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 589.4, "pos": 4, "before": "應該還是", "from": "BRAKON", "to": "Broadcom", "after": "這邊做，", "source": "git:a4277a0"}

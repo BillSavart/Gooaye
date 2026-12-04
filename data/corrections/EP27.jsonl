@@ -11,11 +11,15 @@
 {"start": 695.45, "pos": 5, "before": "ean ", "from": "Caldi", "to": "Cody", "after": "", "source": "git:bc19257"}
 {"start": 766.44, "pos": 8, "before": "像是什麼", "from": "Brazers Smofo", "to": "Brazzers、Mofos", "after": "", "source": "git:bc19257"}
 {"start": 904.07, "pos": 0, "before": "", "from": "Soundown", "to": "SoundOn", "after": "就是台灣", "source": "git:bc19257"}
+{"start": 1087.75, "pos": 6, "before": "油價期貨", "from": "淨", "to": "近", "after": "月與次淨", "source": "qwen:qwen/qwen3.8-27b", "note": "淨月→近月"}
+{"start": 1087.75, "pos": 10, "before": "近月與次", "from": "淨", "to": "近", "after": "月價差", "source": "qwen:qwen/qwen3.8-27b", "note": "淨月→近月"}
 {"start": 1192.66, "pos": 0, "before": "", "from": "才屬", "to": "柴鼠", "after": "兄弟的", "source": "git:bc19257"}
 {"start": 1350.55, "pos": 8, "before": "就有一個", "from": "重態", "to": "眾泰", "after": "汽車", "source": "git:bc19257"}
 {"start": 1417.71, "pos": 11, "before": "m的那個", "from": "原真", "to": "袁征", "after": "講", "source": "git:bc19257"}
 {"start": 1459.74, "pos": 4, "before": "他說今天", "from": "骨骸", "to": "股癌", "after": "講的八二", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1502.84, "pos": 4, "before": "這個元大", "from": "政惡", "to": "S&P原油正2", "after": "", "source": "git:bc19257"}
+{"start": 1511.06, "pos": 3, "before": "你只要", "from": "禁止", "to": "淨值", "after": "沒有低於", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
+{"start": 1518.86, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的聽眾都", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1694.78, "pos": 0, "before": "", "from": "雅尼", "to": "亞泥", "after": "這件事情", "source": "git:bc19257"}
 {"start": 1762.16, "pos": 5, "before": "一個就是", "from": "雅尼", "to": "亞泥", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "雅尼→亞泥"}
 {"start": 1782.32, "pos": 0, "before": "", "from": "七波靈", "to": "齊柏林", "after": "掛掉了", "source": "git:bc19257"}

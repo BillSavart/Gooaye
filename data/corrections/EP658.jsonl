@@ -1,6 +1,14 @@
 {"start": 68.88, "pos": 16, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
+{"start": 68.88, "pos": 47, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 706.5, "pos": 73, "before": "喜歡像是", "from": "Enthropic", "to": "Anthropic", "after": "的，但他", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
+{"start": 786.36, "pos": 207, "before": "後看這個", "from": "Cloud", "to": "Claude", "after": "怎麼樣去", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
+{"start": 1000.65, "pos": 133, "before": "最近看到", "from": "Alessian", "to": "Atlassian", "after": "的財報，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
+{"start": 1135.41, "pos": 1, "before": "那", "from": "Alessian", "to": "Atlassian", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
 {"start": 1146.07, "pos": 2, "before": "或是", "from": "CrossTrack", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
+{"start": 1147.01, "pos": 1, "before": "那", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
+{"start": 1154.73, "pos": 7, "before": "大家去嘴", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
+{"start": 1226.31, "pos": 3, "before": "或像是", "from": "Alessian", "to": "Atlassian", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
+{"start": 1387.27, "pos": 17, "before": "情就是以", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1400.45, "pos": 5, "before": "像是說像", "from": "Alesian", "to": "Atlassian", "after": "的老闆，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alesian→Atlassian"}
 {"start": 1416.07, "pos": 2, "before": "像是", "from": "Pantier", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantier→Palantir"}
 {"start": 1420.97, "pos": 3, "before": "或者說", "from": "CrossTrial", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}

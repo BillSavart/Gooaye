@@ -1,8 +1,12 @@
 {"start": 809.8, "pos": 4, "before": "他曾經在", "from": "thisCathy", "to": "diss Cathie", "after": " Woo", "source": "git:bc19257"}
+{"start": 905.82, "pos": 0, "before": "", "from": "Nesdaq", "to": "NASDAQ", "after": " 100", "source": "qwen:qwen/qwen3.8-27b", "note": "Nesdaq→NASDAQ"}
 {"start": 918.28, "pos": 1, "before": "那", "from": "Cathy Wynn", "to": "Cathie Wood", "after": "在她自己", "source": "git:bc19257"}
+{"start": 1031.56, "pos": 2, "before": "這些", "from": "肇事", "to": "造市", "after": "商，", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
+{"start": 1052.1, "pos": 11, "before": "成是一個", "from": "刺激", "to": "次級", "after": "市場的交", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 1072.94, "pos": 12, "before": "ael ", "from": "Briggs", "to": "Burry", "after": "所警告的", "source": "git:bc19257"}
 {"start": 1421.1, "pos": 0, "before": "", "from": "Monish Pabla", "to": "Mohnish Pabrai", "after": "也提過，", "source": "git:bc19257"}
 {"start": 1422.8, "pos": 0, "before": "", "from": "Peer", "to": "Peter", "after": " Lyn", "source": "git:bc19257"}
+{"start": 1677.57, "pos": 12, "before": "的那種小", "from": "心", "to": "型", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "小心股→小型股"}
 {"start": 1861.65, "pos": 3, "before": "想知道", "from": "AIDA", "to": "癌大", "after": "您對這個", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2079.87, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大如果想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2108.15, "pos": 4, "before": "那再麻煩", "from": "愛", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -11,6 +15,7 @@
 {"start": 2164.15, "pos": 16, "before": "拿去放空", "from": "臺子", "to": "台指", "after": "期就好，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2177.47, "pos": 5, "before": "直接去空", "from": "臺子", "to": "台指", "after": "期應該是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2285.65, "pos": 0, "before": "", "from": "0608", "to": "006208", "after": "是妥當的", "source": "git:bc19257"}
+{"start": 2450.33, "pos": 8, "before": "多錢可以", "from": "OE", "to": "All-in", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 2578.07, "pos": 10, "before": "弟兄聽著", "from": "挨", "to": "癌", "after": "大優美的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2627.47, "pos": 4, "before": "去住在江", "from": "鎮城", "to": "振誠", "after": "隔壁好了", "source": "git:bc19257"}
 {"start": 2888.37, "pos": 4, "before": "他說剛剛", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

@@ -1,16 +1,25 @@
+{"start": 240.74, "pos": 56, "before": "000 ", "from": "REC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
+{"start": 247.5, "pos": 52, "before": "000 ", "from": "REC", "to": "Rack", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
+{"start": 284.86, "pos": 33, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，我", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 403.56, "pos": 7, "before": "沒有用到", "from": "COWAS", "to": "CoWoS", "after": "的封裝，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
+{"start": 427.4, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面這次", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 690.44, "pos": 8, "before": "貼到這個", "from": "Amthropic", "to": "Anthropic", "after": "的CEO", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 721.54, "pos": 7, "before": "來其他的", "from": "Amthropic", "to": "Anthropic", "after": "的研究員", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 757.34, "pos": 11, "before": "不是只有", "from": "Amthropic", "to": "Anthropic", "after": "的這個，", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
+{"start": 1312.85, "pos": 2, "before": "這個", "from": "PV", "to": "P/E", "after": " Rat", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
 {"start": 1328.09, "pos": 6, "before": "最早那種", "from": "微", "to": "緯", "after": "創跟廣大", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
+{"start": 1328.09, "pos": 10, "before": "緯創跟廣", "from": "大", "to": "達", "after": "在噴的時", "source": "qwen:qwen/qwen3.8-27b", "note": "廣大→廣達; 微創→緯創"}
+{"start": 1431.59, "pos": 7, "before": "個就是現", "from": "官", "to": "觀", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "現官科→現觀科"}
 {"start": 1635.29, "pos": 0, "before": "", "from": "點太風", "to": "鼎泰豐", "after": "炒飯明明", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：鼎泰豐（「頂／點」+「太風」）"}
 {"start": 1656.19, "pos": 0, "before": "", "from": "點太風", "to": "鼎泰豐", "after": "的炒飯會", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：鼎泰豐（「頂／點」+「太風」）"}
 {"start": 1658.73, "pos": 0, "before": "", "from": "點太風", "to": "鼎泰豐", "after": "炒飯是超", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：鼎泰豐（「頂／點」+「太風」）"}
 {"start": 1679.97, "pos": 3, "before": "我覺得", "from": "點太風", "to": "鼎泰豐", "after": "的炒飯，", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：鼎泰豐（「頂／點」+「太風」）"}
+{"start": 1722.05, "pos": 9, "before": "帝全家及", "from": "秋口", "to": "Choco", "after": "平安身體", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1744.63, "pos": 7, "before": "挨挨挨挨", "from": "挨", "to": "癌", "after": "大生日快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1747.37, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1937.68, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大幫我跟", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1946.32, "pos": 3, "before": "也預祝", "from": "來", "to": "癌", "after": "大6月6", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1948.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2017.5, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2022.78, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2031.5, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

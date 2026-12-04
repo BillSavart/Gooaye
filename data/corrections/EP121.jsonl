@@ -1,9 +1,13 @@
 {"start": 0.15, "pos": 18, "before": "集節目由", "from": "上屏", "to": "尚品", "after": "寢具床墊", "source": "git:bc19257"}
 {"start": 15.11, "pos": 12, "before": "家的是由", "from": "上屏", "to": "尚品", "after": "寢具床墊", "source": "git:bc19257"}
+{"start": 100.61, "pos": 30, "before": "至是一些", "from": "全資", "to": "權值", "after": "股，比方", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 100.61, "pos": 46, "before": "在也算是", "from": "全資", "to": "權值", "after": "股嘛，漲", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 248.63, "pos": 36, "before": "開始罵說", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 964.78, "pos": 6, "before": "說像恩智", "from": "普", "to": "浦", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1096.16, "pos": 4, "before": "台灣的像", "from": "鵬城", "to": "朋程", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程; 鵬城，→朋程，"}
 {"start": 1097.14, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "就聽說是", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
 {"start": 1610.98, "pos": 5, "before": "ric ", "from": "Boucher", "to": "Balchunas", "after": "呢，", "source": "git:bc19257"}
+{"start": 1664.3, "pos": 5, "before": "後第二個", "from": "Dix", "to": "Dick's", "after": " Spo", "source": "qwen:qwen/qwen3.8-27b", "note": "Dix Sporting Goods→Dick's Sporting Goods; Dix Sporting→Dick's Sporting Goods"}
 {"start": 1770.31, "pos": 6, "before": "ric ", "from": "Bochenes", "to": "Balchunas", "after": "的意見呢", "source": "git:bc19257"}
 {"start": 1831.71, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 1876.85, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大分享投", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
@@ -13,6 +17,10 @@
 {"start": 2222.2, "pos": 7, "before": "了近日的", "from": "每", "to": "美", "after": "股下殺大", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2289.29, "pos": 11, "before": "特斯拉彈", "from": "28", "to": " 20%", "after": ",", "source": "git:bc19257"}
 {"start": 2416.85, "pos": 16, "before": "050跟", "from": "0060", "to": "006208", "after": "吧，", "source": "git:bc19257"}
+{"start": 2424.67, "pos": 2, "before": "祝福", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2430.55, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "以後很有", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2433.01, "pos": 2, "before": "祝福", "from": "秋口", "to": "Choco", "after": "家庭地位", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2478.94, "pos": 7, "before": "爸爸給的", "from": "號頂", "to": "浩鼎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "號頂→浩鼎"}
 {"start": 2505.56, "pos": 7, "before": "7就叫做", "from": "忠", "to": "中", "after": "裕啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "忠裕→中裕"}
 {"start": 2509.38, "pos": 2, "before": "他跟", "from": "忠", "to": "中", "after": "裕有一點", "source": "qwen:qwen/qwen3.8-27b", "note": "忠裕→中裕"}
 {"start": 2533.2, "pos": 2, "before": "光頭", "from": "網銀眼孃", "to": "王尹衍樑", "after": "的投資，", "source": "git:bc19257"}

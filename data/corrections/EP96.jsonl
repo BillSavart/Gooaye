@@ -1,14 +1,23 @@
 {"start": 651.11, "pos": 2, "before": "或是", "from": "Percy Squire", "to": "Pershing Square", "after": "的", "source": "git:bc19257"}
 {"start": 662.27, "pos": 2, "before": "就是", "from": "Winkelvoss", "to": "Winklevoss", "after": "兄弟", "source": "git:bc19257"}
 {"start": 710.63, "pos": 0, "before": "", "from": "Harvard", "to": "Howard", "after": " Mar", "source": "git:bc19257"}
+{"start": 1060.5, "pos": 1, "before": "那", "from": "T.com", "to": "Trip.com", "after": "交易到T", "source": "qwen:qwen/qwen3.8-27b", "note": "T.com→Trip.com"}
+{"start": 1349.03, "pos": 4, "before": "或甚至是", "from": "T.com", "to": "Trip.com", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "T.com→Trip.com"}
 {"start": 1470.57, "pos": 0, "before": "", "from": "HLTE", "to": "Hilton", "after": "集團", "source": "git:bc19257"}
 {"start": 1475.87, "pos": 1, "before": "那", "from": "CZL", "to": "CCL", "after": "呢", "source": "git:bc19257"}
 {"start": 1529.95, "pos": 6, "before": "像是什麼", "from": "網", "to": "王", "after": "品", "source": "qwen:qwen/qwen3.8-27b", "note": "網品→王品"}
 {"start": 1589.37, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大拜託念", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1661.55, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大看到這", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1679.35, "pos": 6, "before": "10%繳", "from": "除續", "to": "儲蓄", "after": "險", "source": "qwen:qwen/qwen3.8-27b", "note": "除續險→儲蓄險"}
 {"start": 1707.59, "pos": 5, "before": "外想請問", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2183.62, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2379.66, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大分享有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2434.74, "pos": 0, "before": "", "from": "四字", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 2438.38, "pos": 3, "before": "那你投", "from": "四字", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 2501.2, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2502.04, "pos": 2, "before": "想問", "from": "利基店", "to": "力積電", "after": "的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電"}
+{"start": 2515.12, "pos": 1, "before": "那", "from": "利基店", "to": "力積電", "after": "這支", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電"}
+{"start": 2536.12, "pos": 6, "before": "就變成了", "from": "利基店", "to": "力積電", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電"}
+{"start": 2538.62, "pos": 9, "before": "金裡面的", "from": "利基店", "to": "力積電", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電; 的利→得力"}
+{"start": 2563.1, "pos": 4, "before": "你看他的", "from": "金像", "to": "晶相", "after": "光", "source": "qwen:qwen/qwen3.8-27b", "note": "金像光→晶相光"}
+{"start": 2572.04, "pos": 5, "before": "看他現在", "from": "利基店", "to": "力積電", "after": "要回來", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電"}

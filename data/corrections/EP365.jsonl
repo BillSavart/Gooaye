@@ -16,6 +16,8 @@
 {"start": 1439.72, "pos": 7, "before": "台灣兩個", "from": "私事", "to": "濕", "after": "製程的廠", "source": "git:bc19257"}
 {"start": 1471.38, "pos": 10, "before": "拖一堆的", "from": "COWAS", "to": "CoWoS", "after": "的製程，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 的COWAS→的CoWoS"}
 {"start": 1487.6, "pos": 4, "before": "然後外加", "from": "AMCORE", "to": "Amkor", "after": "的一個產", "source": "git:bc19257"}
+{"start": 1673.8, "pos": 6, "before": "部拉回來", "from": "付", "to": "複", "after": "委託做，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 1676.72, "pos": 2, "before": "因為", "from": "付", "to": "複", "after": "委託就變", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1841.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大無安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1867.34, "pos": 2, "before": "還請", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1868.28, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大彈吉他", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

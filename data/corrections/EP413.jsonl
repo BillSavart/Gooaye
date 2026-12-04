@@ -22,9 +22,12 @@
 {"start": 1124.71, "pos": 26, "before": "先動了。", "from": "PIMIC", "to": "PMIC", "after": "明明就還", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 1124.71, "pos": 43, "before": "打底。但", "from": "PIMIC", "to": "PMIC", "after": "已經先長", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 1142.67, "pos": 4, "before": "4919", "from": "、星塘", "to": " 新唐", "after": "", "source": "git:bc19257"}
+{"start": 1143.75, "pos": 1, "before": "那", "from": "星塘", "to": "新唐", "after": "呢他其實", "source": "qwen:qwen/qwen3.8-27b", "note": "星塘→新唐"}
 {"start": 1153.95, "pos": 8, "before": "公司就是", "from": "52710信華", "to": "5274 信驊", "after": "。這個應", "source": "git:bc19257"}
 {"start": 1163.37, "pos": 39, "before": "就挑戰信", "from": "華", "to": "驊", "after": "的地位。", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
+{"start": 1163.37, "pos": 7, "before": "理解喔。", "from": "星塘", "to": "新唐", "after": "其實有在", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊; 星塘→新唐"}
 {"start": 1184.79, "pos": 23, "before": "他有一個", "from": "毛巾", "to": "Margin", "after": "。這是我", "source": "git:bc19257"}
+{"start": 1192.57, "pos": 0, "before": "", "from": "星塘", "to": "新唐", "after": "的毛巾呢", "source": "qwen:qwen/qwen3.8-27b", "note": "星塘→新唐"}
 {"start": 1197.51, "pos": 13, "before": "茂達、矽", "from": "蒂", "to": "力-KY", "after": "或什麼的", "source": "git:bc19257"}
 {"start": 1197.51, "pos": 24, "before": "的。其實", "from": "PIMIC", "to": "PMIC", "after": "都還沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 1394.14, "pos": 3, "before": "那小鬼", "from": "谷", "to": "股", "after": "的地方就", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
@@ -35,6 +38,7 @@
 {"start": 1773.84, "pos": 14, "before": "也想知道", "from": "挨", "to": "癌", "after": "大對於整", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1944.67, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1950.15, "pos": 5, "before": "常會模仿", "from": "愛", "to": "癌", "after": "大的肥宅", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1965.43, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "乖乖不搶", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1966.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大硬舉三", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1990.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大都是陪", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2016.24, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

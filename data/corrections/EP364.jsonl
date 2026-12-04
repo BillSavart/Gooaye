@@ -3,11 +3,22 @@
 {"start": 208.68, "pos": 1, "before": "那", "from": "皮塔哥哥", "to": "Peeta 葛格", "after": "", "source": "git:bc19257"}
 {"start": 225.52, "pos": 1, "before": "那", "from": "皮塔哥哥", "to": "Peeta 葛格", "after": "這場呢", "source": "git:bc19257"}
 {"start": 318.22, "pos": 1, "before": "就", "from": "退職", "to": "Toyz", "after": "去打他的", "source": "qwen:qwen/qwen3.8-27b", "note": "退職→Toyz"}
+{"start": 329.88, "pos": 8, "before": "家和萬事", "from": "心", "to": "興", "after": "的一個秘", "source": "qwen:qwen/qwen3.8-27b", "note": "事心→世芯"}
 {"start": 358.6, "pos": 2, "before": "那個", "from": "Toys", "to": "Toyz", "after": "看起來真", "source": "git:bc19257"}
 {"start": 443.1, "pos": 3, "before": "那反而", "from": "退職", "to": "Toyz", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "退職→Toyz"}
 {"start": 606.9, "pos": 1, "before": "那", "from": "Frez", "to": "Threads", "after": "這個平台", "source": "git:bc19257"}
+{"start": 641.98, "pos": 1, "before": "在", "from": "Fresh", "to": "Threads", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 644.24, "pos": 4, "before": "然後這個", "from": "Fresh", "to": "Threads", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 986.36, "pos": 3, "before": "其實是", "from": "Fresh", "to": "Threads", "after": "的一個優", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 997.1, "pos": 6, "before": "以直接在", "from": "Fresh", "to": "Threads", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 1001.14, "pos": 6, "before": "如果你的", "from": "Fresh", "to": "Threads", "after": "不想用", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 1002.42, "pos": 2, "before": "你把", "from": "Fresh", "to": "Threads", "after": "刪除掉的", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 1087.6, "pos": 9, "before": "如果去滑", "from": "FRED", "to": "Threads", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}
+{"start": 1139.88, "pos": 2, "before": "那在", "from": "Fresh", "to": "Threads", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 1156.16, "pos": 5, "before": "是我覺得", "from": "Fresh", "to": "Threads", "after": "有待加強", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
 {"start": 1314.04, "pos": 4, "before": "像是可能", "from": "Thil Vaughn", "to": "Theo Von", "after": "的內容", "source": "git:bc19257"}
 {"start": 1338.72, "pos": 0, "before": "", "from": "Frez", "to": "Threads", "after": "有可能會", "source": "qwen:qwen/qwen3.8-27b", "note": "Frez→Threads"}
+{"start": 1433.65, "pos": 7, "before": "直接拉到", "from": "Fresh", "to": "Threads", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
 {"start": 1627.4, "pos": 2, "before": "就是", "from": "FREDs", "to": "Threads", "after": "平台我怎", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDs→Threads"}
 {"start": 1920.42, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好幫", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1927.84, "pos": 8, "before": "回答合作", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -22,6 +33,7 @@
 {"start": 2479.61, "pos": 3, "before": "也想問", "from": "愛", "to": "癌", "after": "大有被P", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2492.57, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大開示感", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2492.57, "pos": 7, "before": "開示感謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2544.49, "pos": 4, "before": "然後什麼", "from": "廚師", "to": "除濕", "after": "機的水", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
 {"start": 2632.78, "pos": 7, "before": "那個什麼", "from": "西", "to": "錫", "after": "蘭的影片", "source": "git:bc19257"}
 {"start": 2868.76, "pos": 11, "before": "一個大回", "from": "答", "to": "檔", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2938.24, "pos": 9, "before": "搶著進來", "from": "封某", "to": "FOMO", "after": "融資", "source": "git:bc19257"}

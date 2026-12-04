@@ -4,6 +4,7 @@
 {"start": 178.68, "pos": 39, "before": "一一個有", "from": "月子", "to": "越跌", "after": "加碼的，", "source": "git:bc19257"}
 {"start": 189.28, "pos": 24, "before": "，像那個", "from": "CRS", "to": "CLS", "after": ",Cel", "source": "git:bc19257"}
 {"start": 208.68, "pos": 29, "before": "了，然後", "from": "回答", "to": "輝達", "after": "終於重新", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 208.68, "pos": 2, "before": "什麼", "from": "Marvel", "to": "Marvell", "after": "連續疊了", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell; 回答→輝達"}
 {"start": 738.55, "pos": 4, "before": "那個小鬼", "from": "谷", "to": "股", "after": "今年績效", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1077.33, "pos": 2, "before": "那像", "from": "偽", "to": "緯", "after": "創呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1083.23, "pos": 1, "before": "那", "from": "偽", "to": "緯", "after": "創你的營", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -23,6 +24,7 @@
 {"start": 1796.19, "pos": 1, "before": "謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1815.67, "pos": 3, "before": "也想聽", "from": "愛", "to": "癌", "after": "大寶可夢", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1817.69, "pos": 3, "before": "又或者", "from": "愛", "to": "癌", "after": "大是數碼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1824.01, "pos": 3, "before": "祝諾亞", "from": "秋口", "to": "Choco", "after": "能夠像小", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1828.23, "pos": 2, "before": "再祝", "from": "愛", "to": "癌", "after": "大找到初", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2137.49, "pos": 1, "before": "陳", "from": "靜才", "to": "進財", "after": "還我錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2138.49, "pos": 4, "before": "艾大安陳", "from": "靜才", "to": "進財", "after": "年底要來", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
@@ -36,11 +38,13 @@
 {"start": 2193.87, "pos": 2, "before": "如果", "from": "挨", "to": "癌", "after": "大覺得我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2195.39, "pos": 2, "before": "拜託", "from": "挨", "to": "癌", "after": "大大聲的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2293.63, "pos": 13, "before": "050正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
+{"start": 2436.33, "pos": 17, "before": "能這個正", "from": "額", "to": "二", "after": "的ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2528.15, "pos": 7, "before": "個韋森愛", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2529.95, "pos": 6, "before": "五星推推", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2532.47, "pos": 8, "before": "一個超級", "from": "挨", "to": "癌", "after": "大粉，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2539.97, "pos": 5, "before": "體健康最", "from": "愛", "to": "癌", "after": "大家，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2542.33, "pos": 6, "before": "您這個愛", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2552.21, "pos": 2, "before": "他說", "from": "秋口", "to": "Choco", "after": "安安狗公", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2621.02, "pos": 0, "before": "", "from": "Calio", "to": "Kaleo", "after": "應該是這", "source": "git:bc19257"}
 {"start": 2727.44, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2740.48, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大有用過", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

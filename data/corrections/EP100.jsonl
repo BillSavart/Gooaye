@@ -1,9 +1,13 @@
+{"start": 92.52, "pos": 12, "before": "能很重視", "from": "治", "to": "資", "after": "安的朋友", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
 {"start": 193.48, "pos": 15, "before": "rk，那", "from": "CrossStrike,CrossStrike", "to": "CrowdStrike,CrowdStrike", "after": "應該已經", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 197.76, "pos": 17, "before": "還有就是", "from": "PowerAuto Network", "to": "Palo Alto Networks", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "PowerAuto Network→Palo Alto Networks"}
 {"start": 201.56, "pos": 10, "before": "ler,", "from": "Octa", "to": "Okta", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Octa→Okta"}
 {"start": 347.84, "pos": 12, "before": "提到那個", "from": "CloudStrike", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 353.98, "pos": 1, "before": "那", "from": "CloudStrike", "to": "CrowdStrike", "after": "的Log", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 391.06, "pos": 5, "before": "我覺得像", "from": "CloudStrike", "to": "CrowdStrike", "after": "這家公司", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 940.7, "pos": 1, "before": "中", "from": "興", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
+{"start": 1086.84, "pos": 0, "before": "", "from": "敘", "to": "旭", "after": "富嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "敘富→旭富"}
+{"start": 1087.54, "pos": 1, "before": "那", "from": "敘", "to": "旭", "after": "富我會建", "source": "qwen:qwen/qwen3.8-27b", "note": "敘富→旭富"}
 {"start": 1503.92, "pos": 2, "before": "透過", "from": "AIDA", "to": "癌大", "after": "給他一點", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1505.4, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "每一次分", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1547.78, "pos": 11, "before": "中的小菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
@@ -14,3 +18,4 @@
 {"start": 1853.42, "pos": 4, "before": "叫做什麼", "from": "EOS", "to": "Mercedes EQS", "after": "吧", "source": "git:bc19257"}
 {"start": 1854.48, "pos": 9, "before": "臺忘記叫", "from": "EO什麼的", "to": "EQ 系列", "after": "", "source": "git:bc19257"}
 {"start": 2111.98, "pos": 4, "before": "想來請教", "from": "挨", "to": "癌", "after": "大開市", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2277.98, "pos": 4, "before": "他說聽了", "from": "序復", "to": "旭富", "after": "那集", "source": "qwen:qwen/qwen3.8-27b", "note": "序復→旭富"}

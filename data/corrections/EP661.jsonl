@@ -24,6 +24,7 @@
 {"start": 1137.21, "pos": 9, "before": "贏最香的", "from": "HPN", "to": "HBM", "after": ",", "source": "git:d43172a"}
 {"start": 1159.97, "pos": 1, "before": "像", "from": "CPU", "to": "CPO", "after": "我們會持", "source": "git:d43172a"}
 {"start": 1363.85, "pos": 0, "before": "", "from": "零", "to": "聯", "after": "電我自己", "source": "git:d43172a"}
+{"start": 1370.17, "pos": 9, "before": "自己在法", "from": "術", "to": "說", "after": "會，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1442.81, "pos": 0, "before": "", "from": "藏物", "to": "廠務", "after": "股漢堂他", "source": "git:d43172a"}
 {"start": 1442.81, "pos": 4, "before": "廠務股漢", "from": "堂", "to": "唐", "after": "他開了他", "source": "git:d43172a"}
 {"start": 1445.53, "pos": 4, "before": "那我覺得", "from": "藏物", "to": "廠務", "after": "應該是，", "source": "git:d43172a"}
@@ -35,9 +36,11 @@
 {"start": 1691.2, "pos": 7, "before": "們覺得說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
 {"start": 2016.92, "pos": 6, "before": "前的什麼", "from": "coop", "to": "CoWoP", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "coop→CoWoP"}
 {"start": 2215.15, "pos": 2, "before": "像是", "from": "智", "to": "致", "after": "茂，", "source": "qwen:qwen/qwen3.8-27b", "note": "智茂→致茂"}
+{"start": 2216.81, "pos": 0, "before": "", "from": "君", "to": "均", "after": "豪，", "source": "qwen:qwen/qwen3.8-27b", "note": "君豪→均豪"}
 {"start": 2219.43, "pos": 14, "before": "ket的", "from": "佳", "to": "嘉", "after": "澤跟新唐", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 2248.73, "pos": 12, "before": "et的話", "from": "佳", "to": "嘉", "after": "澤，", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 佳澤，→嘉澤，"}
 {"start": 2269.97, "pos": 0, "before": "", "from": "自貿", "to": "致茂", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "自貿→致茂"}
+{"start": 2276.29, "pos": 6, "before": "在搞那個", "from": "CPU", "to": "CPO", "after": "好像什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2377.21, "pos": 5, "before": "一個玻璃", "from": "機", "to": "基", "after": "板的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "玻璃機板→玻璃基板"}
 {"start": 2444.59, "pos": 10, "before": "抹布不用", "from": "撥線", "to": "玻纖", "after": "布了嗎，", "source": "git:d43172a"}
 {"start": 2447.19, "pos": 5, "before": "怎麼只有", "from": "數值", "to": "樹脂", "after": "漲到一關", "source": "git:d43172a"}
@@ -46,5 +49,6 @@
 {"start": 2459.03, "pos": 1, "before": "那", "from": "數值", "to": "樹脂", "after": "的話，", "source": "git:d43172a"}
 {"start": 2461.09, "pos": 1, "before": "國", "from": "金化雙劍", "to": "精化、雙鍵", "after": "，", "source": "git:d43172a"}
 {"start": 2464.07, "pos": 1, "before": "那", "from": "撥線", "to": "玻纖", "after": "布，", "source": "git:d43172a"}
+{"start": 2541.65, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2681.07, "pos": 6, "before": "我之前在", "from": "FREZ", "to": "Threads", "after": "上面，", "source": "git:d43172a"}
 {"start": 2688.81, "pos": 9, "before": "要是收聽", "from": "古來", "to": "股癌", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}

@@ -1,6 +1,8 @@
 {"start": 12.8, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "新款壁掛", "source": "git:d43172a"}
 {"start": 953.28, "pos": 3, "before": "然後被", "from": "9E APP", "to": "91APP", "after": "買去，", "source": "git:d43172a"}
 {"start": 1160.9, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "這兩項指", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1350.4, "pos": 2, "before": "我去", "from": "全", "to": "群", "after": "聯的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "全聯→群聯"}
+{"start": 1352.92, "pos": 3, "before": "他去幫", "from": "全", "to": "群", "after": "聯出貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "全聯→群聯"}
 {"start": 1758.53, "pos": 3, "before": "那請問", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1874.79, "pos": 4, "before": "可是你的", "from": "JODAN", "to": "Drawdown", "after": "也會比他", "source": "git:d43172a"}
 {"start": 1880.65, "pos": 2, "before": "因為", "from": "JODAN", "to": "Drawdown", "after": "越小的人", "source": "git:d43172a"}
@@ -17,7 +19,10 @@
 {"start": 2296.15, "pos": 5, "before": "以台股就", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2427.27, "pos": 2, "before": "就是", "from": "普", "to": "譜", "after": "瑞有搶單", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 2463.33, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2466.51, "pos": 5, "before": "票期貨跟", "from": "臺子", "to": "台指", "after": "級方面回", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2468.49, "pos": 3, "before": "那櫃球", "from": "艾", "to": "癌", "after": "大初一集", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2521.78, "pos": 2, "before": "樂極", "from": "身", "to": "生", "after": "碑，", "source": "qwen:qwen/qwen3.8-27b", "note": "極身→濟生"}
+{"start": 2526.68, "pos": 4, "before": "一部分投", "from": "VO", "to": "VOO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 2545.68, "pos": 3, "before": "那希望", "from": "谷來", "to": "股癌", "after": "可以用猛", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 2550.08, "pos": 9, "before": "六預約了", "from": "谷來", "to": "股癌", "after": "推薦的林", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 2611.42, "pos": 4, "before": "小妹透過", "from": "臺子旗", "to": "台指期", "after": "開槓桿，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}

@@ -17,6 +17,7 @@
 {"start": 782.31, "pos": 3, "before": "比方說", "from": "雅尼", "to": "亞泥", "after": "去了，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅尼→亞泥"}
 {"start": 783.67, "pos": 8, "before": "終究要買", "from": "雅尼", "to": "亞泥", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅尼→亞泥"}
 {"start": 785.47, "pos": 5, "before": "究要交易", "from": "雅尼", "to": "亞泥", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅尼→亞泥"}
+{"start": 804.89, "pos": 4, "before": "你只是在", "from": "刺激", "to": "次級", "after": "市場交易", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 933.47, "pos": 9, "before": "放空賀寶", "from": "福", "to": "芙", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 954.58, "pos": 4, "before": "後來賀寶", "from": "福", "to": "芙", "after": "就直接往", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 986.56, "pos": 3, "before": "那賀寶", "from": "福", "to": "芙", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
@@ -26,6 +27,9 @@
 {"start": 1102.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大紅到社", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1104.82, "pos": 1, "before": "用", "from": "挨", "to": "癌", "after": "大開話題", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1171.08, "pos": 12, "before": "聊到一隻", "from": "奇蹟", "to": "啟碁", "after": "6285", "source": "git:bc19257"}
+{"start": 1177.02, "pos": 14, "before": "上面就放", "from": "奇蹟", "to": "啟碁", "after": "科技，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
+{"start": 1182.26, "pos": 10, "before": "看一些法", "from": "術", "to": "說", "after": "會的資料", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 1189.78, "pos": 0, "before": "", "from": "奇蹟", "to": "啟碁", "after": "這麼大啦", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
 {"start": 1284.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1297.86, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大會推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1538.45, "pos": 9, "before": "近在做空", "from": "臺子棋", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
@@ -39,6 +43,7 @@
 {"start": 1648.35, "pos": 6, "before": "說他就去", "from": "青黃", "to": "秦皇", "after": "島的，", "source": "qwen:qwen/qwen3.8-27b", "note": "青黃→秦皇; 青黃島→秦皇島"}
 {"start": 1650.43, "pos": 3, "before": "就中國", "from": "青黃", "to": "秦皇", "after": "島的，", "source": "qwen:qwen/qwen3.8-27b", "note": "青黃→秦皇; 青黃島→秦皇島"}
 {"start": 1659.81, "pos": 7, "before": "就寫下了", "from": "青黃", "to": "秦皇", "after": "島這首歌", "source": "qwen:qwen/qwen3.8-27b", "note": "青黃→秦皇; 青黃島→秦皇島"}
+{"start": 1693.56, "pos": 5, "before": "能寫一些", "from": "古來", "to": "股癌", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1761.2, "pos": 4, "before": "五星推爆", "from": "愛", "to": "癌", "after": "大年紀跟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1761.2, "pos": 9, "before": "大年紀跟", "from": "愛", "to": "癌", "after": "大差不多", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1765.42, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大傳說的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

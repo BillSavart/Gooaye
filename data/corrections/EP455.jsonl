@@ -22,6 +22,8 @@
 {"start": 1800.77, "pos": 8, "before": "以在小鬼", "from": "谷", "to": "股", "after": "清倉後分", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1817.85, "pos": 12, "before": "用那個三", "from": "足", "to": "竹", "after": "的三足，", "source": "git:bc19257"}
 {"start": 1817.85, "pos": 15, "before": "三竹的三", "from": "足", "to": "竹", "after": "，", "source": "git:bc19257"}
+{"start": 1822.17, "pos": 20, "before": "幹掉說三", "from": "足", "to": "竹", "after": "的東西不", "source": "qwen:qwen/qwen3.8-27b", "note": "三足→三竹"}
+{"start": 1826.43, "pos": 3, "before": "可是三", "from": "足", "to": "竹", "after": "有一些新", "source": "qwen:qwen/qwen3.8-27b", "note": "三足→三竹"}
 {"start": 1867.46, "pos": 7, "before": "們看是看", "from": "星雲跟紅樹", "to": "辛耘跟弘塑", "after": "啦，", "source": "git:bc19257"}
 {"start": 1873.44, "pos": 3, "before": "所謂的", "from": "COAS", "to": "CoWoS", "after": "或說設備", "source": "git:bc19257"}
 {"start": 1901.68, "pos": 6, "before": "某天遇上", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -29,6 +31,10 @@
 {"start": 2260.0, "pos": 15, "before": "括號失憶", "from": "頭譜", "to": "投捕", "after": "，", "source": "git:bc19257"}
 {"start": 2274.38, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大一定要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2275.82, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2279.34, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "變得聰明", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2280.52, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "很聰明，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2281.7, "pos": 4, "before": "我跟你講", "from": "秋口", "to": "Choco", "after": "就是因為", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2301.9, "pos": 3, "before": "我覺得", "from": "秋口", "to": "Choco", "after": "太聰明，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2342.76, "pos": 2, "before": "想跟", "from": "Ida", "to": "癌大", "after": "說，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2344.0, "pos": 6, "before": "男友都是", "from": "Ida", "to": "癌大", "after": "的忠實聽", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2346.02, "pos": 8, "before": "常一起跟", "from": "Ida", "to": "癌大", "after": "空中約會", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

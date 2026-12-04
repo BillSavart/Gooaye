@@ -4,9 +4,11 @@
 {"start": 32.76, "pos": 2, "before": "而且", "from": "Sally", "to": "Saily", "after": "本身還有", "source": "git:d43172a"}
 {"start": 47.04, "pos": 6, "before": "你用的是", "from": "Sally", "to": "Saily", "after": "超級方案", "source": "git:d43172a"}
 {"start": 56.72, "pos": 5, "before": "在要下載", "from": "Sally", "to": "Saily", "after": " APP", "source": "git:d43172a"}
+{"start": 75.4, "pos": 29, "before": "說像去大", "from": "陸格", "to": "魯閣", "after": "打擊訓練", "source": "qwen:qwen/qwen3.8-27b", "note": "大陸格→大魯閣"}
 {"start": 698.51, "pos": 2, "before": "就是", "from": "MetaMuse", "to": "Meta Muse", "after": "。", "source": "git:d43172a"}
 {"start": 813.69, "pos": 7, "before": "就會跑到", "from": "1.21", "to": "1.2 億", "after": "去。", "source": "git:d43172a"}
 {"start": 821.65, "pos": 5, "before": "Meta", "from": "的MUSE", "to": " 的 Muse", "after": "在市場上", "source": "git:d43172a"}
+{"start": 932.04, "pos": 7, "before": "現在走到", "from": "GENETIC", "to": "Agentic", "after": " CPU", "source": "qwen:qwen/qwen3.8-27b", "note": "GENETIC CPU→Agentic"}
 {"start": 1344.24, "pos": 2, "before": "像是", "from": "Quadcom", "to": "Qualcomm", "after": "的Hex", "source": "qwen:qwen/qwen3.8-27b", "note": "Quadcom→Qualcomm"}
 {"start": 1379.88, "pos": 8, "before": "今天走向", "from": "LPU", "to": "LPO", "after": "。", "source": "git:d43172a"}
 {"start": 1381.62, "pos": 2, "before": "或是", "from": "CPU", "to": "CPO", "after": "的話。", "source": "git:d43172a"}
@@ -21,7 +23,9 @@
 {"start": 1518.28, "pos": 2, "before": "像是", "from": "CPU", "to": "CPO", "after": "的話。", "source": "git:d43172a"}
 {"start": 1579.24, "pos": 7, "before": "天是走到", "from": "CPU", "to": "CPO", "after": "或是說L", "source": "git:d43172a"}
 {"start": 1579.24, "pos": 13, "before": "O或是說", "from": "LPU", "to": "LPO", "after": "的話。", "source": "git:d43172a"}
+{"start": 1715.5, "pos": 15, "before": "、祁安、", "from": "秋口", "to": "Choco", "after": "、孟熙、", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1809.77, "pos": 5, "before": "以他就說", "from": "挨大挨", "to": "癌大癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2530.92, "pos": 12, "before": "孟恭還是", "from": "古來", "to": "股癌", "after": "推的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2793.1, "pos": 11, "before": "的AI ", "from": "Slab", "to": "Slop", "after": "。", "source": "git:d43172a"}
 {"start": 2901.36, "pos": 28, "before": "容的這些", "from": "VCR", "to": "VC", "after": "或是一些", "source": "git:d43172a"}
 {"start": 2915.28, "pos": 10, "before": "去找這些", "from": "VCR", "to": "VC", "after": "。", "source": "git:d43172a"}

@@ -1,4 +1,5 @@
 {"start": 11.26, "pos": 12, "before": "威脅防護", "from": "FRED PROTECTION", "to": "Threat Protection", "after": "功能讓你", "source": "git:a4277a0"}
+{"start": 14.66, "pos": 21, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 266.38, "pos": 5, "before": "在那一條", "from": "VR", "to": "Via", "after": ",", "source": "git:a4277a0"}
 {"start": 882.38, "pos": 6, "before": "多人在轉", "from": "Raters", "to": "Reuters", "after": "的那一篇", "source": "git:a4277a0"}
 {"start": 923.28, "pos": 4, "before": "然後現在", "from": "Raters", "to": "Reuters", "after": "又把這個", "source": "qwen:qwen/qwen3.8-27b", "note": "Raters→Reuters"}
@@ -11,3 +12,4 @@
 {"start": 2199.17, "pos": 9, "before": "自己在做", "from": "儲", "to": "處", "after": "置股的朋", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 2308.19, "pos": 11, "before": "上限去做", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 2965.41, "pos": 12, "before": "會去講說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:a4277a0"}
+{"start": 2967.77, "pos": 6, "before": "他嘴巴講", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}

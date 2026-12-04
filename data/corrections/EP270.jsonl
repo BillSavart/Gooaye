@@ -3,6 +3,11 @@
 {"start": 240.28, "pos": 111, "before": "就是這個", "from": "磁盤", "to": "池畔", "after": "，又是那", "source": "git:bc19257"}
 {"start": 240.28, "pos": 147, "before": "傳，所以", "from": "W", "to": "網美", "after": "也很辛苦", "source": "git:bc19257"}
 {"start": 883.62, "pos": 7, "before": "導體五大", "from": "ADM", "to": " IDM", "after": ",", "source": "git:bc19257"}
+{"start": 1071.14, "pos": 0, "before": "", "from": "Celantis", "to": "Stellantis", "after": " 202", "source": "qwen:qwen/qwen3.8-27b", "note": "Celantis→Stellantis"}
+{"start": 1073.88, "pos": 0, "before": "", "from": "Celantis", "to": "Stellantis", "after": "不知道的", "source": "qwen:qwen/qwen3.8-27b", "note": "Celantis→Stellantis"}
+{"start": 1096.1, "pos": 0, "before": "", "from": "Celantis", "to": "Stellantis", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "Celantis→Stellantis"}
+{"start": 1304.95, "pos": 4, "before": "所以像是", "from": "Stelantis", "to": "Stellantis", "after": "在他們的", "source": "qwen:qwen/qwen3.8-27b", "note": "Stelantis→Stellantis"}
+{"start": 1358.59, "pos": 8, "before": "就看一下", "from": "Celantis", "to": "Stellantis", "after": "的庫存狀", "source": "qwen:qwen/qwen3.8-27b", "note": "Celantis→Stellantis"}
 {"start": 1442.81, "pos": 9, "before": "年的尖牙", "from": "骨", "to": "股", "after": "斷兩隻牙", "source": "qwen:qwen/qwen3.8-27b", "note": "尖牙骨→尖牙股"}
 {"start": 1523.85, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 1524.45, "pos": 9, "before": "前開始聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
@@ -11,11 +16,14 @@
 {"start": 1538.83, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以多分", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
 {"start": 1539.77, "pos": 10, "before": "推薦他聽", "from": "古來", "to": "股癌", "after": "後，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1542.55, "pos": 7, "before": "掰彎愛上", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
+{"start": 1546.19, "pos": 6, "before": "公已經把", "from": "古來", "to": "股癌", "after": "從最新集", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1563.83, "pos": 5, "before": "便告訴他", "from": "古來", "to": "股癌", "after": "要聽老婆", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1566.69, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "的無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的; 謝Aida→謝癌大"}
 {"start": 1568.05, "pos": 6, "before": "次留言祝", "from": "Aida", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 祝Aida→祝癌大"}
 {"start": 2055.74, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "對於初級", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2065.46, "pos": 3, "before": "想了解", "from": "AIDA", "to": "癌大", "after": "的看法，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2114.42, "pos": 0, "before": "", "from": "新", "to": "興", "after": "櫃的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 2185.68, "pos": 5, "before": "以跟這個", "from": "刺激", "to": "次級", "after": "市場的投", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 2206.88, "pos": 2, "before": "聽了", "from": "來", "to": "癌", "after": "大上博恩", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2219.7, "pos": 5, "before": "含即便是", "from": "AIDA", "to": "癌大", "after": "的忠實粉", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2222.6, "pos": 10, "before": "0%認同", "from": "AIDA", "to": "癌大", "after": "的看法，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
@@ -31,6 +39,7 @@
 {"start": 2955.76, "pos": 3, "before": "QQ跟", "from": "QQM", "to": "QQQM", "after": "本身就夠", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
 {"start": 2965.42, "pos": 5, "before": "為QQ跟", "from": "QQM", "to": "QQQM", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
 {"start": 3010.64, "pos": 3, "before": "你使用", "from": "QQM", "to": "QQQM", "after": "開1.5", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
+{"start": 3021.72, "pos": 2, "before": "你用", "from": "臺紙", "to": "台指", "after": "去買，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 3037.78, "pos": 0, "before": "", "from": "臺紙旗", "to": "台指期", "after": "其實是覆", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}
 {"start": 3046.52, "pos": 8, "before": "果你是用", "from": "臺紙旗", "to": "台指期", "after": "投的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}
 {"start": 3069.94, "pos": 10, "before": "丟進去買", "from": "臺紙旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}

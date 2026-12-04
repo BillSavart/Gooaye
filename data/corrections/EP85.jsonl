@@ -2,6 +2,8 @@
 {"start": 0.0, "pos": 42, "before": "拉珍選 ", "from": "Polar's", "to": "Paula's", "after": " Cho", "source": "git:bc19257"}
 {"start": 144.2, "pos": 13, "before": "屬折扣碼", "from": "goay120", "to": "gooaye120", "after": "，就可以", "source": "git:bc19257"}
 {"start": 317.78, "pos": 9, "before": "的像是張", "from": "嘉", "to": "家", "after": "倫跟李奕", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
+{"start": 356.66, "pos": 6, "before": "因為聽了", "from": "古來", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 362.44, "pos": 6, "before": "因為聽了", "from": "古來", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 544.2, "pos": 5, "before": "我早上去", "from": "泛起肥", "to": "范琪斐", "after": "的節目錄", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐; 泛起肥的→范琪斐的"}
 {"start": 551.34, "pos": 3, "before": "那其實", "from": "泛起肥", "to": "范琪斐", "after": "對我也一", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
 {"start": 558.2, "pos": 4, "before": "因為其實", "from": "泛起肥", "to": "范琪斐", "after": "是偏民主", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
@@ -22,6 +24,7 @@
 {"start": 1513.96, "pos": 8, "before": "之年聽到", "from": "挨", "to": "癌", "after": "大的投資", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1541.88, "pos": 10, "before": "回到之前", "from": "挨", "to": "癌", "after": "大的頻道", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1549.4, "pos": 5, "before": "乎都會聽", "from": "挨", "to": "癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1595.7, "pos": 6, "before": "自己跟法", "from": "輪", "to": "人", "after": "一樣很屌", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1699.08, "pos": 3, "before": "接觸到", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1706.88, "pos": 3, "before": "還有聽", "from": "愛", "to": "癌", "after": "大的Po", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1765.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大菜雞鐵", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -41,6 +44,7 @@
 {"start": 2159.02, "pos": 2, "before": "最近", "from": "挨", "to": "癌", "after": "大粗話頻", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2162.96, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的粗話", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2177.36, "pos": 4, "before": "從台股權", "from": "振臺紙旗", "to": "證台指期", "after": "臺紙選小", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證; 臺紙旗→台指期"}
+{"start": 2177.36, "pos": 8, "before": "證台指期", "from": "臺紙", "to": "台指", "after": "選小小賺", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證; 臺紙→台指; 臺紙旗→台指期"}
 {"start": 2187.8, "pos": 3, "before": "都沒有", "from": "挨", "to": "癌", "after": "大精彩又", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2195.48, "pos": 1, "before": "說", "from": "挨", "to": "癌", "after": "大&百靈", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2199.38, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大本人超", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

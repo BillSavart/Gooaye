@@ -9,6 +9,8 @@
 {"start": 876.85, "pos": 4, "before": "我選擇了", "from": "Centure", "to": "Accenture", "after": "", "source": "git:a4277a0"}
 {"start": 878.01, "pos": 0, "before": "", "from": "Centure", "to": "Accenture", "after": "其實表現", "source": "git:a4277a0"}
 {"start": 1350.59, "pos": 4, "before": "然後什麼", "from": "偽", "to": "緯", "after": "創", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1574.93, "pos": 13, "before": "Put ", "from": "Code", "to": "Call", "after": "都可以賺", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1598.01, "pos": 10, "before": "Put ", "from": "Code", "to": "Call", "after": "都可以賺", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1612.87, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大教我實", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1675.22, "pos": 16, "before": " on ", "from": "welfare", "to": "Wafer", "after": "的機會", "source": "git:a4277a0"}
 {"start": 1677.6, "pos": 24, "before": " on ", "from": "welfare", "to": "Wafer", "after": "", "source": "git:a4277a0"}
@@ -42,6 +44,7 @@
 {"start": 2686.72, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大關於期", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2690.74, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大關於奇", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2693.8, "pos": 3, "before": "像請問", "from": "愛", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2755.84, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "也天天開", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2879.13, "pos": 2, "before": "追蹤", "from": "愛", "to": "癌", "after": "大很久還", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2882.27, "pos": 2, "before": "知道", "from": "愛", "to": "癌", "after": "大會協助", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2898.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安恭喜", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

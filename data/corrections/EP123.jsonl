@@ -1,4 +1,8 @@
 {"start": 868.78, "pos": 6, "before": "這個玻璃", "from": "機", "to": "基", "after": "板的就是", "source": "qwen:qwen/qwen3.8-27b", "note": "玻璃機板→玻璃基板"}
+{"start": 926.2, "pos": 2, "before": "也是", "from": "春", "to": "村", "after": "田他去往", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 1075.72, "pos": 11, "before": "這邊就有", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1078.78, "pos": 6, "before": "灣呢也有", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1084.94, "pos": 3, "before": "他就是", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1217.02, "pos": 8, "before": "是鴻海的", "from": "真", "to": "臻", "after": "鼎，", "source": "qwen:qwen/qwen3.8-27b", "note": "真鼎→臻鼎"}
 {"start": 1231.02, "pos": 4, "before": "像是IC", "from": "宅版", "to": "載板", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宅版→載板"}
 {"start": 1232.0, "pos": 4, "before": "星星傑作", "from": "男店", "to": "南電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "男店→南電"}
@@ -10,12 +14,19 @@
 {"start": 1290.68, "pos": 2, "before": "其實", "from": "瓶蓋", "to": "蘋概", "after": "股之所以", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1292.62, "pos": 9, "before": "灣有很多", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1353.49, "pos": 5, "before": "也是台股", "from": "平", "to": "蘋", "after": "概股你要", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
+{"start": 1361.71, "pos": 0, "before": "", "from": "預進", "to": "玉晶", "after": "光看到順", "source": "qwen:qwen/qwen3.8-27b", "note": "預進光→玉晶光"}
 {"start": 1394.19, "pos": 1, "before": "那", "from": "平", "to": "蘋", "after": "概股，", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1577.74, "pos": 4, "before": "因為像它", "from": "襯金潤良", "to": "秤斤論兩", "after": "，", "source": "git:bc19257"}
+{"start": 1628.62, "pos": 4, "before": "可能是法", "from": "輪", "to": "人", "after": "去槓桿，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1813.24, "pos": 4, "before": "他說感謝", "from": "AIDA", "to": "癌大", "after": "各種優質", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1816.92, "pos": 9, "before": "題想要問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1830.28, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1892.88, "pos": 3, "before": "痛載法", "from": "輪", "to": "人", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1910.56, "pos": 5, "before": "有在那個", "from": "DDCC", "to": "DTCC", "after": ",", "source": "git:bc19257"}
 {"start": 2194.33, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於私募", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2206.09, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
+{"start": 2314.54, "pos": 8, "before": "解釋一下", "from": "SPEX", "to": "SPAC", "after": "的功能和", "source": "qwen:qwen/qwen3.8-27b", "note": "SPEX→SPCE"}
+{"start": 2331.25, "pos": 0, "before": "", "from": "SPEX", "to": "SPAC", "after": "就是Sp", "source": "qwen:qwen/qwen3.8-27b", "note": "SPEX→SPCE"}
+{"start": 2343.95, "pos": 0, "before": "", "from": "SPEX", "to": "SPAC", "after": "他的做法", "source": "qwen:qwen/qwen3.8-27b", "note": "SPEX→SPCE"}
 {"start": 2421.56, "pos": 1, "before": "那", "from": "SPC", "to": "SPCE", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SPC→SPCE"}
+{"start": 2450.78, "pos": 7, "before": "最糟就是", "from": "禁止", "to": "淨值", "after": "清算掉，", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}

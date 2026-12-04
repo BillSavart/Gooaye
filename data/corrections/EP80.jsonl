@@ -25,7 +25,10 @@
 {"start": 2183.09, "pos": 5, "before": "跟大家聊", "from": "CCR", "to": "CCL", "after": ",", "source": "git:bc19257"}
 {"start": 2183.99, "pos": 8, "before": "在有在聊", "from": "CCR", "to": "CCL", "after": " PCB", "source": "git:bc19257"}
 {"start": 2239.51, "pos": 5, "before": "能我只要", "from": "walk", "to": "watch", "after": "一個月，", "source": "git:bc19257"}
+{"start": 2287.53, "pos": 7, "before": "方說這種", "from": "全資", "to": "權值", "after": "股ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 2289.43, "pos": 0, "before": "", "from": "全資", "to": "權值", "after": "股ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2300.97, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股多少，", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2421.41, "pos": 4, "before": "用五星幫", "from": "AIDA", "to": "癌大", "after": "吹吹，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2426.19, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2438.49, "pos": 4, "before": "台股就是", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 2465.75, "pos": 0, "before": "", "from": "佳績", "to": "家機", "after": "又開始火", "source": "git:bc19257"}

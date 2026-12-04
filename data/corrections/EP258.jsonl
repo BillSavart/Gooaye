@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 24, "before": "、優迪與", "from": "Laonge棉脂淨", "to": "L'ange 棉之境", "after": "贊助。", "source": "git:bc19257"}
+{"start": 850.18, "pos": 5, "before": "覺得在烏", "from": "鴉", "to": "俄", "after": "戰爭之後", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 857.26, "pos": 6, "before": "人會講說", "from": "古埃", "to": "股癌", "after": "謝孟恭他", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1106.88, "pos": 0, "before": "", "from": "Cross track", "to": "CrowdStrike", "after": "我有加，", "source": "git:bc19257"}
 {"start": 1108.0, "pos": 0, "before": "", "from": "Cross track", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
@@ -9,6 +10,7 @@
 {"start": 1337.67, "pos": 4, "before": "搭配一些", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "git:bc19257"}
 {"start": 1560.78, "pos": 5, "before": "搭配一點", "from": "銷口", "to": "Sell Call", "after": "，", "source": "git:bc19257"}
 {"start": 1609.74, "pos": 0, "before": "", "from": "Draken Mirror", "to": "Stanley Druckenmiller", "after": "也這樣跟", "source": "git:bc19257"}
+{"start": 1704.6, "pos": 0, "before": "", "from": "ASMO", "to": "ASML", "after": "是垃圾嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "ASMO→ASML"}
 {"start": 1705.94, "pos": 0, "before": "", "from": "硬", "to": "應", "after": "材是垃圾", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
 {"start": 1782.81, "pos": 12, "before": "都是透過", "from": "QQM", "to": "QQQM", "after": ",", "source": "git:bc19257"}
 {"start": 1979.82, "pos": 4, "before": "再來就是", "from": "每", "to": "美", "after": "股只要有", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
@@ -23,10 +25,13 @@
 {"start": 2744.93, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2752.77, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "有空可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2762.21, "pos": 4, "before": "非常謝謝", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2835.09, "pos": 8, "before": "開啟或空", "from": "臺子啟", "to": "台指期", "after": "才是對的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台資; 臺子啟→台指期"}
 {"start": 2933.82, "pos": 6, "before": "好想問三", "from": "幅畫", "to": "福化", "after": "這個產業", "source": "git:bc19257"}
 {"start": 2945.9, "pos": 8, "before": "做了很多", "from": "閒答", "to": "賢達", "after": "，", "source": "git:bc19257"}
 {"start": 2967.9, "pos": 2, "before": "常聽", "from": "古來", "to": "股癌", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2976.58, "pos": 2, "before": "但是", "from": "古來", "to": "股癌", "after": "曾經說過", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 3012.74, "pos": 2, "before": "請求", "from": "古來", "to": "股癌", "after": "大家解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 3014.48, "pos": 1, "before": "祝", "from": "古來", "to": "股癌", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 3069.58, "pos": 4, "before": "可能做的", "from": "福", "to": "伏", "after": "特數字比", "source": "git:bc19257"}
 {"start": 3069.58, "pos": 7, "before": "的伏特數", "from": "字", "to": "", "after": "比較少的", "source": "git:bc19257"}
 {"start": 3084.64, "pos": 0, "before": "", "from": "ONSTM,", "to": "ON 、STM 、", "after": "", "source": "git:bc19257"}

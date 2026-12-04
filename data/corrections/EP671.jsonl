@@ -3,6 +3,8 @@
 {"start": 315.3, "pos": 4, "before": "就類似蒙", "from": "哥", "to": "格", "after": "講的，", "source": "git:d43172a"}
 {"start": 785.17, "pos": 2, "before": "像國", "from": "際", "to": "巨", "after": "如果再繼", "source": "git:d43172a"}
 {"start": 826.32, "pos": 0, "before": "", "from": "Pidmic ", "to": "PMIC、", "after": "Powe", "source": "git:d43172a"}
+{"start": 867.18, "pos": 8, "before": "是會看到", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
+{"start": 1008.44, "pos": 6, "before": "然像德州", "from": "遺棄", "to": "儀器", "after": "也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "德州遺棄→德州儀器"}
 {"start": 1021.42, "pos": 3, "before": "因為在", "from": "金融", "to": "晶圓", "after": "代工端這", "source": "git:d43172a"}
 {"start": 1045.08, "pos": 3, "before": "或像是", "from": "彈", "to": "鉭", "after": "電容，", "source": "git:d43172a"}
 {"start": 1114.8, "pos": 8, "before": "候就是安", "from": "氏", "to": "世", "after": "半導體，", "source": "git:d43172a"}
@@ -18,6 +20,7 @@
 {"start": 1442.72, "pos": 7, "before": "是日本三", "from": "控", "to": " con", "after": "，", "source": "git:d43172a"}
 {"start": 1516.12, "pos": 12, "before": "er端或", "from": "在", "to": "載", "after": "板端這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "在板→載板"}
 {"start": 1633.87, "pos": 3, "before": "然後在", "from": "SP", "to": "ASP", "after": "也是有機", "source": "git:d43172a"}
+{"start": 2373.04, "pos": 2, "before": "先祝", "from": "秋口", "to": "Choco", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2384.28, "pos": 6, "before": "孟恭覺得", "from": "食音", "to": "石英", "after": "元件，", "source": "git:d43172a"}
 {"start": 2393.64, "pos": 3, "before": "然後在", "from": "食音", "to": "石英", "after": "元件的話", "source": "git:d43172a"}
 {"start": 2406.68, "pos": 4, "before": "那台股的", "from": "食音", "to": "石英", "after": "元件，", "source": "git:d43172a"}

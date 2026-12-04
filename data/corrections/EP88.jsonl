@@ -2,6 +2,8 @@
 {"start": 721.85, "pos": 1, "before": "那", "from": "利", "to": "麗", "after": "豐，", "source": "git:bc19257"}
 {"start": 802.19, "pos": 3, "before": "那還有", "from": "未", "to": "蔚", "after": "來汽車，", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
 {"start": 997.95, "pos": 1, "before": "這", "from": "未", "to": "蔚", "after": "來他目前", "source": "git:bc19257"}
+{"start": 1073.51, "pos": 7, "before": "已經丟了", "from": "擊鼓", "to": "幾股", "after": "進去，", "source": "qwen:qwen/qwen3.8-27b", "note": "擊鼓→技股"}
+{"start": 1083.27, "pos": 11, "before": "丟個零星", "from": "擊鼓", "to": "幾股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "擊鼓→技股"}
 {"start": 1104.69, "pos": 3, "before": "或者說", "from": "未", "to": "蔚", "after": "來汽車，", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
 {"start": 1619.99, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1626.59, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

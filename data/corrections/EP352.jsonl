@@ -11,6 +11,7 @@
 {"start": 526.44, "pos": 18, "before": "的，就是", "from": "假小", "to": "食潲", "after": "應該不是", "source": "git:bc19257"}
 {"start": 532.56, "pos": 5, "before": "今天變成", "from": "獸", "to": "受", "after": "精卵的時", "source": "git:bc19257"}
 {"start": 532.56, "pos": 14, "before": "候，因為", "from": "獸", "to": "受", "after": "精卵知道", "source": "git:bc19257"}
+{"start": 630.16, "pos": 35, "before": "最主要的", "from": "頭", "to": "投", "after": "片都是在", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 718.04, "pos": 19, "before": "到，魏哲", "from": "嘉", "to": "家", "after": "聊到說，", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 785.7, "pos": 16, "before": "候，就是", "from": "COWAS", "to": "CoWoS", "after": "封裝完的", "source": "git:bc19257"}
 {"start": 790.36, "pos": 16, "before": "候，就是", "from": "COWAS", "to": "CoWoS", "after": "封裝完的", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS封→CoWoS封; COWAS封裝→CoWoS封裝"}
@@ -18,6 +19,7 @@
 {"start": 909.41, "pos": 10, "before": "因是現在", "from": "偽", "to": "緯", "after": "創的產能", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 913.27, "pos": 4, "before": "所以等到", "from": "偽", "to": "緯", "after": "創的產能", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 942.27, "pos": 7, "before": "便可能在", "from": "Bone", "to": "BOM", "after": " Cos", "source": "git:bc19257"}
+{"start": 963.31, "pos": 15, "before": "因為整個", "from": "Bone", "to": "BOM", "after": " Cos", "source": "qwen:qwen/qwen3.8-27b", "note": "Bone→BOM"}
 {"start": 1130.02, "pos": 3, "before": "就像是", "from": "微", "to": "緯", "after": "創這樣子", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
 {"start": 1163.6, "pos": 13, "before": "tel的", "from": "Pontevacuo", "to": "Ponte Vecchio", "after": "系列，", "source": "git:bc19257"}
 {"start": 1386.51, "pos": 10, "before": "覺得一些", "from": "AC", "to": "ASIC ", "after": "公司，", "source": "git:bc19257"}
@@ -29,6 +31,7 @@
 {"start": 1606.29, "pos": 4, "before": "聽完美姬", "from": "古埃", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1649.53, "pos": 0, "before": "", "from": "I", "to": "癌", "after": "哥好，", "source": "git:bc19257"}
 {"start": 1875.05, "pos": 8, "before": "幹你娘幫", "from": "挨", "to": "癌", "after": "大清腔，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1875.05, "pos": 2, "before": "他說", "from": "秋口", "to": "Choco", "after": "幹你娘幫", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 秋口→Choco"}
 {"start": 1878.7, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好請問", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2034.74, "pos": 5, "before": "資觀念聽", "from": "古矮", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 2047.32, "pos": 5, "before": "資觀念聽", "from": "古矮", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
@@ -49,6 +52,7 @@
 {"start": 2605.66, "pos": 5, "before": "另外想請", "from": "愛", "to": "癌", "after": "大用湯老", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2616.42, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2616.82, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2690.13, "pos": 3, "before": "只是正", "from": "惡", "to": "二", "after": "的債券呢", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 2801.76, "pos": 7, "before": "我想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "git:bc19257"}
 {"start": 2812.54, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2821.22, "pos": 4, "before": "最後煩請", "from": "AIDA", "to": "癌大", "after": "祝我藥師", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}

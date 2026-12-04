@@ -5,6 +5,9 @@
 {"start": 166.96, "pos": 136, "before": "真的像是", "from": "和也", "to": "何A", "after": "或者說張", "source": "git:d43172a"}
 {"start": 166.96, "pos": 142, "before": "或者說張", "from": "嘉", "to": "家", "after": "倫講的，", "source": "git:d43172a"}
 {"start": 657.82, "pos": 127, "before": "就是當然", "from": "回答", "to": "輝達", "after": "財報開怎", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 750.89, "pos": 151, "before": "大家聊到", "from": "萬", "to": "旺", "after": "宏啊，他", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
+{"start": 750.89, "pos": 186, "before": "界就剩下", "from": "萬", "to": "旺", "after": "宏會做M", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
+{"start": 780.89, "pos": 116, "before": "的就剩下", "from": "萬", "to": "旺", "after": "宏可以去", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
 {"start": 1073.52, "pos": 6, "before": "就講到說", "from": "Trenium", "to": "Trainium", "after": " Fre", "source": "qwen:qwen/qwen3.8-27b", "note": "Trenium→Trainium"}
 {"start": 1077.86, "pos": 7, "before": "微講一下", "from": "Trenium", "to": "Trainium", "after": "應該會有", "source": "qwen:qwen/qwen3.8-27b", "note": "Trenium→Trainium"}
 {"start": 1083.74, "pos": 19, "before": "本是按照", "from": "Enthropic", "to": "Anthropic", "after": "的一個需", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
@@ -14,24 +17,35 @@
 {"start": 1228.1, "pos": 0, "before": "", "from": "BRAKON", "to": "Broadcom", "after": "應該是在", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 1231.94, "pos": 4, "before": "那為什麼", "from": "BRAKON", "to": "Broadcom", "after": "會想要賺", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 1265.26, "pos": 2, "before": "就是", "from": "BRAKON", "to": "Broadcom", "after": "可能要來", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; 就是BRAKON→就是Broadcom; 是BRAKON→是Broadcom"}
+{"start": 1313.48, "pos": 14, "before": "媽的提早", "from": "poin", "to": "pull-in", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "poin→pull-in"}
 {"start": 1352.16, "pos": 5, "before": "買很多的", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1353.82, "pos": 12, "before": "跟買了正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 1353.82, "pos": 3, "before": "就是買", "from": "臺子", "to": "台指", "after": "期然後跟", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，; 臺子期→台指期"}
 {"start": 1358.12, "pos": 12, "before": "都不買正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
+{"start": 1359.9, "pos": 3, "before": "因為正", "from": "額", "to": "二", "after": "對我們來", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 1368.86, "pos": 9, "before": "過可能是", "from": "臺子", "to": "台指", "after": "期或是正", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1368.86, "pos": 15, "before": "期或是正", "from": "額", "to": "二", "after": "啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二; 臺子期→台指期"}
 {"start": 1428.14, "pos": 3, "before": "像環球", "from": "金", "to": "晶", "after": "前面有題", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 1435.84, "pos": 12, "before": "權值股元", "from": "泰", "to": "太", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
+{"start": 1451.44, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "的話呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1458.22, "pos": 2, "before": "像是", "from": "帽簾", "to": "貿聯", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "帽簾→貿聯"}
+{"start": 1459.92, "pos": 3, "before": "或者說", "from": "鍵側", "to": "健策", "after": "啊這些，", "source": "qwen:qwen/qwen3.8-27b", "note": "鍵側→健策"}
 {"start": 1463.76, "pos": 3, "before": "我都說", "from": "臺光店", "to": "台光電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺光店→台光電"}
 {"start": 1464.42, "pos": 5, "before": "者說什麼", "from": "臺藥", "to": "台燿", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿"}
 {"start": 1467.14, "pos": 3, "before": "甚至是", "from": "微銀", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微銀→緯穎"}
 {"start": 1594.18, "pos": 2, "before": "雖然", "from": "海", "to": "癌", "after": "大說過有", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1607.5, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家開始", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1626.8, "pos": 9, "before": "我自己有", "from": "臺子", "to": "台指", "after": "部位，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 1628.82, "pos": 4, "before": "早知道我", "from": "臺子", "to": "台指", "after": "就開5倍", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1796.64, "pos": 2, "before": "哈囉", "from": "夢工", "to": "孟恭", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1898.0, "pos": 3, "before": "特地去", "from": "愛", "to": "癌", "after": "大推薦的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1900.6, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1906.18, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大給我一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1914.78, "pos": 5, "before": "最後祝福", "from": "愛", "to": "癌", "after": "大跟聽眾", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1948.68, "pos": 11, "before": "諾亞安哥", "from": "秋口", "to": "Choco", "after": "打掃會不", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1951.44, "pos": 6, "before": "好好喜歡", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1953.2, "pos": 9, "before": "分享一點", "from": "秋口", "to": "Choco", "after": "的日常嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1969.4, "pos": 7, "before": "罵我並用", "from": "秋口", "to": "Choco", "after": "的聲音祝", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2152.81, "pos": 1, "before": "在", "from": "FREZ", "to": "Threads", "after": "上面看到", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面; 在FREZ→在Threads; 在FREZ上→在Threads上; 在FREZ上面→在Threads上面"}
 {"start": 2166.83, "pos": 5, "before": "感同身受", "from": "AIDA", "to": "癌大", "after": "對於信仰", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2175.91, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

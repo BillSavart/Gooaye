@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "Alox亞歷斯", "to": "ALUXE 亞立詩", "after": "贊助。", "source": "git:bc19257"}
+{"start": 34.82, "pos": 36, "before": "至可以把", "from": "秋口", "to": "Choco", "after": "刻在戒指", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 107.36, "pos": 27, "before": "要拿我們", "from": "骨牌", "to": "股癌", "after": "FB的貼", "source": "qwen:qwen/qwen3.8-27b", "note": "們骨牌→們股癌; 我們骨牌→我們股癌"}
 {"start": 331.27, "pos": 30, "before": "們已經把", "from": "TechChip", "to": "Tag Chip", "after": "的sol", "source": "git:bc19257"}
 {"start": 348.43, "pos": 14, "before": "家公司叫", "from": "Inpinch", "to": "Impinj", "after": "，這家公", "source": "git:bc19257"}
@@ -14,11 +15,14 @@
 {"start": 685.88, "pos": 5, "before": "以很多生", "from": "計", "to": "技", "after": "股的走勢", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
 {"start": 699.14, "pos": 6, "before": "了這個生", "from": "計", "to": "技", "after": "之外呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
 {"start": 706.12, "pos": 13, "before": "這個潤泰", "from": "權", "to": "全", "after": "嘛，", "source": "git:bc19257"}
+{"start": 775.68, "pos": 4, "before": "除了潤泰", "from": "權", "to": "全", "after": "之外，", "source": "qwen:qwen/qwen3.8-27b", "note": "潤泰權→潤泰全"}
 {"start": 777.3, "pos": 9, "before": "聊到的寶", "from": "城", "to": "成", "after": "，", "source": "git:bc19257"}
 {"start": 780.62, "pos": 8, "before": "就是說像", "from": "金", "to": "京", "after": "城銀行，", "source": "git:bc19257"}
 {"start": 786.1, "pos": 5, "before": "是什麼中", "from": "債寶", "to": "再保", "after": "之類的，", "source": "git:bc19257"}
 {"start": 857.06, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率開始", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 859.86, "pos": 2, "before": "就是", "from": "駕", "to": "稼", "after": "動率回升", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1002.98, "pos": 5, "before": "來就是說", "from": "頭", "to": "投", "after": "片的節點", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1016.24, "pos": 6, "before": "他們去下", "from": "頭", "to": "投", "after": "片的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1087.68, "pos": 11, "before": "開始去做", "from": "longshore", "to": "Long/Short", "after": ",", "source": "git:bc19257"}
 {"start": 1251.84, "pos": 6, "before": "你說他的", "from": "Magic", "to": "Market", "after": " Cap", "source": "git:bc19257"}
 {"start": 1261.68, "pos": 17, "before": "跟扁一些", "from": "常", "to": "廠", "after": "務人員，", "source": "git:bc19257"}
@@ -43,6 +47,7 @@
 {"start": 2612.13, "pos": 6, "before": "想要請教", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2621.67, "pos": 3, "before": "那對於", "from": "愛", "to": "癌", "after": "大來說", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2633.47, "pos": 2, "before": "還請", "from": "愛", "to": "癌", "after": "大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2763.85, "pos": 7, "before": "始會考慮", "from": "未", "to": "胃", "after": "納量", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2851.74, "pos": 6, "before": "得它跟權", "from": "振", "to": "證", "after": "一樣", "source": "git:bc19257"}
 {"start": 2859.36, "pos": 10, "before": "就會吃到", "from": "硅磷", "to": "歸零", "after": "膏", "source": "git:bc19257"}
 {"start": 2875.16, "pos": 5, "before": "本上做權", "from": "振", "to": "證", "after": "要做得好", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}

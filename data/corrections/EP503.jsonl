@@ -1,6 +1,9 @@
+{"start": 10.99, "pos": 62, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 550.95, "pos": 10, "before": "是671", "from": "日元", "to": "億日圓", "after": "，", "source": "git:a4277a0"}
 {"start": 556.45, "pos": 5, "before": "概721", "from": "日元", "to": "億日圓", "after": "，", "source": "git:a4277a0"}
 {"start": 739.54, "pos": 7, "before": "是會等到", "from": "Focus", "to": "Forecast", "after": "的數字開", "source": "git:a4277a0"}
+{"start": 771.48, "pos": 2, "before": "美超", "from": "委", "to": "微", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "美超委→美超微; 超委→超微"}
+{"start": 772.08, "pos": 3, "before": "那美超", "from": "委", "to": "微", "after": "最近在新", "source": "qwen:qwen/qwen3.8-27b", "note": "美超委→美超微; 超委→超微"}
 {"start": 804.07, "pos": 10, "before": "那時候在", "from": "Hindeman", "to": "Hindenburg", "after": " Res", "source": "git:a4277a0"}
 {"start": 889.25, "pos": 5, "before": "是在美超", "from": "為", "to": "微", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "超為→超微"}
 {"start": 1056.58, "pos": 2, "before": "像是", "from": "即刻玩", "to": "極客灣", "after": "，", "source": "git:a4277a0"}
@@ -15,8 +18,10 @@
 {"start": 1505.49, "pos": 5, "before": "一推薦優", "from": "勢", "to": "式", "after": "資本，", "source": "git:a4277a0"}
 {"start": 1540.12, "pos": 2, "before": "拜託", "from": "挨", "to": "癌", "after": "大看到我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1579.56, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大我老大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1624.9, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "乖乖不要", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1683.59, "pos": 7, "before": "一下凱洛", "from": "", "to": "與世界", "after": "的末日日", "source": "git:a4277a0"}
 {"start": 1683.59, "pos": 13, "before": "界的末日", "from": "日常", "to": "", "after": "，", "source": "git:a4277a0"}
+{"start": 1740.9, "pos": 1, "before": "法", "from": "術", "to": "說", "after": "會上會打", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 2119.52, "pos": 9, "before": "032 ", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2161.44, "pos": 0, "before": "", "from": "梅谷", "to": "美股", "after": "小菜雞，", "source": "qwen:qwen/qwen3.8-27b", "note": "梅谷→美股"}
 {"start": 2163.5, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大選我選", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -27,6 +32,7 @@
 {"start": 2203.08, "pos": 2, "before": "我愛", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2205.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2222.84, "pos": 4, "before": "發現他是", "from": "挨", "to": "癌", "after": "大的忠實", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2276.28, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "一直幹凌", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2370.37, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2371.81, "pos": 4, "before": "想問一下", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2386.31, "pos": 4, "before": "最後祝福", "from": "Ida", "to": "癌大", "after": "一家人平", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

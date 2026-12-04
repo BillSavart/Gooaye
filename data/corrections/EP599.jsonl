@@ -1,3 +1,6 @@
+{"start": 10.72, "pos": 15, "before": "乎通通有", "from": "廚師", "to": "除濕", "after": "機、空氣", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
+{"start": 31.4, "pos": 5, "before": "HARP", "from": "廚師", "to": "除濕", "after": "機不只除", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
+{"start": 37.42, "pos": 5, "before": "就不只是", "from": "廚師", "to": "除濕", "after": "機，根本", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
 {"start": 58.74, "pos": 5, "before": "HARP", "from": "關通", "to": "滾筒", "after": "洗衣機加", "source": "git:a4277a0"}
 {"start": 58.74, "pos": 15, "before": "烘布朗熱", "from": "蹦", "to": "泵", "after": "烘衣機，", "source": "git:a4277a0"}
 {"start": 102.76, "pos": 11, "before": "有搭配著", "from": "Stating", "to": "Statin", "after": "的藥物在", "source": "git:a4277a0"}
@@ -22,20 +25,25 @@
 {"start": 1603.81, "pos": 18, "before": "己像像打", "from": "泥雞", "to": "妮姬", "after": "的一些戰", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬; 泥雞的→妮姬的"}
 {"start": 1955.62, "pos": 8, "before": "外面什麼", "from": "諸聖遺址", "to": "豬腎移植", "after": "就已經很", "source": "git:a4277a0"}
 {"start": 2198.3, "pos": 7, "before": "積啊什麼", "from": "茂", "to": "貿", "after": "聯啊建設", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 2198.3, "pos": 10, "before": "麼貿聯啊", "from": "建設", "to": "健策", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "建設→健策; 茂聯→貿聯"}
 {"start": 2201.72, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦啊佳澤", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 志邦→智邦"}
 {"start": 2201.72, "pos": 3, "before": "智邦啊", "from": "佳", "to": "嘉", "after": "澤這個以", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 志邦→智邦"}
+{"start": 2206.88, "pos": 11, "before": "要買聯發", "from": "課", "to": "科", "after": "聯發課", "source": "qwen:qwen/qwen3.8-27b", "note": "聯發課→聯發科"}
+{"start": 2206.88, "pos": 14, "before": "發科聯發", "from": "課", "to": "科", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聯發課→聯發科"}
 {"start": 2285.9, "pos": 15, "before": "萬歲謝謝", "from": "夢工", "to": "孟恭", "after": "大大無私", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 2292.98, "pos": 2, "before": "希望", "from": "夢工", "to": "孟恭", "after": "大大祝他", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2292.98, "pos": 15, "before": "利最後祝", "from": "夢工", "to": "孟恭", "after": "大一家跟", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2416.24, "pos": 9, "before": "一個那個", "from": "古矮", "to": "股癌", "after": "的遊行", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 2444.6, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2465.0, "pos": 12, "before": "二寶吧嗨", "from": "愛", "to": "癌", "after": "大9月底", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2469.48, "pos": 29, "before": "下一只是", "from": "秋口", "to": "Choco", "after": "一樣聰明", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2476.94, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大看了上", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2492.26, "pos": 4, "before": "他說感謝", "from": "愛", "to": "癌", "after": "大優質的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2500.36, "pos": 9, "before": "一次發現", "from": "愛", "to": "癌", "after": "大真的把", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2505.32, "pos": 2, "before": "那祝", "from": "愛", "to": "癌", "after": "大每天都", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2524.12, "pos": 14, "before": "紅了眼眶", "from": "EP957", "to": "EP598", "after": "說的這個", "source": "git:a4277a0"}
 {"start": 2693.8, "pos": 25, "before": "3675", "from": "德維", "to": " 德微", "after": "", "source": "git:a4277a0"}
+{"start": 2725.27, "pos": 5, "before": "你那個德", "from": "維", "to": "微", "after": "真的很久", "source": "qwen:qwen/qwen3.8-27b", "note": "德維→德微"}
 {"start": 2939.23, "pos": 17, "before": "安可以用", "from": "福利連", "to": "芙莉蓮", "after": "卡到蛋的", "source": "git:a4277a0"}
 {"start": 2943.57, "pos": 0, "before": "", "from": "辛", "to": "欣", "after": "梅爾卡到", "source": "git:a4277a0"}
 {"start": 2946.91, "pos": 8, "before": "寶貝有看", "from": "戀巨", "to": "鏈鋸", "after": "人嗎雷傑", "source": "git:a4277a0"}

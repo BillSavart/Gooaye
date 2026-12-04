@@ -4,8 +4,13 @@
 {"start": 896.05, "pos": 0, "before": "", "from": "Pantier", "to": "Palantir", "after": "已經噴到", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantier→Palantir"}
 {"start": 923.93, "pos": 9, "before": "多了一個", "from": "Parentier", "to": "Palantir", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
 {"start": 945.93, "pos": 1, "before": "那", "from": "Parentier", "to": "Palantir", "after": "目前用他", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
+{"start": 958.97, "pos": 13, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 999.31, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1010.29, "pos": 4, "before": "因為其實", "from": "Parentier", "to": "Palantir", "after": "的軟體是", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; Parentier的→Palantir的"}
+{"start": 1052.83, "pos": 9, "before": "可能持有", "from": "Pantheon", "to": "Palantir", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
+{"start": 1055.39, "pos": 0, "before": "", "from": "Pantheon", "to": "Palantir", "after": "到底在做", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 1118.01, "pos": 4, "before": "那實際上", "from": "Planetier", "to": "Palantir", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Planetier→Palantir"}
+{"start": 1121.45, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1183.18, "pos": 5, "before": "許是透過", "from": "相應", "to": "向量", "after": "化的方式", "source": "git:a4277a0"}
 {"start": 1392.22, "pos": 0, "before": "", "from": "COAS", "to": "CoWoS", "after": " 現在看", "source": "git:a4277a0"}
 {"start": 1394.06, "pos": 0, "before": "", "from": "Wi-Fi", "to": "wafer", "after": " per", "source": "git:a4277a0"}
@@ -14,18 +19,22 @@
 {"start": 1571.0, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1579.7, "pos": 8, "before": "是我在聽", "from": "古來", "to": "股癌", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1859.17, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2154.31, "pos": 6, "before": "猛力推爆", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2155.83, "pos": 8, "before": "上都會聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2163.67, "pos": 2, "before": "希望", "from": "艾", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2172.37, "pos": 3, "before": "那也祝", "from": "艾", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2179.43, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安當年", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2203.75, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家用苗", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2278.24, "pos": 2, "before": "去年", "from": "每", "to": "美", "after": "股績效也", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2321.76, "pos": 9, "before": "諾亞麗薩", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2460.28, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2462.4, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2480.48, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大家幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2591.54, "pos": 1, "before": "祝", "from": "古來", "to": "股癌", "after": "蛇年績效", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2664.61, "pos": 1, "before": "安", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2745.15, "pos": 0, "before": "", "from": "Manskin", "to": "Måneskin", "after": "的主唱", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 2754.57, "pos": 0, "before": "", "from": "Manskin", "to": "Måneskin", "after": "的演唱會", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 2764.11, "pos": 2, "before": "那個", "from": "Manskin", "to": "Måneskin", "after": "的團員", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
+{"start": 2790.57, "pos": 3, "before": "帥哥 ", "from": "古來", "to": "股癌", "after": "安安", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2798.17, "pos": 0, "before": "", "from": "餅酥", "to": "炳叔", "after": "烤玉米", "source": "git:a4277a0"}
 {"start": 2870.38, "pos": 4, "before": "所在感謝", "from": "愛", "to": "癌", "after": "大人生啟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

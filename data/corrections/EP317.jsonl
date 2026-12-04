@@ -3,12 +3,18 @@
 {"start": 38.8, "pos": 41, "before": "優惠碼 ", "from": "gooay1", "to": "gooaye", "after": "，購買兩", "source": "git:bc19257"}
 {"start": 58.86, "pos": 10, "before": "好，阿北", "from": "出事", "to": "初四", "after": "了，終於", "source": "git:bc19257"}
 {"start": 58.86, "pos": 18, "before": "終於來到", "from": "出事", "to": "初四", "after": "，很快的", "source": "git:bc19257"}
+{"start": 86.26, "pos": 4, "before": "我的遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 355.06, "pos": 0, "before": "", "from": "McDonnell", "to": "McDonald's", "after": ",", "source": "git:bc19257"}
 {"start": 355.74, "pos": 0, "before": "", "from": "Axon Mobile", "to": "ExxonMobil", "after": ",", "source": "git:bc19257"}
+{"start": 409.02, "pos": 11, "before": "使用像是", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 411.9, "pos": 4, "before": "那只是我", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 420.76, "pos": 5, "before": "以像什麼", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 442.7, "pos": 3, "before": "所以在", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 479.96, "pos": 0, "before": "", "from": "非收子", "to": "肥手指", "after": "事件幾乎", "source": "git:bc19257"}
 {"start": 482.86, "pos": 11, "before": "是會遇到", "from": "非收子", "to": "肥手指", "after": "事件，", "source": "git:bc19257"}
+{"start": 484.92, "pos": 5, "before": "導致你的", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 656.84, "pos": 5, "before": "麼叫做無", "from": "稽之談", "to": "基之彈", "after": "，", "source": "git:bc19257"}
+{"start": 1027.15, "pos": 14, "before": "就要趕快", "from": "OE", "to": "All-in", "after": "滿倉乾進", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 1054.87, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1182.11, "pos": 4, "before": "那時候的", "from": "shear", "to": "Shiller", "after": " PE是", "source": "git:bc19257"}
 {"start": 1183.69, "pos": 3, "before": "現在的", "from": "shear", "to": "Shiller", "after": " PE是", "source": "git:bc19257"}
@@ -28,8 +34,11 @@
 {"start": 1814.82, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1988.51, "pos": 21, "before": "050正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 2095.77, "pos": 9, "before": " in正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
+{"start": 2097.17, "pos": 17, "before": " in正", "from": "額", "to": "二", "after": "就對了，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2101.75, "pos": 3, "before": "就是正", "from": "額", "to": "二", "after": "9,", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2104.79, "pos": 2, "before": "可能", "from": "0608", "to": "006208", "after": " 10%", "source": "qwen:qwen/qwen3.8-27b", "note": "0608→006208"}
 {"start": 2107.49, "pos": 12, "before": "候就拉到", "from": "0608", "to": "006208", "after": " 20%", "source": "qwen:qwen/qwen3.8-27b", "note": "0608→006208"}
+{"start": 2110.95, "pos": 1, "before": "正", "from": "額", "to": "二", "after": "就慢慢降", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2204.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2205.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大知道我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2239.32, "pos": 3, "before": "這邊祝", "from": "來", "to": "癌", "after": "大家兔年", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -38,6 +47,7 @@
 {"start": 2259.06, "pos": 13, "before": "st聽股", "from": "挨", "to": "癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "股挨→股癌"}
 {"start": 2260.58, "pos": 3, "before": "常常聽", "from": "挨", "to": "癌", "after": "大不加修", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2268.6, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以繼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2284.92, "pos": 2, "before": "他說", "from": "Longshore", "to": "Long-Short", "after": "策略情誼", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 2286.6, "pos": 5, "before": "星好評吹", "from": "來", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2291.58, "pos": 5, "before": "請教關於", "from": "Longshore", "to": "Long-Short ", "after": "策略的配", "source": "git:bc19257"}
 {"start": 2306.38, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "會繼續收", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
@@ -52,3 +62,4 @@
 {"start": 2722.31, "pos": 3, "before": "那請問", "from": "AIDA", "to": "癌大", "after": "的看法是", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2724.23, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2738.53, "pos": 2, "before": "像是", "from": "戴", "to": "淡", "after": "馬錫，", "source": "git:bc19257"}
+{"start": 2928.75, "pos": 3, "before": "因為像", "from": "秋口", "to": "Choco", "after": "就曾經被", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

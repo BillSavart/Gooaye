@@ -1,5 +1,6 @@
 {"start": 55.78, "pos": 64, "before": "是知名江", "from": "昆", "to": "坤", "after": "俊醫師唯", "source": "git:bc19257"}
 {"start": 491.1, "pos": 2, "before": "什麼", "from": "Dario", "to": "Ray Dalio", "after": "啊，Ho", "source": "git:bc19257"}
+{"start": 491.1, "pos": 42, "before": "像台灣的", "from": "骨牌", "to": "股癌", "after": "啊，這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1223.57, "pos": 35, "before": "那個觀念", "from": "FedTel", "to": "Fat Tail", "after": "", "source": "git:bc19257"}
 {"start": 1749.85, "pos": 0, "before": "", "from": "會計", "to": "灰色", "after": "思考一樣", "source": "git:bc19257"}
 {"start": 1942.07, "pos": 10, "before": "吹吹號抱", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -8,3 +9,6 @@
 {"start": 1981.13, "pos": 3, "before": "那謝謝", "from": "愛", "to": "癌", "after": "大，祝全", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2134.63, "pos": 6, "before": "個美國在", "from": "2022", "to": "2020", "after": "年3月，", "source": "git:bc19257"}
 {"start": 2169.95, "pos": 2, "before": "他說", "from": "古埃", "to": "股癌", "after": "有限公司", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2462.51, "pos": 5, "before": "花費，兆", "from": "鳳", "to": "豐", "after": "金至少會", "source": "qwen:qwen/qwen3.8-27b", "note": "兆鳳金→兆豐金"}
+{"start": 2477.61, "pos": 32, "before": "持要存兆", "from": "鳳", "to": "豐", "after": "金", "source": "qwen:qwen/qwen3.8-27b", "note": "兆鳳金→兆豐金"}
+{"start": 2483.95, "pos": 16, "before": "搞不好兆", "from": "鳳", "to": "豐", "after": "金在未來", "source": "qwen:qwen/qwen3.8-27b", "note": "兆鳳金→兆豐金"}

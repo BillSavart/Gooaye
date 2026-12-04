@@ -1,9 +1,14 @@
 {"start": 362.38, "pos": 11, "before": "ay或是", "from": "Asheron", "to": "Ed Sheeran", "after": ",", "source": "git:bc19257"}
+{"start": 362.38, "pos": 3, "before": "像什麼", "from": "Coplay", "to": "Coldplay", "after": "或是Ed", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 637.78, "pos": 4, "before": "然後這個", "from": "宵夜龍氏", "to": "小野隆士", "after": "啊，", "source": "git:bc19257"}
 {"start": 844.98, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "自己的G", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 883.46, "pos": 12, "before": "在他的法", "from": "術", "to": "說", "after": "會上算是", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 943.98, "pos": 14, "before": "盤勒一下", "from": "Polo Auto Network", "to": "Palo Alto Networks", "after": ",", "source": "git:bc19257"}
 {"start": 948.18, "pos": 17, "before": "ler跟", "from": "CrossTrack", "to": "CrowdStrike", "after": "之後呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
+{"start": 948.18, "pos": 8, "before": "像是可能", "from": "Zscaller", "to": "Zscaler", "after": "跟Cro", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike; Zscaller→Zscaler"}
 {"start": 964.76, "pos": 24, "before": "ork跟", "from": "CrossTrack", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
+{"start": 964.76, "pos": 6, "before": "覺得可能", "from": "Polo Auto Network", "to": "Palo Alto Networks", "after": "跟Cro", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike; Polo Auto Network→Palo Alto Networks; Polo Auto→Palo Alto; Polo→Palo"}
+{"start": 967.96, "pos": 2, "before": "還有", "from": "Zscaller", "to": "Zscaler", "after": "他們可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Zscaller→Zscaler"}
 {"start": 1106.8, "pos": 5, "before": "我認為說", "from": "DAO", "to": "Dell", "after": "在後面應", "source": "git:bc19257"}
 {"start": 1540.81, "pos": 2, "before": "你從", "from": "BLFA", "to": "BofA", "after": "的資料就", "source": "git:bc19257"}
 {"start": 1781.67, "pos": 3, "before": "每次聽", "from": "挨", "to": "癌", "after": "大分享爸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -22,6 +27,7 @@
 {"start": 2246.01, "pos": 3, "before": "但聽到", "from": "愛", "to": "癌", "after": "大分享正", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2251.53, "pos": 2, "before": "推薦", "from": "愛", "to": "癌", "after": "大回孃家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2254.61, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大分享秋", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2254.61, "pos": 6, "before": "癌大分享", "from": "秋口", "to": "Choco", "after": "和諾亞，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 秋口→Choco"}
 {"start": 2654.03, "pos": 2, "before": "就是", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2655.13, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2659.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大久是我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

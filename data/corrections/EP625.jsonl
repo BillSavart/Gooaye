@@ -1,4 +1,6 @@
 {"start": 26.72, "pos": 3, "before": "像是元", "from": "泰", "to": "太", "after": "威剛跟麥", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
+{"start": 61.86, "pos": 40, "before": "ne有給", "from": "骨牌", "to": "股癌", "after": "聽眾一個", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 315.04, "pos": 3, "before": "有什麼", "from": "建設", "to": "健策", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "建設→健策"}
 {"start": 315.8, "pos": 0, "before": "", "from": "茂", "to": "貿", "after": "聯啊，", "source": "git:d43172a"}
 {"start": 318.58, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦啊，", "source": "git:d43172a"}
 {"start": 325.9, "pos": 0, "before": "", "from": "宏敬", "to": "鴻勁", "after": "，", "source": "git:d43172a"}
@@ -7,27 +9,43 @@
 {"start": 384.66, "pos": 2, "before": "因為", "from": "茂", "to": "貿", "after": "聯做的東", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 425.88, "pos": 4, "before": "那再來在", "from": "臺光店", "to": "台光電", "after": "這邊，", "source": "git:d43172a"}
 {"start": 446.66, "pos": 5, "before": "反而只有", "from": "臺光店", "to": "台光電", "after": "在跌，", "source": "git:d43172a"}
+{"start": 465.56, "pos": 3, "before": "很多法", "from": "輪", "to": "人", "after": "圈的人或", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 500.27, "pos": 4, "before": "就是像是", "from": "Lumenton", "to": "Lumentum", "after": "或者說C", "source": "qwen:qwen/qwen3.8-27b", "note": "Lumenton→Lumentum"}
 {"start": 727.14, "pos": 28, "before": "個整合的", "from": "RAC", "to": "Rack", "after": "之間的連", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 754.92, "pos": 1, "before": "是", "from": "Pfison", "to": "Phison", "after": ",", "source": "git:d43172a"}
 {"start": 755.86, "pos": 1, "before": "那", "from": "Pfison", "to": "Phison", "after": "是誰？", "source": "git:d43172a"}
+{"start": 956.35, "pos": 10, "before": "他去買下", "from": "Grok", "to": "Groq", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
 {"start": 1238.99, "pos": 6, "before": "你像這個", "from": "TPU的", "to": "DPU 的 ", "after": "Stor", "source": "git:d43172a"}
 {"start": 1238.99, "pos": 20, "before": "age ", "from": "server", "to": "Server", "after": ",", "source": "git:d43172a"}
 {"start": 1265.47, "pos": 6, "before": "來先拿到", "from": "跨", "to": " Qual", "after": "的人，", "source": "git:d43172a"}
 {"start": 1283.53, "pos": 11, "before": "他需要去", "from": "跨", "to": " Qual", "after": "的話，", "source": "git:d43172a"}
 {"start": 1285.39, "pos": 8, "before": "不需要去", "from": "跨", "to": " Qual", "after": "，", "source": "git:d43172a"}
+{"start": 1339.99, "pos": 9, "before": "了一個跟", "from": "Grok", "to": "Groq", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
 {"start": 1378.55, "pos": 18, "before": "討論這個", "from": "Bluefield TPU", "to": "BlueField DPU", "after": ",", "source": "git:d43172a"}
 {"start": 1387.29, "pos": 0, "before": "", "from": "Bluefield TPU", "to": "BlueField DPU", "after": "應該會是", "source": "git:d43172a"}
 {"start": 1489.27, "pos": 8, "before": "怎麼會有", "from": "全年的", "to": "群聯的 ", "after": "Cont", "source": "git:d43172a"}
 {"start": 1669.75, "pos": 2, "before": "安安", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2383.12, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大大安大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2388.14, "pos": 0, "before": "", "from": "Domino pizza", "to": "Domino's Pizza", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Domino pizza→Domino's Pizza"}
 {"start": 2394.34, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2404.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大建議我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2406.12, "pos": 11, "before": "不為買正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 2413.66, "pos": 3, "before": "這個蒙", "from": "田", "to": "恬", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙田→蒙恬"}
+{"start": 2417.28, "pos": 4, "before": "我知道蒙", "from": "田", "to": "恬", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙田→蒙恬"}
 {"start": 2479.26, "pos": 14, "before": "部位買正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
+{"start": 2484.64, "pos": 9, "before": "麼喜歡正", "from": "額", "to": "二", "after": "的原因，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2492.92, "pos": 7, "before": "得說買正", "from": "額", "to": "二", "after": "很好嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2496.74, "pos": 9, "before": "國家的正", "from": "額", "to": "二", "after": "是好東西", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2501.98, "pos": 6, "before": "不是說正", "from": "額", "to": "二", "after": "不能買，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2515.02, "pos": 6, "before": "得你的正", "from": "額", "to": "二", "after": "是長什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2586.15, "pos": 11, "before": "喜歡我的", "from": "綿", "to": "眠", "after": "豆腐，", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
 {"start": 2621.99, "pos": 3, "before": "一記得", "from": "艾", "to": "癌", "after": "大以前說", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2741.58, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2752.1, "pos": 2, "before": "希望", "from": "艾", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2762.58, "pos": 1, "before": "推", "from": "艾", "to": "癌", "after": "大玩一個", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2772.02, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2791.94, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2898.58, "pos": 2, "before": "以及", "from": "CPU", "to": "CPO", "after": "的問題獲", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2916.3, "pos": 3, "before": "可能請", "from": "來", "to": "癌", "after": "大家解或", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2951.42, "pos": 13, "before": "就是說在", "from": "CPU", "to": "CPO", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 2971.84, "pos": 3, "before": "就是上", "from": "泉", "to": "詮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "上泉→上詮"}

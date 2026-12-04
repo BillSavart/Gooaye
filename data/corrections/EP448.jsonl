@@ -2,10 +2,14 @@
 {"start": 767.78, "pos": 2, "before": "當然", "from": "志", "to": "智", "after": "邦也不是", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 809.4, "pos": 5, "before": "為這東西", "from": "揮打", "to": "輝達", "after": "有些是不", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 879.42, "pos": 3, "before": "就是安", "from": "菲", "to": "費", "after": "諾跟Ve", "source": "qwen:qwen/qwen3.8-27b", "note": "安菲諾→安費諾"}
+{"start": 893.58, "pos": 5, "before": "是台灣的", "from": "尚泉", "to": "上詮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "尚泉→上詮"}
+{"start": 894.72, "pos": 0, "before": "", "from": "尚泉", "to": "上詮", "after": "是跟台積", "source": "qwen:qwen/qwen3.8-27b", "note": "尚泉→上詮"}
 {"start": 906.66, "pos": 0, "before": "", "from": "TSN", "to": "TSMC", "after": "這邊當然", "source": "git:bc19257"}
 {"start": 938.58, "pos": 3, "before": "就像說", "from": "惠", "to": "輝", "after": "達曝光度", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
+{"start": 963.52, "pos": 11, "before": "以供幾個", "from": "RAC", "to": "Rack", "after": "去做使用", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 1004.88, "pos": 10, "before": "面的工業", "from": "復", "to": "富", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "工業復聯→工業富聯"}
 {"start": 1007.12, "pos": 4, "before": "然後工業", "from": "復", "to": "富", "after": "聯下面的", "source": "qwen:qwen/qwen3.8-27b", "note": "工業復聯→工業富聯"}
+{"start": 1007.12, "pos": 10, "before": "下面的鴻", "from": "拜", "to": "佰", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "工業復聯→工業富聯; 鴻拜→鴻佰"}
 {"start": 1034.7, "pos": 7, "before": "候他去跟", "from": "偽", "to": "緯", "after": "創搶板子", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1105.89, "pos": 6, "before": "如果今天", "from": "紅白", "to": "鴻佰", "after": "跟工業復", "source": "qwen:qwen/qwen3.8-27b", "note": "工業復聯→工業富聯; 紅白→鴻佰"}
 {"start": 1105.89, "pos": 11, "before": "佰跟工業", "from": "復", "to": "富", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "工業復聯→工業富聯; 紅白→鴻佰"}
@@ -25,6 +29,9 @@
 {"start": 2518.7, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "大佬有在", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2532.26, "pos": 4, "before": "那謝謝孟", "from": "宮", "to": "恭", "after": "大佬的分", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
 {"start": 2534.26, "pos": 3, "before": "希望孟", "from": "宮", "to": "恭", "after": "跟聽友們", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2631.1, "pos": 2, "before": "祝福", "from": "秋口", "to": "Choco", "after": "健康，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2828.26, "pos": 2, "before": "感謝", "from": "挨大挨", "to": "癌大癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2831.36, "pos": 3, "before": "沒想到", "from": "挨", "to": "癌", "after": "大回台灣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2833.8, "pos": 9, "before": "這麼愛高", "from": "谷錫", "to": "股息", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷錫→高股息"}
+{"start": 2840.14, "pos": 7, "before": "說我的聯", "from": "店", "to": "電", "after": "買了十幾", "source": "qwen:qwen/qwen3.8-27b", "note": "聯店→聯電"}
 {"start": 2853.42, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

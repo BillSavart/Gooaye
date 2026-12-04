@@ -14,6 +14,7 @@
 {"start": 1319.77, "pos": 10, "before": "可以跟著", "from": "經驗", "to": "晶圓", "after": "代工報價", "source": "git:bc19257"}
 {"start": 1339.45, "pos": 0, "before": "", "from": "254", "to": "2454 ", "after": "聯發科呢", "source": "git:bc19257"}
 {"start": 1347.75, "pos": 19, "before": "的，像瑞", "from": "玉", "to": "昱", "after": "，有很多", "source": "git:bc19257"}
+{"start": 1354.31, "pos": 13, "before": "%的嘛，", "from": "新華", "to": "信驊", "after": "跟", "source": "qwen:qwen/qwen3.8-27b", "note": "新華→信驊"}
 {"start": 1356.89, "pos": 1, "before": "跟", "from": "翔", "to": "祥", "after": "碩，看起", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 1356.89, "pos": 16, "before": "打擊啊，", "from": "翔", "to": "祥", "after": "碩甚至是", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 1540.89, "pos": 5, "before": "像是太陽", "from": "優", "to": "誘", "after": "電啊", "source": "git:bc19257"}
@@ -33,5 +34,6 @@
 {"start": 2405.28, "pos": 26, "before": "萬分感謝", "from": "AIDA", "to": "癌大", "after": "的無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2420.2, "pos": 11, "before": "眾留言問", "from": "AIDA", "to": "癌大", "after": "英文怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2430.66, "pos": 19, "before": "，最後祝", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2435.1, "pos": 7, "before": "康長大，", "from": "秋口", "to": "Choco", "after": "吃不完的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2512.16, "pos": 12, "before": "CB啊、", "from": "瓶蓋", "to": "蘋概", "after": "股啊，就", "source": "git:bc19257"}
 {"start": 2553.72, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達，就", "source": "git:bc19257"}

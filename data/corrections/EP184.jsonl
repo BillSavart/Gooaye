@@ -2,6 +2,7 @@
 {"start": 91.22, "pos": 31, "before": "聊天，李", "from": "一", "to": "毅", "after": "誠是大學", "source": "git:bc19257"}
 {"start": 359.13, "pos": 38, "before": "我去考機", "from": "制", "to": "師", "after": "的時候，", "source": "git:bc19257"}
 {"start": 359.13, "pos": 67, "before": "什麼臺大", "from": "演", "to": "研究", "after": "所第一名", "source": "git:bc19257"}
+{"start": 458.19, "pos": 35, "before": "，套一句", "from": "臺博", "to": "塔雷伯", "after": "上一集我", "source": "qwen:qwen/qwen3.8-27b", "note": "臺博→塔雷伯"}
 {"start": 477.21, "pos": 14, "before": "幹，你變", "from": "嬌妹兒", "to": " John Mayer", "after": "之類的", "source": "git:bc19257"}
 {"start": 502.23, "pos": 27, "before": " of ", "from": "the Young", "to": "Leon", "after": "，這個李", "source": "git:bc19257"}
 {"start": 502.23, "pos": 34, "before": "n，這個", "from": "李", "to": "里", "after": "昂王族這", "source": "git:bc19257"}
@@ -25,6 +26,7 @@
 {"start": 1366.66, "pos": 3, "before": "想詢問", "from": "挨", "to": "癌", "after": "大關於價", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1393.5, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大 祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1393.5, "pos": 7, "before": "大 祝福", "from": "挨", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1395.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "持續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1406.74, "pos": 2, "before": "所以", "from": "組織", "to": "左側", "after": "交易就是", "source": "git:bc19257"}
 {"start": 1582.07, "pos": 0, "before": "", "from": "比特幣", "to": "交易", "after": "所去交易", "source": "git:bc19257"}
 {"start": 1773.1, "pos": 2, "before": "車用", "from": "湄谷", "to": "美股", "after": "解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "湄谷→美股"}
@@ -39,8 +41,14 @@
 {"start": 1994.37, "pos": 7, "before": "看到什麼", "from": "漢訓", "to": "撼訊", "after": "國巨", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訓→撼訊"}
 {"start": 2081.94, "pos": 0, "before": "", "from": "古I", "to": "股癌", "after": "群吵架救", "source": "git:bc19257"}
 {"start": 2084.02, "pos": 3, "before": "只要在", "from": "古I", "to": "股癌", "after": "群裡吵架", "source": "git:bc19257"}
+{"start": 2092.32, "pos": 0, "before": "", "from": "古I", "to": "股癌", "after": "的tel", "source": "qwen:qwen/qwen3.8-27b", "note": "古I→股癌"}
+{"start": 2096.3, "pos": 3, "before": "歡迎來", "from": "古I", "to": "股癌", "after": "群吵架", "source": "qwen:qwen/qwen3.8-27b", "note": "古I→股癌"}
 {"start": 2168.26, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大助全家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2204.02, "pos": 3, "before": "股值用", "from": "4月P", "to": " Forward P/E", "after": "來算", "source": "git:bc19257"}
+{"start": 2256.58, "pos": 4, "before": "遇到你跟", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2257.48, "pos": 5, "before": "望可以用", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2260.18, "pos": 2, "before": "不是", "from": "秋口", "to": "Choco", "after": "幹你娘是", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2270.98, "pos": 8, "before": "兩年的菜", "from": "肌", "to": "雞", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2379.52, "pos": 1, "before": "在", "from": "進入", "to": "金融", "after": "海嘯之前", "source": "git:bc19257"}
+{"start": 2380.76, "pos": 1, "before": "在", "from": "打抗", "to": "達康", "after": "泡沫之前", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 2497.88, "pos": 0, "before": "", "from": "瓜哥何依", "to": "括號合一", "after": "", "source": "git:bc19257"}

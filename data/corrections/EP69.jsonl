@@ -9,6 +9,10 @@
 {"start": 327.76, "pos": 3, "before": "這是從", "from": "古來", "to": "股癌", "after": "過來的。", "source": "git:bc19257"}
 {"start": 352.54, "pos": 5, "before": "方說提到", "from": "Coplay", "to": "Coldplay", "after": ",", "source": "git:bc19257"}
 {"start": 354.38, "pos": 0, "before": "", "from": "Coplay", "to": "Coldplay", "after": "就是大家", "source": "git:bc19257"}
+{"start": 359.14, "pos": 1, "before": "那", "from": "Coplay", "to": "Coldplay", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 478.5, "pos": 0, "before": "", "from": "Coplay", "to": "Coldplay", "after": "的這個S", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 481.14, "pos": 3, "before": "那其實", "from": "Coplay", "to": "Coldplay", "after": "有很多B", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 485.24, "pos": 0, "before": "", "from": "Coplay", "to": "Coldplay", "after": "空白B-", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 587.55, "pos": 1, "before": "有", "from": "林立", "to": "零利率", "after": "，", "source": "git:bc19257"}
 {"start": 602.27, "pos": 6, "before": "我很喜歡", "from": "用Mask", "to": "Elon Musk", "after": "這樣，", "source": "git:bc19257"}
 {"start": 860.72, "pos": 0, "before": "", "from": "名稱", "to": "明晟", "after": "指數的豆", "source": "git:bc19257"}
@@ -17,9 +21,15 @@
 {"start": 1229.73, "pos": 3, "before": "聯發科", "from": "利基", "to": "立積", "after": "等等的，", "source": "git:bc19257"}
 {"start": 1236.73, "pos": 0, "before": "", "from": "Gomexx", "to": "Goldman Sachs", "after": "有出一個", "source": "git:bc19257"}
 {"start": 1343.38, "pos": 8, "before": "去懲罰中", "from": "興", "to": "芯國際", "after": "，", "source": "git:bc19257"}
+{"start": 1345.36, "pos": 1, "before": "中", "from": "興", "to": "芯", "after": "就是中國", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
+{"start": 1421.32, "pos": 2, "before": "像中", "from": "興", "to": "芯", "after": "或是聯電", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
+{"start": 1440.14, "pos": 3, "before": "目前中", "from": "興", "to": "芯", "after": "被ban", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
 {"start": 1473.56, "pos": 5, "before": "是跟這個", "from": "Global Foundry", "to": "GlobalFoundries", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Global Foundry→GlobalFoundries"}
 {"start": 1475.32, "pos": 0, "before": "", "from": "Global Founder", "to": "GlobalFoundries", "after": "買的，", "source": "git:bc19257"}
 {"start": 1477.56, "pos": 9, "before": "去吃下中", "from": "興", "to": "芯國際", "after": "掉下來的", "source": "git:bc19257"}
+{"start": 1480.66, "pos": 8, "before": "目前對中", "from": "興", "to": "芯", "after": "的制裁還", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
+{"start": 1501.4, "pos": 1, "before": "中", "from": "興", "to": "芯", "after": "的製程又", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
+{"start": 1514.12, "pos": 3, "before": "所以中", "from": "興", "to": "芯", "after": "目前他所", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
 {"start": 1538.14, "pos": 4, "before": "聯電、智", "from": "源", "to": "原", "after": "等等，", "source": "git:bc19257"}
 {"start": 1565.32, "pos": 5, "before": "的會把中", "from": "興", "to": "芯國際", "after": "也掐死嗎", "source": "git:bc19257"}
 {"start": 1640.88, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

@@ -5,22 +5,34 @@
 {"start": 283.01, "pos": 13, "before": "月前看到", "from": "A0C的Mark Andresen", "to": "a16z 的 Marc Andreessen", "after": ",", "source": "git:bc19257"}
 {"start": 356.31, "pos": 5, "before": "是聯動在", "from": "拿", "to": "放", "after": "一些無薪", "source": "git:bc19257"}
 {"start": 873.73, "pos": 11, "before": "22這種", "from": "臨時", "to": "凌遲", "after": "盤也是一", "source": "git:bc19257"}
+{"start": 1129.85, "pos": 10, "before": "大家分享", "from": "Longshore", "to": "Long-Short", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
+{"start": 1131.89, "pos": 3, "before": "但是我", "from": "Longshore", "to": "Long-Short", "after": "其實只有", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
+{"start": 1200.49, "pos": 9, "before": "op5 ", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1331.47, "pos": 5, "before": "是納斯達", "from": "剋", "to": "克", "after": "期貨在做", "source": "qwen:qwen/qwen3.8-27b", "note": "納斯達剋→納斯達克; 納斯達剋→那斯達克"}
 {"start": 1374.65, "pos": 0, "before": "", "from": "艾謝", "to": "愛榭", "after": "克還是誰", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 1707.24, "pos": 15, "before": "列文在罵", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 1789.96, "pos": 0, "before": "", "from": "私生", "to": "資深", "after": "老股民哥", "source": "git:bc19257"}
 {"start": 1789.96, "pos": 5, "before": "深老股民", "from": "哥", "to": "老", "after": "爸說，", "source": "git:bc19257"}
+{"start": 1815.08, "pos": 3, "before": "諾亞跟", "from": "秋口", "to": "Choco", "after": "世事順心", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1819.96, "pos": 2, "before": "就像", "from": "", "to": "股", "after": "海小魯哥", "source": "git:bc19257"}
+{"start": 1895.7, "pos": 15, "before": "你是什麼", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1926.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1933.02, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大炒股的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2118.03, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "目前手上", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2130.87, "pos": 6, "before": "幾集聽到", "from": "AIDA", "to": "癌大", "after": "說，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2134.27, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "推薦美股", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2214.12, "pos": 9, "before": "其他拿來", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2216.18, "pos": 4, "before": "因為現在", "from": "付", "to": "複", "after": "委託已經", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2228.7, "pos": 3, "before": "所以用", "from": "付", "to": "複", "after": "委託去定", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2333.48, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2346.92, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大的觀點", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2368.84, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大接下來", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2375.1, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2375.6, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2411.12, "pos": 6, "before": "去鎖一個", "from": "trading", "to": "trailing", "after": " sto", "source": "qwen:qwen/qwen3.8-27b", "note": "trading→trailing"}
+{"start": 2414.02, "pos": 5, "before": "是他那個", "from": "trading", "to": "trailing", "after": " sto", "source": "qwen:qwen/qwen3.8-27b", "note": "trading→trailing"}
+{"start": 2525.84, "pos": 6, "before": "接鎖一個", "from": "trading", "to": "trailing", "after": " sto", "source": "qwen:qwen/qwen3.8-27b", "note": "trading→trailing"}
+{"start": 2569.74, "pos": 9, "before": "去達到正", "from": "惡", "to": "二", "after": "的效果，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 2629.25, "pos": 2, "before": "你買", "from": "臺子旗", "to": "台指期", "after": "變的，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2631.53, "pos": 5, "before": "以其實像", "from": "臺子旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2658.63, "pos": 6, "before": "我覺得用", "from": "臺子旗", "to": "台指期", "after": "應該是比", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}

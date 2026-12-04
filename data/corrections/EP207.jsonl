@@ -1,4 +1,7 @@
 {"start": 360.59, "pos": 3, "before": "想要解", "from": "職", "to": "質", "after": "，", "source": "git:bc19257"}
+{"start": 361.27, "pos": 7, "before": "不給我解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
+{"start": 392.93, "pos": 7, "before": "不給我解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
+{"start": 980.67, "pos": 18, "before": "的台灣大", "from": "全職", "to": "權值", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1128.51, "pos": 1, "before": "像", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 1319.01, "pos": 10, "before": "到更多的", "from": "WiFi", "to": "wafer", "after": "這樣，", "source": "git:bc19257"}
 {"start": 1632.53, "pos": 7, "before": "無情辣定", "from": "毛", "to": "錨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨; 定毛，→定錨，"}
@@ -18,6 +21,7 @@
 {"start": 2244.3, "pos": 4, "before": "那想請教", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2247.86, "pos": 2, "before": "另外", "from": "挨", "to": "癌", "after": "大會設定", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2258.1, "pos": 3, "before": "那謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2260.62, "pos": 0, "before": "", "from": "秋口2022", "to": "Choco2022", "after": "繼續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2476.5, "pos": 1, "before": "那", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2519.28, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2659.52, "pos": 10, "before": "關鍵意見", "from": "理想", "to": "領袖", "after": "要講什麼", "source": "git:bc19257"}

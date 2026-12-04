@@ -1,6 +1,10 @@
 {"start": 12.54, "pos": 12, "before": "威脅防護", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:a4277a0"}
+{"start": 12.54, "pos": 60, "before": "人宴的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 59.04, "pos": 9, "before": "時候輸入", "from": "古來", "to": "股癌", "after": "的優惠碼", "source": "qwen:qwen/qwen3.8-27b", "note": "入古來→入股癌; 輸入古來→輸入股癌"}
 {"start": 303.28, "pos": 12, "before": "說是幫黃", "from": "榮", "to": "仁", "after": "勳做氣球", "source": "git:a4277a0"}
+{"start": 312.92, "pos": 36, "before": "你就忘記", "from": "秋口", "to": "Choco", "after": "了，就想", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 319.86, "pos": 26, "before": "r，其實", "from": "秋口", "to": "Choco", "after": "一直都在", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 329.66, "pos": 1, "before": "那", "from": "秋口", "to": "Choco", "after": "還是我們", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 417.38, "pos": 2, "before": "小鬼", "from": "谷", "to": "股", "after": "就有漲停", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 774.39, "pos": 7, "before": "像有一億", "from": "的，", "to": "", "after": "", "source": "git:a4277a0"}
 {"start": 775.43, "pos": 0, "before": "", "from": "只有", "to": "", "after": "美元沒有", "source": "git:a4277a0"}
@@ -9,12 +13,17 @@
 {"start": 1196.19, "pos": 2, "before": "像是", "from": "Ludnick", "to": "Lutnick", "after": ",", "source": "git:a4277a0"}
 {"start": 1253.81, "pos": 33, "before": "ngs ", "from": "Code", "to": "Call", "after": "啦，", "source": "git:a4277a0"}
 {"start": 1256.99, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "開出來的", "source": "git:a4277a0"}
+{"start": 1272.53, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "的內容是", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1275.97, "pos": 21, "before": "ngs ", "from": "Code", "to": "Call", "after": "釋出了蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1280.11, "pos": 9, "before": "不知道說", "from": "HUG", "to": "Hock", "after": "是吃炸彈", "source": "git:a4277a0"}
+{"start": 1321.27, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "又被問到", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1367.09, "pos": 3, "before": "那針對", "from": "CPU", "to": "CPO", "after": "的部分是", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1383.51, "pos": 18, "before": "全部使用", "from": "CPU", "to": "CPO", "after": ",", "source": "git:a4277a0"}
 {"start": 1397.79, "pos": 8, "before": "備包含了", "from": "CPU", "to": "CPO", "after": ",", "source": "git:a4277a0"}
 {"start": 1399.63, "pos": 6, "before": "不限於是", "from": "CPU", "to": "CPO", "after": ",", "source": "git:a4277a0"}
 {"start": 1407.63, "pos": 12, "before": "U或是說", "from": "RAC", "to": "Rack ", "after": "數量，", "source": "git:a4277a0"}
 {"start": 1415.29, "pos": 5, "before": "是是要用", "from": "CPU", "to": "CPO", "after": "還是使用", "source": "git:a4277a0"}
+{"start": 1504.85, "pos": 15, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面注意", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1518.85, "pos": 6, "before": "前就是以", "from": "BRAKON", "to": "Broadcom", "after": "為主嘛，", "source": "git:a4277a0"}
 {"start": 1522.85, "pos": 0, "before": "", "from": "Lchip", "to": "Alchip", "after": "啊，", "source": "git:a4277a0"}
 {"start": 1570.86, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有使用螢", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}

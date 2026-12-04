@@ -2,11 +2,17 @@
 {"start": 226.76, "pos": 8, "before": "大家聊到", "from": "智盛", "to": "志聖", "after": "嘛，", "source": "git:d43172a"}
 {"start": 238.8, "pos": 11, "before": "一些這種", "from": "COAS", "to": "CoWoS", "after": "相關的訂", "source": "git:d43172a"}
 {"start": 760.54, "pos": 9, "before": "分享那個", "from": "自慎", "to": "志聖", "after": "的案子，", "source": "git:d43172a"}
+{"start": 857.66, "pos": 11, "before": "rum的", "from": "CPU", "to": "CPO", "after": " sol", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 953.6, "pos": 12, "before": "他去收購", "from": "Grok", "to": "Groq", "after": ",", "source": "git:d43172a"}
 {"start": 961.82, "pos": 3, "before": "有五種", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 981.76, "pos": 4, "before": "那現在我", "from": "prefer", "to": "prefill", "after": ",", "source": "git:d43172a"}
 {"start": 983.9, "pos": 0, "before": "", "from": "prefer", "to": "prefill", "after": "可能就是", "source": "git:d43172a"}
 {"start": 986.3, "pos": 13, "before": "就是有跟", "from": "Grok", "to": "Groq", "after": "合作的L", "source": "git:d43172a"}
+{"start": 1049.54, "pos": 13, "before": "你要公佈", "from": "CPU", "to": "CPO", "after": "相關的東", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1053.26, "pos": 2, "before": "這個", "from": "CPU", "to": "CPO", "after": "的股票就", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1060.88, "pos": 5, "before": "明明公佈", "from": "CPU", "to": "CPO", "after": "的東西又", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1127.92, "pos": 0, "before": "", "from": "春", "to": "村", "after": "田要漲價", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 1128.96, "pos": 2, "before": "然後", "from": "春", "to": "村", "after": "田真的就", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 1191.55, "pos": 5, "before": "以我覺得", "from": "Vidya", "to": "NVIDIA", "after": "的狀態，", "source": "qwen:qwen/qwen3.8-27b", "note": "Vidya→NVIDIA"}
 {"start": 1339.14, "pos": 3, "before": "那個是", "from": "sudo", "to": "Pseudo", "after": " SRA", "source": "git:d43172a"}
 {"start": 1348.46, "pos": 6, "before": "時候在看", "from": "sudo", "to": "Pseudo", "after": " SRA", "source": "git:d43172a"}
@@ -25,6 +31,8 @@
 {"start": 1971.42, "pos": 5, "before": "還有想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2093.34, "pos": 3, "before": "那請問", "from": "猛公", "to": "孟恭", "after": "哥哥，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2128.76, "pos": 4, "before": "那想透過", "from": "愛", "to": "癌", "after": "大的金口", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2178.52, "pos": 3, "before": "訂那個", "from": "艾", "to": "愛", "after": "爾達啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾爾達→愛爾達"}
+{"start": 2179.68, "pos": 1, "before": "那", "from": "艾", "to": "愛", "after": "爾達那個", "source": "qwen:qwen/qwen3.8-27b", "note": "艾爾達→愛爾達"}
 {"start": 2263.76, "pos": 0, "before": "", "from": "NP", "to": "MP", "after": "等等的知", "source": "git:d43172a"}
 {"start": 2284.46, "pos": 1, "before": "那", "from": "NP", "to": "MP", "after": "就是說，", "source": "git:d43172a"}
 {"start": 2295.92, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

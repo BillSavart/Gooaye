@@ -2,6 +2,7 @@
 {"start": 73.36, "pos": 42, "before": "999的", "from": "多益之愛", "to": "艾", "after": "力線上課", "source": "git:bc19257"}
 {"start": 516.78, "pos": 13, "before": "iff ", "from": "Esness", "to": "Asness", "after": ",", "source": "git:bc19257"}
 {"start": 522.6, "pos": 10, "before": "一位叫做", "from": "Bob", "to": "Boaz", "after": " Wei", "source": "git:bc19257"}
+{"start": 981.79, "pos": 2, "before": "就是", "from": "骨牌", "to": "股癌", "after": "傳送門點", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1505.23, "pos": 3, "before": "那感謝", "from": "來", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1506.45, "pos": 3, "before": "想請問", "from": "來", "to": "癌", "after": "大對於零", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1515.03, "pos": 2, "before": "那問", "from": "來", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -10,8 +11,11 @@
 {"start": 1526.97, "pos": 4, "before": "那最後出", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1529.21, "pos": 8, "before": "長大孝順", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1548.53, "pos": 3, "before": "你一張", "from": "臺達店", "to": "台達電", "after": "就買不起", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1670.9, "pos": 2, "before": "舊舊", "from": "整頂", "to": "臻鼎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "整頂→臻鼎"}
 {"start": 1672.68, "pos": 0, "before": "", "from": "poneo", "to": "Ponyo", "after": "又來cu", "source": "git:bc19257"}
+{"start": 1675.98, "pos": 3, "before": "穩套跟", "from": "整頂", "to": "臻鼎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "整頂→臻鼎"}
 {"start": 1677.24, "pos": 1, "before": "穩", "from": "帽", "to": "懋", "after": "啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "穩帽→穩懋"}
+{"start": 1678.06, "pos": 5, "before": "105跟", "from": "整頂", "to": "臻鼎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "整頂→臻鼎"}
 {"start": 1997.61, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2004.09, "pos": 5, "before": "說想請問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2016.53, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大可不可", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -8,6 +8,7 @@
 {"start": 1096.94, "pos": 0, "before": "", "from": "42023", "to": "for 2023", "after": "的9到1", "source": "git:a4277a0"}
 {"start": 1241.44, "pos": 3, "before": "當地的", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "git:a4277a0"}
 {"start": 1637.92, "pos": 15, "before": "政府沒有", "from": "受益", "to": "授意", "after": "的狀態去", "source": "git:a4277a0"}
+{"start": 1753.15, "pos": 0, "before": "", "from": "VO", "to": "VOO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 1814.07, "pos": 12, "before": "錢放進去", "from": "沒", "to": "美", "after": "債嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "沒債→美債"}
 {"start": 1937.99, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1959.09, "pos": 2, "before": "麻煩", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -41,6 +42,7 @@
 {"start": 2534.51, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大別介意", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2536.13, "pos": 4, "before": "你還是比", "from": "三下自九", "to": "山下智久", "after": "帥", "source": "git:a4277a0"}
 {"start": 2594.12, "pos": 5, "before": "近在她的", "from": "FRED", "to": "Threads", "after": "上面", "source": "git:a4277a0"}
+{"start": 2625.24, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "會選擇", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2759.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2759.99, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2774.32, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

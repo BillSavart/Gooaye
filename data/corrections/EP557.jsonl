@@ -6,6 +6,7 @@
 {"start": 178.51, "pos": 10, "before": "叫做什麼", "from": "止", "to": "脂", "after": "蛋白A的", "source": "git:a4277a0"}
 {"start": 178.51, "pos": 13, "before": "麼脂蛋白", "from": "A", "to": "(a)", "after": "的，反而", "source": "git:a4277a0"}
 {"start": 300.89, "pos": 15, "before": "，也就是", "from": "子", "to": "脂", "after": "蛋白，也", "source": "git:a4277a0"}
+{"start": 641.36, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "雖然還有", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 781.26, "pos": 12, "before": "川普幣跟", "from": "馬利尼", "to": "梅蘭妮", "after": "亞幣，", "source": "git:a4277a0"}
 {"start": 787.96, "pos": 5, "before": "為發這種", "from": "Shake Coins", "to": "Shitcoins", "after": ",", "source": "git:a4277a0"}
 {"start": 979.4, "pos": 0, "before": "", "from": "Invidia,", "to": "NVIDIA，", "after": "", "source": "git:a4277a0"}
@@ -33,6 +34,9 @@
 {"start": 1139.9, "pos": 1, "before": "做", "from": "Trade", "to": "tray", "after": "什麼散熱", "source": "git:a4277a0"}
 {"start": 1142.16, "pos": 8, "before": "000多", "from": "REX", "to": "racks", "after": "就有這樣", "source": "git:a4277a0"}
 {"start": 1263.24, "pos": 19, "before": "000到", "from": "3000RMB時", "to": "3000 racks 之", "after": "間，", "source": "git:a4277a0"}
+{"start": 1335.48, "pos": 16, "before": "00多個", "from": "REX", "to": "racks", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
+{"start": 1338.36, "pos": 27, "before": "r當成是", "from": "REX", "to": "racks", "after": "來算的話", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
+{"start": 1349.52, "pos": 8, "before": "是數百臺", "from": "REX", "to": "racks", "after": "的一個出", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
 {"start": 1434.52, "pos": 6, "before": "也有一些", "from": "005年", "to": "0050", "after": "的東西，", "source": "git:a4277a0"}
 {"start": 1546.66, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1571.5, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大最近失", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

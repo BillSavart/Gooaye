@@ -8,6 +8,7 @@
 {"start": 393.8, "pos": 21, "before": "，或像是", "from": "Vixel", "to": "VCSEL", "after": "，垂直槍", "source": "git:bc19257"}
 {"start": 393.8, "pos": 29, "before": "L，垂直", "from": "槍", "to": "腔", "after": "面發射雷", "source": "git:bc19257"}
 {"start": 440.64, "pos": 7, "before": "今天看到", "from": "臺子", "to": "台指", "after": "期或是臺", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 440.64, "pos": 12, "before": "指期或是", "from": "臺子", "to": "台指", "after": "現貨有一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指; 臺子期→台指期"}
 {"start": 533.57, "pos": 2, "before": "像是", "from": "Otis", "to": "Altis", "after": ",", "source": "git:bc19257"}
 {"start": 534.31, "pos": 2, "before": "雖然", "from": "Otis", "to": "Altis", "after": "是一臺便", "source": "git:bc19257"}
 {"start": 546.69, "pos": 11, "before": "天買一個", "from": "Mastiz", "to": "Mercedes", "after": " E-C", "source": "git:bc19257"}
@@ -15,7 +16,9 @@
 {"start": 698.17, "pos": 4, "before": "其實你報", "from": "償", "to": "酬", "after": "基本上等", "source": "git:bc19257"}
 {"start": 698.17, "pos": 11, "before": "上等於是", "from": "文書", "to": "穩輸", "after": "，", "source": "git:bc19257"}
 {"start": 717.46, "pos": 0, "before": "", "from": "並撥", "to": "停泊", "after": "資金，", "source": "git:bc19257"}
+{"start": 864.22, "pos": 14, "before": "錢丟進去", "from": "全資", "to": "權值", "after": "股裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 883.78, "pos": 3, "before": "台灣的", "from": "臺子", "to": "台指", "after": "期從20", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 946.06, "pos": 3, "before": "灌進去", "from": "全資", "to": "權值", "after": "股裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 1031.2, "pos": 5, "before": "前Fed", "from": "的Dopplus", "to": " 的 Dot plot", "after": "預計20", "source": "git:bc19257"}
 {"start": 1651.2, "pos": 7, "before": "有可以請", "from": "挨", "to": "癌", "after": "大推薦是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1681.18, "pos": 4, "before": "因為之前", "from": "Cobo", "to": "Kobo", "after": "贊助我的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
@@ -23,10 +26,13 @@
 {"start": 1696.6, "pos": 6, "before": "吹捧謝友", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1889.73, "pos": 0, "before": "", "from": "蔡BB", "to": "菜逼八", "after": ",", "source": "git:bc19257"}
 {"start": 1951.42, "pos": 5, "before": "如果明天", "from": "跌", "to": "繼續", "after": "漲就很高", "source": "git:bc19257"}
+{"start": 1991.46, "pos": 4, "before": "他說客家", "from": "骨牌", "to": "股癌", "after": "粉，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 1995.7, "pos": 2, "before": "聽到", "from": "骨牌", "to": "股癌", "after": "就回不去", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2007.72, "pos": 1, "before": "說", "from": "AIDA", "to": "癌大", "after": "也有在玩", "source": "qwen:qwen/qwen3.8-27b", "note": "說AIDA→說癌大"}
 {"start": 2030.56, "pos": 4, "before": "可以請教", "from": "AIDA", "to": "癌大", "after": "是如何徹", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2037.88, "pos": 9, "before": "開始感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2048.0, "pos": 14, "before": "聊的三五", "from": "化工", "to": "族化合物", "after": "，", "source": "git:bc19257"}
+{"start": 2121.18, "pos": 6, "before": "道這個乾", "from": "性", "to": "新", "after": "能源是o", "source": "qwen:qwen/qwen3.8-27b", "note": "性能源→新能源"}
 {"start": 2210.86, "pos": 2, "before": "他說", "from": "矮", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2213.76, "pos": 2, "before": "感謝", "from": "矮", "to": "癌", "after": "大講得很", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2220.38, "pos": 2, "before": "請問", "from": "矮", "to": "癌", "after": "大考量到", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}

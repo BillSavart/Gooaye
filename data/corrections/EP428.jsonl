@@ -1,6 +1,9 @@
+{"start": 90.96, "pos": 18, "before": "能買一個", "from": "表弟", "to": "標的", "after": "隨便買然", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 136.18, "pos": 6, "before": "或是你開", "from": "臺子", "to": "台指", "after": "期，不是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 136.18, "pos": 12, "before": "期，不是", "from": "臺子", "to": "台指", "after": "期，加權", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1192.06, "pos": 1, "before": "我", "from": "沒抄尾", "to": "美超微", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "抄尾→超微; 沒抄尾→美超微"}
 {"start": 1449.66, "pos": 6, "before": "說目前的", "from": "COWAS", "to": "CoWoS", "after": "的騙數是", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 的COWAS→的CoWoS"}
+{"start": 1469.92, "pos": 14, "before": "種AI的", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 1496.62, "pos": 4, "before": "一個就是", "from": "CoreOS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS"}
 {"start": 1499.72, "pos": 2, "before": "那在", "from": "CoreOS", "to": "CoWoS", "after": "這邊有跟", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS; 在CoreOS→在CoWoS"}
 {"start": 1504.72, "pos": 6, "before": "去推測在", "from": "M-Core", "to": "Amkor", "after": "跟Int", "source": "git:bc19257"}
@@ -13,6 +16,7 @@
 {"start": 2104.9, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大懶叫巨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2108.37, "pos": 4, "before": "一一想問", "from": "挨", "to": "癌", "after": "大打C帝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2138.28, "pos": 1, "before": "想", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2279.5, "pos": 7, "before": "望我遊戲", "from": "網", "to": "王", "after": "卡一張買", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2344.68, "pos": 12, "before": "y有一個", "from": "古埃", "to": "股癌", "after": "爾任城", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2354.8, "pos": 1, "before": "是", "from": "Artemon", "to": "Arctic Monkeys", "after": "的主唱A", "source": "git:bc19257"}
 {"start": 2361.8, "pos": 2, "before": "祝福", "from": "來", "to": "癌", "after": "大脖子", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

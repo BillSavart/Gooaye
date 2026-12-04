@@ -1,3 +1,4 @@
+{"start": 64.58, "pos": 9, "before": "侶天國一", "from": "揮", "to": "輝", "after": "包。", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
 {"start": 399.02, "pos": 86, "before": "的這個張", "from": "嘉", "to": "家", "after": "倫還有李", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 429.02, "pos": 81, "before": "然這個張", "from": "嘉", "to": "家", "after": "倫就說他", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 455.66, "pos": 3, "before": "但是張", "from": "嘉", "to": "家", "after": "倫這樣先", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
@@ -18,6 +19,7 @@
 {"start": 1698.41, "pos": 12, "before": "要加入龍", "from": "眼", "to": "巖", "after": "了", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 1730.79, "pos": 5, "before": "週前發現", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1747.65, "pos": 12, "before": "and ", "from": "Gophelos", "to": "Goodfellas", "after": "裡面的演", "source": "git:bc19257"}
+{"start": 1803.14, "pos": 4, "before": "就像我的", "from": "navidia", "to": "NVIDIA", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "navidia→NVIDIA"}
 {"start": 1822.45, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大大立光", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1849.79, "pos": 4, "before": "可是你看", "from": "域", "to": "玉", "after": "晶光就漲", "source": "qwen:qwen/qwen3.8-27b", "note": "域晶光→玉晶光"}
 {"start": 2034.95, "pos": 2, "before": "那像", "from": "夏特", "to": "", "after": "", "source": "git:bc19257"}
@@ -26,7 +28,9 @@
 {"start": 2165.98, "pos": 6, "before": "最近推薦", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2172.98, "pos": 2, "before": "聽到", "from": "挨", "to": "癌", "after": "大理性分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2187.08, "pos": 7, "before": "星推爆鼓", "from": "挨", "to": "癌", "after": "大大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2187.08, "pos": 6, "before": "五星推爆", "from": "鼓", "to": "股", "after": "癌大大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 鼓癌→股癌"}
 {"start": 2189.04, "pos": 2, "before": "聽到", "from": "鼓挨", "to": "股癌", "after": "說要灌爆", "source": "qwen:qwen/qwen3.8-27b", "note": "鼓挨→股癌"}
 {"start": 2197.08, "pos": 6, "before": "然後在鼓", "from": "挨", "to": "癌", "after": "大這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2197.08, "pos": 5, "before": "說然後在", "from": "鼓", "to": "股", "after": "癌大這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 鼓癌→股癌"}
 {"start": 2202.7, "pos": 3, "before": "也超愛", "from": "挨", "to": "癌", "after": "大的思考", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2295.29, "pos": 4, "before": "五星推爆", "from": "挨", "to": "癌", "after": "大你好我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

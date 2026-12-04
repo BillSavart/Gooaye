@@ -4,12 +4,15 @@
 {"start": 343.1, "pos": 2, "before": "那我", "from": "越沒", "to": "岳母", "after": "來這邊算", "source": "git:bc19257"}
 {"start": 597.48, "pos": 5, "before": "覺得是在", "from": "asset location", "to": "Asset Allocation", "after": ",", "source": "git:bc19257"}
 {"start": 684.1, "pos": 15, "before": "變成說你", "from": "over time", "to": "over-time the", "after": " mar", "source": "git:bc19257"}
+{"start": 874.88, "pos": 1, "before": "在", "from": "臺子", "to": "台指", "after": "的選擇圈", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 912.42, "pos": 2, "before": "因為", "from": "臺子", "to": "台指", "after": "很難在一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 920.26, "pos": 6, "before": "你勝率是", "from": "96.99", "to": "96%~99%", "after": ",", "source": "git:bc19257"}
 {"start": 1022.96, "pos": 3, "before": "那些進", "from": "關財", "to": "棺材", "after": "的選擇權", "source": "git:bc19257"}
 {"start": 1022.96, "pos": 9, "before": "的選擇權", "from": "爆", "to": "包", "after": "租公，", "source": "git:bc19257"}
 {"start": 1114.62, "pos": 11, "before": "一個戰爭", "from": "樂趣", "to": "熱區", "after": "，", "source": "git:bc19257"}
 {"start": 1143.38, "pos": 2, "before": "你找", "from": "世", "to": "四", "after": "大的那種", "source": "git:bc19257"}
 {"start": 1358.24, "pos": 5, "before": "時候原油", "from": "增額", "to": "正2", "after": "歸零的時", "source": "git:bc19257"}
+{"start": 1366.36, "pos": 10, "before": "去買原油", "from": "增", "to": "正", "after": "額，", "source": "qwen:qwen/qwen3.8-27b", "note": "原油增→原油正"}
 {"start": 1468.62, "pos": 6, "before": "石油的正", "from": "額", "to": "二", "after": "，", "source": "git:bc19257"}
 {"start": 1555.78, "pos": 8, "before": "才可以出", "from": "鏡", "to": "金", "after": "之後他會", "source": "git:bc19257"}
 {"start": 1557.62, "pos": 14, "before": "就可以出", "from": "鏡", "to": "金", "after": "，", "source": "git:bc19257"}
@@ -24,6 +27,12 @@
 {"start": 2043.64, "pos": 2, "before": "雖然", "from": "AIDA", "to": "癌大", "after": "有好意提", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2047.02, "pos": 11, "before": "多留言被", "from": "AIDA", "to": "癌大", "after": "唸到，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2049.0, "pos": 3, "before": "還是說", "from": "AIDA", "to": "癌大", "after": "下個限制", "source": "qwen:qwen/qwen3.8-27b", "note": "說AIDA→說癌大"}
+{"start": 2093.48, "pos": 5, "before": "說天國一", "from": "揮", "to": "輝", "after": "列車啟動", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
+{"start": 2155.45, "pos": 6, "before": "像這種要", "from": "貪貧", "to": "攤平", "after": "回歸前面", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
+{"start": 2157.37, "pos": 4, "before": "然後那種", "from": "貪貧", "to": "攤平", "after": "其實沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
+{"start": 2158.83, "pos": 12, "before": "在幹嘛要", "from": "貪貧", "to": "攤平", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
+{"start": 2178.81, "pos": 2, "before": "就是", "from": "貪貧", "to": "攤平", "after": "還是要去", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
+{"start": 2190.11, "pos": 3, "before": "OK他", "from": "貪貧", "to": "攤平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 2197.41, "pos": 1, "before": "漲", "from": "天縮時", "to": "停鎖死", "after": "打開，", "source": "git:bc19257"}
 {"start": 2338.17, "pos": 4, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": "能夠用真", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2358.23, "pos": 3, "before": "他說有", "from": "AIDA", "to": "癌大", "after": "的舒適圈", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

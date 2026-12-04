@@ -1,5 +1,6 @@
 {"start": 11.94, "pos": 8, "before": "VPN的", "from": "衛星", "to": "威脅", "after": "防護FR", "source": "git:a4277a0"}
 {"start": 11.94, "pos": 12, "before": "威脅防護", "from": "FRED PROTECTION", "to": " Threat Protection", "after": "功能讓你", "source": "git:a4277a0"}
+{"start": 11.94, "pos": 60, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 58.8, "pos": 10, "before": "候輸入股", "from": "牌", "to": "癌", "after": "優惠碼G", "source": "git:a4277a0"}
 {"start": 87.48, "pos": 21, "before": "直接跑到", "from": "點", "to": "頂", "after": "樓就下來", "source": "git:a4277a0"}
 {"start": 165.88, "pos": 16, "before": "們就可能", "from": "兌補公帑", "to": "對簿公堂", "after": "啊，去搞", "source": "git:a4277a0"}
@@ -10,6 +11,8 @@
 {"start": 689.06, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 819.67, "pos": 8, "before": "2345", "from": "志", "to": "智", "after": "邦，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 826.35, "pos": 9, "before": "中類奇蹟", "from": "志", "to": "智", "after": "邦，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
+{"start": 826.35, "pos": 7, "before": "就是中類", "from": "奇蹟", "to": "啟碁", "after": "智邦，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁; 志邦→智邦"}
+{"start": 827.69, "pos": 6, "before": "可能像友", "from": "訓", "to": "訊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "友訓→友訊"}
 {"start": 1198.3, "pos": 5, "before": "以就像是", "from": "奇蹟中的一個人質疑", "to": "啟碁、中磊、智邦", "after": "，", "source": "git:a4277a0"}
 {"start": 1204.0, "pos": 2, "before": "那像", "from": "奇蹟", "to": "啟碁", "after": "呢，", "source": "git:a4277a0"}
 {"start": 1215.86, "pos": 6, "before": "個就是由", "from": "奇蹟", "to": "啟碁", "after": "去Sup", "source": "git:a4277a0"}
@@ -19,6 +22,7 @@
 {"start": 1734.79, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1741.59, "pos": 7, "before": "月也是用", "from": "愛", "to": "癌", "after": "大推薦的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1858.25, "pos": 6, "before": "到的是一", "from": "獨一", "to": "堆", "after": "聽眾，", "source": "git:a4277a0"}
+{"start": 1888.03, "pos": 2, "before": "鍾力", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1944.78, "pos": 2, "before": "相信", "from": "愛", "to": "癌", "after": "大二寶，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1947.4, "pos": 1, "before": "有", "from": "愛", "to": "癌", "after": "大的爸爸", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2064.11, "pos": 7, "before": "全感受到", "from": "艾", "to": "癌", "after": "大說的，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -28,4 +32,5 @@
 {"start": 2434.89, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2584.68, "pos": 5, "before": "強迫我打", "from": "extro bar", "to": "Astro Bot", "after": "給他看，", "source": "git:a4277a0"}
 {"start": 2812.53, "pos": 3, "before": "那也祝", "from": "愛", "to": "癌", "after": "大麗莎，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2814.47, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2961.9, "pos": 2, "before": "也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

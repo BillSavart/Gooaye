@@ -9,6 +9,7 @@
 {"start": 1666.04, "pos": 11, "before": "做基礎的", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1774.32, "pos": 3, "before": "找到了", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1775.14, "pos": 3, "before": "沒想到", "from": "挨", "to": "癌", "after": "大竟然說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2104.28, "pos": 7, "before": "融海嘯的", "from": "4P", "to": "Forward P/E", "after": "很誇張，", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 2138.52, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2139.38, "pos": 4, "before": "那之前聽", "from": "愛", "to": "癌", "after": "大說出社", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2168.74, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -17,8 +18,12 @@
 {"start": 2474.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2489.82, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大對於波", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2494.2, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2521.56, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "是要14", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2601.98, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2603.16, "pos": 2, "before": "想問", "from": "秋口", "to": "Choco", "after": "幹你孃的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2616.76, "pos": 3, "before": "那這個", "from": "秋口", "to": "Choco", "after": "幹你娘忘", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2865.92, "pos": 3, "before": "感謝有", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2876.58, "pos": 2, "before": "美股", "from": "VO", "to": "VOO", "after": " 63%", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 2881.5, "pos": 11, "before": "持股像是", "from": "往", "to": "網", "after": "飛往地心", "source": "git:bc19257"}
 {"start": 2881.5, "pos": 16, "before": "飛往地心", "from": "磚", "to": "鑽", "after": "，", "source": "git:bc19257"}
 {"start": 2896.42, "pos": 2, "before": "希望", "from": "來", "to": "癌", "after": "大家開，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -12,6 +12,28 @@
 
 ---
 
+## 0.5 最新進度（2026-12-04）：接手先看這裡
+
+- **完成**：
+  - 第 1 步：修正紀錄接進主程式。
+  - 第 2 步：Qwen 逐處判斷，包含第 4b 輪和 CrowdStrike。
+  - 第 3 步：外部詞庫加拼音比對的第一輪，以及「回答／回檔／輝達」補問。
+  - **第 5A 步（2026-12-04）**：擴充 `src/qwen_judge.py --pairs-file`，用既有的逐處選擇架構完成高投資報酬率三批判斷（`lexicon review --min-support 1`、精選 125 組財經／公司／交易錯字對 `step5a_finance_pairs.txt`、精選 21 組節目／業配／Threads 錯字對 `step5a_podcast_pairs.txt`）。共 6,649 題（0 error），全數人工覆核後新增 288 筆覆寫至 `qwen_review.json`（總計 596 筆），寫入 4,257 處（淨增 4,239 筆 overlay 紀錄，涵蓋 672 集）。
+  - 目前狀態：修正紀錄 **25,575 筆**（涵蓋全部 719 集），`rebuild --check` `json=0 md=0`、0 conflict；`pytest` **70 passed**（尚未 commit／push，待使用者確認）。細節見第 5 節。
+- **跳過**：第 4 步（評估基準）。使用者不想人工校對。
+- **下一步：第 5B 步（Qwen 受限自由修正，`src/qwen_correct.py`）**。開工前條件已盤點完成：
+  1. **範圍（Stage 5A 套用後剩餘量）**：
+     - Stage 4 報告 `review_terms` 總計 3,610 筆，Stage 5A 後仍存在於逐字稿者降至 2,598 筆（683 集）；**排除聽眾 ID／暱稱後剩 1,842 筆（652 集）**，其中 1,398 筆有具體 `suspected_term`、444 筆屬開放／待確認項目。
+     - 加上第 3 步補問存疑保留的 3 處「回答」（EP497、EP718、EP329）。
+  2. **輸出格式**：Qwen 回修改清單 JSON，程式逐筆驗證（原文存在、發音／編輯距離相似、禁改髒話與語助詞、長度變化上限）。LM Studio 的 OpenAI 相容 API 用 `response_format` 指定 JSON schema。
+  3. **怎麼確認沒改壞**：沒有第 4 步的基準，沿用 Claude 全審／高風險抽查覆寫到 review 檔的做法。
+- **工作方式**：
+  - 審核交給 Claude 決定。使用者說過「我懶得審 你覺得是什麼就是什麼」。
+  - 長時間的 Qwen 工作給使用者 PowerShell 指令，在自己的終端機跑。跑完一定要 `lms unload --all`。
+  - commit 和 push 前先問。
+
+---
+
 ## 1. 現況（2026-12-02 交接時）
 
 ### 1.1 已經確認的事實
@@ -246,7 +268,7 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
      - 「愛大家一家平安」「來大家」大多是 ASR 把「癌大」後面多聽一個「家」，改成「癌大家」雖然多一個字但意思對了；早期聽眾叫「股癌大」（股來大、鼓來大大），改完是「股癌大」，正確
    - **套用**：`apply --write` 寫入 3,487 處（5,897 處上一輪已套用、121 stale），`rebuild` 改到 573 集，`rebuild --check`：18,195 筆全部套上、0 conflict；pytest 61 passed
    - **修了 `apply` 重跑的 bug**：新字包含舊字而且在段尾時（`Upstar→Upstart`），舊字還是比對得到，第二次 `apply` 會變成 `Upstartt`。現在先檢查答案是否已經在原位，是就算 `already`（`test_apply_twice_does_not_reapply_an_answer_that_extends_the_old_text`）。這輪寫入前就發現了，逐字稿裡沒有 `Upstartt`
-5. **commit 和 push**：✅ 第一輪 `6125eec`、第 4b 輪 `47a4467`、CrowdStrike `cd1c336`、第 3 步工具與 Qwen 答案 `2f2018e`（2026-12-04）
+5. **commit 和 push**：✅ 第一輪 `6125eec`、第 4b 輪 `47a4467`、CrowdStrike `cd1c336`、第 3 步工具與 Qwen 答案 `2f2018e`、第 3 步第一輪套用 `2315ced`、「回答／回檔」補問 `6d33e97`（都是 2026-12-04）
 5b. **CrowdStrike**（2026-12-04，使用者提示「最近很多的錯誤是 crowdstrike」）：逐處看過上下文後改了 16 集 41 處（`source: user`）：CrossTrade（EP472 停機事件那集 13 處）、CrossStrike、CloudStrike、Cross Strike、Cross-Strike、CrossRide、CrossTrial、Crawl Strike、Cross track，以及 EP659 軟體股清單裡的 Crossfire。沒改：EP537 全大寫的 `CROWDSTRIKE`（那段整串都是大寫代號）、EP399 `Cross-Tracking`、EP405 `Crowd Work`、EP605 `Crovo`（意思不明）。2024 年以後的轉錄提示詞加了 CrowdStrike、Cloudflare（熱詞本來就有）。`rebuild --check`：18,235 筆、0 conflict
 6. 使用者不想人工校對，所以跳過第 4 步、先做第 3 步（2026-12-04，✅ 第一輪和「回答／回檔」補問都已套用，見第 3 步）→ 第 5 步 → 第 6 步；第 4 步等有空再補
 
@@ -348,6 +370,22 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
 - **之後每一步都用這兩個數字確認是在進步，不是在改壞**
 
 ### 第 5 步：Qwen 受限修正（需要 GPU，先確認 GPU 空閒）
+
+#### 第 5A 步：高 ROI 已知錯字對補齊（`src/qwen_judge.py`）— ✅ 2026-12-04 完成
+
+在建構開放式 `qwen_correct.py` 之前，先沿用既有 `qwen_judge.py`（新增 `--pairs-file PATH`，支援 `K=V` 與可選 `\tEP1,EP2` 集數限定）批次處理高價值的已知錯字對，並把 `qwen_hints.json` 擴充到 346 條雙邊說明：
+
+- **三批範圍與 Qwen 結果（共 6,649 題，0 error）**：
+  - **5A-1**（`--lexicon review --min-support 1`，單集有報告佐證的台美股公司與術語）：1,202 題 → 改 1,024、保留 178
+  - **5A-2a**（`step5a_finance_pairs.txt`，125 組財經／公司／半導體／交易高頻錯字對，如 `Marvel→Marvell`、`CPU→CPO`、`付委託→複委託`、`頭片→投片`、`全職→權值`、`Cloud→Claude`、`正惡／正額→正二`、`打抗→達康`、`未納量→胃納量` 等）：4,363 題 → 改 2,390、保留 1,969、unsure 4
+  - **5A-2b**（`step5a_podcast_pairs.txt`，21 組節目／業配／主持人與寵物／Threads 錯字對，如 `秋口→Choco`、`古來→股癌`、`骨牌→股癌`、`Sally→Saily`、`棉豆腐→眠豆腐`、`遊戲網卡→遊戲王卡`、`福利聯→芙莉蓮`、`Fres/Fresh→Threads` 等）：1,084 題 → 改 1,069、保留 15
+- **審核與覆寫**：全數檢查 5A-1／5A-2a／5A-2b 的變更項目、4 筆 `unsure` 與 31 處同段重疊，在 `qwen_review.json` 新增 **288 筆覆寫**（總數 308 → 596，含保留原文 231 筆、自訂修正 57 筆）：
+  - 重大誤判攔截：主持人的外號梗「福利熊」（32 處保留，另 2 處改「芙莉蓮」）、華邦電 3D 記憶體「Cube」（11 處保留，非 Q布）、真實的「CPU」（28 處）、「Cloud / DGX Cloud / Neo Cloud / OpenClaw」（23 處保留，1 處 Cash `Cow`）、真實的「廣大／建設／泰國／全職／全聯／鬱金香／康有／長谷川昭雄／救國愛愛團／外加動能／C-Cradle(CXL)」等
+  - 自訂補救（避免刪掉詞尾或改到第三個詞）：`Grog4/Grag4→Grok 4`（7 處）、`Gentic AI→Agentic AI`（2 處）、`GENETIC CPU→Agentic CPU`、`roaster→Roadster`（4 處）、`SPEX→SPAC`（3 處）、`SASI→SASE`、`Robotexy→Robotaxi`、`RAC→RAG`（2 處）、`編輯→邊緣`（6 處邊緣運算）、`事心→事興`（4 處家和萬事興）、`合幣→合璧`、`打抗→.com`、`古來古來古來→股癌股癌股癌`、`的利基店→的力積電` 等
+  - 同段重疊解耦（11 處）：保留較短候選（如 `臺子`、`臺紙`、`直立`、`利基`）與 `Marvel CPU`，讓較長詞（`臺子啟→台指期`、`直立率→殖利率`、`利基店→力積電`）或拆分詞（`Marvell CPO`）無衝突生效
+- **套用與驗證**：`qwen_judge apply --write` 寫入 4,257 處（0 overlap、新項目 0 stale）；`rebuild` 更新 672 集 JSON 與 `.md`；`rebuild --check` 回報 `json=0 md=0`、總計 **25,575 筆**（涵蓋全部 719 集，淨增 4,239 筆 overlay 紀錄）、**0 conflict**；`pytest` **70 passed**。
+
+#### 第 5B 步：受限自由修正（`src/qwen_correct.py`，下一步）
 
 **不能讓 Qwen 整段重寫**：它會把口語順成書面語、刪掉「他媽」「幹」、自己修文法，而且你分不出哪裡被改過。
 

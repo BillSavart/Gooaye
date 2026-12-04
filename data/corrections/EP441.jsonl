@@ -1,4 +1,7 @@
+{"start": 25.3, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat; 彈珠式→彈出式"}
+{"start": 25.3, "pos": 54, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat; 彈珠式→彈出式"}
 {"start": 43.86, "pos": 27, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
+{"start": 43.86, "pos": 53, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 187.23, "pos": 47, "before": "走全部的", "from": "CZL", "to": "CCL", "after": "嗎，什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "CZL→CCL"}
 {"start": 203.25, "pos": 2, "before": "那個", "from": "CZL", "to": "CCL", "after": "不是說什", "source": "git:bc19257"}
 {"start": 391.19, "pos": 13, "before": "西，什麼", "from": "揮打", "to": "輝達", "after": "，現在要", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -7,6 +10,7 @@
 {"start": 426.61, "pos": 21, "before": "嘛，可能", "from": "Marvel", "to": "Marvell", "after": "嘛，大家", "source": "git:bc19257"}
 {"start": 431.15, "pos": 21, "before": "是在傳說", "from": "Social Next", "to": "Socionext", "after": "嘛，或是", "source": "git:bc19257"}
 {"start": 431.15, "pos": 3, "before": "那或是", "from": "Inferential", "to": "Inferentia", "after": " 3就是", "source": "qwen:qwen/qwen3.8-27b", "note": "Inferential→Inferentia"}
+{"start": 431.15, "pos": 36, "before": "是說可能", "from": "Marvel", "to": "Marvell", "after": "有嘛，到", "source": "qwen:qwen/qwen3.8-27b", "note": "Inferential→Inferentia; Marvel→Marvell"}
 {"start": 542.73, "pos": 7, "before": "說可能在", "from": "M.Core", "to": "Amkor", "after": "跟Int", "source": "git:bc19257"}
 {"start": 545.61, "pos": 6, "before": "在之後的", "from": "CoreOS L", "to": "CoWoS-L", "after": "的封裝上", "source": "git:bc19257"}
 {"start": 692.53, "pos": 3, "before": "用它的", "from": "Bone", "to": "BOM ", "after": "表來看還", "source": "git:bc19257"}
@@ -16,6 +20,8 @@
 {"start": 991.88, "pos": 16, "before": "那種就是", "from": "A-HON", "to": "A-hole", "after": "幹的，", "source": "git:bc19257"}
 {"start": 1288.48, "pos": 6, "before": "一路做空", "from": "臺子旗", "to": "台指期", "after": "的我，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1310.8, "pos": 5, "before": "後因為以", "from": "臺子旗", "to": "台指期", "after": "長期逆架", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 1379.98, "pos": 8, "before": "收集一堆", "from": "福利聯", "to": "芙莉蓮", "after": "的卡片啊", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
+{"start": 1433.32, "pos": 8, "before": "就是後面", "from": "揮大", "to": "輝達", "after": "上500", "source": "qwen:qwen/qwen3.8-27b", "note": "揮大→輝達"}
 {"start": 1538.03, "pos": 10, "before": "訂閱某家", "from": "插毛", "to": "定錨", "after": "，", "source": "git:bc19257"}
 {"start": 1566.77, "pos": 8, "before": "講說這個", "from": "插毛", "to": "定錨", "after": "，", "source": "git:bc19257"}
 {"start": 1568.95, "pos": 4, "before": "插毛就定", "from": "毛", "to": "錨", "after": "，", "source": "git:bc19257"}
@@ -29,4 +35,7 @@
 {"start": 2035.82, "pos": 6, "before": "以在日本", "from": "外", "to": "網", "after": "拍，", "source": "git:bc19257"}
 {"start": 2050.46, "pos": 1, "before": "請", "from": "Aida", "to": "癌大", "after": "用肥宅曖", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2053.62, "pos": 3, "before": "那另外", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
+{"start": 2537.4, "pos": 9, "before": "za諾亞", "from": "秋口", "to": "Choco", "after": "身體健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2637.9, "pos": 2, "before": "想跟", "from": "挨", "to": "癌", "after": "大分享第", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2953.39, "pos": 6, "before": "幹你孃的", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2963.09, "pos": 3, "before": "藏送的", "from": "福利聯", "to": "芙莉蓮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}

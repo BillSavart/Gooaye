@@ -6,6 +6,7 @@
 {"start": 238.88, "pos": 74, "before": "創集團、", "from": "微影", "to": "緯穎", "after": "然後這些", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
 {"start": 274.77, "pos": 1, "before": "我", "from": "回答", "to": "輝達", "after": "這邊可能", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 316.37, "pos": 27, "before": "跟這一家", "from": "ODN", "to": "ODM", "after": "特別好所", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM"}
+{"start": 360.13, "pos": 21, "before": "種垂直式", "from": "RAC", "to": "Rack", "after": "的一個水", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 444.49, "pos": 11, "before": "主要晶片", "from": "Roman", "to": "Roadmap", "after": "像是In", "source": "git:bc19257"}
 {"start": 481.49, "pos": 14, "before": "AMD的", "from": "始終幫Tensorwave", "to": "死忠幫 TensorWave", "after": "。", "source": "git:bc19257"}
 {"start": 899.42, "pos": 15, "before": "k提到說", "from": "Cathy Witt的Archivex", "to": "Cathie Wood的ARK Invest", "after": "在市場上", "source": "git:bc19257"}
@@ -13,6 +14,8 @@
 {"start": 1149.68, "pos": 6, "before": "sla ", "from": "in 4SD2023", "to": "FSD 2023", "after": "年的一個", "source": "git:bc19257"}
 {"start": 1237.32, "pos": 32, "before": "在大概是", "from": "78%", "to": "18% ", "after": "左右拉到", "source": "git:bc19257"}
 {"start": 1344.7, "pos": 14, "before": "針對他的", "from": "Robotex", "to": "Robotaxi", "after": "跟Aut", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
+{"start": 1495.04, "pos": 169, "before": "容易透過", "from": "付", "to": "複", "after": "委託手續", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 1495.04, "pos": 202, "before": "容易透過", "from": "付", "to": "複", "after": "委託手續", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1645.46, "pos": 147, "before": "爸的兒子", "from": "挨", "to": "癌", "after": "大好本人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1806.28, "pos": 8, "before": "想問一下", "from": "挨", "to": "癌", "after": "大美股看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1813.36, "pos": 5, "before": "另外想問", "from": "挨", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -20,4 +23,8 @@
 {"start": 1992.24, "pos": 12, "before": "真相購買", "from": "回答", "to": "輝達", "after": "晶片", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2003.24, "pos": 5, "before": "恩讚嘆有", "from": "艾", "to": "癌", "after": "大的存在", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2242.18, "pos": 14, "before": "在鴻海跟", "from": "力訊", "to": "立訊精密", "after": "這邊做", "source": "git:bc19257"}
+{"start": 2437.53, "pos": 0, "before": "", "from": "Quacom", "to": "Qualcomm", "after": "加NIO", "source": "qwen:qwen/qwen3.8-27b", "note": "Quacom→Qualcomm"}
+{"start": 2442.12, "pos": 0, "before": "", "from": "Quacom", "to": "Qualcomm", "after": "加耐能v", "source": "qwen:qwen/qwen3.8-27b", "note": "Quacom→Qualcomm"}
+{"start": 2464.77, "pos": 6, "before": "個東西是", "from": "Quacom", "to": "Qualcomm", "after": "跟耐能有", "source": "qwen:qwen/qwen3.8-27b", "note": "Quacom→Qualcomm"}
+{"start": 2901.74, "pos": 9, "before": "一堆遊戲", "from": "網", "to": "王", "after": "卡", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2990.64, "pos": 6, "before": "弄半導體", "from": "系", "to": " ETF", "after": "", "source": "git:bc19257"}

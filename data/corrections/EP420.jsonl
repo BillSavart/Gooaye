@@ -1,5 +1,8 @@
 {"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾利杜森", "to": "耳力度伸", "after": "贊助。", "source": "git:bc19257"}
+{"start": 7.06, "pos": 1, "before": "拜", "from": "爾", "to": "耳", "after": "利杜森關", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 12.86, "pos": 6, "before": "利杜森和", "from": "鄭南", "to": "鎮瀾", "after": "宮聯名推", "source": "git:bc19257"}
+{"start": 44.52, "pos": 3, "before": "集齊拜", "from": "爾", "to": "耳", "after": "利杜森與", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
+{"start": 144.72, "pos": 4, "before": "下一代的", "from": "Bone", "to": "BOM", "after": " Cos", "source": "qwen:qwen/qwen3.8-27b", "note": "Bone→BOM"}
 {"start": 203.2, "pos": 8, "before": "er1就", "from": "預金", "to": "玉晶", "after": "光，", "source": "qwen:qwen/qwen3.8-27b", "note": "預金光→玉晶光"}
 {"start": 204.68, "pos": 8, "before": "2可能是", "from": "陽", "to": "揚", "after": "明光，", "source": "qwen:qwen/qwen3.8-27b", "note": "陽明光→揚明光"}
 {"start": 205.8, "pos": 1, "before": "那", "from": "陽", "to": "揚", "after": "明光不一", "source": "qwen:qwen/qwen3.8-27b", "note": "陽明光→揚明光"}
@@ -7,13 +10,17 @@
 {"start": 230.74, "pos": 13, "before": "知道說那", "from": "預金", "to": "玉晶", "after": "光營收會", "source": "qwen:qwen/qwen3.8-27b", "note": "預金光→玉晶光"}
 {"start": 475.91, "pos": 24, "before": "那種什麼", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 597.89, "pos": 5, "before": "以在導線", "from": "價", "to": "架", "after": "這邊可能", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}
+{"start": 676.75, "pos": 4, "before": "因為這個", "from": "FLPLP", "to": "FOPLP", "after": "的一個滲", "source": "qwen:qwen/qwen3.8-27b", "note": "FLPLP→FOPLP"}
 {"start": 688.61, "pos": 9, "before": "我們在看", "from": "COWAS", "to": "CoWoS", "after": "的時候就", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 697.23, "pos": 8, "before": "什麼星雲", "from": "紅樹", "to": "弘塑", "after": "這種，", "source": "qwen:qwen/qwen3.8-27b", "note": "星雲→辛耘; 紅樹→弘塑"}
+{"start": 697.23, "pos": 6, "before": "像是什麼", "from": "星雲", "to": "辛耘", "after": "弘塑這種", "source": "qwen:qwen/qwen3.8-27b", "note": "星雲→辛耘; 紅樹→弘塑"}
 {"start": 704.63, "pos": 8, "before": "看到這個", "from": "COWAS", "to": "CoWoS", "after": "的封裝所", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 715.59, "pos": 1, "before": "那", "from": "COWAS", "to": "CoWoS", "after": "就是供不", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 716.97, "pos": 15, "before": "也有一個", "from": "FLPLP", "to": "FOPLP", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "FLPLP→FOPLP"}
 {"start": 923.72, "pos": 12, "before": "高的一個", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 一個Kager→一個CAGR; 個Kager→個CAGR"}
 {"start": 973.2, "pos": 3, "before": "那針對", "from": "COWAS", "to": "CoWoS", "after": "的部分，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 984.16, "pos": 3, "before": "廣達跟", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1025.36, "pos": 9, "before": "發展性的", "from": "Selestika", "to": "Celestica", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Selestika→Celestica"}
 {"start": 1070.6, "pos": 1, "before": "那", "from": "Cowas", "to": "CoWoS", "after": "台積電有", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1076.9, "pos": 10, "before": "台積電的", "from": "Cowas", "to": "CoWoS", "after": "封裝，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1082.64, "pos": 5, "before": "後可能是", "from": "M-Core", "to": "Amkor", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "M-Core→Amkor"}
@@ -21,12 +28,16 @@
 {"start": 1092.64, "pos": 11, "before": "去就會到", "from": "M-Core", "to": "Amkor", "after": ",", "source": "git:bc19257"}
 {"start": 1095.68, "pos": 10, "before": "到日月光", "from": "Spiel", "to": "SPIL", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Spiel,→SPIL,; Spiel→SPIL"}
 {"start": 1105.54, "pos": 4, "before": "反正就是", "from": "Cowas", "to": "CoWoS", "after": "是一個嚴", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1119.69, "pos": 5, "before": "後可能是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1132.97, "pos": 2, "before": "然後", "from": "M-Core", "to": "Amkor", "after": ",", "source": "git:bc19257"}
 {"start": 1135.17, "pos": 13, "before": "後的就是", "from": "Anapurna的Tranium", "to": "Annapurna的Trainium", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna; Tranium,→Trainium,; Tranium→Trainium"}
+{"start": 1135.17, "pos": 1, "before": "那", "from": "Marvel", "to": "Marvell", "after": "他背後的", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna; Marvel→Marvell; Tranium,→Trainium,; Tranium→Trainium"}
 {"start": 1138.37, "pos": 4, "before": "他是一個", "from": "Tranium", "to": "Trainium", "after": "的晶片，", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium; 個Tranium→個Trainium"}
+{"start": 1141.91, "pos": 7, "before": "該就是在", "from": "Marvel", "to": "Marvell", "after": "這邊去處", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1147.11, "pos": 6, "before": "AWS ", "from": "Anapurna", "to": "Annapurna", "after": "的晶片，", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
 {"start": 1156.35, "pos": 6, "before": "反正你從", "from": "Cowas", "to": "CoWoS", "after": "的排名，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1167.79, "pos": 5, "before": "接下來在", "from": "Cowas", "to": "CoWoS", "after": "之後還有", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1172.71, "pos": 6, "before": "後可能在", "from": "惠大", "to": "輝達", "after": "這邊也會", "source": "qwen:qwen/qwen3.8-27b", "note": "惠大→輝達"}
 {"start": 1178.61, "pos": 14, "before": "的是可能", "from": "Cowas", "to": "CoWoS", "after": "的量，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1181.41, "pos": 0, "before": "", "from": "Cowas", "to": "CoWoS", "after": "的一個類", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1183.39, "pos": 6, "before": "發現可能", "from": "Cowas", "to": "CoWoS", "after": "就沒有這", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
@@ -43,6 +54,7 @@
 {"start": 1266.91, "pos": 9, "before": "是直接跟", "from": "微", "to": "緯", "after": "創在並行", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
 {"start": 1272.65, "pos": 1, "before": "那", "from": "微", "to": "緯", "after": "創其實比", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
 {"start": 1276.81, "pos": 2, "before": "那在", "from": "紅白", "to": "鴻佰", "after": "除了有在", "source": "qwen:qwen/qwen3.8-27b", "note": "紅白→鴻佰"}
+{"start": 1281.03, "pos": 10, "before": "昂偉在法", "from": "術", "to": "說", "after": "院，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1289.13, "pos": 0, "before": "", "from": "紅白", "to": "鴻佰", "after": "會有很不", "source": "qwen:qwen/qwen3.8-27b", "note": "紅白→鴻佰"}
 {"start": 1295.95, "pos": 6, "before": "前我們在", "from": "微", "to": "緯", "after": "創看到的", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
 {"start": 1568.46, "pos": 2, "before": "然後", "from": "COWAS", "to": "CoWoS", "after": " SOI", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
@@ -61,7 +73,10 @@
 {"start": 2468.32, "pos": 2, "before": "聽到", "from": "矮", "to": "癌", "after": "大更新，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2505.02, "pos": 4, "before": "那天有跟", "from": "艾謝", "to": "愛榭", "after": "克吃飯，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 2506.22, "pos": 0, "before": "", "from": "艾謝", "to": "愛榭", "after": "克的兒子", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
+{"start": 2605.76, "pos": 2, "before": "他說", "from": "福利聯", "to": "芙莉蓮", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
+{"start": 2607.42, "pos": 3, "before": "葬送的", "from": "福利聯", "to": "芙莉蓮", "after": "也太好看", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 2608.86, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2610.76, "pos": 3, "before": "葬送的", "from": "福利聯", "to": "芙莉蓮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 2638.55, "pos": 11, "before": "他說小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2641.41, "pos": 2, "before": "請問", "from": "谷", "to": "股", "after": "癌根據您", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 2643.55, "pos": 12, "before": "性的小鬼", "from": "谷", "to": "股", "after": "轉投資的", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}

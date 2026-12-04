@@ -1,12 +1,20 @@
 {"start": 764.56, "pos": 3, "before": "會搞到", "from": "生", "to": "神", "after": "機錯亂，", "source": "git:bc19257"}
+{"start": 977.36, "pos": 17, "before": "ash ", "from": "Cloud", "to": "Cow", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1034.91, "pos": 4, "before": "你要知道", "from": "扎克布萊斯", "to": "祖克柏才", "after": "三十幾歲", "source": "git:bc19257"}
+{"start": 1516.58, "pos": 8, "before": "16增加", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1549.84, "pos": 7, "before": "是有增加", "from": "頭", "to": "投", "after": "片的，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1555.26, "pos": 4, "before": "然後減少", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1871.08, "pos": 0, "before": "", "from": "建亞", "to": "尖牙", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "建亞→尖牙; 建亞股→尖牙股"}
 {"start": 1876.02, "pos": 0, "before": "", "from": "建亞", "to": "尖牙", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "建亞→尖牙; 建亞股→尖牙股"}
 {"start": 1893.98, "pos": 3, "before": "放進去", "from": "建亞", "to": "尖牙", "after": "股裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "建亞→尖牙; 建亞股→尖牙股; 建亞股裡→尖牙股裡"}
 {"start": 2281.31, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2285.49, "pos": 2, "before": "想問", "from": "秋口", "to": "Choco", "after": "有曾經在", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2301.29, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大對秋口", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2301.29, "pos": 6, "before": "道癌大對", "from": "秋口", "to": "Choco", "after": "有沒有態", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 秋口→Choco"}
 {"start": 2303.45, "pos": 6, "before": "還有想問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2311.37, "pos": 2, "before": "那祝", "from": "愛", "to": "癌", "after": "大一家一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2325.19, "pos": 1, "before": "像", "from": "秋口", "to": "Choco", "after": "他是很奇", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2359.38, "pos": 2, "before": "所以", "from": "秋口", "to": "Choco", "after": "是一隻非", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2447.16, "pos": 6, "before": "我以前在", "from": "迎戰", "to": "營站", "after": "裡面，", "source": "git:bc19257"}
 {"start": 2449.86, "pos": 6, "before": "被選去當", "from": "迎戰", "to": "營站", "after": "兵，", "source": "git:bc19257"}
 {"start": 2580.44, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
@@ -15,6 +23,7 @@
 {"start": 2703.53, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大要不要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2735.31, "pos": 4, "before": "他說想問", "from": "挨", "to": "癌", "after": "大配息產", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2762.33, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2933.27, "pos": 5, "before": "打算使用", "from": "臺紙", "to": "台指", "after": "去做長期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 2949.99, "pos": 17, "before": "討論分析", "from": "0063EL", "to": "00631L", "after": ",", "source": "git:bc19257"}
 {"start": 2972.63, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "期長期逆", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 2999.87, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "怎麼看待", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -23,7 +32,12 @@
 {"start": 3027.46, "pos": 12, "before": "直接去做", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 3040.98, "pos": 2, "before": "去追", "from": "臺子", "to": "台指", "after": "期的應該", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 3103.04, "pos": 8, "before": "元大石油", "from": "政惡", "to": "正2", "after": "，", "source": "git:bc19257"}
+{"start": 3147.31, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "的逆價差", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 3155.69, "pos": 2, "before": "然後", "from": "TQU", "to": "TQQQ", "after": "跟QLD", "source": "git:bc19257"}
+{"start": 3187.67, "pos": 2, "before": "因為", "from": "臺子", "to": "台指", "after": "的逆價差", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 3240.39, "pos": 2, "before": "或是", "from": "打抗", "to": "達康", "after": "泡沫的話", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 3263.11, "pos": 4, "before": "像那時候", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "git:bc19257"}
 {"start": 3264.83, "pos": 1, "before": "你", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "git:bc19257"}
+{"start": 3292.87, "pos": 4, "before": "遇到一個", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 3308.55, "pos": 11, "before": "丟進去正", "from": "額", "to": "二", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 3336.23, "pos": 0, "before": "", "from": "Backgradation", "to": "Backwardation", "after": "的部分，", "source": "git:bc19257"}

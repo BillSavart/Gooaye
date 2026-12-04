@@ -3,11 +3,15 @@
 {"start": 278.58, "pos": 8, "before": "就是像在", "from": "陌生", "to": "禾馨", "after": "這邊的什", "source": "git:d43172a"}
 {"start": 687.61, "pos": 5, "before": "是白宮的", "from": "法院", "to": "發言", "after": "人去針對", "source": "git:a4277a0"}
 {"start": 899.38, "pos": 8, "before": "東西提早", "from": "poin", "to": "pull-in", "after": "或什麼的", "source": "git:d43172a"}
+{"start": 1107.68, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面你可", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1116.92, "pos": 21, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面看到", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1125.92, "pos": 21, "before": "nAI的", "from": "玻璃", "to": "剝離", "after": "，", "source": "git:a4277a0"}
 {"start": 1154.42, "pos": 19, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，", "source": "git:a4277a0"}
 {"start": 1500.34, "pos": 7, "before": "的GB的", "from": "REG", "to": "Rack", "after": "數在今年", "source": "git:a4277a0"}
 {"start": 1520.4, "pos": 5, "before": "意到說在", "from": "ODN", "to": "ODM", "after": "這邊的產", "source": "git:a4277a0"}
 {"start": 1542.24, "pos": 4, "before": "就是說在", "from": "Cohoss", "to": "CoWoS", "after": "這邊還是", "source": "git:a4277a0"}
+{"start": 1550.4, "pos": 7, "before": "預估今年", "from": "Cohoss", "to": "CoWoS", "after": "的量，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cohoss→CoWoS"}
+{"start": 1573.42, "pos": 8, "before": "道它這個", "from": "Cohoss", "to": "CoWoS", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cohoss→CoWoS"}
 {"start": 1609.64, "pos": 2, "before": "這個", "from": "COWAS", "to": "CoWoS", "after": "的數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 2039.05, "pos": 2, "before": "南屯", "from": "客家宴", "to": "柯佳嬿", "after": "，", "source": "git:a4277a0"}
 {"start": 2043.03, "pos": 4, "before": "五星吹捧", "from": "艾", "to": "癌", "after": "大尼亞，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -20,3 +24,6 @@
 {"start": 2440.6, "pos": 6, "before": "瘋子碰到", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2591.39, "pos": 13, "before": "五星吹吹", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2612.61, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大也會有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2904.68, "pos": 6, "before": "更覺得是", "from": "秋口", "to": "Choco", "after": "在弄你笑", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2909.94, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "也是很多", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2912.8, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "咬東西一", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

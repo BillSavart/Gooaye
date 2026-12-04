@@ -1,3 +1,4 @@
+{"start": 973.86, "pos": 16, "before": "大的一個", "from": "頭", "to": "投", "after": "片生產方", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1047.94, "pos": 12, "before": "棒的一個", "from": "ERROR", "to": "ROE", "after": ",", "source": "git:bc19257"}
 {"start": 1050.0, "pos": 8, "before": "New ", "from": "Game", "to": "Market", "after": " Sha", "source": "git:bc19257"}
 {"start": 1166.74, "pos": 14, "before": "們最近在", "from": "ODN", "to": "ODM", "after": " OEM", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM"}
@@ -10,7 +11,9 @@
 {"start": 1568.93, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "我文組剛", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1586.35, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "對於社會", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 1780.62, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大家講持", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1780.62, "pos": 11, "before": "要發可轉", "from": "載", "to": "債", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 可轉載→可轉債"}
 {"start": 2085.96, "pos": 3, "before": "想請問", "from": "外大陸", "to": "I大如果", "after": "追求長期", "source": "git:bc19257"}
+{"start": 2202.87, "pos": 10, "before": "利率可轉", "from": "在", "to": "債", "after": "購買超多", "source": "qwen:qwen/qwen3.8-27b", "note": "可轉在→可轉債"}
 {"start": 2213.91, "pos": 10, "before": "2印錢的", "from": "Kager", "to": "CAGR", "after": "將近是8", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 2224.49, "pos": 18, "before": "會其實跟", "from": "vamo", "to": "Waymo", "after": "不同？", "source": "qwen:qwen/qwen3.8-27b", "note": "vamo→Waymo"}
 {"start": 2599.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

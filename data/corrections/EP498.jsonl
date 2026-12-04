@@ -4,6 +4,7 @@
 {"start": 248.78, "pos": 9, "before": "的那種小", "from": "泡麵", "to": "胖妹", "after": "就跑去啊", "source": "git:bc19257"}
 {"start": 549.55, "pos": 3, "before": "你看大", "from": "股香瓶", "to": "谷翔平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "大股香瓶→大谷翔平; 股香瓶→谷翔平"}
 {"start": 567.03, "pos": 5, "before": "可以當大", "from": "股香瓶", "to": "谷翔平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "大股香瓶→大谷翔平; 股香瓶→谷翔平"}
+{"start": 586.31, "pos": 1, "before": "在", "from": "刺激", "to": "次級", "after": "市場的投", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 861.96, "pos": 2, "before": "他有", "from": "預金", "to": "玉晶", "after": "光的一個", "source": "qwen:qwen/qwen3.8-27b", "note": "預金光→玉晶光"}
 {"start": 998.16, "pos": 9, "before": "事長魏哲", "from": "嘉", "to": "家", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 1149.98, "pos": 6, "before": "是所謂的", "from": "稱收", "to": "成熟", "after": "製程呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
@@ -11,6 +12,7 @@
 {"start": 1162.82, "pos": 7, "before": "去稀釋掉", "from": "稱收", "to": "成熟", "after": "製程的佔", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
 {"start": 1164.9, "pos": 2, "before": "可是", "from": "稱收", "to": "成熟", "after": "製程其實", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
 {"start": 1312.01, "pos": 6, "before": "全職股跟", "from": "臺子企", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
+{"start": 1312.01, "pos": 2, "before": "持有", "from": "全職", "to": "權值", "after": "股跟台指", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值; 臺子企→台指期"}
 {"start": 1451.39, "pos": 6, "before": "然說像是", "from": "NVR", "to": "NVIDIA", "after": ",", "source": "git:bc19257"}
 {"start": 1628.72, "pos": 4, "before": "一些這個", "from": "SAKET", "to": "Socket", "after": "的公司，", "source": "git:bc19257"}
 {"start": 1695.18, "pos": 19, "before": "一個這種", "from": "不靈", "to": "布林", "after": "軌道的感", "source": "git:bc19257"}
@@ -27,3 +29,7 @@
 {"start": 2850.34, "pos": 8, "before": "對於台灣", "from": "志", "to": "智", "after": "邦在AS", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 2850.34, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大對於台", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦; 艾大→癌大"}
 {"start": 2856.42, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦其實就", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
+{"start": 2877.0, "pos": 13, "before": "進入這個", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 2894.74, "pos": 2, "before": "這個", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 2976.82, "pos": 6, "before": "自從聽了", "from": "古來", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2981.16, "pos": 9, "before": "指定要到", "from": "古來", "to": "股癌", "after": "留言，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}

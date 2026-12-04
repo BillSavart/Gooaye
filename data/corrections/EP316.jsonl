@@ -1,6 +1,7 @@
 {"start": 345.86, "pos": 67, "before": "也是同儕", "from": "牙利", "to": "壓力", "after": "，就他的", "source": "git:bc19257"}
 {"start": 697.35, "pos": 3, "before": "它是由", "from": "Benergy加Duffalo", "to": "Banerjee 與 Duflo", "after": "兩位一起", "source": "git:bc19257"}
 {"start": 1168.72, "pos": 5, "before": "是有一個", "from": "谷愛", "to": "股癌", "after": "傳送門裡", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
+{"start": 1245.94, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭發生", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1560.43, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1561.03, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創下來好", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1562.41, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
@@ -24,6 +25,7 @@
 {"start": 2304.72, "pos": 8, "before": "說台灣的", "from": "臺子旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2306.98, "pos": 2, "before": "其實", "from": "臺子旗", "to": "台指期", "after": "就是某種", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2440.24, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2573.86, "pos": 14, "before": "的整體的", "from": "K格", "to": "CAGR", "after": "是好的，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 2702.1, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好; 他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 2704.6, "pos": 7, "before": "很喜歡聽", "from": "AIDA", "to": "癌大", "after": "的投資觀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2709.2, "pos": 3, "before": "想請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

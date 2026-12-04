@@ -1,7 +1,11 @@
 {"start": 4.18, "pos": 9, "before": "由海尼根", "from": "0.009斤", "to": "0.0 零酒精", "after": "贊助。", "source": "git:bc19257"}
 {"start": 286.39, "pos": 6, "before": "先呢這個", "from": "TZBag", "to": "Tizzy Bac", "after": "我喜歡他", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
 {"start": 600.59, "pos": 8, "before": "創辦人袁", "from": "真", "to": "征", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "袁真→袁征; 袁真，→袁征，"}
+{"start": 730.19, "pos": 14, "before": "徐旭東跟", "from": "雅妮", "to": "亞泥", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅妮→亞泥"}
 {"start": 736.75, "pos": 14, "before": "tal跟", "from": "鋼井", "to": "港警", "after": "，", "source": "git:bc19257"}
+{"start": 816.17, "pos": 2, "before": "你在", "from": "刺激", "to": "次級", "after": "市場交易", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
+{"start": 833.93, "pos": 2, "before": "你去", "from": "刺激", "to": "次級", "after": "市場買股", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
+{"start": 981.56, "pos": 7, "before": "ARK的", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 1378.7, "pos": 5, "before": "直接跟你", "from": "套繞", "to": "透露", "after": "，", "source": "git:bc19257"}
 {"start": 1542.58, "pos": 3, "before": "最近從", "from": "愛", "to": "癌", "after": "大的書單", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1815.15, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -12,6 +16,7 @@
 {"start": 1956.53, "pos": 1, "before": "跟", "from": "AIDA", "to": "癌大", "after": "一樣看好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1959.23, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有在看哪", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1965.11, "pos": 7, "before": "提到這個", "from": "SARS", "to": "SaaS", "after": "相關的概", "source": "git:bc19257"}
+{"start": 1971.31, "pos": 5, "before": "是雲端的", "from": "SARS", "to": "SaaS", "after": "相關的，", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 2107.92, "pos": 2, "before": "感恩", "from": "挨", "to": "癌", "after": "大讚嘆挨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2107.92, "pos": 6, "before": "癌大讚嘆", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2110.38, "pos": 11, "before": "天要不是", "from": "挨", "to": "癌", "after": "大及時分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

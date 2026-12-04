@@ -1,6 +1,7 @@
 {"start": 29.08, "pos": 19, "before": "萊頓、三", "from": "山勳、米託瓦", "to": "笘薰、Mitoma", "after": "", "source": "git:a4277a0"}
 {"start": 87.82, "pos": 7, "before": "ero ", "from": "Hybrid", "to": "Halliburton", "after": "台灣官方", "source": "git:a4277a0"}
 {"start": 114.3, "pos": 17, "before": "空虛感是", "from": "福利聯", "to": "芙莉蓮", "after": "播完之後", "source": "git:a4277a0"}
+{"start": 135.04, "pos": 8, "before": "r1就是", "from": "福利聯", "to": "芙莉蓮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 210.64, "pos": 24, "before": "ena ", "from": "Conk", "to": "Cunk", "after": "的節目，", "source": "git:a4277a0"}
 {"start": 213.92, "pos": 2, "before": "就是", "from": "Concon", "to": "Cunk on", "after": " Bri", "source": "git:a4277a0"}
 {"start": 214.7, "pos": 4, "before": "或者什麼", "from": "Concon", "to": "Cunk on", "after": " Lif", "source": "git:a4277a0"}
@@ -16,7 +17,11 @@
 {"start": 940.72, "pos": 9, "before": "去講那個", "from": "歡迎", "to": "還原", "after": "，", "source": "git:a4277a0"}
 {"start": 941.78, "pos": 0, "before": "", "from": "全", "to": "權", "after": "息什麼，", "source": "git:a4277a0"}
 {"start": 1078.66, "pos": 7, "before": "漲到進入", "from": "儲值", "to": "處置", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
+{"start": 1250.46, "pos": 5, "before": "種大型的", "from": "全職", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1301.68, "pos": 5, "before": "了這個小", "from": "硅谷", "to": "鬼股", "after": "是新開發", "source": "qwen:qwen/qwen3.8-27b", "note": "小硅谷→小鬼股"}
+{"start": 1521.16, "pos": 11, "before": "在玩一樣", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 1543.0, "pos": 4, "before": "所以大型", "from": "全資", "to": "權值", "after": "股的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 1566.46, "pos": 19, "before": "型的這種", "from": "全資", "to": "權值", "after": "股跟動能", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 1710.04, "pos": 2, "before": "金像", "from": "店", "to": "電", "after": "肺炎的時", "source": "qwen:qwen/qwen3.8-27b", "note": "金像店→金像電"}
 {"start": 1767.9, "pos": 12, "before": "時候的生", "from": "計", "to": "技", "after": "股執壓，", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
 {"start": 2109.56, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "新年快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
@@ -24,9 +29,12 @@
 {"start": 2131.02, "pos": 5, "before": "問一下孟", "from": "宮", "to": "恭", "after": "是如何打", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2136.5, "pos": 5, "before": "旦遇到孟", "from": "宮", "to": "恭", "after": "可以說是", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2139.1, "pos": 2, "before": "祝孟", "from": "宮", "to": "恭", "after": "2025", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2172.28, "pos": 4, "before": "我被選中", "from": "古來", "to": "股癌", "after": "的留言嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2184.7, "pos": 10, "before": "挑是古代", "from": "權上", "to": "《拳上》", "after": "嗎？", "source": "git:a4277a0"}
+{"start": 2187.76, "pos": 4, "before": "我希望跟", "from": "古來", "to": "股癌", "after": "一樣有錢", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2232.28, "pos": 9, "before": "德是古代", "from": "權少", "to": "《拳上》", "after": "嗎？", "source": "git:a4277a0"}
 {"start": 2236.3, "pos": 6, "before": "0104", "from": "猛攻", "to": "孟恭", "after": "帶我飛，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 2247.34, "pos": 9, "before": "也在天的", "from": "古來", "to": "股癌", "after": "的節目之", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2261.36, "pos": 3, "before": "想知道", "from": "來", "to": "癌", "after": "大平洋除", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2270.72, "pos": 6, "before": "前會去打", "from": "道魯格", "to": "大魯閣", "after": "，", "source": "git:a4277a0"}
 {"start": 2361.46, "pos": 2, "before": "謝謝", "from": "夢工", "to": "孟恭", "after": "2024", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
@@ -36,6 +44,8 @@
 {"start": 2509.9, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大會選擇", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2585.57, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大把我過", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2612.83, "pos": 7, "before": "年也希望", "from": "愛", "to": "癌", "after": "大健康平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2718.84, "pos": 7, "before": "如果是傳", "from": "餐", "to": "產", "after": "股創新高", "source": "qwen:qwen/qwen3.8-27b", "note": "傳餐股→傳產股"}
+{"start": 2731.32, "pos": 3, "before": "所以傳", "from": "餐", "to": "產", "after": "股我偶爾", "source": "qwen:qwen/qwen3.8-27b", "note": "傳餐股→傳產股"}
 {"start": 2784.58, "pos": 10, "before": "更大的回", "from": "答", "to": "檔", "after": "，", "source": "git:a4277a0"}
 {"start": 2791.8, "pos": 14, "before": "更大的回", "from": "答", "to": "檔", "after": "空間，", "source": "git:a4277a0"}
 {"start": 2833.75, "pos": 2, "before": "希望", "from": "來", "to": "癌", "after": "大家祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

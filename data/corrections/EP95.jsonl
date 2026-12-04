@@ -34,6 +34,7 @@
 {"start": 1900.62, "pos": 11, "before": "常沉默之", "from": "秋", "to": "丘", "after": "氣氛的態", "source": "git:bc19257"}
 {"start": 1920.24, "pos": 9, "before": "有用那個", "from": "廚師", "to": "除濕", "after": "機.", "source": "git:bc19257"}
 {"start": 1922.08, "pos": 1, "before": "我", "from": "廚師", "to": "除濕", "after": "機用還蠻", "source": "git:bc19257"}
+{"start": 1925.34, "pos": 8, "before": "你知道他", "from": "廚師", "to": "除濕", "after": "機超屌.", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
 {"start": 1994.52, "pos": 6, "before": "之前就是", "from": "石油耳紋", "to": "時有耳聞", "after": ".", "source": "git:bc19257"}
 {"start": 2022.68, "pos": 3, "before": "好像叫", "from": "酒", "to": "九", "after": "降風.", "source": "git:bc19257"}
 {"start": 2038.5, "pos": 5, "before": "幾次押到", "from": "", "to": "壓到", "after": "下市兼託", "source": "git:bc19257"}
@@ -46,4 +47,7 @@
 {"start": 2072.08, "pos": 4, "before": "壓到下市", "from": "間", "to": "兼", "after": "脫褲.", "source": "git:bc19257"}
 {"start": 2179.26, "pos": 3, "before": "是會假", "from": "銷", "to": "肖", "after": "的.", "source": "git:bc19257"}
 {"start": 2202.94, "pos": 6, "before": "上修他的", "from": "猜", "to": "財", "after": "測.", "source": "git:bc19257"}
+{"start": 2318.02, "pos": 1, "before": "單", "from": "全職", "to": "權值", "after": "股.", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 2319.0, "pos": 2, "before": "單買", "from": "全職", "to": "權值", "after": "股.", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 2380.1, "pos": 3, "before": "你是全", "from": "資", "to": "知", "after": "的話.", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2430.38, "pos": 3, "before": "只要是", "from": "四", "to": "市", "after": "值型追大", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}

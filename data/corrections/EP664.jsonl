@@ -6,9 +6,11 @@
 {"start": 1102.96, "pos": 5, "before": "能在一些", "from": "OSET", "to": "OSAT", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1104.04, "pos": 6, "before": "是一些電", "from": "靈", "to": "零", "after": "組件", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
 {"start": 1109.54, "pos": 2, "before": "因為", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1228.56, "pos": 2, "before": "就在", "from": "春", "to": "村", "after": "田跟Sa", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 1246.16, "pos": 3, "before": "反正在", "from": "VRubin", "to": "Vera Rubin", "after": "換代之後", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 1269.26, "pos": 8, "before": "DIA的", "from": "VRubin", "to": "Vera Rubin", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 1291.2, "pos": 8, "before": "一些被動", "from": "眼鏡", "to": "元件", "after": "", "source": "git:d43172a"}
+{"start": 1633.51, "pos": 9, "before": "跟可能像", "from": "GP300", "to": "GB300", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "GP300→GB300"}
 {"start": 1758.1, "pos": 6, "before": "科跟那個", "from": "建", "to": "健", "after": "策", "source": "qwen:qwen/qwen3.8-27b", "note": "建策→健策"}
 {"start": 2001.66, "pos": 6, "before": "至連這種", "from": "Pastic", "to": "Passive", "after": " Com", "source": "git:d43172a"}
 {"start": 2377.88, "pos": 7, "before": "是那個漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}

@@ -2,7 +2,10 @@
 {"start": 1311.28, "pos": 4, "before": "類似那種", "from": "Bielberg", "to": "Bill Burr", "after": "去模仿S", "source": "git:a4277a0"}
 {"start": 1395.7, "pos": 3, "before": "就類似", "from": "Bellburn", "to": "Bill Burr", "after": "模仿St", "source": "git:a4277a0"}
 {"start": 1538.96, "pos": 7, "before": "果你不是", "from": "八折", "to": "霸者", "after": "，", "source": "git:a4277a0"}
+{"start": 1541.14, "pos": 4, "before": "然後什麼", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1585.82, "pos": 1, "before": "那", "from": "Perna", "to": "Annapurna", "after": "其實也是", "source": "git:a4277a0"}
+{"start": 1689.11, "pos": 7, "before": "DIA跟", "from": "BRAKOM", "to": "Broadcom", "after": "的這個J", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKOM→Broadcom"}
+{"start": 1849.15, "pos": 10, "before": "什麼吊打", "from": "antropical", "to": "Anthropic", "after": "什麼的？", "source": "qwen:qwen/qwen3.8-27b", "note": "antropical→Anthropic"}
 {"start": 1859.03, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1862.39, "pos": 6, "before": "聽著也跟", "from": "艾", "to": "癌", "after": "大一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1875.81, "pos": 13, "before": "能夠跟著", "from": "艾", "to": "癌", "after": "大一樣更", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -15,4 +18,6 @@
 {"start": 2297.11, "pos": 3, "before": "大家都", "from": "愛", "to": "癌", "after": "大谷，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2357.13, "pos": 5, "before": "是希望借", "from": "挨", "to": "癌", "after": "大的金口", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2409.21, "pos": 4, "before": "那想問孟", "from": "宮", "to": "恭", "after": "對於pr", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2420.49, "pos": 6, "before": "加四口加", "from": "秋口", "to": "Choco", "after": "平安喜樂", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2579.06, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "開開心心", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2637.82, "pos": 2, "before": "謝謝", "from": "谷愛", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}

@@ -3,6 +3,7 @@
 {"start": 283.95, "pos": 101, "before": "，他去壓", "from": "勢劍", "to": "事件", "after": "，然後槓", "source": "git:bc19257"}
 {"start": 518.13, "pos": 6, "before": "前可能是", "from": "漢訓", "to": "撼訊", "after": "嘛，", "source": "git:bc19257"}
 {"start": 523.07, "pos": 11, "before": "會有一些", "from": "升級的標", "to": "生技的飆", "after": "股合一嘛", "source": "git:bc19257"}
+{"start": 525.69, "pos": 3, "before": "天國一", "from": "揮", "to": "輝", "after": "什麼的，", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
 {"start": 526.79, "pos": 8, "before": "能去年是", "from": "輪", "to": "倫", "after": "飛嘛，", "source": "git:bc19257"}
 {"start": 766.78, "pos": 13, "before": "號叫老實", "from": "術", "to": "樹", "after": "啊，", "source": "git:bc19257"}
 {"start": 773.34, "pos": 1, "before": "精", "from": "彩", "to": "材", "after": "的陳家湘", "source": "git:bc19257"}
@@ -10,14 +11,17 @@
 {"start": 982.07, "pos": 1, "before": "像", "from": "域鏡", "to": "玉晶", "after": "光產生機", "source": "git:bc19257"}
 {"start": 993.19, "pos": 10, "before": "鏈丟進去", "from": "練股", "to": "煉蠱", "after": "，", "source": "git:bc19257"}
 {"start": 1148.78, "pos": 3, "before": "Q1的", "from": "駕", "to": "稼", "after": "動率應該", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1153.18, "pos": 1, "before": "法", "from": "輪", "to": "人", "after": "圈應該大", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1182.2, "pos": 4, "before": "因為明明", "from": "駕", "to": "稼", "after": "動率是掉", "source": "git:bc19257"}
 {"start": 1188.4, "pos": 6, "before": "說他們的", "from": "K格", "to": "CAGR", "after": "還是維持", "source": "git:bc19257"}
+{"start": 1228.98, "pos": 2, "before": "即便", "from": "晉緣", "to": "晶圓", "after": "代工，", "source": "qwen:qwen/qwen3.8-27b", "note": "晉緣代工→晶圓代工"}
 {"start": 1256.6, "pos": 13, "before": "20%的", "from": "KG", "to": "CAGR", "after": "應該是有", "source": "git:bc19257"}
 {"start": 1277.86, "pos": 1, "before": "像", "from": "二把", "to": "28", "after": "有很多就", "source": "git:bc19257"}
 {"start": 1290.0, "pos": 0, "before": "", "from": "INFO", "to": "InFO", "after": "封裝，C", "source": "git:bc19257"}
 {"start": 1290.0, "pos": 7, "before": "O封裝，", "from": "COWAS", "to": "CoWoS", "after": "封裝，", "source": "git:bc19257"}
 {"start": 1308.54, "pos": 16, "before": "是日本的", "from": "TUBAN", "to": "Toppan", "after": ",", "source": "git:bc19257"}
 {"start": 1311.9, "pos": 5, "before": "後美國的", "from": "FORTRONICS", "to": "Photronics", "after": ",", "source": "git:bc19257"}
+{"start": 1350.08, "pos": 25, "before": "2025", "from": "頭", "to": "投", "after": "片的應該", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1374.62, "pos": 5, "before": "像當初海", "from": "獅", "to": "思", "after": "砍掉之後", "source": "git:bc19257"}
 {"start": 1378.94, "pos": 3, "before": "那現在", "from": "親愛", "to": "7 奈", "after": "米砍這麼", "source": "git:bc19257"}
 {"start": 1405.65, "pos": 18, "before": "麼特別行", "from": "程", "to": "政", "after": "區，", "source": "git:bc19257"}
@@ -37,10 +41,13 @@
 {"start": 1784.95, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "這一年多", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1796.61, "pos": 2, "before": "相信", "from": "AIDA", "to": "癌大", "after": "最近賣掉", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1816.01, "pos": 3, "before": "那想問", "from": "AIDA", "to": "癌大", "after": "會建議拿", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
+{"start": 1919.19, "pos": 11, "before": "的波動是", "from": "臺紙", "to": "台指", "after": "的兩倍，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 2237.87, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 2239.37, "pos": 2, "before": "想跟", "from": "Aida", "to": "癌大", "after": "分享一件", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2266.97, "pos": 3, "before": "不知道", "from": "Aida", "to": "癌大", "after": "對於這種", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2274.53, "pos": 11, "before": "講說遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2291.75, "pos": 5, "before": "買的什麼", "from": "馬路奇", "to": "Marucci", "after": "的球棒，", "source": "git:bc19257"}
+{"start": 2314.69, "pos": 5, "before": "些人遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2353.18, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大幫我吹", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2361.34, "pos": 4, "before": "倍速羅德", "from": "Base Low", "to": "Baseload", "after": " Cap", "source": "git:bc19257"}
 {"start": 2368.88, "pos": 0, "before": "", "from": "臺尼", "to": "台泥", "after": "似乎也有", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
@@ -52,6 +59,7 @@
 {"start": 2398.31, "pos": 0, "before": "", "from": "臺尼", "to": "台泥", "after": "現在大家", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
 {"start": 2408.31, "pos": 10, "before": "人現在看", "from": "臺尼", "to": "台泥", "after": "都在看相", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
 {"start": 2412.73, "pos": 7, "before": "多人在看", "from": "臺尼", "to": "台泥", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
+{"start": 2430.19, "pos": 2, "before": "聽了", "from": "古來", "to": "股癌", "after": "三年多定", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2517.53, "pos": 2, "before": "他說", "from": "古來", "to": "股癌", "after": "大大五星", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2608.09, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2608.81, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "也聽一年", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}

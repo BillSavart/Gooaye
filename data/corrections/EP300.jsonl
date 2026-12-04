@@ -3,12 +3,15 @@
 {"start": 873.34, "pos": 3, "before": "一個是", "from": "二", "to": "俄", "after": "元計價，", "source": "git:bc19257"}
 {"start": 1582.38, "pos": 2, "before": "我配", "from": "QQM", "to": "QQQM", "after": "加TLT", "source": "git:bc19257"}
 {"start": 1669.82, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大祝我生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1681.32, "pos": 2, "before": "聽說", "from": "骨牌", "to": "股癌", "after": "300級", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1685.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1685.92, "pos": 9, "before": "是從小聽", "from": "骨牌", "to": "股癌", "after": "長大的，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1707.08, "pos": 6, "before": "出來恭喜", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1725.14, "pos": 7, "before": "別推薦給", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1726.72, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大會喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1745.3, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1757.5, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大對歐洲", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1878.36, "pos": 9, "before": "候剛好是", "from": "打抗", "to": "達康", "after": "泡沫後，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1905.88, "pos": 1, "before": "但", "from": "AIDA", "to": "癌大", "after": "跟其他老", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1921.86, "pos": 2, "before": "也被", "from": "AIDA", "to": "癌大", "after": "開導乖乖", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2023.01, "pos": 2, "before": "想請", "from": "來", "to": "癌", "after": "大家看看", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -13,6 +13,7 @@
 {"start": 979.34, "pos": 4, "before": "最大的是", "from": "春田Morata", "to": "村田 Murata", "after": "", "source": "git:bc19257"}
 {"start": 980.86, "pos": 4, "before": "那再來是", "from": "SAMCO", "to": "SEMCO", "after": "", "source": "git:bc19257"}
 {"start": 983.78, "pos": 6, "before": "來才太陽", "from": "優", "to": "誘", "after": "電", "source": "git:bc19257"}
+{"start": 998.86, "pos": 1, "before": "是", "from": "春", "to": "村", "after": "田", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 1151.98, "pos": 1, "before": "在", "from": "漢", "to": "撼", "after": "訊那時候", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訊→撼訊"}
 {"start": 1253.24, "pos": 2, "before": "就像", "from": "何生", "to": "禾伸", "after": "堂在20", "source": "git:bc19257"}
 {"start": 1274.32, "pos": 2, "before": "就像", "from": "強重高利貸", "to": "搶種高麗菜", "after": "差不多的", "source": "git:bc19257"}
@@ -30,6 +31,8 @@
 {"start": 1656.54, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大念我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1657.1, "pos": 2, "before": "羨慕", "from": "愛", "to": "癌", "after": "大腦袋跟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1660.46, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大的表達", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1734.4, "pos": 4, "before": "台積電 ", "from": "喬", "to": "僑", "after": "威 奇蹟", "source": "qwen:qwen/qwen3.8-27b", "note": "喬威→僑威; 奇蹟→啟碁"}
+{"start": 1734.4, "pos": 7, "before": " 僑威 ", "from": "奇蹟", "to": "啟碁", "after": "等", "source": "qwen:qwen/qwen3.8-27b", "note": "喬威→僑威; 奇蹟→啟碁"}
 {"start": 1769.02, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好五星", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1770.08, "pos": 4, "before": "今年聽了", "from": "挨", "to": "癌", "after": "大講的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1796.28, "pos": 6, "before": "想要請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

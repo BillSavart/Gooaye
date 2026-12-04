@@ -1,12 +1,15 @@
 {"start": 395.78, "pos": 0, "before": "", "from": "Cross track", "to": "CrowdStrike", "after": "稍微小一", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 986.04, "pos": 12, "before": "你有買到", "from": "漢", "to": "撼", "after": "訊，", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訊→撼訊"}
 {"start": 987.64, "pos": 0, "before": "", "from": "立", "to": "麗", "after": "臺，", "source": "qwen:qwen/qwen3.8-27b", "note": "立臺→麗臺"}
+{"start": 1048.16, "pos": 5, "before": "台積電法", "from": "術", "to": "說", "after": "會也提到", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1186.16, "pos": 11, "before": "個東西是", "from": "古埃", "to": "股癌", "after": "也有，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1226.44, "pos": 3, "before": "一個是", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
 {"start": 1236.22, "pos": 0, "before": "", "from": "Paliton", "to": "Peloton", "after": "其實比較", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
 {"start": 1267.94, "pos": 0, "before": "", "from": "Paliton", "to": "Peloton", "after": "他也算是", "source": "git:bc19257"}
 {"start": 1311.04, "pos": 2, "before": "所以", "from": "Paliton", "to": "Peloton", "after": "是一個蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
+{"start": 1634.2, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面還直", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1841.39, "pos": 5, "before": "望能聽到", "from": "挨", "to": "癌", "after": "大分享股", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1860.29, "pos": 4, "before": "最近剛解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
 {"start": 2264.62, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大是否能", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2269.74, "pos": 4, "before": "那還是說", "from": "挨", "to": "癌", "after": "大根本就", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2283.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -19,6 +22,8 @@
 {"start": 2500.6, "pos": 4, "before": "那想請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2507.6, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2508.74, "pos": 2, "before": "那祝", "from": "AIDA", "to": "癌大", "after": "國外生活", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2511.36, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "繼續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2568.02, "pos": 2, "before": "那祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2699.46, "pos": 6, "before": "可以考慮", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2755.42, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大有經歷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2891.51, "pos": 4, "before": "在玩那個", "from": "Liagoland落地", "to": "Rear gear landing", "after": "，", "source": "git:bc19257"}

@@ -1,4 +1,6 @@
 {"start": 73.56, "pos": 16, "before": "屬連結 ", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye"}
+{"start": 77.54, "pos": 12, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
+{"start": 416.06, "pos": 11, "before": "在玩遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 742.88, "pos": 0, "before": "", "from": "Mario", "to": "Marvell", "after": "可能是下", "source": "git:d43172a"}
 {"start": 742.88, "pos": 13, "before": "是下一個", "from": "造源", "to": "兆元", "after": "企業之後", "source": "git:d43172a"}
 {"start": 745.36, "pos": 0, "before": "", "from": "Mario", "to": "Marvell", "after": "這一個有", "source": "git:d43172a"}
@@ -15,9 +17,12 @@
 {"start": 1213.24, "pos": 6, "before": "變成是賣", "from": "HOREC Solution", "to": "whole rack solution", "after": ",", "source": "git:d43172a"}
 {"start": 1248.86, "pos": 5, "before": "現在可能", "from": "Marvel", "to": "Marvell", "after": "這邊在c", "source": "git:d43172a"}
 {"start": 1372.7, "pos": 9, "before": "DIA跟", "from": "Marvel", "to": "Marvell", "after": ",", "source": "git:d43172a"}
+{"start": 1536.72, "pos": 7, "before": "終端裝置", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
+{"start": 1601.6, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "家，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1710.0, "pos": 5, "before": "恭去搞黃", "from": "人", "to": "仁", "after": "勳點石沉", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
 {"start": 1728.14, "pos": 1, "before": "如", "from": "Owen跟Pimic", "to": "ON跟PMIC", "after": ",", "source": "git:d43172a"}
 {"start": 1744.61, "pos": 12, "before": "像覺得說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
+{"start": 1848.36, "pos": 10, "before": "恭一家和", "from": "秋口", "to": "Choco", "after": "家A君，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1923.1, "pos": 8, "before": "DA推薦", "from": "TZBag", "to": "Tizzy Bac", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
 {"start": 1923.1, "pos": 2, "before": "聽到", "from": "AIDA", "to": "癌大", "after": "推薦Ti", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; TZBag→Tizzy Bac"}
 {"start": 1926.0, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "有沒有去", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
@@ -25,10 +30,12 @@
 {"start": 1940.04, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "提到的這", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1973.82, "pos": 4, "before": "那再來對", "from": "TZBag", "to": "Tizzy Bac", "after": "的演唱會", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
 {"start": 2273.92, "pos": 5, "before": "蠻喜歡新", "from": "鎮", "to": "政", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "新鎮→新政"}
+{"start": 2337.7, "pos": 3, "before": "請你用", "from": "秋口", "to": "Choco", "after": "的旺旺聲", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2506.29, "pos": 2, "before": "嘿，", "from": "夢工", "to": "孟恭", "after": "老哥，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2513.93, "pos": 3, "before": "那謝謝", "from": "夢工", "to": "孟恭", "after": "老哥無私", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 2544.27, "pos": 2, "before": "感謝", "from": "夢工", "to": "孟恭", "after": "大的優質", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 2549.73, "pos": 4, "before": "所以想問", "from": "夢工", "to": "孟恭", "after": "出國玩的", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2549.73, "pos": 15, "before": "候會想念", "from": "秋口", "to": "Choco", "after": "嗎，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 秋口→Choco"}
 {"start": 2554.85, "pos": 2, "before": "然後", "from": "夢工", "to": "孟恭", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2837.07, "pos": 8, "before": "是一大堆", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
 {"start": 2838.15, "pos": 3, "before": "跟被動", "from": "連接", "to": "元件", "after": "嘛，", "source": "git:d43172a"}
@@ -37,4 +44,5 @@
 {"start": 2867.46, "pos": 9, "before": "出一個長", "from": "AK", "to": "黑 K", "after": ",", "source": "git:d43172a"}
 {"start": 2870.94, "pos": 6, "before": "如果出長", "from": "AK", "to": "黑 K", "after": ",", "source": "git:d43172a"}
 {"start": 2904.3, "pos": 12, "before": "tel的", "from": "EMIP", "to": "Intel EMIB", "after": ",", "source": "git:d43172a"}
+{"start": 2923.86, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "又在割韭", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2957.09, "pos": 2, "before": "最近", "from": "每", "to": "美", "after": "股持股噴", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}

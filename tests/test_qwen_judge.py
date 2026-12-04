@@ -16,6 +16,7 @@ from src.qwen_judge import (
     hinted_units,
     hints_for,
     load_hints,
+    load_pairs_file,
     load_report_tickers,
     occurrence_units,
     prompt,
@@ -239,3 +240,14 @@ def test_recheck_skips_answers_that_already_had_glosses() -> None:
     assert not needs_recheck(row | {"hints": ["癌大：主持人的暱稱"]})  # asked by run --hints already
     assert not needs_recheck(row | {"answer": "癌大"})
     assert needs_recheck(row | {"answer": "unsure"})
+
+
+def test_load_pairs_file_supports_comments_and_episode_limits(tmp_path: Path) -> None:
+    path = tmp_path / "pairs.txt"
+    path.write_text(
+        "# curated pairs\n\nCPU=CPO\n新興=欣興\tEP1, EP2\nCoplay=Cold Plate\nCoplay=Coldplay\n",
+        encoding="utf-8",
+    )
+    pairs, limits = load_pairs_file(path)
+    assert set(pairs) == {("CPU", "CPO"), ("新興", "欣興"), ("Coplay", "Cold Plate"), ("Coplay", "Coldplay")}
+    assert limits == {("新興", "欣興"): {"EP1", "EP2"}}

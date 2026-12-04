@@ -6,11 +6,25 @@
 {"start": 51.48, "pos": 37, "before": "人共同選", "from": "鬥", "to": "豆", "after": "烘焙合。", "source": "git:bc19257"}
 {"start": 51.48, "pos": 40, "before": "選豆烘焙", "from": "合", "to": "盒", "after": "。", "source": "git:bc19257"}
 {"start": 82.36, "pos": 28, "before": "使用我們", "from": "骨牌", "to": "股癌", "after": "給我五分", "source": "qwen:qwen/qwen3.8-27b", "note": "們骨牌→們股癌; 我們骨牌→我們股癌"}
+{"start": 341.96, "pos": 9, "before": "收藏遊戲", "from": "網", "to": "王", "after": "卡這件事", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 352.48, "pos": 14, "before": "滑到遊戲", "from": "網", "to": "王", "after": "卡，沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 352.48, "pos": 24, "before": "理到遊戲", "from": "網", "to": "王", "after": "卡的話呢", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 377.44, "pos": 17, "before": "去說，啊", "from": "古埃", "to": "股癌", "after": "要收割他", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 381.72, "pos": 7, "before": "在炒遊戲", "from": "網", "to": "王", "after": "卡了。", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 411.62, "pos": 15, "before": "時候，啊", "from": "古埃", "to": "股癌", "after": "他一定也", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 424.48, "pos": 5, "before": "收集遊戲", "from": "網", "to": "王", "after": "卡本身是", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 454.66, "pos": 7, "before": "直買遊戲", "from": "網", "to": "王", "after": "卡。", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 456.06, "pos": 8, "before": "的點遊戲", "from": "網", "to": "王", "after": "卡。", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 466.18, "pos": 3, "before": "買一下", "from": "臺子旗", "to": "台指期", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 469.36, "pos": 9, "before": "直買遊戲", "from": "網", "to": "王", "after": "卡，衝啊", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 697.79, "pos": 7, "before": "一個極單", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 727.19, "pos": 3, "before": "AI的", "from": "頭", "to": "投", "after": "片極單什", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 857.56, "pos": 9, "before": "sla的", "from": "頭", "to": "投", "after": "片數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 868.26, "pos": 2, "before": "它的", "from": "頭", "to": "投", "after": "片量在2", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 871.94, "pos": 4, "before": "我們判斷", "from": "頭", "to": "投", "after": "片數字上", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 878.4, "pos": 2, "before": "因為", "from": "Kager", "to": "CAGR", "after": "就是50", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}
 {"start": 1076.02, "pos": 2, "before": "像是", "from": "奇仰", "to": "其陽", "after": "，", "source": "git:bc19257"}
+{"start": 1211.8, "pos": 17, "before": "ndry", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1391.59, "pos": 5, "before": "下來就等", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1392.77, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "二月多會", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1409.29, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -34,6 +48,7 @@
 {"start": 2359.92, "pos": 8, "before": "為真的聽", "from": "古埃", "to": "股癌", "after": "就可以賺", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2367.62, "pos": 8, "before": "我們會把", "from": "古埃", "to": "股癌", "after": "當BTS", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2377.62, "pos": 5, "before": "後說什麼", "from": "古埃", "to": "股癌", "after": "是BTS", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2423.6, "pos": 7, "before": "到的遊戲", "from": "網", "to": "王", "after": "卡就是這", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2624.05, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大的新年", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2655.53, "pos": 2, "before": "皇家", "from": "戲頓", "to": "矽盾", "after": "國家隊，", "source": "git:bc19257"}
 {"start": 2763.22, "pos": 6, "before": "這個改成", "from": "戲", "to": "矽", "after": "盾，", "source": "git:bc19257"}

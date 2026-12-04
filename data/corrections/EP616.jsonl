@@ -6,6 +6,7 @@
 {"start": 210.2, "pos": 26, "before": "都是因為", "from": "泥雞", "to": "妮姬", "after": "而聚在一", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}
 {"start": 290.22, "pos": 15, "before": "有那個新", "from": "鎮", "to": "政", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "新鎮→新政"}
 {"start": 298.44, "pos": 8, "before": "代啊，新", "from": "鎮", "to": "政", "after": "啊，什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "新鎮→新政"}
+{"start": 737.74, "pos": 3, "before": "什麼家", "from": "頭", "to": "投", "after": "片數字怎", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 807.66, "pos": 0, "before": "", "from": "BRAKON", "to": "Broadcom", "after": "有漲價，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 808.98, "pos": 1, "before": "那", "from": "BRAKON", "to": "Broadcom", "after": "有漲價，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 809.58, "pos": 1, "before": "那", "from": "波", "to": "博", "after": "通的漲價", "source": "qwen:qwen/qwen3.8-27b", "note": "波通→博通"}
@@ -14,6 +15,7 @@
 {"start": 1010.82, "pos": 12, "before": "以做進去", "from": "OSET", "to": "OSAT", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1029.38, "pos": 6, "before": "溢給這些", "from": "OSET", "to": "OSAT", "after": "廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1031.12, "pos": 2, "before": "所以", "from": "OSET", "to": "OSAT", "after": "廠像是相", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
+{"start": 1031.12, "pos": 14, "before": "關的可能", "from": "M.Core", "to": "Amkor", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "M.Core→Amkor; OSET→OSAT"}
 {"start": 1323.96, "pos": 5, "before": "個MCL", "from": "的建設", "to": " 的健策", "after": "嘛，", "source": "git:d43172a"}
 {"start": 1461.46, "pos": 9, "before": "是在小鬼", "from": "谷", "to": "股", "after": "的配置，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1462.96, "pos": 6, "before": "今年小鬼", "from": "谷", "to": "股", "after": "的配置，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
@@ -34,7 +36,10 @@
 {"start": 2511.38, "pos": 4, "before": "想問一下", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2515.04, "pos": 4, "before": "那最後請", "from": "Ida", "to": "癌大", "after": "用金屬槍", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2527.28, "pos": 1, "before": "祝", "from": "Ida", "to": "癌大", "after": "全家幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2694.33, "pos": 10, "before": "edo跟", "from": "AstraLabs", "to": "Astera Labs", "after": "中諜嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "AstraLabs→Astera Labs"}
+{"start": 2710.97, "pos": 2, "before": "什麼", "from": "K格", "to": "CAGR", "after": "多少，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 2728.73, "pos": 1, "before": "像", "from": "SCR", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "SCR→Astera"}
+{"start": 2786.35, "pos": 8, "before": "要去使用", "from": "Cube", "to": "Q布", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 2788.37, "pos": 3, "before": "就亂殺", "from": "Nitobo", "to": "Nittobo", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Nitobo,→Nittobo,; Nitobo→Nittobo"}
 {"start": 2792.31, "pos": 4, "before": "結果後來", "from": "Nitobo", "to": "Nittobo", "after": "狂噴，", "source": "qwen:qwen/qwen3.8-27b", "note": "Nitobo→Nittobo"}
 {"start": 2934.15, "pos": 1, "before": "那", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}

@@ -16,6 +16,7 @@
 {"start": 2300.37, "pos": 4, "before": "分批投資", "from": "每", "to": "美", "after": "股大盤和", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2304.73, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股就買送", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2306.93, "pos": 4, "before": "QQQ加", "from": "建亞", "to": "尖牙", "after": "股加Te", "source": "qwen:qwen/qwen3.8-27b", "note": "建亞→尖牙; 建亞股→尖牙股"}
+{"start": 2333.17, "pos": 14, "before": "買美國大", "from": "全職", "to": "權值", "after": "和大盤", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2476.7, "pos": 3, "before": "會不會", "from": "PET", "to": "Pat", "after": "", "source": "git:bc19257"}
 {"start": 2567.2, "pos": 9, "before": "全部都是", "from": "牙", "to": "壓", "after": "科技", "source": "git:d43172a"}
 {"start": 2569.78, "pos": 8, "before": "國都全部", "from": "牙", "to": "壓", "after": "科技", "source": "git:d43172a"}

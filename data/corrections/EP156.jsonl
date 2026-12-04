@@ -1,5 +1,7 @@
+{"start": 225.6, "pos": 16, "before": "說什麼松", "from": "岡", "to": "崗", "after": "代理的電", "source": "qwen:qwen/qwen3.8-27b", "note": "松岡→松崗"}
 {"start": 677.62, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 712.2, "pos": 2, "before": "這種", "from": "四字", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
+{"start": 755.54, "pos": 0, "before": "", "from": "骨牌", "to": "股癌", "after": "在講這個", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 787.42, "pos": 2, "before": "聽到", "from": "骨牌", "to": "股癌", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
 {"start": 885.42, "pos": 6, "before": "人在討論", "from": "CrossTrade", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 924.96, "pos": 0, "before": "", "from": "005,", "to": "0050", "after": "", "source": "git:bc19257"}
@@ -8,6 +10,7 @@
 {"start": 1349.08, "pos": 20, "before": "差不多是", "from": "811", "to": "81", "after": ",000", "source": "git:bc19257"}
 {"start": 1353.06, "pos": 1, "before": "那", "from": "811", "to": "81", "after": ",000", "source": "git:bc19257"}
 {"start": 1442.3, "pos": 13, "before": "價格乘以", "from": "200期", "to": "270", "after": "，", "source": "git:bc19257"}
+{"start": 1491.1, "pos": 2, "before": "股票", "from": "起", "to": "期", "after": "貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起貨→股票期貨"}
 {"start": 1883.32, "pos": 3, "before": "像之前", "from": "GMV", "to": "GME", "after": " AMC", "source": "git:bc19257"}
 {"start": 2096.2, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家平平", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2098.36, "pos": 5, "before": "另外想聽", "from": "AIDA", "to": "癌大", "after": "用破臺語", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

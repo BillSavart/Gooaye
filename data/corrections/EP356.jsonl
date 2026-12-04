@@ -1,6 +1,9 @@
 {"start": 139.38, "pos": 16, "before": "廠，什麼", "from": "心", "to": "新", "after": "思科技啊", "source": "git:bc19257"}
 {"start": 232.9, "pos": 0, "before": "", "from": "婚姻不濟", "to": "葷素不忌", "after": "啊，因為", "source": "git:bc19257"}
+{"start": 646.98, "pos": 3, "before": "然後跟", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 672.08, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1058.01, "pos": 5, "before": "這就像是", "from": "Dragon Miller", "to": "Stanley Druckenmiller", "after": "的故事，", "source": "git:bc19257"}
+{"start": 1059.99, "pos": 2, "before": "他在", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1270.36, "pos": 5, "before": "他媽的拿", "from": "Unicor", "to": "Uniqlo", "after": "跑去跟C", "source": "qwen:qwen/qwen3.8-27b", "note": "Unicor→Uniqlo"}
 {"start": 1308.14, "pos": 10, "before": "祖克伯的", "from": "Aculus", "to": "Oculus", "after": ",", "source": "git:bc19257"}
 {"start": 1363.23, "pos": 3, "before": "不管是", "from": "阿克勒斯", "to": "Oculus", "after": "，", "source": "git:bc19257"}
@@ -28,7 +31,10 @@
 {"start": 2089.04, "pos": 5, "before": "會發現像", "from": "文貿", "to": "穩懋", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋; 文貿，→穩懋，"}
 {"start": 2090.06, "pos": 10, "before": "什麼垃圾", "from": "駕", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 2105.4, "pos": 7, "before": "們去玩國", "from": "劇", "to": "巨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "國劇→國巨"}
+{"start": 2141.0, "pos": 8, "before": "旺宏他做", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
+{"start": 2154.16, "pos": 15, "before": "用到一顆", "from": "Nord", "to": "NOR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 2230.03, "pos": 6, "before": "他是環球", "from": "經", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "環球經→環球晶"}
+{"start": 2231.51, "pos": 2, "before": "中美", "from": "經", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中美經→中美晶"}
 {"start": 2272.19, "pos": 4, "before": "反正就是", "from": "泰山信教", "to": "台清交", "after": "其中一間", "source": "git:bc19257"}
 {"start": 2325.81, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2326.33, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

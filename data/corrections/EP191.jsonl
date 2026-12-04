@@ -1,5 +1,10 @@
+{"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾", "to": "耳", "after": "利杜森贊", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 182.86, "pos": 7, "before": "也看到瑞", "from": "玉", "to": "昱", "after": "啊群聯啊", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 378.52, "pos": 3, "before": "就算進", "from": "儲", "to": "處", "after": "置股", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
+{"start": 383.4, "pos": 6, "before": "旗下的威", "from": "風", "to": "鋒", "after": "電子", "source": "qwen:qwen/qwen3.8-27b", "note": "威風電子→威鋒電子"}
+{"start": 386.06, "pos": 5, "before": "後以及立", "from": "位", "to": "衛", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "立位→立衛"}
+{"start": 445.3, "pos": 2, "before": "想說", "from": "紅達店", "to": "宏達電", "after": "明天一定", "source": "qwen:qwen/qwen3.8-27b", "note": "紅達店→宏達電"}
+{"start": 450.98, "pos": 8, "before": "現在在炒", "from": "紅達店", "to": "宏達電", "after": "的這些人", "source": "qwen:qwen/qwen3.8-27b", "note": "紅達店→宏達電"}
 {"start": 759.72, "pos": 5, "before": "力應該是", "from": "一年兩", "to": "尹衍樑", "after": "", "source": "git:bc19257"}
 {"start": 781.0, "pos": 2, "before": "還有", "from": "新", "to": "興", "after": "櫃公司", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 1156.92, "pos": 6, "before": "或是像是", "from": "CrossStrike", "to": "CrowdStrike", "after": "", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
@@ -10,8 +15,12 @@
 {"start": 2063.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2443.43, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2572.79, "pos": 4, "before": "然後金狙", "from": "臺藥", "to": "台燿", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿"}
+{"start": 2572.79, "pos": 3, "before": "然後金", "from": "狙", "to": "居", "after": "台燿", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 金狙→金居"}
 {"start": 2575.47, "pos": 3, "before": "那這個", "from": "臺藥", "to": "台燿", "after": "是銅箔機", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 銅箔機板→銅箔基板"}
 {"start": 2575.47, "pos": 8, "before": "燿是銅箔", "from": "機", "to": "基", "after": "板", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 銅箔機板→銅箔基板"}
+{"start": 2577.55, "pos": 1, "before": "金", "from": "鋸", "to": "居", "after": "是更上游", "source": "qwen:qwen/qwen3.8-27b", "note": "金鋸→金居"}
+{"start": 2585.09, "pos": 4, "before": "就除了金", "from": "鋸", "to": "居", "after": "以外", "source": "qwen:qwen/qwen3.8-27b", "note": "金鋸→金居"}
+{"start": 2586.35, "pos": 3, "before": "因為金", "from": "鋸", "to": "居", "after": "比較", "source": "qwen:qwen/qwen3.8-27b", "note": "金鋸→金居"}
 {"start": 2630.39, "pos": 5, "before": "麼信華 ", "from": "佳", "to": "嘉", "after": "澤 普瑞", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 2630.39, "pos": 3, "before": "什麼信", "from": "華", "to": "驊", "after": " 嘉澤 ", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 信華→信驊; 普瑞→譜瑞"}
 {"start": 2630.39, "pos": 8, "before": " 嘉澤 ", "from": "普", "to": "譜", "after": "瑞都噴的", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 信華→信驊; 普瑞→譜瑞"}

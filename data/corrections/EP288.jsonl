@@ -5,7 +5,11 @@
 {"start": 79.54, "pos": 5, "before": "果你是有", "from": "每", "to": "美", "after": "股定期定", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 101.72, "pos": 26, "before": "看到一個", "from": "爵士", "to": "絕世", "after": "大屌嘎。", "source": "git:bc19257"}
 {"start": 101.72, "pos": 30, "before": "絕世大屌", "from": "嘎", "to": "軋", "after": "。", "source": "git:bc19257"}
+{"start": 425.42, "pos": 13, "before": "DIA新", "from": "弦", "to": "顯", "after": "卡賣得很", "source": "qwen:qwen/qwen3.8-27b", "note": "弦卡→顯卡"}
+{"start": 450.21, "pos": 13, "before": "有錢在買", "from": "弦", "to": "顯", "after": "卡？", "source": "qwen:qwen/qwen3.8-27b", "note": "弦卡→顯卡"}
 {"start": 453.51, "pos": 22, "before": "他媽住在", "from": "Mounts", "to": "Mom's", "after": " bas", "source": "git:bc19257"}
+{"start": 462.45, "pos": 6, "before": "要買他的", "from": "弦", "to": "顯", "after": "卡更新他", "source": "qwen:qwen/qwen3.8-27b", "note": "弦卡→顯卡"}
+{"start": 548.71, "pos": 8, "before": "積電在法", "from": "術", "to": "說", "after": "會裡面有", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 567.45, "pos": 4, "before": "就是長江", "from": "跟長興", "to": "存儲與長鑫存儲", "after": "，", "source": "git:bc19257"}
 {"start": 569.11, "pos": 2, "before": "長江", "from": "跟長興", "to": "存儲與長鑫存儲", "after": "的東西應", "source": "git:bc19257"}
 {"start": 593.95, "pos": 7, "before": "拿到一份", "from": "柯", "to": "科", "after": "林研發他", "source": "git:bc19257"}
@@ -23,6 +27,7 @@
 {"start": 1621.0, "pos": 10, "before": "去影響到", "from": "烏鴉", "to": "俄烏", "after": "戰爭就就", "source": "git:bc19257"}
 {"start": 1996.5, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大要如何", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1998.04, "pos": 5, "before": "後最後做", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2174.5, "pos": 3, "before": "諾亞跟", "from": "秋口", "to": "Choco", "after": "每天都開", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2247.34, "pos": 11, "before": "的是白鳥", "from": "栗子", "to": "麗次", "after": "，", "source": "git:bc19257"}
 {"start": 2275.42, "pos": 6, "before": "最流行罵", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "git:bc19257"}
 {"start": 2276.52, "pos": 5, "before": "實我覺得", "from": "艾謝", "to": "愛榭", "after": "克你要好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
@@ -33,3 +38,4 @@
 {"start": 2455.76, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家人快", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2606.5, "pos": 5, "before": "記得之前", "from": "愛", "to": "癌", "after": "大對於債", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2624.82, "pos": 2, "before": "那做", "from": "愛", "to": "癌", "after": "大成為p", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2758.82, "pos": 9, "before": "來說債券", "from": "每", "to": "美", "after": "債4%對", "source": "qwen:qwen/qwen3.8-27b", "note": "每債→美債"}

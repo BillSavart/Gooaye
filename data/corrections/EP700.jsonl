@@ -6,6 +6,7 @@
 {"start": 855.71, "pos": 36, "before": "，那這個", "from": "Human的", "to": "Humane 的 ", "after": "AI p", "source": "git:d43172a"}
 {"start": 855.71, "pos": 48, "before": " AI ", "from": "pin", "to": "Pin", "after": "那時候是", "source": "git:d43172a"}
 {"start": 887.61, "pos": 61, "before": "less", "from": "的Padent", "to": " Pendant", "after": ",", "source": "git:d43172a"}
+{"start": 1037.78, "pos": 23, "before": "我們現在", "from": "古來", "to": "股癌", "after": "的發文都", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1171.53, "pos": 17, "before": "知道嘛，", "from": "Gab", "to": "Gap", "after": "，然後S", "source": "git:d43172a"}
 {"start": 2098.37, "pos": 4, "before": "現在一堆", "from": "萃", "to": "脆", "after": "上面在轉", "source": "git:d43172a"}
 {"start": 2148.81, "pos": 4, "before": "祖克伯的", "from": "FREDS", "to": "Threads", "after": "呢，", "source": "git:d43172a"}
@@ -20,8 +21,11 @@
 {"start": 2375.4, "pos": 2, "before": "因為", "from": "Tom York", "to": "Thom Yorke", "after": "應該是蠻", "source": "git:d43172a"}
 {"start": 2433.81, "pos": 8, "before": "是In ", "from": "Rambles", "to": "Rainbows", "after": ",", "source": "git:d43172a"}
 {"start": 2439.59, "pos": 11, "before": "奏超快的", "from": "We're Fish", "to": "Weird Fishes", "after": ",", "source": "git:d43172a"}
+{"start": 2469.08, "pos": 1, "before": "買", "from": "新", "to": "欣", "after": "興隔天公", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興"}
 {"start": 2472.76, "pos": 6, "before": "系影威跟", "from": "微影", "to": "緯穎", "after": "結果莫名", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 2472.76, "pos": 2, "before": "買旺", "from": "系", "to": "矽", "after": "影威跟緯", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎; 旺系→旺矽"}
 {"start": 2475.7, "pos": 2, "before": "任陪", "from": "臺達店", "to": "台達電", "after": "隔天就噴", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 2477.62, "pos": 5, "before": "天任陪旺", "from": "系", "to": "矽", "after": "轉倉到某", "source": "qwen:qwen/qwen3.8-27b", "note": "旺系→旺矽"}
 {"start": 2646.26, "pos": 8, "before": "類似那種", "from": "架頭", "to": "價投", "after": "的心態去", "source": "git:d43172a"}
 {"start": 2739.17, "pos": 8, "before": "人超多的", "from": "9分", "to": "九份", "after": "，", "source": "git:d43172a"}
 {"start": 2754.27, "pos": 3, "before": "你要去", "from": "9分", "to": "九份", "after": "的路上，", "source": "git:d43172a"}

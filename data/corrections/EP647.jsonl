@@ -1,7 +1,12 @@
 {"start": 910.25, "pos": 8, "before": "直接對齊", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 911.71, "pos": 4, "before": "你看一下", "from": "Cloud", "to": "Claude", "after": "就知道", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 918.75, "pos": 9, "before": "前我們在", "from": "Enthropic", "to": "Anthropic", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1428.62, "pos": 4, "before": "傳統的廠", "from": "物", "to": "務", "after": "跟設備啦", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1595.0, "pos": 7, "before": "連什麼光", "from": "照", "to": "罩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
+{"start": 1851.18, "pos": 5, "before": "是在光跟", "from": "CPU", "to": "CPO", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 2060.66, "pos": 0, "before": "", "from": "CPU細光紫", "to": "CPO矽光子", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; 細光紫→矽光子"}
+{"start": 2092.16, "pos": 1, "before": "那", "from": "CPU跟細光紙", "to": "CPO跟矽光子", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; 細光紙→矽光子"}
+{"start": 2097.16, "pos": 6, "before": "己都是買", "from": "CPU", "to": "CPO", "after": "相關的設", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2119.56, "pos": 3, "before": "像是像", "from": "Calflare", "to": "Cloudflare", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Calflare→Cloudflare"}
 {"start": 2127.38, "pos": 7, "before": "會去經過", "from": "Calflare", "to": "Cloudflare", "after": "的一個收", "source": "qwen:qwen/qwen3.8-27b", "note": "Calflare→Cloudflare"}
 {"start": 2328.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -9,10 +14,19 @@
 {"start": 2374.54, "pos": 3, "before": "那祝福", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2475.17, "pos": 3, "before": "我相信", "from": "挨", "to": "癌", "after": "大幫看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2494.21, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2601.91, "pos": 3, "before": "買那個", "from": "萬", "to": "旺", "after": "宏嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
 {"start": 2887.79, "pos": 5, "before": "聽臺通李", "from": "一", "to": "毅", "after": "誠說", "source": "git:d43172a"}
 {"start": 2895.15, "pos": 1, "before": "對", "from": "儲值", "to": "處置", "after": "股的操作", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
+{"start": 2897.89, "pos": 4, "before": "即將進入", "from": "儲值", "to": "處置", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
+{"start": 2898.67, "pos": 6, "before": "已經進入", "from": "儲值", "to": "處置", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
+{"start": 2906.11, "pos": 3, "before": "20分", "from": "儲值", "to": "處置", "after": "盤的", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
 {"start": 2916.3, "pos": 1, "before": "問", "from": "儲值", "to": "處置", "after": "股的原因", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 2918.08, "pos": 4, "before": "漲到進去", "from": "儲值", "to": "處置", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 2919.2, "pos": 5, "before": "想著光通", "from": "儲值", "to": "處置", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
+{"start": 2922.56, "pos": 1, "before": "進", "from": "儲值", "to": "處置", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
+{"start": 2924.82, "pos": 4, "before": "20分鐘", "from": "儲值", "to": "處置", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
+{"start": 2928.72, "pos": 2, "before": "我在", "from": "儲值", "to": "處置", "after": "前面", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
 {"start": 2930.5, "pos": 6, "before": "太會因為", "from": "儲值", "to": "處置", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 2935.82, "pos": 2, "before": "就在", "from": "儲值", "to": "處置", "after": "股裡面的", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
+{"start": 2951.52, "pos": 5, "before": "等到它出", "from": "儲值", "to": "處置", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
+{"start": 2958.82, "pos": 4, "before": "你應該在", "from": "儲值", "to": "處置", "after": "前", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}

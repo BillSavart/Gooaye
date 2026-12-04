@@ -8,9 +8,11 @@
 {"start": 1341.77, "pos": 10, "before": "中也看了", "from": "Poverty", "to": "Pavarotti", "after": ",", "source": "git:bc19257"}
 {"start": 1372.55, "pos": 5, "before": "說謝謝谷", "from": "愛", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1372.55, "pos": 4, "before": "他說謝謝", "from": "谷", "to": "股", "after": "癌大的分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
+{"start": 1375.41, "pos": 3, "before": "想請問", "from": "金", "to": "晶", "after": "電隆達將", "source": "qwen:qwen/qwen3.8-27b", "note": "金電→晶電"}
 {"start": 1383.43, "pos": 3, "before": "謝謝谷", "from": "愛", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1383.43, "pos": 2, "before": "謝謝", "from": "谷", "to": "股", "after": "癌大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
 {"start": 1435.12, "pos": 1, "before": "請", "from": "古埃", "to": "股癌", "after": "大大講講", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1548.24, "pos": 6, "before": "講說一樣", "from": "經電龍", "to": "晶電隆", "after": "達上面回", "source": "qwen:qwen/qwen3.8-27b", "note": "經電→晶電; 龍達→隆達"}
 {"start": 1577.88, "pos": 2, "before": "包含", "from": "", "to": "京", "after": "東方在競", "source": "git:bc19257"}
 {"start": 1651.84, "pos": 8, "before": "跟著我聽", "from": "古埃", "to": "股癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1654.6, "pos": 2, "before": "覺得", "from": "古埃", "to": "股癌", "after": "大講話實", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -26,6 +28,7 @@
 {"start": 1993.93, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大對於旅", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2001.31, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大是否覺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2043.39, "pos": 4, "before": "跟比方說", "from": "問獎", "to": "運將", "after": "、計程車", "source": "git:bc19257"}
+{"start": 2057.11, "pos": 9, "before": "抽中信任", "from": "編輯", "to": "邊際", "after": "變成腦粉", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 2060.79, "pos": 2, "before": "他說", "from": "古來", "to": "股癌", "after": "大真的是", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2064.81, "pos": 7, "before": "面說請問", "from": "古來", "to": "股癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2137.4, "pos": 4, "before": "以台灣的", "from": "臺子", "to": "台指", "after": "期來講說", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}

@@ -5,7 +5,9 @@
 {"start": 1896.68, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您在最", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1906.22, "pos": 2, "before": "還是", "from": "挨", "to": "癌", "after": "大下次要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1909.08, "pos": 2, "before": "問號", "from": "挨", "to": "癌", "after": "大嗨起來", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1960.6, "pos": 4, "before": "下面這個", "from": "openheimer", "to": "Oppenheimer", "after": "小雪人，", "source": "qwen:qwen/qwen3.8-27b", "note": "openheimer→Oppenheimer"}
 {"start": 1965.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1983.66, "pos": 2, "before": "這位", "from": "openheimer", "to": "Oppenheimer", "after": "就是孝子", "source": "qwen:qwen/qwen3.8-27b", "note": "openheimer→Oppenheimer"}
 {"start": 2281.25, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大太有仙", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2451.43, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2452.81, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大陪伴我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -19,5 +21,6 @@
 {"start": 3034.16, "pos": 5, "before": "像說你說", "from": "煙花", "to": "研華", "after": "有沒有做", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 3038.1, "pos": 4, "before": "因為他在", "from": "煙花", "to": "研華", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 3055.55, "pos": 1, "before": "振", "from": "華", "to": "樺", "after": "電飛捷跟", "source": "qwen:qwen/qwen3.8-27b", "note": "振華電→振樺電"}
+{"start": 3062.59, "pos": 2, "before": "那個", "from": "加斯", "to": "佳世", "after": "達旗下拍", "source": "qwen:qwen/qwen3.8-27b", "note": "加斯達→佳世達"}
 {"start": 3064.77, "pos": 6, "before": "也是在做", "from": "Pulse", "to": "POS ", "after": "機的，", "source": "git:bc19257"}
 {"start": 3124.11, "pos": 1, "before": "那", "from": "煙", "to": "研", "after": "華的話你", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}

@@ -8,6 +8,8 @@
 {"start": 884.19, "pos": 7, "before": "開始轉向", "from": "Aerial", "to": "Ariel", "after": "這個模組", "source": "git:bc19257"}
 {"start": 1008.77, "pos": 2, "before": "然後", "from": "在", "to": "載", "after": "板子的選", "source": "qwen:qwen/qwen3.8-27b", "note": "在板→載板"}
 {"start": 1101.17, "pos": 5, "before": "以你這個", "from": "Coplay", "to": "Cold Plate", "after": "也沒有辦", "source": "git:bc19257"}
+{"start": 1152.01, "pos": 11, "before": "那個就是", "from": "環", "to": "桓", "after": "達，", "source": "qwen:qwen/qwen3.8-27b", "note": "環達→桓達"}
+{"start": 1153.57, "pos": 0, "before": "", "from": "環", "to": "桓", "after": "達就在講", "source": "qwen:qwen/qwen3.8-27b", "note": "環達→桓達"}
 {"start": 1162.47, "pos": 11, "before": "家公司叫", "from": "TaiJun", "to": "台郡", "after": ",", "source": "git:bc19257"}
 {"start": 1183.03, "pos": 10, "before": "個警示到", "from": "BNC", "to": "BMC", "after": "通知，", "source": "git:bc19257"}
 {"start": 1207.47, "pos": 3, "before": "只是說", "from": "回答", "to": "輝達", "after": "一下就是", "source": "git:bc19257"}
@@ -15,6 +17,7 @@
 {"start": 1637.66, "pos": 5, "before": "關的一些", "from": "攝", "to": "射", "after": "頻跟代工", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1674.78, "pos": 4, "before": "一個就是", "from": "元", "to": "原", "after": "相，", "source": "git:bc19257"}
 {"start": 1680.08, "pos": 8, "before": "說裡面的", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:bc19257"}
+{"start": 1682.8, "pos": 2, "before": "不是", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 1683.52, "pos": 7, "before": "偏向那個", "from": "Re-only", "to": "Read-Only", "after": " Mem", "source": "git:bc19257"}
 {"start": 1756.59, "pos": 4, "before": "可以考慮", "from": "Odari Jeep", "to": "Odarijip", "after": ",", "source": "git:bc19257"}
 {"start": 1757.81, "pos": 0, "before": "", "from": "Odari Jeep", "to": "Odarijip", "after": ",", "source": "git:bc19257"}

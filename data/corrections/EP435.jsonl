@@ -12,6 +12,7 @@
 {"start": 1387.32, "pos": 3, "before": "那除了", "from": "Coplate", "to": "Cold Plate", "after": "之外，", "source": "git:bc19257"}
 {"start": 1425.58, "pos": 9, "before": "old加", "from": "Coplate", "to": "Cold Plate", "after": "就是幾千", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplate→Cold Plate"}
 {"start": 1529.06, "pos": 5, "before": "台灣的奇", "from": "鴻", "to": "鋐", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇鴻→奇鋐"}
+{"start": 1576.76, "pos": 1, "before": "高", "from": "REC", "to": "Rack", "after": "數的，", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 1583.06, "pos": 8, "before": "惠的一些", "from": "華規", "to": "滑軌", "after": "廠商跟機", "source": "git:bc19257"}
 {"start": 1710.12, "pos": 1, "before": "在", "from": "匯", "to": "輝", "after": "達這邊其", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
 {"start": 1734.02, "pos": 1, "before": "但", "from": "匯", "to": "輝", "after": "達的產品", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
@@ -26,8 +27,12 @@
 {"start": 1959.88, "pos": 2, "before": "希望", "from": "矮", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1962.92, "pos": 2, "before": "感謝", "from": "矮", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1990.16, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2032.78, "pos": 3, "before": "能夠讓", "from": "秋口", "to": "Choco", "after": "來你的麥", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2040.58, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "現在不在", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2043.68, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "在瑞典，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2050.9, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2058.72, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2062.68, "pos": 14, "before": "50%買", "from": "VO", "to": "VOO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 2090.79, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2108.11, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2199.18, "pos": 3, "before": "男友是", "from": "古", "to": "股", "after": "癌的，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}

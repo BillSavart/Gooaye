@@ -3,6 +3,8 @@
 {"start": 17.92, "pos": 10, "before": "是今年修", "from": "理", "to": "麗", "after": "可的重磅", "source": "git:d43172a"}
 {"start": 24.08, "pos": 3, "before": "這罐修", "from": "理", "to": "麗", "after": "可PTO", "source": "git:d43172a"}
 {"start": 39.3, "pos": 5, "before": "外也有修", "from": "理", "to": "麗", "after": "可核心明", "source": "git:d43172a"}
+{"start": 89.3, "pos": 3, "before": "它是修", "from": "理", "to": "麗", "after": "可的經典", "source": "qwen:qwen/qwen3.8-27b", "note": "修理可→修麗可"}
+{"start": 100.88, "pos": 7, "before": "00送修", "from": "理", "to": "麗", "after": "可定製美", "source": "qwen:qwen/qwen3.8-27b", "note": "修理可→修麗可"}
 {"start": 703.11, "pos": 10, "before": "來看一下", "from": "Pantheon", "to": "Palantir", "after": " Q3的", "source": "git:d43172a"}
 {"start": 707.41, "pos": 14, "before": "%的一個", "from": "一郎一兒", "to": "YoY", "after": "，", "source": "git:d43172a"}
 {"start": 710.59, "pos": 1, "before": "那", "from": "Quota on Quota", "to": "QoQ", "after": "是20%", "source": "git:d43172a"}
@@ -13,16 +15,21 @@
 {"start": 991.93, "pos": 4, "before": "那可是在", "from": "Pentier", "to": "Palantir", "after": "這次的採", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
 {"start": 993.47, "pos": 4, "before": "你要知道", "from": "Pentier", "to": "Palantir", "after": "是一個走", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
 {"start": 1074.85, "pos": 5, "before": "為我看了", "from": "Pantheon", "to": "Palantir", "after": "這個說法", "source": "git:d43172a"}
+{"start": 1292.01, "pos": 7, "before": "I業者在", "from": "Pantheon", "to": "Palantir", "after": "這一次的", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 1350.35, "pos": 12, "before": "變成是像", "from": "parenteer", "to": "Palantir", "after": "他的一個", "source": "git:d43172a"}
 {"start": 1356.51, "pos": 2, "before": "你用", "from": "cosmodel", "to": "closed model", "after": ",", "source": "git:d43172a"}
 {"start": 1379.43, "pos": 2, "before": "所以", "from": "parenteer", "to": "Palantir", "after": "的這個e", "source": "git:d43172a"}
 {"start": 1387.63, "pos": 10, "before": "一些那種", "from": "cosmodel", "to": "closed model", "after": "可以做，", "source": "git:d43172a"}
 {"start": 1449.13, "pos": 5, "before": "以我覺得", "from": "Pentier", "to": "Palantir", "after": "這一次的", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
+{"start": 1449.13, "pos": 26, "before": "ngs ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call; Pentier→Palantir"}
 {"start": 1470.25, "pos": 4, "before": "舉例說像", "from": "Pentier", "to": "Palantir", "after": "這種頂級", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir; 像Pentier→像Palantir"}
 {"start": 1490.79, "pos": 4, "before": "不一定像", "from": "Pentier", "to": "Palantir", "after": "這麼好，", "source": "git:d43172a"}
 {"start": 1504.51, "pos": 3, "before": "這一次", "from": "Pentier", "to": "Palantir", "after": "的Ear", "source": "git:d43172a"}
+{"start": 1504.51, "pos": 21, "before": "ngs ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1526.32, "pos": 2, "before": "其實", "from": "Pentier", "to": "Palantir", "after": "今天把這", "source": "git:d43172a"}
 {"start": 1540.04, "pos": 3, "before": "我知道", "from": "Pentier", "to": "Palantir", "after": "你可以做", "source": "git:d43172a"}
+{"start": 1574.46, "pos": 6, "before": "後來遇到", "from": "治", "to": "資", "after": "安的問題", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
+{"start": 1608.4, "pos": 5, "before": "以我覺得", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 1617.52, "pos": 8, "before": "收部分是", "from": "1-1-2", "to": "YoY", "after": " 45%", "source": "git:d43172a"}
 {"start": 1622.24, "pos": 2, "before": "然後", "from": "Gap", "to": "GAAP", "after": "的部分是", "source": "git:d43172a"}
 {"start": 1627.94, "pos": 5, "before": "以都是雙", "from": "幣", "to": " beat", "after": "，", "source": "git:d43172a"}

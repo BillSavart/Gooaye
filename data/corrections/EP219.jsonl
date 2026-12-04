@@ -20,6 +20,7 @@
 {"start": 1584.8, "pos": 1, "before": "那", "from": "建亞", "to": "尖牙", "after": "股裡面，", "source": "git:bc19257"}
 {"start": 1879.28, "pos": 2, "before": "你好", "from": "夢工", "to": "孟恭", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1890.1, "pos": 2, "before": "謝謝", "from": "夢工", "to": "孟恭", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
+{"start": 1908.5, "pos": 3, "before": "像什麼", "from": "月豐", "to": "越峰", "after": "那一種，", "source": "qwen:qwen/qwen3.8-27b", "note": "月豐→越峰"}
 {"start": 1935.86, "pos": 0, "before": "", "from": "IGPT", "to": "IGBT", "after": "相關可以", "source": "git:bc19257"}
 {"start": 2081.36, "pos": 4, "before": "大安感謝", "from": "來", "to": "癌", "after": "大教學，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2105.38, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大相不相", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -28,3 +29,7 @@
 {"start": 2250.56, "pos": 3, "before": "你到年", "from": "輕", "to": "薪", "after": "500,", "source": "git:bc19257"}
 {"start": 2250.56, "pos": 7, "before": "薪500", "from": "", "to": "萬", "after": ",", "source": "git:bc19257"}
 {"start": 2384.82, "pos": 3, "before": "好像是", "from": "Spec", "to": "SPAC", "after": "的形式，", "source": "git:bc19257"}
+{"start": 2533.0, "pos": 12, "before": "是很常罵", "from": "秋口", "to": "Choco", "after": "幹你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2535.12, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "聽到的話", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2654.18, "pos": 15, "before": "裡很常罵", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2658.6, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "就會衝過", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

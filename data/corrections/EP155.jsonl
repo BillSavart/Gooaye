@@ -1,5 +1,7 @@
 {"start": 154.62, "pos": 24, "before": "來有一個", "from": "JEDY", "to": "JEDI", "after": "合約，J", "source": "git:bc19257"}
 {"start": 154.62, "pos": 138, "before": "，從本來", "from": "JEDY", "to": "JEDI", "after": "變成JW", "source": "git:bc19257"}
+{"start": 197.84, "pos": 15, "before": "本來尖牙", "from": "鼓", "to": "股", "after": "之一的這", "source": "qwen:qwen/qwen3.8-27b", "note": "尖牙鼓→尖牙股"}
+{"start": 197.84, "pos": 31, "before": "人說尖牙", "from": "鼓", "to": "股", "after": "的N應該", "source": "qwen:qwen/qwen3.8-27b", "note": "尖牙鼓→尖牙股"}
 {"start": 205.04, "pos": 68, "before": "了一集，", "from": "往", "to": "網", "after": "飛往地上", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}
 {"start": 218.78, "pos": 5, "before": "在回到了", "from": "540G", "to": "540 幾", "after": "，那我覺", "source": "git:bc19257"}
 {"start": 218.78, "pos": 15, "before": "那我覺得", "from": "往", "to": "網", "after": "飛還是很", "source": "git:bc19257"}
@@ -18,6 +20,7 @@
 {"start": 930.84, "pos": 3, "before": "那還有", "from": "博人", "to": "柏仁醫院", "after": "，", "source": "git:bc19257"}
 {"start": 931.7, "pos": 0, "before": "", "from": "博人", "to": "柏仁醫院", "after": "是一家醫", "source": "git:bc19257"}
 {"start": 1144.28, "pos": 11, "before": "費用管銷", "from": "員", "to": "研", "after": "裡面，", "source": "git:bc19257"}
+{"start": 1286.4, "pos": 9, "before": "了一下法", "from": "術", "to": "說", "after": "會資料跟", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1365.09, "pos": 3, "before": "那請問", "from": "AIDA", "to": "Astra", "after": "這支股票", "source": "git:bc19257"}
 {"start": 1366.77, "pos": 2, "before": "變成", "from": "ASTR Extra", "to": "Astra", "after": "的後續發", "source": "git:bc19257"}
 {"start": 1441.51, "pos": 17, "before": "比變成本", "from": "意", "to": "益", "after": "比成真的", "source": "qwen:qwen/qwen3.8-27b", "note": "本意比→本益比"}
@@ -39,3 +42,4 @@
 {"start": 2382.6, "pos": 1, "before": "二", "from": "級", "to": "極", "after": "體的東西", "source": "git:bc19257"}
 {"start": 2383.5, "pos": 4, "before": "幹你看二", "from": "級", "to": "極", "after": "體他媽長", "source": "git:bc19257"}
 {"start": 2404.52, "pos": 12, "before": "是開始寫", "from": "古埃", "to": "股癌", "after": "粉磚之後", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2522.62, "pos": 8, "before": "道我們的", "from": "古來", "to": "股癌", "after": "的美股群", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}

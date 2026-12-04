@@ -1,6 +1,9 @@
+{"start": 695.98, "pos": 9, "before": "的那些法", "from": "輪", "to": "人", "after": "主流股", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 765.62, "pos": 7, "before": "些大型的", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 1190.33, "pos": 6, "before": "的一些廠", "from": "物", "to": "務", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1217.45, "pos": 3, "before": "或者說", "from": "Spiel", "to": "SPIL", "after": " Ank", "source": "qwen:qwen/qwen3.8-27b", "note": "Spiel→SPIL"}
 {"start": 1239.83, "pos": 8, "before": "說一些廠", "from": "物", "to": "務", "after": "相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
+{"start": 1323.75, "pos": 9, "before": "車子用壓", "from": "柱", "to": "鑄", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
 {"start": 1546.97, "pos": 4, "before": "在這些廠", "from": "物", "to": "務", "after": "方面的", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1824.79, "pos": 2, "before": "都聽", "from": "古埃", "to": "股癌", "after": "才設的出", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1826.63, "pos": 2, "before": "有聽", "from": "挨", "to": "癌", "after": "大說過", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -9,14 +12,23 @@
 {"start": 1839.57, "pos": 3, "before": "那另外", "from": "挨", "to": "癌", "after": "大之前有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1847.93, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1858.85, "pos": 2, "before": "就是", "from": "Lumintown跟Cohen", "to": "Lumentum 跟 Coherent", "after": "", "source": "git:d43172a"}
+{"start": 1876.23, "pos": 13, "before": "多跟那種", "from": "CPU", "to": "CPO", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1896.11, "pos": 2, "before": "你看", "from": "文茂", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文茂→穩懋"}
 {"start": 1896.73, "pos": 0, "before": "", "from": "文茂", "to": "穩懋", "after": "也是直接", "source": "qwen:qwen/qwen3.8-27b", "note": "文茂→穩懋"}
 {"start": 1924.49, "pos": 3, "before": "就類似", "from": "偽", "to": "緯", "after": "創這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1925.33, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創那時候", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1971.08, "pos": 3, "before": "那就聖", "from": "灰", "to": "暉", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聖灰→聖暉"}
+{"start": 1978.58, "pos": 6, "before": "的二次配", "from": "瑞", "to": "銳", "after": "澤", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞澤→銳澤"}
 {"start": 2033.4, "pos": 10, "before": "買一個鬼", "from": "谷", "to": "股", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "鬼谷→鬼股"}
 {"start": 2095.34, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2096.2, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 2198.35, "pos": 7, "before": "沒有去過", "from": "惠", "to": "慧", "after": "榮", "source": "qwen:qwen/qwen3.8-27b", "note": "惠榮→慧榮"}
 {"start": 2291.11, "pos": 4, "before": "跟前陣子", "from": "Enthropic", "to": "Anthropic", "after": "推出的S", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 2297.59, "pos": 4, "before": "如果模型", "from": "幀6", "to": "蒸餾", "after": "到夠小夠", "source": "git:d43172a"}
 {"start": 2314.47, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2691.03, "pos": 8, "before": "最近那個", "from": "油", "to": "由", "after": "田就是嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}
+{"start": 2693.21, "pos": 0, "before": "", "from": "油", "to": "由", "after": "田不是那", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}
+{"start": 2695.67, "pos": 7, "before": "是股票叫", "from": "油", "to": "由", "after": "田", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}
 {"start": 2874.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大之言提", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2981.16, "pos": 12, "before": "是玩遊戲", "from": "網", "to": "王", "after": "卡", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 2985.18, "pos": 11, "before": "沒有遊戲", "from": "網", "to": "王", "after": "卡", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}

@@ -1,6 +1,9 @@
 {"start": 164.16, "pos": 39, "before": "，美國的", "from": "CKAlpha", "to": "Seeking Alpha", "after": "翻譯過來", "source": "git:bc19257"}
 {"start": 184.06, "pos": 50, "before": "那些什麼", "from": "兵", "to": "丙", "after": "種金主，", "source": "git:bc19257"}
 {"start": 184.06, "pos": 58, "before": "，或者說", "from": "竹立", "to": "主力", "after": "作手，而", "source": "git:bc19257"}
+{"start": 204.68, "pos": 4, "before": "那所謂的", "from": "兵", "to": "丙", "after": "種金主就", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
+{"start": 204.68, "pos": 37, "before": "再來就是", "from": "兵", "to": "丙", "after": "種，兵種", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
+{"start": 204.68, "pos": 40, "before": "是丙種，", "from": "兵", "to": "丙", "after": "種就是自", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
 {"start": 223.58, "pos": 12, "before": "講的那種", "from": "兵", "to": "丙", "after": "種金主去", "source": "git:bc19257"}
 {"start": 223.58, "pos": 42, "before": "要用這個", "from": "兵", "to": "丙", "after": "種金主的", "source": "git:bc19257"}
 {"start": 238.88, "pos": 1, "before": "那", "from": "竹立", "to": "主力", "after": "作手就大", "source": "git:bc19257"}
@@ -22,8 +25,11 @@
 {"start": 1457.24, "pos": 9, "before": "isa和", "from": "愛", "to": "癌", "after": "大很幸運", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1460.1, "pos": 3, "before": "然後跟", "from": "愛", "to": "癌", "after": "大說一下", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1476.88, "pos": 4, "before": "那最後祝", "from": "愛", "to": "癌", "after": "大一家早", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1479.44, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "繼續可愛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1533.5, "pos": 17, "before": "一個認識", "from": "", "to": "認識", "after": "兩個越南", "source": "git:bc19257"}
 {"start": 1533.5, "pos": 21, "before": "認識兩個", "from": "越南", "to": "月的", "after": "人，", "source": "git:bc19257"}
+{"start": 1661.02, "pos": 4, "before": "當然首先", "from": "全資", "to": "權值", "after": "股的表現", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 1663.1, "pos": 1, "before": "那", "from": "全資", "to": "權值", "after": "股你說台", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 1677.08, "pos": 6, "before": "這種其他", "from": "全資", "to": "權值", "after": "股有沒有", "source": "git:bc19257"}
 {"start": 1679.04, "pos": 12, "before": "他那個天", "from": "積", "to": "璣 ", "after": "2000", "source": "git:bc19257"}
 {"start": 1682.74, "pos": 0, "before": "", "from": "蕭榮", "to": "驍龍 ", "after": "898就", "source": "git:bc19257"}
@@ -32,9 +38,16 @@
 {"start": 1773.5, "pos": 0, "before": "", "from": "煙", "to": "研", "after": "華就是在", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}
 {"start": 1942.9, "pos": 0, "before": "", "from": "全身", "to": "恒生", "after": "科技值嘛", "source": "git:bc19257"}
 {"start": 1942.9, "pos": 4, "before": "恒生科技", "from": "值", "to": "指", "after": "嘛，", "source": "git:bc19257"}
+{"start": 2016.18, "pos": 2, "before": "祝福", "from": "秋口", "to": "Choco", "after": "健康陪伴", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2112.86, "pos": 1, "before": "這", "from": "4RPE", "to": "Forward PE", "after": "是10,", "source": "git:bc19257"}
+{"start": 2177.68, "pos": 7, "before": "球和富途", "from": "紐", "to": "牛", "after": "牛，", "source": "qwen:qwen/qwen3.8-27b", "note": "富途紐牛→富途牛牛"}
 {"start": 2182.7, "pos": 5, "before": "後有一些", "from": "炎掉", "to": "研調", "after": "網站，", "source": "git:bc19257"}
 {"start": 2226.02, "pos": 10, "before": "什麼只有", "from": "挨", "to": "癌", "after": "大一個人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2282.24, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "到陽梅其", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2316.72, "pos": 0, "before": "", "from": "唯飲", "to": "緯穎", "after": "秀至9月", "source": "qwen:qwen/qwen3.8-27b", "note": "唯飲→緯穎"}
+{"start": 2325.72, "pos": 3, "before": "他要祝", "from": "唯飲", "to": "緯穎", "after": "的秀至，", "source": "qwen:qwen/qwen3.8-27b", "note": "唯飲→緯穎"}
+{"start": 2328.14, "pos": 5, "before": "是在那個", "from": "唯飲", "to": "緯穎", "after": "工作是不", "source": "qwen:qwen/qwen3.8-27b", "note": "唯飲→緯穎"}
+{"start": 2332.5, "pos": 1, "before": "那", "from": "唯飲", "to": "緯穎", "after": "的業績好", "source": "qwen:qwen/qwen3.8-27b", "note": "唯飲→緯穎"}
 {"start": 2339.68, "pos": 1, "before": "像", "from": "佳", "to": "嘉", "after": "澤還直接", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 2369.74, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大以股票", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2372.3, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會清楚", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

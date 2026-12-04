@@ -1,4 +1,5 @@
 {"start": 771.55, "pos": 15, "before": "直接去拿", "from": "COWAS", "to": "CoWoS", "after": "頭片去推", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 771.55, "pos": 20, "before": "oWoS", "from": "頭", "to": "投", "after": "片去推的", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 頭片→投片"}
 {"start": 881.95, "pos": 11, "before": "直覺的用", "from": "COWAS", "to": "CoWoS", "after": "的數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 1058.61, "pos": 2, "before": "像是", "from": "Cooler", "to": "CoolIT", "after": "或是Co", "source": "git:bc19257"}
 {"start": 1058.61, "pos": 10, "before": "IT或是", "from": "Cooler", "to": "CoolIT", "after": " Mas", "source": "git:bc19257"}
@@ -9,11 +10,20 @@
 {"start": 1116.79, "pos": 8, "before": "我們去看", "from": "揮打", "to": "輝達", "after": "接下來的", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1140.45, "pos": 3, "before": "不只是", "from": "揮打", "to": "輝達", "after": "的本體在", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1161.19, "pos": 1, "before": "那", "from": "揮打", "to": "輝達", "after": "這份財報", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1239.35, "pos": 14, "before": "己手上的", "from": "匯大", "to": "輝達", "after": "持股來講", "source": "qwen:qwen/qwen3.8-27b", "note": "匯大→輝達"}
+{"start": 1251.37, "pos": 2, "before": "其實", "from": "匯大", "to": "輝達", "after": "還是以我", "source": "qwen:qwen/qwen3.8-27b", "note": "匯大→輝達"}
 {"start": 1386.97, "pos": 2, "before": "像是", "from": "Power Auto Network", "to": "Palo Alto Networks", "after": ",", "source": "git:bc19257"}
 {"start": 1388.05, "pos": 2, "before": "像是", "from": "D.Skeller", "to": "Zscaler", "after": ",", "source": "git:bc19257"}
 {"start": 1388.91, "pos": 2, "before": "像是", "from": "Crawl Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1389.63, "pos": 1, "before": "那", "from": "Crawl Strike", "to": "CrowdStrike", "after": "就是在E", "source": "git:bc19257"}
+{"start": 1397.67, "pos": 1, "before": "那", "from": "Power Auto Network", "to": "Palo Alto Networks", "after": "就是比較", "source": "qwen:qwen/qwen3.8-27b", "note": "Power Auto Network→Palo Alto Networks"}
 {"start": 1432.93, "pos": 1, "before": "那", "from": "Crawl Strike", "to": "CrowdStrike", "after": "其實本身", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 1435.47, "pos": 1, "before": "那", "from": "Power Auto Network", "to": "Palo Alto Networks", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Power Auto Network→Palo Alto Networks"}
+{"start": 1448.13, "pos": 0, "before": "", "from": "Power Auto Network", "to": "Palo Alto Networks", "after": "可能在，", "source": "qwen:qwen/qwen3.8-27b", "note": "Power Auto Network→Palo Alto Networks"}
+{"start": 1458.77, "pos": 18, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面的表", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1471.99, "pos": 1, "before": "那", "from": "Power Auto Network", "to": "Palo Alto Networks", "after": "下修，", "source": "qwen:qwen/qwen3.8-27b", "note": "Power Auto Network→Palo Alto Networks"}
+{"start": 1484.99, "pos": 15, "before": "ngs ", "from": "Code", "to": "Call", "after": "上面的說", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1618.86, "pos": 5, "before": "為我在法", "from": "術", "to": "說", "after": "會上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1671.44, "pos": 2, "before": "就像", "from": "子", "to": "資", "after": "安有很多", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}
 {"start": 1694.38, "pos": 2, "before": "而且", "from": "子", "to": "資", "after": "安我覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}
 {"start": 1699.66, "pos": 9, "before": "接下來的", "from": "子", "to": "資", "after": "安的一個", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}
@@ -26,6 +36,7 @@
 {"start": 1960.34, "pos": 1, "before": "祝", "from": "Aida", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 祝Aida→祝癌大"}
 {"start": 2013.16, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "長得像松", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2020.84, "pos": 1, "before": "一", "from": "胎子騎", "to": "台指期", "after": "夜盤有好", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子騎→台指期"}
+{"start": 2047.04, "pos": 2, "before": "長的", "from": "臺子", "to": "台指", "after": "一樣走勢", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2064.32, "pos": 6, "before": "最後想問", "from": "Aida", "to": "癌大", "after": "臺子期加", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2064.32, "pos": 8, "before": "想問癌大", "from": "臺子", "to": "台指", "after": "期加碼時", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 臺子期→台指期"}
 {"start": 2394.71, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大我大哥", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

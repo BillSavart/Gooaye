@@ -1,21 +1,29 @@
 {"start": 397.82, "pos": 6, "before": "如果你的", "from": "OPR", "to": "OP", "after": "很大就是", "source": "git:bc19257"}
 {"start": 412.64, "pos": 5, "before": "之前去空", "from": "Helion", "to": "Hyliion", "after": "就是那個", "source": "git:bc19257"}
+{"start": 491.28, "pos": 18, "before": "2會有烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 675.34, "pos": 6, "before": "第二次是", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 681.34, "pos": 9, "before": "歐債危機", "from": "112", "to": "2011、2012", "after": "年的時候", "source": "git:bc19257"}
 {"start": 925.28, "pos": 4, "before": "我們以本", "from": "金", "to": "淨", "after": "比或是4", "source": "git:bc19257"}
 {"start": 925.28, "pos": 8, "before": "淨比或是", "from": "4P", "to": "Forward P/E", "after": "來看，", "source": "git:bc19257"}
 {"start": 1042.34, "pos": 3, "before": "就像是", "from": "Harmox", "to": "Howard Marks", "after": "在最新的", "source": "git:bc19257"}
+{"start": 1134.44, "pos": 0, "before": "", "from": "加", "to": "稼", "after": "動率是有", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1281.76, "pos": 8, "before": "去跟那個", "from": "星", "to": "鈊", "after": "象嘛，", "source": "git:bc19257"}
 {"start": 1322.98, "pos": 0, "before": "", "from": "Monique Poplight", "to": "Mohnish Pabrai", "after": "幹你給我", "source": "git:bc19257"}
 {"start": 1341.08, "pos": 5, "before": "做好一些", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 1350.16, "pos": 7, "before": "蠻好玩的", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 1472.5, "pos": 4, "before": "就是卡米", "from": "第二點零", "to": "地 2.0", "after": "，", "source": "git:bc19257"}
 {"start": 1495.92, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股有兩三", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1692.52, "pos": 8, "before": "20%的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
+{"start": 2173.16, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "吃飽睡飽", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2209.16, "pos": 10, "before": "ack ", "from": "Age", "to": "Edge", "after": ",", "source": "git:bc19257"}
+{"start": 2213.3, "pos": 10, "before": "ack ", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
+{"start": 2306.2, "pos": 11, "before": "健康平安", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2392.98, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2396.0, "pos": 4, "before": "一開始聽", "from": "愛", "to": "癌", "after": "大是因為", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2396.0, "pos": 11, "before": "因為喜歡", "from": "愛", "to": "癌", "after": "大的聲音", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2400.5, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2588.02, "pos": 3, "before": "很喜歡", "from": "AIDA", "to": "癌大", "after": "分享國際", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2591.02, "pos": 13, "before": "談一些烏", "from": "鴉", "to": "俄", "after": "戰爭或是", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 2598.3, "pos": 9, "before": "提到希望", "from": "AIDA", "to": "癌大", "after": "可以宣傳", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2608.0, "pos": 6, "before": "感謝當時", "from": "AIDA", "to": "癌大", "after": "的分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2631.04, "pos": 3, "before": "那也祝", "from": "AIDA", "to": "癌大", "after": "小組，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -23,6 +31,7 @@
 {"start": 2851.25, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2860.77, "pos": 4, "before": "想要請教", "from": "AIDA", "to": "癌大", "after": "在歐洲的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2863.59, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "無私的分", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2873.49, "pos": 12, "before": "長線的大", "from": "全職", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2880.35, "pos": 18, "before": "就是隻做", "from": "臺子旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2884.47, "pos": 2, "before": "因為", "from": "臺子旗", "to": "台指期", "after": "有夜盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2924.71, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

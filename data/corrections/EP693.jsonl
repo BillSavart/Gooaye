@@ -4,12 +4,16 @@
 {"start": 953.78, "pos": 2, "before": "那在", "from": "回答", "to": "輝達", "after": "這邊他想", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1002.98, "pos": 14, "before": "的變成是", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1049.3, "pos": 0, "before": "", "from": "會搭", "to": "輝達", "after": "晶片", "source": "qwen:qwen/qwen3.8-27b", "note": "會搭→輝達"}
+{"start": 1076.7, "pos": 5, "before": "包含像是", "from": "GROG", "to": "Groq", "after": " 3", "source": "qwen:qwen/qwen3.8-27b", "note": "GROG→Groq"}
 {"start": 1080.26, "pos": 2, "before": "或是", "from": "BlueFill 4", "to": "BlueField-4", "after": " STX", "source": "git:d43172a"}
 {"start": 1224.65, "pos": 10, "before": "BM那個", "from": "Base帶", "to": "base die", "after": "", "source": "git:d43172a"}
 {"start": 1232.39, "pos": 5, "before": "該就是把", "from": "Base帶", "to": "base die", "after": "會交給台", "source": "git:d43172a"}
 {"start": 1239.73, "pos": 9, "before": "是直接把", "from": "Base帶", "to": "base die", "after": "去丟給T", "source": "git:d43172a"}
 {"start": 1363.47, "pos": 6, "before": "像是什麼", "from": "四星", "to": "世芯", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
+{"start": 1596.91, "pos": 3, "before": "就是跟", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1607.25, "pos": 2, "before": "想從", "from": "揮打", "to": "輝達", "after": "身上搶一", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1787.66, "pos": 4, "before": "是不是在", "from": "FRED", "to": "Threads", "after": "上面什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}
+{"start": 1796.8, "pos": 10, "before": "那種看到", "from": "FRED", "to": "Threads", "after": "上面說什", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}
 {"start": 1800.4, "pos": 0, "before": "", "from": "谷愛", "to": "股癌", "after": "要招會員", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 1818.92, "pos": 10, "before": "你喜歡聽", "from": "谷愛", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 2139.43, "pos": 11, "before": "不要買本", "from": "益", "to": "夢", "after": "比的股票", "source": "git:d43172a"}
@@ -17,3 +21,4 @@
 {"start": 2162.85, "pos": 11, "before": "什麼垃圾", "from": "字節", "to": "數字", "after": "", "source": "git:d43172a"}
 {"start": 2165.69, "pos": 7, "before": "到它開了", "from": "字節", "to": "數字", "after": "", "source": "git:d43172a"}
 {"start": 2236.95, "pos": 9, "before": "去做一些", "from": "封", "to": "風", "after": "控", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 2450.24, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "跟A君都", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

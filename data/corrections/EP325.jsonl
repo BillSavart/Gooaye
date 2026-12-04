@@ -9,6 +9,7 @@
 {"start": 170.66, "pos": 18, "before": "是什麼K", "from": "哥", "to": "割", "after": "之王，哥", "source": "git:bc19257"}
 {"start": 194.9, "pos": 13, "before": "覺得這個", "from": "新北", "to": "星宇", "after": "航空好酷", "source": "git:bc19257"}
 {"start": 211.1, "pos": 4, "before": "他已經是", "from": "新貴", "to": "興櫃", "after": "的傳奇了", "source": "git:bc19257"}
+{"start": 287.88, "pos": 2, "before": "那星", "from": "雲", "to": "宇", "after": "航空最後", "source": "qwen:qwen/qwen3.8-27b", "note": "星雲→星宇"}
 {"start": 305.36, "pos": 5, "before": "個時候發", "from": "現真", "to": "出現增", "after": "，", "source": "git:bc19257"}
 {"start": 351.52, "pos": 1, "before": "那", "from": "新", "to": "星", "after": "宇這個算", "source": "git:bc19257"}
 {"start": 373.46, "pos": 13, "before": "要搶洛陽", "from": "值", "to": "紙", "after": "貴的那種", "source": "git:bc19257"}
@@ -21,6 +22,7 @@
 {"start": 853.26, "pos": 13, "before": "期貨的對", "from": "橋", "to": "敲", "after": "，", "source": "git:bc19257"}
 {"start": 1000.22, "pos": 11, "before": "在笑郭明", "from": "錫", "to": "錤", "after": "，", "source": "git:bc19257"}
 {"start": 1054.48, "pos": 7, "before": "果其實在", "from": "色評", "to": "射頻", "after": "相關，", "source": "git:bc19257"}
+{"start": 1114.64, "pos": 3, "before": "然後到", "from": "頭", "to": "投", "after": "片生產都", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1139.18, "pos": 1, "before": "恩", "from": "治普", "to": "智浦", "after": "，", "source": "git:bc19257"}
 {"start": 1140.68, "pos": 1, "before": "德", "from": "儀", "to": "州儀器", "after": "，", "source": "git:bc19257"}
 {"start": 1147.1, "pos": 0, "before": "", "from": "臺辦", "to": "台半", "after": "，", "source": "git:bc19257"}
@@ -38,7 +40,11 @@
 {"start": 1725.1, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1801.74, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1814.74, "pos": 3, "before": "想聽聽", "from": "Ida", "to": "癌大", "after": "會怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1915.8, "pos": 4, "before": "他說策略", "from": "未", "to": "胃", "after": "納量，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 1944.86, "pos": 5, "before": "就是策略", "from": "未", "to": "胃", "after": "納量，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 1962.34, "pos": 4, "before": "這個就是", "from": "未", "to": "胃", "after": "納量爆炸", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1970.12, "pos": 1, "before": "像", "from": "全", "to": "權", "after": "證的部分", "source": "qwen:qwen/qwen3.8-27b", "note": "全證→權證"}
+{"start": 2055.08, "pos": 4, "before": "這個就是", "from": "未", "to": "胃", "after": "納量爆掉", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2064.82, "pos": 11, "before": "uber", "from": "青柳", "to": "清流", "after": "君，", "source": "git:bc19257"}
 {"start": 2185.3, "pos": 6, "before": "新手去做", "from": "備用", "to": "被動", "after": "投資，", "source": "git:bc19257"}
 {"start": 2290.0, "pos": 8, "before": "打不贏大", "from": "阪", "to": "盤", "after": "，", "source": "git:d43172a"}
@@ -48,9 +54,12 @@
 {"start": 2533.05, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2533.71, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大可不可", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2535.99, "pos": 2, "before": "想看", "from": "愛", "to": "癌", "after": "大對著麥", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2537.67, "pos": 1, "before": "和", "from": "秋口", "to": "Choco", "after": "在旁邊幹", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2559.51, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "乖乖幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2561.87, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大有一百", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2575.83, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2585.33, "pos": 2, "before": "反請", "from": "愛", "to": "癌", "after": "大開始，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2587.43, "pos": 7, "before": "日學會說", "from": "秋口", "to": "Choco", "after": "幹你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2712.03, "pos": 1, "before": "幾", "from": "G", "to": "季", "after": "可以賺多", "source": "git:bc19257"}
 {"start": 2723.81, "pos": 10, "before": "乘上未來", "from": "4G", "to": "4 季", "after": ",", "source": "git:bc19257"}
 {"start": 2748.01, "pos": 5, "before": "是未來的", "from": "8G、12G", "to": "8 季、12 季", "after": "可能會非", "source": "git:bc19257"}

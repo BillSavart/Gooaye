@@ -1,4 +1,5 @@
 {"start": 632.23, "pos": 1, "before": "那", "from": "儲值", "to": "處置", "after": "股呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
+{"start": 644.61, "pos": 4, "before": "那後來進", "from": "儲值", "to": "處置", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
 {"start": 802.74, "pos": 3, "before": "像那個", "from": "微", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
 {"start": 902.32, "pos": 15, "before": "下一代的", "from": "Tranium", "to": "Trainium", "after": " 4放在", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium"}
 {"start": 915.88, "pos": 2, "before": "像是", "from": "Astralabs", "to": "Astera Labs", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Astralabs→Astera Labs"}
@@ -8,21 +9,30 @@
 {"start": 939.68, "pos": 0, "before": "", "from": "Astralabs", "to": "Astera Labs", "after": "他有可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Astralabs→Astera Labs"}
 {"start": 956.0, "pos": 8, "before": "edo跟", "from": "Astralabs", "to": "Astera Labs", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Astralabs→Astera Labs"}
 {"start": 957.26, "pos": 4, "before": "然後還有", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 965.52, "pos": 1, "before": "在", "from": "Marvel", "to": "Marvell", "after": "這邊呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1012.84, "pos": 8, "before": "edo跟", "from": "Star", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Star Labs→Astera Labs"}
 {"start": 1013.92, "pos": 2, "before": "還有", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1054.56, "pos": 1, "before": "跟", "from": "Astra", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astra Labs→Astera Labs; Astra→Astera"}
 {"start": 1055.34, "pos": 3, "before": "然後跟", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 1198.98, "pos": 3, "before": "然後在", "from": "Marvel", "to": "Marvell", "after": "他對外的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1201.58, "pos": 4, "before": "他也不是", "from": "Eunice Co-Found", "to": "Earnings Call", "after": ",", "source": "git:a4277a0"}
 {"start": 1260.94, "pos": 3, "before": "就像是", "from": "BRAKON", "to": "Broadcom", "after": "一直給人", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; 是BRAKON→是Broadcom"}
 {"start": 1301.24, "pos": 4, "before": "不像一些", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1311.98, "pos": 8, "before": "西大家回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
+{"start": 1418.94, "pos": 4, "before": "歡迎收聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 1429.26, "pos": 0, "before": "", "from": "骨牌", "to": "股癌", "after": "就有八五", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 1439.88, "pos": 2, "before": "請問", "from": "秋口", "to": "Choco", "after": "都怎麼叫", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1441.06, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "最近真的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1519.69, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1566.73, "pos": 2, "before": "另外", "from": "愛", "to": "癌", "after": "大說會偷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1803.6, "pos": 8, "before": "你成為了", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1809.82, "pos": 6, "before": "然我就借", "from": "愛", "to": "癌", "after": "大金口，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2006.86, "pos": 9, "before": "他的那個", "from": "頭", "to": "投", "after": "片的數字", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 2138.96, "pos": 10, "before": "到看到的", "from": "臺光店", "to": "台光電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺光店→台光電"}
 {"start": 2141.4, "pos": 0, "before": "", "from": "臺達店", "to": "台達電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 2149.32, "pos": 6, "before": "講的這個", "from": "臺光店", "to": "台光電", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺光店→台光電"}
 {"start": 2160.2, "pos": 1, "before": "那", "from": "臺達店", "to": "台達電", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 2162.76, "pos": 8, "before": "看一下康", "from": "書", "to": "舒", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "康書→康舒"}
 {"start": 2539.99, "pos": 2, "before": "五星", "from": "挨", "to": "癌", "after": "大來吹吹", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2541.23, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2542.19, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大帶給大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,6 +40,7 @@
 {"start": 2550.31, "pos": 11, "before": "望奉獻給", "from": "挨", "to": "癌", "after": "大一家，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2552.51, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2554.77, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大知道B", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2630.69, "pos": 4, "before": "我的床是", "from": "綿", "to": "眠", "after": "豆腐啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
 {"start": 2916.03, "pos": 1, "before": "那", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2986.81, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大建議怎", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2989.97, "pos": 2, "before": "祝福", "from": "海", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

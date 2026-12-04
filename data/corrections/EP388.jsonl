@@ -5,6 +5,7 @@
 {"start": 972.64, "pos": 4, "before": "你已經用", "from": "封", "to": "風", "after": "控的方式", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1026.22, "pos": 15, "before": "拿他的法", "from": "術", "to": "說", "after": "資料，", "source": "git:bc19257"}
 {"start": 1031.22, "pos": 8, "before": "了一個法", "from": "術", "to": "說", "after": "會，", "source": "git:bc19257"}
+{"start": 1032.74, "pos": 10, "before": "有一個法", "from": "術", "to": "說", "after": "的時間，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1340.58, "pos": 6, "before": "遜跑去收", "from": "Enthropic", "to": "Anthropic", "after": "的新聞，", "source": "git:bc19257"}
 {"start": 1344.48, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "它是一個", "source": "git:bc19257"}
 {"start": 1347.88, "pos": 6, "before": "模型叫做", "from": "Cloud", "to": "Claude", "after": ",", "source": "git:bc19257"}
@@ -25,10 +26,13 @@
 {"start": 2038.15, "pos": 1, "before": "但", "from": "文貌", "to": "穩懋", "after": "可以做到", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2049.33, "pos": 4, "before": "因為那個", "from": "駕", "to": "稼", "after": "動率真的", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 2050.67, "pos": 2, "before": "他的", "from": "駕", "to": "稼", "after": "動率是有", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 2119.53, "pos": 4, "before": "可能在電", "from": "工", "to": "供", "after": "或說散熱", "source": "qwen:qwen/qwen3.8-27b", "note": "電工→電供"}
 {"start": 2183.99, "pos": 5, "before": "後可能做", "from": "baseball", "to": "Baseboard", "after": "的廠商，", "source": "git:bc19257"}
+{"start": 2190.53, "pos": 4, "before": "然後做電", "from": "工", "to": "供", "after": "的廠商這", "source": "qwen:qwen/qwen3.8-27b", "note": "電工→電供"}
 {"start": 2230.12, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大無安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2270.96, "pos": 2, "before": "相信", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2276.34, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2277.84, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "不用再幹", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2337.3, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大好好給", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2339.94, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大節目可", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2345.98, "pos": 4, "before": "一邊聽著", "from": "愛", "to": "癌", "after": "大迷人的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -47,4 +51,5 @@
 {"start": 2974.88, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": ", Hi", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 3020.6, "pos": 3, "before": "他是有", "from": "儲", "to": "除", "after": "下去的，", "source": "git:bc19257"}
 {"start": 3021.26, "pos": 3, "before": "他是有", "from": "儲", "to": "除", "after": "息的，", "source": "git:bc19257"}
+{"start": 3035.66, "pos": 1, "before": "在", "from": "刺激", "to": "次級", "after": "市場的交", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 3117.48, "pos": 7, "before": "去買那個", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}

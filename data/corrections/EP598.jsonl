@@ -18,6 +18,8 @@
 {"start": 859.0, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創特別強", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 897.42, "pos": 8, "before": "阿勇就是", "from": "偽", "to": "緯", "after": "創", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 914.46, "pos": 3, "before": "鴻海 ", "from": "偽", "to": "緯", "after": "創跟廣達", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 986.76, "pos": 10, "before": "017 ", "from": "齊鴻", "to": "奇鋐", "after": "所去供應", "source": "qwen:qwen/qwen3.8-27b", "note": "齊鴻→奇鋐"}
+{"start": 1082.28, "pos": 6, "before": "200、", "from": "GP300", "to": "GB300", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "GP300→GB300"}
 {"start": 1317.21, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1951.75, "pos": 2, "before": "怪我", "from": "挨", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1998.7, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "爾任城", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -28,10 +30,21 @@
 {"start": 2196.35, "pos": 2, "before": "希望", "from": "Ida", "to": "癌大", "after": "可以做我", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2200.49, "pos": 4, "before": "另外想借", "from": "Ida", "to": "癌大", "after": "用美國電", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2210.45, "pos": 4, "before": "最後要祝", "from": "Ida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2211.81, "pos": 5, "before": "isa ", "from": "秋口", "to": "Choco", "after": " 諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2215.03, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "績效持續", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2233.81, "pos": 5, "before": "碰博通跟", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2266.77, "pos": 4, "before": "那再講說", "from": "Marvel", "to": "Marvell", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2268.17, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "就是最近", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2283.13, "pos": 9, "before": "edo跟", "from": "Astral", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astral Labs→Astera Labs; Astral→Astera"}
+{"start": 2286.61, "pos": 2, "before": "但是", "from": "Marvel", "to": "Marvell", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2293.73, "pos": 1, "before": "那", "from": "Marvel", "to": "Marvell", "after": "就是我輸", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2312.31, "pos": 4, "before": "接下來說", "from": "Marvel", "to": "Marvell", "after": "你的產能", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2658.3, "pos": 4, "before": "一個就是", "from": "中二", "to": "棕2", "after": "", "source": "git:a4277a0"}
 {"start": 2660.84, "pos": 2, "before": "但是", "from": "中二", "to": "棕2", "after": "的話", "source": "git:a4277a0"}
+{"start": 2678.38, "pos": 3, "before": "我想問", "from": "秋口", "to": "Choco", "after": "會叫秋口", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2678.38, "pos": 10, "before": "co會叫", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2689.78, "pos": 11, "before": "o而叫他", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2693.68, "pos": 3, "before": "所以叫", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2803.47, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大能夠祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2805.91, "pos": 9, "before": "苦了也祝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2965.32, "pos": 5, "before": "時候金像", "from": "店", "to": "電", "after": "十幾塊的", "source": "qwen:qwen/qwen3.8-27b", "note": "金像店→金像電"}

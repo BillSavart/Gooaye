@@ -23,6 +23,7 @@ CLI (needs LM Studio serving the model; check ``nvidia-smi`` first, the GPU is s
     python -m src.qwen_judge run --dry-run           # how many occurrences are in scope
     python -m src.qwen_judge run                     # resumable; appends to the queue file
     python -m src.qwen_judge run --hints --pair AIDA=癌大   # new pairs, glosses from the start
+    python -m src.qwen_judge run --hints --pairs-file queue/pairs.txt  # curated pair list (K=V per line)
     python -m src.qwen_judge run --hints --lexicon likely   # company sound-alikes (src.lexicon match)
     python -m src.qwen_judge recheck --dry-run       # kept/unsure answers to re-ask; hint coverage
     python -m src.qwen_judge recheck                 # resumable; writes qwen_judgments_hinted.jsonl
@@ -115,6 +116,30 @@ def load_pairs(queue_dir: Path, extra: Sequence[str]) -> dict[tuple[str, str], i
             raise SystemExit(f"--pair expects K=V, got {item!r}")
         pairs[(k, v)] = max(fixed.get((k, v), 0), 1)
     return {p: n for p, n in pairs.items() if p[0].strip() and p[0] != p[1]}
+
+
+def load_pairs_file(path: Path) -> tuple[dict[tuple[str, str], int], dict[tuple[str, str], set[str]]]:
+    """Read curated ``K=V`` pairs from a text file (blank lines and ``#`` comments ignored).
+
+    An optional tab-separated list of episode keys (``K=V\tEP1,EP2``) limits that pair to those
+    episodes, using the same ``within_limits`` mechanism as ``--lexicon``.
+    """
+    pairs: dict[tuple[str, str], int] = {}
+    only: dict[tuple[str, str], set[str]] = {}
+    for lineno, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        spec, _, ep_list = line.partition("\t")
+        k, sep, v = spec.partition("=")
+        if not sep or not k.strip() or not v or k == v:
+            raise SystemExit(f"{path}:{lineno}: expected K=V, got {raw!r}")
+        pair = (k, v)
+        pairs[pair] = pairs.get(pair, 1)
+        if ep_list.strip():
+            eps = {e.strip() for e in ep_list.split(",") if e.strip()}
+            only[pair] = only.get(pair, set()) | eps
+    return pairs, only
 
 
 def load_lexicon(
@@ -604,6 +629,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--pair", action="append", default=[], help="extra K=V pair to judge (repeatable)")
     parser.add_argument(
+        "--pairs-file", type=Path, default=None, help="run: judge K=V pairs listed in this file (optional \\tEP1,EP2)"
+    )
+    parser.add_argument(
         "--lexicon", default="", help="run: judge src.lexicon pairs of these tiers (likely / likely,review) instead"
     )
     parser.add_argument("--min-support", type=int, default=2, help="--lexicon: supported episodes a review pair needs")
@@ -653,12 +681,17 @@ def main(argv: Sequence[str] | None = None) -> int:
         pairs = load_pairs(queue_dir, args.pair)
         limits: dict[tuple[str, str], set[str]] = {}
         lexicon_glosses: dict[str, str] = {}
-        if args.lexicon or args.round:
-            # only the lexicon pairs (and --pair): the mined ones are judged already
+        if args.lexicon or args.round or args.pairs_file:
+            # only the explicit pairs (lexicon / pairs-file / --pair): the mined ones are judged already
             pairs = {p: n for p, n in pairs.items() if f"{p[0]}={p[1]}" in args.pair}
+        if args.pairs_file:
+            file_pairs, file_limits = load_pairs_file(args.pairs_file)
+            pairs.update(file_pairs)
+            limits.update(file_limits)
         if args.lexicon:
-            lex_pairs, limits, lexicon_glosses = load_lexicon(queue_dir, args.lexicon.split(","), args.min_support)
+            lex_pairs, lex_limits, lexicon_glosses = load_lexicon(queue_dir, args.lexicon.split(","), args.min_support)
             pairs.update(lex_pairs)
+            limits.update(lex_limits)
         corpus = Corpus(args.transcripts_dir)
         if args.command == "run":
             units = within_limits(occurrence_units(corpus, pairs), limits)

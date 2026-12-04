@@ -1,11 +1,14 @@
+{"start": 370.12, "pos": 8, "before": "我們看到", "from": "Tapper", "to": "Taper", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
 {"start": 1358.77, "pos": 4, "before": "應該就是", "from": "臺紙", "to": "台指", "after": "期吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1360.25, "pos": 2, "before": "因為", "from": "臺紙", "to": "台指", "after": "期其實就", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1377.51, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "期其實在", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1473.43, "pos": 5, "before": "是你是買", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1618.56, "pos": 0, "before": "", "from": "揚名", "to": "陽明", "after": "萬海行情", "source": "qwen:qwen/qwen3.8-27b", "note": "揚名→陽明"}
 {"start": 1928.55, "pos": 0, "before": "", "from": "可思磨", "to": "Coxmo", "after": "", "source": "git:bc19257"}
 {"start": 1986.31, "pos": 0, "before": "", "from": "通廷", "to": "Tontine", "after": "這個", "source": "git:bc19257"}
 {"start": 2044.97, "pos": 8, "before": "愛溫柔的", "from": "惠心", "to": "彗星", "after": "", "source": "git:bc19257"}
 {"start": 2072.01, "pos": 2, "before": "環球", "from": "金", "to": "晶", "after": "也是很不", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
+{"start": 2083.49, "pos": 10, "before": "在QA問", "from": "心堂", "to": "新唐", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "心堂→新唐"}
 {"start": 2085.39, "pos": 5, "before": "後現在問", "from": "文貌", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2086.75, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "沒有馬上", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2087.67, "pos": 1, "before": "就", "from": "文貌", "to": "穩懋", "after": "後來也噴", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
@@ -20,6 +23,8 @@
 {"start": 2215.21, "pos": 6, "before": "金環球金", "from": "蓬城", "to": "朋程", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 2215.21, "pos": 2, "before": "中美", "from": "金", "to": "晶", "after": "環球金朋", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶; 環球金→環球晶; 蓬城→朋程"}
 {"start": 2215.21, "pos": 5, "before": "美晶環球", "from": "金", "to": "晶", "after": "朋程", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶; 環球金→環球晶; 蓬城→朋程"}
+{"start": 2216.47, "pos": 2, "before": "那宏", "from": "介", "to": "捷", "after": "科", "source": "qwen:qwen/qwen3.8-27b", "note": "宏介科→宏捷科"}
+{"start": 2217.63, "pos": 4, "before": "那還有茂", "from": "系", "to": "矽", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "茂系→茂矽"}
 {"start": 2255.43, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2270.71, "pos": 3, "before": "也祝福", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2300.87, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

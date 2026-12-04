@@ -3,7 +3,9 @@
 {"start": 1047.14, "pos": 8, "before": "漲最多的", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}
 {"start": 1063.36, "pos": 9, "before": "做資安的", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1067.06, "pos": 3, "before": "或者說", "from": "Octa", "to": "Okta", "after": ",", "source": "git:bc19257"}
+{"start": 1069.02, "pos": 2, "before": "這些", "from": "SARS", "to": "SaaS", "after": "股票，", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 1098.04, "pos": 7, "before": "再怎麼下", "from": "SARS", "to": "SaaS", "after": "都不會像", "source": "git:bc19257"}
+{"start": 1124.2, "pos": 6, "before": "來就是以", "from": "SARS", "to": "SaaS", "after": "軟體來講", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 1617.52, "pos": 20, "before": "ser ", "from": "industry", "to": "Industries", "after": "的，", "source": "git:bc19257"}
 {"start": 1619.8, "pos": 4, "before": "然後這是", "from": "Pierre", "to": "Peter", "after": " Lyn", "source": "git:bc19257"}
 {"start": 1621.4, "pos": 6, "before": "己用他的", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
@@ -13,16 +15,22 @@
 {"start": 1961.91, "pos": 6, "before": "可以請教", "from": "愛", "to": "癌", "after": "大一下股", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1966.75, "pos": 4, "before": "但是能讓", "from": "愛", "to": "癌", "after": "大唸到實", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1970.83, "pos": 4, "before": "最後祝福", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2019.17, "pos": 7, "before": "就是股票", "from": "起火", "to": "期貨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起火→股票期貨"}
+{"start": 2020.63, "pos": 4, "before": "其實股票", "from": "起火", "to": "期貨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起火→股票期貨"}
 {"start": 2293.85, "pos": 2, "before": "聽到", "from": "AIDA", "to": "癌大", "after": "要來台中", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2298.57, "pos": 2, "before": "歡迎", "from": "AIDA", "to": "癌大", "after": "來當鄰居", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2308.71, "pos": 6, "before": "外想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2485.57, "pos": 7, "before": "這要幫中", "from": "興", "to": "芯", "after": "解套啦，", "source": "git:bc19257"}
 {"start": 2487.31, "pos": 4, "before": "那確實中", "from": "興", "to": "芯", "after": "也解套了", "source": "git:bc19257"}
+{"start": 2570.89, "pos": 6, "before": "自從重播", "from": "秋口", "to": "Choco", "after": "幹你娘六", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2573.67, "pos": 7, "before": "推先謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2576.35, "pos": 13, "before": "場的小菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2579.49, "pos": 4, "before": "再次謝謝", "from": "AIDA", "to": "癌大", "after": "跟秋口，", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2579.49, "pos": 7, "before": "謝癌大跟", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2580.65, "pos": 4, "before": "之前聽到", "from": "AIDA", "to": "癌大", "after": "的秋口幹", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2580.65, "pos": 7, "before": "到癌大的", "from": "秋口", "to": "Choco", "after": "幹你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 秋口→Choco"}
 {"start": 2597.99, "pos": 3, "before": "想跟起", "from": "來", "to": "癌", "after": "大家在節", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2600.13, "pos": 2, "before": "多跟", "from": "秋口", "to": "Choco", "after": "多一點互", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2626.85, "pos": 4, "before": "一定就是", "from": "四十", "to": "市值", "after": "型大盤E", "source": "git:bc19257"}
 {"start": 2626.85, "pos": 9, "before": "值型大盤", "from": "", "to": " ", "after": "ETF,", "source": "git:bc19257"}
 {"start": 2628.23, "pos": 7, "before": "果你是買", "from": "四十", "to": "市值", "after": "型大盤E", "source": "git:bc19257"}

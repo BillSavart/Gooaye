@@ -7,7 +7,10 @@
 {"start": 606.01, "pos": 0, "before": "", "from": "Pomelaki", "to": "Palmer Luckey", "after": "他是有提", "source": "git:a4277a0"}
 {"start": 683.79, "pos": 3, "before": "就來說", "from": "社評", "to": "射頻", "after": "或什麼的", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
 {"start": 772.49, "pos": 2, "before": "然後", "from": "帕曼拉克", "to": "Palmer Luckey", "after": "也有分享", "source": "git:a4277a0"}
+{"start": 942.1, "pos": 11, "before": "是在講說", "from": "Andrew", "to": "Anduril", "after": "自己去審", "source": "qwen:qwen/qwen3.8-27b", "note": "Andrew→Anduril"}
 {"start": 964.28, "pos": 2, "before": "他說", "from": "Andrew", "to": "Anduril", "after": "在決定要", "source": "git:a4277a0"}
+{"start": 1062.78, "pos": 6, "before": "一項就是", "from": "Andrew", "to": "Anduril", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Andrew→Anduril"}
+{"start": 1079.14, "pos": 8, "before": "大家解釋", "from": "Andrew", "to": "Anduril", "after": "是怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "Andrew→Anduril"}
 {"start": 1439.85, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家都健", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1477.37, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "期的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1484.27, "pos": 4, "before": "下面一位", "from": "紅", "to": "鴻", "after": "海上37", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
@@ -16,6 +19,7 @@
 {"start": 1999.35, "pos": 2, "before": "拜託", "from": "海", "to": "癌", "after": "大一世，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2009.73, "pos": 2, "before": "希望", "from": "海", "to": "癌", "after": "大能夠用", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2091.76, "pos": 3, "before": "然後有", "from": "Robotex", "to": "Robotaxi", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
+{"start": 2181.62, "pos": 2, "before": "就是", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 2184.7, "pos": 0, "before": "", "from": "Crossstrike", "to": "CrowdStrike", "after": ",", "source": "git:a4277a0"}
 {"start": 2201.1, "pos": 20, "before": "ink跟", "from": "Cradle", "to": "Credo", "after": "嘛，", "source": "git:a4277a0"}
 {"start": 2204.34, "pos": 5, "before": "後跟這個", "from": "Astra", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}

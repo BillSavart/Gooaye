@@ -7,6 +7,7 @@
 {"start": 76.65, "pos": 36, "before": "可以看到", "from": "矮", "to": "癌", "after": "寶專屬的", "source": "git:bc19257"}
 {"start": 88.27, "pos": 3, "before": "非常的", "from": "無謂", "to": "優惠", "after": "。", "source": "git:bc19257"}
 {"start": 99.49, "pos": 5, "before": "量有限，", "from": "競速", "to": "敬請", "after": "把握，這", "source": "git:bc19257"}
+{"start": 443.35, "pos": 1, "before": "康", "from": "納箱", "to": "那香", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "康納箱→康那香"}
 {"start": 547.05, "pos": 20, "before": "線上去解", "from": "職", "to": "質", "after": "，", "source": "git:bc19257"}
 {"start": 675.33, "pos": 12, "before": "喜歡買大", "from": "全職", "to": "權值", "after": "，", "source": "git:bc19257"}
 {"start": 788.97, "pos": 10, "before": "有辦法解", "from": "職", "to": "質", "after": "的狀況，", "source": "git:bc19257"}
@@ -26,6 +27,8 @@
 {"start": 1775.34, "pos": 1, "before": "但", "from": "層漲", "to": "成長", "after": "股的逆風", "source": "git:bc19257"}
 {"start": 1805.58, "pos": 0, "before": "", "from": "層漲", "to": "成長", "after": "股的估值", "source": "git:bc19257"}
 {"start": 1815.56, "pos": 10, "before": "今天一些", "from": "層漲", "to": "成長", "after": "股，", "source": "git:bc19257"}
+{"start": 1822.76, "pos": 5, "before": "定是有些", "from": "層漲", "to": "成長", "after": "性，", "source": "qwen:qwen/qwen3.8-27b", "note": "層漲→成長"}
+{"start": 1823.76, "pos": 3, "before": "好有些", "from": "層漲", "to": "成長", "after": "性不好的", "source": "qwen:qwen/qwen3.8-27b", "note": "層漲→成長"}
 {"start": 1853.86, "pos": 8, "before": "持續的去", "from": "貪貧", "to": "攤平", "after": "，", "source": "git:bc19257"}
 {"start": 1859.34, "pos": 0, "before": "", "from": "貪貧", "to": "攤平", "after": "是一個比", "source": "git:bc19257"}
 {"start": 1861.5, "pos": 7, "before": "可能看到", "from": "盟", "to": "蒙", "after": "格去貪貧", "source": "git:bc19257"}
@@ -40,9 +43,11 @@
 {"start": 2035.88, "pos": 12, "before": "讓我聽到", "from": "AIDA", "to": "癌大", "after": "的Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2050.78, "pos": 7, "before": "沒有要把", "from": "AIDA", "to": "癌大", "after": "掰彎的意", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2053.16, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "時時刻刻", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2058.28, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "能夠繼續", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2071.46, "pos": 3, "before": "下一位", "from": "夢工", "to": "孟恭", "after": "老公，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2193.46, "pos": 0, "before": "", "from": "ModelyFool", "to": "The Motley Fool", "after": ",", "source": "git:bc19257"}
 {"start": 2223.62, "pos": 17, "before": "pha跟", "from": "ModelyFool", "to": "The Motley Fool", "after": "上面，", "source": "git:bc19257"}
+{"start": 2256.48, "pos": 9, "before": "其實在法", "from": "術", "to": "說", "after": "會的報告", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 2323.18, "pos": 10, "before": "很哈扣的", "from": "架頭", "to": "價投", "after": "，", "source": "git:bc19257"}
 {"start": 2388.82, "pos": 2, "before": "遵守", "from": "AIDA", "to": "癌大", "after": "的停損跟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2392.6, "pos": 3, "before": "那祝福", "from": "AIDA", "to": "癌大", "after": "一家歐洲", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
@@ -52,5 +57,6 @@
 {"start": 2455.68, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2474.28, "pos": 6, "before": "得我對幣", "from": "券", "to": "圈", "after": "的東西下", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}
 {"start": 2509.88, "pos": 10, "before": "烏斯戴跟", "from": "纖維", "to": "銜尾", "after": "蛇，", "source": "git:bc19257"}
+{"start": 2546.9, "pos": 4, "before": "另外想問", "from": "秋口", "to": "Choco", "after": "容易掉毛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2764.64, "pos": 2, "before": "他說", "from": "挨大挨", "to": "癌大癌", "after": "大雞雞大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2791.14, "pos": 8, "before": "前有在聽", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

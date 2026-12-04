@@ -6,6 +6,7 @@
 {"start": 697.95, "pos": 4, "before": "所以我在", "from": "金魚", "to": "警語", "after": "要先跟你", "source": "git:bc19257"}
 {"start": 1046.87, "pos": 10, "before": "年的一個", "from": "KEGGER", "to": "CAGR", "after": "成長性是", "source": "git:bc19257"}
 {"start": 1144.81, "pos": 7, "before": "有注意到", "from": "凱蝦", "to": "鎧俠", "after": "減產，", "source": "git:bc19257"}
+{"start": 1256.93, "pos": 3, "before": "因為烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1350.58, "pos": 3, "before": "所以凱", "from": "莉公司", "to": "利公式", "after": "，", "source": "git:bc19257"}
 {"start": 1553.58, "pos": 1, "before": "元", "from": "泰", "to": "太", "after": "在前面好", "source": "git:bc19257"}
 {"start": 1562.62, "pos": 3, "before": "你看元", "from": "泰", "to": "太", "after": "最近破底", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
@@ -21,6 +22,7 @@
 {"start": 2593.55, "pos": 10, "before": "那個終身", "from": "縫", "to": "俸", "after": "可以等看", "source": "git:bc19257"}
 {"start": 2715.59, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大請問，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2720.11, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大祝旅途", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2762.14, "pos": 9, "before": "說不要跟", "from": "古來", "to": "股癌", "after": "一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2897.07, "pos": 6, "before": "是想聽聽", "from": "AIDA", "to": "癌大", "after": "對這個說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 2899.75, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "的開示", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2963.07, "pos": 2, "before": "哈囉", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -28,5 +30,12 @@
 {"start": 2979.31, "pos": 3, "before": "推薦給", "from": "愛", "to": "癌", "after": "大試試看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2993.75, "pos": 7, "before": "他說想問", "from": "愛", "to": "癌", "after": "大意見", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3029.13, "pos": 2, "before": "還請", "from": "愛", "to": "癌", "after": "大開始", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3033.23, "pos": 5, "before": "邦加權正", "from": "額", "to": "二", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 3035.41, "pos": 8, "before": "tion", "from": "愛", "to": "癌", "after": "大的群議", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3046.79, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大蛋蛋越", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3099.23, "pos": 1, "before": "正", "from": "惡", "to": "二", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 3099.71, "pos": 3, "before": "其實正", "from": "惡", "to": "二", "after": "我後來有", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 3106.19, "pos": 4, "before": "我覺得正", "from": "惡", "to": "二", "after": "這個商品", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 3131.03, "pos": 1, "before": "正", "from": "惡", "to": "二", "after": "它是有一", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 3144.47, "pos": 2, "before": "就是", "from": "打抗", "to": "達康", "after": "泡沫跟金", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 3168.77, "pos": 8, "before": "輩子的正", "from": "惡", "to": "二", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}

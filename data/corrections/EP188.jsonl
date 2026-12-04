@@ -1,9 +1,19 @@
 {"start": 272.41, "pos": 1, "before": "它", "from": "Accuracy", "to": "Oculus", "after": "真的是又", "source": "git:bc19257"}
 {"start": 272.41, "pos": 21, "before": "本上它的", "from": "Accuracy", "to": "Oculus", "after": "有點像是", "source": "git:bc19257"}
+{"start": 948.36, "pos": 18, "before": "種所謂的", "from": "Tapper", "to": "Taper", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
+{"start": 1610.72, "pos": 2, "before": "叫做", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1611.56, "pos": 0, "before": "", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1614.78, "pos": 7, "before": "會把這個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 1679.78, "pos": 0, "before": "", "from": "Challenge", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 1937.19, "pos": 3, "before": "小弟聽", "from": "古來", "to": "股癌", "after": "一陣子，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1981.29, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1982.57, "pos": 1, "before": "跟", "from": "秋口", "to": "Choco", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2254.66, "pos": 6, "before": "萬不可以", "from": "OE", "to": "All-in", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
+{"start": 2257.84, "pos": 10, "before": "個低能會", "from": "OE", "to": "All-in", "after": "去買樂透", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
+{"start": 2266.92, "pos": 4, "before": "不會有人", "from": "OE", "to": "All-in", "after": "去買樂透", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 2323.3, "pos": 12, "before": "先買後付", "from": "BMPL", "to": "BNPL", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BMPL,→BNPL,; BMPL→BNPL"}
 {"start": 2355.54, "pos": 26, "before": "開始去切", "from": "BMPL", "to": "BNPL", "after": ",", "source": "git:bc19257"}
 {"start": 2454.38, "pos": 2, "before": "轉往", "from": "40型", "to": "市值型 ", "after": "ETF,", "source": "git:bc19257"}
+{"start": 2475.28, "pos": 8, "before": "個股換成", "from": "40", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}
+{"start": 2478.94, "pos": 2, "before": "因為", "from": "40", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}
+{"start": 2489.18, "pos": 2, "before": "但是", "from": "40", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}

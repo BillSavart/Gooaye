@@ -4,6 +4,7 @@
 {"start": 39.45, "pos": 2, "before": "樂天", "from": "Cobo", "to": "Kobo", "after": "電子書閱", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 47.77, "pos": 3, "before": "我覺得", "from": "Cobo", "to": "Kobo", "after": "這段寫的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 53.79, "pos": 7, "before": "覺得樂天", "from": "Cobo", "to": "Kobo", "after": "的閱讀器", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 589.51, "pos": 12, "before": "中國的中", "from": "興", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
 {"start": 1038.02, "pos": 9, "before": "到比方說", "from": "四星", "to": "世芯", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1041.22, "pos": 3, "before": "或是說", "from": "藥燈", "to": "耀登", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "藥燈→耀登"}
 {"start": 1187.74, "pos": 2, "before": "好像", "from": "連", "to": "聯", "after": "電也就漲", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
@@ -15,13 +16,21 @@
 {"start": 1263.46, "pos": 4, "before": "像比方說", "from": "普", "to": "譜", "after": "瑞是千元", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1264.98, "pos": 0, "before": "", "from": "佳", "to": "嘉", "after": "澤也是要", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 1268.14, "pos": 1, "before": "那", "from": "微影", "to": "緯穎", "after": "也是很貴", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1495.12, "pos": 2, "before": "乾媽", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 1580.86, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大不吝分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1619.74, "pos": 5, "before": "問如果是", "from": "AIDA", "to": "癌大", "after": "會建議把", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1634.78, "pos": 3, "before": "如果是", "from": "AIDA", "to": "癌大", "after": "會建議怎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1636.54, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "教學，祝", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1697.99, "pos": 2, "before": "就是", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
+{"start": 1700.81, "pos": 10, "before": "直接設定", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1735.11, "pos": 1, "before": "那", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1750.21, "pos": 5, "before": "一樣這個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1762.15, "pos": 14, "before": "面聊到的", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
+{"start": 1764.11, "pos": 6, "before": "你設一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1771.39, "pos": 2, "before": "所以", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 2140.42, "pos": 7, "before": "設定一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2178.32, "pos": 2, "before": "五星", "from": "海", "to": "癌", "after": "大崔崔崔", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2217.7, "pos": 1, "before": "那", "from": "打理由", "to": "達里歐", "after": "雖然買中", "source": "qwen:qwen/qwen3.8-27b", "note": "打理由→達里歐"}
 {"start": 2257.16, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2266.86, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "在能力跟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2278.24, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "最後祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 祝福AIDA→祝福癌大; 福AIDA→福癌大; 謝AIDA→謝癌大"}
@@ -29,3 +38,4 @@
 {"start": 2289.52, "pos": 6, "before": "為什麼不", "from": "OE", "to": "All-in", "after": ",", "source": "git:bc19257"}
 {"start": 2319.34, "pos": 0, "before": "", "from": "OE", "to": "All-in", "after": "就對啦，", "source": "git:bc19257"}
 {"start": 2321.3, "pos": 2, "before": "那你", "from": "OE", "to": "All-in", "after": "給我看，", "source": "git:bc19257"}
+{"start": 2326.94, "pos": 1, "before": "你", "from": "OE", "to": "All-in", "after": "給我看，", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}

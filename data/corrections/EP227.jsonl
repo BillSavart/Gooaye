@@ -4,6 +4,10 @@
 {"start": 333.64, "pos": 4, "before": "身為一個", "from": "junko", "to": "Jungle", "after": ",", "source": "git:bc19257"}
 {"start": 366.0, "pos": 2, "before": "什麼", "from": "補丁中", "to": "普丁丟", "after": "核彈之類", "source": "git:bc19257"}
 {"start": 463.28, "pos": 5, "before": "家就會酸", "from": "打理由", "to": "達里歐", "after": "，", "source": "git:bc19257"}
+{"start": 481.0, "pos": 4, "before": "你不相信", "from": "打理由", "to": "達里歐", "after": "講的，", "source": "qwen:qwen/qwen3.8-27b", "note": "打理由→達里歐"}
+{"start": 482.08, "pos": 2, "before": "因為", "from": "打理由", "to": "達里歐", "after": "看多中國", "source": "qwen:qwen/qwen3.8-27b", "note": "打理由→達里歐"}
+{"start": 488.74, "pos": 6, "before": "你不相信", "from": "打理由", "to": "達里歐", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "打理由→達里歐"}
+{"start": 747.04, "pos": 3, "before": "或者說", "from": "臺紙", "to": "台指", "after": "拉了一個", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 764.56, "pos": 3, "before": "也有法", "from": "輪", "to": "人", "after": "圈的朋友", "source": "git:bc19257"}
 {"start": 904.06, "pos": 0, "before": "", "from": "露", "to": "擼", "after": "一點破動", "source": "git:bc19257"}
 {"start": 904.06, "pos": 3, "before": "擼一點", "from": "破", "to": "波", "after": "動率，", "source": "git:bc19257"}
@@ -18,6 +22,7 @@
 {"start": 1811.48, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大好感謝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1816.84, "pos": 3, "before": "也謝謝", "from": "愛", "to": "癌", "after": "大分享書", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1822.68, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1824.88, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "乾你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1836.26, "pos": 3, "before": "那感謝", "from": "愛", "to": "癌", "after": "大一直替", "source": "git:bc19257"}
 {"start": 1898.62, "pos": 4, "before": "那我知道", "from": "Aida", "to": "癌大", "after": "推崇新勇", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1905.64, "pos": 5, "before": "問如果是", "from": "Aida", "to": "癌大", "after": "會怎麼解", "source": "git:bc19257"}

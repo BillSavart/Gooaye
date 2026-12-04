@@ -11,6 +11,9 @@
 {"start": 1064.92, "pos": 2, "before": "大立", "from": "廣", "to": "光", "after": "，", "source": "git:bc19257"}
 {"start": 1069.22, "pos": 0, "before": "", "from": "臺樹", "to": "台塑", "after": "化帶領表", "source": "qwen:qwen/qwen3.8-27b", "note": "臺樹→台塑"}
 {"start": 1105.84, "pos": 0, "before": "", "from": "網", "to": "王", "after": "品也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "網品→王品"}
+{"start": 1108.72, "pos": 4, "before": "還有一個", "from": "星邁", "to": "新麥", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "星邁→新麥"}
+{"start": 1109.32, "pos": 0, "before": "", "from": "星邁", "to": "新麥", "after": "是賣這個", "source": "qwen:qwen/qwen3.8-27b", "note": "星邁→新麥"}
+{"start": 1118.44, "pos": 5, "before": "方說像是", "from": "利", "to": "麗", "after": "豐KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "利豐→麗豐"}
 {"start": 1534.16, "pos": 6, "before": "ETF ", "from": "Power", "to": "Bubble", "after": ",", "source": "git:bc19257"}
 {"start": 2082.8, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2083.92, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有交過台", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
@@ -24,7 +27,9 @@
 {"start": 2112.28, "pos": 2, "before": "想問", "from": "竹尾", "to": "主委", "after": "如果是超", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2122.72, "pos": 2, "before": "想請", "from": "竹尾", "to": "主委", "after": "開始一下", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2123.76, "pos": 4, "before": "另外想問", "from": "竹尾", "to": "主委", "after": "的書單啊", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2184.82, "pos": 2, "before": "那用", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2206.64, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大投資心", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2214.25, "pos": 8, "before": "萬至少在", "from": "付", "to": "複", "after": "委託這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2230.23, "pos": 2, "before": "今天", "from": "愛", "to": "癌", "after": "大這個當", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2286.33, "pos": 6, "before": "覺得那是", "from": "甜粉", "to": "天分", "after": "啦，", "source": "git:bc19257"}
 {"start": 2381.87, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大分享優", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -1,6 +1,8 @@
 {"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾", "to": "耳", "after": "拜維加贊", "source": "git:bc19257"}
 {"start": 0.0, "pos": 22, "before": "拜耳拜維", "from": "加", "to": "佳", "after": "贊助。", "source": "git:bc19257"}
 {"start": 3.42, "pos": 1, "before": "拜", "from": "爾加", "to": "耳拜維佳", "after": "維他命B", "source": "git:bc19257"}
+{"start": 23.48, "pos": 14, "before": "才知道拜", "from": "爾", "to": "耳", "after": "拜維加是", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
+{"start": 32.58, "pos": 7, "before": "證實，拜", "from": "爾", "to": "耳", "after": "拜維加中", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 336.52, "pos": 27, "before": "很多是很", "from": "拒因", "to": "巨嬰", "after": "的思想，", "source": "git:bc19257"}
 {"start": 435.41, "pos": 11, "before": "金融圈的", "from": "檔案", "to": "大佬", "after": "稍微切磋", "source": "git:bc19257"}
 {"start": 521.73, "pos": 7, "before": "金融界的", "from": "當壘", "to": "大佬", "after": "聊天，", "source": "git:bc19257"}
@@ -15,6 +17,7 @@
 {"start": 1843.02, "pos": 9, "before": "更強勁的", "from": "K個人", "to": "CAGR", "after": "拿來給你", "source": "git:bc19257"}
 {"start": 1893.36, "pos": 14, "before": "型或是動", "from": "人", "to": "能", "after": "，", "source": "git:bc19257"}
 {"start": 1897.64, "pos": 9, "before": "件型跟動", "from": "人", "to": "能", "after": "，", "source": "git:bc19257"}
+{"start": 1930.44, "pos": 10, "before": "到什麼上", "from": "尾", "to": "緯", "after": "投控拉一", "source": "qwen:qwen/qwen3.8-27b", "note": "上尾投控→上緯投控"}
 {"start": 1980.32, "pos": 5, "before": "巴菲特的", "from": "撲克下", "to": "波克夏", "after": "是否也有", "source": "git:bc19257"}
 {"start": 2196.19, "pos": 7, "before": "來說像是", "from": "卡山卓", "to": "Cassandra", "after": "，", "source": "git:bc19257"}
 {"start": 2240.95, "pos": 6, "before": "人就是用", "from": "Leap Code", "to": "LEAPS Call", "after": ",", "source": "git:bc19257"}

@@ -30,6 +30,7 @@
 {"start": 2040.95, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大安五星", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2057.11, "pos": 3, "before": "趁一下", "from": "愛", "to": "癌", "after": "大人氣偷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2088.33, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大你好有", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2090.49, "pos": 28, "before": "5%VT", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2251.29, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "好強，請", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2251.29, "pos": 7, "before": "強，請問", "from": "Aida", "to": "癌大", "after": "現在還有", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2257.17, "pos": 4, "before": "以及知道", "from": "Aida", "to": "癌大", "after": "是個看電", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
@@ -37,13 +38,16 @@
 {"start": 2271.91, "pos": 37, "before": "霸凌的馬", "from": "頭", "to": "投", "after": "顧的腳步", "source": "git:bc19257"}
 {"start": 2271.91, "pos": 7, "before": "後是想問", "from": "Aida", "to": "癌大", "after": "會想繼續", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2279.41, "pos": 1, "before": "祝", "from": "Aida", "to": "癌大", "after": "全身身體", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 祝Aida→祝癌大"}
+{"start": 2373.55, "pos": 2, "before": "這個", "from": "古來", "to": "股癌", "after": "謝孟恭的", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2386.33, "pos": 16, "before": "特斯拉跟", "from": "惠", "to": "輝", "after": "達，", "source": "git:bc19257"}
+{"start": 2408.95, "pos": 1, "before": "請", "from": "古來", "to": "股癌", "after": "祝台中A", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2526.14, "pos": 2, "before": "剩下", "from": "骨骸", "to": "股癌", "after": "還是我每", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2529.0, "pos": 3, "before": "感謝有", "from": "AIDA", "to": "癌大", "after": "陪伴，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2543.1, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "身為凡人", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2556.46, "pos": 3, "before": "然後祝", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2735.81, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2739.13, "pos": 3, "before": "想請問", "from": "海", "to": "癌", "after": "大對於未", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2741.85, "pos": 9, "before": "推薦的聯", "from": "影", "to": "穎", "after": "光電，", "source": "qwen:qwen/qwen3.8-27b", "note": "聯影→聯穎"}
 {"start": 2748.33, "pos": 8, "before": "又推薦了", "from": "臺尼", "to": "台泥", "after": "循環能源", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
 {"start": 2754.55, "pos": 3, "before": "而且是", "from": "臺尼", "to": "台泥", "after": "的子公司", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
 {"start": 2755.87, "pos": 3, "before": "不知道", "from": "海", "to": "癌", "after": "大對於這", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

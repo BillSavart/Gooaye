@@ -1,6 +1,8 @@
 {"start": 276.68, "pos": 7, "before": "使用這個", "from": "四", "to": "市", "after": "值型指數", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
 {"start": 300.6, "pos": 7, "before": "這個大盤", "from": "四", "to": "市", "after": "值型ET", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
 {"start": 666.29, "pos": 4, "before": "你把你的", "from": "吉", "to": "集", "after": "保庫存我", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
+{"start": 1224.44, "pos": 1, "before": "借", "from": "兵", "to": "丙", "after": "種或什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
+{"start": 1276.62, "pos": 6, "before": "詠做這個", "from": "TTDI", "to": "TDDI", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "TTDI→TDDI"}
 {"start": 1286.3, "pos": 6, "before": "說像是世", "from": "新", "to": "芯", "after": "KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 1287.64, "pos": 1, "before": "世", "from": "新", "to": "芯", "after": "KY像是", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 1761.65, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
@@ -8,6 +10,7 @@
 {"start": 1773.25, "pos": 1, "before": "二", "from": "AIDA", "to": "癌大", "after": "建議新手", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1782.15, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "開示和選", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開; 謝AIDA→謝癌大; 謝AIDA開→謝癌大開; 謝謝AIDA→謝謝癌大"}
 {"start": 2117.19, "pos": 5, "before": "上在麻煩", "from": "來", "to": "癌", "after": "大開師的", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2119.99, "pos": 4, "before": "光好包含", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2364.6, "pos": 2, "before": "認識", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2383.58, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2385.42, "pos": 4, "before": "目前有塞", "from": "林斯", "to": "靈思", "after": "跟做GA", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思"}

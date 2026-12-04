@@ -13,6 +13,7 @@
 {"start": 290.22, "pos": 10, "before": "看看瘦瘦", "from": "貞", "to": "針", "after": "？", "source": "git:d43172a"}
 {"start": 293.92, "pos": 12, "before": "人打瘦瘦", "from": "貞", "to": "針", "after": "，", "source": "git:d43172a"}
 {"start": 295.5, "pos": 7, "before": "務打瘦瘦", "from": "貞", "to": "針", "after": "，", "source": "git:d43172a"}
+{"start": 631.92, "pos": 6, "before": "們看一下", "from": "臺子", "to": "台指", "after": "的夜盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 939.69, "pos": 8, "before": "類似像是", "from": "deprivation", "to": "Liberation", "after": "的情況，", "source": "git:d43172a"}
 {"start": 982.91, "pos": 17, "before": "講說什麼", "from": "avago", "to": "Avago", "after": ",", "source": "git:d43172a"}
 {"start": 986.21, "pos": 4, "before": "或是就是", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:d43172a"}
@@ -26,8 +27,14 @@
 {"start": 1418.94, "pos": 3, "before": "所以像", "from": "COWAS", "to": "CoWoS", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 1421.58, "pos": 7, "before": ".3個光", "from": "照", "to": "罩", "after": "尺寸，", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1437.82, "pos": 10, "before": "有辦法在", "from": "COWAS", "to": "CoWoS", "after": "上面去做", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 在COWAS→在CoWoS"}
+{"start": 1441.4, "pos": 5, "before": "們就轉去", "from": "EMIP", "to": "EMIB", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "EMIP→EMIB"}
 {"start": 1443.52, "pos": 15, "before": "台積電的", "from": "COPOS", "to": "CoPoS", "after": ",", "source": "git:d43172a"}
+{"start": 1455.41, "pos": 12, "before": "tel的", "from": "EMIP", "to": "EMIB", "after": "這邊去做", "source": "qwen:qwen/qwen3.8-27b", "note": "EMIP→EMIB"}
+{"start": 1462.49, "pos": 0, "before": "", "from": "EMIP", "to": "EMIB", "after": "就變成是", "source": "qwen:qwen/qwen3.8-27b", "note": "EMIP→EMIB"}
+{"start": 1473.01, "pos": 5, "before": "後去搭配", "from": "EMIP", "to": "EMIB", "after": "去做出來", "source": "qwen:qwen/qwen3.8-27b", "note": "EMIP→EMIB"}
+{"start": 1546.63, "pos": 7, "before": "近去考察", "from": "CPU", "to": "CPO", "after": "也注意到", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1579.99, "pos": 10, "before": "會是用在", "from": "Gas", "to": "Glass", "after": " Car", "source": "git:d43172a"}
+{"start": 1636.89, "pos": 3, "before": "所以像", "from": "CPU", "to": "CPO", "after": "也是大家", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1673.9, "pos": 5, "before": "們有一個", "from": "Corpos", "to": "CoPoS", "after": ",", "source": "git:d43172a"}
 {"start": 1674.88, "pos": 1, "before": "這", "from": "Corpos", "to": "CoPoS", "after": "是使用p", "source": "git:d43172a"}
 {"start": 1723.9, "pos": 11, "before": "說現在的", "from": "VRuby", "to": "Vera Rubin", "after": ",", "source": "git:d43172a"}

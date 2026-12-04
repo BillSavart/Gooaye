@@ -1,6 +1,7 @@
 {"start": 263.68, "pos": 57, "before": "啊，是去", "from": "Central Press", "to": "Saint-Tropez", "after": "開遊艇，", "source": "git:bc19257"}
 {"start": 1016.77, "pos": 5, "before": "亞馬遜是", "from": "Tranium", "to": "Trainium", "after": "跟Inf", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium; 是Tranium→是Trainium"}
 {"start": 1018.49, "pos": 12, "before": "vel跟", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip"}
+{"start": 1018.49, "pos": 5, "before": "個是因為", "from": "Marvel", "to": "Marvell", "after": "跟Alc", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip; Marvel→Marvell"}
 {"start": 1254.44, "pos": 2, "before": "除了", "from": "揮打", "to": "輝達", "after": "一枝獨秀", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1292.28, "pos": 0, "before": "", "from": "換肉", "to": "ROI", "after": "就可以全", "source": "git:bc19257"}
 {"start": 1563.06, "pos": 6, "before": "說什麼信", "from": "華", "to": "驊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}

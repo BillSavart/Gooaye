@@ -8,12 +8,16 @@
 {"start": 439.81, "pos": 8, "before": "3533", "from": "佳", "to": "嘉", "after": "澤，最新", "source": "git:bc19257"}
 {"start": 755.29, "pos": 23, "before": "下一次很", "from": "formal", "to": "FOMO", "after": "的時候，", "source": "git:bc19257"}
 {"start": 813.85, "pos": 0, "before": "", "from": "承受", "to": "成熟", "after": "製程的公", "source": "git:bc19257"}
+{"start": 1028.67, "pos": 23, "before": "然後跟像", "from": "佳時", "to": "嘉實", "after": "的XQ也", "source": "qwen:qwen/qwen3.8-27b", "note": "佳時→嘉實"}
 {"start": 1034.77, "pos": 7, "before": "早上遇到", "from": "佳時", "to": "嘉實", "after": "掛掉嘛，", "source": "git:bc19257"}
+{"start": 1069.25, "pos": 13, "before": "說AZI", "from": "比", "to": "筆", "after": "電真的蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "比電→筆電"}
 {"start": 1397.51, "pos": 21, "before": "小畫家的", "from": "Code Creator", "to": "Cocreator", "after": "，這個就", "source": "git:bc19257"}
 {"start": 1524.2, "pos": 6, "before": "來就是他", "from": "recode的", "to": "Recall ", "after": "功能，我", "source": "git:bc19257"}
+{"start": 1640.22, "pos": 4, "before": "我連遊戲", "from": "網", "to": "王", "after": "卡都願意", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 1688.04, "pos": 31, "before": "認為他的", "from": "RAM", "to": "Ramp ", "after": "速度可能", "source": "git:bc19257"}
 {"start": 1699.22, "pos": 3, "before": "高通的", "from": "頭", "to": "投", "after": "片數字也", "source": "git:bc19257"}
 {"start": 1705.62, "pos": 20, "before": "以及可能", "from": "回答", "to": "輝達", "after": "自己的這", "source": "git:bc19257"}
+{"start": 2102.6, "pos": 1, "before": "中", "from": "興", "to": "芯", "after": "營收超二", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
 {"start": 2110.72, "pos": 18, "before": "罵我媽，", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2116.69, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安看到", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2121.15, "pos": 5, "before": "推薦他聽", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -21,6 +25,7 @@
 {"start": 2128.49, "pos": 5, "before": "可以聽聽", "from": "挨", "to": "癌", "after": "大的安慰", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2128.49, "pos": 12, "before": "安慰嗎？", "from": "挨", "to": "癌", "after": "大您可以", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2128.49, "pos": 40, "before": "做不到，", "from": "挨", "to": "癌", "after": "大拜託", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2274.31, "pos": 9, "before": "又是大者", "from": "橫", "to": "恆", "after": "大，大者", "source": "qwen:qwen/qwen3.8-27b", "note": "橫大→恆大"}
 {"start": 2303.56, "pos": 12, "before": "想就是，", "from": "自然", "to": "資安", "after": "你會變得", "source": "git:bc19257"}
 {"start": 2397.66, "pos": 5, "before": "899，", "from": "挨", "to": "癌", "after": "大好秋可", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2476.32, "pos": 4, "before": "應該是勝", "from": "利", "to": "麗", "after": "", "source": "git:bc19257"}

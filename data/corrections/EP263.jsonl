@@ -2,11 +2,14 @@
 {"start": 264.2, "pos": 4, "before": "就這種在", "from": "Fabulous", "to": "Fabless", "after": "上班的，", "source": "git:bc19257"}
 {"start": 709.09, "pos": 0, "before": "", "from": "ONRP", "to": "ON RRP", "after": "裡面是停", "source": "git:bc19257"}
 {"start": 879.93, "pos": 0, "before": "", "from": "Found", "to": "Fund", "after": " Man", "source": "git:bc19257"}
+{"start": 1007.23, "pos": 7, "before": "001年", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1069.83, "pos": 2, "before": "就是", "from": "OPEC,", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 1187.13, "pos": 3, "before": "好像是", "from": "GlowFound", "to": "GlobalFoundries", "after": "或是台積", "source": "git:bc19257"}
 {"start": 1316.25, "pos": 0, "before": "", "from": "IPC制裁", "to": "IP 矽智財", "after": "公司也可", "source": "git:bc19257"}
 {"start": 1329.21, "pos": 1, "before": "智", "from": "源", "to": "原", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原; 智源，→智原，"}
 {"start": 1465.35, "pos": 1, "before": "那", "from": "Operatings", "to": "Operating margin", "after": "可以有一", "source": "git:bc19257"}
+{"start": 1509.55, "pos": 5, "before": "些人會舉", "from": "打抗", "to": "達康", "after": "泡沫來講", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1511.71, "pos": 2, "before": "因為", "from": "打抗", "to": "達康", "after": "泡沫他們", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1607.51, "pos": 14, "before": "是躲在聖", "from": "魁", "to": "盔", "after": "谷，", "source": "git:bc19257"}
 {"start": 1809.09, "pos": 6, "before": "後來到大", "from": "五", "to": "武", "after": "營的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 1886.93, "pos": 2, "before": "在大", "from": "五營售閃訊", "to": "武營受傘訓", "after": "的，", "source": "git:bc19257"}
@@ -14,12 +17,15 @@
 {"start": 1970.17, "pos": 3, "before": "體會到", "from": "艾", "to": "癌", "after": "大說的優", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1999.33, "pos": 6, "before": "最後懇請", "from": "艾", "to": "癌", "after": "大在節目", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2003.41, "pos": 2, "before": "也祝", "from": "艾", "to": "癌", "after": "大節目做", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2018.95, "pos": 15, "before": "去打一口", "from": "臺紙", "to": "台指", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
+{"start": 2403.1, "pos": 5, "before": "果你是買", "from": "608", "to": "006208", "after": "跟878", "source": "qwen:qwen/qwen3.8-27b", "note": "608→006208"}
 {"start": 2623.46, "pos": 2, "before": "那個", "from": "vulcan", "to": "Volcker", "after": " mom", "source": "git:bc19257"}
 {"start": 2644.78, "pos": 9, "before": "五星吹吧", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2650.22, "pos": 7, "before": "想要請教", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2652.74, "pos": 9, "before": "美股少數", "from": "SARS", "to": "SaaS ", "after": "股，", "source": "git:bc19257"}
 {"start": 2678.78, "pos": 4, "before": "以上懇請", "from": "來", "to": "癌", "after": "大解惑謝", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2680.7, "pos": 5, "before": "後最後祝", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2684.52, "pos": 10, "before": "青春美麗", "from": "秋口", "to": "Choco", "after": "諾亞，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2717.38, "pos": 9, "before": "多人去盯", "from": "HP RATIO", "to": "High P/E Ratio", "after": "的那些族", "source": "git:bc19257"}
 {"start": 2723.04, "pos": 4, "before": "所以就是", "from": "HPS RATIO", "to": "High P/S Ratio", "after": "的族群，", "source": "git:bc19257"}
 {"start": 2869.63, "pos": 8, "before": "是要使用", "from": "Hallmark", "to": "Howard Marks", "after": "教你的慢", "source": "git:bc19257"}

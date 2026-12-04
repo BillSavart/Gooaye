@@ -11,6 +11,8 @@
 {"start": 1005.22, "pos": 8, "before": "代的磷化", "from": "銀", "to": "銦", "after": "，", "source": "git:bc19257"}
 {"start": 1006.88, "pos": 0, "before": "", "from": "生化鉀", "to": "砷化鎵", "after": "，", "source": "git:bc19257"}
 {"start": 1099.38, "pos": 8, "before": "以看一下", "from": "26i VI", "to": "II-VI", "after": ",", "source": "git:bc19257"}
+{"start": 1167.5, "pos": 4, "before": "它的8吋", "from": "頭", "to": "投", "after": "片自產，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1218.12, "pos": 8, "before": "的那兩家", "from": "生化家", "to": "砷化鎵", "after": "代工廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "生化家→砷化鎵"}
 {"start": 1236.82, "pos": 1, "before": "像", "from": "文貌", "to": "穩懋", "after": "這樣子疊", "source": "git:bc19257"}
 {"start": 1273.24, "pos": 7, "before": "在看碳化", "from": "氣", "to": "矽", "after": "這個題材", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化氣→碳化矽"}
 {"start": 1357.94, "pos": 7, "before": "府的因子", "from": "丙", "to": "屏", "after": "除掉的話", "source": "git:bc19257"}
@@ -21,6 +23,9 @@
 {"start": 1823.2, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大幣圈常", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1832.68, "pos": 2, "before": "還是", "from": "未", "to": "胃", "after": "納量還沒", "source": "git:bc19257"}
 {"start": 1840.86, "pos": 4, "before": "想聽聽看", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1906.24, "pos": 4, "before": "就所謂的", "from": "未", "to": "胃", "after": "納量之下", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 1927.38, "pos": 8, "before": "他都是有", "from": "未", "to": "胃", "after": "納量的，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 1944.24, "pos": 7, "before": "快就會把", "from": "未", "to": "胃", "after": "納量塞滿", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2090.06, "pos": 4, "before": "有些人是", "from": "架頭", "to": "價投", "after": "宅嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2139.96, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對於美國", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2144.66, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

@@ -3,6 +3,8 @@
 {"start": 512.14, "pos": 2, "before": "算是", "from": "惡意", "to": "俄裔", "after": "的", "source": "git:bc19257"}
 {"start": 680.91, "pos": 6, "before": "些成熟製", "from": "成", "to": "程", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
 {"start": 899.98, "pos": 5, "before": "以像是陳", "from": "靜才", "to": "進財", "after": "", "source": "git:bc19257"}
+{"start": 1129.0, "pos": 0, "before": "", "from": "編輯", "to": "邊緣", "after": "運算", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
+{"start": 1157.36, "pos": 5, "before": "達這邊的", "from": "頭", "to": "投", "after": "片量", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1164.64, "pos": 2, "before": "拿去", "from": "coax", "to": "CoWoS ", "after": "封裝", "source": "git:bc19257"}
 {"start": 1171.4, "pos": 7, "before": "zon的", "from": "Anapurna", "to": "Annapurna", "after": "", "source": "git:bc19257"}
 {"start": 1285.26, "pos": 2, "before": "讓國", "from": "際遲", "to": "巨吃", "after": "到", "source": "git:bc19257"}
@@ -24,6 +26,8 @@
 {"start": 2025.16, "pos": 2, "before": "可能", "from": "Global Fundries", "to": "GlobalFoundries", "after": "", "source": "git:bc19257"}
 {"start": 2153.07, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2480.11, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "秋口會推", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2480.11, "pos": 4, "before": "請問癌大", "from": "秋口", "to": "Choco", "after": "會推推車", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 秋口→Choco"}
+{"start": 2484.09, "pos": 2, "before": "這個", "from": "秋口", "to": "Choco", "after": "還是不會", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2490.45, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "常", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2496.23, "pos": 4, "before": "講的一副", "from": "AIDA", "to": "癌大", "after": "除了賺錢", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2501.17, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會不會相", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}

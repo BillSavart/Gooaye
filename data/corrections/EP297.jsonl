@@ -7,15 +7,23 @@
 {"start": 1342.88, "pos": 3, "before": "可能在", "from": "Guyden", "to": "Guidance", "after": "這邊沒有", "source": "git:bc19257"}
 {"start": 1346.88, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率的部", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1368.04, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率是有", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1475.42, "pos": 7, "before": "前大多數", "from": "頭", "to": "投", "after": "片可能是", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1525.6, "pos": 6, "before": "於說晶片", "from": "頭", "to": "投", "after": "片是頭6", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1649.29, "pos": 10, "before": "長每年的", "from": "K格", "to": "CAGR", "after": "應該有個", "source": "git:bc19257"}
 {"start": 1984.65, "pos": 7, "before": "在台灣是", "from": "PRJOJO", "to": "PR99", "after": "的，", "source": "git:bc19257"}
 {"start": 2038.47, "pos": 6, "before": "五金吹捧", "from": "挨", "to": "癌", "after": "大熊熊，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2044.99, "pos": 4, "before": "到現在把", "from": "骨骸", "to": "股癌", "after": "當作健身", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2054.25, "pos": 6, "before": "解到許多", "from": "矮", "to": "癌", "after": "大生活的", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2077.79, "pos": 6, "before": "平安長大", "from": "秋口", "to": "Choco", "after": "快樂，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2103.47, "pos": 1, "before": "聽", "from": "古來", "to": "股癌", "after": "聽了兩三", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2207.6, "pos": 6, "before": "營收獲利", "from": "一人一人", "to": "year-on-year", "after": "腰斬，", "source": "qwen:qwen/qwen3.8-27b", "note": "一人一人→year-on-year"}
+{"start": 2272.97, "pos": 0, "before": "", "from": "連勇", "to": "聯詠", "after": "其實早就", "source": "qwen:qwen/qwen3.8-27b", "note": "連勇→聯詠"}
+{"start": 2293.01, "pos": 2, "before": "所以", "from": "連勇", "to": "聯詠", "after": "他是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "連勇→聯詠"}
 {"start": 2304.01, "pos": 27, "before": " in瑞", "from": "玉", "to": "昱", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱; 瑞玉，→瑞昱，"}
+{"start": 2304.01, "pos": 17, "before": "l in", "from": "連勇", "to": "聯詠", "after": "，all", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱; 瑞玉，→瑞昱，; 連勇→聯詠"}
 {"start": 2528.46, "pos": 6, "before": "非常感謝", "from": "AIDA", "to": "癌大", "after": "的觀念，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2535.08, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "繼續分享", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
+{"start": 2546.78, "pos": 7, "before": "TOP3", "from": "全職", "to": "權值", "after": "股去增加", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2647.48, "pos": 2, "before": "如果", "from": "AIDA", "to": "癌大", "after": "遇到魔獸", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2650.42, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "一家順心", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2682.4, "pos": 3, "before": "想請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
@@ -23,4 +31,6 @@
 {"start": 2802.62, "pos": 11, "before": "歡的一個", "from": "架頭", "to": "價投", "after": "，", "source": "git:bc19257"}
 {"start": 2804.4, "pos": 0, "before": "", "from": "Monish Publite", "to": "Mohnish Pabrai", "after": ",", "source": "git:bc19257"}
 {"start": 2846.82, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大總是說", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2870.34, "pos": 17, "before": "的心態聽", "from": "骨牌", "to": "股癌", "after": "嗎，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 2878.28, "pos": 18, "before": "那樣研究", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2930.41, "pos": 1, "before": "拿", "from": "工資", "to": "公積", "after": "出來配的", "source": "git:bc19257"}

@@ -1,6 +1,11 @@
 {"start": 4.8, "pos": 5, "before": "家敲碗的", "from": "莫", "to": "墨", "after": "子行動電", "source": "git:bc19257"}
 {"start": 151.84, "pos": 20, "before": "去跟那個", "from": "C-Money", "to": "CMoney", "after": "的老闆聊", "source": "git:bc19257"}
+{"start": 626.62, "pos": 9, "before": "問什麼超", "from": "倒", "to": "導", "after": "體，", "source": "qwen:qwen/qwen3.8-27b", "note": "倒體→導體"}
+{"start": 629.88, "pos": 3, "before": "什麼超", "from": "倒", "to": "導", "after": "體改變人", "source": "qwen:qwen/qwen3.8-27b", "note": "倒體→導體"}
+{"start": 642.28, "pos": 7, "before": "可能有超", "from": "倒", "to": "導", "after": "體，", "source": "qwen:qwen/qwen3.8-27b", "note": "倒體→導體"}
 {"start": 749.09, "pos": 5, "before": "像是可能", "from": "揮打", "to": "輝達", "after": "的頭片數", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 749.09, "pos": 8, "before": "能輝達的", "from": "頭", "to": "投", "after": "片數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的; 頭片→投片"}
+{"start": 768.95, "pos": 2, "before": "那個", "from": "頭", "to": "投", "after": "片量大概", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 982.57, "pos": 4, "before": "特別是以", "from": "灰", "to": "輝", "after": "達的A1", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 1015.53, "pos": 4, "before": "可能像是", "from": "灰", "to": "輝", "after": "達的DG", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 1167.38, "pos": 3, "before": "就是整", "from": "星", "to": "新", "after": "機，", "source": "git:bc19257"}
@@ -26,6 +31,8 @@
 {"start": 2517.23, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大當時怎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2534.03, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您當時", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2544.89, "pos": 3, "before": "差低做", "from": "愛", "to": "癌", "after": "大一家身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2637.03, "pos": 5, "before": "像是可能", "from": "付", "to": "複", "after": "委託以前", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2641.67, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託要給", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2720.13, "pos": 10, "before": "吹吹吹到", "from": "愛", "to": "癌", "after": "大報社，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2723.71, "pos": 7, "before": "星吹吹爆", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2725.81, "pos": 10, "before": "坑女友聽", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

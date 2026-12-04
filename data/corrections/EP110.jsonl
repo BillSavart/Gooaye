@@ -1,4 +1,7 @@
 {"start": 847.43, "pos": 2, "before": "這個", "from": "肇事", "to": "造市", "after": "商他必須", "source": "git:bc19257"}
+{"start": 854.05, "pos": 11, "before": "又逼這個", "from": "肇事", "to": "造市", "after": "商去買股", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
+{"start": 1016.97, "pos": 9, "before": "選擇權的", "from": "Code", "to": "Call", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1087.13, "pos": 0, "before": "", "from": "肇事", "to": "造市", "after": "商呢他們", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 1144.15, "pos": 11, "before": "權的這些", "from": "肇事", "to": "造市", "after": "商。", "source": "git:bc19257"}
 {"start": 1163.51, "pos": 3, "before": "就現在", "from": "GMV", "to": "GME ", "after": "事件。", "source": "git:bc19257"}
 {"start": 1207.89, "pos": 15, "before": "ry他的", "from": "Cyan", "to": "Scion", "after": "。", "source": "git:bc19257"}
@@ -6,6 +9,7 @@
 {"start": 1288.27, "pos": 11, "before": "n跟還有", "from": "Side Tron", "to": "Citron", "after": "。", "source": "git:bc19257"}
 {"start": 1474.62, "pos": 13, "before": "說像是富", "from": "房", "to": "邦", "after": "VIX這", "source": "git:bc19257"}
 {"start": 1502.2, "pos": 2, "before": "這個", "from": "SPC", "to": "SPCE", "after": "。", "source": "git:bc19257"}
+{"start": 1533.74, "pos": 5, "before": "方說這些", "from": "肇事", "to": "造市", "after": "商。", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 1666.01, "pos": 9, "before": "在有很多", "from": "勸", "to": "券", "after": "商會要求", "source": "qwen:qwen/qwen3.8-27b", "note": "勸商→券商"}
 {"start": 1692.99, "pos": 6, "before": "他會要求", "from": "勸", "to": "券", "after": "商要去補", "source": "qwen:qwen/qwen3.8-27b", "note": "勸商→券商"}
 {"start": 1726.27, "pos": 8, "before": "一下你的", "from": "勸", "to": "券", "after": "商。", "source": "qwen:qwen/qwen3.8-27b", "note": "勸商→券商"}
@@ -29,3 +33,4 @@
 {"start": 2298.31, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大主委五", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2305.55, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大關於分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2341.01, "pos": 6, "before": "什麼時候", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
+{"start": 2404.83, "pos": 2, "before": "但是", "from": "秋口", "to": "Choco", "after": "的紅包袋", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

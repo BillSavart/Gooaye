@@ -1,6 +1,7 @@
 {"start": 0.0, "pos": 19, "before": "節目由米", "from": "紅", "to": "鴻", "after": "生醫贊助", "source": "git:bc19257"}
 {"start": 13.28, "pos": 31, "before": "遇到了米", "from": "紅", "to": "鴻", "after": "生醫的乳", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻; 紅生醫→鴻生醫"}
 {"start": 23.26, "pos": 21, "before": "次給了米", "from": "紅", "to": "鴻", "after": "生醫一個", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻; 紅生醫→鴻生醫"}
+{"start": 76.1, "pos": 10, "before": "可以專屬", "from": "古來", "to": "股癌", "after": "的獨家優", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 83.18, "pos": 0, "before": "", "from": "車廂", "to": "超值", "after": "組合價最", "source": "git:bc19257"}
 {"start": 94.24, "pos": 3, "before": "昨天聽", "from": "First Story", "to": "Firstory", "after": "的Sta", "source": "git:bc19257"}
 {"start": 253.05, "pos": 9, "before": "使用的是", "from": "Soundown", "to": "SoundOn", "after": "，它是一", "source": "git:bc19257"}
@@ -13,9 +14,13 @@
 {"start": 952.4, "pos": 10, "before": "去買這個", "from": "Xplot", "to": "X Plaid", "after": "", "source": "git:bc19257"}
 {"start": 1352.37, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "git:bc19257"}
 {"start": 1356.21, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "git:bc19257"}
+{"start": 1360.21, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1371.79, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1389.09, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1439.19, "pos": 3, "before": "他可能", "from": "Rampage", "to": "Ramp up", "after": "上去的速", "source": "git:bc19257"}
 {"start": 1514.39, "pos": 5, "before": "為他那個", "from": "roaster", "to": "Roadster", "after": "", "source": "git:bc19257"}
 {"start": 1586.71, "pos": 3, "before": "未來的", "from": "負額", "to": "複合", "after": "成長率", "source": "git:bc19257"}
+{"start": 1830.69, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 2018.34, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大在前幾", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2140.62, "pos": 0, "before": "", "from": "谷來", "to": "股癌", "after": "的台中仔", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 2143.98, "pos": 4, "before": "一樣愛聽", "from": "谷來", "to": "股癌", "after": "的阿維說", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}

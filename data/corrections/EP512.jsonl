@@ -8,6 +8,7 @@
 {"start": 233.02, "pos": 23, "before": "覺得這個", "from": "Zipping", "to": "Zippin", "after": "公司是很", "source": "git:a4277a0"}
 {"start": 245.42, "pos": 6, "before": "我可以去", "from": "Hotfront", "to": "Hawthorne", "after": "看一下S", "source": "git:a4277a0"}
 {"start": 281.48, "pos": 39, "before": "以看一下", "from": "Hofron", "to": "Hawthorne", "after": "這邊的一", "source": "git:a4277a0"}
+{"start": 299.82, "pos": 59, "before": "l X ", "from": "Play", "to": "Plaid", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Play→Plaid"}
 {"start": 393.43, "pos": 27, "before": "你只要到", "from": "Hallfront", "to": "Hawthorne", "after": "這邊，", "source": "git:a4277a0"}
 {"start": 424.59, "pos": 27, "before": "來就像是", "from": "Sokka", "to": "塑膠", "after": "的樣子，", "source": "git:a4277a0"}
 {"start": 636.66, "pos": 2, "before": "所以", "from": "伊朗", "to": "Elon", "after": "他們一定", "source": "git:a4277a0"}
@@ -19,7 +20,9 @@
 {"start": 1174.43, "pos": 0, "before": "", "from": "灰", "to": "輝", "after": "達趕快去", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 1176.49, "pos": 7, "before": "是要去買", "from": "灰", "to": "輝", "after": "達的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 1344.62, "pos": 5, "before": "以比較偏", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 1529.45, "pos": 11, "before": "前面舉的", "from": "Marvel", "to": "Marvell", "after": "的例子，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1613.94, "pos": 7, "before": "得後面要", "from": "玩到", "to": "完蛋", "after": "，", "source": "git:a4277a0"}
+{"start": 2411.37, "pos": 19, "before": "票球晶晶", "from": "星", "to": "心", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "晶星科→晶心科"}
 {"start": 2728.49, "pos": 10, "before": "ne它的", "from": "Bone", "to": "BOM", "after": " Cos", "source": "git:a4277a0"}
 {"start": 2769.31, "pos": 7, "before": "去上什麼", "from": "FREDs", "to": "Threads", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDs→Threads"}
 {"start": 2788.31, "pos": 3, "before": "安打王", "from": "普隆", "to": "朴龍", "after": "澤，", "source": "git:a4277a0"}

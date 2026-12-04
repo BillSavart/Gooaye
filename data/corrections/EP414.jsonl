@@ -2,6 +2,7 @@
 {"start": 216.48, "pos": 13, "before": "能知道，", "from": "艾謝", "to": "愛榭", "after": "克啊，他", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 223.28, "pos": 1, "before": "那", "from": "艾謝", "to": "愛榭", "after": "克呢，他", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 232.28, "pos": 13, "before": "只要寫到", "from": "艾謝", "to": "愛榭", "after": "克，就是", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
+{"start": 446.62, "pos": 21, "before": "只要那隻", "from": "表弟", "to": "標的", "after": "連續漲兩", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 599.54, "pos": 16, "before": "身就地方", "from": "顯大", "to": "賢達", "after": "啦。", "source": "git:bc19257"}
 {"start": 618.77, "pos": 16, "before": "更長喔，", "from": "艾謝", "to": "愛榭", "after": "克。", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 717.15, "pos": 4, "before": "那我也聽", "from": "艾謝", "to": "愛榭", "after": "哥講說，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭"}
@@ -12,8 +13,11 @@
 {"start": 1421.47, "pos": 6, "before": "轉移在上", "from": "古極速", "to": "個集數", "after": "應該有跟", "source": "git:bc19257"}
 {"start": 1794.19, "pos": 0, "before": "", "from": "心碎小透", "to": "薪水小偷", "after": "的事情，", "source": "git:bc19257"}
 {"start": 1836.75, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1837.01, "pos": 8, "before": "推薦一個", "from": "福利聯", "to": "芙莉蓮", "after": "的合作商", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
+{"start": 1843.17, "pos": 0, "before": "", "from": "福利聯", "to": "芙莉蓮", "after": "的片頭，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 1864.53, "pos": 2, "before": "一些", "from": "職", "to": "紙", "after": "業的，", "source": "git:bc19257"}
 {"start": 2003.76, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2004.54, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "已念我嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2005.68, "pos": 1, "before": "嗨", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2013.86, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2070.76, "pos": 1, "before": "被", "from": "挨", "to": "癌", "after": "大影響，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -27,3 +31,5 @@
 {"start": 2687.15, "pos": 1, "before": "大", "from": "五", "to": "武", "after": "營好像拆", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 2688.31, "pos": 10, "before": "在屏東大", "from": "五", "to": "武", "after": "營訓練的", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 2795.27, "pos": 1, "before": "求", "from": "海", "to": "癌", "after": "大解惑感", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 3069.87, "pos": 7, "before": "策略都有", "from": "未", "to": "胃", "after": "納量，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 3071.47, "pos": 0, "before": "", "from": "未", "to": "胃", "after": "納量如果", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}

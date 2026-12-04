@@ -1,6 +1,8 @@
 {"start": 39.16, "pos": 14, "before": "立即享有", "from": "包", "to": "8", "after": "折獨家優", "source": "git:bc19257"}
 {"start": 387.24, "pos": 5, "before": "後做出了", "from": "RAC", "to": "RAG", "after": "", "source": "git:bc19257"}
 {"start": 388.84, "pos": 2, "before": "其實", "from": "RAC", "to": "RAG", "after": "就是有點", "source": "git:bc19257"}
+{"start": 417.96, "pos": 5, "before": "而不管是", "from": "RAC", "to": "RAG", "after": "或是em", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
+{"start": 510.44, "pos": 4, "before": "不然像是", "from": "Cloud", "to": "Claude", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 514.58, "pos": 2, "before": "像是", "from": "Mistro", "to": "Mistral", "after": "", "source": "git:bc19257"}
 {"start": 1048.17, "pos": 3, "before": "然後有", "from": "Mistralog", "to": "Mistral", "after": "", "source": "git:bc19257"}
 {"start": 1049.47, "pos": 1, "before": "有", "from": "Enthropic Cloud", "to": "Anthropic Claude", "after": " 3", "source": "git:bc19257"}
@@ -10,6 +12,7 @@
 {"start": 1797.03, "pos": 7, "before": "FII ", "from": "Ingresys", "to": "Ingrasys", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Ingresys→Ingrasys"}
 {"start": 1817.45, "pos": 5, "before": "部都是在", "from": "TSN", "to": "TSMC", "after": "這邊", "source": "git:bc19257"}
 {"start": 2296.52, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2375.05, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "諾亞一家", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2625.47, "pos": 2, "before": "拜託", "from": "愛", "to": "癌", "after": "大指點迷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2626.57, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2631.75, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大是要這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

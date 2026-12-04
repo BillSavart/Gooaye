@@ -1,4 +1,5 @@
 {"start": 45.1, "pos": 13, "before": "軟件連結", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或是在", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
+{"start": 45.1, "pos": 45, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 197.32, "pos": 15, "before": "辰老闆張", "from": "嘉", "to": "家", "after": "倫，", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 226.06, "pos": 3, "before": "然後張", "from": "嘉", "to": "家", "after": "倫或是何", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 374.67, "pos": 20, "before": "定程度的", "from": "封", "to": "風", "after": "控的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
@@ -28,6 +29,9 @@
 {"start": 1516.58, "pos": 0, "before": "", "from": "up", "to": "", "after": "的一個s", "source": "git:d43172a"}
 {"start": 1528.32, "pos": 17, "before": "net去", "from": "Skill up", "to": "Scale-up", "after": "的話，", "source": "git:d43172a"}
 {"start": 1530.78, "pos": 14, "before": "就要說是", "from": "Astra", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astra Labs→Astera Labs; Astra→Astera"}
+{"start": 1548.6, "pos": 28, "before": "看得到的", "from": "Cradle", "to": "Credo", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cradle→Credo"}
+{"start": 1554.66, "pos": 2, "before": "可是", "from": "Cradle", "to": "Credo", "after": "在昨天晚", "source": "qwen:qwen/qwen3.8-27b", "note": "Cradle→Credo"}
+{"start": 1563.32, "pos": 4, "before": "那你看到", "from": "Cradle", "to": "Credo", "after": "爆殺其實", "source": "qwen:qwen/qwen3.8-27b", "note": "Cradle→Credo"}
 {"start": 1566.08, "pos": 19, "before": "盤說不定", "from": "茂", "to": "貿", "after": "聯就要殺", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1570.38, "pos": 2, "before": "結果", "from": "茂", "to": "貿", "after": "聯是創新", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1571.32, "pos": 3, "before": "那當然", "from": "茂", "to": "貿", "after": "聯的創新", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}

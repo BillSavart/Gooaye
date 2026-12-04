@@ -1,6 +1,8 @@
 {"start": 15.36, "pos": 18, "before": "泰證券，", "from": "每", "to": "美", "after": "股ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 15.36, "pos": 3, "before": "別以為", "from": "付", "to": "複", "after": "委託手續", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託; 每股→美股"}
 {"start": 21.64, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股定期定", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 678.61, "pos": 164, "before": "，未來的", "from": "Kager", "to": "CAGR", "after": "可能還是", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
+{"start": 831.73, "pos": 51, "before": "，因為大", "from": "全職", "to": "權值", "after": "我本來想", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1160.47, "pos": 129, "before": "伺服器在", "from": "Bonecos", "to": "BOM cost", "after": "上面差不", "source": "git:bc19257"}
 {"start": 1190.45, "pos": 13, "before": "可能價格", "from": "Bonecos", "to": "BOM cost", "after": "變高大家", "source": "git:bc19257"}
 {"start": 1305.45, "pos": 11, "before": "馬遜這邊", "from": "Anna Perna", "to": "Annapurna", "after": "也是有大", "source": "git:bc19257"}

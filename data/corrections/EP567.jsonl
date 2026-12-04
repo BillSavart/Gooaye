@@ -1,4 +1,5 @@
 {"start": 11.0, "pos": 12, "before": "威脅防護", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:a4277a0"}
+{"start": 11.0, "pos": 58, "before": "討厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 910.49, "pos": 2, "before": "一些", "from": "智銀", "to": "自營", "after": "或是一些", "source": "git:a4277a0"}
 {"start": 960.85, "pos": 4, "before": "一些這種", "from": "Anapurna", "to": "Annapurna", "after": "的供應鏈", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
 {"start": 1175.66, "pos": 6, "before": "在臺系的", "from": "ODN", "to": "ODM", "after": "這邊是有", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM; ODN這→ODM這; ODN這邊→ODM這邊"}
@@ -7,16 +8,23 @@
 {"start": 1198.0, "pos": 16, "before": "AWS、", "from": "Anapurna", "to": "Annapurna", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
 {"start": 1231.64, "pos": 10, "before": "a它也是", "from": "BRACOM", "to": "Broadcom", "after": "的客戶之", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1234.38, "pos": 1, "before": "那", "from": "BRACOM", "to": "Broadcom", "after": "它可以拿", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
+{"start": 1234.38, "pos": 17, "before": "到的一個", "from": "Koas", "to": "CoWoS", "after": "片數呢。", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom; Koas→CoWoS"}
+{"start": 1239.56, "pos": 10, "before": "DIA的", "from": "Koas", "to": "CoWoS", "after": "片數呢。", "source": "qwen:qwen/qwen3.8-27b", "note": "Koas→CoWoS"}
 {"start": 1244.68, "pos": 7, "before": "如果今天", "from": "BRACOM", "to": "Broadcom", "after": "突然間去", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1254.6, "pos": 5, "before": "如果說在", "from": "BRACOM", "to": "Broadcom", "after": "這邊它是", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1269.14, "pos": 17, "before": "到看到在", "from": "BRACOM", "to": "Broadcom", "after": "這邊有去", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
+{"start": 1269.14, "pos": 30, "before": "邊有去做", "from": "Koas", "to": "CoWoS", "after": "一個上修", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom; Koas→CoWoS"}
 {"start": 1275.26, "pos": 4, "before": "那如果是", "from": "BRACOM", "to": "Broadcom", "after": "相關的客", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1293.98, "pos": 4, "before": "那以這個", "from": "BRACOM", "to": "Broadcom", "after": "的客戶來", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1335.4, "pos": 8, "before": "強調如果", "from": "BRACOM", "to": "Broadcom", "after": "沒有全面", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1359.72, "pos": 10, "before": "會遞演喔", "from": "BRACOM", "to": "Broadcom", "after": "客戶會遞", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1363.78, "pos": 4, "before": "那當然在", "from": "BRACOM", "to": "Broadcom", "after": "這邊他們", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1429.8, "pos": 3, "before": "或是說", "from": "ODN", "to": "ODM", "after": "這邊去選", "source": "git:a4277a0"}
+{"start": 1441.82, "pos": 13, "before": "ASE到", "from": "RAC", "to": "Rack", "after": "的組裝的", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 1505.04, "pos": 21, "before": "可以看到", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:a4277a0"}
+{"start": 1513.06, "pos": 16, "before": "要配一個", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
+{"start": 1544.96, "pos": 4, "before": "就像說以", "from": "萬", "to": "旺", "after": "宏的這個", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR; 萬宏→旺宏"}
+{"start": 1544.96, "pos": 9, "before": "宏的這個", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR; 萬宏→旺宏"}
 {"start": 1547.3, "pos": 5, "before": "者說他的", "from": "Re-only", "to": "Read-Only", "after": " Mem", "source": "git:a4277a0"}
 {"start": 1549.32, "pos": 2, "before": "他在", "from": "Lintang", "to": "任天堂", "after": "裡面他之", "source": "git:a4277a0"}
 {"start": 1611.52, "pos": 18, "before": "上手它的", "from": "COWAS", "to": "CoWoS", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 的COWAS→的CoWoS"}

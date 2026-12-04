@@ -12,6 +12,8 @@
 {"start": 1326.5, "pos": 8, "before": "裡面又以", "from": "紅街科跟文貌", "to": "宏捷科與穩懋", "after": "", "source": "git:bc19257"}
 {"start": 1329.34, "pos": 4, "before": "他是放在", "from": "on the way", "to": "Underweight", "after": "這邊", "source": "git:bc19257"}
 {"start": 1341.58, "pos": 7, "before": "紅街科跟", "from": "文貌", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
+{"start": 1341.58, "pos": 3, "before": "你就想", "from": "紅街", "to": "宏捷", "after": "科跟穩懋", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 紅街科→宏捷科"}
+{"start": 1351.08, "pos": 0, "before": "", "from": "紅街", "to": "宏捷", "after": "科其實在", "source": "qwen:qwen/qwen3.8-27b", "note": "紅街科→宏捷科"}
 {"start": 1354.84, "pos": 5, "before": "算是變成", "from": "文貌", "to": "穩懋", "after": "的局", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌的→穩懋的"}
 {"start": 1356.66, "pos": 2, "before": "因為", "from": "文貌", "to": "穩懋", "after": "產能會開", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1358.2, "pos": 2, "before": "但是", "from": "文貌", "to": "穩懋", "after": "目前的營", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 是文貌→是穩懋"}

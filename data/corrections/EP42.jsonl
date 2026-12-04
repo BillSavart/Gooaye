@@ -1,5 +1,9 @@
 {"start": 218.58, "pos": 1, "before": "那", "from": "Transparting", "to": "Trainspotting", "after": "其實也差", "source": "git:bc19257"}
+{"start": 325.01, "pos": 5, "before": "其實從我", "from": "古來", "to": "股癌", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 325.83, "pos": 1, "before": "我", "from": "古來", "to": "股癌", "after": "是一年前", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 333.19, "pos": 4, "before": "就是元大", "from": "元有正惡", "to": "原油正2", "after": "這個。", "source": "git:bc19257"}
+{"start": 350.39, "pos": 5, "before": "者是說正", "from": "惡", "to": "二", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 417.21, "pos": 1, "before": "從", "from": "淨", "to": "近", "after": "月轉到原", "source": "qwen:qwen/qwen3.8-27b", "note": "淨月→近月"}
 {"start": 423.19, "pos": 0, "before": "", "from": "淨", "to": "近", "after": "月期貨呢", "source": "git:bc19257"}
 {"start": 433.57, "pos": 3, "before": "他是跟", "from": "淨", "to": "近", "after": "月期貨。", "source": "git:bc19257"}
 {"start": 438.69, "pos": 8, "before": "把他轉成", "from": "原", "to": "遠", "after": "月期貨。", "source": "git:bc19257"}

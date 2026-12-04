@@ -1,4 +1,12 @@
+{"start": 0.0, "pos": 18, "before": "集節目由", "from": "棉", "to": "眠", "after": "豆腐贊助", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
+{"start": 3.14, "pos": 0, "before": "", "from": "棉", "to": "眠", "after": "豆腐是國", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 46.54, "pos": 9, "before": "是特製的", "from": "竹尾", "to": "主委", "after": "芝麻，有", "source": "git:bc19257"}
+{"start": 69.78, "pos": 51, "before": "or就是", "from": "綿", "to": "眠", "after": "豆腐。", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
+{"start": 77.32, "pos": 23, "before": "的聽眾對", "from": "綿", "to": "眠", "after": "豆腐一定", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
+{"start": 77.32, "pos": 33, "before": "不陌生，", "from": "綿", "to": "眠", "after": "豆腐算是", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
+{"start": 93.36, "pos": 3, "before": "那因為", "from": "綿", "to": "眠", "after": "豆腐的廣", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
+{"start": 113.54, "pos": 7, "before": "一開始像", "from": "綿", "to": "眠", "after": "豆腐這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
+{"start": 123.0, "pos": 34, "before": "成長了，", "from": "綿", "to": "眠", "after": "豆腐也成", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
 {"start": 198.3, "pos": 4, "before": "從本來的", "from": "Mekadubber", "to": "Mecca dauber", "after": "", "source": "git:bc19257"}
 {"start": 706.08, "pos": 2, "before": "買個", "from": "Dale", "to": "Dell", "after": "", "source": "git:bc19257"}
 {"start": 708.14, "pos": 2, "before": "買個", "from": "FarberNet", "to": "Fabrinet", "after": "", "source": "git:bc19257"}
@@ -10,6 +18,7 @@
 {"start": 842.18, "pos": 4, "before": "你有十股", "from": "回答", "to": "輝達", "after": "", "source": "git:bc19257"}
 {"start": 843.14, "pos": 6, "before": "你的一股", "from": "回答", "to": "輝達", "after": "", "source": "git:bc19257"}
 {"start": 1118.47, "pos": 7, "before": "ace ", "from": "Harper", "to": "Hopper", "after": "", "source": "git:bc19257"}
+{"start": 1202.3, "pos": 3, "before": "一個是", "from": "FabricNet", "to": "Fabrinet", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "FabricNet→Fabrinet"}
 {"start": 1425.62, "pos": 5, "before": "該也不是", "from": "Quadcon", "to": "Qualcomm", "after": "那個", "source": "git:bc19257"}
 {"start": 1426.76, "pos": 2, "before": "因為", "from": "Quadcon", "to": "Qualcomm", "after": "的AIP", "source": "git:bc19257"}
 {"start": 1447.14, "pos": 3, "before": "AI的", "from": "肋骨", "to": "類股", "after": "還是持續", "source": "git:bc19257"}

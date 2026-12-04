@@ -1,7 +1,10 @@
 {"start": 0.05, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌，我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 45.83, "pos": 31, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
+{"start": 45.83, "pos": 50, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 164.13, "pos": 1, "before": "跟", "from": "Grak", "to": "Grok", "after": "的這個，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
 {"start": 475.99, "pos": 10, "before": "一些小鬼", "from": "谷", "to": "股", "after": "的組合，", "source": "git:d43172a"}
+{"start": 718.15, "pos": 12, "before": "本上像是", "from": "未", "to": "胃", "after": "納量無限", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 732.43, "pos": 11, "before": "一些這個", "from": "未", "to": "胃", "after": "納量的一", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1159.16, "pos": 6, "before": "是在小鬼", "from": "谷", "to": "股", "after": "這邊呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1162.18, "pos": 7, "before": "往的小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1501.79, "pos": 5, "before": "個今年小", "from": "股", "to": "鬼", "after": "股的表現", "source": "git:d43172a"}
@@ -9,6 +12,7 @@
 {"start": 1625.63, "pos": 4, "before": "在這個小", "from": "哥哥", "to": "鬼股", "after": "部分呢，", "source": "git:d43172a"}
 {"start": 1817.75, "pos": 2, "before": "我是", "from": "來", "to": "癌", "after": "大多年的", "source": "git:d43172a"}
 {"start": 1844.27, "pos": 3, "before": "那祝福", "from": "來", "to": "癌", "after": "大家聖誕", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1847.35, "pos": 12, "before": "家和萬事", "from": "心", "to": "興", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "事心→世芯"}
 {"start": 1852.99, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "git:d43172a"}
 {"start": 1853.57, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": "每週三六", "source": "git:d43172a"}
 {"start": 1858.33, "pos": 3, "before": "心喜歡", "from": "Aida", "to": "癌大", "after": "的無私分", "source": "git:d43172a"}
@@ -17,6 +21,7 @@
 {"start": 1919.32, "pos": 2, "before": "也祝", "from": "Aida", "to": "癌大", "after": "一家以及", "source": "git:d43172a"}
 {"start": 1937.02, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "git:d43172a"}
 {"start": 1975.1, "pos": 8, "before": "的聽眾跟", "from": "Aida", "to": "癌大", "after": "一家平安", "source": "git:d43172a"}
+{"start": 2249.88, "pos": 3, "before": "因為她", "from": "秋口", "to": "Choco", "after": "的東西她", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2925.61, "pos": 12, "before": "OW就是", "from": "Web on Web", "to": "WoW", "after": ",", "source": "git:d43172a"}
 {"start": 2949.67, "pos": 8, "before": "會進展到", "from": "CoreOS L", "to": "CoWoS-L", "after": ",", "source": "git:d43172a"}
 {"start": 2960.11, "pos": 5, "before": "要說跑去", "from": "Spill", "to": "SPIL", "after": "的話，", "source": "git:d43172a"}

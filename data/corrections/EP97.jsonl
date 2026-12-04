@@ -10,6 +10,8 @@
 {"start": 753.09, "pos": 7, "before": "要看他的", "from": "Pushing", "to": "Pershing", "after": " Squ", "source": "git:bc19257"}
 {"start": 753.09, "pos": 23, "before": "are ", "from": "Tonti", "to": "Tontine", "after": ",", "source": "git:bc19257"}
 {"start": 793.11, "pos": 6, "before": "問說那你", "from": "Discovery", "to": "Discover", "after": "哪時候要", "source": "git:bc19257"}
+{"start": 1072.3, "pos": 12, "before": "肯定像是", "from": "PointHub", "to": "Pornhub", "after": "這個做法", "source": "qwen:qwen/qwen3.8-27b", "note": "PointHub→Pornhub"}
+{"start": 1090.1, "pos": 9, "before": "可能會從", "from": "PointHub", "to": "Pornhub", "after": "慢慢的去", "source": "qwen:qwen/qwen3.8-27b", "note": "PointHub→Pornhub"}
 {"start": 1121.6, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大拜託不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1138.66, "pos": 12, "before": "美美的海", "from": "闊魚", "to": "蛞蝓", "after": "嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "闊魚→蛞蝓"}
 {"start": 1143.94, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大古海明", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,6 +32,7 @@
 {"start": 2102.51, "pos": 6, "before": "生日希望", "from": "挨", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2105.01, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2117.31, "pos": 17, "before": "out給", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2152.23, "pos": 6, "before": "吹最近看", "from": "古來", "to": "股癌", "after": "學到很多", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2174.55, "pos": 3, "before": "先不謝", "from": "AIDA", "to": "癌大", "after": "了，", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大"}
 {"start": 2176.07, "pos": 3, "before": "跑來怪", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2176.87, "pos": 4, "before": "只是感謝", "from": "AIDA", "to": "癌大", "after": "的陪伴吹", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}

@@ -7,8 +7,12 @@
 {"start": 766.84, "pos": 2, "before": "去做", "from": "HPM", "to": "HBM", "after": "的一個堆", "source": "qwen:qwen/qwen3.8-27b", "note": "HPM→HBM"}
 {"start": 781.7, "pos": 0, "before": "", "from": "HPM", "to": "HBM", "after": "持續的供", "source": "qwen:qwen/qwen3.8-27b", "note": "HPM→HBM"}
 {"start": 797.46, "pos": 10, "before": "最強勁的", "from": "HPM", "to": "HBM", "after": "相關的東", "source": "qwen:qwen/qwen3.8-27b", "note": "HPM→HBM; 的HPM→的HBM"}
+{"start": 806.76, "pos": 1, "before": "在", "from": "Nord", "to": "NOR", "after": "這邊我們", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 810.88, "pos": 13, "before": "起當年的", "from": "源泰", "to": "元太", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
 {"start": 813.36, "pos": 2, "before": "因為", "from": "源泰", "to": "元太", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
+{"start": 822.22, "pos": 2, "before": "所以", "from": "Nord", "to": "NOR", "after": "也是在去", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
+{"start": 849.34, "pos": 2, "before": "所以", "from": "Nord", "to": "NOR", "after": "也有可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
+{"start": 881.7, "pos": 4, "before": "除了這個", "from": "Nord", "to": "NOR", "after": "以外，", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 1008.74, "pos": 12, "before": "在做碳化", "from": "系", "to": "矽", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
 {"start": 1011.44, "pos": 6, "before": "是漢磊、", "from": "家", "to": "嘉", "after": "晶，", "source": "qwen:qwen/qwen3.8-27b", "note": "家晶→嘉晶"}
 {"start": 1021.7, "pos": 9, "before": "會用碳化", "from": "系", "to": "矽", "after": "的這個W", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
@@ -25,6 +29,9 @@
 {"start": 1138.45, "pos": 9, "before": "就是碳化", "from": "系", "to": "矽", "after": "的族群大", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
 {"start": 1142.73, "pos": 7, "before": "看到那個", "from": "SAMCO", "to": "SEMCO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SAMCO→SEMCO"}
 {"start": 1148.91, "pos": 6, "before": "來是碳化", "from": "系", "to": "矽", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
+{"start": 1357.25, "pos": 9, "before": "一招是用", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1372.21, "pos": 8, "before": "著把這個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1392.55, "pos": 4, "before": "然後或是", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1420.91, "pos": 19, "before": "一個進攻", "from": "率可以", "to": "綠K", "after": "，", "source": "git:a4277a0"}
 {"start": 1759.45, "pos": 1, "before": "嗨", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1798.61, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大五年多", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -32,6 +39,7 @@
 {"start": 1821.67, "pos": 3, "before": "推薦給", "from": "愛", "to": "癌", "after": "大和各位", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2113.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大家迎來", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2119.28, "pos": 7, "before": "的是覺得", "from": "挨", "to": "癌", "after": "大的口條", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2122.06, "pos": 1, "before": "從", "from": "綿", "to": "眠", "after": "豆腐開始", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
 {"start": 2126.58, "pos": 2, "before": "那祝", "from": "挨", "to": "癌", "after": "大績效長", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2128.46, "pos": 2, "before": "也請", "from": "挨", "to": "癌", "after": "大祝9月", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2260.54, "pos": 3, "before": "你要做", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
@@ -45,6 +53,7 @@
 {"start": 2514.84, "pos": 4, "before": "那最後再", "from": "來", "to": "癌", "after": "大家，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2521.82, "pos": 1, "before": "是", "from": "志", "to": "智", "after": "邦嗎，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 2524.13, "pos": 3, "before": "應該是", "from": "志", "to": "智", "after": "邦，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
+{"start": 2546.73, "pos": 1, "before": "祝", "from": "古來", "to": "股癌", "after": "聽眾們平", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2658.5, "pos": 5, "before": "0月3號", "from": "失", "to": "這", "after": "日，", "source": "git:a4277a0"}
 {"start": 2905.52, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2913.88, "pos": 0, "before": "", "from": "金", "to": "晶", "after": "華酒店老", "source": "qwen:qwen/qwen3.8-27b", "note": "金華→晶華"}

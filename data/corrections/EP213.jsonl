@@ -1,20 +1,28 @@
 {"start": 654.88, "pos": 0, "before": "", "from": "SARS", "to": "、SaaS", "after": "", "source": "git:bc19257"}
+{"start": 698.4, "pos": 5, "before": "灣的三大", "from": "全職", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 766.84, "pos": 9, "before": "公司環球", "from": "金", "to": "晶", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 771.36, "pos": 8, "before": "變德國的", "from": "Celtronic", "to": "Siltronic", "after": "", "source": "git:bc19257"}
 {"start": 773.22, "pos": 3, "before": "他去變", "from": "矽", "to": "世", "after": "創", "source": "git:bc19257"}
 {"start": 781.24, "pos": 6, "before": "本身環球", "from": "金", "to": "晶", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
+{"start": 791.74, "pos": 4, "before": "就是碳化", "from": "錫", "to": "矽", "after": "的基板的", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化錫→碳化矽"}
 {"start": 799.72, "pos": 2, "before": "然後", "from": "IIVI", "to": "II-VI", "after": "這家公司", "source": "git:bc19257"}
 {"start": 819.4, "pos": 7, "before": "說他並的", "from": "Celtronic", "to": "Siltronic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Celtronic→Siltronic; 的Celtronic→的Siltronic"}
+{"start": 838.52, "pos": 8, "before": "買的大型", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 840.56, "pos": 2, "before": "環球", "from": "金", "to": "晶", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 869.35, "pos": 2, "before": "根據", "from": "Tranforce", "to": "TrendForce", "after": "的調查", "source": "git:bc19257"}
 {"start": 893.23, "pos": 5, "before": "來就是華", "from": "為", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 893.93, "pos": 0, "before": "", "from": "華興", "to": "新", "after": "科華興科", "source": "git:bc19257"}
+{"start": 893.93, "pos": 3, "before": "新科華", "from": "興", "to": "新", "after": "科佔比差", "source": "qwen:qwen/qwen3.8-27b", "note": "華興科→華新科"}
+{"start": 896.17, "pos": 1, "before": "華", "from": "興", "to": "新", "after": "科稍微小", "source": "qwen:qwen/qwen3.8-27b", "note": "華興科→華新科"}
 {"start": 949.01, "pos": 4, "before": "像是安森", "from": "妹", "to": "美", "after": "", "source": "git:bc19257"}
 {"start": 950.15, "pos": 2, "before": "英飛", "from": "林", "to": "凌", "after": "", "source": "git:bc19257"}
 {"start": 950.75, "pos": 4, "before": "然後恩智", "from": "普", "to": "浦", "after": "", "source": "git:bc19257"}
+{"start": 1016.17, "pos": 4, "before": "這個碳化", "from": "錫", "to": "矽", "after": "的逆變器", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化錫→碳化矽"}
 {"start": 1027.67, "pos": 4, "before": "跟這個光", "from": "打", "to": "達", "after": "一樣", "source": "git:bc19257"}
 {"start": 1043.95, "pos": 7, "before": "zon的", "from": "Kyper", "to": "Kuiper", "after": " Sys", "source": "git:bc19257"}
+{"start": 1118.65, "pos": 11, "before": "M叫做富", "from": "彩", "to": "采", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "富彩→富采"}
 {"start": 1138.59, "pos": 3, "before": "所以富", "from": "彩", "to": "采", "after": "它還是有", "source": "git:bc19257"}
+{"start": 1141.13, "pos": 3, "before": "那說富", "from": "彩", "to": "采", "after": "之外", "source": "qwen:qwen/qwen3.8-27b", "note": "富彩→富采"}
 {"start": 1146.21, "pos": 10, "before": "備的惠特", "from": "酒園", "to": "、久元", "after": "", "source": "git:bc19257"}
 {"start": 1168.59, "pos": 12, "before": "在ZN的", "from": "平", "to": "蘋", "after": "概股", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1176.51, "pos": 7, "before": "覺得整個", "from": "平", "to": "蘋", "after": "概股都是", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
@@ -44,6 +52,7 @@
 {"start": 1906.49, "pos": 0, "before": "", "from": "機器", "to": "基期", "after": "這種東西", "source": "git:bc19257"}
 {"start": 1971.33, "pos": 3, "before": "如果算", "from": "42023 ", "to": "forward 2023、", "after": "2024", "source": "git:bc19257"}
 {"start": 2074.47, "pos": 0, "before": "", "from": "打抗", "to": "達康", "after": "泡沫", "source": "git:bc19257"}
+{"start": 2084.63, "pos": 1, "before": "就", "from": "打抗", "to": "達康", "after": "泡沫是", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 2204.15, "pos": 2, "before": "謝孟", "from": "宮", "to": "恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
 {"start": 2209.19, "pos": 2, "before": "先跟", "from": "愛", "to": "癌", "after": "大拜個早", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2213.87, "pos": 4, "before": "那可以找", "from": "愛", "to": "癌", "after": "大注射", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

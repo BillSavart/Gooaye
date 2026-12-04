@@ -18,6 +18,7 @@
 {"start": 1624.26, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "怎麼想，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1637.4, "pos": 6, "before": "說想聽聽", "from": "AIDA", "to": "癌大", "after": "對奇蹟中", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 1637.4, "pos": 12, "before": "對奇蹟中", "from": "壘", "to": "磊", "after": "這類網通", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; 中壘→中磊"}
+{"start": 1637.4, "pos": 9, "before": "聽癌大對", "from": "奇蹟", "to": "啟碁", "after": "中磊這類", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; 中壘→中磊; 奇蹟→啟碁"}
 {"start": 1653.54, "pos": 3, "before": "想聽聽", "from": "AIDA", "to": "癌大", "after": "對這個族", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 1658.54, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對這些有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 1688.82, "pos": 2, "before": "像是", "from": "Cross-Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}

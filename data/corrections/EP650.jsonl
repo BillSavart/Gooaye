@@ -11,6 +11,8 @@
 {"start": 544.0, "pos": 25, "before": "也相信烏", "from": "鴉", "to": "俄", "after": "戰爭不會", "source": "git:d43172a"}
 {"start": 549.82, "pos": 18, "before": "有猜對烏", "from": "鴉", "to": "俄", "after": "戰爭打不", "source": "git:d43172a"}
 {"start": 645.78, "pos": 0, "before": "", "from": "佳", "to": "嘉", "after": "澤他就是", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
+{"start": 772.06, "pos": 9, "before": "今天走到", "from": "Gentic", "to": "Agentic", "after": " AI去", "source": "qwen:qwen/qwen3.8-27b", "note": "Gentic AI→Agentic"}
+{"start": 806.7, "pos": 21, "before": "論或是說", "from": "Gentic", "to": "Agentic", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Gentic AI→Agentic"}
 {"start": 851.48, "pos": 7, "before": "來是什麼", "from": "ESSD", "to": "eSSD", "after": "", "source": "git:d43172a"}
 {"start": 853.1, "pos": 5, "before": "果沒想到", "from": "CSSD", "to": "cSSD", "after": "可能在某", "source": "git:d43172a"}
 {"start": 853.1, "pos": 30, "before": "後是超越", "from": "ESSD", "to": "eSSD", "after": "", "source": "git:d43172a"}
@@ -31,8 +33,10 @@
 {"start": 1314.43, "pos": 18, "before": "鋁電或說", "from": "彈", "to": "鉭", "after": "電相關的", "source": "git:d43172a"}
 {"start": 1473.45, "pos": 23, "before": "談店或是", "from": "旅店", "to": "鋁電", "after": "都是有機", "source": "git:d43172a"}
 {"start": 1473.45, "pos": 32, "before": "機會會被", "from": "MLCG", "to": "MLCC", "after": "", "source": "git:d43172a"}
+{"start": 1577.25, "pos": 22, "before": "看到這個", "from": "旅店", "to": "鋁電", "after": "的價格", "source": "qwen:qwen/qwen3.8-27b", "note": "旅店→鋁電"}
 {"start": 1621.43, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有被取過", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1627.18, "pos": 27, "before": "笑那請問", "from": "AIDA", "to": "癌大", "after": "如果是你", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2203.35, "pos": 6, "before": "節目就是", "from": "古來", "to": "股癌", "after": "認證的邊", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2232.31, "pos": 12, "before": "只想聽聽", "from": "AIDA", "to": "癌大", "after": "提點這種", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2290.21, "pos": 26, "before": "注意到像", "from": "Inpinch", "to": "Impinj", "after": "表現好", "source": "git:d43172a"}
 {"start": 2546.71, "pos": 3, "before": "那想聽", "from": "來", "to": "癌", "after": "大家用當", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -40,4 +44,6 @@
 {"start": 2628.26, "pos": 6, "before": "知道你的", "from": "Dongo", "to": "Dongle", "after": "可能是用", "source": "git:d43172a"}
 {"start": 2720.38, "pos": 0, "before": "", "from": "瓶蓋", "to": "蘋概", "after": "鼓的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 2720.38, "pos": 2, "before": "蘋概", "from": "鼓", "to": "股", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概; 蘋概鼓→蘋概股"}
+{"start": 2741.42, "pos": 3, "before": "亂買法", "from": "輪", "to": "人", "after": "亂買", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 2863.08, "pos": 6, "before": "或是說像", "from": "Marvel", "to": "Marvell", "after": "的後段那", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2981.3, "pos": 0, "before": "", "from": "卡山卓者", "to": "Cassandra", "after": "我就注意", "source": "git:d43172a"}

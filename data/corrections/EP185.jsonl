@@ -5,6 +5,7 @@
 {"start": 205.62, "pos": 15, "before": "定自己的", "from": "pronounce", "to": "pronouns", "after": "是什麼", "source": "git:bc19257"}
 {"start": 210.6, "pos": 3, "before": "我要當", "from": "lay", "to": "they", "after": "", "source": "git:bc19257"}
 {"start": 241.94, "pos": 4, "before": "不過其實", "from": "王菲", "to": "網飛", "after": "她的選擇", "source": "git:bc19257"}
+{"start": 255.66, "pos": 8, "before": "來看一下", "from": "王菲", "to": "網飛", "after": "的第三季", "source": "qwen:qwen/qwen3.8-27b", "note": "王菲→網飛"}
 {"start": 259.16, "pos": 9, "before": "4.81", "from": "", "to": " 億美元", "after": "%", "source": "git:bc19257"}
 {"start": 260.76, "pos": 3, "before": "那這是", "from": "切屏的fact set", "to": "貼齊 FactSet", "after": "的分析師", "source": "git:bc19257"}
 {"start": 592.68, "pos": 2, "before": "就像", "from": "Crossstrike", "to": "CrowdStrike", "after": "開一個財", "source": "git:bc19257"}
@@ -12,17 +13,22 @@
 {"start": 766.02, "pos": 1, "before": "《", "from": "鹿", "to": "陸", "after": "行之》", "source": "git:bc19257"}
 {"start": 865.0, "pos": 2, "before": "就是", "from": "Patrick Singer", "to": "Pat Gelsinger", "after": "", "source": "git:bc19257"}
 {"start": 957.58, "pos": 6, "before": "去比一下", "from": "Invidia", "to": "NVIDIA", "after": "", "source": "git:bc19257"}
+{"start": 1048.98, "pos": 9, "before": "oid ", "from": "相朔", "to": "祥碩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "相朔→祥碩"}
+{"start": 1050.66, "pos": 1, "before": "創", "from": "偉", "to": "惟", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "創偉→創惟"}
 {"start": 1079.0, "pos": 2, "before": "可能", "from": "平", "to": "蘋", "after": "概股的表", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1083.06, "pos": 0, "before": "", "from": "平", "to": "蘋", "after": "概股像過", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1153.52, "pos": 11, "before": "看到一些", "from": "平", "to": "蘋", "after": "概股", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1203.98, "pos": 5, "before": "是要多聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1206.46, "pos": 2, "before": "學習", "from": "來", "to": "癌", "after": "大的批判", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1212.06, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的觀點是", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1283.56, "pos": 2, "before": "什麼", "from": "宜天", "to": "倚天 ", "after": "710晶", "source": "git:bc19257"}
 {"start": 1283.56, "pos": 8, "before": " 710", "from": "", "to": " ", "after": "晶片", "source": "git:bc19257"}
+{"start": 1684.62, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的大家你", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1708.72, "pos": 2, "before": "房貸", "from": "受", "to": "壽", "after": "險一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 1709.72, "pos": 5, "before": "其實房貸", "from": "受", "to": "壽", "after": "險", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 1804.22, "pos": 3, "before": "那感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1805.24, "pos": 4, "before": "最後祝福", "from": "挨", "to": "癌", "after": "大夫人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1806.88, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "跟小朋友", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1933.7, "pos": 3, "before": "廣宇 ", "from": "紅", "to": "鴻", "after": "準 然後", "source": "git:bc19257"}
 {"start": 1938.18, "pos": 4, "before": "就我們講", "from": "紅", "to": "鴻", "after": "準", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
 {"start": 1939.48, "pos": 2, "before": "其實", "from": "紅", "to": "鴻", "after": "準就是", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}

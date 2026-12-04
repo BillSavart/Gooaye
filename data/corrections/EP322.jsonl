@@ -8,6 +8,7 @@
 {"start": 1052.57, "pos": 2, "before": "就是", "from": "Intel", "to": "Internet", "after": " Exp", "source": "git:bc19257"}
 {"start": 1313.24, "pos": 9, "before": "在目前的", "from": "CheckGPT", "to": "ChatGPT", "after": "上面沒有", "source": "git:bc19257"}
 {"start": 1359.44, "pos": 3, "before": "其實在", "from": "Age", "to": "Edge", "after": " AI的", "source": "git:bc19257"}
+{"start": 1390.76, "pos": 2, "before": "然後", "from": "Age", "to": "Edge", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1422.4, "pos": 9, "before": "又出了像", "from": "Iran", "to": "iRent ", "after": "事件，", "source": "git:bc19257"}
 {"start": 1550.72, "pos": 2, "before": "當然", "from": "CrossTrack", "to": "CrowdStrike", "after": "我們都已", "source": "git:bc19257"}
 {"start": 1563.94, "pos": 0, "before": "", "from": "Paulo Auto", "to": "Palo Alto", "after": " Net", "source": "git:bc19257"}
@@ -19,6 +20,7 @@
 {"start": 1868.21, "pos": 2, "before": "你說", "from": "哈蘭頂", "to": "Hard Landing", "after": "硬著陸就", "source": "git:bc19257"}
 {"start": 1977.22, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1990.88, "pos": 4, "before": "另外想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1991.96, "pos": 10, "before": "擇權來做", "from": "trading", "to": "trailing", "after": " sto", "source": "qwen:qwen/qwen3.8-27b", "note": "trading→trailing"}
 {"start": 1997.5, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2132.06, "pos": 8, "before": "意到它的", "from": "銀行", "to": "隱含", "after": "波動率是", "source": "git:bc19257"}
 {"start": 2135.34, "pos": 11, "before": "做一個雙", "from": "敗", "to": "買", "after": "，", "source": "git:bc19257"}
@@ -38,5 +40,7 @@
 {"start": 2352.42, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "是怎麼問", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2359.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2577.25, "pos": 9, "before": "差別就是", "from": "未", "to": "胃", "after": "納量，", "source": "git:bc19257"}
+{"start": 2579.31, "pos": 3, "before": "所謂的", "from": "未", "to": "胃", "after": "納量就是", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 2600.41, "pos": 8, "before": "可能是有", "from": "未", "to": "胃", "after": "納量的限", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2733.19, "pos": 4, "before": "那個跟蒙", "from": "哥", "to": "格", "after": "一樣，", "source": "git:bc19257"}
 {"start": 2833.64, "pos": 2, "before": "請教", "from": "來", "to": "癌", "after": "大家有何", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

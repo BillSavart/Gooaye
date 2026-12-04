@@ -4,10 +4,12 @@
 {"start": 773.76, "pos": 10, "before": "居然說以", "from": "新覆", "to": "興富", "after": "發來講，", "source": "git:bc19257"}
 {"start": 783.4, "pos": 2, "before": "因為", "from": "現代零", "to": "限貸令", "after": "雖然後面", "source": "git:bc19257"}
 {"start": 959.95, "pos": 11, "before": "較偏向說", "from": "架頭", "to": "價投", "after": "的角度在", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
+{"start": 991.15, "pos": 15, "before": "要去做合", "from": "幣", "to": "併", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "合幣→合併"}
 {"start": 1067.92, "pos": 0, "before": "", "from": "GB200DN", "to": "GB200 Delay", "after": "的一個狀", "source": "git:bc19257"}
 {"start": 1105.28, "pos": 6, "before": "目前可能", "from": "回答", "to": "輝達", "after": "這邊，", "source": "git:bc19257"}
 {"start": 1141.24, "pos": 6, "before": "你要知道", "from": "回答", "to": "輝達", "after": "Trad", "source": "git:bc19257"}
 {"start": 1161.26, "pos": 1, "before": "他", "from": "回答", "to": "輝達", "after": "所吃掉大", "source": "git:bc19257"}
+{"start": 1188.28, "pos": 2, "before": "只是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1376.0, "pos": 2, "before": "欸，", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1378.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大覺得臺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1388.81, "pos": 4, "before": "但想不起", "from": "挨", "to": "癌", "after": "大會被卡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -23,6 +25,7 @@
 {"start": 2188.4, "pos": 0, "before": "", "from": "idea", "to": "癌大", "after": "你好，", "source": "git:bc19257"}
 {"start": 2717.32, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2775.94, "pos": 8, "before": "人認為說", "from": "Cloud", "to": "Claude", "after": "是比較好", "source": "git:bc19257"}
+{"start": 2779.1, "pos": 11, "before": "用比較多", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 2804.26, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2820.34, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝他", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2823.56, "pos": 2, "before": "也祝", "from": "AIDA", "to": "癌大", "after": "一切順心", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

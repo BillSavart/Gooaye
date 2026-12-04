@@ -29,6 +29,7 @@
 {"start": 1795.58, "pos": 0, "before": "", "from": "離人", "to": "理論", "after": "上如果可", "source": "git:bc19257"}
 {"start": 1924.48, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大家對於", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2063.93, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2065.77, "pos": 19, "before": "或股票期", "from": "或", "to": "貨", "after": "還是單純", "source": "qwen:qwen/qwen3.8-27b", "note": "股票期或→股票期貨"}
 {"start": 2069.67, "pos": 4, "before": "你對股市", "from": "迷", "to": "名", "after": "人菲比斯", "source": "git:bc19257"}
 {"start": 2132.63, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2146.03, "pos": 6, "before": "我很喜歡", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -37,12 +38,15 @@
 {"start": 2365.74, "pos": 3, "before": "是奇異", "from": "說事", "to": "碩士", "after": "嗎？", "source": "git:bc19257"}
 {"start": 2442.53, "pos": 5, "before": "後做更多", "from": "assets", "to": " ASIC ", "after": "之類的，", "source": "git:bc19257"}
 {"start": 2550.99, "pos": 2, "before": "你說", "from": "偽", "to": "緯", "after": "創他前面", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 2553.37, "pos": 7, "before": "在他也有", "from": "DAO", "to": "Dell", "after": "的單嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
 {"start": 2597.0, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2697.94, "pos": 6, "before": "面一位水", "from": "衣部", "to": "伊布", "after": "專家，", "source": "git:bc19257"}
 {"start": 2700.04, "pos": 2, "before": "他說", "from": "衣部", "to": "伊布", "after": "，", "source": "git:bc19257"}
 {"start": 2757.67, "pos": 9, "before": "個南部的", "from": "船", "to": "傳", "after": "產上班，", "source": "git:bc19257"}
 {"start": 2902.06, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大生存學", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2926.02, "pos": 2, "before": "仿效", "from": "骨牌", "to": "股癌", "after": "當一臺A", "source": "git:bc19257"}
+{"start": 2928.92, "pos": 2, "before": "謝謝", "from": "骨牌", "to": "股癌", "after": "散播歡樂", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2959.18, "pos": 9, "before": "禮物就是", "from": "骨牌", "to": "股癌", "after": "的祝福，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
 {"start": 2966.92, "pos": 4, "before": "都一起聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "git:bc19257"}
 {"start": 2972.8, "pos": 3, "before": "開始聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "git:bc19257"}
+{"start": 2977.88, "pos": 1, "before": "聽", "from": "骨牌", "to": "股癌", "after": "兩年多，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

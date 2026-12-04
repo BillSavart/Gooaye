@@ -1,3 +1,4 @@
+{"start": 23.76, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat"}
 {"start": 437.1, "pos": 116, "before": "s，他的", "from": "NIMH", "to": "NVIDIA NIM", "after": "，然後以", "source": "git:bc19257"}
 {"start": 467.1, "pos": 125, "before": "RTX ", "from": "Insight", "to": "Inside", "after": "，也就是", "source": "git:bc19257"}
 {"start": 574.81, "pos": 15, "before": "e，像是", "from": "Ana Perna", "to": "Annapurna Labs", "after": "，然後可", "source": "git:bc19257"}
@@ -19,6 +20,7 @@
 {"start": 1863.83, "pos": 1, "before": "啟", "from": "機", "to": "碁", "after": "這種已經", "source": "git:bc19257"}
 {"start": 1865.69, "pos": 5, "before": "是去選中", "from": "壘", "to": "磊", "after": "也不錯，", "source": "git:bc19257"}
 {"start": 1951.66, "pos": 5, "before": "奇蹟跟中", "from": "壘", "to": "磊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
+{"start": 1951.66, "pos": 1, "before": "那", "from": "奇蹟", "to": "啟碁", "after": "跟中磊，", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊; 奇蹟→啟碁"}
 {"start": 1958.22, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大愛，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1958.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大知道八", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1982.12, "pos": 3, "before": "老公愛", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

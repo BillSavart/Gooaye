@@ -1,4 +1,5 @@
 {"start": 40.24, "pos": 57, "before": "200，", "from": "骨骸", "to": "股癌", "after": "聽眾點擊", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 998.95, "pos": 7, "before": "那時候的", "from": "臺子", "to": "台指", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1424.22, "pos": 3, "before": "你不要", "from": "", "to": "，", "after": "別人的股", "source": "git:bc19257"}
 {"start": 1424.22, "pos": 6, "before": "要，別人", "from": "的股票", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 1425.04, "pos": 0, "before": "", "from": "你們", "to": "", "after": "都要", "source": "git:bc19257"}
@@ -21,6 +22,7 @@
 {"start": 2812.35, "pos": 6, "before": "癌大也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3018.89, "pos": 4, "before": "條哥請教", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3030.95, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會講他", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3030.95, "pos": 7, "before": "講他列入", "from": "4P", "to": "Forward P/E", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E; 愛大→癌大"}
 {"start": 3065.49, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大對這有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3086.87, "pos": 2, "before": "還是", "from": "Meetings", "to": "Mid-teens", "after": "或什麼的", "source": "git:bc19257"}
 {"start": 3091.59, "pos": 5, "before": "給你一個", "from": "Kager", "to": "CAGR", "after": "數字", "source": "git:bc19257"}
