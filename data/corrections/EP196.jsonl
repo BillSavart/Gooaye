@@ -14,6 +14,7 @@
 {"start": 2067.36, "pos": 2, "before": "希望", "from": "矮", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2123.94, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2126.52, "pos": 13, "before": "想要請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2141.16, "pos": 0, "before": "", "from": "CloudStrike2.5", "to": "CrowdStrike2.5", "after": "%,", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 2158.22, "pos": 2, "before": "那請", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2161.78, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2311.96, "pos": 2, "before": "那推", "from": "愛", "to": "癌", "after": "大的優質", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

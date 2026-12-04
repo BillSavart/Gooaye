@@ -1,3 +1,4 @@
+{"start": 395.78, "pos": 0, "before": "", "from": "Cross track", "to": "CrowdStrike", "after": "稍微小一", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 986.04, "pos": 12, "before": "你有買到", "from": "漢", "to": "撼", "after": "訊，", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訊→撼訊"}
 {"start": 1226.44, "pos": 3, "before": "一個是", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
 {"start": 1236.22, "pos": 0, "before": "", "from": "Paliton", "to": "Peloton", "after": "其實比較", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
@@ -8,6 +9,8 @@
 {"start": 2269.74, "pos": 4, "before": "那還是說", "from": "挨", "to": "癌", "after": "大根本就", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2283.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2285.48, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大概念股", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2285.48, "pos": 5, "before": "大概念股", "from": "CrossStrike", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 2296.62, "pos": 0, "before": "", "from": "CrossStrike", "to": "CrowdStrike", "after": "是剛打回", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 2392.51, "pos": 3, "before": "下面為", "from": "23309猜", "to": "2330韭菜", "after": "，", "source": "git:bc19257"}
 {"start": 2464.15, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "用氣音說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2489.86, "pos": 3, "before": "想要請", "from": "AIDA", "to": "癌大", "after": "複習一下", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

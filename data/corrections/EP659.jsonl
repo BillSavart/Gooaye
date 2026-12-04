@@ -14,6 +14,7 @@
 {"start": 945.82, "pos": 10, "before": "有去做到", "from": "Mandai", "to": "Main Die", "after": ",", "source": "git:d43172a"}
 {"start": 959.52, "pos": 10, "before": "看到他在", "from": "Manchip", "to": "Main Chip", "after": "有什麼東", "source": "git:d43172a"}
 {"start": 1300.46, "pos": 2, "before": "所以", "from": "Pentier", "to": "Palantir", "after": "他現在在", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
+{"start": 1513.55, "pos": 8, "before": "別喜歡的", "from": "Crossfire", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1514.89, "pos": 2, "before": "或是", "from": "Parentier", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier,→Palantir,; Parentier→Palantir; 是Parentier→是Palantir"}
 {"start": 1523.32, "pos": 3, "before": "只是他", "from": "Parentier", "to": "Palantir", "after": "還是負的", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
 {"start": 2328.39, "pos": 0, "before": "", "from": "SoothBrain的雞汗腱", "to": "Smooth Brain的極罕見", "after": "，", "source": "git:d43172a"}

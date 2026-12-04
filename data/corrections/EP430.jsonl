@@ -11,6 +11,7 @@
 {"start": 1388.05, "pos": 2, "before": "像是", "from": "D.Skeller", "to": "Zscaler", "after": ",", "source": "git:bc19257"}
 {"start": 1388.91, "pos": 2, "before": "像是", "from": "Crawl Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1389.63, "pos": 1, "before": "那", "from": "Crawl Strike", "to": "CrowdStrike", "after": "就是在E", "source": "git:bc19257"}
+{"start": 1432.93, "pos": 1, "before": "那", "from": "Crawl Strike", "to": "CrowdStrike", "after": "其實本身", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1933.9, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 1943.98, "pos": 3, "before": "我想請", "from": "Aida", "to": "癌大", "after": "住，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1960.34, "pos": 1, "before": "祝", "from": "Aida", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 祝Aida→祝癌大"}
