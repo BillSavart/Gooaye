@@ -10,14 +10,22 @@
 {"start": 1176.46, "pos": 0, "before": "", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1177.06, "pos": 15, "before": "長股就是", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1179.44, "pos": 7, "before": "are跟", "from": "東", "to": "冬", "after": "海集團，", "source": "git:bc19257"}
+{"start": 1181.62, "pos": 7, "before": "are跟", "from": "東", "to": "冬", "after": "海集團我", "source": "qwen:qwen/qwen3.8-27b", "note": "東海集團→冬海集團"}
 {"start": 1240.44, "pos": 7, "before": "是加碼的", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 1287.72, "pos": 8, "before": "是去購買", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1290.32, "pos": 15, "before": "050跟", "from": "0060", "to": "006208", "after": "吧，", "source": "git:bc19257"}
+{"start": 1290.32, "pos": 2, "before": "我把", "from": "臺子", "to": "台指", "after": "期當成是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1295.78, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期期貨不", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1299.56, "pos": 3, "before": "但其實", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1305.02, "pos": 13, "before": "況之下買", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1328.8, "pos": 4, "before": "我去使用", "from": "臺子", "to": "台指", "after": "期當成是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1333.26, "pos": 6, "before": "我是使用", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "git:bc19257"}
 {"start": 1335.12, "pos": 0, "before": "", "from": "銷扣", "to": "Sell Call", "after": "這個東西", "source": "git:bc19257"}
 {"start": 1339.56, "pos": 4, "before": "我說其實", "from": "銷扣", "to": "Sell Call", "after": "是一個垃", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 1342.58, "pos": 7, "before": "為了去賺", "from": "銷扣", "to": "Sell Call", "after": "的權利金", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 1346.54, "pos": 0, "before": "", "from": "銷扣", "to": "Sell Call", "after": "的風險就", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 1351.42, "pos": 6, "before": "在做一個", "from": "卡關", "to": "Covered Call", "after": "，", "source": "git:bc19257"}
+{"start": 1366.12, "pos": 5, "before": "像說你買", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1367.08, "pos": 6, "before": "同時你去", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
 {"start": 1370.22, "pos": 8, "before": "銷4口的", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
 {"start": 1382.7, "pos": 0, "before": "", "from": "銷扣", "to": "Sell Call", "after": "的部位會", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
@@ -25,9 +33,11 @@
 {"start": 1466.76, "pos": 4, "before": "那同時去", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
 {"start": 1479.72, "pos": 15, "before": "置的這個", "from": "銷扣", "to": "Sell Call", "after": "給解除掉", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 1581.3, "pos": 1, "before": "像", "from": "Darryl", "to": "Ray Dalio", "after": "講說Ca", "source": "git:bc19257"}
+{"start": 1680.12, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大節目一", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1817.22, "pos": 3, "before": "想問問", "from": "愛", "to": "癌", "after": "大這週對", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1835.43, "pos": 4, "before": "那最後祝", "from": "愛", "to": "癌", "after": "大Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2115.37, "pos": 2, "before": "這個", "from": "私優", "to": "USO", "after": "的部分，", "source": "git:bc19257"}
+{"start": 2183.04, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股都漲了", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2357.24, "pos": 19, "before": "50或是", "from": "6508", "to": "006208", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "6508→006208"}
 {"start": 2439.67, "pos": 11, "before": "850跟", "from": "0608", "to": "006208", "after": "跟005", "source": "qwen:qwen/qwen3.8-27b", "note": "0608→006208"}
 {"start": 2641.27, "pos": 2, "before": "祝國", "from": "愛", "to": "癌", "after": "大大法環", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

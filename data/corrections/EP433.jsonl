@@ -1,10 +1,17 @@
 {"start": 544.63, "pos": 10, "before": "怎麼樣，", "from": "COWAS", "to": "CoWoS", "after": "的狀況怎", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
+{"start": 836.94, "pos": 1, "before": "但", "from": "回答", "to": "輝達", "after": "就不用講", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 871.32, "pos": 25, "before": "候就在做", "from": "COWAS", "to": "CoWoS", "after": "後段幫忙", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 910.48, "pos": 17, "before": "說，像是", "from": "Trenium", "to": "Trainium", "after": "或是In", "source": "qwen:qwen/qwen3.8-27b", "note": "Inferential→Inferentia; Trenium→Trainium"}
 {"start": 910.48, "pos": 27, "before": "um或是", "from": "Inferential", "to": "Inferentia", "after": " 2.5", "source": "qwen:qwen/qwen3.8-27b", "note": "Inferential→Inferentia; Trenium→Trainium"}
+{"start": 932.16, "pos": 3, "before": "那他的", "from": "Coloss", "to": "CoWoS", "after": "的投片大", "source": "qwen:qwen/qwen3.8-27b", "note": "Coloss→CoWoS"}
+{"start": 946.54, "pos": 10, "before": "或是可能", "from": "M-Core", "to": "Amkor", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "M-Core→Amkor"}
 {"start": 949.2, "pos": 0, "before": "", "from": "Spiel", "to": "SPIL", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Spiel→SPIL"}
 {"start": 978.76, "pos": 9, "before": "是因為被", "from": "揮打", "to": "輝達", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 984.12, "pos": 12, "before": "。那如果", "from": "揮打", "to": "輝達", "after": "之後再轉", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1010.8, "pos": 16, "before": "全部都被", "from": "揮打", "to": "輝達", "after": "給牽制住", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1066.58, "pos": 32, "before": "況，還有", "from": "惠", "to": "輝", "after": "達的", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
+{"start": 1490.11, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "指定的。", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1757.78, "pos": 3, "before": "耳裡有", "from": "夢工", "to": "孟恭", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1781.94, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1781.94, "pos": 7, "before": "好。想問", "from": "愛", "to": "癌", "after": "大季期較", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1801.12, "pos": 16, "before": "歌詞。祝", "from": "愛", "to": "癌", "after": "大一家天", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

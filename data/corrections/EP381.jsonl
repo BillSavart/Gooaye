@@ -3,6 +3,8 @@
 {"start": 79.64, "pos": 20, "before": "的MIT", "from": "席幕", "to": " 洗沐", "after": "品牌SE", "source": "git:bc19257"}
 {"start": 79.64, "pos": 25, "before": "洗沐品牌", "from": "SENORIAN SAHOLIA", "to": "森歐黎漾 Saholia", "after": "連續三年", "source": "git:bc19257"}
 {"start": 88.0, "pos": 24, "before": "絲限定，", "from": "直徑", "to": "植淨", "after": "化30天", "source": "git:bc19257"}
+{"start": 454.96, "pos": 23, "before": "一個那個", "from": "古埃", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 454.96, "pos": 50, "before": "下面那個", "from": "古埃", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1814.36, "pos": 3, "before": "那雖然", "from": "來", "to": "癌", "after": "大家說過", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1965.51, "pos": 5, "before": "次能聽到", "from": "AIDA", "to": "癌大", "after": "沒有遊戲", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1979.23, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "每天博啟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -21,6 +23,8 @@
 {"start": 2478.6, "pos": 11, "before": "ex戰士", "from": "九流", "to": "久留", "after": "美，", "source": "qwen:qwen/qwen3.8-27b", "note": "九流→久留; 九流美→久留美; 士九流→士久留; 士九流美→士久留美; 戰士九流→戰士久留; 戰士九流美→戰士久留美"}
 {"start": 2506.08, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "幫我住幹", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2564.48, "pos": 10, "before": "大力推廣", "from": "AIDA", "to": "癌大", "after": "節目給友", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2755.46, "pos": 0, "before": "", "from": "古", "to": "股", "after": "癌不會交", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2757.54, "pos": 0, "before": "", "from": "古", "to": "股", "after": "癌完全不", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2885.15, "pos": 1, "before": "做", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2886.33, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好; 他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 2900.81, "pos": 3, "before": "再謝謝", "from": "AIDA", "to": "癌大", "after": "用心的分", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

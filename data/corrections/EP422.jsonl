@@ -4,6 +4,8 @@
 {"start": 663.19, "pos": 6, "before": "因為這些", "from": "秉店", "to": "丙墊", "after": "的", "source": "git:bc19257"}
 {"start": 796.39, "pos": 6, "before": "會會交給", "from": "FI", "to": "FII ", "after": "工業復聯", "source": "git:bc19257"}
 {"start": 796.39, "pos": 12, "before": "I 工業", "from": "復", "to": "富", "after": "聯去做處", "source": "git:bc19257"}
+{"start": 804.63, "pos": 4, "before": "或是工業", "from": "復", "to": "富", "after": "聯", "source": "qwen:qwen/qwen3.8-27b", "note": "工業復聯→工業富聯"}
+{"start": 898.45, "pos": 2, "before": "睡覺", "from": "回答", "to": "輝達", "after": "要完蛋的", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 951.33, "pos": 0, "before": "", "from": "129", "to": "12 奈米", "after": "", "source": "git:bc19257"}
 {"start": 960.01, "pos": 4, "before": "它的那個", "from": "蓋的", "to": "Guidance", "after": "不太好啦", "source": "git:bc19257"}
 {"start": 1012.07, "pos": 0, "before": "", "from": "社評", "to": "射頻", "after": "相關的東", "source": "git:bc19257"}
@@ -14,8 +16,10 @@
 {"start": 1380.25, "pos": 2, "before": "那在", "from": "Tranforce", "to": "TrendForce", "after": "的一些報", "source": "git:bc19257"}
 {"start": 1819.25, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1829.57, "pos": 5, "before": "幾年感謝", "from": "AIDA", "to": "癌大", "after": "分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 1855.02, "pos": 6, "before": "孟恭狂宮", "from": "猛宮", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛宮→孟恭"}
 {"start": 1916.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1919.5, "pos": 2, "before": "以愛", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1941.7, "pos": 14, "before": "孟恭狂公", "from": "猛公", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 1944.9, "pos": 7, "before": "挨大對於", "from": "Marvel", "to": "Marvell", "after": "的看法", "source": "git:bc19257"}
 {"start": 1944.9, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大對於M", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1947.58, "pos": 11, "before": "成為美股", "from": "四星", "to": "世芯", "after": "", "source": "git:bc19257"}
@@ -32,6 +36,7 @@
 {"start": 2552.36, "pos": 3, "before": "男友是", "from": "愛", "to": "癌", "after": "大的中粉", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2559.92, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2588.86, "pos": 4, "before": "我就推進", "from": "愛", "to": "癌", "after": "大的揮打", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2588.86, "pos": 7, "before": "進癌大的", "from": "揮打", "to": "輝達", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 揮打→輝達"}
 {"start": 2597.86, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大拯救我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2655.48, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": " 按抬挑", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2657.7, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": " 您好", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

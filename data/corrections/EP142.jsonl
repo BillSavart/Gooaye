@@ -5,6 +5,7 @@
 {"start": 843.43, "pos": 2, "before": "那像", "from": "元柏", "to": "遠百", "after": "呢，", "source": "git:bc19257"}
 {"start": 844.73, "pos": 0, "before": "", "from": "元柏", "to": "遠百", "after": "可能在台", "source": "git:bc19257"}
 {"start": 921.43, "pos": 0, "before": "", "from": "Tech2", "to": "Take-Two", "after": " Int", "source": "git:bc19257"}
+{"start": 926.61, "pos": 1, "before": "動", "from": "勢", "to": "視", "after": "暴雪，", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
 {"start": 1202.13, "pos": 6, "before": "可以買地", "from": "寶", "to": "堡", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "地寶→帝寶"}
 {"start": 1249.27, "pos": 8, "before": "一款叫做", "from": "避", "to": "碧", "after": "血狂殺，", "source": "git:bc19257"}
 {"start": 1259.71, "pos": 0, "before": "", "from": "避", "to": "碧", "after": "血狂殺有", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
@@ -26,3 +27,4 @@
 {"start": 2393.77, "pos": 3, "before": "默默聽", "from": "海", "to": "癌", "after": "大一年多", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2399.27, "pos": 11, "before": "基金追高", "from": "藥燈", "to": "耀登", "after": "，", "source": "git:bc19257"}
 {"start": 2409.23, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2434.63, "pos": 1, "before": "那", "from": "藥燈", "to": "耀登", "after": "就是之前", "source": "qwen:qwen/qwen3.8-27b", "note": "藥燈→耀登"}

@@ -1,5 +1,6 @@
 {"start": 158.96, "pos": 68, "before": "就是他的", "from": "Chain", "to": "Churn", "after": " Rat", "source": "git:bc19257"}
 {"start": 321.38, "pos": 24, "before": "B的話，", "from": "Internet Broker", "to": "Interactive Brokers", "after": "它是目前", "source": "git:bc19257"}
+{"start": 515.32, "pos": 11, "before": "啊，那囤", "from": "金", "to": "晶", "after": "片也確實", "source": "qwen:qwen/qwen3.8-27b", "note": "金片→晶片"}
 {"start": 602.18, "pos": 8, "before": "詠啊、瑞", "from": "玉", "to": "昱", "after": "啊、發哥", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 649.22, "pos": 23, "before": "片的這個", "from": "SingHua", "to": "信驊", "after": ",", "source": "git:bc19257"}
 {"start": 654.02, "pos": 8, "before": "速傳輸的", "from": "Puree", "to": "譜瑞-KY", "after": ",", "source": "git:bc19257"}
@@ -11,6 +12,8 @@
 {"start": 1384.48, "pos": 8, "before": "egos", "from": "的寶藏", "to": " 的爆倉", "after": "，", "source": "git:bc19257"}
 {"start": 1396.06, "pos": 9, "before": "提高了動", "from": "詩報學", "to": "視暴雪", "after": "，", "source": "git:bc19257"}
 {"start": 1399.72, "pos": 5, "before": "後解碼了", "from": "硬", "to": "應", "after": "材，", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
+{"start": 1406.5, "pos": 0, "before": "", "from": "東", "to": "冬", "after": "海集團以", "source": "qwen:qwen/qwen3.8-27b", "note": "東海集團→冬海集團"}
+{"start": 1407.96, "pos": 1, "before": "那", "from": "東", "to": "冬", "after": "海集團就", "source": "qwen:qwen/qwen3.8-27b", "note": "東海集團→冬海集團"}
 {"start": 1410.36, "pos": 0, "before": "", "from": "JDAL是", "to": "交易代號是 ", "after": "SEA,", "source": "git:bc19257"}
 {"start": 1525.56, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1527.5, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

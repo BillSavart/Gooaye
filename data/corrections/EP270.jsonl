@@ -3,6 +3,7 @@
 {"start": 240.28, "pos": 111, "before": "就是這個", "from": "磁盤", "to": "池畔", "after": "，又是那", "source": "git:bc19257"}
 {"start": 240.28, "pos": 147, "before": "傳，所以", "from": "W", "to": "網美", "after": "也很辛苦", "source": "git:bc19257"}
 {"start": 883.62, "pos": 7, "before": "導體五大", "from": "ADM", "to": " IDM", "after": ",", "source": "git:bc19257"}
+{"start": 1442.81, "pos": 9, "before": "年的尖牙", "from": "骨", "to": "股", "after": "斷兩隻牙", "source": "qwen:qwen/qwen3.8-27b", "note": "尖牙骨→尖牙股"}
 {"start": 1523.85, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 1524.45, "pos": 9, "before": "前開始聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1533.03, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
@@ -22,8 +23,14 @@
 {"start": 2241.52, "pos": 3, "before": "也祝福", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2493.85, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大對於T", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2630.89, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大之前被", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2787.07, "pos": 8, "before": "操作的是", "from": "臺子企", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 2823.28, "pos": 3, "before": "再麻煩", "from": "來", "to": "癌", "after": "大家解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2877.02, "pos": 10, "before": "已經在買", "from": "臺子旗", "to": "台指期", "after": "了，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 2878.68, "pos": 2, "before": "你買", "from": "臺子旗", "to": "台指期", "after": "就是追蹤", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2950.7, "pos": 13, "before": "代QQ跟", "from": "QQM", "to": "QQQM", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
 {"start": 2955.76, "pos": 3, "before": "QQ跟", "from": "QQM", "to": "QQQM", "after": "本身就夠", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
 {"start": 2965.42, "pos": 5, "before": "為QQ跟", "from": "QQM", "to": "QQQM", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
 {"start": 3010.64, "pos": 3, "before": "你使用", "from": "QQM", "to": "QQQM", "after": "開1.5", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
+{"start": 3037.78, "pos": 0, "before": "", "from": "臺紙旗", "to": "台指期", "after": "其實是覆", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}
+{"start": 3046.52, "pos": 8, "before": "果你是用", "from": "臺紙旗", "to": "台指期", "after": "投的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}
+{"start": 3069.94, "pos": 10, "before": "丟進去買", "from": "臺紙旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}

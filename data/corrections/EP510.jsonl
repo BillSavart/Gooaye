@@ -1,6 +1,8 @@
 {"start": 474.12, "pos": 39, "before": "後是住在", "from": "Mayburn", "to": "Maybourne", "after": "喔，就是", "source": "git:a4277a0"}
 {"start": 817.2, "pos": 2, "before": "那在", "from": "MacBook", "to": "美股", "after": "方面呢", "source": "git:a4277a0"}
 {"start": 1230.58, "pos": 27, "before": "發言上，", "from": "Petri", "to": "Sundar Pichai", "after": "就是有提", "source": "git:a4277a0"}
+{"start": 1622.22, "pos": 3, "before": "那像是", "from": "Quadcom", "to": "Qualcomm", "after": "的一些晶", "source": "qwen:qwen/qwen3.8-27b", "note": "Quadcom→Qualcomm"}
+{"start": 1622.22, "pos": 25, "before": "晶片或是", "from": "Quadcom", "to": "Qualcomm", "after": "的筆電", "source": "qwen:qwen/qwen3.8-27b", "note": "Quadcom→Qualcomm"}
 {"start": 1835.62, "pos": 16, "before": "好難搞，", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1947.1, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大，您好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1949.56, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，男", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

@@ -9,7 +9,9 @@
 {"start": 1260.44, "pos": 4, "before": "那他有在", "from": "谷來", "to": "股癌", "after": "上面去貢", "source": "git:bc19257"}
 {"start": 1262.68, "pos": 8, "before": "都可以上", "from": "谷來", "to": "股癌", "after": "的網站去", "source": "git:bc19257"}
 {"start": 1345.88, "pos": 5, "before": "為我中美", "from": "金", "to": "晶", "after": "集團太多", "source": "git:bc19257"}
+{"start": 1348.62, "pos": 3, "before": "看中美", "from": "金", "to": "晶", "after": "集團真的", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
 {"start": 1350.4, "pos": 3, "before": "像是宏", "from": "傑", "to": "捷", "after": "科。", "source": "git:bc19257"}
+{"start": 1351.24, "pos": 6, "before": "像是中美", "from": "金", "to": "晶", "after": "本體。", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
 {"start": 1357.36, "pos": 6, "before": "換去了瑞", "from": "譽", "to": "昱", "after": "。", "source": "git:bc19257"}
 {"start": 1361.76, "pos": 4, "before": "乾換去瑞", "from": "譽", "to": "昱", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
 {"start": 1362.4, "pos": 3, "before": "然後瑞", "from": "譽", "to": "昱", "after": "隔天又漲", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
@@ -44,3 +46,4 @@
 {"start": 2072.08, "pos": 4, "before": "壓到下市", "from": "間", "to": "兼", "after": "脫褲.", "source": "git:bc19257"}
 {"start": 2179.26, "pos": 3, "before": "是會假", "from": "銷", "to": "肖", "after": "的.", "source": "git:bc19257"}
 {"start": 2202.94, "pos": 6, "before": "上修他的", "from": "猜", "to": "財", "after": "測.", "source": "git:bc19257"}
+{"start": 2430.38, "pos": 3, "before": "只要是", "from": "四", "to": "市", "after": "值型追大", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}

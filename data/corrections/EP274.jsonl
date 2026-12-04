@@ -17,6 +17,7 @@
 {"start": 1736.02, "pos": 5, "before": "2367", "from": "耀", "to": " 燿", "after": "華這隻，", "source": "git:bc19257"}
 {"start": 1961.34, "pos": 9, "before": "程度上的", "from": "貪便", "to": "攤平", "after": "，", "source": "git:bc19257"}
 {"start": 1985.04, "pos": 10, "before": "到像是康", "from": "有", "to": "友-KY", "after": "那種案例", "source": "git:bc19257"}
+{"start": 1987.1, "pos": 3, "before": "當然康", "from": "有", "to": "友", "after": "是沒有股", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 2031.3, "pos": 9, "before": "資我只看", "from": "古來", "to": "股癌", "after": "和謝孟恭", "source": "git:bc19257"}
 {"start": 2034.64, "pos": 2, "before": "知道", "from": "AIDA", "to": "癌大", "after": "有一個要", "source": "git:bc19257"}
 {"start": 2040.76, "pos": 2, "before": "不僅", "from": "AIDA", "to": "癌大", "after": "想罵髒話", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -48,6 +49,8 @@
 {"start": 2449.11, "pos": 14, "before": "、諾亞、", "from": "秋口", "to": "Choco", "after": "一家幸福", "source": "git:bc19257"}
 {"start": 2449.11, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "、Liz", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2451.93, "pos": 1, "before": "被", "from": "AIDA", "to": "癌大", "after": "看不順眼", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2468.83, "pos": 7, "before": "它放進去", "from": "臺子", "to": "台指", "after": "期跟半導", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2517.27, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "期的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2646.06, "pos": 11, "before": "果粉愛亞", "from": "愛", "to": "癌", "after": "大選我選", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2657.56, "pos": 3, "before": "像推坑", "from": "愛", "to": "癌", "after": "大這個讓", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2660.88, "pos": 6, "before": "想要請問", "from": "愛", "to": "癌", "after": "大對於智", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

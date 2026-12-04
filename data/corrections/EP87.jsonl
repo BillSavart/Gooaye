@@ -6,7 +6,11 @@
 {"start": 1022.86, "pos": 1, "before": "宏", "from": "傑", "to": "捷", "after": "科我算是", "source": "git:bc19257"}
 {"start": 1026.6, "pos": 4, "before": "中美晶跟", "from": "鵬城", "to": "朋程", "after": "，", "source": "git:bc19257"}
 {"start": 1051.52, "pos": 7, "before": "天的這個", "from": "臺樹", "to": "台塑", "after": "化，", "source": "git:bc19257"}
+{"start": 1055.64, "pos": 5, "before": "實跟這個", "from": "臺樹", "to": "台塑", "after": "化，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺樹→台塑"}
+{"start": 1063.14, "pos": 3, "before": "但其實", "from": "臺樹", "to": "台塑", "after": "化什麼鴻", "source": "qwen:qwen/qwen3.8-27b", "note": "臺樹→台塑"}
 {"start": 1064.92, "pos": 2, "before": "大立", "from": "廣", "to": "光", "after": "，", "source": "git:bc19257"}
+{"start": 1069.22, "pos": 0, "before": "", "from": "臺樹", "to": "台塑", "after": "化帶領表", "source": "qwen:qwen/qwen3.8-27b", "note": "臺樹→台塑"}
+{"start": 1105.84, "pos": 0, "before": "", "from": "網", "to": "王", "after": "品也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "網品→王品"}
 {"start": 1534.16, "pos": 6, "before": "ETF ", "from": "Power", "to": "Bubble", "after": ",", "source": "git:bc19257"}
 {"start": 2082.8, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2083.92, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有交過台", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}

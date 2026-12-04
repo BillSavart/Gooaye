@@ -6,6 +6,7 @@
 {"start": 835.44, "pos": 47, "before": "沒有在看", "from": "PIMIC", "to": "PMIC", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 848.16, "pos": 4, "before": "那個一個", "from": "PIMIC", "to": "PMIC", "after": "甚至是幾", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC; 一個PIMIC→一個PMIC; 個PIMIC→個PMIC"}
 {"start": 876.28, "pos": 11, "before": "系的一些", "from": "PIMIC", "to": "PMIC", "after": "業者", "source": "git:bc19257"}
+{"start": 889.52, "pos": 38, "before": "能像德州", "from": "一氣", "to": "儀器", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "德州一氣→德州儀器"}
 {"start": 912.6, "pos": 13, "before": "那時候矽", "from": "利捷615", "to": "力-KY", "after": "噴上去的", "source": "git:bc19257"}
 {"start": 1172.54, "pos": 12, "before": "文貼到海", "from": "運店", "to": "韻電", "after": "，就是他", "source": "git:bc19257"}
 {"start": 2257.53, "pos": 8, "before": "去的像是", "from": "Pantier", "to": "Palantir", "after": "", "source": "git:bc19257"}
@@ -16,6 +17,7 @@
 {"start": 2591.11, "pos": 6, "before": "家也祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2765.8, "pos": 20, "before": "命下週末", "from": "Gidol", "to": "(G)I-DLE", "after": "就要來台", "source": "git:bc19257"}
 {"start": 2778.8, "pos": 7, "before": "年爆看了", "from": "X把", "to": "aespa", "after": "的演唱會", "source": "git:bc19257"}
+{"start": 2877.8, "pos": 9, "before": "推銷賀寶", "from": "福", "to": "芙", "after": "過期奶粉", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 2943.03, "pos": 2, "before": "好做", "from": "來", "to": "癌", "after": "大在家射", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2993.75, "pos": 0, "before": "", "from": "壽星", "to": "受薪", "after": "階級來講", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 3096.64, "pos": 9, "before": "就不是給", "from": "壽星", "to": "受薪", "after": "階級買的", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}

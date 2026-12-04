@@ -1,6 +1,12 @@
 {"start": 1.04, "pos": 7, "before": "目由樂天", "from": "Cobo", "to": "Kobo", "after": "電子書閱", "source": "git:bc19257"}
+{"start": 4.32, "pos": 2, "before": "樂天", "from": "Cobo", "to": "Kobo", "after": "電子書閱", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 7.16, "pos": 40, "before": "obo ", "from": "Ellipsa", "to": "Elipsa", "after": " 2E。", "source": "git:bc19257"}
+{"start": 7.16, "pos": 17, "before": "書閱讀器", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 7.16, "pos": 35, "before": "了第二代", "from": "Cobo", "to": "Kobo", "after": " Eli", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 12.8, "pos": 0, "before": "", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 31.02, "pos": 2, "before": "採用", "from": "Comfort Lite", "to": "ComfortLight", "after": " Pro", "source": "git:bc19257"}
+{"start": 41.2, "pos": 13, "before": "可以聆聽", "from": "Cobo", "to": "Kobo", "after": "有聲書，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 49.28, "pos": 21, "before": "保意識的", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 327.74, "pos": 152, "before": "一定是賣", "from": "機器", "to": "即期", "after": "品的啦，", "source": "git:bc19257"}
 {"start": 773.32, "pos": 19, "before": "什麼羅馬", "from": "年代", "to": "尼亞語", "after": "，", "source": "git:bc19257"}
 {"start": 1041.01, "pos": 8, "before": "麼之前幫", "from": "蔣博士", "to": "賈伯斯", "after": "，", "source": "git:bc19257"}

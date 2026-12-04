@@ -5,6 +5,10 @@
 {"start": 197.16, "pos": 10, "before": "2.5的", "from": "Monjaro", "to": "Mounjaro", "after": "就讓我可", "source": "git:d43172a"}
 {"start": 336.27, "pos": 3, "before": "像那個", "from": "三本油繩", "to": "山本由伸", "after": "，", "source": "git:d43172a"}
 {"start": 351.45, "pos": 3, "before": "那可是", "from": "三本油繩", "to": "山本由伸", "after": "呢，", "source": "git:d43172a"}
+{"start": 595.41, "pos": 2, "before": "被動", "from": "員間", "to": "元件", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
+{"start": 613.95, "pos": 7, "before": "一些被動", "from": "員間", "to": "元件", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
+{"start": 636.79, "pos": 4, "before": "這些被動", "from": "員間", "to": "元件", "after": "都不會動", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
+{"start": 675.37, "pos": 4, "before": "針對被動", "from": "員間", "to": "元件", "after": "的評論，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 702.11, "pos": 6, "before": "是韓國的", "from": "SAMCO", "to": "SEMCO", "after": ",", "source": "git:d43172a"}
 {"start": 704.15, "pos": 9, "before": "在日本的", "from": "春", "to": "村", "after": "田，", "source": "git:d43172a"}
 {"start": 823.06, "pos": 11, "before": "也看到了", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip"}
@@ -17,5 +21,11 @@
 {"start": 1513.55, "pos": 8, "before": "別喜歡的", "from": "Crossfire", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1514.89, "pos": 2, "before": "或是", "from": "Parentier", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier,→Palantir,; Parentier→Palantir; 是Parentier→是Palantir"}
 {"start": 1523.32, "pos": 3, "before": "只是他", "from": "Parentier", "to": "Palantir", "after": "還是負的", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
+{"start": 1671.55, "pos": 7, "before": "做成熟製", "from": "成", "to": "程", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
+{"start": 1673.37, "pos": 5, "before": "是成熟製", "from": "成", "to": "程", "after": "的一些廠", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
+{"start": 2202.93, "pos": 4, "before": "臺積在本", "from": "意", "to": "益", "after": "比，", "source": "qwen:qwen/qwen3.8-27b", "note": "本意比→本益比"}
+{"start": 2214.39, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "跟臺積跟", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2328.39, "pos": 0, "before": "", "from": "SoothBrain的雞汗腱", "to": "Smooth Brain的極罕見", "after": "，", "source": "git:d43172a"}
+{"start": 2522.2, "pos": 2, "before": "請問", "from": "夢工", "to": "孟恭", "after": "會常常跟", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2537.26, "pos": 3, "before": "那想起", "from": "夢工", "to": "孟恭", "after": "開始怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 3047.5, "pos": 10, "before": "舉過一些", "from": "新", "to": "興", "after": "櫃的例子", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}

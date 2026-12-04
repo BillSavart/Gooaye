@@ -5,6 +5,7 @@
 {"start": 1391.66, "pos": 11, "before": "像是什麼", "from": "PCMB", "to": "PC、MB", "after": "手機MC", "source": "git:bc19257"}
 {"start": 1455.5, "pos": 2, "before": "就是", "from": "Huck", "to": "Hock", "after": "被問到說", "source": "qwen:qwen/qwen3.8-27b", "note": "是Huck→是Hock"}
 {"start": 1642.33, "pos": 13, "before": "維持他的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
+{"start": 1753.33, "pos": 7, "before": "個都要秤", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1875.21, "pos": 0, "before": "", "from": "Brockhub", "to": "Broadcom", "after": "自己是手", "source": "git:bc19257"}
 {"start": 1883.79, "pos": 6, "before": "在之前的", "from": "Early Scores", "to": "Earnings Call", "after": "也講說，", "source": "git:bc19257"}
 {"start": 1913.45, "pos": 6, "before": "們自己的", "from": "MTI", "to": "MTIA", "after": ",", "source": "git:bc19257"}

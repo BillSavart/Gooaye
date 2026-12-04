@@ -43,3 +43,8 @@
 {"start": 2891.52, "pos": 0, "before": "", "from": "加", "to": "佳", "after": "世達大艦", "source": "git:bc19257"}
 {"start": 2893.82, "pos": 3, "before": "三年的", "from": "麥", "to": "邁", "after": "達特巨碩", "source": "git:bc19257"}
 {"start": 2893.82, "pos": 6, "before": "的邁達特", "from": "巨碩", "to": "", "after": "，", "source": "git:bc19257"}
+{"start": 2895.62, "pos": 2, "before": "請問", "from": "麥", "to": "邁", "after": "達特主打", "source": "qwen:qwen/qwen3.8-27b", "note": "麥達特→邁達特"}
+{"start": 2942.32, "pos": 2, "before": "這個", "from": "加士", "to": "佳世", "after": "達大艦隊", "source": "qwen:qwen/qwen3.8-27b", "note": "加士達→佳世達"}
+{"start": 2943.92, "pos": 10, "before": "三年多的", "from": "麥", "to": "邁", "after": "達特，", "source": "qwen:qwen/qwen3.8-27b", "note": "麥達特→邁達特"}
+{"start": 2948.24, "pos": 2, "before": "其實", "from": "加士", "to": "佳世", "after": "達的智慧", "source": "qwen:qwen/qwen3.8-27b", "note": "加士達→佳世達"}
+{"start": 2974.5, "pos": 5, "before": "是它整體", "from": "加士", "to": "佳世", "after": "達的企業", "source": "qwen:qwen/qwen3.8-27b", "note": "加士達→佳世達"}

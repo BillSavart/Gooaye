@@ -4,6 +4,8 @@
 {"start": 2266.52, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "怎麼看長", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2274.98, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "git:bc19257"}
 {"start": 2277.52, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以用酸", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 2315.2, "pos": 5, "before": "FB看到", "from": "古埃", "to": "股癌", "after": "LINE", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2319.94, "pos": 10, "before": "就會看到", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2647.68, "pos": 4, "before": "出現很多", "from": "受", "to": "壽", "after": "險保單解", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2866.8, "pos": 3, "before": "可以請", "from": "海", "to": "癌", "after": "大學一下", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2874.8, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}

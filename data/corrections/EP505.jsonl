@@ -16,6 +16,8 @@
 {"start": 1698.1, "pos": 5, "before": "能也會把", "from": "Cowas的那個", "to": "CoWoS 的", "after": "", "source": "git:a4277a0"}
 {"start": 1699.74, "pos": 0, "before": "", "from": "COW跟", "to": "CoW 與", "after": "", "source": "git:a4277a0"}
 {"start": 1701.4, "pos": 0, "before": "", "from": "SOW", "to": "SoW", "after": "去做進來", "source": "git:a4277a0"}
+{"start": 1714.66, "pos": 2, "before": "玻璃", "from": "機", "to": "基", "after": "板吧", "source": "qwen:qwen/qwen3.8-27b", "note": "玻璃機板→玻璃基板"}
+{"start": 1825.3, "pos": 1, "before": "你", "from": "每", "to": "美", "after": "股持股大", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1862.52, "pos": 2, "before": "歡迎", "from": "愛", "to": "癌", "after": "大麗玲紐", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1864.54, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大五星吹", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1867.92, "pos": 3, "before": "也鼓勵", "from": "愛", "to": "癌", "after": "大再接再", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -24,10 +26,15 @@
 {"start": 2005.09, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2019.47, "pos": 4, "before": "以上謝謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2071.07, "pos": 3, "before": "那還請", "from": "來", "to": "癌", "after": "大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2325.82, "pos": 3, "before": "除了用", "from": "臺子", "to": "台指", "after": "期外要如", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2355.34, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期可以吃", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2361.72, "pos": 2, "before": "因為", "from": "臺子", "to": "台指", "after": "期跟加權", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2372.72, "pos": 1, "before": "用", "from": "臺子", "to": "台指", "after": "期才是真", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2425.52, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大每週分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2432.38, "pos": 3, "before": "那想問", "from": "挨", "to": "癌", "after": "大除了工", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2443.72, "pos": 2, "before": "也請", "from": "挨", "to": "癌", "after": "大祝她生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2447.52, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大一家永", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2571.09, "pos": 1, "before": "鼓", "from": "鼓哀", "to": "股癌", "after": "讚", "source": "qwen:qwen/qwen3.8-27b", "note": "鼓哀→股癌"}
 {"start": 2629.6, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2651.64, "pos": 3, "before": "那另外", "from": "愛", "to": "癌", "after": "大覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2685.48, "pos": 0, "before": "", "from": "奇", "to": "期", "after": "交所踹共", "source": "git:a4277a0"}

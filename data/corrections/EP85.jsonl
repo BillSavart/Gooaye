@@ -12,6 +12,7 @@
 {"start": 1304.16, "pos": 2, "before": "因為", "from": "AIDA", "to": "癌大", "after": "我們決定", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1311.42, "pos": 2, "before": "敢問", "from": "AIDA", "to": "癌大", "after": "這個應該", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1327.9, "pos": 1, "before": "古", "from": "AIDA", "to": "癌大", "after": "的優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 1327.9, "pos": 0, "before": "", "from": "古", "to": "股", "after": "癌大的優", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 古癌→股癌"}
 {"start": 1350.94, "pos": 10, "before": "長期收聽", "from": "AIDA", "to": "癌大", "after": "吸取很多", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1355.52, "pos": 5, "before": "還是希望", "from": "AIDA", "to": "癌大", "after": "能給我太", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 1368.52, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "的開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
@@ -34,8 +35,12 @@
 {"start": 1953.34, "pos": 12, "before": "0塊給李", "from": "一", "to": "毅", "after": "誠，", "source": "qwen:qwen/qwen3.8-27b", "note": "一誠→毅誠"}
 {"start": 1959.25, "pos": 3, "before": "後來李", "from": "一", "to": "毅", "after": "誠回家就", "source": "qwen:qwen/qwen3.8-27b", "note": "一誠→毅誠"}
 {"start": 1962.85, "pos": 7, "before": "於我跟李", "from": "一", "to": "毅", "after": "誠就把錢", "source": "qwen:qwen/qwen3.8-27b", "note": "一誠→毅誠"}
+{"start": 2124.33, "pos": 10, "before": "吃飯都配", "from": "古", "to": "股", "after": "癌或是呱", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2128.47, "pos": 1, "before": "把", "from": "古", "to": "股", "after": "癌當時事", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2145.9, "pos": 1, "before": "聽", "from": "古", "to": "股", "after": "癌身心靈", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2159.02, "pos": 2, "before": "最近", "from": "挨", "to": "癌", "after": "大粗話頻", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2162.96, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的粗話", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2177.36, "pos": 4, "before": "從台股權", "from": "振臺紙旗", "to": "證台指期", "after": "臺紙選小", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證; 臺紙旗→台指期"}
 {"start": 2187.8, "pos": 3, "before": "都沒有", "from": "挨", "to": "癌", "after": "大精彩又", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2195.48, "pos": 1, "before": "說", "from": "挨", "to": "癌", "after": "大&百靈", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2199.38, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大本人超", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

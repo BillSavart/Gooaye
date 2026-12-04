@@ -1,6 +1,10 @@
 {"start": 45.1, "pos": 13, "before": "軟件連結", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或是在", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 197.32, "pos": 15, "before": "辰老闆張", "from": "嘉", "to": "家", "after": "倫，", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 226.06, "pos": 3, "before": "然後張", "from": "嘉", "to": "家", "after": "倫或是何", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
+{"start": 374.67, "pos": 20, "before": "定程度的", "from": "封", "to": "風", "after": "控的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 578.11, "pos": 14, "before": "事件就是", "from": "BRACOM", "to": "Broadcom", "after": "跟Ope", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
+{"start": 588.35, "pos": 19, "before": "nAI跟", "from": "BRACOM", "to": "Broadcom", "after": "有去做A", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
+{"start": 611.67, "pos": 7, "before": "該不會是", "from": "BRACOM", "to": "Broadcom", "after": "出錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 861.15, "pos": 2, "before": "就是", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 871.69, "pos": 11, "before": "都知道說", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 884.85, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "應該他後", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
@@ -12,6 +16,9 @@
 {"start": 1040.1, "pos": 3, "before": "就到底", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1062.78, "pos": 12, "before": "客戶就是", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1133.1, "pos": 9, "before": "應該是跟", "from": "Anapurna", "to": "Annapurna", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
+{"start": 1137.96, "pos": 5, "before": "是因為在", "from": "Brotcon", "to": "Broadcom", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
+{"start": 1141.64, "pos": 2, "before": "因為", "from": "Brotcon", "to": "Broadcom", "after": "這次特別", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
+{"start": 1152.26, "pos": 5, "before": "麼講就是", "from": "Brotcon", "to": "Broadcom", "after": "的高層都", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
 {"start": 1373.32, "pos": 9, "before": "應該就是", "from": "BRAKON", "to": "Broadcom", "after": "去跟Go", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; 就是BRAKON→就是Broadcom; 是BRAKON→是Broadcom"}
 {"start": 1376.58, "pos": 4, "before": "然後賣給", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1439.86, "pos": 7, "before": "己就是猜", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
@@ -20,19 +27,27 @@
 {"start": 1515.52, "pos": 4, "before": "以太網的", "from": "Skill,", "to": "Scale-up", "after": "", "source": "git:d43172a"}
 {"start": 1516.58, "pos": 0, "before": "", "from": "up", "to": "", "after": "的一個s", "source": "git:d43172a"}
 {"start": 1528.32, "pos": 17, "before": "net去", "from": "Skill up", "to": "Scale-up", "after": "的話，", "source": "git:d43172a"}
+{"start": 1530.78, "pos": 14, "before": "就要說是", "from": "Astra", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astra Labs→Astera Labs; Astra→Astera"}
+{"start": 1566.08, "pos": 19, "before": "盤說不定", "from": "茂", "to": "貿", "after": "聯就要殺", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 1570.38, "pos": 2, "before": "結果", "from": "茂", "to": "貿", "after": "聯是創新", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 1571.32, "pos": 3, "before": "那當然", "from": "茂", "to": "貿", "after": "聯的創新", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1576.1, "pos": 0, "before": "", "from": "800萬，", "to": "800V", "after": "", "source": "git:d43172a"}
 {"start": 1576.58, "pos": 0, "before": "", "from": "500V", "to": "", "after": "的架構有", "source": "git:d43172a"}
 {"start": 1580.08, "pos": 3, "before": "或是說", "from": "PowerWeb", "to": "Power Whip", "after": "是用他的", "source": "git:d43172a"}
 {"start": 1714.14, "pos": 9, "before": "偏向那種", "from": "brand down", "to": "brain dump", "after": ",", "source": "git:d43172a"}
 {"start": 1819.18, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大覺得羊", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2004.06, "pos": 7, "before": "時間線的", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2011.22, "pos": 2, "before": "以前", "from": "愛", "to": "癌", "after": "大遊戲時", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2022.32, "pos": 3, "before": "可以聽", "from": "愛", "to": "癌", "after": "大更多關", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2360.91, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2379.57, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大可以給", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2385.85, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大一家一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2791.21, "pos": 3, "before": "知道用", "from": "臺子旗", "to": "台指期", "after": "轉倉的做", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2907.82, "pos": 7, "before": "考為什麼", "from": "愛", "to": "癌", "after": "大可以在", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2911.3, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大分享很", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2916.4, "pos": 6, "before": "聽到一集", "from": "愛", "to": "癌", "after": "大有提到", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2920.68, "pos": 5, "before": "請教一下", "from": "愛", "to": "癌", "after": "大平常都", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2932.88, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3022.6, "pos": 0, "before": "", "from": "盛輝", "to": "聖暉", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "盛輝→聖暉"}
+{"start": 3023.56, "pos": 3, "before": "你知道", "from": "盛輝", "to": "聖暉", "after": "是幹嘛嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "盛輝→聖暉"}
 {"start": 3096.2, "pos": 7, "before": "得那就是", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}

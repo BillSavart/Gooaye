@@ -5,6 +5,7 @@
 {"start": 566.4, "pos": 26, "before": "do啊，", "from": "SteraLabs", "to": "Astera Labs", "after": ",", "source": "git:d43172a"}
 {"start": 665.84, "pos": 14, "before": "ve或是", "from": "Navius", "to": "Nebius", "after": ",", "source": "git:d43172a"}
 {"start": 1018.0, "pos": 12, "before": "最近那個", "from": "生威", "to": "森崴", "after": "能源的事", "source": "git:d43172a"}
+{"start": 1134.46, "pos": 5, "before": "能是矽晶", "from": "園", "to": "圓", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "矽晶園→矽晶圓"}
 {"start": 1264.26, "pos": 10, "before": "ing ", "from": "Coal", "to": "Cold", "after": " Pla", "source": "git:d43172a"}
 {"start": 1312.16, "pos": 4, "before": "還是用 ", "from": "Coal", "to": "Cold", "after": " Pla", "source": "git:d43172a"}
 {"start": 1363.48, "pos": 5, "before": "後有一天", "from": "偽", "to": "緯", "after": "創自己是", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -16,6 +17,8 @@
 {"start": 2172.48, "pos": 4, "before": "也就是定", "from": "毛", "to": "錨", "after": "的，", "source": "git:d43172a"}
 {"start": 2574.76, "pos": 5, "before": "那時候李", "from": "一", "to": "毅", "after": "誠跟我講", "source": "qwen:qwen/qwen3.8-27b", "note": "一誠→毅誠"}
 {"start": 2644.44, "pos": 16, "before": "貝女兒的", "from": "角質架", "to": "腳趾甲", "after": "，", "source": "git:d43172a"}
+{"start": 2867.56, "pos": 1, "before": "嗨", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2922.55, "pos": 0, "before": "", "from": "猛工", "to": "孟恭", "after": "羅傑說你", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 2946.05, "pos": 0, "before": "", "from": "Gentech", "to": "Jentech", "after": "在做什麼", "source": "git:d43172a"}
 {"start": 2979.42, "pos": 4, "before": "這個真的", "from": "Nangang", "to": "硬頸", "after": ",", "source": "git:d43172a"}
 {"start": 2980.74, "pos": 7, "before": "客家話講", "from": "Nangang", "to": "硬頸", "after": ",", "source": "git:d43172a"}

@@ -246,9 +246,9 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
      - 「愛大家一家平安」「來大家」大多是 ASR 把「癌大」後面多聽一個「家」，改成「癌大家」雖然多一個字但意思對了；早期聽眾叫「股癌大」（股來大、鼓來大大），改完是「股癌大」，正確
    - **套用**：`apply --write` 寫入 3,487 處（5,897 處上一輪已套用、121 stale），`rebuild` 改到 573 集，`rebuild --check`：18,195 筆全部套上、0 conflict；pytest 61 passed
    - **修了 `apply` 重跑的 bug**：新字包含舊字而且在段尾時（`Upstar→Upstart`），舊字還是比對得到，第二次 `apply` 會變成 `Upstartt`。現在先檢查答案是否已經在原位，是就算 `already`（`test_apply_twice_does_not_reapply_an_answer_that_extends_the_old_text`）。這輪寫入前就發現了，逐字稿裡沒有 `Upstartt`
-5. **commit 和 push**：✅ 第一輪 `6125eec`、第 4b 輪 `47a4467`（2026-12-04）
+5. **commit 和 push**：✅ 第一輪 `6125eec`、第 4b 輪 `47a4467`、CrowdStrike `cd1c336`、第 3 步工具與 Qwen 答案 `2f2018e`（2026-12-04）
 5b. **CrowdStrike**（2026-12-04，使用者提示「最近很多的錯誤是 crowdstrike」）：逐處看過上下文後改了 16 集 41 處（`source: user`）：CrossTrade（EP472 停機事件那集 13 處）、CrossStrike、CloudStrike、Cross Strike、Cross-Strike、CrossRide、CrossTrial、Crawl Strike、Cross track，以及 EP659 軟體股清單裡的 Crossfire。沒改：EP537 全大寫的 `CROWDSTRIKE`（那段整串都是大寫代號）、EP399 `Cross-Tracking`、EP405 `Crowd Work`、EP605 `Crovo`（意思不明）。2024 年以後的轉錄提示詞加了 CrowdStrike、Cloudflare（熱詞本來就有）。`rebuild --check`：18,235 筆、0 conflict
-6. 使用者不想人工校對，所以跳過第 4 步、先做第 3 步（2026-12-04）→ 第 5 步 → 第 6 步；第 4 步等有空再補
+6. 使用者不想人工校對，所以跳過第 4 步、先做第 3 步（2026-12-04，✅ 第一輪已套用，見第 3 步）→ 第 5 步 → 第 6 步；第 4 步等有空再補
 
 **之後可以擴大的範圍**：審核分級裡 `review` 的候選（例如 `AIDA/愛大→癌大`、`CPU→CPO`、`回答→輝達`、`Code→Call`），出現在 3 集以上的有 298 組，常見詞出現次數很多（例如「回答」1,081 處），全部跑大約要幾十個小時。要跑的話用 `--pair K=V` 逐組加入，或者在 `load_pairs` 加一個門檻
 
@@ -313,7 +313,13 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
 - **第一次比對結果（2026-12-04）**：1,198 組。likely 172 組、1,452 處；review 952 組，其中有報告佐證、而且至少 2 集的 182 組、2,520 處；common 74 組不送。likely 抽看品質不錯：臺子期→台指期、儲值股→處置股、市值型、茂聯→貿聯、文茂／穩茂→穩懋、Invidia→NVIDIA、Amthropic→Anthropic、PowerAuto Network→Palo Alto Networks、Plantier→Palantir、Cowas→CoWoS
 - **抽查時要特別看的誤報**：SOIC→ASIC（SoIC 是台積電真的技術）、CoPoS→CoWoS（CoPoS 也是真的）、EP120 的 Navidia（主持人在講自己怎麼念）、成份股→成分股（只是寫法不同）、Agentive→Agentic；review 的 回答→輝達（634 處）和 未來→蔚來（98 處）大多是一般詞
 - `qwen_hints.json` 補了 37 條說明（`_詞庫` 那段），沒有公司資料可附的正確詞都寫了，錯字本身也是常用詞的兩邊都寫。附上說明的題目：likely 1,351/1,452、review 2,378/2,520
-- **待做**：使用者在自己的終端機跑 `run --hints --lexicon likely`（約 1.5 小時）和 `--lexicon review`（約 2.5 小時），答案接在 `qwen_judgments.jsonl` 後面 → Claude 抽查、把要推翻的寫進 `qwen_review.json` → `apply --write` → `rebuild`
+- **第一輪結果（2026-12-04）**：使用者跑完兩段共 3,972 題（0 error）：改 3,172、保留 797、unsure 3。Claude 把錯字本身也是常用詞的組合逐筆看過，其他隨機抽 90 筆（只 2 筆有問題），`qwen_review.json` 加了 84 筆（共 287）：
+  - 駁回、保留原字（62 筆）：在半年／在半導體→載板 ×5、好幾家／這幾家→技嘉、自家晶片→嘉晶、KURA Sushi、綠藤生機、雞生蛋蛋生雞、大腸哥（聽眾暱稱）、checklist、mRNA 疫苗、AWS 的 NeuronLink、Seth Klarman、SoIC ×4、CoPoS ×3、EP120 主持人講自己念 Navidia、EP614 聽眾更正 Maia 念法、「多軍猛攻」「再開始猛攻」、「每股一次買一百股」、回答→輝達 裡真的是「回答」的 12 處、成份股（只是寫法）
+  - 改成選項以外的字（18 筆）：「回答」其實是「回檔」（股價回檔）的 10 處、緊縮星星→景碩欣興、權振臺紙旗→權證台指期、跟美德一樣→美德醫一樣、Agenti AI→Agentic AI ×3（只改成 Agentic 會把 AI 弄丟）、嘉義古埃→嘉義股癌、SK海力是→SK海力士
+  - 「蟹夢工」4 處：同段的「夢工→孟恭」先套會變成「蟹孟恭」，所以那 4 個「夢工」設成保留，讓「蟹夢工→謝孟恭」生效
+  - 「頂太風／點太風」7 處是鼎泰豐，Qwen 只能改【】裡的「太風」，另外用 `source: review` 整詞改
+  - 套用：`apply --write` 寫入 3,085 處（另 23 處和同段答案重疊，結果相同，例如 生計／生計股），`rebuild --check`：21,318 筆全部套上、0 conflict；pytest 68 passed
+  - 沒處理：「回答」被 Qwen 保留的 496 處裡應該還有不少是「回檔」，不在這次的組合裡，之後可以另外問 `回答→回檔`
 
 原始規劃：
 

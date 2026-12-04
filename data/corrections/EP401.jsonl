@@ -4,6 +4,7 @@
 {"start": 358.31, "pos": 179, "before": "要往那個", "from": "男子", "to": "楠梓", "after": "方向走，", "source": "git:bc19257"}
 {"start": 818.75, "pos": 9, "before": "坡看那個", "from": "Manskin", "to": "Måneskin", "after": ",", "source": "git:bc19257"}
 {"start": 820.67, "pos": 9, "before": "去日本看", "from": "Terra", "to": "Taylor", "after": " Swi", "source": "git:bc19257"}
+{"start": 1173.33, "pos": 1, "before": "那", "from": "回答", "to": "輝達", "after": "不算，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1368.89, "pos": 6, "before": "一個叫做", "from": "LPCMM", "to": "LPCAMM", "after": ",", "source": "git:bc19257"}
 {"start": 1845.76, "pos": 8, "before": "道他有去", "from": "返鄉", "to": "反向", "after": "併購一家", "source": "git:bc19257"}
 {"start": 2026.88, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是我們的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -14,6 +15,7 @@
 {"start": 2376.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大被童生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2386.76, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2397.18, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2848.28, "pos": 0, "before": "", "from": "古矮", "to": "股癌", "after": "五星吹吹", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 2849.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2854.82, "pos": 2, "before": "知道", "from": "挨", "to": "癌", "after": "大不會穿", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2864.44, "pos": 7, "before": "僻自由的", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

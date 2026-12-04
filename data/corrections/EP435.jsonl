@@ -4,14 +4,20 @@
 {"start": 510.88, "pos": 11, "before": "way ", "from": "and Nashville", "to": "in a nutshell", "after": "裡面，", "source": "git:bc19257"}
 {"start": 512.64, "pos": 9, "before": "是你去搭", "from": "Fuel", "to": "Fjord", "after": "的渡輪，", "source": "git:bc19257"}
 {"start": 840.06, "pos": 4, "before": "孟恭或是", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 858.04, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "下一代產", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1296.88, "pos": 5, "before": "接去採用", "from": "靜默", "to": "浸沒", "after": "式，", "source": "git:bc19257"}
 {"start": 1312.2, "pos": 1, "before": "那", "from": "Single Face跟Two Face", "to": "Single-phase跟Two-phase", "after": "都有人使", "source": "git:bc19257"}
 {"start": 1360.7, "pos": 16, "before": "名詞就是", "from": "Coplate", "to": "Cold Plate", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplate→Cold Plate"}
 {"start": 1385.6, "pos": 10, "before": "用到這個", "from": "Coplate", "to": "Cold Plate", "after": ",", "source": "git:bc19257"}
 {"start": 1387.32, "pos": 3, "before": "那除了", "from": "Coplate", "to": "Cold Plate", "after": "之外，", "source": "git:bc19257"}
 {"start": 1425.58, "pos": 9, "before": "old加", "from": "Coplate", "to": "Cold Plate", "after": "就是幾千", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplate→Cold Plate"}
+{"start": 1529.06, "pos": 5, "before": "台灣的奇", "from": "鴻", "to": "鋐", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇鴻→奇鋐"}
 {"start": 1583.06, "pos": 8, "before": "惠的一些", "from": "華規", "to": "滑軌", "after": "廠商跟機", "source": "git:bc19257"}
+{"start": 1710.12, "pos": 1, "before": "在", "from": "匯", "to": "輝", "after": "達這邊其", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
+{"start": 1734.02, "pos": 1, "before": "但", "from": "匯", "to": "輝", "after": "達的產品", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
+{"start": 1754.0, "pos": 3, "before": "那其實", "from": "匯", "to": "輝", "after": "達複雜的", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
 {"start": 1848.98, "pos": 11, "before": "服器整個", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
+{"start": 1854.28, "pos": 16, "before": "錢還是被", "from": "揮打", "to": "輝達", "after": "賺走，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1901.94, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1910.52, "pos": 2, "before": "還請", "from": "矮", "to": "癌", "after": "大開金口", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1920.74, "pos": 2, "before": "感謝", "from": "矮", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
@@ -24,6 +30,13 @@
 {"start": 2058.72, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2090.79, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2108.11, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2199.18, "pos": 3, "before": "男友是", "from": "古", "to": "股", "after": "癌的，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2203.7, "pos": 3, "before": "男友是", "from": "古", "to": "股", "after": "癌的忠實", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2207.38, "pos": 7, "before": "以聽一下", "from": "古", "to": "股", "after": "癌，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2208.26, "pos": 4, "before": "我都覺得", "from": "古", "to": "股", "after": "癌是我最", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2214.78, "pos": 3, "before": "QQ謝", "from": "古", "to": "股", "after": "癌，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2224.06, "pos": 5, "before": "我大孟恭", "from": "古", "to": "股", "after": "癌大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2237.8, "pos": 0, "before": "", "from": "古", "to": "股", "after": "癌大大也", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2450.66, "pos": 1, "before": "天", "from": "海", "to": "癌", "after": "大有一種", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2452.2, "pos": 2, "before": "想問", "from": "海", "to": "癌", "after": "大畢業後", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2455.76, "pos": 3, "before": "然後祝", "from": "海", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

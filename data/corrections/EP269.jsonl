@@ -3,16 +3,21 @@
 {"start": 571.95, "pos": 34, "before": "堆都要拜", "from": "市", "to": "四", "after": "面佛。", "source": "git:bc19257"}
 {"start": 653.87, "pos": 4, "before": "你知道他", "from": "抱", "to": "搏", "after": "下去的瞬", "source": "git:bc19257"}
 {"start": 839.61, "pos": 7, "before": "我覺得中", "from": "壘", "to": "磊", "after": "的法說會", "source": "git:bc19257"}
+{"start": 886.25, "pos": 2, "before": "那中", "from": "壘", "to": "磊", "after": "會是我自", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 890.71, "pos": 0, "before": "", "from": "起基", "to": "啟碁", "after": "，", "source": "git:bc19257"}
 {"start": 891.95, "pos": 1, "before": "智", "from": "益", "to": "易", "after": "，", "source": "git:bc19257"}
 {"start": 909.23, "pos": 18, "before": "這種5G", "from": ",", "to": "", "after": "", "source": "git:bc19257"}
+{"start": 909.23, "pos": 2, "before": "像中", "from": "壘", "to": "磊", "after": "可能就是", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 912.83, "pos": 0, "before": "", "from": "Oren", "to": "O-RAN", "after": "什麼的，", "source": "git:bc19257"}
+{"start": 915.61, "pos": 7, "before": "們會看中", "from": "壘", "to": "磊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 917.41, "pos": 1, "before": "智", "from": "益", "to": "易", "after": "可能就是", "source": "qwen:qwen/qwen3.8-27b", "note": "智益→智易"}
+{"start": 929.25, "pos": 3, "before": "但是中", "from": "壘", "to": "磊", "after": "的法說會", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 949.43, "pos": 8, "before": "的用戶有", "from": "持交", "to": "遲繳", "after": "的狀況產", "source": "git:bc19257"}
 {"start": 1423.62, "pos": 6, "before": "這麼像與", "from": "其決", "to": "妻訣", "after": "別書，", "source": "git:bc19257"}
 {"start": 1618.2, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1624.26, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "怎麼想，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1637.4, "pos": 6, "before": "說想聽聽", "from": "AIDA", "to": "癌大", "after": "對奇蹟中", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
+{"start": 1637.4, "pos": 12, "before": "對奇蹟中", "from": "壘", "to": "磊", "after": "這類網通", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; 中壘→中磊"}
 {"start": 1653.54, "pos": 3, "before": "想聽聽", "from": "AIDA", "to": "癌大", "after": "對這個族", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 1658.54, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對這些有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 1688.82, "pos": 2, "before": "像是", "from": "Cross-Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}

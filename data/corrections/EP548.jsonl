@@ -4,6 +4,7 @@
 {"start": 1288.57, "pos": 28, "before": "力杰，矽", "from": "利捷", "to": "力杰", "after": "就是屬於", "source": "git:a4277a0"}
 {"start": 1374.29, "pos": 0, "before": "", "from": "競選場", "to": "晶圓廠", "after": "所做出來", "source": "git:a4277a0"}
 {"start": 1375.59, "pos": 10, "before": "是在美國", "from": "競選場", "to": "晶圓廠", "after": "做出來的", "source": "git:a4277a0"}
+{"start": 1616.51, "pos": 13, "before": "都很期待", "from": "夢工", "to": "孟恭", "after": "的生活分", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1928.01, "pos": 9, "before": "是最近在", "from": "FRED", "to": "Threads", "after": "上草的沸", "source": "git:a4277a0"}
 {"start": 1928.01, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1935.67, "pos": 12, "before": "開始收聽", "from": "愛", "to": "癌", "after": "大節目一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -12,10 +13,20 @@
 {"start": 1951.99, "pos": 8, "before": "夠活在有", "from": "愛", "to": "癌", "after": "大節目的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1958.49, "pos": 4, "before": "那就麻煩", "from": "愛", "to": "癌", "after": "大幫我對", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2221.72, "pos": 13, "before": "一起收聽", "from": "古來", "to": "股癌", "after": "的氣氛仔", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2329.5, "pos": 4, "before": "選我選我", "from": "夢工", "to": "孟恭", "after": "這個神功", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2407.44, "pos": 2, "before": "謝謝", "from": "夢工", "to": "孟恭", "after": "大大無私", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 2416.29, "pos": 12, "before": "聽也恭喜", "from": "來", "to": "癌", "after": "大家洗貨", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2429.63, "pos": 9, "before": "的感覺像", "from": "夢工", "to": "孟恭", "after": "所說的人", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2438.85, "pos": 2, "before": "那些", "from": "夢工", "to": "孟恭", "after": "製作優質", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2478.22, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "大大氣氛", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 2478.22, "pos": 23, "before": "年了感謝", "from": "猛攻", "to": "孟恭", "after": "大大帶我", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 2491.06, "pos": 19, "before": "畢業也祝", "from": "猛攻", "to": "孟恭", "after": "大大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 2500.32, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "我老公職", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 2524.5, "pos": 4, "before": "祝二寶公", "from": "猛攻", "to": "孟恭", "after": "一家人平", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2668.7, "pos": 15, "before": "是說魏哲", "from": "嘉", "to": "家", "after": "也在做類", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 2707.06, "pos": 5, "before": "最後想起", "from": "來", "to": "癌", "after": "大家用金", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2771.2, "pos": 27, "before": "節目謝謝", "from": "海", "to": "癌", "after": "大每週提", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2789.9, "pos": 6, "before": "五星推爆", "from": "海", "to": "癌", "after": "大想問海", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2789.9, "pos": 10, "before": "癌大想問", "from": "海", "to": "癌", "after": "大陳柏的", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2789.9, "pos": 26, "before": "技巧嗎祝", "from": "海", "to": "癌", "after": "大闔家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2874.35, "pos": 1, "before": "嗨", "from": "猛公", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}

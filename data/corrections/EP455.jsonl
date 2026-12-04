@@ -41,4 +41,9 @@
 {"start": 2811.04, "pos": 2, "before": "想去", "from": "AIDA", "to": "癌大", "after": "找到一檔", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2820.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2821.34, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "可以睡好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
+{"start": 2946.16, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期也可以", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2984.4, "pos": 16, "before": "萬的一個", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2996.4, "pos": 2, "before": "但是", "from": "臺子", "to": "台指", "after": "期是跌到", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2999.12, "pos": 13, "before": "gin ", "from": "close", "to": "call", "after": "要追繳的", "source": "git:bc19257"}
+{"start": 3003.48, "pos": 6, "before": "處就是說", "from": "臺子", "to": "台指", "after": "期的話可", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 3007.34, "pos": 2, "before": "然後", "from": "臺子", "to": "台指", "after": "期的話可", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}

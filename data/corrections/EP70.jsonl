@@ -3,6 +3,11 @@
 {"start": 777.04, "pos": 17, "before": "是範德，", "from": "範", "to": "汎", "after": "德永業，", "source": "git:bc19257"}
 {"start": 777.04, "pos": 40, "before": "，有在開", "from": "B&W", "to": "BMW", "after": "的應該就", "source": "git:bc19257"}
 {"start": 777.04, "pos": 55, "before": "為他就是", "from": "B&W", "to": "BMW", "after": "的代理商", "source": "git:bc19257"}
+{"start": 788.42, "pos": 23, "before": "，所以是", "from": "範", "to": "汎", "after": "德永業一", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
+{"start": 793.66, "pos": 1, "before": "那", "from": "範", "to": "汎", "after": "德永業他", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
+{"start": 888.94, "pos": 1, "before": "像", "from": "範", "to": "汎", "after": "德永業，", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
+{"start": 888.94, "pos": 34, "before": "講，這個", "from": "範", "to": "汎", "after": "德永業未", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
+{"start": 898.98, "pos": 0, "before": "", "from": "範", "to": "汎", "after": "德永業之", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 1043.64, "pos": 38, "before": "外一個是", "from": "蘇姿", "to": "舒茲", "after": "。", "source": "git:bc19257"}
 {"start": 1119.0, "pos": 13, "before": "d的這個", "from": "Ferranos", "to": "Theranos", "after": "公司呢，", "source": "git:bc19257"}
 {"start": 1219.6, "pos": 9, "before": "這家公司", "from": "Staggering Down", "to": "Staggeringly Dumb", "after": "，很蠢這", "source": "git:bc19257"}
@@ -22,6 +27,9 @@
 {"start": 1907.79, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於量化", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 1919.1, "pos": 14, "before": "略，請問", "from": "AIDA", "to": "癌大", "after": "的想法？", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2052.9, "pos": 8, "before": "講好像很", "from": "肥累", "to": "匪類", "after": "，好像說", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
+{"start": 2115.96, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大大直接", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2118.84, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大要日日", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2139.46, "pos": 14, "before": "專心的弄", "from": "古埃", "to": "股癌", "after": "就好。", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2149.98, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大節目主", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2153.92, "pos": 20, "before": "在電車聽", "from": "愛", "to": "癌", "after": "大節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2318.52, "pos": 19, "before": "說25倍", "from": "P1", "to": " PE", "after": ",", "source": "git:bc19257"}

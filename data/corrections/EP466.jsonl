@@ -1,13 +1,19 @@
 {"start": 297.78, "pos": 71, "before": "然後看到", "from": "秋冠", "to": "Choco", "after": "就說fu", "source": "git:bc19257"}
 {"start": 598.44, "pos": 81, "before": "不是什麼", "from": "90", "to": "九、十", "after": "位數，是", "source": "git:bc19257"}
 {"start": 743.44, "pos": 61, "before": "一點，那", "from": "安芝普", "to": "恩智浦", "after": "跟英菲林", "source": "git:bc19257"}
+{"start": 743.44, "pos": 66, "before": "智浦跟英", "from": "菲林", "to": "飛凌", "after": "，還有德", "source": "qwen:qwen/qwen3.8-27b", "note": "英菲林→英飛凌"}
 {"start": 772.35, "pos": 0, "before": "", "from": "GPT", "to": "IGBT", "after": "廠他們也", "source": "git:bc19257"}
 {"start": 999.53, "pos": 28, "before": "，像是在", "from": "COWAS", "to": "CoWoS", "after": "之外，在", "source": "git:bc19257"}
 {"start": 1007.15, "pos": 27, "before": "，像是在", "from": "COWAS", "to": "CoWoS", "after": "之外，在", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 在COWAS→在CoWoS"}
+{"start": 1007.31, "pos": 25, "before": "入了，那", "from": "灰", "to": "輝", "after": "達在後面", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 1181.54, "pos": 11, "before": "人在討論", "from": "CPU", "to": "CPO", "after": "", "source": "git:bc19257"}
 {"start": 1183.48, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "在過去幾", "source": "git:bc19257"}
+{"start": 1243.14, "pos": 6, "before": "是在一些", "from": "OSET", "to": "OSAT", "after": "跟接人代", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1637.28, "pos": 9, "before": "7的那種", "from": "CPU", "to": "CPO", "after": "", "source": "git:bc19257"}
 {"start": 1800.45, "pos": 3, "before": "就像是", "from": "Panetti的", "to": "Palantir 的 ", "after": "Onto", "source": "git:bc19257"}
+{"start": 1908.37, "pos": 4, "before": "原來你買", "from": "回答", "to": "輝達", "after": "的原因是", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 2175.02, "pos": 3, "before": "來謝孟", "from": "宮", "to": "恭", "after": "找孟宮", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
+{"start": 2175.02, "pos": 6, "before": "孟恭找孟", "from": "宮", "to": "恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
 {"start": 2211.12, "pos": 5, "before": "說別再叫", "from": "挨", "to": "癌", "after": "大了", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2213.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有看過", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2442.48, "pos": 7, "before": "叫做皮諾", "from": "球", "to": "丘", "after": "", "source": "git:bc19257"}

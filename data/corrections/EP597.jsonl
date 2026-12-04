@@ -3,6 +3,9 @@
 {"start": 223.8, "pos": 41, "before": "ok或是", "from": "GBT機", "to": "GPT", "after": "都可以，", "source": "git:a4277a0"}
 {"start": 309.04, "pos": 5, "before": "要什麼雙", "from": "魚", "to": "語", "after": "在裡面也", "source": "git:a4277a0"}
 {"start": 312.34, "pos": 8, "before": "，像是馬", "from": "裡", "to": "禮", "after": "遜啊這種", "source": "git:a4277a0"}
+{"start": 612.11, "pos": 2, "before": "做電", "from": "靈", "to": "零", "after": "組件，", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
+{"start": 612.87, "pos": 9, "before": "導體跟電", "from": "靈", "to": "零", "after": "組件沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
+{"start": 635.45, "pos": 15, "before": "導體或電", "from": "靈", "to": "零", "after": "組件相關", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
 {"start": 877.09, "pos": 2, "before": "就像", "from": "滑板店", "to": "華邦電", "after": "它是有很", "source": "git:a4277a0"}
 {"start": 878.83, "pos": 9, "before": "還有一個", "from": "Cube", "to": "CUBE", "after": ",", "source": "git:a4277a0"}
 {"start": 911.19, "pos": 17, "before": "gle的", "from": "Vale", "to": "Veo", "after": " 2,", "source": "git:a4277a0"}
@@ -21,6 +24,11 @@
 {"start": 1728.72, "pos": 3, "before": "跑到頭", "from": "五", "to": "湖", "after": "國小隔壁", "source": "git:a4277a0"}
 {"start": 1932.63, "pos": 7, "before": "面確定是", "from": "force", "to": "false", "after": " ala", "source": "git:a4277a0"}
 {"start": 1948.85, "pos": 5, "before": "像那什麼", "from": "異族", "to": "義煮", "after": "團，", "source": "git:a4277a0"}
+{"start": 1962.27, "pos": 4, "before": "男友表示", "from": "夢供", "to": "孟恭", "after": "我老公，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢供→孟恭"}
+{"start": 1966.45, "pos": 3, "before": "可以請", "from": "夢供", "to": "孟恭", "after": "川普的聲", "source": "qwen:qwen/qwen3.8-27b", "note": "夢供→孟恭"}
+{"start": 2013.65, "pos": 4, "before": "以前聽到", "from": "夢供", "to": "孟恭", "after": "說自己的", "source": "qwen:qwen/qwen3.8-27b", "note": "夢供→孟恭"}
+{"start": 2031.83, "pos": 3, "before": "那感謝", "from": "夢供", "to": "孟恭", "after": "爸媽姐姐", "source": "qwen:qwen/qwen3.8-27b", "note": "夢供→孟恭"}
+{"start": 2034.27, "pos": 8, "before": "那麼好的", "from": "夢供", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢供→孟恭"}
 {"start": 2177.29, "pos": 5, "before": "時候去打", "from": "有", "to": "流", "after": "感疫苗的", "source": "git:a4277a0"}
 {"start": 2197.85, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2200.85, "pos": 6, "before": "外要謝謝", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -36,4 +44,5 @@
 {"start": 2392.13, "pos": 4, "before": "那想麻煩", "from": "海", "to": "癌", "after": "大用猛男", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2397.25, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大祝福全", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2410.01, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大安最近", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2936.14, "pos": 11, "before": "體AI電", "from": "靈", "to": "零", "after": "組件這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
 {"start": 2978.94, "pos": 6, "before": "機會成本", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

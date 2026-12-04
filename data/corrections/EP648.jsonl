@@ -23,6 +23,7 @@
 {"start": 1374.12, "pos": 4, "before": "或是一些", "from": "COWAS", "to": "CoWoS", "after": "的設備股", "source": "git:d43172a"}
 {"start": 1405.6, "pos": 14, "before": "要去挑戰", "from": "COWAS", "to": "CoWoS", "after": "的一種封", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 1418.94, "pos": 3, "before": "所以像", "from": "COWAS", "to": "CoWoS", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
+{"start": 1421.58, "pos": 7, "before": ".3個光", "from": "照", "to": "罩", "after": "尺寸，", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1437.82, "pos": 10, "before": "有辦法在", "from": "COWAS", "to": "CoWoS", "after": "上面去做", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 在COWAS→在CoWoS"}
 {"start": 1443.52, "pos": 15, "before": "台積電的", "from": "COPOS", "to": "CoPoS", "after": ",", "source": "git:d43172a"}
 {"start": 1579.99, "pos": 10, "before": "會是用在", "from": "Gas", "to": "Glass", "after": " Car", "source": "git:d43172a"}

@@ -1,5 +1,7 @@
 {"start": 395.78, "pos": 0, "before": "", "from": "Cross track", "to": "CrowdStrike", "after": "稍微小一", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 986.04, "pos": 12, "before": "你有買到", "from": "漢", "to": "撼", "after": "訊，", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訊→撼訊"}
+{"start": 987.64, "pos": 0, "before": "", "from": "立", "to": "麗", "after": "臺，", "source": "qwen:qwen/qwen3.8-27b", "note": "立臺→麗臺"}
+{"start": 1186.16, "pos": 11, "before": "個東西是", "from": "古埃", "to": "股癌", "after": "也有，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1226.44, "pos": 3, "before": "一個是", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
 {"start": 1236.22, "pos": 0, "before": "", "from": "Paliton", "to": "Peloton", "after": "其實比較", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
 {"start": 1267.94, "pos": 0, "before": "", "from": "Paliton", "to": "Peloton", "after": "他也算是", "source": "git:bc19257"}

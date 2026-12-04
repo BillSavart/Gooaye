@@ -7,6 +7,8 @@
 {"start": 841.45, "pos": 15, "before": "itor", "from": "跟", "to": " 跟 ", "after": "NB,", "source": "git:bc19257"}
 {"start": 1067.88, "pos": 1, "before": "像", "from": "BMP", "to": "BNPL", "after": ",", "source": "git:bc19257"}
 {"start": 1325.3, "pos": 14, "before": "面講的無", "from": "稽之談", "to": "基之彈", "after": "，", "source": "git:bc19257"}
+{"start": 1426.45, "pos": 3, "before": "跟之前", "from": "利利", "to": "力麗", "after": "事件很像", "source": "qwen:qwen/qwen3.8-27b", "note": "利利→力麗"}
+{"start": 1428.29, "pos": 0, "before": "", "from": "利利", "to": "力麗", "after": "每次都會", "source": "qwen:qwen/qwen3.8-27b", "note": "利利→力麗"}
 {"start": 1528.29, "pos": 5, "before": "看到魏哲", "from": "嘉", "to": "家", "after": "他去質押", "source": "git:bc19257"}
 {"start": 1710.52, "pos": 8, "before": "他做那個", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:bc19257"}
 {"start": 1711.98, "pos": 0, "before": "", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:bc19257"}
@@ -20,10 +22,16 @@
 {"start": 1967.72, "pos": 3, "before": "最後做", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2035.44, "pos": 0, "before": "", "from": "進站", "to": "勁戰", "after": "，", "source": "git:bc19257"}
 {"start": 2035.78, "pos": 11, "before": "有人在騎", "from": "進站", "to": "勁戰", "after": "了，", "source": "git:bc19257"}
+{"start": 2067.64, "pos": 6, "before": "蔡姬請教", "from": "臺子齊", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子齊→台指期"}
 {"start": 2069.6, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2071.42, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大聊到臺", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2071.42, "pos": 4, "before": "癌大聊到", "from": "臺子齊", "to": "台指期", "after": "的好處，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 臺子齊→台指期"}
+{"start": 2080.34, "pos": 8, "before": "適合投資", "from": "臺子齊", "to": "台指期", "after": "呢？", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子齊→台指期"}
 {"start": 2088.22, "pos": 2, "before": "反請", "from": "愛", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2089.3, "pos": 3, "before": "最後做", "from": "愛", "to": "癌", "after": "大持股真", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2090.92, "pos": 10, "before": "說0槓買", "from": "臺子齊", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子齊→台指期"}
+{"start": 2135.72, "pos": 0, "before": "", "from": "臺子齊", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子齊→台指期"}
+{"start": 2196.08, "pos": 11, "before": "應部位的", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2295.22, "pos": 4, "before": "五星吹捧", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2297.02, "pos": 8, "before": "想要請教", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2312.12, "pos": 2, "before": "懇請", "from": "海", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

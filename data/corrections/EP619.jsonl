@@ -1,8 +1,18 @@
 {"start": 372.31, "pos": 23, "before": "去美國的", "from": "法馬", "to": "Pharma", "after": "上班，法", "source": "git:d43172a"}
 {"start": 372.31, "pos": 32, "before": "a上班，", "from": "法馬", "to": "Pharma", "after": "相關的公", "source": "git:d43172a"}
+{"start": 881.07, "pos": 5, "before": "家都不要", "from": "撥", "to": "博", "after": "通了，", "source": "qwen:qwen/qwen3.8-27b", "note": "撥通→博通"}
+{"start": 884.11, "pos": 3, "before": "或者說", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 885.87, "pos": 6, "before": "講說什麼", "from": "揮打", "to": "輝達", "after": "不行，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1265.33, "pos": 2, "before": "欸，", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 1368.72, "pos": 0, "before": "", "from": "耀", "to": "燿", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
+{"start": 1391.3, "pos": 0, "before": "", "from": "耀", "to": "燿", "after": "華來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 1978.99, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2285.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大還記得", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2505.05, "pos": 8, "before": "前也是念", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 2507.85, "pos": 3, "before": "那個念", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 2508.73, "pos": 0, "before": "", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 2509.69, "pos": 5, "before": "後我就改", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 2519.91, "pos": 10, "before": "pas跟", "from": "Cowas", "to": "CoWoS", "after": "一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 2966.43, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "是什麼東", "source": "git:d43172a"}
 {"start": 2967.95, "pos": 7, "before": "來進來到", "from": "CPU", "to": "CPO", "after": "的話", "source": "git:d43172a"}
 {"start": 2979.99, "pos": 5, "before": "個光電共", "from": "縫裝CPU", "to": "封裝 CPO", "after": "", "source": "git:d43172a"}

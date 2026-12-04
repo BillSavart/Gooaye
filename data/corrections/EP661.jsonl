@@ -33,10 +33,16 @@
 {"start": 1472.25, "pos": 1, "before": "漢", "from": "堂", "to": "唐", "after": "開出來的", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 1484.41, "pos": 11, "before": "己的這個", "from": "圈子", "to": "權值", "after": "股王，", "source": "git:d43172a"}
 {"start": 1691.2, "pos": 7, "before": "們覺得說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
+{"start": 2016.92, "pos": 6, "before": "前的什麼", "from": "coop", "to": "CoWoP", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "coop→CoWoP"}
+{"start": 2215.15, "pos": 2, "before": "像是", "from": "智", "to": "致", "after": "茂，", "source": "qwen:qwen/qwen3.8-27b", "note": "智茂→致茂"}
 {"start": 2219.43, "pos": 14, "before": "ket的", "from": "佳", "to": "嘉", "after": "澤跟新唐", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 2248.73, "pos": 12, "before": "et的話", "from": "佳", "to": "嘉", "after": "澤，", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 佳澤，→嘉澤，"}
+{"start": 2269.97, "pos": 0, "before": "", "from": "自貿", "to": "致茂", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "自貿→致茂"}
+{"start": 2377.21, "pos": 5, "before": "一個玻璃", "from": "機", "to": "基", "after": "板的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "玻璃機板→玻璃基板"}
 {"start": 2444.59, "pos": 10, "before": "抹布不用", "from": "撥線", "to": "玻纖", "after": "布了嗎，", "source": "git:d43172a"}
 {"start": 2447.19, "pos": 5, "before": "怎麼只有", "from": "數值", "to": "樹脂", "after": "漲到一關", "source": "git:d43172a"}
+{"start": 2451.89, "pos": 5, "before": "前面的廠", "from": "屋", "to": "務", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "廠屋→廠務"}
+{"start": 2452.73, "pos": 3, "before": "你說廠", "from": "屋", "to": "務", "after": "不好嗎，", "source": "qwen:qwen/qwen3.8-27b", "note": "廠屋→廠務"}
 {"start": 2459.03, "pos": 1, "before": "那", "from": "數值", "to": "樹脂", "after": "的話，", "source": "git:d43172a"}
 {"start": 2461.09, "pos": 1, "before": "國", "from": "金化雙劍", "to": "精化、雙鍵", "after": "，", "source": "git:d43172a"}
 {"start": 2464.07, "pos": 1, "before": "那", "from": "撥線", "to": "玻纖", "after": "布，", "source": "git:d43172a"}

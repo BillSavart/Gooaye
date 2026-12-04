@@ -1,7 +1,18 @@
+{"start": 0.15, "pos": 20, "before": "目由樂天", "from": "Cobo", "to": "Kobo", "after": "電子書贊", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 4.19, "pos": 2, "before": "樂天", "from": "Cobo", "to": "Kobo", "after": "電子書全", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 31.83, "pos": 19, "before": "購買樂天", "from": "Cobo", "to": "Kobo", "after": "電子書閱", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 39.45, "pos": 2, "before": "樂天", "from": "Cobo", "to": "Kobo", "after": "電子書閱", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 47.77, "pos": 3, "before": "我覺得", "from": "Cobo", "to": "Kobo", "after": "這段寫的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 53.79, "pos": 7, "before": "覺得樂天", "from": "Cobo", "to": "Kobo", "after": "的閱讀器", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 1038.02, "pos": 9, "before": "到比方說", "from": "四星", "to": "世芯", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
+{"start": 1041.22, "pos": 3, "before": "或是說", "from": "藥燈", "to": "耀登", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "藥燈→耀登"}
+{"start": 1187.74, "pos": 2, "before": "好像", "from": "連", "to": "聯", "after": "電也就漲", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 1220.0, "pos": 10, "before": "前很猛的", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1222.94, "pos": 2, "before": "就是", "from": "偽", "to": "緯", "after": "創分出來", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
 {"start": 1222.94, "pos": 12, "before": "個小金雞", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
+{"start": 1230.18, "pos": 11, "before": "相關像是", "from": "普", "to": "譜", "after": "瑞做高速", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1233.78, "pos": 4, "before": "以及像是", "from": "佳", "to": "嘉", "after": "澤做連接", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
+{"start": 1263.46, "pos": 4, "before": "像比方說", "from": "普", "to": "譜", "after": "瑞是千元", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1264.98, "pos": 0, "before": "", "from": "佳", "to": "嘉", "after": "澤也是要", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 1268.14, "pos": 1, "before": "那", "from": "微影", "to": "緯穎", "after": "也是很貴", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1580.86, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大不吝分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -9,6 +20,7 @@
 {"start": 1634.78, "pos": 3, "before": "如果是", "from": "AIDA", "to": "癌大", "after": "會建議怎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1636.54, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "教學，祝", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1697.99, "pos": 2, "before": "就是", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
+{"start": 1762.15, "pos": 14, "before": "面聊到的", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 2178.32, "pos": 2, "before": "五星", "from": "海", "to": "癌", "after": "大崔崔崔", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2257.16, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2266.86, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "在能力跟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

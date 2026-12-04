@@ -21,6 +21,10 @@
 {"start": 1428.74, "pos": 1, "before": "那", "from": "00632L", "to": "00672L", "after": ",", "source": "git:bc19257"}
 {"start": 1464.94, "pos": 9, "before": "來聊這個", "from": "00632L", "to": "00632R", "after": ",", "source": "git:bc19257"}
 {"start": 1466.7, "pos": 0, "before": "", "from": "00632L", "to": "00632R", "after": "呢，", "source": "git:bc19257"}
+{"start": 1467.6, "pos": 7, "before": "就是放空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1473.68, "pos": 6, "before": "拿去放空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1535.0, "pos": 13, "before": "場上放空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1548.78, "pos": 9, "before": "要去放空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1905.57, "pos": 9, "before": "五星吹爆", "from": "挨", "to": "癌", "after": "大的，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1907.45, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大所有都", "source": "git:bc19257"}
 {"start": 2004.51, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大讓我在", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

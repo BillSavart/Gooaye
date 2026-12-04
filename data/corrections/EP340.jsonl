@@ -7,6 +7,8 @@
 {"start": 1292.77, "pos": 2, "before": "像是", "from": "Uptem的", "to": "Optane ", "after": "Memo", "source": "git:bc19257"}
 {"start": 1297.59, "pos": 0, "before": "", "from": "Risk 5", "to": "RISC-V", "after": ",", "source": "git:bc19257"}
 {"start": 1321.57, "pos": 0, "before": "", "from": "Safari Pits", "to": "Sapphire Rapids", "after": ",", "source": "git:bc19257"}
+{"start": 1367.04, "pos": 8, "before": "應該就是", "from": "維", "to": "緯", "after": "穎，", "source": "qwen:qwen/qwen3.8-27b", "note": "維穎→緯穎"}
+{"start": 1391.28, "pos": 12, "before": "ro美超", "from": "維", "to": "微", "after": "加公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "美超維→美超微; 超維→超微"}
 {"start": 1458.32, "pos": 9, "before": "在提到的", "from": "昇", "to": "神", "after": "達，", "source": "git:bc19257"}
 {"start": 1460.16, "pos": 7, "before": "他旗下的", "from": "昇", "to": "神", "after": "雲，", "source": "git:bc19257"}
 {"start": 1548.58, "pos": 7, "before": "高的就是", "from": "微影", "to": "緯穎", "after": "跟鴻海，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
@@ -18,6 +20,7 @@
 {"start": 1656.28, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達其實", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
 {"start": 1669.54, "pos": 11, "before": "到的什麼", "from": "音", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
 {"start": 1671.44, "pos": 0, "before": "", "from": "微", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
+{"start": 1676.24, "pos": 1, "before": "佳", "from": "士", "to": "世", "after": "達或什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "佳士達→佳世達"}
 {"start": 1688.98, "pos": 3, "before": "就在說", "from": "音", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
 {"start": 1691.24, "pos": 10, "before": "用跑去買", "from": "音", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
 {"start": 1740.04, "pos": 3, "before": "所以像", "from": "偽", "to": "緯", "after": "創最近的", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -31,14 +34,23 @@
 {"start": 1895.5, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2049.79, "pos": 3, "before": "香港群", "from": "海", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2051.83, "pos": 3, "before": "那祝福", "from": "海", "to": "癌", "after": "大永遠都", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2088.14, "pos": 0, "before": "", "from": "谷愛", "to": "股癌", "after": "不愛我，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 2201.44, "pos": 7, "before": "一次聽到", "from": "AIDA", "to": "癌大", "after": "無法控制", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2207.2, "pos": 2, "before": "但是", "from": "AIDA", "to": "癌大", "after": "笑成這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2294.6, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2298.56, "pos": 5, "before": "些是使用", "from": "臺子", "to": "台指", "after": "期去做無", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2301.08, "pos": 3, "before": "那其實", "from": "臺子", "to": "台指", "after": "期你就可", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2515.54, "pos": 6, "before": "我是透過", "from": "臺子", "to": "台指", "after": "期去做，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2549.62, "pos": 1, "before": "在", "from": "秋季", "to": "退休", "after": "附近的時", "source": "git:bc19257"}
 {"start": 2600.38, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安安你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2608.26, "pos": 2, "before": "相信", "from": "愛", "to": "癌", "after": "大在閱讀", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2712.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2712.34, "pos": 9, "before": "聽博音跟", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2722.14, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大這邊提", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2729.68, "pos": 9, "before": "中年人聽", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2831.43, "pos": 4, "before": "你去看定", "from": "貓", "to": "錨", "after": "的分析就", "source": "git:bc19257"}
 {"start": 2833.21, "pos": 2, "before": "就定", "from": "貓", "to": "錨", "after": "都已經寫", "source": "git:bc19257"}
 {"start": 2834.29, "pos": 3, "before": "所以定", "from": "貓", "to": "錨", "after": "的東西我", "source": "qwen:qwen/qwen3.8-27b", "note": "定貓→定錨"}
 {"start": 2835.53, "pos": 13, "before": "直接把定", "from": "貓", "to": "錨", "after": "的東西翻", "source": "qwen:qwen/qwen3.8-27b", "note": "定貓→定錨"}
+{"start": 2850.99, "pos": 4, "before": "這個什麼", "from": "同波", "to": "銅箔", "after": "基板怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "同波基板→銅箔基板"}
+{"start": 2852.95, "pos": 3, "before": "裡面的", "from": "波", "to": "玻", "after": "纖布要抽", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}

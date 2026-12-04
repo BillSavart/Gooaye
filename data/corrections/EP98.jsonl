@@ -7,6 +7,8 @@
 {"start": 575.12, "pos": 13, "before": "urry", "from": "找蟹", "to": "早洩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
 {"start": 624.44, "pos": 0, "before": "", "from": "卡山卓", "to": "Cassandra", "after": "博士", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
 {"start": 759.69, "pos": 2, "before": "因為", "from": "捕風", "to": "卜蜂", "after": "在前陣子", "source": "git:bc19257"}
+{"start": 938.66, "pos": 10, "before": "I就是動", "from": "勢", "to": "視", "after": "暴雪", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
+{"start": 941.04, "pos": 1, "before": "動", "from": "勢", "to": "視", "after": "暴雪也是", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
 {"start": 1664.2, "pos": 5, "before": "是一個是", "from": "TC-TZF", "to": "TCEZF", "after": "", "source": "git:bc19257"}
 {"start": 1670.3, "pos": 1, "before": "那", "from": "TC-TZF", "to": "TCEZF", "after": "就是一個", "source": "git:bc19257"}
 {"start": 1740.83, "pos": 2, "before": "就是", "from": "Paliton", "to": "Peloton", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}

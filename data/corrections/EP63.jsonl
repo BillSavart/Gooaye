@@ -9,8 +9,11 @@
 {"start": 903.06, "pos": 0, "before": "", "from": "Alessian", "to": "Atlassian", "after": "這家公司", "source": "git:bc19257"}
 {"start": 1062.24, "pos": 3, "before": "連聯發", "from": "客", "to": "科", "after": "的晶片都", "source": "git:bc19257"}
 {"start": 1368.7, "pos": 16, "before": "兇的就是", "from": "利基", "to": "立積", "after": "，", "source": "git:bc19257"}
+{"start": 1371.36, "pos": 0, "before": "", "from": "利基", "to": "立積", "after": "這個就蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}
+{"start": 1373.1, "pos": 2, "before": "因為", "from": "利基", "to": "立積", "after": "他不是直", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}
 {"start": 1375.82, "pos": 4, "before": "他做的是", "from": "攝", "to": "射", "after": "頻，", "source": "git:bc19257"}
 {"start": 1386.1, "pos": 4, "before": "那裡面做", "from": "攝", "to": "射", "after": "頻的利基", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
+{"start": 1386.1, "pos": 7, "before": "做射頻的", "from": "利基", "to": "立積", "after": "當然他就", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 攝頻→射頻"}
 {"start": 1561.04, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大請受萊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1569.44, "pos": 4, "before": "即便只聽", "from": "挨", "to": "癌", "after": "大講生活", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1586.44, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大關於停", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -19,6 +22,8 @@
 {"start": 1638.88, "pos": 10, "before": "下泰金寶", "from": "", "to": "-DR", "after": "嗎，", "source": "git:bc19257"}
 {"start": 1643.86, "pos": 0, "before": "", "from": "太", "to": "泰", "after": "金寶這個", "source": "git:bc19257"}
 {"start": 1643.86, "pos": 3, "before": "泰金寶", "from": "", "to": "-DR", "after": "這個就跟", "source": "git:bc19257"}
+{"start": 1643.86, "pos": 12, "before": "就跟美德", "from": "", "to": "醫", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "美德一→美德醫"}
+{"start": 1658.02, "pos": 6, "before": "你講什麼", "from": "太", "to": "泰", "after": "金寶，", "source": "qwen:qwen/qwen3.8-27b", "note": "太金→泰金; 太金寶→泰金寶"}
 {"start": 1682.58, "pos": 11, "before": "留言獻給", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1684.76, "pos": 13, "before": "聽下來就", "from": "挨", "to": "癌", "after": "大的最喜", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1688.24, "pos": 8, "before": "奏都沒有", "from": "挨", "to": "癌", "after": "大順，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

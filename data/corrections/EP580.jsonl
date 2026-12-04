@@ -17,6 +17,12 @@
 {"start": 2762.64, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2773.68, "pos": 3, "before": "那希望", "from": "Aida", "to": "癌大", "after": "可以祝她", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
 {"start": 2784.36, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2808.36, "pos": 11, "before": "明太跟精", "from": "彩", "to": "材", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "精彩→精材"}
+{"start": 2852.51, "pos": 2, "before": "那精", "from": "彩", "to": "材", "after": "的話就台", "source": "qwen:qwen/qwen3.8-27b", "note": "精彩→精材"}
+{"start": 2866.45, "pos": 9, "before": "能跟那個", "from": "彩玉", "to": "采鈺", "after": "有點像，", "source": "qwen:qwen/qwen3.8-27b", "note": "彩玉→采鈺"}
+{"start": 2870.61, "pos": 4, "before": "那其實精", "from": "彩", "to": "材", "after": "在幾年前", "source": "qwen:qwen/qwen3.8-27b", "note": "精彩→精材"}
+{"start": 2877.37, "pos": 13, "before": "意像什麼", "from": "彩玉", "to": "采鈺", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "彩玉→采鈺"}
+{"start": 2880.37, "pos": 1, "before": "精", "from": "彩", "to": "材", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "精彩→精材"}
 {"start": 2893.19, "pos": 10, "before": "看到那個", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "git:a4277a0"}
 {"start": 2895.53, "pos": 11, "before": "跟大家聊", "from": "Inpinch", "to": "Impinj", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch→Impinj"}
 {"start": 2903.69, "pos": 5, "before": "為我看到", "from": "Unicor", "to": "Uniqlo", "after": "的自動結", "source": "git:a4277a0"}

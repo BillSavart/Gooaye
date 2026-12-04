@@ -17,6 +17,7 @@
 {"start": 1229.73, "pos": 3, "before": "聯發科", "from": "利基", "to": "立積", "after": "等等的，", "source": "git:bc19257"}
 {"start": 1236.73, "pos": 0, "before": "", "from": "Gomexx", "to": "Goldman Sachs", "after": "有出一個", "source": "git:bc19257"}
 {"start": 1343.38, "pos": 8, "before": "去懲罰中", "from": "興", "to": "芯國際", "after": "，", "source": "git:bc19257"}
+{"start": 1473.56, "pos": 5, "before": "是跟這個", "from": "Global Foundry", "to": "GlobalFoundries", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Global Foundry→GlobalFoundries"}
 {"start": 1475.32, "pos": 0, "before": "", "from": "Global Founder", "to": "GlobalFoundries", "after": "買的，", "source": "git:bc19257"}
 {"start": 1477.56, "pos": 9, "before": "去吃下中", "from": "興", "to": "芯國際", "after": "掉下來的", "source": "git:bc19257"}
 {"start": 1538.14, "pos": 4, "before": "聯電、智", "from": "源", "to": "原", "after": "等等，", "source": "git:bc19257"}
@@ -34,4 +35,5 @@
 {"start": 1968.24, "pos": 2, "before": "常聽", "from": "AIDA", "to": "癌大", "after": "在Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1977.7, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "會選擇怎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 2101.68, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於ET", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2169.18, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大變成我", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2451.53, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大怎麼辦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

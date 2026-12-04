@@ -15,6 +15,8 @@
 {"start": 1295.39, "pos": 0, "before": "", "from": "零化鷹", "to": "磷化銦", "after": "的雷射相", "source": "git:d43172a"}
 {"start": 1337.73, "pos": 3, "before": "或者說", "from": "零化鷹", "to": "磷化銦", "after": "相關的雷", "source": "qwen:qwen/qwen3.8-27b", "note": "零化鷹→磷化銦"}
 {"start": 1345.47, "pos": 4, "before": "也就是說", "from": "Vixel", "to": "VCSEL", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Vixel→VCSEL"}
+{"start": 1380.43, "pos": 14, "before": "edo跟", "from": "Astra", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astra Labs→Astera Labs; Astra→Astera"}
+{"start": 1403.45, "pos": 6, "before": "edo跟", "from": "Astra", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astra Labs→Astera Labs; Astra→Astera"}
 {"start": 1441.13, "pos": 10, "before": "一個磷化", "from": "銀", "to": "銦", "after": "的雷射去", "source": "git:d43172a"}
 {"start": 1473.19, "pos": 4, "before": "就是透過", "from": "vixel", "to": "VCSEL", "after": "的方式，", "source": "git:d43172a"}
 {"start": 1474.77, "pos": 1, "before": "那", "from": "vixel", "to": "VCSEL", "after": "大家已經", "source": "git:d43172a"}

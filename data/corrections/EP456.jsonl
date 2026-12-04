@@ -3,7 +3,10 @@
 {"start": 706.08, "pos": 2, "before": "買個", "from": "Dale", "to": "Dell", "after": "", "source": "git:bc19257"}
 {"start": 708.14, "pos": 2, "before": "買個", "from": "FarberNet", "to": "Fabrinet", "after": "", "source": "git:bc19257"}
 {"start": 709.0, "pos": 2, "before": "買個", "from": "Enfino", "to": "Amphenol", "after": "", "source": "git:bc19257"}
+{"start": 720.46, "pos": 5, "before": "有一直從", "from": "匯", "to": "輝", "after": "達提款出", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
+{"start": 722.04, "pos": 0, "before": "", "from": "匯", "to": "輝", "after": "達裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
 {"start": 823.66, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "一下要一", "source": "git:bc19257"}
+{"start": 834.72, "pos": 3, "before": "有一股", "from": "回答", "to": "輝達", "after": "1000", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 842.18, "pos": 4, "before": "你有十股", "from": "回答", "to": "輝達", "after": "", "source": "git:bc19257"}
 {"start": 843.14, "pos": 6, "before": "你的一股", "from": "回答", "to": "輝達", "after": "", "source": "git:bc19257"}
 {"start": 1118.47, "pos": 7, "before": "ace ", "from": "Harper", "to": "Hopper", "after": "", "source": "git:bc19257"}

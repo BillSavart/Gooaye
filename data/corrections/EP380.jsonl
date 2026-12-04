@@ -13,6 +13,7 @@
 {"start": 1605.24, "pos": 8, "before": "假設這個", "from": "社評", "to": "射頻", "after": "有復甦的", "source": "git:bc19257"}
 {"start": 1628.01, "pos": 0, "before": "", "from": "Anapurna", "to": "Annapurna", "after": "做的東西", "source": "git:bc19257"}
 {"start": 1629.53, "pos": 7, "before": "明年才有", "from": "COWAS", "to": "CoWoS", "after": "的放量，", "source": "git:bc19257"}
+{"start": 1650.01, "pos": 0, "before": "", "from": "社平", "to": "射頻", "after": "通訊，", "source": "qwen:qwen/qwen3.8-27b", "note": "社平→射頻"}
 {"start": 1915.37, "pos": 3, "before": "感受到", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1924.57, "pos": 6, "before": "在此推薦", "from": "挨", "to": "癌", "after": "大植物圈", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1940.05, "pos": 6, "before": "真心推薦", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

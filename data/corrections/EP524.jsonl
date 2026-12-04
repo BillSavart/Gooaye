@@ -3,6 +3,7 @@
 {"start": 548.32, "pos": 10, "before": "家都在發", "from": "訪詞", "to": "紡織", "after": "相關的，", "source": "git:a4277a0"}
 {"start": 749.48, "pos": 9, "before": "是做這個", "from": "PowerPimic", "to": "PMIC", "after": "的，", "source": "git:a4277a0"}
 {"start": 1079.66, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的一個財", "source": "git:a4277a0"}
+{"start": 1090.16, "pos": 1, "before": "以", "from": "回答", "to": "輝達", "after": "來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1239.94, "pos": 11, "before": "入的營收", "from": "Kager", "to": "CAGR", "after": "是50%", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; Kager是→CAGR是"}
 {"start": 1247.42, "pos": 14, "before": "了5年的", "from": "Kager", "to": "CAGR", "after": "是45%", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; Kager是→CAGR是; 的Kager→的CAGR"}
 {"start": 1260.52, "pos": 5, "before": "套它給的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
@@ -21,6 +22,10 @@
 {"start": 2111.91, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2126.17, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大會不會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2136.31, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2891.64, "pos": 2, "before": "做空", "from": "臺子棋", "to": "台指期", "after": "？", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
+{"start": 2897.56, "pos": 4, "before": "不會去用", "from": "臺子棋", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
+{"start": 2898.46, "pos": 2, "before": "因為", "from": "臺子棋", "to": "台指期", "after": "你等於是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
+{"start": 2907.12, "pos": 7, "before": "貨不會是", "from": "臺子棋", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
 {"start": 2913.7, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2916.6, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2920.38, "pos": 2, "before": "基於", "from": "Marvel", "to": "Marvell", "after": "和Ama", "source": "git:a4277a0"}

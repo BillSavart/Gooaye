@@ -4,6 +4,8 @@
 {"start": 572.76, "pos": 7, "before": "天要去收", "from": "Celtronic", "to": "Siltronic", "after": ",", "source": "git:bc19257"}
 {"start": 576.22, "pos": 12, "before": "nic是", "from": "試", "to": "世", "after": "創，", "source": "git:bc19257"}
 {"start": 576.22, "pos": 2, "before": "其實", "from": "Celtronic", "to": "Siltronic", "after": "是世創，", "source": "qwen:qwen/qwen3.8-27b", "note": "Celtronic→Siltronic"}
+{"start": 592.7, "pos": 4, "before": "我們看到", "from": "試", "to": "世", "after": "創的連日", "source": "qwen:qwen/qwen3.8-27b", "note": "試創→世創"}
+{"start": 621.26, "pos": 10, "before": "的反而是", "from": "試", "to": "世", "after": "創這家公", "source": "qwen:qwen/qwen3.8-27b", "note": "試創→世創"}
 {"start": 860.21, "pos": 6, "before": "我覺得特", "from": "殺", "to": "斯拉", "after": "在這部分", "source": "git:bc19257"}
 {"start": 889.85, "pos": 4, "before": "為什麼特", "from": "殺", "to": "斯拉", "after": "還是可以", "source": "git:bc19257"}
 {"start": 936.39, "pos": 2, "before": "那特", "from": "殺", "to": "斯拉", "after": "在哭的這", "source": "git:bc19257"}
@@ -16,6 +18,7 @@
 {"start": 1510.15, "pos": 8, "before": "價的理由", "from": "蔑視", "to": "滅失", "after": "之後，", "source": "git:bc19257"}
 {"start": 1644.77, "pos": 7, "before": "部分它的", "from": "Wall", "to": "Walled", "after": " Gar", "source": "git:bc19257"}
 {"start": 1967.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1971.88, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股配置是", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2039.16, "pos": 0, "before": "", "from": "骨骸", "to": "股癌", "after": "小魯哥跟", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2151.53, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2159.09, "pos": 2, "before": "希望", "from": "Ida", "to": "癌大", "after": "可以勸他", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

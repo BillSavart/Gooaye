@@ -5,6 +5,7 @@
 {"start": 439.28, "pos": 3, "before": "那這個", "from": "Bellback", "to": "Build Back", "after": " Bet", "source": "git:bc19257"}
 {"start": 469.48, "pos": 8, "before": "般的這個", "from": "壽星", "to": "受薪", "after": "階級", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 510.06, "pos": 3, "before": "或者說", "from": "亞斯", "to": "雅詩", "after": "蘭黛的這", "source": "git:bc19257"}
+{"start": 858.06, "pos": 7, "before": "是跑去打", "from": "臺子騎", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 865.54, "pos": 0, "before": "", "from": "QEQ跟TQEQ", "to": "QQQ跟TQQQ", "after": "", "source": "git:bc19257"}
 {"start": 868.92, "pos": 0, "before": "", "from": "QEQ", "to": "QQQ", "after": "就是一個", "source": "git:bc19257"}
 {"start": 871.56, "pos": 1, "before": "那", "from": "TQEQ", "to": "TQQQ", "after": "就是加了", "source": "git:bc19257"}
@@ -13,6 +14,7 @@
 {"start": 1542.1, "pos": 6, "before": "你又是做", "from": "單重", "to": "當沖", "after": "的", "source": "git:bc19257"}
 {"start": 1649.1, "pos": 12, "before": "案例是瑞", "from": "玉", "to": "昱", "after": "", "source": "git:bc19257"}
 {"start": 1651.5, "pos": 1, "before": "瑞", "from": "玉", "to": "昱", "after": "", "source": "git:bc19257"}
+{"start": 1719.92, "pos": 6, "before": "人會使用", "from": "臺子", "to": "台指", "after": "期來取代", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1811.6, "pos": 2, "before": "蹭點", "from": "AIDA", "to": "癌大", "after": "流量來補", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1819.84, "pos": 1, "before": "被", "from": "AIDA", "to": "癌大", "after": "無情綱", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1825.26, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "幫忙用客", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -23,6 +25,7 @@
 {"start": 1912.02, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大立積跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1915.16, "pos": 5, "before": "也想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1922.86, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大一家", "source": "git:bc19257"}
+{"start": 1933.4, "pos": 3, "before": "那你說", "from": "利基", "to": "立積", "after": "跟卓盛維", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}
 {"start": 1935.92, "pos": 9, "before": "是做前端", "from": "色評", "to": "射頻", "after": "的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "色評→射頻"}
 {"start": 1941.26, "pos": 2, "before": "你說", "from": "Coral", "to": "Qorvo", "after": "那Sky", "source": "git:bc19257"}
 {"start": 1943.74, "pos": 9, "before": "這個前端", "from": "色評", "to": "射頻", "after": "的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "色評→射頻"}

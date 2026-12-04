@@ -1,15 +1,26 @@
 {"start": 193.08, "pos": 5, "before": "之前住在", "from": "中澳", "to": "忠孝", "after": "新生那邊", "source": "git:bc19257"}
 {"start": 200.56, "pos": 8, "before": "就是那個", "from": "山", "to": "三", "after": "創嘛，", "source": "git:bc19257"}
+{"start": 497.15, "pos": 10, "before": "一些IP", "from": "細製材", "to": "矽智財", "after": "的股票，", "source": "qwen:qwen/qwen3.8-27b", "note": "細製材→矽智財"}
 {"start": 619.61, "pos": 3, "before": "然後年", "from": "負額", "to": "複合", "after": "成長上修", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
+{"start": 685.85, "pos": 6, "before": "這些IP", "from": "細製材", "to": "矽智財", "after": "的公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "細製材→矽智財"}
+{"start": 688.05, "pos": 2, "before": "這些", "from": "細製材", "to": "矽智財", "after": "公司他們", "source": "qwen:qwen/qwen3.8-27b", "note": "細製材→矽智財"}
 {"start": 758.93, "pos": 9, "before": "電旗下智", "from": "源", "to": "原", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原; 智源，→智原，"}
+{"start": 765.15, "pos": 12, "before": "科底下的", "from": "金星", "to": "晶心", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "金星科→晶心科"}
 {"start": 768.63, "pos": 13, "before": "個是在講", "from": "RiskFi", "to": "RISC-V", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "RiskFi→RISC-V; RiskFi的→RISC-V的"}
 {"start": 777.89, "pos": 4, "before": "然後以及", "from": "M3E", "to": "M31", "after": ",", "source": "git:bc19257"}
 {"start": 779.31, "pos": 2, "before": "就是", "from": "圓心", "to": "円星", "after": "，", "source": "git:bc19257"}
 {"start": 964.07, "pos": 14, "before": "kes ", "from": "Welfare", "to": "Wafer", "after": " Pri", "source": "git:bc19257"}
+{"start": 1083.21, "pos": 13, "before": "公司是信", "from": "華", "to": "驊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
+{"start": 1085.27, "pos": 2, "before": "那信", "from": "華", "to": "驊", "after": "是做BM", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
+{"start": 1090.87, "pos": 9, "before": "的就是信", "from": "華", "to": "驊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1093.19, "pos": 6, "before": "6669", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1094.61, "pos": 0, "before": "", "from": "微影", "to": "緯穎", "after": "是在做組", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1098.89, "pos": 5, "before": "再來就是", "from": "普", "to": "譜", "after": "瑞是做P", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1102.07, "pos": 4, "before": "然後以及", "from": "佳", "to": "嘉", "after": "澤353", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
+{"start": 1111.23, "pos": 2, "before": "那信", "from": "華", "to": "驊", "after": "雖然他是", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1186.23, "pos": 7, "before": "應該就是", "from": "Pfizer", "to": "Phison", "after": ",", "source": "git:bc19257"}
+{"start": 1209.91, "pos": 2, "before": "就是", "from": "翔", "to": "祥", "after": "碩跟信華", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊; 翔碩→祥碩"}
+{"start": 1209.91, "pos": 6, "before": "祥碩跟信", "from": "華", "to": "驊", "after": "就是沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊; 翔碩→祥碩"}
 {"start": 1398.36, "pos": 10, "before": "個思路給", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1400.94, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "創一個基", "source": "git:bc19257"}
 {"start": 1472.17, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "git:bc19257"}

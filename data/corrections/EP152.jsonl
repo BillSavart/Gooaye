@@ -6,7 +6,9 @@
 {"start": 759.08, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "這家公司", "source": "git:d43172a"}
 {"start": 759.08, "pos": 12, "before": "算是中美", "from": "經濟學院", "to": "晶集團", "after": "裡面，", "source": "git:d43172a"}
 {"start": 763.96, "pos": 7, "before": "看到中美", "from": "金", "to": "晶", "after": "，", "source": "git:d43172a"}
+{"start": 765.18, "pos": 7, "before": "看到環球", "from": "金", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 766.26, "pos": 11, "before": "收購德國", "from": "四", "to": "世", "after": "創，", "source": "git:d43172a"}
+{"start": 766.26, "pos": 4, "before": "因為環球", "from": "金", "to": "晶", "after": "跑去收購", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 770.14, "pos": 9, "before": "上很常跟", "from": "文貌", "to": "穩懋", "after": "綁在一起", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 772.2, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "是大家很", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 780.8, "pos": 7, "before": "技術沒有", "from": "文貌", "to": "穩懋", "after": "這麼先進", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌這→穩懋這"}
@@ -18,6 +20,7 @@
 {"start": 948.15, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "有做佈局", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
 {"start": 962.09, "pos": 12, "before": "什麼豐達", "from": "克", "to": "科", "after": "，", "source": "git:bc19257"}
 {"start": 964.01, "pos": 7, "before": "做這個空", "from": "8", "to": "巴", "after": "的，", "source": "git:bc19257"}
+{"start": 1066.25, "pos": 4, "before": "或者什麼", "from": "色屏", "to": "射頻", "after": "相關的，", "source": "qwen:qwen/qwen3.8-27b", "note": "色屏→射頻"}
 {"start": 1069.79, "pos": 1, "before": "那", "from": "鵬沉", "to": "朋程", "after": "就是要去", "source": "git:bc19257"}
 {"start": 1086.41, "pos": 2, "before": "這個", "from": "鵬沉", "to": "朋程", "after": "的碳化矽", "source": "git:bc19257"}
 {"start": 1097.05, "pos": 5, "before": "到他直接", "from": "工廠庭", "to": "攻漲停", "after": "鎖上去，", "source": "git:bc19257"}
@@ -58,5 +61,8 @@
 {"start": 2252.74, "pos": 3, "before": "應該說", "from": "GAS", "to": "GaAs", "after": ",", "source": "git:bc19257"}
 {"start": 2253.98, "pos": 0, "before": "", "from": "生化家", "to": "GaAs", "after": "等二三代", "source": "git:bc19257"}
 {"start": 2333.8, "pos": 6, "before": "不是在講", "from": "利基", "to": "立積", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基，→立積，"}
+{"start": 2335.14, "pos": 4, "before": "應該在講", "from": "利基", "to": "立積", "after": "吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}
 {"start": 2343.5, "pos": 2, "before": "就是", "from": "攝", "to": "射", "after": "頻元件，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 2344.6, "pos": 7, "before": "是交由宏", "from": "傑", "to": "捷", "after": "科代工，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
+{"start": 2346.78, "pos": 7, "before": "應該在講", "from": "利基", "to": "立積", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}
+{"start": 2349.02, "pos": 2, "before": "對於", "from": "利基", "to": "立積", "after": "確實是一", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}

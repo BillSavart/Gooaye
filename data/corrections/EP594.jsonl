@@ -11,12 +11,19 @@
 {"start": 966.38, "pos": 10, "before": "不要去買", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 1013.64, "pos": 9, "before": "去看一下", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 1041.08, "pos": 3, "before": "我覺得", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
+{"start": 1059.52, "pos": 11, "before": "的聚焦在", "from": "Scopio", "to": "Scorpio", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Scopio→Scorpio"}
 {"start": 1137.8, "pos": 0, "before": "", "from": "SDR", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
+{"start": 1392.79, "pos": 6, "before": "位台中謝", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
+{"start": 1420.03, "pos": 4, "before": "感恩，祝", "from": "夢工", "to": "孟恭", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1673.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1674.62, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大提供優", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1678.44, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大用美國", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1683.0, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1685.18, "pos": 4, "before": "下面一位", "from": "紅", "to": "鴻", "after": "海報警警", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 1700.62, "pos": 11, "before": "樂天對於", "from": "偽", "to": "緯", "after": "創紅海等", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1700.62, "pos": 13, "before": "對於緯創", "from": "紅", "to": "鴻", "after": "海等老A", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 紅海→鴻海"}
+{"start": 1728.1, "pos": 3, "before": "像什麼", "from": "秦城", "to": "勤誠", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "秦城→勤誠"}
+{"start": 1812.54, "pos": 2, "before": "其實", "from": "臺達店", "to": "台達電", "after": "的故事從", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 1857.94, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的屁眼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1861.98, "pos": 10, "before": "祝東海炯", "from": "歌", "to": "哥", "after": "早日康復", "source": "git:a4277a0"}
 {"start": 1869.92, "pos": 1, "before": "炯", "from": "歌", "to": "哥", "after": "今年衰老", "source": "git:a4277a0"}

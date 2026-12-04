@@ -3,6 +3,7 @@
 {"start": 67.56, "pos": 11, "before": "6000", "from": "", "to": " ", "after": "起之外，", "source": "git:bc19257"}
 {"start": 178.68, "pos": 39, "before": "一一個有", "from": "月子", "to": "越跌", "after": "加碼的，", "source": "git:bc19257"}
 {"start": 189.28, "pos": 24, "before": "，像那個", "from": "CRS", "to": "CLS", "after": ",Cel", "source": "git:bc19257"}
+{"start": 208.68, "pos": 29, "before": "了，然後", "from": "回答", "to": "輝達", "after": "終於重新", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 738.55, "pos": 4, "before": "那個小鬼", "from": "谷", "to": "股", "after": "今年績效", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1077.33, "pos": 2, "before": "那像", "from": "偽", "to": "緯", "after": "創呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1083.23, "pos": 1, "before": "那", "from": "偽", "to": "緯", "after": "創你的營", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -17,6 +18,7 @@
 {"start": 1266.86, "pos": 16, "before": "FII跟", "from": "偽", "to": "緯", "after": "創這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1345.1, "pos": 3, "before": "所以說", "from": "Wayne", "to": "緯穎", "after": "的營收可", "source": "git:bc19257"}
 {"start": 1406.62, "pos": 4, "before": "除了這個", "from": "微影", "to": "緯穎", "after": "他們是直", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1648.8, "pos": 3, "before": "所以像", "from": "維", "to": "緯", "after": "穎遊國的", "source": "qwen:qwen/qwen3.8-27b", "note": "維穎→緯穎"}
 {"start": 1791.63, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安上次", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1796.19, "pos": 1, "before": "謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1815.67, "pos": 3, "before": "也想聽", "from": "愛", "to": "癌", "after": "大寶可夢", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -28,6 +30,7 @@
 {"start": 2150.73, "pos": 6, "before": "自己在陳", "from": "靜才", "to": "進財", "after": "的股票就", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2159.53, "pos": 4, "before": "幹真的陳", "from": "靜才", "to": "進財", "after": "的股票不", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2168.99, "pos": 4, "before": "然後這個", "from": "文貌", "to": "穩懋", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
+{"start": 2169.87, "pos": 1, "before": "聯", "from": "貿", "to": "茂", "after": "啊絕對都", "source": "qwen:qwen/qwen3.8-27b", "note": "聯貿→聯茂"}
 {"start": 2176.25, "pos": 6, "before": "這個內設", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2178.27, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2193.87, "pos": 2, "before": "如果", "from": "挨", "to": "癌", "after": "大覺得我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

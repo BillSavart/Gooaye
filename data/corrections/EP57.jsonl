@@ -11,8 +11,13 @@
 {"start": 1714.52, "pos": 7, "before": "觀光類股", "from": "金", "to": "晶", "after": "華", "source": "git:bc19257"}
 {"start": 1724.66, "pos": 3, "before": "如果是", "from": "挨", "to": "癌", "after": "大的話", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2016.32, "pos": 3, "before": "謝謝谷", "from": "愛", "to": "癌", "after": "大超級有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2016.32, "pos": 2, "before": "謝謝", "from": "谷", "to": "股", "after": "癌大超級", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
 {"start": 2028.6, "pos": 1, "before": "谷", "from": "愛", "to": "癌", "after": "大大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2028.6, "pos": 0, "before": "", "from": "谷", "to": "股", "after": "癌大大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
 {"start": 2033.86, "pos": 1, "before": "谷", "from": "愛", "to": "癌", "after": "大之前講", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2033.86, "pos": 0, "before": "", "from": "谷", "to": "股", "after": "癌大之前", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
 {"start": 2081.56, "pos": 11, "before": "在研究的", "from": "東林之針", "to": "大同之爭", "after": "", "source": "git:bc19257"}
 {"start": 2120.93, "pos": 2, "before": "相親", "from": "愛", "to": "癌", "after": "大你在哪", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2154.39, "pos": 3, "before": "如也說", "from": "古埃", "to": "股癌", "after": "香菜學", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2162.03, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大的語助", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2296.95, "pos": 4, "before": "我就是聽", "from": "古來", "to": "股癌", "after": "的聲音睡", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}

@@ -23,6 +23,7 @@
 {"start": 1508.12, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "一起來玩", "source": "git:bc19257"}
 {"start": 1531.18, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1531.66, "pos": 1, "before": "買", "from": "0150", "to": "0050", "after": "的目的是", "source": "git:bc19257"}
+{"start": 1534.4, "pos": 4, "before": "那買大小", "from": "臺子騎", "to": "台指期", "after": "的績效", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 1589.46, "pos": 7, "before": "月開始聽", "from": "AIDA", "to": "癌大", "after": "的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1595.28, "pos": 2, "before": "相信", "from": "AIDA", "to": "癌大", "after": "保險", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1605.92, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "的看法", "source": "git:bc19257"}
@@ -39,6 +40,8 @@
 {"start": 1822.56, "pos": 1, "before": "那", "from": "金財", "to": "精材", "after": "我之前買", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
 {"start": 1835.54, "pos": 0, "before": "", "from": "金財", "to": "精材", "after": "就是", "source": "git:bc19257"}
 {"start": 1869.62, "pos": 4, "before": "所以你說", "from": "金財", "to": "精材", "after": "或是創意", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
+{"start": 1903.64, "pos": 5, "before": "方說中美", "from": "金", "to": "晶", "after": "集團的中", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
+{"start": 1903.64, "pos": 11, "before": "團的中美", "from": "金", "to": "晶", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
 {"start": 1991.15, "pos": 2, "before": "因為", "from": "AIDA", "to": "癌大", "after": "的這個選", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1995.47, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "分享", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2009.07, "pos": 3, "before": "很認同", "from": "AIDA", "to": "癌大", "after": "提到", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

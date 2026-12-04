@@ -1,14 +1,21 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂、撒歐裡亞", "to": "黎漾 Saholea", "after": "贊助。", "source": "git:bc19257"}
 {"start": 563.88, "pos": 12, "before": "跑去那個", "from": "Central Place", "to": "Saint-Tropez", "after": ",", "source": "git:bc19257"}
 {"start": 571.04, "pos": 32, "before": "西班牙到", "from": "馬爾貝亞", "to": "Marbella", "after": "一樣，", "source": "git:bc19257"}
+{"start": 777.46, "pos": 8, "before": "些東西在", "from": "儲", "to": "處", "after": "置股裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 874.44, "pos": 4, "before": "大概就是", "from": "無知", "to": "五支", "after": "啊，", "source": "git:bc19257"}
+{"start": 908.36, "pos": 10, "before": "是高度與", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 930.66, "pos": 8, "before": "不是只有", "from": "揮打", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1022.4, "pos": 1, "before": "那", "from": "回答", "to": "輝達", "after": "的DGX", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1435.23, "pos": 11, "before": "它透過拉", "from": "回答", "to": "輝達", "after": "的東西來", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1741.24, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大幫我念", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1759.5, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創和當年", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1762.56, "pos": 3, "before": "想問問", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1771.06, "pos": 8, "before": "很久以前", "from": "挨", "to": "癌", "after": "大有佈局", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1781.96, "pos": 9, "before": "士天國一", "from": "揮", "to": "輝", "after": "合一，", "source": "git:bc19257"}
 {"start": 1788.68, "pos": 0, "before": "", "from": "汗汛", "to": "撼訊", "after": "，去找這", "source": "git:bc19257"}
+{"start": 1869.98, "pos": 0, "before": "", "from": "自貿", "to": "致茂", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "自貿→致茂"}
+{"start": 1873.08, "pos": 1, "before": "飛", "from": "鴻", "to": "宏", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "飛鴻→飛宏"}
+{"start": 1873.96, "pos": 2, "before": "康蘇", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 2011.68, "pos": 3, "before": "奧萬大", "from": "股詳評", "to": "谷翔平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "大股詳評→大谷翔平; 股詳評→谷翔平"}
 {"start": 2016.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大要怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2019.54, "pos": 2, "before": "二，", "from": "愛", "to": "癌", "after": "大我是2", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

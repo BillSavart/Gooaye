@@ -1,9 +1,15 @@
 {"start": 570.8, "pos": 16, "before": "定嘛，像", "from": "Celestical", "to": "Celestica", "after": "那時候去", "source": "git:bc19257"}
 {"start": 698.12, "pos": 25, "before": "差在他的", "from": "Rocket", "to": "ROCm", "after": "，然後跟", "source": "git:bc19257"}
+{"start": 799.24, "pos": 17, "before": "面打不贏", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 837.12, "pos": 7, "before": "設他只跟", "from": "揮打", "to": "輝達", "after": "比啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 866.26, "pos": 8, "before": "品就會是", "from": "揮打", "to": "輝達", "after": "在明年中", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 882.7, "pos": 3, "before": "然後在", "from": "揮打", "to": "輝達", "after": "這邊就是", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1167.33, "pos": 6, "before": "段的封裝", "from": "COAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS"}
 {"start": 1169.47, "pos": 6, "before": "答來講是", "from": "COAS-S", "to": "CoWoS-S", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS"}
+{"start": 1169.47, "pos": 1, "before": "以", "from": "回答", "to": "輝達", "after": "來講是C", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS; 回答→輝達"}
 {"start": 1171.33, "pos": 8, "before": "D來講是", "from": "COAS-R", "to": "CoWoS-R", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS"}
 {"start": 1202.33, "pos": 2, "before": "像是", "from": "晶圓", "to": "京元", "after": "電喔，", "source": "git:bc19257"}
+{"start": 1206.03, "pos": 2, "before": "然後", "from": "在", "to": "載", "after": "板子的部", "source": "qwen:qwen/qwen3.8-27b", "note": "在板→載板"}
 {"start": 1219.65, "pos": 5, "before": "雄裡面的", "from": "新星", "to": "欣興", "after": "，", "source": "git:bc19257"}
 {"start": 1221.21, "pos": 9, "before": "法做進去", "from": "揮打", "to": "輝達", "after": "的一個O", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1224.13, "pos": 9, "before": "可以做到", "from": "IT", "to": "IC", "after": "載板的話", "source": "git:bc19257"}
@@ -11,6 +17,9 @@
 {"start": 1237.85, "pos": 10, "before": "sal ", "from": "Baseball", "to": "Baseboard", "after": ",", "source": "git:bc19257"}
 {"start": 1244.65, "pos": 0, "before": "", "from": "紅白", "to": "鴻佰", "after": "，", "source": "git:bc19257"}
 {"start": 1259.49, "pos": 4, "before": "然後什麼", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1268.95, "pos": 2, "before": "沒超", "from": "為", "to": "微", "after": "也是啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "超為→超微"}
+{"start": 1272.81, "pos": 10, "before": "到的這個", "from": "揮打", "to": "輝達", "after": "供應鏈，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1292.33, "pos": 1, "before": "跟", "from": "揮打", "to": "輝達", "after": "本身高度", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1385.35, "pos": 7, "before": "跑去收智", "from": "慣", "to": "冠", "after": "，", "source": "git:bc19257"}
 {"start": 1392.37, "pos": 8, "before": "好有那種", "from": "金雲泉", "to": "經營權", "after": "大戰，", "source": "git:bc19257"}
 {"start": 1414.55, "pos": 7, "before": "給了一個", "from": "Kager", "to": "CAGR", "after": "是50%", "source": "git:bc19257"}
@@ -24,6 +33,7 @@
 {"start": 1820.19, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大祝福來", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1829.75, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2247.03, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2256.77, "pos": 1, "before": "瑞", "from": "宜", "to": "儀", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞宜→瑞儀"}
 {"start": 2284.47, "pos": 2, "before": "尋求", "from": "愛", "to": "癌", "after": "大看法，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2320.31, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2320.73, "pos": 7, "before": "問題要問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

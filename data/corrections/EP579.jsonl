@@ -3,10 +3,18 @@
 {"start": 500.96, "pos": 14, "before": "這個兩個", "from": "音樂", "to": "營業", "after": "員，", "source": "git:a4277a0"}
 {"start": 710.72, "pos": 9, "before": "持某樣的", "from": "Kegel", "to": "CAGR", "after": ",", "source": "git:a4277a0"}
 {"start": 836.18, "pos": 4, "before": "在所有的", "from": "方局", "to": "Foundry", "after": "裡面，", "source": "git:a4277a0"}
+{"start": 1175.9, "pos": 2, "before": "像是", "from": "同波", "to": "銅箔", "after": "基板啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "同波基板→銅箔基板"}
+{"start": 1177.04, "pos": 0, "before": "", "from": "波", "to": "玻", "after": "纖布啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
 {"start": 1179.7, "pos": 6, "before": "是有看到", "from": "拾音", "to": "石英", "after": "布去了，", "source": "git:a4277a0"}
 {"start": 1189.92, "pos": 7, "before": "到了一個", "from": "Co-op", "to": "CoWoP", "after": "封裝裡面", "source": "git:a4277a0"}
 {"start": 1194.08, "pos": 9, "before": "常聊到的", "from": "COOLS-R", "to": "CoWoS-R", "after": ",", "source": "git:a4277a0"}
 {"start": 1195.88, "pos": 0, "before": "", "from": "COOLS-L", "to": "CoWoS-L", "after": ",", "source": "git:a4277a0"}
+{"start": 1202.62, "pos": 11, "before": "跑出一個", "from": "Co-op", "to": "CoWoP", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
+{"start": 1204.98, "pos": 1, "before": "那", "from": "Co-op", "to": "CoWoP", "after": "又是什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
+{"start": 1225.7, "pos": 4, "before": "就是類載", "from": "版", "to": "板", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "載版→載板"}
+{"start": 1232.56, "pos": 9, "before": "弄到類載", "from": "版", "to": "板", "after": "上面去，", "source": "qwen:qwen/qwen3.8-27b", "note": "載版→載板"}
+{"start": 1403.54, "pos": 1, "before": "這", "from": "Co-op", "to": "CoWoP", "after": "應該是煞", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
+{"start": 1406.5, "pos": 0, "before": "", "from": "Co-op", "to": "CoWoP", "after": "就是反正", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
 {"start": 1436.04, "pos": 3, "before": "上面的", "from": "Lead", "to": "Lid", "after": "不見了啦", "source": "git:a4277a0"}
 {"start": 1437.2, "pos": 2, "before": "就是", "from": "Lead", "to": "Lid", "after": "就是，", "source": "git:a4277a0"}
 {"start": 1437.94, "pos": 1, "before": "像", "from": "建設", "to": "健策", "after": "它就是提", "source": "git:a4277a0"}
@@ -18,6 +26,7 @@
 {"start": 1610.9, "pos": 3, "before": "或是說", "from": "Widstrong", "to": "Wistron", "after": ",", "source": "git:a4277a0"}
 {"start": 1613.9, "pos": 3, "before": "或者是", "from": "偽", "to": "緯", "after": "創跟鴻海", "source": "git:a4277a0"}
 {"start": 1645.52, "pos": 5, "before": "好比像是", "from": "VRubin", "to": "Vera Rubin", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin,→Vera Rubin,; VRubin→Vera Rubin"}
+{"start": 1660.28, "pos": 2, "before": "就是", "from": "COOP", "to": "CoWoP", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COOP→CoWoP"}
 {"start": 1820.54, "pos": 2, "before": "今天", "from": "音樂", "to": "營業", "after": "員來跟我", "source": "git:a4277a0"}
 {"start": 2340.42, "pos": 5, "before": "說這不是", "from": "愛", "to": "癌", "after": "大早期推", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2344.46, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大現在還", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

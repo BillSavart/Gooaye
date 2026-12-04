@@ -14,6 +14,10 @@
 {"start": 1071.71, "pos": 4, "before": "就是其實", "from": "Marvel", "to": "Marvell", "after": "的故事在", "source": "git:a4277a0"}
 {"start": 1078.25, "pos": 6, "before": "在做那個", "from": "Tranium", "to": "Trainium", "after": ",", "source": "git:a4277a0"}
 {"start": 1092.97, "pos": 8, "before": "是拿這個", "from": "Tranium", "to": "Trainium", "after": "的故事出", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium; 個Tranium→個Trainium"}
+{"start": 1153.73, "pos": 5, "before": "看那時候", "from": "灰", "to": "輝", "after": "達直接跌", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
+{"start": 1173.29, "pos": 0, "before": "", "from": "灰", "to": "輝", "after": "達趕快追", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
+{"start": 1174.43, "pos": 0, "before": "", "from": "灰", "to": "輝", "after": "達趕快去", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
+{"start": 1176.49, "pos": 7, "before": "是要去買", "from": "灰", "to": "輝", "after": "達的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 1344.62, "pos": 5, "before": "以比較偏", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 1613.94, "pos": 7, "before": "得後面要", "from": "玩到", "to": "完蛋", "after": "，", "source": "git:a4277a0"}
 {"start": 2728.49, "pos": 10, "before": "ne它的", "from": "Bone", "to": "BOM", "after": " Cos", "source": "git:a4277a0"}

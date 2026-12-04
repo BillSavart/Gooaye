@@ -16,6 +16,7 @@
 {"start": 1142.04, "pos": 9, "before": "避險就是", "from": "撿馬", "to": "減碼", "after": "", "source": "git:bc19257"}
 {"start": 1416.34, "pos": 3, "before": "五大的", "from": "公立", "to": "功率", "after": "半導體廠", "source": "git:bc19257"}
 {"start": 1453.66, "pos": 1, "before": "你", "from": "4P", "to": "Forward P/E", "after": "太高了", "source": "git:bc19257"}
+{"start": 1587.42, "pos": 3, "before": "小朋友", "from": "沒", "to": "美", "after": "股買到", "source": "qwen:qwen/qwen3.8-27b", "note": "沒股→美股"}
 {"start": 1627.14, "pos": 5, "before": "大的4%", "from": "弱", "to": " Rule", "after": "", "source": "git:bc19257"}
 {"start": 1800.31, "pos": 7, "before": "前我常搭", "from": "微行VR", "to": "威航 V Air", "after": "", "source": "git:bc19257"}
 {"start": 1806.31, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大開的飛", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -27,8 +28,11 @@
 {"start": 2030.14, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2030.7, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2477.78, "pos": 8, "before": "高去估風", "from": "暴", "to": "報比", "after": "", "source": "git:bc19257"}
+{"start": 2502.94, "pos": 0, "before": "", "from": "沒", "to": "美", "after": "股小弟就", "source": "qwen:qwen/qwen3.8-27b", "note": "沒股→美股"}
+{"start": 2504.24, "pos": 2, "before": "所以", "from": "沒", "to": "美", "after": "股小弟跌", "source": "qwen:qwen/qwen3.8-27b", "note": "沒股→美股"}
 {"start": 2559.1, "pos": 8, "before": "心大盤位", "from": "節", "to": "階", "after": "", "source": "git:bc19257"}
 {"start": 2598.32, "pos": 1, "before": "去", "from": "沽風暴", "to": "估風報比", "after": "", "source": "git:bc19257"}
+{"start": 2643.98, "pos": 2, "before": "功率", "from": "原", "to": "元", "after": "件互相比", "source": "qwen:qwen/qwen3.8-27b", "note": "功率原件→功率元件"}
 {"start": 2651.3, "pos": 3, "before": "他說股", "from": "挨", "to": "癌", "after": "大大吹上", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2652.9, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2653.38, "pos": 2, "before": "承蒙", "from": "挨", "to": "癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

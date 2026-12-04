@@ -20,6 +20,7 @@
 {"start": 1050.97, "pos": 5, "before": "去改他的", "from": "供發數", "to": "公開說明書", "after": "。", "source": "git:d43172a"}
 {"start": 1212.51, "pos": 7, "before": "就像說像", "from": "CrossTrade", "to": "CrowdStrike", "after": "他創新高", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1250.05, "pos": 1, "before": "那", "from": "CrossTrade", "to": "CrowdStrike", "after": "大家不要", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 1283.67, "pos": 3, "before": "就類似", "from": "Alesian", "to": "Atlassian", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Alesian→Atlassian"}
 {"start": 1405.43, "pos": 6, "before": "麼看好的", "from": "店主", "to": "電阻", "after": "。", "source": "git:d43172a"}
 {"start": 1409.31, "pos": 2, "before": "那這", "from": "店主", "to": "電阻", "after": "的漲價因", "source": "git:d43172a"}
 {"start": 1416.01, "pos": 4, "before": "但如果說", "from": "店主", "to": "電阻", "after": "的漲價都", "source": "git:d43172a"}
@@ -35,10 +36,13 @@
 {"start": 1964.08, "pos": 2, "before": "想聽", "from": "海", "to": "癌", "after": "大的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1965.28, "pos": 2, "before": "想問", "from": "海", "to": "癌", "after": "大目前3", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1975.5, "pos": 2, "before": "想問", "from": "海", "to": "癌", "after": "大怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2011.4, "pos": 2, "before": "那祝", "from": "猛公", "to": "孟恭", "after": "全家幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2116.12, "pos": 10, "before": "人股票元", "from": "泰", "to": "太", "after": "還抱著的", "source": "git:d43172a"}
 {"start": 2121.24, "pos": 6, "before": "當時賣元", "from": "泰", "to": "太", "after": "買了群聯", "source": "git:d43172a"}
 {"start": 2127.42, "pos": 0, "before": "", "from": "嚴", "to": "研", "after": "華的話還", "source": "git:d43172a"}
 {"start": 2135.1, "pos": 3, "before": "他把元", "from": "泰", "to": "太", "after": "賣掉然後", "source": "git:d43172a"}
+{"start": 2342.8, "pos": 3, "before": "結識了", "from": "猛公", "to": "孟恭", "after": "老公", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 2357.06, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "請幫忙用", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2402.06, "pos": 3, "before": "比起聽", "from": "愛", "to": "癌", "after": "大講投資", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2410.84, "pos": 2, "before": "只要", "from": "愛", "to": "癌", "after": "大需要進", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2418.36, "pos": 6, "before": "SA萬歲", "from": "愛", "to": "癌", "after": "大球翻牌", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

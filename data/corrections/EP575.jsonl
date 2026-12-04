@@ -2,6 +2,9 @@
 {"start": 798.58, "pos": 3, "before": "跟他的", "from": "Trade", "to": "Track", "after": " rec", "source": "git:a4277a0"}
 {"start": 887.66, "pos": 10, "before": "RTX ", "from": "Pro6前", "to": "Pro 6000", "after": "，其實是", "source": "git:a4277a0"}
 {"start": 898.64, "pos": 8, "before": "可能像是", "from": "音", "to": "英", "after": "業達或是", "source": "git:a4277a0"}
+{"start": 1167.7, "pos": 39, "before": "大家分享", "from": "Grog", "to": "Grok", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
+{"start": 1176.54, "pos": 51, "before": "掉，可是", "from": "Grog", "to": "Grok", "after": "他會先生", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
+{"start": 1203.82, "pos": 7, "before": "面去開啟", "from": "Grog", "to": "Grok", "after": "，甚至在", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
 {"start": 1524.73, "pos": 0, "before": "", "from": "Hawking", "to": "Joaquin", "after": " Pho", "source": "git:a4277a0"}
 {"start": 1568.71, "pos": 24, "before": "的女子，", "from": "Aida", "to": "癌大", "after": "你好，媽", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 1583.05, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以給她", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}

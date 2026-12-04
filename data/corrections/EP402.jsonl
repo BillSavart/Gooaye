@@ -2,12 +2,22 @@
 {"start": 383.61, "pos": 3, "before": "是比較", "from": "軍醫", "to": "均一", "after": "化的，", "source": "git:bc19257"}
 {"start": 927.46, "pos": 9, "before": "大家聊到", "from": "Enthropic", "to": "Anthropic", "after": "也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 933.9, "pos": 9, "before": "能要仰賴", "from": "Enthropic", "to": "Anthropic", "after": "去打一些", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1032.88, "pos": 3, "before": "一個是", "from": "Maya", "to": "Maia", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Maya→Maia"}
+{"start": 1033.44, "pos": 3, "before": "那這個", "from": "Maya", "to": "Maia", "after": "有可能就", "source": "qwen:qwen/qwen3.8-27b", "note": "Maya→Maia"}
+{"start": 1036.14, "pos": 3, "before": "那這個", "from": "Maya", "to": "Maia", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Maya→Maia"}
 {"start": 1049.04, "pos": 10, "before": "zon的", "from": "Tranium", "to": "Trainium", "after": "晶片，", "source": "git:bc19257"}
 {"start": 1051.66, "pos": 3, "before": "或是說", "from": "Inferential", "to": "Inferentia", "after": "晶片，", "source": "git:bc19257"}
 {"start": 1183.92, "pos": 2, "before": "然後", "from": "Tranium跟Inferential", "to": "Trainium跟Inferentia", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Inferential→Inferentia; Tranium→Trainium"}
 {"start": 1198.01, "pos": 7, "before": "協助去做", "from": "CoreOS", "to": "CoWoS", "after": "前後段的", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS"}
+{"start": 1264.39, "pos": 2, "before": "其實", "from": "Cowas", "to": "CoWoS", "after": "應該也是", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1341.85, "pos": 5, "before": "是過去攻", "from": "揮打", "to": "輝達", "after": "主攻的一", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1398.46, "pos": 6, "before": "他甚至比", "from": "Cowas", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1402.16, "pos": 0, "before": "", "from": "Cowas", "to": "CoWoS", "after": "我們知道", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1405.24, "pos": 3, "before": "我覺得", "from": "Cowas", "to": "CoWoS", "after": "的瓶頸，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1546.0, "pos": 9, "before": "從本來的", "from": "COWAS", "to": "CoWoS", "after": "然後開始", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 的COWAS→的CoWoS"}
 {"start": 1556.94, "pos": 10, "before": "家講說是", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 1674.48, "pos": 5, "before": "家可以拿", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1675.38, "pos": 4, "before": "一定要拿", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1691.4, "pos": 5, "before": "擠到它的", "from": "709000S", "to": "麒麟 9000S", "after": "的一個頭", "source": "git:bc19257"}
 {"start": 2044.54, "pos": 4, "before": "他說謝謝", "from": "AIDA", "to": "癌大", "after": "慰助林口", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2057.88, "pos": 4, "before": "他說喜歡", "from": "AIDA", "to": "癌大", "after": "分享生活", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

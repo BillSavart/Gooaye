@@ -1,5 +1,6 @@
 {"start": 853.74, "pos": 39, "before": "金主去調", "from": "錢", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 859.78, "pos": 0, "before": "", "from": "餅店", "to": "錢", "after": "或什麼的", "source": "git:bc19257"}
+{"start": 954.52, "pos": 45, "before": "6嗎，藥", "from": "滑", "to": "華", "after": "藥", "source": "qwen:qwen/qwen3.8-27b", "note": "藥滑藥→藥華藥"}
 {"start": 1274.1, "pos": 27, "before": "能是某個", "from": "PCE", "to": "PC", "after": "或是說", "source": "git:bc19257"}
 {"start": 1279.4, "pos": 0, "before": "", "from": "NBA", "to": "NB", "after": "跟手機的", "source": "git:bc19257"}
 {"start": 1428.05, "pos": 11, "before": "，你就看", "from": "星", "to": "鈊", "after": "象", "source": "qwen:qwen/qwen3.8-27b", "note": "星象→鈊象"}
@@ -13,6 +14,8 @@
 {"start": 1828.19, "pos": 2, "before": "雖然", "from": "挨", "to": "癌", "after": "大感覺會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1835.35, "pos": 34, "before": "最後感謝", "from": "挨", "to": "癌", "after": "大，祝您", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1883.27, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1942.82, "pos": 39, "before": "天講的是", "from": "臺子", "to": "台指", "after": "期的話", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1948.96, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期就是反", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2161.76, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大製作優", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2232.07, "pos": 15, "before": "留不到，", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2232.07, "pos": 35, "before": "請教，一", "from": "愛", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

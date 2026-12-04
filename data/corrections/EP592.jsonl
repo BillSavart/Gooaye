@@ -3,6 +3,7 @@
 {"start": 276.7, "pos": 4, "before": "你不知道", "from": "Garrett", "to": "Gallagher ", "after": "兄弟", "source": "git:a4277a0"}
 {"start": 356.12, "pos": 8, "before": "是他媽江", "from": "會", "to": "蕙", "after": "的演唱會", "source": "git:a4277a0"}
 {"start": 522.04, "pos": 5, "before": "在只要滑", "from": "FREZ", "to": "Threads", "after": "", "source": "git:a4277a0"}
+{"start": 585.12, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的新的C", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 625.06, "pos": 1, "before": "把", "from": "VRubin", "to": "Vera Rubin", "after": "的HBM", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 635.74, "pos": 7, "before": "不會用到", "from": "CoreOS", "to": "CoWoS", "after": "", "source": "git:a4277a0"}
 {"start": 643.82, "pos": 7, "before": "多人會用", "from": "CoreOS", "to": "CoWoS", "after": "的數量去", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS; CoreOS的→CoWoS的"}

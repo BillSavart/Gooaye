@@ -14,6 +14,7 @@
 {"start": 731.9, "pos": 20, "before": "就是他在", "from": "RiskFi", "to": "RISC-V", "after": "是有合作", "source": "git:bc19257"}
 {"start": 760.32, "pos": 21, "before": "在明年的", "from": "Trenium", "to": "Trainium", "after": " 2，然", "source": "git:bc19257"}
 {"start": 760.32, "pos": 36, "before": "然後這個", "from": "無", "to": "5", "after": "奈米的晶", "source": "git:bc19257"}
+{"start": 768.48, "pos": 4, "before": "那在整個", "from": "Cowas", "to": "CoWoS", "after": "的成長佔", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 781.54, "pos": 12, "before": "MD，賽", "from": "林斯", "to": "靈思", "after": "，然後跟", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思; 賽林斯→賽靈思"}
 {"start": 1661.3, "pos": 0, "before": "", "from": "Glock", "to": "Grok", "after": "就是在X", "source": "git:bc19257"}
 {"start": 2148.34, "pos": 22, "before": "請問小鬼", "from": "谷", "to": "股", "after": "是怎麼找", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
@@ -22,6 +23,7 @@
 {"start": 2196.44, "pos": 24, "before": "隻，小鬼", "from": "谷", "to": "股", "after": "有一個很", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2326.5, "pos": 6, "before": "這個小鬼", "from": "谷", "to": "股", "after": "，他就問", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2423.78, "pos": 11, "before": "的教學，", "from": "來", "to": "癌", "after": "大安，感", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2447.32, "pos": 25, "before": "今晚就算", "from": "臺子騎", "to": "台指期", "after": "跌停也能", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 2582.2, "pos": 1, "before": "葛", "from": "艾", "to": "癌", "after": "大大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2586.4, "pos": 2, "before": "麻煩", "from": "艾", "to": "癌", "after": "大祝阿生", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2586.4, "pos": 13, "before": "樂，感謝", "from": "艾", "to": "癌", "after": "大的美極", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

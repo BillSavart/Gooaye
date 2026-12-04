@@ -1,6 +1,10 @@
 {"start": 25.22, "pos": 12, "before": "威脅防護", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:bc19257"}
+{"start": 188.0, "pos": 0, "before": "", "from": "護身", "to": "滬深", "after": "三百正二", "source": "qwen:qwen/qwen3.8-27b", "note": "護身→滬深"}
 {"start": 568.19, "pos": 6, "before": "英 魏哲", "from": "嘉", "to": "家", "after": "是白痴嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 918.59, "pos": 15, "before": "商品叫做", "from": "TQQQ5", "to": "QQQ5", "after": "", "source": "git:bc19257"}
+{"start": 1432.72, "pos": 4, "before": "融資 權", "from": "振", "to": "證", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
+{"start": 1443.4, "pos": 4, "before": "我就是用", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1505.01, "pos": 6, "before": "買了這個", "from": "胎子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子旗→台指期"}
 {"start": 2043.26, "pos": 7, "before": "生目標是", "from": "潮汙潮盜", "to": "炒股炒到", "after": "", "source": "git:bc19257"}
 {"start": 2145.12, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好先", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2165.52, "pos": 2, "before": "請問", "from": "艾", "to": "癌", "after": "大是否建", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -12,3 +16,4 @@
 {"start": 2726.37, "pos": 7, "before": "外想請教", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2742.73, "pos": 5, "before": "可怕請問", "from": "AIDA", "to": "癌大", "after": "怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2758.79, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2790.99, "pos": 7, "before": "道其實你", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}

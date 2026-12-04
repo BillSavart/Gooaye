@@ -8,7 +8,14 @@
 {"start": 1140.47, "pos": 2, "before": "一些", "from": "公立原", "to": "功率元", "after": "件它的交", "source": "git:d43172a"}
 {"start": 1162.13, "pos": 7, "before": "是代表說", "from": "公立原", "to": "功率元", "after": "件不好，", "source": "git:d43172a"}
 {"start": 1174.25, "pos": 0, "before": "", "from": "公立原", "to": "功率元", "after": "件就是另", "source": "git:d43172a"}
+{"start": 1176.31, "pos": 4, "before": "類似被動", "from": "原", "to": "元", "after": "件這樣子", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
+{"start": 1181.93, "pos": 10, "before": "較於被動", "from": "原", "to": "元", "after": "件，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
+{"start": 1186.19, "pos": 4, "before": "因為被動", "from": "原", "to": "元", "after": "件，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 1190.45, "pos": 0, "before": "", "from": "公立原", "to": "功率元", "after": "件比較像", "source": "git:d43172a"}
+{"start": 1909.78, "pos": 3, "before": "最後祝", "from": "夢工", "to": "孟恭", "after": "一家跟聽", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2617.13, "pos": 0, "before": "", "from": "懵公", "to": "孟恭", "after": "老公無安", "source": "qwen:qwen/qwen3.8-27b", "note": "懵公→孟恭"}
+{"start": 2619.13, "pos": 10, "before": "喜歡叫你", "from": "懵公", "to": "孟恭", "after": "chic", "source": "qwen:qwen/qwen3.8-27b", "note": "懵公→孟恭"}
+{"start": 2631.45, "pos": 6, "before": "外想請教", "from": "懵公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "懵公→孟恭"}
 {"start": 2657.77, "pos": 4, "before": "在不管是", "from": "Corpus", "to": "CoWoS", "after": ",", "source": "git:d43172a"}
 {"start": 2659.83, "pos": 4, "before": "英特爾的", "from": "e-mail", "to": " EMIB", "after": "相關啊，", "source": "git:d43172a"}
 {"start": 2732.31, "pos": 8, "before": "我太太是", "from": "莫德", "to": "摩爾多", "after": "瓦爾人嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}

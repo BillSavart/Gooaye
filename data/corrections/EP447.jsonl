@@ -1,4 +1,5 @@
 {"start": 179.27, "pos": 45, "before": "int的", "from": "貓", "to": "毛", "after": "利率的影", "source": "git:bc19257"}
+{"start": 275.55, "pos": 35, "before": "，這個回", "from": "答", "to": "檔", "after": "是回的真", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 751.48, "pos": 1, "before": "那", "from": "美國", "to": "每股", "after": "盈餘是4", "source": "git:bc19257"}
 {"start": 1134.64, "pos": 18, "before": "日有望跟", "from": "LM", "to": "LLM", "after": "一樣，", "source": "git:bc19257"}
 {"start": 1159.82, "pos": 1, "before": "在", "from": "774", "to": "七騎士", "after": "裡面特斯", "source": "git:bc19257"}
@@ -13,4 +14,5 @@
 {"start": 2387.58, "pos": 9, "before": "能過去的", "from": "Hack on", "to": "Hiring", "after": " Fre", "source": "git:bc19257"}
 {"start": 2735.15, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2735.71, "pos": 5, "before": "權交易所", "from": "BINX", "to": "BingX", "after": "是合法的", "source": "git:bc19257"}
+{"start": 2735.71, "pos": 1, "before": "幣", "from": "權", "to": "圈", "after": "交易所B", "source": "qwen:qwen/qwen3.8-27b", "note": "幣權→幣圈"}
 {"start": 2747.49, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}

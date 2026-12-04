@@ -8,6 +8,9 @@
 {"start": 906.04, "pos": 4, "before": "因為這些", "from": "OSET", "to": "OSAT ", "after": "廠也是台", "source": "git:a4277a0"}
 {"start": 1125.34, "pos": 9, "before": "一大堆的", "from": "尊傑", "to": "撙節", "after": "", "source": "git:a4277a0"}
 {"start": 1128.2, "pos": 2, "before": "那個", "from": "Dodge", "to": "DOGE", "after": " Dep", "source": "git:a4277a0"}
+{"start": 1341.35, "pos": 2, "before": "那個", "from": "金", "to": "晶", "after": "片要磕1", "source": "qwen:qwen/qwen3.8-27b", "note": "金片→晶片"}
+{"start": 1618.56, "pos": 4, "before": "就要說像", "from": "平", "to": "蘋", "after": "概股", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
+{"start": 1621.1, "pos": 3, "before": "但現在", "from": "平", "to": "蘋", "after": "概股", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1845.19, "pos": 1, "before": "給", "from": "挨", "to": "癌", "after": "大跟挨友", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1865.27, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1871.19, "pos": 3, "before": "那想起", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -17,6 +20,7 @@
 {"start": 2053.98, "pos": 2, "before": "沒有", "from": "愛", "to": "癌", "after": "大帥", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2054.68, "pos": 2, "before": "當時", "from": "愛", "to": "癌", "after": "大與麗莎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2068.12, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大喜歡哪", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2666.39, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "股價這幾", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 2790.04, "pos": 1, "before": "請", "from": "海", "to": "癌", "after": "大推薦一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2822.86, "pos": 0, "before": "", "from": "來", "to": "萊", "after": "尼爾很感", "source": "git:a4277a0"}
 {"start": 2916.68, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}

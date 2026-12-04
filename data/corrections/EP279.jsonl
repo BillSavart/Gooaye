@@ -7,6 +7,7 @@
 {"start": 1363.22, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會car", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1368.16, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "要怎麼去", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1377.2, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1642.92, "pos": 7, "before": "天是在用", "from": "臺子騎", "to": "台指期", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 1676.26, "pos": 13, "before": "說自己是", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 1707.6, "pos": 6, "before": "會用這種", "from": "trading", "to": "trailing", "after": " sto", "source": "git:bc19257"}
 {"start": 1715.18, "pos": 3, "before": "個股用", "from": "trading", "to": "trailing", "after": " sto", "source": "git:bc19257"}
@@ -24,6 +25,8 @@
 {"start": 2306.26, "pos": 5, "before": "該相較宏", "from": "傑", "to": "捷", "after": "科是比較", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
 {"start": 2313.98, "pos": 2, "before": "像穩", "from": "帽", "to": "懋", "after": "他的PA", "source": "qwen:qwen/qwen3.8-27b", "note": "穩帽→穩懋"}
 {"start": 2331.9, "pos": 1, "before": "穩", "from": "帽", "to": "懋", "after": "確實是好", "source": "qwen:qwen/qwen3.8-27b", "note": "穩帽→穩懋"}
+{"start": 2375.22, "pos": 5, "before": "也不是說", "from": "每", "to": "美", "after": "股就可以", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2389.56, "pos": 5, "before": "覺得像穩", "from": "茂", "to": "懋", "after": "跟233", "source": "qwen:qwen/qwen3.8-27b", "note": "穩茂→穩懋"}
 {"start": 2588.02, "pos": 3, "before": "想詢問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2597.3, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "解貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2630.5, "pos": 7, "before": "去算一下", "from": "IR", "to": "IRR", "after": "是多少，", "source": "git:bc19257"}

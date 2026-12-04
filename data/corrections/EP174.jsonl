@@ -28,6 +28,8 @@
 {"start": 1679.04, "pos": 12, "before": "他那個天", "from": "積", "to": "璣 ", "after": "2000", "source": "git:bc19257"}
 {"start": 1682.74, "pos": 0, "before": "", "from": "蕭榮", "to": "驍龍 ", "after": "898就", "source": "git:bc19257"}
 {"start": 1769.46, "pos": 8, "before": "就說什麼", "from": "煙", "to": "研", "after": "華跟南亞", "source": "git:bc19257"}
+{"start": 1772.26, "pos": 0, "before": "", "from": "煙", "to": "研", "after": "華是真的", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}
+{"start": 1773.5, "pos": 0, "before": "", "from": "煙", "to": "研", "after": "華就是在", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}
 {"start": 1942.9, "pos": 0, "before": "", "from": "全身", "to": "恒生", "after": "科技值嘛", "source": "git:bc19257"}
 {"start": 1942.9, "pos": 4, "before": "恒生科技", "from": "值", "to": "指", "after": "嘛，", "source": "git:bc19257"}
 {"start": 2112.86, "pos": 1, "before": "這", "from": "4RPE", "to": "Forward PE", "after": "是10,", "source": "git:bc19257"}

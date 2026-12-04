@@ -1,4 +1,5 @@
 {"start": 677.62, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 712.2, "pos": 2, "before": "這種", "from": "四字", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 787.42, "pos": 2, "before": "聽到", "from": "骨牌", "to": "股癌", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
 {"start": 885.42, "pos": 6, "before": "人在討論", "from": "CrossTrade", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 924.96, "pos": 0, "before": "", "from": "005,", "to": "0050", "after": "", "source": "git:bc19257"}

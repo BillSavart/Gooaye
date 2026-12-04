@@ -1,4 +1,9 @@
 {"start": 101.4, "pos": 9, "before": "ake ", "from": "Shake", "to": "Shack", "after": ",", "source": "git:bc19257"}
+{"start": 470.41, "pos": 5, "before": "CIS跟", "from": "攝品", "to": "射頻", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝品→射頻"}
+{"start": 472.17, "pos": 1, "before": "那", "from": "攝品", "to": "射頻", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝品→射頻"}
+{"start": 495.55, "pos": 7, "before": "是在整個", "from": "攝品", "to": "射頻", "after": "PA r", "source": "qwen:qwen/qwen3.8-27b", "note": "攝品→射頻"}
+{"start": 500.31, "pos": 10, "before": "像是宏捷", "from": "克", "to": "科", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏捷克→宏捷科"}
+{"start": 501.81, "pos": 2, "before": "宏捷", "from": "克", "to": "科", "after": "他的二廠", "source": "qwen:qwen/qwen3.8-27b", "note": "宏捷克→宏捷科"}
 {"start": 503.55, "pos": 5, "before": "本來那個", "from": "駕", "to": "稼", "after": "動率是跟", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 505.49, "pos": 5, "before": "現在那個", "from": "駕", "to": "稼", "after": "動率算是", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 510.73, "pos": 2, "before": "他的", "from": "駕", "to": "稼", "after": "動率還不", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
@@ -7,6 +12,7 @@
 {"start": 572.73, "pos": 1, "before": "有", "from": "Trader", "to": "Trailer", "after": "出來了，", "source": "git:bc19257"}
 {"start": 1141.47, "pos": 2, "before": "像是", "from": "Calflare", "to": "Cloudflare", "after": "算吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "Calflare→Cloudflare"}
 {"start": 1346.45, "pos": 9, "before": "台灣要有", "from": "Cyberlink", "to": "Cybertruck", "after": ",", "source": "git:bc19257"}
+{"start": 1488.85, "pos": 7, "before": "他們的電", "from": "鈴", "to": "零", "after": "組件，", "source": "qwen:qwen/qwen3.8-27b", "note": "鈴組件→零組件"}
 {"start": 1664.62, "pos": 6, "before": "或是一些", "from": "攝", "to": "射", "after": "頻，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1665.74, "pos": 11, "before": "到天上的", "from": "攝", "to": "射", "after": "頻，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1717.4, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

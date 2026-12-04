@@ -15,6 +15,8 @@
 {"start": 1360.12, "pos": 2, "before": "傳奇", "from": "營", "to": "影", "after": "業", "source": "git:bc19257"}
 {"start": 1442.44, "pos": 2, "before": "現在", "from": "要加", "to": "萬達", "after": "剩下0.", "source": "git:bc19257"}
 {"start": 1442.44, "pos": 6, "before": "萬達剩下", "from": "", "to": " ", "after": "0.00", "source": "git:bc19257"}
+{"start": 1524.07, "pos": 2, "before": "就是", "from": "科", "to": "可", "after": "轉債", "source": "qwen:qwen/qwen3.8-27b", "note": "科轉債→可轉債"}
+{"start": 1537.71, "pos": 2, "before": "這些", "from": "科", "to": "可", "after": "轉債就轉", "source": "qwen:qwen/qwen3.8-27b", "note": "科轉債→可轉債"}
 {"start": 1626.25, "pos": 5, "before": "方說像是", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
 {"start": 1635.67, "pos": 7, "before": "eler", "from": " and Monger Company", "to": ", Munger & Co.", "after": "", "source": "git:bc19257"}
 {"start": 1699.35, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大念我念", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

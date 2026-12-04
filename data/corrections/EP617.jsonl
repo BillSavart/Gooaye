@@ -3,10 +3,14 @@
 {"start": 836.27, "pos": 47, "before": "是台灣的", "from": "佳", "to": "嘉", "after": "澤嘛，那", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 836.27, "pos": 93, "before": "再去使用", "from": "佳", "to": "嘉", "after": "澤的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 918.26, "pos": 3, "before": "因為在", "from": "COWAS", "to": "CoWoS", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
+{"start": 921.4, "pos": 10, "before": "西就放到", "from": "OSET", "to": "OSAT", "after": "這邊去做", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 928.0, "pos": 8, "before": "加大很多", "from": "COWAS", "to": "CoWoS", "after": "的產能，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
+{"start": 971.24, "pos": 3, "before": "然後跟", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1134.98, "pos": 18, "before": "有一代是", "from": "Brockhound", "to": "Broadcom", "after": "是做整個", "source": "git:d43172a"}
 {"start": 1263.42, "pos": 9, "before": "能是一個", "from": "Lumer", "to": "Rumor", "after": ",", "source": "git:d43172a"}
 {"start": 1295.3, "pos": 8, "before": "你相較於", "from": "Panty", "to": "Palantir", "after": "的話，", "source": "git:d43172a"}
+{"start": 1337.16, "pos": 1, "before": "那", "from": "Payant", "to": "Palantir", "after": "也是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Payant→Palantir"}
+{"start": 1346.56, "pos": 0, "before": "", "from": "Payant", "to": "Palantir", "after": "應該是不", "source": "qwen:qwen/qwen3.8-27b", "note": "Payant→Palantir"}
 {"start": 1473.01, "pos": 12, "before": "tum跟", "from": "Cohelon", "to": "Coherent", "after": ",", "source": "git:d43172a"}
 {"start": 1483.51, "pos": 12, "before": "ent跟", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "git:d43172a"}
 {"start": 1653.01, "pos": 1, "before": "像", "from": "Panty", "to": "Palantir", "after": "它算是很", "source": "qwen:qwen/qwen3.8-27b", "note": "Panty→Palantir"}
@@ -17,6 +21,7 @@
 {"start": 2031.51, "pos": 2, "before": "那做", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2160.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安最近", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2170.32, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大通常是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2257.0, "pos": 9, "before": "充滿愛的", "from": "猛攻", "to": "孟恭", "after": "爸的想法", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2521.46, "pos": 2, "before": "我是", "from": "愛", "to": "癌", "after": "大的忠實", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2537.8, "pos": 3, "before": "那也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2570.2, "pos": 3, "before": "那祝福", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -28,3 +33,4 @@
 {"start": 2899.88, "pos": 6, "before": "真的一堆", "from": "泥雞", "to": "妮姬", "after": "都已經去", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}
 {"start": 2907.25, "pos": 3, "before": "感謝果", "from": "來", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2909.61, "pos": 3, "before": "也收到", "from": "挨", "to": "癌", "after": "大的鼓勵", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2968.11, "pos": 8, "before": "四個月在", "from": "臺子騎", "to": "台指期", "after": "賺了一百", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}

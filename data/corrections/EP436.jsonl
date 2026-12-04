@@ -8,12 +8,18 @@
 {"start": 136.78, "pos": 42, "before": "裡面他媽", "from": "Smedana", "to": "Smetana", "after": "塞爆。", "source": "git:bc19257"}
 {"start": 642.49, "pos": 12, "before": "後面要被", "from": "揮打", "to": "輝達", "after": "的GB2", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 770.69, "pos": 25, "before": "去養一個", "from": "惡工", "to": "二供", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供; 惡工，→二供，"}
+{"start": 824.95, "pos": 3, "before": "就說啊", "from": "回答", "to": "輝達", "after": "不行了，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 836.97, "pos": 10, "before": "就是他被", "from": "回答", "to": "輝達", "after": "競爭掉，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 873.79, "pos": 8, "before": "前面提到", "from": "CCR", "to": "CCL", "after": "的競爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "CCR→CCL"}
 {"start": 885.67, "pos": 5, "before": "後連帶著", "from": "CCR", "to": "CCL", "after": "的抖三就", "source": "qwen:qwen/qwen3.8-27b", "note": "CCR→CCL"}
 {"start": 895.51, "pos": 20, "before": "板上面的", "from": "CCR", "to": "CCL", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CCR→CCL"}
+{"start": 1397.93, "pos": 6, "before": "東西我在", "from": "煙", "to": "研", "after": "華的參訪", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}
+{"start": 1595.83, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "老哥你好", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1597.77, "pos": 11, "before": "的風險和", "from": "臺子洗", "to": "台指期", "after": "保證金放", "source": "git:bc19257"}
 {"start": 2156.94, "pos": 3, "before": "想請問", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2160.78, "pos": 0, "before": "", "from": "維銀", "to": "緯穎", "after": "廣達和品", "source": "qwen:qwen/qwen3.8-27b", "note": "維銀→緯穎"}
 {"start": 2209.2, "pos": 3, "before": "老公愛", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2210.89, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "夢工，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2230.11, "pos": 10, "before": "掛嘴邊的", "from": "挨", "to": "癌", "after": "大說挨大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2230.11, "pos": 13, "before": "的癌大說", "from": "挨", "to": "癌", "after": "大說，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2436.73, "pos": 0, "before": "", "from": "Kyropractor", "to": "Chiropractor", "after": "的股票嘛", "source": "git:bc19257"}

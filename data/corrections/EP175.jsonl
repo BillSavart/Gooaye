@@ -1,8 +1,20 @@
 {"start": 441.91, "pos": 12, "before": "會炒一下", "from": "瓶蓋", "to": "蘋概", "after": "鼓，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 441.91, "pos": 14, "before": "一下蘋概", "from": "鼓", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概; 蘋概鼓→蘋概股"}
 {"start": 443.89, "pos": 12, "before": "不怎麼炒", "from": "瓶蓋", "to": "蘋概", "after": "鼓，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 443.89, "pos": 14, "before": "麼炒蘋概", "from": "鼓", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概; 蘋概鼓→蘋概股"}
 {"start": 446.77, "pos": 9, "before": "下今年的", "from": "瓶蓋", "to": "蘋概", "after": "鼓啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 446.77, "pos": 11, "before": "年的蘋概", "from": "鼓", "to": "股", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概; 蘋概鼓→蘋概股"}
+{"start": 458.03, "pos": 11, "before": "大立光跟", "from": "域", "to": "玉", "after": "晶光嘛。", "source": "qwen:qwen/qwen3.8-27b", "note": "域晶光→玉晶光"}
 {"start": 478.61, "pos": 16, "before": "個新進的", "from": "瓶蓋", "to": "蘋概", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 478.61, "pos": 1, "before": "那", "from": "域", "to": "玉", "after": "晶光的部", "source": "qwen:qwen/qwen3.8-27b", "note": "域晶光→玉晶光; 瓶蓋→蘋概"}
+{"start": 496.71, "pos": 7, "before": "部分就是", "from": "滑", "to": "華", "after": "通嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "滑通→華通"}
+{"start": 498.01, "pos": 8, "before": "部分就是", "from": "真頂", "to": "臻鼎", "after": "跟臺郡，", "source": "qwen:qwen/qwen3.8-27b", "note": "真頂→臻鼎"}
+{"start": 504.02, "pos": 2, "before": "新興", "from": "錦", "to": "景", "after": "碩、南電", "source": "qwen:qwen/qwen3.8-27b", "note": "錦碩→景碩"}
+{"start": 506.02, "pos": 7, "before": "這個新興", "from": "錦", "to": "景", "after": "碩為主。", "source": "qwen:qwen/qwen3.8-27b", "note": "錦碩→景碩"}
 {"start": 507.46, "pos": 12, "before": "是很純的", "from": "瓶蓋", "to": "蘋概", "after": "骨，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 507.46, "pos": 4, "before": "其實新興", "from": "錦", "to": "景", "after": "碩也不是", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概; 錦碩→景碩"}
+{"start": 511.94, "pos": 3, "before": "像什麼", "from": "滑", "to": "華", "after": "通跟真頂", "source": "qwen:qwen/qwen3.8-27b", "note": "滑通→華通; 真頂→臻鼎"}
+{"start": 511.94, "pos": 6, "before": "麼華通跟", "from": "真頂", "to": "臻鼎", "after": "跟臺郡嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "滑通→華通; 真頂→臻鼎"}
 {"start": 521.52, "pos": 6, "before": "也是整個", "from": "瓶蓋", "to": "蘋概", "after": "骨裡面算", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 540.82, "pos": 8, "before": "光是整個", "from": "瓶蓋", "to": "蘋概", "after": "骨裡面表", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 546.18, "pos": 2, "before": "而是", "from": "瓶蓋", "to": "蘋概", "after": "骨真的太", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
@@ -23,3 +35,5 @@
 {"start": 2106.09, "pos": 1, "before": "說", "from": "AIDA", "to": "癌大", "after": "或LIS", "source": "qwen:qwen/qwen3.8-27b", "note": "說AIDA→說癌大"}
 {"start": 2115.63, "pos": 5, "before": "想問一下", "from": "AIDA", "to": "癌大", "after": "有什麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2347.17, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "覺得我直", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2465.44, "pos": 8, "before": "是買到艾", "from": "斯", "to": "司", "after": "摩爾的話", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}
+{"start": 2471.78, "pos": 1, "before": "艾", "from": "斯", "to": "司", "after": "摩爾是最", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}

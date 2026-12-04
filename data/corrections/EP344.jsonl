@@ -8,6 +8,8 @@
 {"start": 1190.33, "pos": 3, "before": "這個是", "from": "Dracomir", "to": "Stanley Druckenmiller", "after": " 18分", "source": "git:bc19257"}
 {"start": 1504.07, "pos": 19, "before": "on或是", "from": "Barbie", "to": "Bobby", "after": " Lee", "source": "git:bc19257"}
 {"start": 1719.48, "pos": 4, "before": "或是像是", "from": "Dex Friedman", "to": "Lex Fridman", "after": "的一個訪", "source": "git:bc19257"}
+{"start": 2038.12, "pos": 6, "before": "懂為什麼", "from": "回答", "to": "輝達", "after": "會疊成這", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 2039.92, "pos": 4, "before": "就像今年", "from": "回答", "to": "輝達", "after": "就變成每", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2084.07, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大家一生", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2086.03, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大家用諾", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2088.75, "pos": 4, "before": "推薦我聽", "from": "古來", "to": "股癌", "after": "的幼韌堂", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
@@ -24,5 +26,8 @@
 {"start": 2779.67, "pos": 3, "before": "奧萬大", "from": "股香瓶", "to": "谷翔平", "after": "的祝福啦", "source": "qwen:qwen/qwen3.8-27b", "note": "大股香瓶→大谷翔平; 股香瓶→谷翔平"}
 {"start": 2852.53, "pos": 1, "before": "那", "from": "艾", "to": "癌", "after": "大人，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2982.68, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大利赫初", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2986.26, "pos": 13, "before": "身家歐印", "from": "紅", "to": "鴻", "after": "海紙鴉，", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 3036.48, "pos": 4, "before": "那不知道", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 3106.65, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
+{"start": 3108.12, "pos": 2, "before": "那佳", "from": "士", "to": "世", "after": "達", "source": "qwen:qwen/qwen3.8-27b", "note": "佳士達→佳世達"}
+{"start": 3332.88, "pos": 9, "before": "希望這個", "from": "紅", "to": "鴻", "after": "海真的噴", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}

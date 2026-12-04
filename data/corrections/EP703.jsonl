@@ -14,6 +14,7 @@
 {"start": 934.09, "pos": 3, "before": "類似說", "from": "打抗", "to": "Dot-com ", "after": "泡沫下來", "source": "git:d43172a"}
 {"start": 1341.03, "pos": 8, "before": "開始轉貼", "from": "microbury", "to": "Michael Burry", "after": ",", "source": "git:d43172a"}
 {"start": 1345.05, "pos": 7, "before": "瘋狂轉貼", "from": "microbury", "to": "Michael Burry", "after": ",", "source": "git:d43172a"}
+{"start": 1390.23, "pos": 6, "before": "可能關於", "from": "封", "to": "風", "after": "控相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1899.45, "pos": 2, "before": "什麼", "from": "文貌", "to": "穩懋", "after": "，", "source": "git:d43172a"}
 {"start": 1900.75, "pos": 0, "before": "", "from": "聖", "to": "昇", "after": "達科這種", "source": "git:d43172a"}
 {"start": 2077.95, "pos": 5, "before": "明年要用", "from": "Grak", "to": "Grok", "after": " Ima", "source": "git:d43172a"}
@@ -22,4 +23,6 @@
 {"start": 2303.87, "pos": 3, "before": "那想起", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2391.97, "pos": 2, "before": "參加", "from": "夫人", "to": "扶輪", "after": "社，", "source": "git:d43172a"}
 {"start": 2394.07, "pos": 3, "before": "什麼青", "from": "山社", "to": "商會", "after": "，", "source": "git:d43172a"}
+{"start": 2972.46, "pos": 10, "before": "有買過信", "from": "華", "to": "驊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
+{"start": 2975.08, "pos": 11, "before": "自己有信", "from": "華", "to": "驊", "after": "10張，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 3030.34, "pos": 2, "before": "或是", "from": "Navius", "to": "Nebius", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius,→Nebius,; Navius→Nebius"}

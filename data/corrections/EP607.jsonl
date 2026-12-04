@@ -1,8 +1,10 @@
 {"start": 0.12, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 137.68, "pos": 19, "before": "闆，像是", "from": "澤澤", "to": "嘖嘖", "after": "的徐震，", "source": "git:d43172a"}
+{"start": 958.54, "pos": 4, "before": "或者說是", "from": "臺子旗", "to": "台指期", "after": "的這個開", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1222.02, "pos": 13, "before": "那時候的", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1325.3, "pos": 4, "before": "然後像是", "from": "Estella", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Estella→Astera"}
 {"start": 1332.74, "pos": 2, "before": "像是", "from": "Estella", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Estella→Astera"}
+{"start": 1335.48, "pos": 4, "before": "就是他的", "from": "Scopio", "to": "Scorpio", "after": "的交換機", "source": "qwen:qwen/qwen3.8-27b", "note": "Scopio→Scorpio"}
 {"start": 1572.82, "pos": 4, "before": "然後那個", "from": "Raw14", "to": "Rule of 40", "after": ",", "source": "git:d43172a"}
 {"start": 2161.26, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2163.96, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -10,6 +12,7 @@
 {"start": 2180.0, "pos": 3, "before": "想拜託", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2194.66, "pos": 3, "before": "那也祝", "from": "挨", "to": "癌", "after": "大一家一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2198.58, "pos": 6, "before": "外想聽聽", "from": "挨", "to": "癌", "after": "大對於O", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2241.98, "pos": 2, "before": "先謝", "from": "猛工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 2411.03, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2413.77, "pos": 6, "before": "能夠跟著", "from": "艾", "to": "癌", "after": "大的腳步", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2415.67, "pos": 2, "before": "想請", "from": "艾", "to": "癌", "after": "大用性感", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -17,3 +20,10 @@
 {"start": 2454.59, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大太弱流", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2462.31, "pos": 5, "before": "最後祝福", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2532.97, "pos": 6, "before": "都在找尋", "from": "惡工", "to": "二供", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供; 惡工，→二供，"}
+{"start": 2752.89, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "午安，", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2756.01, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "有機會可", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2761.45, "pos": 5, "before": "膽敲碗孟", "from": "宮", "to": "恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2770.17, "pos": 4, "before": "那祝福孟", "from": "宮", "to": "恭", "after": "一家人健", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2803.45, "pos": 3, "before": "謝謝孟", "from": "宮", "to": "恭", "after": "解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
+{"start": 2809.87, "pos": 3, "before": "感謝孟", "from": "宮", "to": "恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
+{"start": 2820.09, "pos": 2, "before": "借孟", "from": "宮", "to": "恭", "after": "在這邊幫", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}

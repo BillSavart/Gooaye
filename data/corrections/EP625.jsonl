@@ -2,8 +2,12 @@
 {"start": 315.8, "pos": 0, "before": "", "from": "茂", "to": "貿", "after": "聯啊，", "source": "git:d43172a"}
 {"start": 318.58, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦啊，", "source": "git:d43172a"}
 {"start": 325.9, "pos": 0, "before": "", "from": "宏敬", "to": "鴻勁", "after": "，", "source": "git:d43172a"}
+{"start": 367.48, "pos": 3, "before": "像今天", "from": "茂", "to": "貿", "after": "聯在跌嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 382.6, "pos": 6, "before": "他其實跟", "from": "茂", "to": "貿", "after": "聯是沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 384.66, "pos": 2, "before": "因為", "from": "茂", "to": "貿", "after": "聯做的東", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 425.88, "pos": 4, "before": "那再來在", "from": "臺光店", "to": "台光電", "after": "這邊，", "source": "git:d43172a"}
 {"start": 446.66, "pos": 5, "before": "反而只有", "from": "臺光店", "to": "台光電", "after": "在跌，", "source": "git:d43172a"}
+{"start": 500.27, "pos": 4, "before": "就是像是", "from": "Lumenton", "to": "Lumentum", "after": "或者說C", "source": "qwen:qwen/qwen3.8-27b", "note": "Lumenton→Lumentum"}
 {"start": 727.14, "pos": 28, "before": "個整合的", "from": "RAC", "to": "Rack", "after": "之間的連", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 754.92, "pos": 1, "before": "是", "from": "Pfison", "to": "Phison", "after": ",", "source": "git:d43172a"}
 {"start": 755.86, "pos": 1, "before": "那", "from": "Pfison", "to": "Phison", "after": "是誰？", "source": "git:d43172a"}

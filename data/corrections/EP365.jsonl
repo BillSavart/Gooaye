@@ -8,6 +8,7 @@
 {"start": 820.01, "pos": 11, "before": "意到這個", "from": "COWAS", "to": "CoWoS", "after": "的數字呢", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 835.89, "pos": 22, "before": "啦，一個", "from": "揮打", "to": "輝達", "after": "的DGX", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 852.6, "pos": 40, "before": "就是等到", "from": "揮打", "to": "輝達", "after": "爸爸，", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達"}
+{"start": 903.02, "pos": 56, "before": "就直接看", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 910.04, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "的上次開", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1091.38, "pos": 26, "before": "，就像說", "from": "微影", "to": "緯穎", "after": "，或者說", "source": "git:bc19257"}
 {"start": 1249.24, "pos": 9, "before": "很唬爛的", "from": "COWAS", "to": "CoWoS", "after": "數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 的COWAS→的CoWoS"}
@@ -36,3 +37,4 @@
 {"start": 2424.57, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "，", "source": "git:bc19257"}
 {"start": 2430.71, "pos": 7, "before": "跑去什麼", "from": "臺光店", "to": "台光電", "after": "，", "source": "git:bc19257"}
 {"start": 2432.01, "pos": 0, "before": "", "from": "臺耀", "to": "台燿", "after": "，", "source": "git:bc19257"}
+{"start": 2433.83, "pos": 6, "before": "只要做聯", "from": "貿", "to": "茂", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聯貿→聯茂"}

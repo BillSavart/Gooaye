@@ -4,6 +4,7 @@
 {"start": 298.8, "pos": 32, "before": "，在那邊", "from": "抓狗類", "to": "翹孤輪", "after": "什麼的，", "source": "git:a4277a0"}
 {"start": 319.34, "pos": 6, "before": "來在這個", "from": "Berryhill", "to": "Beverly Hills", "after": "這邊，我", "source": "git:a4277a0"}
 {"start": 392.34, "pos": 18, "before": "有一家叫", "from": "Spargo", "to": "Spago", "after": "的，", "source": "git:a4277a0"}
+{"start": 996.6, "pos": 1, "before": "跟", "from": "Global Foundry", "to": "GlobalFoundries", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "Global Foundry→GlobalFoundries"}
 {"start": 1554.92, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 1563.04, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以祝他", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
 {"start": 1568.86, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}

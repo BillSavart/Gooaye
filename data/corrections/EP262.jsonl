@@ -14,13 +14,18 @@
 {"start": 951.86, "pos": 0, "before": "", "from": "ppgn", "to": "PBGN", "after": "的", "source": "git:bc19257"}
 {"start": 958.76, "pos": 8, "before": "OTC跟", "from": "Ucard", "to": "U-CAR", "after": "的數據", "source": "git:bc19257"}
 {"start": 1011.66, "pos": 2, "before": "一個", "from": "parfait", "to": "gross profit", "after": " mar", "source": "git:bc19257"}
+{"start": 1212.56, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "AMD ", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1215.62, "pos": 6, "before": "說什麼聯", "from": "勇", "to": "詠", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聯勇→聯詠"}
 {"start": 1314.12, "pos": 8, "before": "能是一些", "from": "PCMB", "to": "PC/NB", "after": " GPU", "source": "qwen:qwen/qwen3.8-27b", "note": "PCMB→PC/NB"}
+{"start": 1367.64, "pos": 6, "before": "實從中國", "from": "公", "to": "工", "after": "信的資料", "source": "qwen:qwen/qwen3.8-27b", "note": "公信→工信"}
 {"start": 1397.64, "pos": 4, "before": "像是他的", "from": "社評", "to": "射頻", "after": "供應鏈", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
 {"start": 1843.56, "pos": 4, "before": "我們來看", "from": "退位", "to": "推文", "after": "的部分", "source": "git:bc19257"}
 {"start": 1966.52, "pos": 11, "before": "說我要聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1983.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大無安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2007.82, "pos": 9, "before": "麼樣看智", "from": "源", "to": "原", "after": "呢", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
 {"start": 2009.58, "pos": 1, "before": "智", "from": "源", "to": "原", "after": "的成熟製", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
+{"start": 2009.58, "pos": 6, "before": "的成熟製", "from": "成", "to": "程", "after": "的東西好", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程; 智源→智原"}
+{"start": 2011.96, "pos": 6, "before": "為成熟製", "from": "成", "to": "程", "after": "不漲價", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
 {"start": 2015.18, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大祝全家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2017.66, "pos": 5, "before": "那這個智", "from": "源", "to": "原", "after": "的部分", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
 {"start": 2020.82, "pos": 6, "before": "源很多的", "from": "白山", "to": "Buy-side", "after": "", "source": "git:bc19257"}
@@ -37,6 +42,7 @@
 {"start": 2152.51, "pos": 3, "before": "跟這些", "from": "白賽", "to": "Buy-side", "after": "大資金法", "source": "git:bc19257"}
 {"start": 2157.11, "pos": 4, "before": "其實像智", "from": "源", "to": "原", "after": "跟創為", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
 {"start": 2212.39, "pos": 4, "before": "下面有位", "from": "拿樹", "to": "維納斯", "after": "的死神", "source": "git:bc19257"}
+{"start": 2466.21, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股把原本", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2708.76, "pos": 3, "before": "最後請", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2827.86, "pos": 4, "before": "想問一下", "from": "挨", "to": "癌", "after": "大心目中", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2831.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大選擇營", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

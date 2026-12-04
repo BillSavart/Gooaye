@@ -12,6 +12,9 @@
 {"start": 1958.91, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1977.73, "pos": 7, "before": "狀況請問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2085.31, "pos": 3, "before": "女股神", "from": "WIT", "to": " Wood", "after": "所說的破", "source": "git:bc19257"}
+{"start": 2133.07, "pos": 6, "before": "它的碳化", "from": "系", "to": "矽", "after": "基板呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
+{"start": 2140.07, "pos": 10, "before": "用到碳化", "from": "系", "to": "矽", "after": "這個材料", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
+{"start": 2147.95, "pos": 2, "before": "碳化", "from": "系", "to": "矽", "after": "氮化加，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
 {"start": 2153.57, "pos": 6, "before": "像是這個", "from": "SIGWEFER", "to": "SiC wafer", "after": "啊，", "source": "git:bc19257"}
 {"start": 2158.99, "pos": 3, "before": "比方說", "from": "JN ON SIC", "to": "GaN on SiC", "after": "之類的，", "source": "git:bc19257"}
 {"start": 2199.69, "pos": 2, "before": "用在", "from": "攝", "to": "射", "after": "頻，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}

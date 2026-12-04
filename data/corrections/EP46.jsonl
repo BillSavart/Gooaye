@@ -1,10 +1,21 @@
+{"start": 5.9, "pos": 7, "before": "目由樂天", "from": "Cobo", "to": "Kobo", "after": "贊助。樂", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 5.9, "pos": 16, "before": "助。樂天", "from": "Cobo", "to": "Kobo", "after": "提供電子", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 41.44, "pos": 16, "before": "送你樂天", "from": "Cobo", "to": "Kobo", "after": "的電子書", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 92.9, "pos": 20, "before": "信、反脆", "from": "RAW", "to": "弱", "after": "、股票作", "source": "git:bc19257"}
 {"start": 173.47, "pos": 24, "before": "就是百萬", "from": "族裔", "to": "主意", "after": "分享給大", "source": "git:bc19257"}
 {"start": 635.82, "pos": 10, "before": "董事長梁", "from": "赤正", "to": "次震", "after": "，他們兩", "source": "git:bc19257"}
+{"start": 1319.73, "pos": 5, "before": "說之前聽", "from": "古埃", "to": "股癌", "after": "大說黃建", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1341.77, "pos": 10, "before": "中也看了", "from": "Poverty", "to": "Pavarotti", "after": ",", "source": "git:bc19257"}
 {"start": 1372.55, "pos": 5, "before": "說謝謝谷", "from": "愛", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1372.55, "pos": 4, "before": "他說謝謝", "from": "谷", "to": "股", "after": "癌大的分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
 {"start": 1383.43, "pos": 3, "before": "謝謝谷", "from": "愛", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1383.43, "pos": 2, "before": "謝謝", "from": "谷", "to": "股", "after": "癌大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
+{"start": 1435.12, "pos": 1, "before": "請", "from": "古埃", "to": "股癌", "after": "大大講講", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1577.88, "pos": 2, "before": "包含", "from": "", "to": "京", "after": "東方在競", "source": "git:bc19257"}
+{"start": 1651.84, "pos": 8, "before": "跟著我聽", "from": "古埃", "to": "股癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1654.6, "pos": 2, "before": "覺得", "from": "古埃", "to": "股癌", "after": "大講話實", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1656.74, "pos": 3, "before": "也成為", "from": "古埃", "to": "股癌", "after": "大的粉絲", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1673.68, "pos": 2, "before": "聽聽", "from": "古埃", "to": "股癌", "after": "大的建議", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1832.97, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1889.03, "pos": 4, "before": "下面這個", "from": "Linco", "to": "林口", "after": " Ari", "source": "git:bc19257"}
 {"start": 1892.65, "pos": 9, "before": "近遇到股", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -17,4 +28,5 @@
 {"start": 2043.39, "pos": 4, "before": "跟比方說", "from": "問獎", "to": "運將", "after": "、計程車", "source": "git:bc19257"}
 {"start": 2060.79, "pos": 2, "before": "他說", "from": "古來", "to": "股癌", "after": "大真的是", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2064.81, "pos": 7, "before": "面說請問", "from": "古來", "to": "股癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2137.4, "pos": 4, "before": "以台灣的", "from": "臺子", "to": "台指", "after": "期來講說", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2272.08, "pos": 5, "before": "說覺得股", "from": "挨", "to": "癌", "after": "大在市場", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

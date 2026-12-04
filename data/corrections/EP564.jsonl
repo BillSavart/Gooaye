@@ -4,6 +4,7 @@
 {"start": 417.38, "pos": 2, "before": "小鬼", "from": "谷", "to": "股", "after": "就有漲停", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 774.39, "pos": 7, "before": "像有一億", "from": "的，", "to": "", "after": "", "source": "git:a4277a0"}
 {"start": 775.43, "pos": 0, "before": "", "from": "只有", "to": "", "after": "美元沒有", "source": "git:a4277a0"}
+{"start": 803.35, "pos": 2, "before": "你的", "from": "Grog3", "to": "Grok", "after": "的效果是", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog3→Grok"}
 {"start": 930.35, "pos": 6, "before": "會因為伊", "from": "朗", "to": "隆", "after": "的一個遠", "source": "git:a4277a0"}
 {"start": 1196.19, "pos": 2, "before": "像是", "from": "Ludnick", "to": "Lutnick", "after": ",", "source": "git:a4277a0"}
 {"start": 1253.81, "pos": 33, "before": "ngs ", "from": "Code", "to": "Call", "after": "啦，", "source": "git:a4277a0"}
@@ -21,6 +22,7 @@
 {"start": 1632.8, "pos": 4, "before": "能不能請", "from": "AIDA", "to": "癌大", "after": "祝福6月", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 1637.32, "pos": 5, "before": "祝同月的", "from": "AIDA", "to": "癌大", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1639.02, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1880.86, "pos": 7, "before": "天想要請", "from": "猛公", "to": "孟恭", "after": "大大念一", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2294.4, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以祝胡", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
 {"start": 2296.86, "pos": 4, "before": "一樣透過", "from": "Aida", "to": "癌大", "after": "跟他說，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2304.84, "pos": 3, "before": "可以請", "from": "Aida", "to": "癌大", "after": "幫我哼兩", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}

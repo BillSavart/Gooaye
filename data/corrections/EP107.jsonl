@@ -14,7 +14,11 @@
 {"start": 1030.4, "pos": 9, "before": "現在最近", "from": "晉級", "to": "進擊", "after": "的巨人，", "source": "git:bc19257"}
 {"start": 1354.45, "pos": 1, "before": "宏", "from": "街", "to": "捷", "after": "科，", "source": "git:bc19257"}
 {"start": 1354.91, "pos": 2, "before": "中美", "from": "金", "to": "晶", "after": "，", "source": "git:bc19257"}
+{"start": 1355.59, "pos": 2, "before": "環球", "from": "金", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 1356.31, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "，", "source": "git:bc19257"}
+{"start": 1370.49, "pos": 2, "before": "中美", "from": "金", "to": "晶", "after": "就是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
+{"start": 1371.97, "pos": 6, "before": "下有環球", "from": "金", "to": "晶", "after": "跟宏街科", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
+{"start": 1373.87, "pos": 3, "before": "那環球", "from": "金", "to": "晶", "after": "最近去收", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 1375.93, "pos": 3, "before": "德國的", "from": "Celtronic", "to": "Siltronic", "after": ",", "source": "git:bc19257"}
 {"start": 1388.69, "pos": 0, "before": "", "from": "GN", "to": "GaN", "after": ",", "source": "git:bc19257"}
 {"start": 1389.13, "pos": 0, "before": "", "from": "SIC", "to": "SiC", "after": "去做一個", "source": "git:bc19257"}

@@ -7,9 +7,21 @@
 {"start": 848.28, "pos": 7, "before": "你跑去問", "from": "OSET", "to": "OSAT", "after": ",", "source": "git:bc19257"}
 {"start": 1183.98, "pos": 0, "before": "", "from": "一人一人", "to": "YoY", "after": "是下降的", "source": "git:bc19257"}
 {"start": 1244.6, "pos": 8, "before": "電的這個", "from": "ERROR", "to": "YoY", "after": "是負的，", "source": "git:bc19257"}
+{"start": 1259.71, "pos": 8, "before": "全部都是", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1263.41, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "的銷售跟", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1267.39, "pos": 4, "before": "就是假設", "from": "揮打", "to": "輝達", "after": "ERRO", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1292.39, "pos": 8, "before": "可以拿到", "from": "揮打", "to": "輝達", "after": "的財報數", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達; 揮打的→輝達的"}
+{"start": 1572.59, "pos": 4, "before": "但我不是", "from": "揮打", "to": "輝達", "after": "到PR部", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1577.49, "pos": 5, "before": "是說因為", "from": "揮打", "to": "輝達", "after": "畢竟是我", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1579.61, "pos": 4, "before": "所以當然", "from": "揮打", "to": "輝達", "after": "有發生什", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1674.87, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "真的變成", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1879.86, "pos": 2, "before": "最近", "from": "PPT古板飛繩", "to": "PTT 股版菲神", "after": "出書了，", "source": "git:bc19257"}
+{"start": 1959.98, "pos": 2, "before": "那權", "from": "政", "to": "證", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
+{"start": 1960.9, "pos": 1, "before": "權", "from": "政", "to": "證", "after": "小弟不才", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
+{"start": 1960.9, "pos": 16, "before": "個台股權", "from": "政", "to": "證", "after": "很大的一", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
+{"start": 1974.52, "pos": 12, "before": "像一些權", "from": "政", "to": "證", "after": "商他們找", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
+{"start": 1982.86, "pos": 3, "before": "這個權", "from": "政", "to": "證", "after": "可以做的", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
+{"start": 2035.24, "pos": 17, "before": "股期跟權", "from": "政", "to": "證", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 2107.66, "pos": 2, "before": "他說", "from": "艾", "to": "癌", "after": "大安最近", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2130.72, "pos": 2, "before": "希望", "from": "艾", "to": "癌", "after": "大祝我9", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2168.66, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

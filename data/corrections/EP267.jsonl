@@ -10,6 +10,7 @@
 {"start": 1856.82, "pos": 2, "before": "好奇", "from": "AIDA", "to": "癌大", "after": "平常喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1860.42, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "平安快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1871.3, "pos": 4, "before": "五星噴噴", "from": "AIDA", "to": "癌大", "after": "念我，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2174.37, "pos": 4, "before": "那時候幣", "from": "券", "to": "圈", "after": "很紅的時", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}
 {"start": 2504.38, "pos": 19, "before": "人最愛的", "from": "財", "to": "柴", "after": "犬，", "source": "git:bc19257"}
 {"start": 2507.14, "pos": 10, "before": "本上就是", "from": "財", "to": "柴", "after": "犬公園，", "source": "git:bc19257"}
 {"start": 2509.1, "pos": 6, "before": "人都在養", "from": "財", "to": "柴", "after": "犬，", "source": "git:bc19257"}
@@ -17,5 +18,7 @@
 {"start": 2563.43, "pos": 0, "before": "", "from": "加士", "to": "佳世", "after": "達低持股", "source": "git:bc19257"}
 {"start": 2565.05, "pos": 0, "before": "", "from": "加士", "to": "佳世", "after": "達全面取", "source": "git:bc19257"}
 {"start": 2567.15, "pos": 4, "before": "巨碩改名", "from": "達邁特meta edge", "to": "邁達特 MetaAge", "after": ",", "source": "git:bc19257"}
+{"start": 2579.95, "pos": 0, "before": "", "from": "加士", "to": "佳世", "after": "達的垂直", "source": "qwen:qwen/qwen3.8-27b", "note": "加士達→佳世達"}
+{"start": 2611.19, "pos": 0, "before": "", "from": "加士", "to": "佳世", "after": "達比較大", "source": "qwen:qwen/qwen3.8-27b", "note": "加士達→佳世達"}
 {"start": 2892.81, "pos": 10, "before": "一個好的", "from": "check", "to": "track", "after": " rec", "source": "git:bc19257"}
 {"start": 3080.31, "pos": 3, "before": "說可以", "from": "減", "to": "撿", "after": "便宜了，", "source": "git:bc19257"}

@@ -1,6 +1,7 @@
 {"start": 131.69, "pos": 5, "before": "多是使用", "from": "Rionair", "to": "Ryanair ", "after": "或是Vo", "source": "git:bc19257"}
 {"start": 131.69, "pos": 15, "before": "r 或是", "from": "Voilin", "to": " Vueling", "after": "，這種很", "source": "git:bc19257"}
 {"start": 512.14, "pos": 2, "before": "算是", "from": "惡意", "to": "俄裔", "after": "的", "source": "git:bc19257"}
+{"start": 680.91, "pos": 6, "before": "些成熟製", "from": "成", "to": "程", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
 {"start": 899.98, "pos": 5, "before": "以像是陳", "from": "靜才", "to": "進財", "after": "", "source": "git:bc19257"}
 {"start": 1164.64, "pos": 2, "before": "拿去", "from": "coax", "to": "CoWoS ", "after": "封裝", "source": "git:bc19257"}
 {"start": 1171.4, "pos": 7, "before": "zon的", "from": "Anapurna", "to": "Annapurna", "after": "", "source": "git:bc19257"}
@@ -19,6 +20,7 @@
 {"start": 1921.17, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1955.15, "pos": 3, "before": "個股聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1956.33, "pos": 3, "before": "總經聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 1967.9, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股美元利", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2025.16, "pos": 2, "before": "可能", "from": "Global Fundries", "to": "GlobalFoundries", "after": "", "source": "git:bc19257"}
 {"start": 2153.07, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2480.11, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "秋口會推", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -34,4 +36,6 @@
 {"start": 2891.84, "pos": 8, "before": "在美股如", "from": "AIDA", "to": "癌大", "after": "得dol", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2898.52, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2906.54, "pos": 3, "before": "那希望", "from": "AIDA", "to": "癌大", "after": "可以給新", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 2911.88, "pos": 8, "before": "電店掛號", "from": "臺達店", "to": "台達電", "after": "的NIC", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 2921.04, "pos": 5, "before": "後最後說", "from": "AIDA", "to": "癌大", "after": "在西巴牙", "source": "qwen:qwen/qwen3.8-27b", "note": "說AIDA→說癌大"}
+{"start": 2975.34, "pos": 3, "before": "那這個", "from": "臺大店", "to": "台達電", "after": "的Nic", "source": "qwen:qwen/qwen3.8-27b", "note": "臺大店→台達電"}

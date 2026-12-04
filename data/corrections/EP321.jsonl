@@ -12,8 +12,14 @@
 {"start": 1800.79, "pos": 2, "before": "他說", "from": "臺X店", "to": "台積電", "after": "都可以嗎", "source": "git:bc19257"}
 {"start": 1804.09, "pos": 4, "before": "今年會看", "from": "臺X店跟臺達店", "to": "台積電跟台達電", "after": "，", "source": "git:bc19257"}
 {"start": 1809.87, "pos": 2, "before": "那祝", "from": "來", "to": "癌", "after": "大家新的", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1821.45, "pos": 9, "before": "他自己是", "from": "臺達店", "to": "台達電", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1839.41, "pos": 4, "before": "很多都是", "from": "臺達店", "to": "台達電", "after": "在做的，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1871.31, "pos": 3, "before": "那或像", "from": "臺達店", "to": "台達電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1912.03, "pos": 6, "before": "就覺得說", "from": "臺達店", "to": "台達電", "after": "跟一些能", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 1914.79, "pos": 4, "before": "好像什麼", "from": "臺瓣", "to": "台半", "after": "，", "source": "git:bc19257"}
 {"start": 1916.19, "pos": 4, "before": "強茂，德", "from": "維", "to": "微", "after": "，", "source": "git:bc19257"}
+{"start": 1919.59, "pos": 2, "before": "只是", "from": "臺達店", "to": "台達電", "after": "會是比較", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1924.59, "pos": 3, "before": "所以看", "from": "臺達店", "to": "台達電", "after": "如果可以", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 2079.58, "pos": 0, "before": "", "from": "BHW", "to": "BRK", "after": "這家公司", "source": "git:bc19257"}
 {"start": 2147.84, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2150.04, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "在就學時", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

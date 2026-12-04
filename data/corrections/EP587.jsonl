@@ -8,6 +8,8 @@
 {"start": 808.75, "pos": 6, "before": "面用很多", "from": "Anfeno", "to": "Amphenol", "after": "的Fly", "source": "git:a4277a0"}
 {"start": 812.03, "pos": 0, "before": "", "from": "Overpass", "to": "OverPass", "after": "的這些線", "source": "git:a4277a0"}
 {"start": 860.83, "pos": 0, "before": "", "from": "安菲諾", "to": "Amphenol", "after": "的東西是", "source": "git:a4277a0"}
+{"start": 891.66, "pos": 3, "before": "那或是", "from": "波", "to": "玻", "after": "纖布，", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
+{"start": 895.54, "pos": 3, "before": "就是以", "from": "波", "to": "玻", "after": "纖布做為", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
 {"start": 897.08, "pos": 7, "before": "是日本的", "from": "Nitobo", "to": "Nittobo", "after": ",", "source": "git:a4277a0"}
 {"start": 899.9, "pos": 3, "before": "那最近", "from": "Nitobo", "to": "Nittobo", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Nitobo→Nittobo"}
 {"start": 913.1, "pos": 6, "before": "都是使用", "from": "Qbook", "to": "Q布", "after": ",", "source": "git:a4277a0"}
@@ -16,7 +18,10 @@
 {"start": 927.24, "pos": 1, "before": "就", "from": "Nitobo", "to": "Nittobo", "after": "跟Asa", "source": "git:a4277a0"}
 {"start": 928.86, "pos": 8, "before": "子就要把", "from": "Nitobo", "to": "Nittobo", "after": "給丟掉，", "source": "git:a4277a0"}
 {"start": 930.82, "pos": 6, "before": "波纖布跟", "from": "Qbook", "to": "Q布", "after": "呢，", "source": "git:a4277a0"}
+{"start": 930.82, "pos": 2, "before": "就是", "from": "波", "to": "玻", "after": "纖布跟Q", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
 {"start": 933.54, "pos": 1, "before": "就", "from": "Qbook", "to": "Q布", "after": "是一個可", "source": "git:a4277a0"}
+{"start": 937.46, "pos": 5, "before": "現階段就", "from": "波", "to": "玻", "after": "纖布還是", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
+{"start": 941.0, "pos": 8, "before": "到一個回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 977.94, "pos": 4, "before": "可能像是", "from": "通博", "to": "銅箔", "after": "或是裡面", "source": "git:a4277a0"}
 {"start": 977.94, "pos": 11, "before": "是裡面的", "from": "波", "to": "玻", "after": "纖布，", "source": "git:a4277a0"}
 {"start": 980.6, "pos": 2, "before": "或是", "from": "Qbook", "to": "Q布", "after": "的方向去", "source": "git:a4277a0"}
@@ -28,6 +33,7 @@
 {"start": 1535.66, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "怎麼樣決", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1543.04, "pos": 2, "before": "以及", "from": "AIDA", "to": "癌大", "after": "除了街刀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1547.08, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1606.64, "pos": 2, "before": "就是", "from": "臺達店", "to": "台達電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 1626.28, "pos": 2, "before": "像是", "from": "建設", "to": "健策", "after": "啊，", "source": "git:a4277a0"}
 {"start": 1631.34, "pos": 0, "before": "", "from": "太光店", "to": "台光電", "after": "啊，", "source": "git:a4277a0"}
 {"start": 1734.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大講這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

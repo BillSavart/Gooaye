@@ -5,6 +5,7 @@
 {"start": 803.48, "pos": 0, "before": "", "from": "A firm", "to": "Affirm", "after": "就有提供", "source": "git:bc19257"}
 {"start": 832.64, "pos": 0, "before": "", "from": "Karna", "to": "Klarna", "after": "是瑞典的", "source": "git:bc19257"}
 {"start": 856.8, "pos": 2, "before": "這個", "from": "Leftchin", "to": "Max Levchin", "after": ",", "source": "git:bc19257"}
+{"start": 970.66, "pos": 12, "before": "是在他的", "from": "封", "to": "風", "after": "控之下，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1017.08, "pos": 3, "before": "那這些", "from": "BMPL", "to": "BNPL", "after": "的公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "BMPL→BNPL"}
 {"start": 1034.94, "pos": 3, "before": "就這些", "from": "BMPL", "to": "BNPL", "after": "的公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "BMPL→BNPL"}
 {"start": 1072.04, "pos": 3, "before": "那這些", "from": "BMPL", "to": "BNPL", "after": "公司也是", "source": "qwen:qwen/qwen3.8-27b", "note": "BMPL→BNPL"}
@@ -26,7 +27,15 @@
 {"start": 1642.68, "pos": 6, "before": "五星吹出", "from": "來", "to": "癌", "after": "大的小孩", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1644.84, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1645.28, "pos": 5, "before": "到上一集", "from": "愛", "to": "癌", "after": "大有介紹", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1660.54, "pos": 2, "before": "希望", "from": "臺達店", "to": "台達電", "after": "慢慢建倉", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1664.8, "pos": 0, "before": "", "from": "臺達店", "to": "台達電", "after": "未來三到", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 1667.2, "pos": 4, "before": "再度恭喜", "from": "愛", "to": "癌", "after": "大升為人", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1687.16, "pos": 5, "before": "說你要買", "from": "臺達店", "to": "台達電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1688.44, "pos": 2, "before": "其實", "from": "臺達店", "to": "台達電", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1706.54, "pos": 0, "before": "", "from": "臺達店", "to": "台達電", "after": "也是近期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1732.94, "pos": 6, "before": "就是你看", "from": "臺達店", "to": "台達電", "after": "的營收，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1750.02, "pos": 3, "before": "我覺得", "from": "臺達店", "to": "台達電", "after": "就算是一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
+{"start": 1774.1, "pos": 5, "before": "如果你說", "from": "臺達店", "to": "台達電", "after": "是不是好", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 2037.15, "pos": 3, "before": "他說被", "from": "蓬城", "to": "朋程", "after": "拯救的女", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 2242.91, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2244.71, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "目前工作", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

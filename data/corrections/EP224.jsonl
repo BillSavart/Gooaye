@@ -5,10 +5,12 @@
 {"start": 472.5, "pos": 50, "before": "因為這些", "from": "穿脫", "to": "存託", "after": "憑證都跌", "source": "git:bc19257"}
 {"start": 569.66, "pos": 0, "before": "", "from": "名城", "to": "明晟", "after": "指數跟富", "source": "git:bc19257"}
 {"start": 663.66, "pos": 18, "before": "不去打摩", "from": "托", "to": "爾多瓦", "after": "，", "source": "git:bc19257"}
+{"start": 964.7, "pos": 13, "before": "特色就是", "from": "四", "to": "市", "after": "值型排列", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
 {"start": 1329.22, "pos": 16, "before": "跟做多黃", "from": "料", "to": "金", "after": "，", "source": "git:bc19257"}
 {"start": 1349.4, "pos": 4, "before": "或者說去", "from": "IBE", "to": "IB", "after": "或是Ch", "source": "git:bc19257"}
 {"start": 1507.32, "pos": 5, "before": "照公司在", "from": "發售位", "to": "法說會", "after": "裡面講到", "source": "git:bc19257"}
 {"start": 1591.02, "pos": 2, "before": "如果", "from": "來", "to": "癌", "after": "大會去我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1623.56, "pos": 12, "before": "cast", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1690.22, "pos": 9, "before": "可以說是", "from": "瓶蓋", "to": "蘋概", "after": "股了，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1695.34, "pos": 6, "before": "輕輕就被", "from": "多拉", "to": "哆啦", "after": "王和綠角", "source": "qwen:qwen/qwen3.8-27b", "note": "多拉王→哆啦王"}
 {"start": 1715.18, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大保佑，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
@@ -24,4 +26,5 @@
 {"start": 2748.94, "pos": 11, "before": "稍微說過", "from": "利基", "to": "力積", "after": "電，", "source": "git:bc19257"}
 {"start": 2751.62, "pos": 7, "before": "主委對於", "from": "利基", "to": "力積", "after": "電更多的", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電"}
 {"start": 2799.74, "pos": 6, "before": "再來就是", "from": "利基", "to": "力積", "after": "電，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電; 利基電，→力積電，"}
+{"start": 2812.46, "pos": 0, "before": "", "from": "連", "to": "聯", "after": "電在法術", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 2885.0, "pos": 8, "before": "他讓力晶", "from": "匯圖", "to": "華麗", "after": "轉身，", "source": "git:bc19257"}

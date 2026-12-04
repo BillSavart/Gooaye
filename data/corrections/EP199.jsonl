@@ -11,7 +11,10 @@
 {"start": 1912.53, "pos": 9, "before": "以前是特", "from": "職", "to": "指", "after": "部", "source": "git:bc19257"}
 {"start": 1921.89, "pos": 10, "before": "任選去當", "from": "迎", "to": "營", "after": "戰兵這樣", "source": "git:bc19257"}
 {"start": 2251.05, "pos": 1, "before": "瑞", "from": "譽", "to": "昱", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
+{"start": 2259.03, "pos": 1, "before": "那", "from": "每", "to": "美", "after": "股40萬", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2300.37, "pos": 9, "before": "股大盤和", "from": "建亞", "to": "尖牙", "after": "股", "source": "git:bc19257"}
+{"start": 2300.37, "pos": 4, "before": "分批投資", "from": "每", "to": "美", "after": "股大盤和", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2304.73, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股就買送", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2306.93, "pos": 4, "before": "QQQ加", "from": "建亞", "to": "尖牙", "after": "股加Te", "source": "qwen:qwen/qwen3.8-27b", "note": "建亞→尖牙; 建亞股→尖牙股"}
 {"start": 2476.7, "pos": 3, "before": "會不會", "from": "PET", "to": "Pat", "after": "", "source": "git:bc19257"}
 {"start": 2567.2, "pos": 9, "before": "全部都是", "from": "牙", "to": "壓", "after": "科技", "source": "git:d43172a"}

@@ -13,6 +13,8 @@
 {"start": 1652.94, "pos": 6, "before": "他最新的", "from": "Cloud的", "to": "Claude ", "after": "模型又出", "source": "git:a4277a0"}
 {"start": 1812.3, "pos": 3, "before": "你去問", "from": "Grak", "to": "Grok", "after": "或是問G", "source": "git:a4277a0"}
 {"start": 2123.85, "pos": 3, "before": "也祝福", "from": "來", "to": "癌", "after": "大兩位公", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2165.52, "pos": 3, "before": "那你說", "from": "臺子", "to": "台指", "after": "期算是指", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2168.22, "pos": 9, "before": "也是有用", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2218.09, "pos": 1, "before": "朝", "from": "AIDA", "to": "癌大", "after": "邁進", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2218.85, "pos": 1, "before": "做", "from": "AIDA", "to": "癌大", "after": "跟聽眾", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2221.83, "pos": 5, "before": "另外想問", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -25,6 +27,7 @@
 {"start": 2268.47, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2280.07, "pos": 3, "before": "再麻煩", "from": "AIDA", "to": "癌大", "after": "解貨愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2292.04, "pos": 4, "before": "然後看到", "from": "元", "to": "遠", "after": "月期貨的", "source": "git:a4277a0"}
+{"start": 2313.62, "pos": 9, "before": "像最近的", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2737.66, "pos": 0, "before": "", "from": "Endor", "to": "Andor", "after": "", "source": "git:a4277a0"}
 {"start": 2739.54, "pos": 0, "before": "", "from": "Endor", "to": "Andor", "after": "是不是", "source": "git:a4277a0"}
 {"start": 2769.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得留", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

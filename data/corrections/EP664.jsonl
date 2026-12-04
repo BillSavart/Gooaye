@@ -3,12 +3,23 @@
 {"start": 740.75, "pos": 5, "before": "以我覺得", "from": "Enthropic", "to": "Anthropic", "after": "這個獲利", "source": "git:d43172a"}
 {"start": 767.31, "pos": 5, "before": "以這個跟", "from": "Enthropic", "to": "Anthropic", "after": "本身獲利", "source": "git:d43172a"}
 {"start": 878.25, "pos": 7, "before": "外銷給了", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1102.96, "pos": 5, "before": "能在一些", "from": "OSET", "to": "OSAT", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
+{"start": 1104.04, "pos": 6, "before": "是一些電", "from": "靈", "to": "零", "after": "組件", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
 {"start": 1109.54, "pos": 2, "before": "因為", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1246.16, "pos": 3, "before": "反正在", "from": "VRubin", "to": "Vera Rubin", "after": "換代之後", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 1269.26, "pos": 8, "before": "DIA的", "from": "VRubin", "to": "Vera Rubin", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 1291.2, "pos": 8, "before": "一些被動", "from": "眼鏡", "to": "元件", "after": "", "source": "git:d43172a"}
+{"start": 1758.1, "pos": 6, "before": "科跟那個", "from": "建", "to": "健", "after": "策", "source": "qwen:qwen/qwen3.8-27b", "note": "建策→健策"}
 {"start": 2001.66, "pos": 6, "before": "至連這種", "from": "Pastic", "to": "Passive", "after": " Com", "source": "git:d43172a"}
 {"start": 2377.88, "pos": 7, "before": "是那個漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 2379.68, "pos": 3, "before": "因為漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
+{"start": 2400.5, "pos": 3, "before": "什麼廠", "from": "屋", "to": "務", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "廠屋→廠務"}
+{"start": 2467.34, "pos": 5, "before": "來真的回", "from": "答", "to": "檔", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 2486.88, "pos": 5, "before": "面一位謝", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
+{"start": 2491.0, "pos": 1, "before": "嗨", "from": "夢工", "to": "孟恭", "after": "寶貝", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2492.02, "pos": 4, "before": "先感感謝", "from": "AIDA", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2494.18, "pos": 9, "before": "要是哪天", "from": "AIDA", "to": "癌大", "after": "不更新", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2499.7, "pos": 3, "before": "那推估", "from": "夢工", "to": "孟恭", "after": "是用AI", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2665.26, "pos": 2, "before": "安安", "from": "夢工", "to": "孟恭", "after": "去嘎", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2754.96, "pos": 2, "before": "最愛", "from": "夢工", "to": "孟恭", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2800.56, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "去嘎", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

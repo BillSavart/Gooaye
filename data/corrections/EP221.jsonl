@@ -1,6 +1,7 @@
 {"start": 64.2, "pos": 33, "before": "在日本的", "from": "奇異", "to": "埼玉", "after": "縣有這樣", "source": "git:bc19257"}
 {"start": 801.08, "pos": 5, "before": "是可能在", "from": "墨", "to": "摩爾", "after": "多瓦這邊", "source": "git:bc19257"}
 {"start": 817.0, "pos": 11, "before": "其實在推", "from": "趣二話", "to": "去俄化", "after": "", "source": "git:bc19257"}
+{"start": 1122.5, "pos": 10, "before": "有後端的", "from": "風策", "to": "封測", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "風策→封測"}
 {"start": 1179.88, "pos": 3, "before": "記憶體", "from": "領動", "to": "凜冬", "after": "", "source": "git:bc19257"}
 {"start": 1208.16, "pos": 0, "before": "", "from": "Nord跟", "to": "NOR 跟 ", "after": "NAND", "source": "git:bc19257"}
 {"start": 1209.3, "pos": 6, "before": "搞不清楚", "from": "D-RAN", "to": "DRAM", "after": "跟NAN", "source": "git:bc19257"}
@@ -16,7 +17,9 @@
 {"start": 1358.2, "pos": 2, "before": "但是", "from": "文貌", "to": "穩懋", "after": "目前的營", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 是文貌→是穩懋"}
 {"start": 1367.4, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "是相對看", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1400.6, "pos": 11, "before": "k的庫存", "from": "填", "to": "天", "after": "數的部分", "source": "git:bc19257"}
+{"start": 1413.68, "pos": 5, "before": "者其他的", "from": "風車", "to": "封測", "after": "廠", "source": "qwen:qwen/qwen3.8-27b", "note": "風車→封測"}
 {"start": 1418.68, "pos": 5, "before": "引一下智", "from": "源", "to": "原", "after": "的法說會", "source": "git:bc19257"}
+{"start": 1427.52, "pos": 1, "before": "在", "from": "風車", "to": "封測", "after": "這邊有卡", "source": "qwen:qwen/qwen3.8-27b", "note": "風車→封測"}
 {"start": 1479.72, "pos": 8, "before": "華區域的", "from": "Waffle", "to": "Wafer", "after": " Fou", "source": "git:bc19257"}
 {"start": 1495.42, "pos": 3, "before": "雖然說", "from": "伊朗葉爾", "to": "YoY", "after": "的產能成", "source": "git:bc19257"}
 {"start": 1504.86, "pos": 4, "before": "有注意到", "from": "駕", "to": "稼", "after": "動率的部", "source": "git:bc19257"}
@@ -32,6 +35,7 @@
 {"start": 1994.43, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2096.63, "pos": 8, "before": "效都超過", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2098.45, "pos": 3, "before": "最後做", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2109.75, "pos": 4, "before": "今年開局", "from": "每", "to": "美", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2302.61, "pos": 4, "before": "或是像讓", "from": "挨", "to": "癌", "after": "大一樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2533.52, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2567.16, "pos": 3, "before": "我知道", "from": "愛", "to": "癌", "after": "大時常謙", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

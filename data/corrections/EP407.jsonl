@@ -1,7 +1,9 @@
 {"start": 0.0, "pos": 31, "before": "en 正", "from": "極", "to": "脊", "after": "坐墊贊助", "source": "git:bc19257"}
 {"start": 0.0, "pos": 5, "before": "迎收聽《", "from": "谷", "to": "股", "after": "癌》，我", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 35.86, "pos": 41, "before": "接當成是", "from": "合適", "to": "和室", "after": "椅在地面", "source": "git:bc19257"}
+{"start": 64.94, "pos": 0, "before": "", "from": "古愛", "to": "股癌", "after": "的聽眾坐", "source": "qwen:qwen/qwen3.8-27b", "note": "古愛→股癌"}
 {"start": 199.4, "pos": 22, "before": "是那個《", "from": "避", "to": "碧", "after": "血狂殺2", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
+{"start": 922.79, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "下一季的", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 999.63, "pos": 0, "before": "", "from": "M-Core", "to": "Amkor", "after": "然後跟I", "source": "git:bc19257"}
 {"start": 1002.55, "pos": 9, "before": "台積電的", "from": "Coas", "to": "CoWoS", "after": "這樣的東", "source": "git:bc19257"}
 {"start": 1007.05, "pos": 2, "before": "可能", "from": "359", "to": "3奈米、5奈米", "after": "的東西，", "source": "git:bc19257"}

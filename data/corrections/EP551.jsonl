@@ -16,6 +16,9 @@
 {"start": 2033.96, "pos": 8, "before": "幾乎只記", "from": "禁止", "to": "淨值", "after": "", "source": "git:a4277a0"}
 {"start": 2035.94, "pos": 1, "before": "就", "from": "禁止", "to": "淨值", "after": "的變化", "source": "git:a4277a0"}
 {"start": 2151.13, "pos": 1, "before": "在", "from": "Fupenda", "to": "Foodpanda", "after": "上班的小", "source": "git:a4277a0"}
+{"start": 2421.33, "pos": 2, "before": "祝孟", "from": "宮", "to": "恭", "after": "錢包", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2439.71, "pos": 3, "before": "恭喜孟", "from": "宮", "to": "恭", "after": "爸爸", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2440.59, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "哥你好", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2601.75, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大安", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2616.13, "pos": 2, "before": "想請", "from": "矮", "to": "癌", "after": "大罵醒我", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2621.31, "pos": 5, "before": "者如果是", "from": "矮", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}

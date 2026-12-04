@@ -1,4 +1,6 @@
 {"start": 77.63, "pos": 7, "before": "別提供給", "from": "國外", "to": "股癌", "after": "聽眾一個", "source": "git:bc19257"}
+{"start": 800.29, "pos": 5, "before": "方說像康", "from": "有", "to": "友", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
+{"start": 801.27, "pos": 5, "before": "方說像世", "from": "新", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 1034.41, "pos": 3, "before": "你去買", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
 {"start": 1651.8, "pos": 4, "before": "所以想問", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1835.22, "pos": 2, "before": "因為", "from": "利基", "to": "力積", "after": "電又不是", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電"}

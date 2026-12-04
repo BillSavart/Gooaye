@@ -26,6 +26,7 @@
 {"start": 1190.26, "pos": 11, "before": "這個碳化", "from": "氣", "to": "矽", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化氣→碳化矽"}
 {"start": 1248.49, "pos": 11, "before": "就用碳化", "from": "氣", "to": "矽", "after": "的材料，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化氣→碳化矽"}
 {"start": 1285.91, "pos": 14, "before": "蠻多碳化", "from": "氣", "to": "矽", "after": "的應用，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化氣→碳化矽"}
+{"start": 1374.33, "pos": 2, "before": "什麼", "from": "Coas", "to": "CoWoS", "after": "什麼小的", "source": "qwen:qwen/qwen3.8-27b", "note": "Coas→CoWoS"}
 {"start": 1386.87, "pos": 11, "before": "電的封裝", "from": "Info", "to": "InFO ", "after": "或是Co", "source": "git:bc19257"}
 {"start": 1386.87, "pos": 18, "before": "O 或是", "from": "Coas", "to": " CoWoS", "after": ",", "source": "git:bc19257"}
 {"start": 1394.63, "pos": 9, "before": "家看一些", "from": "OSET", "to": "OSAT", "after": "廠，", "source": "git:bc19257"}

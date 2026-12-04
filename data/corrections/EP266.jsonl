@@ -9,8 +9,11 @@
 {"start": 1614.35, "pos": 2, "before": "記得", "from": "AIDA", "to": "癌大", "after": "之前有說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1639.11, "pos": 2, "before": "另外", "from": "AIDA", "to": "癌大", "after": "用海外券", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1766.81, "pos": 5, "before": "菲林恩智", "from": "普", "to": "浦", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
+{"start": 1766.81, "pos": 1, "before": "英", "from": "菲林", "to": "飛凌", "after": "恩智浦，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦; 英菲林→英飛凌"}
+{"start": 1780.85, "pos": 2, "before": "那英", "from": "菲林", "to": "飛凌", "after": "也是不錯", "source": "qwen:qwen/qwen3.8-27b", "note": "英菲林→英飛凌"}
 {"start": 1838.11, "pos": 2, "before": "它的", "from": "SP", "to": "ASP", "after": "是很好的", "source": "git:bc19257"}
 {"start": 1869.69, "pos": 5, "before": "外想請教", "from": "Aida", "to": "癌大", "after": "的問題是", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
+{"start": 1993.37, "pos": 15, "before": "的特斯拉", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2107.78, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "是不是有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2110.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2191.3, "pos": 2, "before": "再來", "from": "IR", "to": "IRR", "after": "也要去算", "source": "git:bc19257"}
@@ -19,3 +22,5 @@
 {"start": 2294.6, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2313.08, "pos": 4, "before": "懇請主委", "from": "艾", "to": "癌", "after": "大唱生日", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2321.44, "pos": 1, "before": "祝", "from": "艾", "to": "癌", "after": "大Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2414.2, "pos": 10, "before": "五張宏達", "from": "店", "to": "電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}
+{"start": 2446.2, "pos": 13, "before": "五張宏達", "from": "店", "to": "電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}

@@ -1,4 +1,5 @@
 {"start": 182.86, "pos": 7, "before": "也看到瑞", "from": "玉", "to": "昱", "after": "啊群聯啊", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
+{"start": 378.52, "pos": 3, "before": "就算進", "from": "儲", "to": "處", "after": "置股", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 759.72, "pos": 5, "before": "力應該是", "from": "一年兩", "to": "尹衍樑", "after": "", "source": "git:bc19257"}
 {"start": 781.0, "pos": 2, "before": "還有", "from": "新", "to": "興", "after": "櫃公司", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 1156.92, "pos": 6, "before": "或是像是", "from": "CrossStrike", "to": "CrowdStrike", "after": "", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
@@ -8,4 +9,9 @@
 {"start": 1756.39, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "一家幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2063.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2443.43, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2572.79, "pos": 4, "before": "然後金狙", "from": "臺藥", "to": "台燿", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿"}
+{"start": 2575.47, "pos": 3, "before": "那這個", "from": "臺藥", "to": "台燿", "after": "是銅箔機", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 銅箔機板→銅箔基板"}
+{"start": 2575.47, "pos": 8, "before": "燿是銅箔", "from": "機", "to": "基", "after": "板", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 銅箔機板→銅箔基板"}
 {"start": 2630.39, "pos": 5, "before": "麼信華 ", "from": "佳", "to": "嘉", "after": "澤 普瑞", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
+{"start": 2630.39, "pos": 3, "before": "什麼信", "from": "華", "to": "驊", "after": " 嘉澤 ", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 信華→信驊; 普瑞→譜瑞"}
+{"start": 2630.39, "pos": 8, "before": " 嘉澤 ", "from": "普", "to": "譜", "after": "瑞都噴的", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 信華→信驊; 普瑞→譜瑞"}

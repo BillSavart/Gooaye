@@ -39,4 +39,5 @@
 {"start": 2565.49, "pos": 3, "before": "那想聽", "from": "來", "to": "癌", "after": "大家完整", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2628.26, "pos": 6, "before": "知道你的", "from": "Dongo", "to": "Dongle", "after": "可能是用", "source": "git:d43172a"}
 {"start": 2720.38, "pos": 0, "before": "", "from": "瓶蓋", "to": "蘋概", "after": "鼓的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 2720.38, "pos": 2, "before": "蘋概", "from": "鼓", "to": "股", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概; 蘋概鼓→蘋概股"}
 {"start": 2981.3, "pos": 0, "before": "", "from": "卡山卓者", "to": "Cassandra", "after": "我就注意", "source": "git:d43172a"}
