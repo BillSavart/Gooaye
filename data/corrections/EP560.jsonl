@@ -30,6 +30,7 @@
 {"start": 2280.07, "pos": 3, "before": "再麻煩", "from": "AIDA", "to": "癌大", "after": "解貨愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2292.04, "pos": 4, "before": "然後看到", "from": "元", "to": "遠", "after": "月期貨的", "source": "git:a4277a0"}
 {"start": 2313.62, "pos": 9, "before": "像最近的", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2390.28, "pos": 4, "before": "要給人家", "from": "督賣", "to": "堵麥", "after": "的", "source": "llm:qwen/qwen3.8-27b", "note": "督賣→堵麥 (term)"}
 {"start": 2737.66, "pos": 0, "before": "", "from": "Endor", "to": "Andor", "after": "", "source": "git:a4277a0"}
 {"start": 2739.54, "pos": 0, "before": "", "from": "Endor", "to": "Andor", "after": "是不是", "source": "git:a4277a0"}
 {"start": 2769.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得留", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

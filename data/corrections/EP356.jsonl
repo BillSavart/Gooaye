@@ -1,5 +1,6 @@
 {"start": 139.38, "pos": 16, "before": "廠，什麼", "from": "心", "to": "新", "after": "思科技啊", "source": "git:bc19257"}
 {"start": 232.9, "pos": 0, "before": "", "from": "婚姻不濟", "to": "葷素不忌", "after": "啊，因為", "source": "git:bc19257"}
+{"start": 442.14, "pos": 6, "before": "多是直接", "from": "合業", "to": "荷葉", "after": "別人這麼", "source": "llm:qwen/qwen3.8-27b", "note": "合業→荷葉 (term)"}
 {"start": 646.98, "pos": 3, "before": "然後跟", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 672.08, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1058.01, "pos": 5, "before": "這就像是", "from": "Dragon Miller", "to": "Stanley Druckenmiller", "after": "的故事，", "source": "git:bc19257"}

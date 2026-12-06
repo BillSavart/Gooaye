@@ -12,5 +12,8 @@
 {"start": 1480.98, "pos": 57, "before": "ngs ", "from": "Code", "to": "Call", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1591.0, "pos": 12, "before": "與者，以", "from": "泰國", "to": "台股", "after": "來講，一", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 1939.59, "pos": 30, "before": "能拿到的", "from": "DL", "to": "Deal", "after": "都會是一", "source": "git:a4277a0"}
+{"start": 2486.95, "pos": 6, "before": "天那個林", "from": "志聖", "to": "智勝", "after": "的女兒，", "source": "llm:qwen/qwen3.8-27b", "note": "林志聖→林智勝 (proper_noun)"}
+{"start": 2495.13, "pos": 8, "before": "果他媽林", "from": "志聖", "to": "智勝", "after": "看到這個", "source": "llm:qwen/qwen3.8-27b", "note": "林志聖→林智勝 (proper_noun)"}
+{"start": 2498.31, "pos": 24, "before": "什麼，林", "from": "志聖", "to": "智勝", "after": "戴假髮，", "source": "llm:qwen/qwen3.8-27b", "note": "林志聖→林智勝 (proper_noun)"}
 {"start": 2593.48, "pos": 2, "before": "都鬼", "from": "ID", "to": " idea", "after": "的人，然", "source": "git:a4277a0"}
 {"start": 2836.84, "pos": 2, "before": "你回", "from": "答", "to": "檔", "after": "的時候不", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}

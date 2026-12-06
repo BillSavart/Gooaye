@@ -3,17 +3,24 @@
 {"start": 378.52, "pos": 3, "before": "就算進", "from": "儲", "to": "處", "after": "置股", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 383.4, "pos": 6, "before": "旗下的威", "from": "風", "to": "鋒", "after": "電子", "source": "qwen:qwen/qwen3.8-27b", "note": "威風電子→威鋒電子"}
 {"start": 386.06, "pos": 5, "before": "後以及立", "from": "位", "to": "衛", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "立位→立衛"}
+{"start": 388.32, "pos": 11, "before": "有一個華", "from": "麗", "to": "立", "after": "捷", "source": "llm:qwen/qwen3.8-27b", "note": "華麗捷→華立捷 (company)"}
 {"start": 445.3, "pos": 2, "before": "想說", "from": "紅達店", "to": "宏達電", "after": "明天一定", "source": "qwen:qwen/qwen3.8-27b", "note": "紅達店→宏達電"}
 {"start": 450.98, "pos": 8, "before": "現在在炒", "from": "紅達店", "to": "宏達電", "after": "的這些人", "source": "qwen:qwen/qwen3.8-27b", "note": "紅達店→宏達電"}
 {"start": 759.72, "pos": 5, "before": "力應該是", "from": "一年兩", "to": "尹衍樑", "after": "", "source": "git:bc19257"}
 {"start": 781.0, "pos": 2, "before": "還有", "from": "新", "to": "興", "after": "櫃公司", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 1156.92, "pos": 6, "before": "或是像是", "from": "CrossStrike", "to": "CrowdStrike", "after": "", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 1604.05, "pos": 10, "before": "是一個小", "from": "三", "to": "傷", "after": "股價", "source": "llm:qwen/qwen3.8-27b", "note": "小三→小傷 (term)"}
 {"start": 1693.41, "pos": 7, "before": "五星推爆", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1694.73, "pos": 3, "before": "想請教", "from": "來", "to": "癌", "after": "大一個", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1754.29, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示萬分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 1756.39, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "一家幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2063.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2443.43, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2452.41, "pos": 9, "before": "打比較多", "from": "太鼓", "to": "台股", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
+{"start": 2455.05, "pos": 7, "before": "家都在做", "from": "太鼓", "to": "台股", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
+{"start": 2456.35, "pos": 8, "before": "打比較多", "from": "太鼓", "to": "台股", "after": "這樣", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
+{"start": 2459.87, "pos": 0, "before": "", "from": "太鼓", "to": "台股", "after": "的一些小", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
+{"start": 2468.73, "pos": 0, "before": "", "from": "太鼓", "to": "台股", "after": "真的有像", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
 {"start": 2572.79, "pos": 4, "before": "然後金狙", "from": "臺藥", "to": "台燿", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿"}
 {"start": 2572.79, "pos": 3, "before": "然後金", "from": "狙", "to": "居", "after": "台燿", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 金狙→金居"}
 {"start": 2575.47, "pos": 3, "before": "那這個", "from": "臺藥", "to": "台燿", "after": "是銅箔機", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 銅箔機板→銅箔基板"}

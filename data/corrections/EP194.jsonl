@@ -15,6 +15,11 @@
 {"start": 814.13, "pos": 3, "before": "那被動", "from": "原", "to": "元", "after": "件廠也是", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 898.16, "pos": 4, "before": "因為根據", "from": "Tranforce", "to": "TrendForce", "after": "的調查", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranforce→TrendForce; Tranforce的→TrendForce的"}
 {"start": 910.04, "pos": 0, "before": "", "from": "春", "to": "村", "after": "田減產一", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 980.68, "pos": 9, "before": "邊是毫米", "from": "坡", "to": "波", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "毫米坡→毫米波 (term)"}
+{"start": 981.86, "pos": 11, "before": "會講說是", "from": "WGHZ", "to": "Sub-6GHz", "after": "為主流", "source": "llm:qwen/qwen3.8-27b", "note": "WGHZ→Sub-6GHz (term)"}
+{"start": 985.38, "pos": 10, "before": "去壓毫米", "from": "坡", "to": "波", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "毫米坡→毫米波 (term)"}
+{"start": 1025.2, "pos": 9, "before": "4G變成", "from": "WGHZ", "to": "Sub-6GHz", "after": "的5G的", "source": "llm:qwen/qwen3.8-27b", "note": "WGHZ→Sub-6GHz (term)"}
+{"start": 1038.84, "pos": 0, "before": "", "from": "電動原", "to": "被動元", "after": "件的東西", "source": "llm:qwen/qwen3.8-27b", "note": "電動原件→被動元件 (term)"}
 {"start": 1267.35, "pos": 5, "before": "像是恩智", "from": "普", "to": "浦", "after": " 硬飛靈", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1267.35, "pos": 7, "before": "恩智浦 ", "from": "硬飛靈", "to": "英飛凌", "after": " 瑞薩", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦; 硬飛靈→英飛凌"}
 {"start": 1281.01, "pos": 7, "before": "0幾%的", "from": "一人一人", "to": "year-on-year", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "一人一人→year-on-year"}

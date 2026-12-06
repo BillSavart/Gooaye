@@ -3,6 +3,7 @@
 {"start": 236.83, "pos": 4, "before": "在In ", "from": "Rambles", "to": "Rainbows", "after": "這張專輯", "source": "qwen:qwen/qwen3.8-27b", "note": "Rambles→Rainbows"}
 {"start": 629.74, "pos": 2, "before": "那以", "from": "去年", "to": "群聯", "after": "來講，", "source": "git:a4277a0"}
 {"start": 632.7, "pos": 10, "before": "那個8月", "from": "字節", "to": "自結", "after": "開得非常", "source": "git:a4277a0"}
+{"start": 675.36, "pos": 4, "before": "所以他的", "from": "CP", "to": "CB", "after": "定價應該", "source": "llm:qwen/qwen3.8-27b", "note": "CP定價→CB定價 (term)"}
 {"start": 692.4, "pos": 6, "before": "覺得說以", "from": "全", "to": "群", "after": "聯的角度", "source": "git:a4277a0"}
 {"start": 766.84, "pos": 2, "before": "去做", "from": "HPM", "to": "HBM", "after": "的一個堆", "source": "qwen:qwen/qwen3.8-27b", "note": "HPM→HBM"}
 {"start": 781.7, "pos": 0, "before": "", "from": "HPM", "to": "HBM", "after": "持續的供", "source": "qwen:qwen/qwen3.8-27b", "note": "HPM→HBM"}

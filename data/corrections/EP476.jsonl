@@ -12,6 +12,7 @@
 {"start": 1414.52, "pos": 11, "before": "RV3 ", "from": "REC", "to": "Rack", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 1479.22, "pos": 2, "before": "在光", "from": "照", "to": "罩", "after": "這裡有產", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1514.63, "pos": 5, "before": "為他走到", "from": "COWASL", "to": "CoWoS-L", "after": "的封裝的", "source": "qwen:qwen/qwen3.8-27b", "note": "COWASL→CoWoS"}
+{"start": 1561.29, "pos": 10, "before": "的在一些", "from": "MLC", "to": "MLCC", "after": "上面有一", "source": "llm:qwen/qwen3.8-27b", "note": "MLC→MLCC (term)"}
 {"start": 1845.29, "pos": 9, "before": "種只投資", "from": "四", "to": "市", "after": "值型的E", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
 {"start": 1878.67, "pos": 0, "before": "", "from": "四", "to": "市", "after": "值型大盤", "source": "git:bc19257"}
 {"start": 1878.67, "pos": 5, "before": "值型大盤", "from": "006080050", "to": " 006208", "after": ",", "source": "git:bc19257"}

@@ -12,6 +12,7 @@
 {"start": 1251.99, "pos": 11, "before": "自己稱為", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1276.21, "pos": 1, "before": "法", "from": "輪", "to": "人", "after": "要買進他", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1298.41, "pos": 1, "before": "法", "from": "輪", "to": "人", "after": "也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 1313.73, "pos": 3, "before": "不然像", "from": "00676L", "to": "00676R", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "00676L→00676R (ticker)"}
 {"start": 1403.45, "pos": 11, "before": "前那個康", "from": "有", "to": "友-KY", "after": "比起來就", "source": "git:bc19257"}
 {"start": 1406.63, "pos": 1, "before": "康", "from": "有", "to": "友-KY", "after": "呢，", "source": "git:bc19257"}
 {"start": 1407.67, "pos": 4, "before": "在這個康", "from": "有", "to": "友", "after": "變街友自", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}

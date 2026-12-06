@@ -23,7 +23,10 @@
 {"start": 919.44, "pos": 7, "before": "實有一些", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 938.66, "pos": 10, "before": "I就是動", "from": "勢", "to": "視", "after": "暴雪", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
 {"start": 941.04, "pos": 1, "before": "動", "from": "勢", "to": "視", "after": "暴雪也是", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
+{"start": 1082.97, "pos": 11, "before": "一個黑屌", "from": "梯", "to": "T", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "黑屌梯→黑屌T (term)"}
+{"start": 1087.39, "pos": 2, "before": "黑屌", "from": "梯", "to": "T", "after": "還是沒抽", "source": "llm:qwen/qwen3.8-27b", "note": "黑屌梯→黑屌T (term)"}
 {"start": 1516.72, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "有在賣這", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1526.04, "pos": 8, "before": "那個黑屌", "from": "梯", "to": "T", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "黑屌梯→黑屌T (term)"}
 {"start": 1664.2, "pos": 5, "before": "是一個是", "from": "TC-TZF", "to": "TCEZF", "after": "", "source": "git:bc19257"}
 {"start": 1670.3, "pos": 1, "before": "那", "from": "TC-TZF", "to": "TCEZF", "after": "就是一個", "source": "git:bc19257"}
 {"start": 1740.83, "pos": 2, "before": "就是", "from": "Paliton", "to": "Peloton", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}

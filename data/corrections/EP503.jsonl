@@ -37,6 +37,7 @@
 {"start": 2371.81, "pos": 4, "before": "想問一下", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2386.31, "pos": 4, "before": "最後祝福", "from": "Ida", "to": "癌大", "after": "一家人平", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2667.44, "pos": 5, "before": "最後想請", "from": "艾", "to": "癌", "after": "大用烏白", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2669.9, "pos": 5, "before": "我兒蘿蔔", "from": "膏", "to": "糕", "after": "的酒精，", "source": "llm:qwen/qwen3.8-27b", "note": "蘿蔔膏→蘿蔔糕 (term)"}
 {"start": 2673.84, "pos": 2, "before": "也祝", "from": "艾", "to": "癌", "after": "大A家平", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2878.34, "pos": 0, "before": "", "from": "sortino ratio", "to": "Sortino Ratio", "after": ",", "source": "git:a4277a0"}
 {"start": 2879.22, "pos": 3, "before": "或者說", "from": "sharp ratio", "to": "Sharpe Ratio", "after": ",", "source": "git:a4277a0"}

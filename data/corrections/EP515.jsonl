@@ -1,3 +1,5 @@
+{"start": 239.07, "pos": 2, "before": "這個", "from": "陌", "to": "木", "after": "生的驢醫", "source": "llm:qwen/qwen3.8-27b", "note": "陌生的驢醫師→木生的呂醫師 (proper_noun)"}
+{"start": 239.07, "pos": 5, "before": "個木生的", "from": "驢", "to": "呂", "after": "醫師的推", "source": "llm:qwen/qwen3.8-27b", "note": "陌生的驢醫師→木生的呂醫師 (proper_noun)"}
 {"start": 241.81, "pos": 9, "before": "了臺大的", "from": "溼醫師", "to": "施景中醫", "after": "", "source": "git:a4277a0"}
 {"start": 244.39, "pos": 0, "before": "", "from": "施錦仲醫", "to": "", "after": "師", "source": "git:a4277a0"}
 {"start": 662.76, "pos": 2, "before": "或是", "from": "Ingresses", "to": "Ingrasys", "after": "", "source": "git:a4277a0"}
@@ -23,6 +25,7 @@
 {"start": 2263.7, "pos": 2, "before": "我愛", "from": "泰森泰森", "to": "鈦昇鈦昇", "after": "NO.1", "source": "git:a4277a0"}
 {"start": 2265.34, "pos": 13, "before": "明顯就選", "from": "泰森", "to": "鈦昇", "after": "嘛", "source": "git:a4277a0"}
 {"start": 2269.52, "pos": 13, "before": "這種玻璃", "from": "機", "to": "基", "after": "板的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "玻璃機板→玻璃基板"}
+{"start": 2284.26, "pos": 1, "before": "光", "from": "源線", "to": "引擎", "after": "的東西", "source": "llm:qwen/qwen3.8-27b", "note": "光源線→光引擎 (term)"}
 {"start": 2313.64, "pos": 0, "before": "", "from": "泰森", "to": "鈦昇", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "泰森→鈦昇"}
 {"start": 2319.84, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "他伺服器", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2501.76, "pos": 9, "before": "介紹過的", "from": "Coinfin", "to": "Koyfin", "after": "", "source": "git:a4277a0"}

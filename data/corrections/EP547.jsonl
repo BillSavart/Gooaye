@@ -9,10 +9,12 @@
 {"start": 1735.39, "pos": 3, "before": "他們把", "from": "秋口", "to": "Choco", "after": "帶去非常", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1801.76, "pos": 10, "before": "家四口家", "from": "秋口", "to": "Choco", "after": "健康喜樂", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1808.32, "pos": 2, "before": "掛號", "from": "白衛", "to": "By the way ", "after": "書桌右上", "source": "git:a4277a0"}
+{"start": 2017.61, "pos": 7, "before": "斷供美國", "from": "塑IC", "to": "ASIC", "after": "伺服器消", "source": "llm:qwen/qwen3.8-27b", "note": "塑IC→ASIC (term)"}
 {"start": 2103.07, "pos": 1, "before": "老", "from": "爾好打", "to": "二好大 ", "after": "晚上九點", "source": "git:a4277a0"}
 {"start": 2103.07, "pos": 11, "before": "九點半謝", "from": "夢", "to": "孟恭", "after": "公園集合", "source": "git:a4277a0"}
 {"start": 2201.08, "pos": 7, "before": "自公恭喜", "from": "來", "to": "癌", "after": "大二寶誕", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2411.87, "pos": 15, "before": "很多科技", "from": "新", "to": "興", "after": "櫃然後又", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 2411.87, "pos": 36, "before": "個錢去炒", "from": "防火", "to": "房好", "after": "手那已經", "source": "llm:qwen/qwen3.8-27b", "note": "炒防火手→炒房好手 (term)"}
 {"start": 2466.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安挨大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2466.46, "pos": 3, "before": "癌大安", "from": "挨", "to": "癌", "after": "大安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2550.5, "pos": 19, "before": "生日快樂", "from": "挨", "to": "癌", "after": "大你好我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -26,3 +28,4 @@
 {"start": 2859.66, "pos": 11, "before": "錢包很大", "from": "秋口", "to": "Choco", "after": "應該吃不", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2866.96, "pos": 34, "before": "再買個龍", "from": "眼", "to": "巖", "after": "", "source": "git:a4277a0"}
 {"start": 2866.96, "pos": 6, "before": "產線宅龍", "from": "眼", "to": "巖", "after": "股票偶爾", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
+{"start": 2949.52, "pos": 28, "before": "聽眾他在", "from": "雕塔", "to": "Toyota", "after": "上班的然", "source": "llm:qwen/qwen3.8-27b", "note": "雕塔→Toyota (company)"}

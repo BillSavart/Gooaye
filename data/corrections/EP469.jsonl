@@ -2,6 +2,7 @@
 {"start": 54.32, "pos": 20, "before": "3290", "from": "百0歐勒比", "to": " 元百靈歐樂B", "after": "電動牙刷", "source": "git:bc19257"}
 {"start": 54.32, "pos": 1, "before": "向", "from": "骨牌", "to": "股癌", "after": "聽眾優惠", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 402.5, "pos": 7, "before": "提到什麼", "from": "Usef Daze", "to": "Yussef Dayes", "after": "啊，", "source": "git:bc19257"}
+{"start": 404.76, "pos": 3, "before": "或是說", "from": "Drum Me", "to": "Drumeo", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Drum Me→Drumeo (proper_noun)"}
 {"start": 407.96, "pos": 6, "before": "或是像是", "from": "Mo", "to": "Mort", "after": " Gar", "source": "git:bc19257"}
 {"start": 407.96, "pos": 17, "before": "rson", "from": "的Plantasy", "to": " 的 Plantasia", "after": "啊，", "source": "git:bc19257"}
 {"start": 414.54, "pos": 6, "before": "留言講說", "from": "古來", "to": "股癌", "after": "叫來的，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}

@@ -18,6 +18,8 @@
 {"start": 1128.48, "pos": 2, "before": "這種", "from": "BMPL", "to": "BNPL", "after": "的滲透，", "source": "qwen:qwen/qwen3.8-27b", "note": "BMPL→BNPL"}
 {"start": 1194.66, "pos": 6, "before": "你可以看", "from": "Afer", "to": "Affirm", "after": ",", "source": "git:bc19257"}
 {"start": 1196.22, "pos": 4, "before": "你可以看", "from": "Clana", "to": "Klarna", "after": "這樣子，", "source": "git:bc19257"}
+{"start": 1207.3, "pos": 8, "before": "服務叫做", "from": "FT", "to": "AFTEE", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "FT→AFTEE (company)"}
+{"start": 1208.56, "pos": 8, "before": "ome加", "from": "FT", "to": "AFTEE", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "FT→AFTEE (company)"}
 {"start": 1275.52, "pos": 6, "before": "你買得到", "from": "惠", "to": "慧", "after": "智，", "source": "qwen:qwen/qwen3.8-27b", "note": "惠智→慧智"}
 {"start": 1276.9, "pos": 0, "before": "", "from": "惠", "to": "慧", "after": "智一樣是", "source": "qwen:qwen/qwen3.8-27b", "note": "惠智→慧智"}
 {"start": 1283.24, "pos": 5, "before": "是去透過", "from": "惠", "to": "慧", "after": "智這家公", "source": "qwen:qwen/qwen3.8-27b", "note": "惠智→慧智"}

@@ -65,3 +65,6 @@
 {"start": 2168.98, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "希望會抽", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2176.54, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "現在00", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2181.28, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "開始要買", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開; AIDA開始→癌大開始"}
+{"start": 2237.0, "pos": 4, "before": "就是之前", "from": "2018", "to": "2008", "after": "年股災的", "source": "llm:qwen/qwen3.8-27b", "note": "2018→2008 (number)"}
+{"start": 2262.68, "pos": 5, "before": "知道這個", "from": "三", "to": "私", "after": "下自久，", "source": "llm:qwen/qwen3.8-27b", "note": "三下自久→私下自學 (term)"}
+{"start": 2262.68, "pos": 8, "before": "個私下自", "from": "久", "to": "學", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "三下自久→私下自學 (term)"}

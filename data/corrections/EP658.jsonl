@@ -4,9 +4,11 @@
 {"start": 786.36, "pos": 207, "before": "後看這個", "from": "Cloud", "to": "Claude", "after": "怎麼樣去", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1000.65, "pos": 133, "before": "最近看到", "from": "Alessian", "to": "Atlassian", "after": "的財報，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
 {"start": 1135.41, "pos": 1, "before": "那", "from": "Alessian", "to": "Atlassian", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
+{"start": 1140.01, "pos": 13, "before": "面跟那個", "from": "Check", "to": "Chegg", "after": "一樣，", "source": "llm:qwen/qwen3.8-27b", "note": "Check→Chegg (company)"}
 {"start": 1146.07, "pos": 2, "before": "或是", "from": "CrossTrack", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
 {"start": 1147.01, "pos": 1, "before": "那", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 1154.73, "pos": 7, "before": "大家去嘴", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
+{"start": 1225.23, "pos": 5, "before": "所以像是", "from": "Check", "to": "Chegg", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Check→Chegg (company)"}
 {"start": 1226.31, "pos": 3, "before": "或像是", "from": "Alessian", "to": "Atlassian", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
 {"start": 1387.27, "pos": 17, "before": "情就是以", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1400.45, "pos": 5, "before": "像是說像", "from": "Alesian", "to": "Atlassian", "after": "的老闆，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alesian→Atlassian"}
@@ -29,6 +31,9 @@
 {"start": 2027.36, "pos": 3, "before": "那可能", "from": "猛攻", "to": "孟恭", "after": "chik", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2790.13, "pos": 3, "before": "這個是", "from": "Postit", "to": "Post Malone", "after": "粉絲吧，", "source": "git:d43172a"}
 {"start": 2808.07, "pos": 7, "before": "恭唱一段", "from": "Postit", "to": "Post Malone", "after": ",", "source": "git:d43172a"}
+{"start": 2825.79, "pos": 2, "before": "通常", "from": "信任活沒", "to": "性生活美", "after": "滿，", "source": "llm:qwen/qwen3.8-27b", "note": "信任活沒滿→性生活美滿 (term)"}
+{"start": 2865.71, "pos": 10, "before": "不是通常", "from": "信任活沒", "to": "性生活美", "after": "滿，", "source": "llm:qwen/qwen3.8-27b", "note": "信任活沒滿→性生活美滿 (term)"}
+{"start": 2881.93, "pos": 2, "before": "所以", "from": "信任活沒", "to": "性生活美", "after": "滿也是正", "source": "llm:qwen/qwen3.8-27b", "note": "信任活沒滿→性生活美滿 (term)"}
 {"start": 2885.83, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "認證的邊", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2904.11, "pos": 2, "before": "他說", "from": "古埃", "to": "股癌", "after": "認證的邊", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2907.97, "pos": 0, "before": "", "from": "煙", "to": "研", "after": "華的那個", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}

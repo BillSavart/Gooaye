@@ -10,6 +10,9 @@
 {"start": 1064.34, "pos": 1, "before": "從", "from": "偽", "to": "緯", "after": "創這邊給", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1197.84, "pos": 9, "before": "大立光跟", "from": "鬱金", "to": "玉晶", "after": "光去廝殺", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 1468.37, "pos": 3, "before": "宏碩跟", "from": "星雲", "to": "辛耘", "after": "的法說，", "source": "git:bc19257"}
+{"start": 1468.37, "pos": 0, "before": "", "from": "宏碩", "to": "弘塑", "after": "跟辛耘的", "source": "llm:qwen/qwen3.8-27b", "note": "宏碩→弘塑 (company)"}
+{"start": 1572.29, "pos": 7, "before": "麼一千個", "from": "吉蘭", "to": "捷安", "after": "特，", "source": "llm:qwen/qwen3.8-27b", "note": "吉蘭特→捷安特 (company)"}
+{"start": 1573.67, "pos": 8, "before": "道你現在", "from": "宮山", "to": "搞三", "after": "小嗎？", "source": "llm:qwen/qwen3.8-27b", "note": "宮山小→搞三小 (term)"}
 {"start": 1774.58, "pos": 3, "before": "想請問", "from": "Ida", "to": "癌大", "after": "會願意分", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1787.44, "pos": 2, "before": "感謝", "from": "Ida", "to": "癌大", "after": "的分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1900.26, "pos": 12, "before": "2356", "from": "音", "to": "英", "after": "業達開盤", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
@@ -29,6 +32,8 @@
 {"start": 2186.45, "pos": 3, "before": "常常聽", "from": "Aida", "to": "癌大", "after": "說不要去", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2191.55, "pos": 2, "before": "也請", "from": "Aida", "to": "癌大", "after": "分享個人", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2193.65, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2216.52, "pos": 6, "before": "如果他是", "from": "大力怕", "to": "Dua Lipa", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "大力怕→Dua Lipa (proper_noun)"}
+{"start": 2218.24, "pos": 0, "before": "", "from": "大力怕", "to": "Dua Lipa", "after": "來跟你講", "source": "llm:qwen/qwen3.8-27b", "note": "大力怕→Dua Lipa (proper_noun)"}
 {"start": 2313.41, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大產出的", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2578.76, "pos": 1, "before": "連", "from": "榮辱", "to": "隆乳", "after": "的錢都要", "source": "git:bc19257"}
 {"start": 2674.48, "pos": 5, "before": "個問題問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

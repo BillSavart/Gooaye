@@ -1,6 +1,7 @@
 {"start": 98.6, "pos": 79, "before": "道了，啊", "from": "古白地", "to": "股癌訂", "after": "假鮑魚。", "source": "git:bc19257"}
 {"start": 630.66, "pos": 4, "before": "主委或是", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 680.64, "pos": 16, "before": "rry的", "from": "App", "to": "Ape", "after": " Clu", "source": "git:bc19257"}
+{"start": 730.8, "pos": 6, "before": "果你是當", "from": "趙孟哲", "to": "造夢者", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "趙孟哲→造夢者 (term)"}
 {"start": 1107.09, "pos": 14, "before": "DIA ", "from": "ORIGIN", "to": "Orin", "after": ",", "source": "git:bc19257"}
 {"start": 1398.37, "pos": 2, "before": "所以", "from": "Arculus", "to": "Oculus", "after": "就是一個", "source": "git:bc19257"}
 {"start": 1400.37, "pos": 5, "before": "果說他的", "from": "Arculus", "to": "Oculus", "after": ",", "source": "git:bc19257"}
@@ -43,6 +44,7 @@
 {"start": 2552.95, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大前幾天", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2571.89, "pos": 2, "before": "或是", "from": "挨", "to": "癌", "after": "大還推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2574.83, "pos": 6, "before": "有訂閱定", "from": "毛", "to": "錨", "after": "的報告了", "source": "git:bc19257"}
+{"start": 2606.24, "pos": 2, "before": "什麼", "from": "古棋", "to": "股期", "after": "的操作，", "source": "llm:qwen/qwen3.8-27b", "note": "古棋→股期 (term)"}
 {"start": 2650.88, "pos": 7, "before": "的那個定", "from": "毛", "to": "錨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨; 定毛，→定錨，"}
 {"start": 2651.74, "pos": 3, "before": "因為定", "from": "毛", "to": "錨", "after": "是我太鼓", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
 {"start": 2655.04, "pos": 3, "before": "因為定", "from": "毛", "to": "錨", "after": "的報告真", "source": "git:bc19257"}

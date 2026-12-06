@@ -33,11 +33,13 @@
 {"start": 1852.64, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2660.77, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2670.73, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大出國H", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2700.2, "pos": 6, "before": "要進交易", "from": "是", "to": "室", "after": "學習，", "source": "llm:qwen/qwen3.8-27b", "note": "交易是→交易室 (term)"}
 {"start": 2710.66, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大推不推", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2711.94, "pos": 3, "before": "我覺得", "from": "愛", "to": "癌", "after": "大不推，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2723.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我該沿", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2730.24, "pos": 3, "before": "那祝福", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2733.22, "pos": 2, "before": "PS", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2736.14, "pos": 0, "before": "", "from": "優賭", "to": "Yoodo", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "優賭→Yoodo (company)"}
 {"start": 2882.28, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": " 675", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2890.28, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "在Tel", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2891.52, "pos": 0, "before": "", "from": "加", "to": "佳", "after": "世達大艦", "source": "git:bc19257"}

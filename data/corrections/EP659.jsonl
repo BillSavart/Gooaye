@@ -9,6 +9,7 @@
 {"start": 351.45, "pos": 3, "before": "那可是", "from": "三本油繩", "to": "山本由伸", "after": "呢，", "source": "git:d43172a"}
 {"start": 595.41, "pos": 2, "before": "被動", "from": "員間", "to": "元件", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 613.95, "pos": 7, "before": "一些被動", "from": "員間", "to": "元件", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
+{"start": 616.33, "pos": 5, "before": "天也看到", "from": "新商店", "to": "信昌電", "after": "有一個，", "source": "llm:qwen/qwen3.8-27b", "note": "新商店→信昌電 (company)"}
 {"start": 636.79, "pos": 4, "before": "這些被動", "from": "員間", "to": "元件", "after": "都不會動", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 675.37, "pos": 4, "before": "針對被動", "from": "員間", "to": "元件", "after": "的評論，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 685.93, "pos": 5, "before": "管是什麼", "from": "彈", "to": "鉭", "after": "電容，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈電→鉭電"}

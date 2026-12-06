@@ -4,6 +4,7 @@
 {"start": 773.21, "pos": 11, "before": "像是那個", "from": "Pantheon", "to": "Palantir", "after": "的Boo", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 1005.27, "pos": 16, "before": "大家聊到", "from": "微", "to": "緯", "after": "創的故事", "source": "git:d43172a"}
 {"start": 1008.75, "pos": 2, "before": "就是", "from": "微創蝦", "to": "緯創", "after": "跟鴻海集", "source": "git:d43172a"}
+{"start": 1034.99, "pos": 14, "before": "演像之前", "from": "GBE", "to": "GB200", "after": "會有的D", "source": "llm:qwen/qwen3.8-27b", "note": "GBE→GB200 (term)"}
 {"start": 1039.59, "pos": 3, "before": "那現在", "from": "VRubin", "to": "Vera Rubin", "after": "呢，", "source": "git:d43172a"}
 {"start": 1082.65, "pos": 9, "before": "實去要把", "from": "Enfino", "to": "Amphenol", "after": "的這些F", "source": "qwen:qwen/qwen3.8-27b", "note": "Enfino→Amphenol"}
 {"start": 1211.33, "pos": 16, "before": "ink，", "from": "茂", "to": "貿", "after": "聯他可能", "source": "git:d43172a"}
@@ -32,4 +33,5 @@
 {"start": 2737.58, "pos": 14, "before": "大堆金像", "from": "店", "to": "電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "金像店→金像電"}
 {"start": 2742.36, "pos": 3, "before": "那金像", "from": "店", "to": "電", "after": "現在靠北", "source": "qwen:qwen/qwen3.8-27b", "note": "金像店→金像電"}
 {"start": 2822.16, "pos": 2, "before": "就會", "from": "有知識", "to": "會孳息", "after": "的東西，", "source": "git:d43172a"}
+{"start": 2874.39, "pos": 10, "before": "18那個", "from": "星耀", "to": "新藥", "after": "投資吧，", "source": "llm:qwen/qwen3.8-27b", "note": "星耀→新藥 (term)"}
 {"start": 2886.07, "pos": 12, "before": "以線上解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}

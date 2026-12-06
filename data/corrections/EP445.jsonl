@@ -7,6 +7,7 @@
 {"start": 917.68, "pos": 33, "before": "大家分享", "from": "鬱金", "to": "玉晶", "after": "光的時候", "source": "git:bc19257"}
 {"start": 923.02, "pos": 2, "before": "可是", "from": "鬱金", "to": "玉晶", "after": "光就是沒", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 1118.17, "pos": 8, "before": "12吋的", "from": "Wi-Fi", "to": "Wafer", "after": "都在做嘛", "source": "git:bc19257"}
+{"start": 1124.57, "pos": 4, "before": "可能是在", "from": "89", "to": "8、90奈", "after": "米 an", "source": "llm:qwen/qwen3.8-27b", "note": "89米→8、90奈米 (term)"}
 {"start": 1273.15, "pos": 25, "before": "有些人是", "from": "button up", "to": "bottom-up", "after": "去看，有", "source": "git:bc19257"}
 {"start": 1302.51, "pos": 0, "before": "", "from": "ICDC", "to": "IC設計", "after": "", "source": "git:bc19257"}
 {"start": 1303.43, "pos": 13, "before": "是哪一個", "from": "ICDC", "to": "IC設計", "after": "，或者是", "source": "git:bc19257"}

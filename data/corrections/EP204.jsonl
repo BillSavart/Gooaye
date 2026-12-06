@@ -1,4 +1,5 @@
 {"start": 60.0, "pos": 16, "before": "訊欄點選", "from": "骨牌", "to": "股癌", "after": "的專屬預", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的; 骨牌的專→股癌的專"}
+{"start": 493.54, "pos": 3, "before": "可能華", "from": "為禮裝", "to": "爾街理專", "after": "會推薦你", "source": "llm:qwen/qwen3.8-27b", "note": "華為禮裝→華爾街理專 (term)"}
 {"start": 597.74, "pos": 14, "before": "完成這個", "from": "Tapper", "to": "Taper", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
 {"start": 610.46, "pos": 14, "before": "月就直接", "from": "Tapper", "to": "Taper", "after": "完畢的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
 {"start": 1062.97, "pos": 5, "before": "Pat ", "from": "Josinger", "to": "Gelsinger", "after": "去演講，", "source": "git:bc19257"}
@@ -18,6 +19,9 @@
 {"start": 1413.47, "pos": 3, "before": "但是在", "from": "炎掉", "to": "研調", "after": "公司這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
 {"start": 1436.45, "pos": 3, "before": "但市場", "from": "炎掉", "to": "研調", "after": "是看空啦", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
 {"start": 1444.91, "pos": 4, "before": "可是市場", "from": "炎掉", "to": "研調", "after": "告訴你，", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
+{"start": 1449.05, "pos": 4, "before": "其實就下", "from": "有利", "to": "好離", "after": "手，", "source": "llm:qwen/qwen3.8-27b", "note": "下有利手→下好離手 (term)"}
+{"start": 1450.05, "pos": 12, "before": "西就是下", "from": "有利", "to": "好離", "after": "手，", "source": "llm:qwen/qwen3.8-27b", "note": "下有利手→下好離手 (term)"}
+{"start": 1457.61, "pos": 3, "before": "所以下", "from": "有利", "to": "好離", "after": "手，", "source": "llm:qwen/qwen3.8-27b", "note": "下有利手→下好離手 (term)"}
 {"start": 1545.65, "pos": 6, "before": "全世界的", "from": "Fabulous", "to": "Fabless", "after": "來排名的", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1548.69, "pos": 2, "before": "所謂", "from": "Fabulous", "to": "Fabless", "after": "就是說，", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1562.41, "pos": 1, "before": "那", "from": "Fabulous", "to": "Fabless", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}

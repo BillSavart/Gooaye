@@ -28,6 +28,7 @@
 {"start": 1393.5, "pos": 7, "before": "大 祝福", "from": "挨", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1395.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "持續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1406.74, "pos": 2, "before": "所以", "from": "組織", "to": "左側", "after": "交易就是", "source": "git:bc19257"}
+{"start": 1517.37, "pos": 2, "before": "四星", "from": "三", "to": "山", "after": "下智久說", "source": "llm:qwen/qwen3.8-27b", "note": "四星三下智久→四星山下智久 (proper_noun)"}
 {"start": 1582.07, "pos": 0, "before": "", "from": "比特幣", "to": "交易", "after": "所去交易", "source": "git:bc19257"}
 {"start": 1773.1, "pos": 2, "before": "車用", "from": "湄谷", "to": "美股", "after": "解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "湄谷→美股"}
 {"start": 1778.0, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大提到車", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}

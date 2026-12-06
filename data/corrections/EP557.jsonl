@@ -7,6 +7,7 @@
 {"start": 178.51, "pos": 13, "before": "麼脂蛋白", "from": "A", "to": "(a)", "after": "的，反而", "source": "git:a4277a0"}
 {"start": 300.89, "pos": 15, "before": "，也就是", "from": "子", "to": "脂", "after": "蛋白，也", "source": "git:a4277a0"}
 {"start": 641.36, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "雖然還有", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 669.12, "pos": 8, "before": "一堆中大", "from": "職", "to": "資", "after": "都這樣做", "source": "llm:qwen/qwen3.8-27b", "note": "中大職→中大資 (term)"}
 {"start": 781.26, "pos": 12, "before": "川普幣跟", "from": "馬利尼", "to": "梅蘭妮", "after": "亞幣，", "source": "git:a4277a0"}
 {"start": 787.96, "pos": 5, "before": "為發這種", "from": "Shake Coins", "to": "Shitcoins", "after": ",", "source": "git:a4277a0"}
 {"start": 979.4, "pos": 0, "before": "", "from": "Invidia,", "to": "NVIDIA，", "after": "", "source": "git:a4277a0"}

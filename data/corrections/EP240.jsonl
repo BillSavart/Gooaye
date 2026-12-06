@@ -1,3 +1,4 @@
+{"start": 701.26, "pos": 4, "before": "因為根據", "from": "JPN", "to": "JPM", "after": "的資料，", "source": "llm:qwen/qwen3.8-27b", "note": "JPN→JPM (company)"}
 {"start": 809.8, "pos": 4, "before": "他曾經在", "from": "thisCathy", "to": "diss Cathie", "after": " Woo", "source": "git:bc19257"}
 {"start": 905.82, "pos": 0, "before": "", "from": "Nesdaq", "to": "NASDAQ", "after": " 100", "source": "qwen:qwen/qwen3.8-27b", "note": "Nesdaq→NASDAQ"}
 {"start": 918.28, "pos": 1, "before": "那", "from": "Cathy Wynn", "to": "Cathie Wood", "after": "在她自己", "source": "git:bc19257"}
@@ -7,6 +8,7 @@
 {"start": 1421.1, "pos": 0, "before": "", "from": "Monish Pabla", "to": "Mohnish Pabrai", "after": "也提過，", "source": "git:bc19257"}
 {"start": 1422.8, "pos": 0, "before": "", "from": "Peer", "to": "Peter", "after": " Lyn", "source": "git:bc19257"}
 {"start": 1677.57, "pos": 12, "before": "的那種小", "from": "心", "to": "型", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "小心股→小型股"}
+{"start": 1845.47, "pos": 5, "before": "近接觸到", "from": "MidTrade", "to": "Mitrade", "after": "這個軟體", "source": "llm:qwen/qwen3.8-27b", "note": "MidTrade→Mitrade (company)"}
 {"start": 1861.65, "pos": 3, "before": "想知道", "from": "AIDA", "to": "癌大", "after": "您對這個", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2079.87, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大如果想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2108.15, "pos": 4, "before": "那再麻煩", "from": "愛", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

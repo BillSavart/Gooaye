@@ -2,6 +2,7 @@
 {"start": 102.8, "pos": 30, "before": "過，跟陳", "from": "宇", "to": "禹", "after": "勳大大，", "source": "git:bc19257"}
 {"start": 120.12, "pos": 21, "before": "片給林哲", "from": "軒", "to": "瑄", "after": "，你知道", "source": "git:bc19257"}
 {"start": 120.12, "pos": 28, "before": "知道林哲", "from": "軒", "to": "瑄", "after": "是誰嗎？", "source": "git:bc19257"}
+{"start": 120.12, "pos": 2, "before": "那周", "from": "瑞", "to": "磊", "after": "跟我講說", "source": "llm:qwen/qwen3.8-27b", "note": "周瑞→周磊 (proper_noun)"}
 {"start": 177.58, "pos": 57, "before": "家只看過", "from": "君君", "to": "峮峮", "after": "。", "source": "git:bc19257"}
 {"start": 322.48, "pos": 18, "before": "是說這個", "from": "編輯", "to": "邊際", "after": "效應會遞", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 475.36, "pos": 0, "before": "", "from": "Fresh", "to": "Freight", "after": " Seg", "source": "git:bc19257"}

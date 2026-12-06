@@ -16,6 +16,7 @@
 {"start": 714.35, "pos": 4, "before": "只是你說", "from": "Lchip", "to": "Alchip", "after": "會不會後", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 718.05, "pos": 9, "before": "該會是以", "from": "Marvel", "to": "Marvell", "after": "的生意為", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 721.21, "pos": 7, "before": "來的可能", "from": "Tranium", "to": "Trainium", "after": " 2的一", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium"}
+{"start": 729.39, "pos": 2, "before": "像是", "from": "Fargo", "to": "Avago", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Fargo→Avago (company)"}
 {"start": 730.29, "pos": 2, "before": "像是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 739.21, "pos": 2, "before": "以世", "from": "新", "to": "芯", "after": "就是裡面", "source": "git:bc19257"}
 {"start": 785.71, "pos": 3, "before": "然後跟", "from": "Maya", "to": "Maia", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Maya→Maia"}
@@ -41,3 +42,4 @@
 {"start": 2338.93, "pos": 2, "before": "想借", "from": "挨", "to": "癌", "after": "大金口，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2364.8, "pos": 2, "before": "跟著", "from": "秋口", "to": "Choco", "after": "學基本面", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2366.68, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "愛您，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2370.36, "pos": 7, "before": "價只能到", "from": "1114條跟", "to": "1111光棍", "after": "節嗎？", "source": "llm:qwen/qwen3.8-27b", "note": "1114條跟節→1111光棍節 (term)"}

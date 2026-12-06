@@ -5,6 +5,7 @@
 {"start": 796.39, "pos": 6, "before": "會會交給", "from": "FI", "to": "FII ", "after": "工業復聯", "source": "git:bc19257"}
 {"start": 796.39, "pos": 12, "before": "I 工業", "from": "復", "to": "富", "after": "聯去做處", "source": "git:bc19257"}
 {"start": 804.63, "pos": 4, "before": "或是工業", "from": "復", "to": "富", "after": "聯", "source": "qwen:qwen/qwen3.8-27b", "note": "工業復聯→工業富聯"}
+{"start": 864.61, "pos": 11, "before": "AMD ", "from": "Rackham", "to": "ROCm", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Rackham→ROCm (term)"}
 {"start": 898.45, "pos": 2, "before": "睡覺", "from": "回答", "to": "輝達", "after": "要完蛋的", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 951.33, "pos": 0, "before": "", "from": "129", "to": "12 奈米", "after": "", "source": "git:bc19257"}
 {"start": 960.01, "pos": 4, "before": "它的那個", "from": "蓋的", "to": "Guidance", "after": "不太好啦", "source": "git:bc19257"}

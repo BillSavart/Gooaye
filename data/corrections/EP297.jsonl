@@ -1,6 +1,7 @@
 {"start": 564.21, "pos": 9, "before": "果只有賣", "from": "銷扣", "to": "Sell Call", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 592.03, "pos": 4, "before": "論損我的", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
 {"start": 623.49, "pos": 7, "before": "賣兩口的", "from": "銷扣", "to": "Sell Call", "after": "就好，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
+{"start": 677.57, "pos": 6, "before": "我看你的", "from": "抑震", "to": "印證", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "抑震→印證 (term)"}
 {"start": 697.52, "pos": 1, "before": "像", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 796.7, "pos": 3, "before": "然後被", "from": "PTE", "to": "PTT", "after": "酸說是不", "source": "git:bc19257"}
 {"start": 1333.34, "pos": 6, "before": "7奈米的", "from": "駕", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}

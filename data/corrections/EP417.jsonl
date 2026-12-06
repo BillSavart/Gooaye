@@ -1,5 +1,8 @@
+{"start": 0.0, "pos": 27, "before": "eper", "from": "旺優診", "to": "忘憂枕", "after": "贊助。", "source": "llm:qwen/qwen3.8-27b", "note": "旺優診→忘憂枕 (company)"}
 {"start": 16.2, "pos": 20, "before": "為涼感、", "from": "清", "to": "親", "after": "水棉、去", "source": "git:bc19257"}
 {"start": 16.2, "pos": 24, "before": "親水棉、", "from": "去胺脂", "to": "聚氨酯", "after": "材質。", "source": "git:bc19257"}
+{"start": 16.2, "pos": 0, "before": "", "from": "旺優診", "to": "忘憂枕", "after": "為物理治", "source": "llm:qwen/qwen3.8-27b", "note": "旺優診→忘憂枕 (company)"}
+{"start": 30.8, "pos": 0, "before": "", "from": "旺優診", "to": "忘憂枕", "after": "上下兩邊", "source": "llm:qwen/qwen3.8-27b", "note": "旺優診→忘憂枕 (company)"}
 {"start": 614.26, "pos": 15, "before": "然後像是", "from": "Marvel", "to": "Marvell", "after": "。", "source": "git:bc19257"}
 {"start": 627.96, "pos": 9, "before": "多嘴一下", "from": "Marvel", "to": "Marvell", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 661.64, "pos": 9, "before": "聊了一下", "from": "Marvel", "to": "Marvell", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -9,6 +12,7 @@
 {"start": 721.2, "pos": 6, "before": "含說像是", "from": "Marvel", "to": "Marvell", "after": "這樣的一", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 905.5, "pos": 14, "before": "個製造業", "from": "PNI", "to": "PMI", "after": "數字不是", "source": "git:bc19257"}
 {"start": 924.42, "pos": 6, "before": "前面講到", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1022.32, "pos": 5, "before": "P會用到", "from": "N31", "to": "N3E", "after": "的，", "source": "llm:qwen/qwen3.8-27b", "note": "N31→N3E (term)"}
 {"start": 1025.78, "pos": 4, "before": "在5G ", "from": "Modern", "to": "Modem", "after": "的部分，", "source": "git:bc19257"}
 {"start": 1345.4, "pos": 6, "before": "下去就是", "from": "CHAT GBT", "to": "ChatGPT", "after": "可以跟你", "source": "git:bc19257"}
 {"start": 1554.29, "pos": 6, "before": "以及就是", "from": "SARS", "to": "SaaS", "after": ",", "source": "git:bc19257"}
@@ -38,3 +42,4 @@
 {"start": 2402.3, "pos": 5, "before": "最後祝福", "from": "挨", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2404.04, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大今年績", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2787.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大出社會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 3062.21, "pos": 12, "before": "偏向那種", "from": "圓", "to": "園", "after": "丁的個性", "source": "llm:qwen/qwen3.8-27b", "note": "圓丁→園丁 (term)"}

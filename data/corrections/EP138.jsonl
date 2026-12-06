@@ -1,4 +1,5 @@
 {"start": 77.63, "pos": 7, "before": "別提供給", "from": "國外", "to": "股癌", "after": "聽眾一個", "source": "git:bc19257"}
+{"start": 175.57, "pos": 13, "before": "大家推薦", "from": "瘦", "to": "Soul", "after": "這一部嘛", "source": "llm:qwen/qwen3.8-27b", "note": "瘦→Soul (proper_noun)"}
 {"start": 316.98, "pos": 15, "before": "長股嘛，", "from": "SARS", "to": "SaaS", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 800.29, "pos": 5, "before": "方說像康", "from": "有", "to": "友", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 801.27, "pos": 5, "before": "方說像世", "from": "新", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
@@ -22,6 +23,7 @@
 {"start": 2125.17, "pos": 6, "before": "我想要解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
 {"start": 2126.33, "pos": 7, "before": "我講說解", "from": "職", "to": "質", "after": "一定要本", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
 {"start": 2133.11, "pos": 8, "before": "之後才解", "from": "職", "to": "質", "after": "才出掉，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
+{"start": 2268.43, "pos": 2, "before": "二是", "from": "尋", "to": "鱘", "after": "味棒棒還", "source": "llm:qwen/qwen3.8-27b", "note": "尋味棒棒→鱘味棒棒 (term)"}
 {"start": 2279.76, "pos": 5, "before": "五星吹棒", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2434.0, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "夫妻間的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2442.8, "pos": 2, "before": "懇請", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

@@ -12,6 +12,7 @@
 {"start": 1442.3, "pos": 13, "before": "價格乘以", "from": "200期", "to": "270", "after": "，", "source": "git:bc19257"}
 {"start": 1491.1, "pos": 2, "before": "股票", "from": "起", "to": "期", "after": "貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起貨→股票期貨"}
 {"start": 1883.32, "pos": 3, "before": "像之前", "from": "GMV", "to": "GME", "after": " AMC", "source": "git:bc19257"}
+{"start": 2051.24, "pos": 11, "before": "跟GG對", "from": "坐", "to": "做", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "對坐→對做 (term)"}
 {"start": 2096.2, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家平平", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2098.36, "pos": 5, "before": "另外想聽", "from": "AIDA", "to": "癌大", "after": "用破臺語", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2412.78, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

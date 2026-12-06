@@ -11,8 +11,10 @@
 {"start": 744.59, "pos": 3, "before": "因為世", "from": "新", "to": "芯", "after": "那時候是", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 780.29, "pos": 1, "before": "那", "from": "細製裁", "to": "矽智財", "after": "的大趨勢", "source": "qwen:qwen/qwen3.8-27b", "note": "細製裁→矽智財"}
 {"start": 935.63, "pos": 6, "before": "對美國的", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 970.83, "pos": 6, "before": "個什麼胡", "from": "聲", "to": "升", "after": "鴻", "source": "llm:qwen/qwen3.8-27b", "note": "胡聲鴻→胡升鴻 (proper_noun)"}
 {"start": 987.19, "pos": 1, "before": "借", "from": "兵", "to": "丙", "after": "種資金", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
 {"start": 1763.47, "pos": 0, "before": "", "from": "WASHBETS的商", "to": "WallStreetBets 的散", "after": "戶們", "source": "git:bc19257"}
+{"start": 1768.09, "pos": 2, "before": "然後", "from": "PATIHAVTIA", "to": "Chamath Palihapitiya", "after": "就出來講", "source": "llm:qwen/qwen3.8-27b", "note": "PATIHAVTIA→Chamath Palihapitiya (proper_noun)"}
 {"start": 1844.13, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "手錶最近", "source": "qwen:qwen/qwen3.8-27b", "note": "他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 1846.45, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "最近萬物", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1853.87, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有什麼建", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
@@ -22,3 +24,5 @@
 {"start": 2128.86, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大對於生", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2231.56, "pos": 9, "before": "投資像是", "from": "忠", "to": "中", "after": "裕", "source": "qwen:qwen/qwen3.8-27b", "note": "忠裕→中裕"}
 {"start": 2314.0, "pos": 3, "before": "我先祝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2444.42, "pos": 0, "before": "", "from": "讓", "to": "浪", "after": "人玩味劉", "source": "llm:qwen/qwen3.8-27b", "note": "讓人玩味→浪人玩家 (proper_noun)"}
+{"start": 2444.42, "pos": 3, "before": "浪人玩", "from": "味", "to": "家", "after": "劉喬治", "source": "llm:qwen/qwen3.8-27b", "note": "讓人玩味→浪人玩家 (proper_noun)"}

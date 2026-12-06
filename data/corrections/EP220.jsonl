@@ -22,6 +22,8 @@
 {"start": 1806.31, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大開的飛", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1817.53, "pos": 3, "before": "想請教", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1834.53, "pos": 3, "before": "我知道", "from": "挨", "to": "癌", "after": "大的重點", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1866.3, "pos": 10, "before": "市值型的", "from": "6108", "to": "006208", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "6108→006208 (ticker)"}
+{"start": 1870.98, "pos": 4, "before": "分批再買", "from": "6108", "to": "006208", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "6108→006208 (ticker)"}
 {"start": 1878.14, "pos": 3, "before": "先感謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1883.7, "pos": 5, "before": "以前我是", "from": "VR", "to": "V Air ", "after": "機師", "source": "git:bc19257"}
 {"start": 2028.6, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大如何看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

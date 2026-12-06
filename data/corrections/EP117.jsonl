@@ -1,7 +1,10 @@
+{"start": 520.43, "pos": 7, "before": "股票裡面", "from": "沙漏", "to": "殺肉", "after": "出來嘛，", "source": "llm:qwen/qwen3.8-27b", "note": "沙漏→殺肉 (term)"}
+{"start": 521.83, "pos": 11, "before": "投資裡面", "from": "沙漏", "to": "殺肉", "after": "出來，", "source": "llm:qwen/qwen3.8-27b", "note": "沙漏→殺肉 (term)"}
 {"start": 768.95, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "幹你娘咧", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 975.07, "pos": 9, "before": "的主要的", "from": "圈支", "to": "權值", "after": "股的選擇", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
 {"start": 1517.35, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "的頻道提", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1521.79, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "一個問題", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1522.87, "pos": 7, "before": "有在定投", "from": "VTS", "to": "VTI", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "VTS→VTI (ticker)"}
 {"start": 1525.15, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "對於投資", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 1538.91, "pos": 4, "before": "最後恭喜", "from": "AIDA", "to": "癌大", "after": "當霸，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1791.24, "pos": 2, "before": "鄉親", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -17,3 +20,6 @@
 {"start": 2526.47, "pos": 7, "before": "都拖管在", "from": "吉", "to": "集", "after": "保裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
 {"start": 2533.57, "pos": 8, "before": "以有這個", "from": "吉", "to": "集", "after": "保，", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
 {"start": 2535.11, "pos": 4, "before": "你可以在", "from": "吉", "to": "集", "after": "保這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
+{"start": 2540.65, "pos": 0, "before": "", "from": "瑋瑜", "to": "微牛", "after": "你要小心", "source": "llm:qwen/qwen3.8-27b", "note": "瑋瑜→微牛 (company)"}
+{"start": 2541.71, "pos": 4, "before": "就是因為", "from": "瑋瑜", "to": "微牛", "after": "你不可以", "source": "llm:qwen/qwen3.8-27b", "note": "瑋瑜→微牛 (company)"}
+{"start": 2545.95, "pos": 4, "before": "如果今天", "from": "瑋瑜", "to": "微牛", "after": "倒掉的話", "source": "llm:qwen/qwen3.8-27b", "note": "瑋瑜→微牛 (company)"}

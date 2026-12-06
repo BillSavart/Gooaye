@@ -13,6 +13,7 @@
 {"start": 1824.99, "pos": 9, "before": "開市，祝", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA開→癌大開"}
 {"start": 1897.67, "pos": 6, "before": "優他說，", "from": "原擺", "to": "遠百", "after": "怎麼看？", "source": "qwen:qwen/qwen3.8-27b", "note": "原擺→遠百"}
 {"start": 1909.03, "pos": 0, "before": "", "from": "原擺", "to": "遠百", "after": "應該也要", "source": "qwen:qwen/qwen3.8-27b", "note": "原擺→遠百"}
+{"start": 1993.29, "pos": 0, "before": "", "from": "無甲", "to": "吳家", "after": "Ryan", "source": "llm:qwen/qwen3.8-27b", "note": "無甲→吳家 (proper_noun)"}
 {"start": 2006.71, "pos": 16, "before": "唸出來，", "from": "起拔愛", "to": "七桃仔", "after": "就是", "source": "git:bc19257"}
 {"start": 2025.09, "pos": 11, "before": "大能替中", "from": "立", "to": "壢", "after": "蔡哥打氣", "source": "git:bc19257"}
 {"start": 2025.09, "pos": 6, "before": "還是希望", "from": "艾", "to": "癌", "after": "大能替中", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

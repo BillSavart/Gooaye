@@ -6,6 +6,7 @@
 {"start": 578.11, "pos": 14, "before": "事件就是", "from": "BRACOM", "to": "Broadcom", "after": "跟Ope", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 588.35, "pos": 19, "before": "nAI跟", "from": "BRACOM", "to": "Broadcom", "after": "有去做A", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 611.67, "pos": 7, "before": "該不會是", "from": "BRACOM", "to": "Broadcom", "after": "出錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
+{"start": 666.71, "pos": 5, "before": "其實後面", "from": "Hug", "to": "Hock", "after": "他有一個", "source": "llm:qwen/qwen3.8-27b", "note": "Hug→Hock (company)"}
 {"start": 861.15, "pos": 2, "before": "就是", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 871.69, "pos": 11, "before": "都知道說", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 884.85, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "應該他後", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
@@ -16,6 +17,8 @@
 {"start": 1033.52, "pos": 3, "before": "那至於", "from": "Enthropic", "to": "Anthropic", "after": "是怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1040.1, "pos": 3, "before": "就到底", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1062.78, "pos": 12, "before": "客戶就是", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1078.34, "pos": 6, "before": "可能會把", "from": "Horex Solution", "to": "Whole-rack solution", "after": "賣給別人", "source": "llm:qwen/qwen3.8-27b", "note": "Horex Solution→Whole-rack solution (term)"}
+{"start": 1098.48, "pos": 10, "before": "會選擇把", "from": "Horex Solution", "to": "Whole-rack solution", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Horex Solution→Whole-rack solution (term)"}
 {"start": 1133.1, "pos": 9, "before": "應該是跟", "from": "Anapurna", "to": "Annapurna", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
 {"start": 1137.96, "pos": 5, "before": "是因為在", "from": "Brotcon", "to": "Broadcom", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
 {"start": 1141.64, "pos": 2, "before": "因為", "from": "Brotcon", "to": "Broadcom", "after": "這次特別", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
@@ -39,6 +42,7 @@
 {"start": 1576.58, "pos": 0, "before": "", "from": "500V", "to": "", "after": "的架構有", "source": "git:d43172a"}
 {"start": 1580.08, "pos": 3, "before": "或是說", "from": "PowerWeb", "to": "Power Whip", "after": "是用他的", "source": "git:d43172a"}
 {"start": 1714.14, "pos": 9, "before": "偏向那種", "from": "brand down", "to": "brain dump", "after": ",", "source": "git:d43172a"}
+{"start": 1777.58, "pos": 9, "before": "峇裡島的", "from": "4G", "to": "四季", "after": "的那個V", "source": "llm:qwen/qwen3.8-27b", "note": "4G→四季 (company)"}
 {"start": 1819.18, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大覺得羊", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2004.06, "pos": 7, "before": "時間線的", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2011.22, "pos": 2, "before": "以前", "from": "愛", "to": "癌", "after": "大遊戲時", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

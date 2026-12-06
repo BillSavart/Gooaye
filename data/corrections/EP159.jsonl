@@ -1,9 +1,11 @@
+{"start": 58.38, "pos": 11, "before": "，第四個", "from": "成", "to": "誠", "after": "品閱讀b", "source": "llm:qwen/qwen3.8-27b", "note": "成品→誠品 (company)"}
 {"start": 64.54, "pos": 32, "before": "，第一個", "from": "古埃", "to": "股癌", "after": "傳送門裡", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 433.68, "pos": 11, "before": "他的過往", "from": "P1", "to": "P/E", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 435.66, "pos": 2, "before": "那個", "from": "P1", "to": "P/E", "after": "根本算不", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 439.7, "pos": 5, "before": "023的", "from": "P1", "to": "P/E", "after": "現金流，", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 763.34, "pos": 15, "before": "ver ", "from": "Damon", "to": "Daemen", "after": ",", "source": "git:bc19257"}
 {"start": 765.08, "pos": 7, "before": "ver ", "from": "Damon", "to": "Daemen", "after": "他是一個", "source": "git:bc19257"}
+{"start": 1332.46, "pos": 8, "before": "年回調了", "from": "2", "to": "20", "after": "%,", "source": "llm:qwen/qwen3.8-27b", "note": "2%→20% (number)"}
 {"start": 1338.68, "pos": 11, "before": "0年就是", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1669.72, "pos": 4, "before": "或是中美", "from": "晉", "to": "晶", "after": "集團，", "source": "qwen:qwen/qwen3.8-27b", "note": "中美晉→中美晶"}
 {"start": 1670.6, "pos": 3, "before": "像中美", "from": "晉", "to": "晶", "after": "集團真的", "source": "qwen:qwen/qwen3.8-27b", "note": "中美晉→中美晶"}
@@ -21,4 +23,5 @@
 {"start": 1997.77, "pos": 4, "before": "也想聽看", "from": "愛", "to": "癌", "after": "大對於這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1999.65, "pos": 6, "before": "也藉此跟", "from": "愛", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2019.33, "pos": 4, "before": "最後也祝", "from": "愛", "to": "癌", "after": "大小組委", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2073.71, "pos": 4, "before": "那個什麼", "from": "瘋", "to": "風", "after": "傳媒那個", "source": "llm:qwen/qwen3.8-27b", "note": "瘋傳媒→風傳媒 (company)"}
 {"start": 2471.37, "pos": 4, "before": "隨便舉例", "from": "星", "to": "鈊", "after": "象，", "source": "qwen:qwen/qwen3.8-27b", "note": "星象→鈊象"}

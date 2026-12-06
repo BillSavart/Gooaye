@@ -10,6 +10,7 @@
 {"start": 1192.2, "pos": 3, "before": "也就是", "from": "Cedial", "to": "Citadel", "after": "的老闆，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cedial→Citadel"}
 {"start": 1370.26, "pos": 3, "before": "長榮、", "from": "新", "to": "星", "after": "宇、華航", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 1578.98, "pos": 4, "before": "不然說像", "from": "Gentech", "to": "Agentic", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Gentech AI→Agentic; Gentech→Agentic"}
+{"start": 2432.6, "pos": 2, "before": "那我", "from": "雅", "to": "亞", "after": "安哥牙齒", "source": "llm:qwen/qwen3.8-27b", "note": "雅安哥→亞安哥 (proper_noun)"}
 {"start": 2633.4, "pos": 3, "before": "我像大", "from": "股香瓶", "to": "谷翔平", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "大股香瓶→大谷翔平; 股香瓶→谷翔平"}
 {"start": 2799.28, "pos": 3, "before": "小龜頭", "from": "夢工", "to": "孟恭", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2940.3, "pos": 2, "before": "想問", "from": "夢工", "to": "孟恭", "after": "蛋，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

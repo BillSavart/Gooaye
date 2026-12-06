@@ -44,6 +44,7 @@
 {"start": 2692.4, "pos": 5, "before": "會選拉克", "from": "斯", "to": "絲", "after": "，", "source": "git:bc19257"}
 {"start": 2864.84, "pos": 2, "before": "請教", "from": "男店", "to": "南電", "after": "產品應用", "source": "git:bc19257"}
 {"start": 2872.2, "pos": 0, "before": "", "from": "男店", "to": "南電", "after": "的東西目", "source": "qwen:qwen/qwen3.8-27b", "note": "男店→南電"}
+{"start": 2899.7, "pos": 4, "before": "那BT跟", "from": "PCNB", "to": "PCB", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "PCNB→PCB (term)"}
 {"start": 2907.72, "pos": 7, "before": "做到這個", "from": "AH100", "to": "H100 ", "after": "系列，", "source": "git:bc19257"}
 {"start": 2919.14, "pos": 2, "before": "就是", "from": "男店", "to": "南電", "after": "講是你說", "source": "qwen:qwen/qwen3.8-27b", "note": "男店→南電"}
 {"start": 2950.7, "pos": 4, "before": "那男店跟", "from": "星星", "to": "欣興", "after": "跟景碩，", "source": "git:bc19257"}

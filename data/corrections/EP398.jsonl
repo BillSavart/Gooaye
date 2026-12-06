@@ -6,9 +6,12 @@
 {"start": 401.4, "pos": 8, "before": "是去參加", "from": "島匾", "to": "倒扁", "after": "之後，就", "source": "git:bc19257"}
 {"start": 655.01, "pos": 15, "before": "啦，雖然", "from": "白蘼", "to": "百靈", "after": "果很常", "source": "git:bc19257"}
 {"start": 741.07, "pos": 0, "before": "", "from": "白銀", "to": "百靈", "after": "果在台灣", "source": "git:bc19257"}
+{"start": 915.07, "pos": 1, "before": "去", "from": "住一家", "to": "追一下", "after": "籌碼就知", "source": "llm:qwen/qwen3.8-27b", "note": "住一家→追一下 (term)"}
+{"start": 1159.29, "pos": 29, "before": "堆公司的", "from": "一兩一二", "to": "YoY", "after": "都是真的", "source": "llm:qwen/qwen3.8-27b", "note": "一兩一二→YoY (term)"}
 {"start": 1245.83, "pos": 1, "before": "羅", "from": "樹梁", "to": "素兩千", "after": "", "source": "git:bc19257"}
 {"start": 1347.77, "pos": 5, "before": "信商，像", "from": "重大", "to": "中華", "after": "電信，市", "source": "git:bc19257"}
 {"start": 1347.77, "pos": 10, "before": "華電信，", "from": "市房", "to": "是方", "after": "，他們都", "source": "git:bc19257"}
+{"start": 1371.91, "pos": 0, "before": "", "from": "景銷", "to": "警消", "after": "的車子的", "source": "llm:qwen/qwen3.8-27b", "note": "景銷→警消 (term)"}
 {"start": 1474.81, "pos": 9, "before": "能做到像", "from": "Midgerity", "to": "Midjourney", "after": "，或者說", "source": "git:bc19257"}
 {"start": 1600.09, "pos": 0, "before": "", "from": "AGE", "to": "Edge", "after": "的需求這", "source": "git:bc19257"}
 {"start": 1602.41, "pos": 8, "before": "過去講的", "from": "AGE", "to": "Edge", "after": "，因為它", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
@@ -19,9 +22,11 @@
 {"start": 1716.4, "pos": 10, "before": "個公司，", "from": "AGE", "to": "Edge", "after": "的公司其", "source": "git:bc19257"}
 {"start": 1814.71, "pos": 10, "before": "在可能往", "from": "AGE", "to": "Edge", "after": "，雖然這", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1894.32, "pos": 16, "before": "的部分，", "from": "地", "to": "第一", "after": "位", "source": "git:bc19257"}
+{"start": 2292.96, "pos": 1, "before": "對", "from": "老實", "to": "，老子", "after": "就是全職", "source": "llm:qwen/qwen3.8-27b", "note": "對老實→對，老子 (term)"}
 {"start": 2430.32, "pos": 13, "before": "翰，感謝", "from": "AIDA", "to": "癌大", "after": "每週固定", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2430.32, "pos": 25, "before": "享，請問", "from": "AIDA", "to": "癌大", "after": "會讓諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2436.42, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2494.59, "pos": 21, "before": "ghn跟", "from": "芭比莉", "to": "Bobby Lee", "after": "在講很白", "source": "llm:qwen/qwen3.8-27b", "note": "芭比莉→Bobby Lee (proper_noun)"}
 {"start": 2623.3, "pos": 20, "before": "聽後感，", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2645.48, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
 {"start": 2653.14, "pos": 7, "before": "較近就是", "from": "紅", "to": "鴻", "after": "海啊，郭", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}

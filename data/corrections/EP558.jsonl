@@ -9,6 +9,7 @@
 {"start": 410.86, "pos": 29, "before": "來那個哲", "from": "宇", "to": "毓", "after": "就過世了", "source": "git:a4277a0"}
 {"start": 419.22, "pos": 5, "before": "以很感謝", "from": "TZBAG", "to": "Tizzy Bac", "after": "，很感謝", "source": "git:a4277a0"}
 {"start": 419.22, "pos": 26, "before": "的邀請，", "from": "TZBAG", "to": "Tizzy Bac", "after": "，真的是", "source": "git:a4277a0"}
+{"start": 608.1, "pos": 5, "before": "拿那個大", "from": "股", "to": "谷", "after": "翔平的球", "source": "llm:qwen/qwen3.8-27b", "note": "大股翔平→大谷翔平 (proper_noun)"}
 {"start": 766.14, "pos": 8, "before": "一兩千個", "from": "REG", "to": "rack", "after": "左右的一", "source": "git:a4277a0"}
 {"start": 883.84, "pos": 28, "before": "看下一次", "from": "回答", "to": "輝達", "after": "是怎麼樣", "source": "git:a4277a0"}
 {"start": 1013.02, "pos": 12, "before": "是飛機，", "from": "破", "to": "波", "after": "音的飛機", "source": "git:a4277a0"}
@@ -17,8 +18,10 @@
 {"start": 1036.98, "pos": 32, "before": "那邊的空", "from": "吧", "to": "巴", "after": "，另外一", "source": "git:a4277a0"}
 {"start": 1036.98, "pos": 40, "before": "一個就是", "from": "破", "to": "波", "after": "音", "source": "git:a4277a0"}
 {"start": 1041.72, "pos": 3, "before": "那只是", "from": "破", "to": "波", "after": "音呢就是", "source": "git:a4277a0"}
+{"start": 1043.1, "pos": 40, "before": "一系列的", "from": "飢荒", "to": "機瘟", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "飢荒→機瘟 (term)"}
 {"start": 1059.2, "pos": 25, "before": "的超越了", "from": "破", "to": "波", "after": "音啦，因", "source": "git:a4277a0"}
 {"start": 1063.78, "pos": 0, "before": "", "from": "破", "to": "波", "after": "音遇到一", "source": "git:a4277a0"}
+{"start": 1063.78, "pos": 6, "before": "遇到一些", "from": "飢荒", "to": "機瘟", "after": "嘛，所以", "source": "llm:qwen/qwen3.8-27b", "note": "飢荒→機瘟 (term)"}
 {"start": 1066.62, "pos": 26, "before": "時候遇到", "from": "破", "to": "波", "after": "音的罷工", "source": "git:a4277a0"}
 {"start": 1066.62, "pos": 34, "before": "工，所以", "from": "破", "to": "波", "after": "音其實在", "source": "git:a4277a0"}
 {"start": 1090.14, "pos": 19, "before": "看這個空", "from": "吧", "to": "巴", "after": "或是說破", "source": "git:a4277a0"}
@@ -31,6 +34,7 @@
 {"start": 1185.15, "pos": 27, "before": "架，那空", "from": "吧", "to": "巴", "after": "可能甚至", "source": "git:a4277a0"}
 {"start": 1199.43, "pos": 47, "before": "就轉去空", "from": "吧", "to": "巴", "after": "", "source": "git:a4277a0"}
 {"start": 1236.07, "pos": 36, "before": "787跟", "from": "717X", "to": "777X", "after": "", "source": "git:a4277a0"}
+{"start": 1403.73, "pos": 15, "before": "因為他在", "from": "地際", "to": "第一季", "after": "的時候有", "source": "llm:qwen/qwen3.8-27b", "note": "地際→第一季 (term)"}
 {"start": 1503.65, "pos": 5, "before": "OEN、", "from": "ODN", "to": "ODM", "after": "這邊可能", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM; ODN這→ODM這; ODN這邊→ODM這邊"}
 {"start": 2029.62, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家喜獲", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2132.46, "pos": 13, "before": "蛋蛋，請", "from": "挨", "to": "癌", "after": "大勸勸我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

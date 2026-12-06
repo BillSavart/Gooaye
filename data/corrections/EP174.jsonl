@@ -14,6 +14,8 @@
 {"start": 622.16, "pos": 3, "before": "那個叫", "from": "Spatical", "to": "Spectacles", "after": ",", "source": "git:bc19257"}
 {"start": 623.14, "pos": 0, "before": "", "from": "SnapSpatical", "to": "Snap Spectacles", "after": ",", "source": "git:bc19257"}
 {"start": 782.12, "pos": 18, "before": "k推出的", "from": "Raven Story", "to": "Ray-Ban Stories", "after": ",", "source": "git:bc19257"}
+{"start": 969.26, "pos": 8, "before": "命了一個", "from": "聽募", "to": "Tim Wu", "after": "來管這件", "source": "llm:qwen/qwen3.8-27b", "note": "聽募→Tim Wu (proper_noun)"}
+{"start": 971.38, "pos": 1, "before": "那", "from": "聽募", "to": "Tim Wu", "after": "其實在他", "source": "llm:qwen/qwen3.8-27b", "note": "聽募→Tim Wu (proper_noun)"}
 {"start": 1096.16, "pos": 8, "before": "是什麼動", "from": "詩", "to": "視", "after": "暴雪EA", "source": "git:bc19257"}
 {"start": 1096.16, "pos": 11, "before": "動視暴雪", "from": "EAR", "to": "、EA", "after": ",", "source": "git:bc19257"}
 {"start": 1098.62, "pos": 10, "before": "ga或是", "from": "Platica", "to": "Playtika", "after": ",", "source": "git:bc19257"}

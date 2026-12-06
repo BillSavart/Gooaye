@@ -32,6 +32,7 @@
 {"start": 1939.36, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好; 他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 1952.28, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是否有推", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2019.66, "pos": 2, "before": "信仰", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2205.34, "pos": 5, "before": "沒有玩過", "from": "辟邪", "to": "碧血狂殺", "after": "2,", "source": "llm:qwen/qwen3.8-27b", "note": "辟邪2→碧血狂殺2 (proper_noun)"}
 {"start": 2283.96, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大剛出社", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2380.62, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大竟然也", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2390.64, "pos": 4, "before": "最後請問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -22,8 +22,10 @@
 {"start": 2025.87, "pos": 3, "before": "也祝福", "from": "愛", "to": "癌", "after": "大一家一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2027.71, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2065.31, "pos": 2, "before": "推薦", "from": "來", "to": "癌", "after": "大家可以", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2219.36, "pos": 4, "before": "24Q2", "from": "饅頭", "to": "蠻多", "after": "機構加碼", "source": "llm:qwen/qwen3.8-27b", "note": "饅頭→蠻多 (term)"}
 {"start": 2394.48, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2396.66, "pos": 4, "before": "各位也請", "from": "愛", "to": "癌", "after": "大協詢台", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2396.66, "pos": 7, "before": "請癌大協", "from": "詢", "to": "尋", "after": "台中您好", "source": "llm:qwen/qwen3.8-27b", "note": "協詢→協尋 (term)"}
 {"start": 2408.6, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2494.77, "pos": 10, "before": "資過小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2513.24, "pos": 14, "before": "資過小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}

@@ -25,6 +25,7 @@
 {"start": 1577.91, "pos": 3, "before": "感謝您", "from": "揮打", "to": "輝達", "after": "中有回到", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1869.79, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的懶覺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1871.61, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2247.18, "pos": 8, "before": "們講的最", "from": "獨副", "to": "毒婦", "after": "人心，", "source": "llm:qwen/qwen3.8-27b", "note": "最獨副人心→最毒婦人心 (term)"}
 {"start": 2436.09, "pos": 3, "before": "謝謝祝", "from": "來", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2497.25, "pos": 2, "before": "看起", "from": "來", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2507.07, "pos": 8, "before": "有在台灣", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

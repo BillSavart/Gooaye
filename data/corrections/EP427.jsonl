@@ -1,9 +1,11 @@
 {"start": 21.36, "pos": 54, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 37.66, "pos": 37, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 37.66, "pos": 61, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 151.87, "pos": 27, "before": "是你在打", "from": "戲", "to": "系", "after": "籃的感覺", "source": "llm:qwen/qwen3.8-27b", "note": "打戲籃→打系籃 (term)"}
 {"start": 947.14, "pos": 2, "before": "原來", "from": "色蘭都", "to": "瑟蘭督", "after": "伊長得這", "source": "git:bc19257"}
 {"start": 1094.53, "pos": 3, "before": "會比在", "from": "VisionPool", "to": "Vision Pro", "after": "上面好一", "source": "git:bc19257"}
 {"start": 1096.99, "pos": 6, "before": "首先就是", "from": "VisionPool", "to": "Vision Pro", "after": "如同很多", "source": "git:bc19257"}
+{"start": 1216.34, "pos": 0, "before": "", "from": "13", "to": "1", "after": "萬多塊，", "source": "llm:qwen/qwen3.8-27b", "note": "13萬多塊→1萬多塊 (number)"}
 {"start": 1248.34, "pos": 2, "before": "你看", "from": "Arculus", "to": "Oculus", "after": "那個東西", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
 {"start": 1284.61, "pos": 9, "before": "eta的", "from": "Arculus", "to": "Oculus", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus,→Oculus,; Arculus→Oculus"}
 {"start": 1298.43, "pos": 6, "before": "會推升到", "from": "Arculus", "to": "Oculus", "after": "的一個銷", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}

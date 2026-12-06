@@ -30,3 +30,4 @@
 {"start": 2800.94, "pos": 6, "before": "l in", "from": "說他", "to": " 梭哈", "after": "拼，", "source": "git:bc19257"}
 {"start": 2890.12, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大久不見", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2905.57, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大根岳父", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2905.57, "pos": 4, "before": "想起癌大", "from": "根", "to": "跟", "after": "岳父的故", "source": "llm:qwen/qwen3.8-27b", "note": "癌大根岳父→癌大跟岳父 (term)"}

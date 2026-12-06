@@ -33,5 +33,7 @@
 {"start": 2988.67, "pos": 13, "before": "m現在在", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2989.83, "pos": 8, "before": "代應該在", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip"}
 {"start": 2990.79, "pos": 15, "before": "再跑回去", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 3008.23, "pos": 11, "before": "61或是", "from": "23457", "to": "2345", "after": "都是在動", "source": "llm:qwen/qwen3.8-27b", "note": "23457→2345 (ticker)"}
+{"start": 3011.67, "pos": 9, "before": "DSP跟", "from": "Cerdis", "to": "SerDes", "after": "晶片的差", "source": "llm:qwen/qwen3.8-27b", "note": "Cerdis→SerDes (term)"}
 {"start": 3064.01, "pos": 6, "before": "其實這個", "from": "Cerdis", "to": "SerDes", "after": "裡面也是", "source": "git:a4277a0"}
 {"start": 3083.15, "pos": 6, "before": "是用很多", "from": "Cerdis", "to": "SerDes", "after": "的東西，", "source": "git:a4277a0"}

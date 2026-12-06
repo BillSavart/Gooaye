@@ -13,6 +13,7 @@
 {"start": 1082.61, "pos": 1, "before": "那", "from": "奧巴克", "to": "聯發科", "after": "有ASI", "source": "git:bc19257"}
 {"start": 1280.35, "pos": 10, "before": "的這個獵", "from": "物", "to": "戶", "after": "座Exy", "source": "git:bc19257"}
 {"start": 1303.49, "pos": 35, "before": "米轉投到", "from": "GrowthFounder", "to": "GlobalFoundries", "after": "，我覺得", "source": "git:bc19257"}
+{"start": 1330.99, "pos": 1, "before": "又", "from": "粗薄", "to": "出包", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "粗薄→出包 (term)"}
 {"start": 1618.66, "pos": 1, "before": "天", "from": "氣", "to": "璣 ", "after": "8100", "source": "git:bc19257"}
 {"start": 1621.86, "pos": 1, "before": "天", "from": "氣", "to": "璣 ", "after": "8100", "source": "git:bc19257"}
 {"start": 1676.97, "pos": 5, "before": "是說什麼", "from": "Kager", "to": "CAGR", "after": "成長率", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}

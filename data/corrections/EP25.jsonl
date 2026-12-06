@@ -5,6 +5,7 @@
 {"start": 469.01, "pos": 8, "before": "今天要買", "from": "0062、0072", "to": "00642U、00672L", "after": ",OK。", "source": "git:bc19257"}
 {"start": 601.46, "pos": 22, "before": "部位的臺", "from": "子旗", "to": "指期", "after": "。", "source": "git:bc19257"}
 {"start": 605.02, "pos": 3, "before": "那因為", "from": "臺子旗", "to": "台指期", "after": "跟台積電", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 736.73, "pos": 6, "before": "在等著看", "from": "福利熊", "to": "顧立雄", "after": "調查的結", "source": "llm:qwen/qwen3.8-27b", "note": "福利熊→顧立雄 (proper_noun)"}
 {"start": 785.4, "pos": 4, "before": "還說這個", "from": "集合", "to": "稽核", "after": "的主管，", "source": "git:bc19257"}
 {"start": 796.06, "pos": 2, "before": "叫做", "from": "巴林", "to": "霸菱", "after": "銀行。", "source": "git:bc19257"}
 {"start": 797.38, "pos": 0, "before": "", "from": "巴林", "to": "霸菱", "after": "銀行。", "source": "git:bc19257"}
@@ -19,4 +20,5 @@
 {"start": 924.2, "pos": 4, "before": "那現在霸", "from": "凌", "to": "菱", "after": "銀行就變", "source": "git:bc19257"}
 {"start": 969.38, "pos": 10, "before": "龍太太何", "from": "金", "to": "晶", "after": "，", "source": "git:bc19257"}
 {"start": 1033.34, "pos": 1, "before": "那", "from": "合金", "to": "何晶", "after": "，", "source": "git:bc19257"}
+{"start": 1249.5, "pos": 11, "before": "大概91", "from": "", "to": "億", "after": "新加坡元", "source": "llm:qwen/qwen3.8-27b", "note": "91新加坡元→91億新加坡元 (number)"}
 {"start": 1332.82, "pos": 7, "before": "白胖胖的", "from": "靈", "to": "鄰", "after": "兵，", "source": "git:bc19257"}

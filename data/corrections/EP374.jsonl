@@ -14,6 +14,7 @@
 {"start": 1450.24, "pos": 2, "before": "對於", "from": "偽", "to": "緯", "after": "創可能也", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1451.6, "pos": 2, "before": "因為", "from": "偽", "to": "緯", "after": "創只有收", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1655.32, "pos": 3, "before": "鴻海的", "from": "MIT", "to": "MIH", "after": "", "source": "git:bc19257"}
+{"start": 1744.88, "pos": 5, "before": "像是要在", "from": "4800TB", "to": "4800 TOPS", "after": "以下", "source": "llm:qwen/qwen3.8-27b", "note": "4800TB→4800 TOPS (term)"}
 {"start": 1783.54, "pos": 7, "before": "不需要走", "from": "COWAS", "to": "CoWoS", "after": "", "source": "git:bc19257"}
 {"start": 1818.68, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "不只是在", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1819.9, "pos": 10, "before": "能是比較", "from": "土逼", "to": "To B", "after": "的東西", "source": "git:bc19257"}

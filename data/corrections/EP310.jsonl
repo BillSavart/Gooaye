@@ -21,6 +21,9 @@
 {"start": 1805.33, "pos": 91, "before": "在去年的", "from": "全資", "to": "權值", "after": "股預測是", "source": "git:bc19257"}
 {"start": 1805.33, "pos": 133, "before": "下明年的", "from": "全資", "to": "權值", "after": "股，我覺", "source": "git:bc19257"}
 {"start": 1805.33, "pos": 167, "before": "的這個天", "from": "基", "to": "璣", "after": "新的晶片", "source": "git:bc19257"}
+{"start": 1909.16, "pos": 15, "before": "他說紀念", "from": "忘", "to": "旺", "after": "來他來過", "source": "llm:qwen/qwen3.8-27b", "note": "忘來→旺來 (proper_noun)"}
+{"start": 1919.1, "pos": 14, "before": "失去他，", "from": "忘", "to": "旺", "after": "來沒有了", "source": "llm:qwen/qwen3.8-27b", "note": "忘來→旺來 (proper_noun)"}
+{"start": 1925.54, "pos": 7, "before": "們的寶貝", "from": "忘", "to": "旺", "after": "來，謝謝", "source": "llm:qwen/qwen3.8-27b", "note": "忘來→旺來 (proper_noun)"}
 {"start": 1945.9, "pos": 28, "before": "光是想到", "from": "秋口", "to": "Choco", "after": "有一天會", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2008.91, "pos": 23, "before": "家有算過", "from": "秋口", "to": "Choco", "after": "一年的生", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2180.1, "pos": 24, "before": "就是說，", "from": "秋口", "to": "Choco", "after": "一年的生", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

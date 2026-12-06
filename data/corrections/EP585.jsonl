@@ -6,6 +6,7 @@
 {"start": 17.52, "pos": 8, "before": "青青十月", "from": "貝", "to": "被", "after": "，這個季", "source": "qwen:qwen/qwen3.8-27b", "note": "十月貝→十月被"}
 {"start": 20.66, "pos": 31, "before": "量比十月", "from": "貝", "to": "被", "after": "又再輕了", "source": "qwen:qwen/qwen3.8-27b", "note": "十月貝→十月被"}
 {"start": 31.36, "pos": 2, "before": "十月", "from": "貝", "to": "被", "after": "我自己也", "source": "qwen:qwen/qwen3.8-27b", "note": "十月貝→十月被"}
+{"start": 730.11, "pos": 1, "before": "像", "from": "蔚", "to": "未", "after": "來，", "source": "llm:qwen/qwen3.8-27b", "note": "蔚來→未來 (term)"}
 {"start": 782.45, "pos": 13, "before": "日本的東", "from": "正", "to": "證", "after": "，", "source": "git:a4277a0"}
 {"start": 786.95, "pos": 7, "before": "台灣的東", "from": "正的正額", "to": "證正2", "after": "相關的一", "source": "git:a4277a0"}
 {"start": 842.27, "pos": 8, "before": "剖析一些", "from": "3F", "to": "13F", "after": "報告，", "source": "git:a4277a0"}

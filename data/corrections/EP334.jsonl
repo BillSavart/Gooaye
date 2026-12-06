@@ -31,6 +31,7 @@
 {"start": 2493.14, "pos": 11, "before": "家公司叫", "from": "Fortronics", "to": "Photronics", "after": ",", "source": "git:bc19257"}
 {"start": 2503.32, "pos": 3, "before": "他的光", "from": "照", "to": "罩", "after": "要外包出", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 2507.98, "pos": 5, "before": "台灣的光", "from": "照", "to": "罩", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
+{"start": 2509.58, "pos": 2, "before": "日本", "from": "Tuban", "to": "Toppan", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Tuban→Toppan (company)"}
 {"start": 2510.5, "pos": 4, "before": "跟美國的", "from": "Fortronics", "to": "Photronics", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fortronics→Photronics"}
 {"start": 2658.16, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安老婆", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2666.38, "pos": 3, "before": "感謝我", "from": "愛", "to": "癌", "after": "大神威，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

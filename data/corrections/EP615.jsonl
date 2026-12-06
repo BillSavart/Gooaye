@@ -1,4 +1,5 @@
 {"start": 95.92, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "聽眾專屬", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 422.56, "pos": 7, "before": "棄自己的", "from": "neural link", "to": "NeuronLink", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "neural link→NeuronLink (term)"}
 {"start": 491.44, "pos": 6, "before": "3665", "from": "帽", "to": "貿", "after": "聯", "source": "qwen:qwen/qwen3.8-27b", "note": "帽聯→貿聯"}
 {"start": 511.58, "pos": 6, "before": "們台灣的", "from": "帽", "to": "貿", "after": "聯", "source": "qwen:qwen/qwen3.8-27b", "note": "帽聯→貿聯"}
 {"start": 552.0, "pos": 3, "before": "我們看", "from": "帽", "to": "貿", "after": "聯是直接", "source": "qwen:qwen/qwen3.8-27b", "note": "帽聯→貿聯"}
@@ -23,6 +24,7 @@
 {"start": 1924.64, "pos": 1, "before": "家", "from": "燈", "to": "登", "after": "漲停預備", "source": "qwen:qwen/qwen3.8-27b", "note": "家燈→家登"}
 {"start": 1949.59, "pos": 5, "before": "先會講家", "from": "燈", "to": "登", "after": "漲停預備", "source": "qwen:qwen/qwen3.8-27b", "note": "家燈→家登"}
 {"start": 1951.93, "pos": 3, "before": "因為家", "from": "燈", "to": "登", "after": "不是那種", "source": "qwen:qwen/qwen3.8-27b", "note": "家燈→家登"}
+{"start": 2084.84, "pos": 9, "before": "去不要亂", "from": "撿", "to": "簽", "after": "東西", "source": "llm:qwen/qwen3.8-27b", "note": "撿→簽 (term)"}
 {"start": 2319.84, "pos": 1, "before": "我", "from": "愛", "to": "癌", "after": "大安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2357.27, "pos": 2, "before": "那剛", "from": "愛", "to": "癌", "after": "大愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2483.15, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大小粉絲", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -1,3 +1,5 @@
+{"start": 73.86, "pos": 0, "before": "", "from": "Major", "to": "Measure", "after": " & W", "source": "llm:qwen/qwen3.8-27b", "note": "Major & Whole→Measure & Hold (term)"}
+{"start": 73.86, "pos": 10, "before": "e & ", "from": "Whole", "to": "Hold", "after": "就是在健", "source": "llm:qwen/qwen3.8-27b", "note": "Major & Whole→Measure & Hold (term)"}
 {"start": 362.38, "pos": 11, "before": "ay或是", "from": "Asheron", "to": "Ed Sheeran", "after": ",", "source": "git:bc19257"}
 {"start": 362.38, "pos": 3, "before": "像什麼", "from": "Coplay", "to": "Coldplay", "after": "或是Ed", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 637.78, "pos": 4, "before": "然後這個", "from": "宵夜龍氏", "to": "小野隆士", "after": "啊，", "source": "git:bc19257"}
@@ -34,5 +36,6 @@
 {"start": 2660.83, "pos": 11, "before": "以找到跟", "from": "挨", "to": "癌", "after": "大一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2760.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2775.89, "pos": 9, "before": "那個就是", "from": "Plasma", "to": "Placebo", "after": " eff", "source": "git:bc19257"}
+{"start": 2893.16, "pos": 15, "before": "什麼冠軍", "from": "潮", "to": "茶", "after": "什麼的啊", "source": "llm:qwen/qwen3.8-27b", "note": "冠軍潮→冠軍茶 (term)"}
 {"start": 2913.62, "pos": 6, "before": "多年老菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2915.34, "pos": 7, "before": "0年受到", "from": "古埃", "to": "股癌", "after": "&財女j", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}

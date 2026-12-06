@@ -1,8 +1,11 @@
+{"start": 0.0, "pos": 21, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "llm:qwen/qwen3.8-27b", "note": "喬治庸→喬致庸 (company)"}
 {"start": 88.68, "pos": 4, "before": "還有遊戲", "from": "網", "to": "王", "after": "卡都是有", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 184.14, "pos": 8, "before": "個就是把", "from": "秋口", "to": "Choco", "after": "咬傷了狗", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 623.86, "pos": 3, "before": "跟那個", "from": "宇文傑", "to": "愚人節", "after": "玩笑一樣", "source": "llm:qwen/qwen3.8-27b", "note": "宇文傑→愚人節 (term)"}
 {"start": 639.9, "pos": 1, "before": "像", "from": "回答", "to": "輝達", "after": "的價格就", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 723.23, "pos": 5, "before": "後外加是", "from": "儲", "to": "處", "after": "置股，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 1403.44, "pos": 9, "before": "外兩個是", "from": "Farbernet", "to": "Fabrinet", "after": ",", "source": "git:bc19257"}
+{"start": 1407.84, "pos": 0, "before": "", "from": "Enfynol", "to": "Amphenol", "after": "之前有跟", "source": "llm:qwen/qwen3.8-27b", "note": "Enfynol→Amphenol (company)"}
 {"start": 1410.7, "pos": 3, "before": "然後跟", "from": "LPCAM的殺肉", "to": "LPCAMM 的插槽", "after": "，", "source": "git:bc19257"}
 {"start": 1415.6, "pos": 2, "before": "這個", "from": "Enfynol", "to": "Amphenol", "after": "他做很多", "source": "git:bc19257"}
 {"start": 1575.12, "pos": 13, "before": "最老套的", "from": "青黃", "to": "秦皇", "after": "島，", "source": "qwen:qwen/qwen3.8-27b", "note": "青黃→秦皇; 青黃島→秦皇島"}

@@ -1,5 +1,6 @@
 {"start": 40.86, "pos": 23, "before": "的連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 40.86, "pos": 54, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 300.52, "pos": 30, "before": "開了一個", "from": "蕭南", "to": "肖楠", "after": "資本的創", "source": "llm:qwen/qwen3.8-27b", "note": "蕭南資本→肖楠資本 (company)"}
 {"start": 390.89, "pos": 3, "before": "把這個", "from": "AVM", "to": "AUM", "after": "做到更大", "source": "git:a4277a0"}
 {"start": 390.89, "pos": 13, "before": "大，所以", "from": "AVM", "to": "AUM", "after": "就是說A", "source": "git:a4277a0"}
 {"start": 472.07, "pos": 11, "before": "們的這個", "from": "顧問", "to": "股", "after": "", "source": "git:a4277a0"}
@@ -24,6 +25,7 @@
 {"start": 1809.12, "pos": 0, "before": "", "from": "Cloudfare", "to": "Cloudflare", "after": "的時候有", "source": "git:a4277a0"}
 {"start": 1876.26, "pos": 0, "before": "", "from": "Anapurna", "to": "Annapurna", "after": "", "source": "git:a4277a0"}
 {"start": 1877.22, "pos": 0, "before": "", "from": "Trenium", "to": "Trainium", "after": "也是表現", "source": "git:a4277a0"}
+{"start": 1908.73, "pos": 32, "before": "，我拿來", "from": "買", "to": "賣", "after": "，是", "source": "llm:qwen/qwen3.8-27b", "note": "我拿來買→我拿來賣 (term)"}
 {"start": 1958.77, "pos": 41, "before": "ite去", "from": "來", "to": "癌", "after": "大家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2116.71, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": " 你對M", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2358.85, "pos": 3, "before": "也祝福", "from": "來", "to": "癌", "after": "大家平平", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

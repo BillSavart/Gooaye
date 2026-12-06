@@ -4,6 +4,7 @@
 {"start": 824.24, "pos": 14, "before": "會比這些", "from": "Fabulous", "to": "Fabless", "after": "來得好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 993.84, "pos": 6, "before": "在營收的", "from": "負額", "to": "複合", "after": "成長上面", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
 {"start": 1356.82, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "對於目前", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1360.98, "pos": 4, "before": "或是氫氧", "from": "", "to": "燃料", "after": "電池的看", "source": "llm:qwen/qwen3.8-27b", "note": "氫氧電池→氫氧燃料電池 (term)"}
 {"start": 1365.4, "pos": 1, "before": "祝", "from": "Ida", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1424.5, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1438.18, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -40,8 +41,10 @@
 {"start": 2359.26, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2366.72, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大吹上天", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2371.08, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2384.56, "pos": 7, "before": "像是美琪", "from": "", "to": "瑪", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "美琪→美琪瑪 (company)"}
 {"start": 2401.48, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大解惑及", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2404.56, "pos": 3, "before": "最後祝", "from": "愛", "to": "癌", "after": "大在國外", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2417.07, "pos": 2, "before": "美琪", "from": "", "to": "瑪", "after": "我是沒有", "source": "llm:qwen/qwen3.8-27b", "note": "美琪→美琪瑪 (company)"}
 {"start": 2477.03, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2494.09, "pos": 3, "before": "也祝福", "from": "AIDA", "to": "癌大", "after": "一家大小", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2504.15, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "救救我，", "source": "qwen:qwen/qwen3.8-27b", "note": "他說AIDA→他說癌大; 說AIDA→說癌大"}

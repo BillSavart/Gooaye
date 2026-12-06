@@ -2,6 +2,7 @@
 {"start": 15.82, "pos": 23, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "git:a4277a0"}
 {"start": 58.74, "pos": 2, "before": "搜尋", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
 {"start": 58.74, "pos": 38, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，就可以", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
+{"start": 296.12, "pos": 27, "before": "在那邊炸", "from": "劫", "to": "街", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "炸劫→炸街 (term)"}
 {"start": 298.8, "pos": 32, "before": "，在那邊", "from": "抓狗類", "to": "翹孤輪", "after": "什麼的，", "source": "git:a4277a0"}
 {"start": 319.34, "pos": 6, "before": "來在這個", "from": "Berryhill", "to": "Beverly Hills", "after": "這邊，我", "source": "git:a4277a0"}
 {"start": 392.34, "pos": 18, "before": "有一家叫", "from": "Spargo", "to": "Spago", "after": "的，", "source": "git:a4277a0"}
@@ -10,8 +11,12 @@
 {"start": 812.1, "pos": 5, "before": "是去提供", "from": "Marvel", "to": "Marvell", "after": "他的ED", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 815.4, "pos": 2, "before": "那在", "from": "Marvel", "to": "Marvell", "after": "這邊呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 996.6, "pos": 1, "before": "跟", "from": "Global Foundry", "to": "GlobalFoundries", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "Global Foundry→GlobalFoundries"}
+{"start": 1158.28, "pos": 9, "before": "兩個月前", "from": "Alyssia", "to": "Aletheia", "after": "出一個報", "source": "llm:qwen/qwen3.8-27b", "note": "Alyssia→Aletheia (company)"}
+{"start": 1160.72, "pos": 0, "before": "", "from": "Alyssia", "to": "Aletheia", "after": "這個報告", "source": "llm:qwen/qwen3.8-27b", "note": "Alyssia→Aletheia (company)"}
+{"start": 1174.96, "pos": 5, "before": "覺得只有", "from": "Alyssia", "to": "Aletheia", "after": "這個數字", "source": "llm:qwen/qwen3.8-27b", "note": "Alyssia→Aletheia (company)"}
 {"start": 1554.92, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 1563.04, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以祝他", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
+{"start": 1563.04, "pos": 10, "before": "祝他金榜", "from": "提", "to": "題", "after": "名，", "source": "llm:qwen/qwen3.8-27b", "note": "金榜提名→金榜題名 (term)"}
 {"start": 1568.86, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
 {"start": 1613.98, "pos": 1, "before": "謝", "from": "艾", "to": "癌", "after": "大愛您，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1703.55, "pos": 0, "before": "", "from": "Soundown的", "to": "SoundHound ", "after": "AI這款", "source": "git:a4277a0"}
@@ -28,6 +33,7 @@
 {"start": 2489.59, "pos": 4, "before": "其實太人", "from": "質", "to": "治", "after": "社會的東", "source": "git:a4277a0"}
 {"start": 2549.15, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2563.79, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大助女友", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2566.63, "pos": 5, "before": "善良的圓", "from": "鈴", "to": "臉", "after": "長腿安安", "source": "llm:qwen/qwen3.8-27b", "note": "圓鈴→圓臉 (term)"}
 {"start": 2570.35, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大順利抽", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2596.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2765.36, "pos": 6, "before": "能有一些", "from": "胎子洗", "to": "台指期", "after": "啊，", "source": "git:a4277a0"}

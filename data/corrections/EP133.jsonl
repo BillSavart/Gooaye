@@ -5,6 +5,8 @@
 {"start": 279.3, "pos": 47, "before": "是所謂的", "from": "Stop Buy Back", "to": "Stock Buyback", "after": "，去做庫", "source": "git:bc19257"}
 {"start": 376.36, "pos": 19, "before": "..就是", "from": "勸", "to": "券", "after": "商提供給", "source": "git:bc19257"}
 {"start": 436.18, "pos": 22, "before": "想說像是", "from": "Faxet", "to": "FactSet", "after": "這個網站", "source": "git:bc19257"}
+{"start": 456.08, "pos": 9, "before": "去用這個", "from": "Tune", "to": "Zoom", "after": " Vid", "source": "llm:qwen/qwen3.8-27b", "note": "Tune Video Complication→Zoom Video Communications (company)"}
+{"start": 456.08, "pos": 20, "before": "deo ", "from": "Complication", "to": "Communications", "after": "，因為你", "source": "llm:qwen/qwen3.8-27b", "note": "Tune Video Complication→Zoom Video Communications (company)"}
 {"start": 466.18, "pos": 100, "before": "工，就是", "from": "網攔", "to": "枉然", "after": "的意思啦", "source": "git:bc19257"}
 {"start": 499.16, "pos": 109, "before": "就是因為", "from": "踢招", "to": "提前", "after": "反應，然", "source": "git:bc19257"}
 {"start": 531.14, "pos": 204, "before": "字呢，是", "from": "Chain", "to": "Churn", "after": " Rat", "source": "git:bc19257"}

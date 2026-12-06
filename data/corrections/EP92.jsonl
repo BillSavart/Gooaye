@@ -8,6 +8,8 @@
 {"start": 176.55, "pos": 8, "before": "焰之舞的", "from": "麥克弗萊迪", "to": "Michael Flatley", "after": "有來台灣", "source": "git:bc19257"}
 {"start": 206.55, "pos": 0, "before": "", "from": "Poverty", "to": "Pavarotti", "after": "，看完之", "source": "git:bc19257"}
 {"start": 566.64, "pos": 2, "before": "他在", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 589.14, "pos": 5, "before": "多人在玩", "from": "黑的", "to": "Hay Day", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "黑的→Hay Day (proper_noun)"}
+{"start": 590.1, "pos": 7, "before": "有人在玩", "from": "黑的", "to": "Hay Day", "after": "嗎，", "source": "llm:qwen/qwen3.8-27b", "note": "黑的→Hay Day (proper_noun)"}
 {"start": 700.8, "pos": 7, "before": "覺得現在", "from": "Penalty", "to": "Palantir", "after": "也蠻有趣", "source": "git:bc19257"}
 {"start": 704.38, "pos": 1, "before": "香", "from": "園Side Tron", "to": "櫞 Citron", "after": "他們又跑", "source": "git:bc19257"}
 {"start": 706.44, "pos": 7, "before": "要去做空", "from": "Penalty", "to": "Palantir", "after": ",", "source": "git:bc19257"}
@@ -22,6 +24,7 @@
 {"start": 1564.53, "pos": 4, "before": "比方說像", "from": "Paliton", "to": "Peloton", "after": ",", "source": "git:bc19257"}
 {"start": 1565.51, "pos": 0, "before": "", "from": "Paliton", "to": "Peloton", "after": "就代表他", "source": "git:bc19257"}
 {"start": 1607.45, "pos": 3, "before": "哇找到", "from": "童文成", "to": "同溫層", "after": "，", "source": "git:bc19257"}
+{"start": 1729.25, "pos": 6, "before": "說玩那個", "from": "七八玉", "to": "騎馬與", "after": "砍殺什麼", "source": "llm:qwen/qwen3.8-27b", "note": "七八玉→騎馬與 (term)"}
 {"start": 1908.48, "pos": 4, "before": "最後會聽", "from": "AIDA", "to": "癌大", "after": "的人，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1911.8, "pos": 1, "before": "做", "from": "AIDA", "to": "癌大", "after": "及每個正", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1953.86, "pos": 0, "before": "", "from": "ZAY第一的，", "to": "ZAYDE", "after": "", "source": "git:bc19257"}

@@ -5,6 +5,7 @@
 {"start": 795.6, "pos": 10, "before": "們開這個", "from": "復國", "to": "富果", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "復國→富果"}
 {"start": 922.71, "pos": 9, "before": "用超貴的", "from": "付", "to": "複", "after": "委託", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1333.09, "pos": 0, "before": "", "from": "編輯", "to": "邊緣", "after": "運算這個", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
+{"start": 1341.65, "pos": 6, "before": "訂閱這個", "from": "Strategy", "to": "Stratechery", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Strategy→Stratechery (proper_noun)"}
 {"start": 1343.31, "pos": 2, "before": "訂閱", "from": "Mula", "to": "Miula", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1424.84, "pos": 2, "before": "拜託", "from": "GGLOVE", "to": "GG大", "after": "", "source": "git:bc19257"}
 {"start": 1426.22, "pos": 2, "before": "拜託", "from": "GGLOVE", "to": "GG大", "after": "去把股票", "source": "git:bc19257"}

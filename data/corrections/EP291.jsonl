@@ -1,4 +1,6 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 0.0, "pos": 18, "before": "期節目由", "from": "Zanyam 贊", "to": "Zenyum 綻", "after": "雅贊助。", "source": "llm:qwen/qwen3.8-27b", "note": "Zanyam 贊雅→Zenyum 綻雅 (company)"}
+{"start": 3.86, "pos": 53, "before": "夠做到均", "from": "衣", "to": "一", "after": "價收費的", "source": "llm:qwen/qwen3.8-27b", "note": "均衣價→均一價 (term)"}
 {"start": 58.18, "pos": 19, "before": "連結獲得", "from": "愛寶", "to": "癌胞", "after": "優惠，上", "source": "git:bc19257"}
 {"start": 166.21, "pos": 19, "before": "西，像是", "from": "秋口", "to": "Choco", "after": "在那邊叫", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 469.26, "pos": 8, "before": "中南部的", "from": "教育是", "to": "交易室", "after": "，", "source": "git:bc19257"}
@@ -9,6 +11,7 @@
 {"start": 730.42, "pos": 8, "before": "是所謂的", "from": "席架", "to": "習家", "after": "軍，", "source": "git:bc19257"}
 {"start": 745.08, "pos": 3, "before": "有機會", "from": "席", "to": "習", "after": "下李尚，", "source": "git:bc19257"}
 {"start": 745.08, "pos": 6, "before": "會習下李", "from": "尚", "to": "上", "after": "，", "source": "git:bc19257"}
+{"start": 758.26, "pos": 9, "before": "只有看到", "from": "GPM", "to": "JPM", "after": "有說中國", "source": "llm:qwen/qwen3.8-27b", "note": "GPM→JPM (company)"}
 {"start": 859.2, "pos": 4, "before": "我之前在", "from": "谷來", "to": "股癌", "after": "上面有分", "source": "git:bc19257"}
 {"start": 1007.98, "pos": 6, "before": "密集的教", "from": "授", "to": "召", "after": "，", "source": "git:bc19257"}
 {"start": 1076.4, "pos": 11, "before": "是台幣變", "from": "幣值", "to": "壁紙", "after": "之類的，", "source": "git:bc19257"}
@@ -34,10 +37,13 @@
 {"start": 2322.44, "pos": 2, "before": "不然", "from": "古埃", "to": "股癌", "after": "也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2446.04, "pos": 5, "before": "幾集聽到", "from": "來", "to": "癌", "after": "大對違規", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2496.28, "pos": 5, "before": "後最後祝", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2624.94, "pos": 21, "before": "ROE、", "from": "PR", "to": "PER", "after": "等各種參", "source": "llm:qwen/qwen3.8-27b", "note": "PR→PER (term)"}
 {"start": 2650.82, "pos": 6, "before": "在已經被", "from": "挨", "to": "癌", "after": "大思想改", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2668.76, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大的再教", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2670.82, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大之前有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2673.48, "pos": 10, "before": "吒風雲的", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2697.94, "pos": 0, "before": "", "from": "PR", "to": "PER", "after": "最低什麼", "source": "llm:qwen/qwen3.8-27b", "note": "PR→PER (term)"}
+{"start": 2733.81, "pos": 10, "before": "PS或是", "from": "PR", "to": "PER", "after": "都是看過", "source": "llm:qwen/qwen3.8-27b", "note": "PR→PER (term)"}
 {"start": 2793.77, "pos": 6, "before": "五星噴噴", "from": "海", "to": "癌", "after": "大念我，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2795.33, "pos": 8, "before": "5536", "from": "盛輝", "to": " 聖暉", "after": "有研究嗎", "source": "git:bc19257"}
 {"start": 2795.33, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大對於5", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

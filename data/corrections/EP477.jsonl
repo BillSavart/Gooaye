@@ -4,6 +4,7 @@
 {"start": 346.26, "pos": 0, "before": "", "from": "鎮魚", "to": "振宇", "after": "五金，那", "source": "qwen:qwen/qwen3.8-27b", "note": "鎮魚五金→振宇五金"}
 {"start": 734.77, "pos": 25, "before": "了蠻多的", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 779.47, "pos": 11, "before": "現一個回", "from": "答", "to": "檔", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 980.99, "pos": 17, "before": "到25以", "from": "上", "to": "下", "after": "，他就直", "source": "llm:qwen/qwen3.8-27b", "note": "以上→以下 (term)"}
 {"start": 1166.13, "pos": 0, "before": "", "from": "Soka", "to": "塑膠", "after": "的那種溜", "source": "git:bc19257"}
 {"start": 1255.95, "pos": 10, "before": "流股就變", "from": "垃圾", "to": "拉積", "after": "盤", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 1257.69, "pos": 2, "before": "所以", "from": "垃圾", "to": "拉積", "after": "盤就是", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
@@ -13,9 +14,11 @@
 {"start": 1622.17, "pos": 10, "before": "我算是有", "from": "Longshore", "to": "Long-Short", "after": "，可是我", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 2052.56, "pos": 13, "before": "就是那個", "from": "依賴哥國父", "to": "伊萊哥", "after": "的一個觀", "source": "git:bc19257"}
 {"start": 2105.0, "pos": 18, "before": "了，謝謝", "from": "AIDA", "to": "癌大", "after": " EP4", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2185.98, "pos": 6, "before": "好，記得", "from": "均贏", "to": "軍營", "after": "的狗過得", "source": "llm:qwen/qwen3.8-27b", "note": "均贏→軍營 (term)"}
 {"start": 2358.0, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2358.0, "pos": 22, "before": "的話題，", "from": "艾", "to": "癌", "after": "大相信輪", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2394.64, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大會希望", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2541.3, "pos": 4, "before": "玉印點心", "from": "方", "to": "坊", "after": "黃主廚8", "source": "llm:qwen/qwen3.8-27b", "note": "玉印點心方→玉印點心坊 (proper_noun)"}
 {"start": 2571.82, "pos": 12, "before": "樂，感謝", "from": "愛", "to": "癌", "after": "大的歌單", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2694.84, "pos": 5, "before": "漢肺炎的", "from": "架頭", "to": "價投", "after": "仔", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2723.57, "pos": 5, "before": "時候金像", "from": "店", "to": "電", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "金像店→金像電"}

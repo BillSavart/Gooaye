@@ -1,6 +1,7 @@
 {"start": 187.12, "pos": 8, "before": "類似一個", "from": "self", "to": "sell", "after": " put", "source": "git:bc19257"}
 {"start": 264.2, "pos": 4, "before": "就這種在", "from": "Fabulous", "to": "Fabless", "after": "上班的，", "source": "git:bc19257"}
 {"start": 709.09, "pos": 0, "before": "", "from": "ONRP", "to": "ON RRP", "after": "裡面是停", "source": "git:bc19257"}
+{"start": 857.53, "pos": 0, "before": "", "from": "虛固醇", "to": "需求端", "after": "非常的強", "source": "llm:qwen/qwen3.8-27b", "note": "虛固醇→需求端 (term)"}
 {"start": 879.93, "pos": 0, "before": "", "from": "Found", "to": "Fund", "after": " Man", "source": "git:bc19257"}
 {"start": 1007.23, "pos": 7, "before": "001年", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1069.83, "pos": 2, "before": "就是", "from": "OPEC,", "to": "", "after": "", "source": "git:bc19257"}

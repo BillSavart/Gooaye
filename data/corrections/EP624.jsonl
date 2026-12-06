@@ -24,6 +24,7 @@
 {"start": 1201.54, "pos": 15, "before": "在噴被動", "from": "員間", "to": "元件", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 1209.18, "pos": 5, "before": "跟著被動", "from": "員間", "to": "元件", "after": "的股票一", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 1211.64, "pos": 15, "before": "成是被動", "from": "員間", "to": "元件", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
+{"start": 1421.9, "pos": 10, "before": "CPU ", "from": "Catch", "to": "Cache", "after": "去做使用", "source": "llm:qwen/qwen3.8-27b", "note": "Catch→Cache (term)"}
 {"start": 1431.72, "pos": 9, "before": "天討論的", "from": "Grok", "to": "Groq", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
 {"start": 1438.78, "pos": 8, "before": "去搞什麼", "from": "Wave on Wave", "to": "Wafer-on-Wafer", "after": "的堆疊，", "source": "git:d43172a"}
 {"start": 1481.66, "pos": 0, "before": "", "from": "Grok", "to": "Groq", "after": "這個東西", "source": "git:d43172a"}
@@ -54,6 +55,7 @@
 {"start": 2381.5, "pos": 3, "before": "但如同", "from": "挨", "to": "癌", "after": "大分享諾", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2407.32, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2685.64, "pos": 7, "before": "孕還要打", "from": "甘肅", "to": "肝素", "after": "的老婆先", "source": "git:d43172a"}
+{"start": 2768.92, "pos": 7, "before": "我那時候", "from": "祁陽", "to": "祈安", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "祁陽→祈安 (proper_noun)"}
 {"start": 2833.54, "pos": 8, "before": "聽出心雜", "from": "營", "to": "音", "after": "，", "source": "git:d43172a"}
 {"start": 2918.96, "pos": 6, "before": "主演一部", "from": "Galgan", "to": "Galgame", "after": "改編的動", "source": "git:d43172a"}
 {"start": 2918.96, "pos": 18, "before": "編的動畫", "from": "Clanet", "to": "CLANNAD", "after": ",", "source": "git:d43172a"}

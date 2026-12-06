@@ -1,4 +1,6 @@
+{"start": 0.05, "pos": 19, "before": "節目由富", "from": "家", "to": "佳", "after": "泰國際 ", "source": "llm:qwen/qwen3.8-27b", "note": "富家泰→富佳泰 (company)"}
 {"start": 87.05, "pos": 6, "before": "只要透過", "from": "谷愛", "to": "股癌", "after": "的專屬連", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
+{"start": 180.35, "pos": 29, "before": "的同事，", "from": "廖伯亞", "to": "料北仔", "after": "智障兒，", "source": "llm:qwen/qwen3.8-27b", "note": "廖伯亞→料北仔 (term)"}
 {"start": 440.78, "pos": 2, "before": "投資", "from": "者輸", "to": "的書", "after": "，", "source": "git:bc19257"}
 {"start": 447.26, "pos": 4, "before": "這種比較", "from": "肥累", "to": "匪類", "after": "的投資，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
 {"start": 786.18, "pos": 5, "before": "你很看好", "from": "Jackson,", "to": "Jack", "after": "", "source": "git:bc19257"}

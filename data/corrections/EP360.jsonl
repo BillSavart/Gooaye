@@ -18,6 +18,7 @@
 {"start": 1441.88, "pos": 3, "before": "專業的", "from": "Fabulous", "to": "Fabless", "after": "公司的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1467.8, "pos": 3, "before": "我相信", "from": "Joss Inger", "to": "Pat Gelsinger", "after": "應該是會", "source": "git:bc19257"}
 {"start": 1555.96, "pos": 10, "before": "台積電的", "from": "頭", "to": "投", "after": "片之類的", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1667.96, "pos": 22, "before": "am他說", "from": "重達", "to": "眾達-", "after": "KY還我", "source": "llm:qwen/qwen3.8-27b", "note": "重達KY→眾達-KY (company)"}
 {"start": 1993.44, "pos": 1, "before": "做", "from": "來", "to": "癌", "after": "大家生活", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2146.1, "pos": 2, "before": "然後", "from": "色屏", "to": "射頻", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "色屏→射頻"}
 {"start": 2166.16, "pos": 3, "before": "所以小", "from": "硅谷", "to": "鬼股", "after": "嘛。", "source": "git:bc19257"}

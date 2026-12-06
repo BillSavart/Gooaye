@@ -10,6 +10,7 @@
 {"start": 1694.34, "pos": 2, "before": "這個", "from": "black shoals公司", "to": "Black-Scholes 公式", "after": "的話，", "source": "git:bc19257"}
 {"start": 1703.22, "pos": 0, "before": "", "from": "印", "to": "隱", "after": "含波動率", "source": "git:bc19257"}
 {"start": 1704.36, "pos": 1, "before": "那", "from": "印", "to": "隱", "after": "含波動率", "source": "git:bc19257"}
+{"start": 1831.39, "pos": 8, "before": "關他們的", "from": "鏈", "to": "另", "after": "類數據或", "source": "llm:qwen/qwen3.8-27b", "note": "鏈類數據→另類數據 (term)"}
 {"start": 1905.25, "pos": 3, "before": "股市菜", "from": "肌", "to": "雞", "after": "想問，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 1947.23, "pos": 5, "before": "是實際上", "from": "資", "to": "質", "after": "化的選擇", "source": "git:bc19257"}
 {"start": 1950.91, "pos": 10, "before": "都很喜歡", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

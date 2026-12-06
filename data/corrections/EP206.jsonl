@@ -14,6 +14,8 @@
 {"start": 1785.94, "pos": 3, "before": "那想問", "from": "果然", "to": "股癌", "after": "大大是否", "source": "git:bc19257"}
 {"start": 1871.68, "pos": 2, "before": "好像", "from": "平", "to": "蘋", "after": "概股就很", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1954.79, "pos": 1, "before": "大", "from": "全職", "to": "權值", "after": "在貢獻環", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 2018.9, "pos": 9, "before": "y140", "from": "迭蘭", "to": "跌爛", "after": "還是更好", "source": "llm:qwen/qwen3.8-27b", "note": "迭蘭→跌爛 (term); 跟滿→跟買 (term)"}
+{"start": 2018.9, "pos": 16, "before": "是更好跟", "from": "滿", "to": "買", "after": "成本21", "source": "llm:qwen/qwen3.8-27b", "note": "迭蘭→跌爛 (term); 跟滿→跟買 (term)"}
 {"start": 2039.44, "pos": 9, "before": "說以環球", "from": "經", "to": "晶", "after": "他講說2", "source": "qwen:qwen/qwen3.8-27b", "note": "環球經→環球晶"}
 {"start": 2066.8, "pos": 0, "before": "", "from": "生化加", "to": "砷化鎵", "after": "嘛，", "source": "git:bc19257"}
 {"start": 2067.46, "pos": 4, "before": "然後磷化", "from": "鷹", "to": "銦", "after": "嘛，", "source": "git:bc19257"}

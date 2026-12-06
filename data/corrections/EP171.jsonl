@@ -28,6 +28,7 @@
 {"start": 2004.77, "pos": 12, "before": "，想請問", "from": "AIDA", "to": "癌大", "after": "是怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2261.37, "pos": 11, "before": "oom跟", "from": "Paliton", "to": "Peloton", "after": "", "source": "git:bc19257"}
 {"start": 2339.09, "pos": 22, "before": "市新手，", "from": "每", "to": "美", "after": "股大多是", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2346.83, "pos": 24, "before": "10%在", "from": "ALIMPRB", "to": "ALIN-PRB", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "ALIMPRB→ALIN-PRB (ticker)"}
 {"start": 2354.33, "pos": 7, "before": "晚上看到", "from": "每", "to": "美", "after": "股群一片", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2396.46, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "安安五星", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2396.46, "pos": 35, "before": "的我不像", "from": "AIDA", "to": "癌大", "after": "喜歡看書", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

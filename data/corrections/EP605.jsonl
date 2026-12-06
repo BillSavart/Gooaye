@@ -1,13 +1,17 @@
 {"start": 0.0, "pos": 37, "before": "膚品牌修", "from": "理", "to": "麗", "after": "可贊助。", "source": "qwen:qwen/qwen3.8-27b", "note": "修理可→修麗可"}
 {"start": 6.46, "pos": 25, "before": "西——修", "from": "理", "to": "麗", "after": "可AGE", "source": "qwen:qwen/qwen3.8-27b", "note": "修理可→修麗可"}
 {"start": 25.92, "pos": 1, "before": "修", "from": "理", "to": "麗", "after": "可這罐A", "source": "qwen:qwen/qwen3.8-27b", "note": "修理可→修麗可"}
+{"start": 662.3, "pos": 13, "before": "文週像是", "from": "Hi-Test Coyote", "to": "Hiatus Kaiyote", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Hi-Test Coyote→Hiatus Kaiyote (proper_noun)"}
 {"start": 823.42, "pos": 2, "before": "你的", "from": "禁止", "to": "淨值", "after": "是持續的", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
 {"start": 951.95, "pos": 10, "before": "有一個回", "from": "答", "to": "檔", "after": "會殺到大", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1026.91, "pos": 13, "before": "rks跟", "from": "Corvo", "to": "Qorvo", "after": "去做合併", "source": "qwen:qwen/qwen3.8-27b", "note": "Corvo→Qorvo"}
 {"start": 1029.71, "pos": 6, "before": "們知道說", "from": "社平", "to": "射頻", "after": "現在是一", "source": "qwen:qwen/qwen3.8-27b", "note": "社平→射頻"}
 {"start": 1040.23, "pos": 2, "before": "整體", "from": "社平", "to": "射頻", "after": "的庫存狀", "source": "qwen:qwen/qwen3.8-27b", "note": "社平→射頻"}
 {"start": 1048.97, "pos": 6, "before": "目前其實", "from": "社平", "to": "射頻", "after": "的市場，", "source": "qwen:qwen/qwen3.8-27b", "note": "社平→射頻"}
+{"start": 1081.03, "pos": 17, "before": "應到的是", "from": "IQ1", "to": "IQE", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "IQ1→IQE (company)"}
 {"start": 1083.11, "pos": 4, "before": "然後再來", "from": "Crovo", "to": "Qorvo", "after": "這邊對應", "source": "qwen:qwen/qwen3.8-27b", "note": "Crovo→Qorvo"}
+{"start": 1098.01, "pos": 9, "before": "可能就是", "from": "IQ1", "to": "IQE", "after": "這邊的S", "source": "llm:qwen/qwen3.8-27b", "note": "IQ1→IQE (company)"}
+{"start": 1108.67, "pos": 7, "before": "什麼做多", "from": "IQ1", "to": "IQE", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "IQ1→IQE (company)"}
 {"start": 1121.39, "pos": 1, "before": "那", "from": "Crovo", "to": "Qorvo", "after": "這邊會受", "source": "qwen:qwen/qwen3.8-27b", "note": "Crovo→Qorvo"}
 {"start": 1130.49, "pos": 7, "before": "是直接用", "from": "攝", "to": "射", "after": "頻整個格", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1147.54, "pos": 14, "before": "多的中國", "from": "攝", "to": "射", "after": "頻廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
@@ -19,6 +23,7 @@
 {"start": 1569.38, "pos": 4, "before": "剛好選到", "from": "麥", "to": "邁", "after": "達特，", "source": "qwen:qwen/qwen3.8-27b", "note": "麥達特→邁達特"}
 {"start": 1578.58, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大解惑。", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1644.32, "pos": 3, "before": "像什麼", "from": "Cross-Strike", "to": "CrowdStrike", "after": "之類的，", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 2091.72, "pos": 3, "before": "其他的", "from": "Eton", "to": "Eaton", "after": ",MU,", "source": "llm:qwen/qwen3.8-27b", "note": "Eton→Eaton (company)"}
 {"start": 2101.92, "pos": 0, "before": "", "from": "以", "to": "宜", "after": "鼎，迅德", "source": "qwen:qwen/qwen3.8-27b", "note": "以鼎→宜鼎"}
 {"start": 2103.6, "pos": 7, "before": "點想買原", "from": "項", "to": "相", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "原項→原相"}
 {"start": 2125.02, "pos": 3, "before": "那再來", "from": "Astralabs", "to": "Astera Labs", "after": "跟Cre", "source": "qwen:qwen/qwen3.8-27b", "note": "Astralabs→Astera Labs"}
@@ -29,6 +34,7 @@
 {"start": 2252.96, "pos": 5, "before": "種子種子", "from": "自圓自圓自圓自圓", "to": "智原智原智原智原", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "自圓→智原"}
 {"start": 2257.44, "pos": 8, "before": "種子種子", "from": "自圓自圓", "to": "智原智原", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "自圓→智原"}
 {"start": 2260.42, "pos": 12, "before": "3035", "from": "自圓", "to": "智原", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "自圓→智原"}
+{"start": 2385.94, "pos": 14, "before": "在做那個", "from": "Motex期", "to": "Mortex漆", "after": "的，", "source": "llm:qwen/qwen3.8-27b", "note": "Motex期→Mortex漆 (term)"}
 {"start": 2495.56, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2495.56, "pos": 4, "before": "癌大安，", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2509.06, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

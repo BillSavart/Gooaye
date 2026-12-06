@@ -2,6 +2,11 @@
 {"start": 109.82, "pos": 58, "before": "是來自於", "from": "Adnaval", "to": "Naval Ravikant", "after": "，這個A", "source": "git:bc19257"}
 {"start": 109.82, "pos": 75, "before": "t，這個", "from": "Adnaval", "to": "Naval Ravikant", "after": "他是一個", "source": "git:bc19257"}
 {"start": 332.24, "pos": 26, "before": "r上面，", "from": "Soul", "to": "搜", "after": " AOC", "source": "git:bc19257"}
+{"start": 659.19, "pos": 5, "before": "覺得就是", "from": "哲哲", "to": "嘖嘖", "after": "，他幫你", "source": "llm:qwen/qwen3.8-27b", "note": "哲哲→嘖嘖 (company)"}
+{"start": 664.19, "pos": 16, "before": "最後面，", "from": "哲哲", "to": "嘖嘖", "after": "都可以賺", "source": "llm:qwen/qwen3.8-27b", "note": "哲哲→嘖嘖 (company)"}
+{"start": 667.43, "pos": 0, "before": "", "from": "哲哲", "to": "嘖嘖", "after": "就是一個", "source": "llm:qwen/qwen3.8-27b", "note": "哲哲→嘖嘖 (company)"}
+{"start": 682.97, "pos": 9, "before": "做啥小，", "from": "哲哲", "to": "嘖嘖", "after": "都可以賺", "source": "llm:qwen/qwen3.8-27b", "note": "哲哲→嘖嘖 (company)"}
+{"start": 688.93, "pos": 13, "before": "東西，那", "from": "哲哲", "to": "嘖嘖", "after": "可能就在", "source": "llm:qwen/qwen3.8-27b", "note": "哲哲→嘖嘖 (company)"}
 {"start": 961.67, "pos": 7, "before": "他會賣掉", "from": "BRD", "to": "BYD", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}
 {"start": 1399.52, "pos": 8, "before": "是因為像", "from": "Neville", "to": "Naval Ravikant", "after": "講的，", "source": "git:bc19257"}
 {"start": 1560.0, "pos": 2, "before": "它是", "from": "Permission", "to": "Permissionless", "after": " Lev", "source": "git:bc19257"}

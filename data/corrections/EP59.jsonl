@@ -3,6 +3,7 @@
 {"start": 388.06, "pos": 0, "before": "", "from": "翔", "to": "祥", "after": "碩我上一", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 399.14, "pos": 2, "before": "那像", "from": "翔", "to": "祥", "after": "碩啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 412.5, "pos": 2, "before": "南電", "from": "緊縮星星", "to": "景碩欣興", "after": "狂噴，", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 緊縮→景碩"}
+{"start": 501.13, "pos": 1, "before": "那", "from": "Room", "to": "Zoom", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Room→Zoom (company)"}
 {"start": 1069.88, "pos": 11, "before": "麼是一張", "from": "飛彈", "to": "肥單", "after": "，", "source": "git:bc19257"}
 {"start": 1395.07, "pos": 5, "before": "以如果在", "from": "電影", "to": "疫情", "after": "裡面，", "source": "git:bc19257"}
 {"start": 1395.49, "pos": 1, "before": "再", "from": "居", "to": "繼續", "after": "這樣燒下", "source": "git:bc19257"}
@@ -25,4 +26,5 @@
 {"start": 2184.3, "pos": 4, "before": "然後或是", "from": "生", "to": "昇", "after": "達科之類", "source": "qwen:qwen/qwen3.8-27b", "note": "生達科→昇達科"}
 {"start": 2287.7, "pos": 12, "before": "給母親聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2348.31, "pos": 4, "before": "他說聽到", "from": "挨", "to": "癌", "after": "大說，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2351.75, "pos": 16, "before": "離職的老", "from": "雞是", "to": "機師", "after": "鼻樑，", "source": "llm:qwen/qwen3.8-27b", "note": "老雞是鼻樑→老機師鼻樑 (term)"}
 {"start": 2390.11, "pos": 4, "before": "想請問股", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

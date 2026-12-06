@@ -1,11 +1,15 @@
 {"start": 0.0, "pos": 20, "before": "目由慕之", "from": "田郎", "to": "恬廊", "after": "Must", "source": "git:bc19257"}
 {"start": 0.0, "pos": 44, "before": "歐運慕之", "from": "田郎", "to": "恬廊", "after": "新手爸媽", "source": "git:bc19257"}
 {"start": 66.06, "pos": 0, "before": "", "from": "木製田羊", "to": "慕之恬廊", "after": "專為0-", "source": "git:bc19257"}
+{"start": 138.1, "pos": 32, "before": "，就像是", "from": "澎湃男", "to": "彭淮南", "after": "時代，就", "source": "llm:qwen/qwen3.8-27b", "note": "澎湃男→彭淮南 (proper_noun)"}
 {"start": 192.44, "pos": 81, "before": "一個那種", "from": "錠毛", "to": "定錨", "after": "的效應，", "source": "git:bc19257"}
 {"start": 520.48, "pos": 25, "before": "它會去定", "from": "毛", "to": "錨", "after": "所有資產", "source": "git:bc19257"}
 {"start": 874.62, "pos": 5, "before": "麼現在是", "from": "文", "to": "現金為", "after": "王的時候", "source": "git:bc19257"}
 {"start": 879.14, "pos": 23, "before": "預測到烏", "from": "鴉", "to": "俄", "after": "會打戰，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1012.66, "pos": 24, "before": "因為去年", "from": "泰國", "to": "台股", "after": "公司真的", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
+{"start": 1070.58, "pos": 10, "before": "去想要去", "from": "涉涉", "to": "削削", "after": "配息的時", "source": "llm:qwen/qwen3.8-27b", "note": "涉涉→削削 (term)"}
+{"start": 1074.48, "pos": 3, "before": "有時候", "from": "涉涉", "to": "削削", "after": "反被涉涉", "source": "llm:qwen/qwen3.8-27b", "note": "涉涉→削削 (term); 涉涉→削削 (term)"}
+{"start": 1074.48, "pos": 7, "before": "削削反被", "from": "涉涉", "to": "削削", "after": "，就是公", "source": "llm:qwen/qwen3.8-27b", "note": "涉涉→削削 (term); 涉涉→削削 (term)"}
 {"start": 1149.18, "pos": 11, "before": "種想要高", "from": "值", "to": "殖", "after": "利率的，", "source": "qwen:qwen/qwen3.8-27b", "note": "值利率→殖利率"}
 {"start": 1330.93, "pos": 6, "before": "外配兩支", "from": "TOTO的錶", "to": "Tudor", "after": "給你，", "source": "git:bc19257"}
 {"start": 1712.3, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大因為還", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -1,5 +1,7 @@
 {"start": 667.5, "pos": 11, "before": "一個黃金", "from": "格", "to": "葛", "after": "。", "source": "git:a4277a0"}
 {"start": 1311.28, "pos": 4, "before": "類似那種", "from": "Bielberg", "to": "Bill Burr", "after": "去模仿S", "source": "git:a4277a0"}
+{"start": 1349.18, "pos": 8, "before": "應該是在", "from": "Wishbone", "to": "Wistron", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Wishbone→Wistron (company)"}
+{"start": 1350.66, "pos": 1, "before": "在", "from": "Wishbone", "to": "Wistron", "after": "那邊去做", "source": "llm:qwen/qwen3.8-27b", "note": "Wishbone→Wistron (company)"}
 {"start": 1395.7, "pos": 3, "before": "就類似", "from": "Bellburn", "to": "Bill Burr", "after": "模仿St", "source": "git:a4277a0"}
 {"start": 1538.96, "pos": 7, "before": "果你不是", "from": "八折", "to": "霸者", "after": "，", "source": "git:a4277a0"}
 {"start": 1541.14, "pos": 4, "before": "然後什麼", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}

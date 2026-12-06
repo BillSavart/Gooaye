@@ -23,6 +23,7 @@
 {"start": 1975.1, "pos": 8, "before": "的聽眾跟", "from": "Aida", "to": "癌大", "after": "一家平安", "source": "git:d43172a"}
 {"start": 2249.88, "pos": 3, "before": "因為她", "from": "秋口", "to": "Choco", "after": "的東西她", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2925.61, "pos": 12, "before": "OW就是", "from": "Web on Web", "to": "WoW", "after": ",", "source": "git:d43172a"}
+{"start": 2933.63, "pos": 9, "before": "Meta", "from": "嚴禁", "to": "眼鏡", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "Meta嚴禁→Meta眼鏡 (company)"}
 {"start": 2949.67, "pos": 8, "before": "會進展到", "from": "CoreOS L", "to": "CoWoS-L", "after": ",", "source": "git:d43172a"}
 {"start": 2960.11, "pos": 5, "before": "要說跑去", "from": "Spill", "to": "SPIL", "after": "的話，", "source": "git:d43172a"}
 {"start": 2961.33, "pos": 1, "before": "那", "from": "Spill", "to": "SPIL", "after": "的Int", "source": "git:d43172a"}

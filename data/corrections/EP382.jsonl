@@ -7,6 +7,7 @@
 {"start": 822.54, "pos": 3, "before": "它使用", "from": "COWAS", "to": "CoWoS", "after": " L,", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 833.28, "pos": 3, "before": "你看這", "from": "COWAS", "to": "CoWoS", "after": "數量就是", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 848.28, "pos": 7, "before": "你跑去問", "from": "OSET", "to": "OSAT", "after": ",", "source": "git:bc19257"}
+{"start": 1170.22, "pos": 16, "before": "tha ", "from": "Laduk", "to": "LaDuc", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Laduk→LaDuc (proper_noun)"}
 {"start": 1183.98, "pos": 0, "before": "", "from": "一人一人", "to": "YoY", "after": "是下降的", "source": "git:bc19257"}
 {"start": 1215.38, "pos": 10, "before": "TSM的", "from": "加", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1244.6, "pos": 8, "before": "電的這個", "from": "ERROR", "to": "YoY", "after": "是負的，", "source": "git:bc19257"}

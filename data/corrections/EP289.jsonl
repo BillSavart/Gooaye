@@ -14,7 +14,9 @@
 {"start": 1632.18, "pos": 3, "before": "那請問", "from": "來", "to": "癌", "after": "大如果是", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1634.98, "pos": 1, "before": "做", "from": "來", "to": "癌", "after": "大師準行", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1780.94, "pos": 2, "before": "拜託", "from": "挨", "to": "癌", "after": "大唸完", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1852.42, "pos": 7, "before": "大賺的東", "from": "剛", "to": "鋼", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "東剛→東鋼 (company)"}
 {"start": 1854.04, "pos": 13, "before": "的友達穩", "from": "茂", "to": "懋", "after": "", "source": "git:bc19257"}
+{"start": 1882.68, "pos": 9, "before": "訊息放在", "from": "古", "to": "股", "after": "板的AU", "source": "llm:qwen/qwen3.8-27b", "note": "古板→股板 (term)"}
 {"start": 1953.44, "pos": 6, "before": "看到魏哲", "from": "嘉", "to": "家", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 1981.34, "pos": 4, "before": "下面這個", "from": "挨", "to": "癌", "after": "大我大哥", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1985.04, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -25,3 +27,4 @@
 {"start": 2567.88, "pos": 3, "before": "自己帶", "from": "秋口", "to": "Choco", "after": "去司馬庫", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2582.1, "pos": 3, "before": "那你說", "from": "付", "to": "複", "after": "委託也可", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2609.04, "pos": 4, "before": "然後其實", "from": "臺紙", "to": "台指", "after": "如果說你", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
+{"start": 2903.02, "pos": 0, "before": "", "from": "Take", "to": "Tax", "after": " the", "source": "llm:qwen/qwen3.8-27b", "note": "Take the rich→Tax the rich (term)"}

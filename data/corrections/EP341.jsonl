@@ -18,7 +18,9 @@
 {"start": 2453.01, "pos": 7, "before": "是說這個", "from": "揮打", "to": "輝達", "after": "的庫存太", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 2468.53, "pos": 2, "before": "只是", "from": "揮打", "to": "輝達", "after": "他沒有對", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 2477.97, "pos": 1, "before": "那", "from": "揮打", "to": "輝達", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 2480.13, "pos": 7, "before": "的Top", "from": "帶", "to": " die", "after": "做出來，", "source": "llm:qwen/qwen3.8-27b", "note": "Top帶→Top die (term)"}
 {"start": 2483.01, "pos": 6, "before": "經過一個", "from": "COAS", "to": "CoWoS", "after": "封裝，", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS"}
+{"start": 2488.79, "pos": 8, "before": "個Top", "from": "帶", "to": " die", "after": "也是卡在", "source": "llm:qwen/qwen3.8-27b", "note": "Top帶→Top die (term)"}
 {"start": 2518.77, "pos": 4, "before": "那聽習慣", "from": "骨牌", "to": "股癌", "after": "之後再聽", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2523.97, "pos": 3, "before": "胃口被", "from": "AIDA", "to": "癌大", "after": "養大了糟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2525.59, "pos": 6, "before": "說很喜歡", "from": "AIDA", "to": "癌大", "after": "和各位聽", "source": "git:bc19257"}
@@ -28,5 +30,6 @@
 {"start": 2550.89, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股VT3", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2555.43, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託共三", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2771.96, "pos": 1, "before": "得", "from": "骨骸", "to": "股癌", "after": "的患者會", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 2846.62, "pos": 9, "before": "超超上上", "from": "千", "to": "籤", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "超超上上千→超超上上籤 (term)"}
 {"start": 2955.69, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2971.61, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

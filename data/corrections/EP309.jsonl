@@ -13,6 +13,7 @@
 {"start": 1870.99, "pos": 12, "before": "股算是有", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1895.89, "pos": 3, "before": "那對於", "from": "Bitman", "to": "Bitmain", "after": ",", "source": "git:bc19257"}
 {"start": 1896.77, "pos": 8, "before": "大陸他的", "from": "頭", "to": "投", "after": "片量什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1930.29, "pos": 14, "before": "不會超過", "from": "20", "to": "120", "after": "%,", "source": "llm:qwen/qwen3.8-27b", "note": "20%→120% (number)"}
 {"start": 2002.43, "pos": 9, "before": "認為他跟", "from": "王菲", "to": "網飛", "after": "的劇本比", "source": "git:bc19257"}
 {"start": 2018.15, "pos": 1, "before": "像", "from": "王菲", "to": "網飛", "after": "是從高點", "source": "qwen:qwen/qwen3.8-27b", "note": "王菲→網飛"}
 {"start": 2034.01, "pos": 5, "before": "可能除了", "from": "margin code", "to": "Margin Call", "after": ",", "source": "git:bc19257"}

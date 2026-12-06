@@ -15,6 +15,8 @@
 {"start": 2044.99, "pos": 6, "before": "看站回去", "from": "無", "to": "五", "after": "日線時事", "source": "qwen:qwen/qwen3.8-27b", "note": "無日線→五日線"}
 {"start": 2048.27, "pos": 2, "before": "因為", "from": "無", "to": "五", "after": "日線時事", "source": "qwen:qwen/qwen3.8-27b", "note": "無日線→五日線"}
 {"start": 2132.33, "pos": 1, "before": "欸", "from": "猛公", "to": "孟恭", "after": "關於個股", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 2164.43, "pos": 5, "before": "們知道說", "from": "春天", "to": "村田", "after": "有漲價嘛", "source": "llm:qwen/qwen3.8-27b", "note": "春天→村田 (company)"}
+{"start": 2165.69, "pos": 3, "before": "那雖然", "from": "春天", "to": "村田", "after": "漲價，", "source": "llm:qwen/qwen3.8-27b", "note": "春天→村田 (company)"}
 {"start": 2197.95, "pos": 0, "before": "", "from": "8086", "to": "8046", "after": ",", "source": "git:d43172a"}
 {"start": 2209.11, "pos": 5, "before": "者透過法", "from": "輪", "to": "人", "after": "業務去約", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2230.15, "pos": 9, "before": "on用的", "from": "Adaptive", "to": "aiDAPTIV+", "after": "在記憶體", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
@@ -23,6 +25,9 @@
 {"start": 2266.55, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2268.41, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大對於目", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2361.78, "pos": 11, "before": "83安安", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2389.98, "pos": 5, "before": "陣子買了", "from": "戀巨", "to": "鏈鋸", "after": "人的整套", "source": "llm:qwen/qwen3.8-27b", "note": "戀巨人→鏈鋸人 (proper_noun)"}
+{"start": 2404.26, "pos": 0, "before": "", "from": "戀巨", "to": "鏈鋸", "after": "人裡面的", "source": "llm:qwen/qwen3.8-27b", "note": "戀巨人→鏈鋸人 (proper_noun)"}
+{"start": 2417.56, "pos": 9, "before": "人跟我推", "from": "戀巨", "to": "鏈鋸", "after": "人，", "source": "llm:qwen/qwen3.8-27b", "note": "戀巨人→鏈鋸人 (proper_noun)"}
 {"start": 2518.9, "pos": 8, "before": "1月登陸", "from": "新", "to": "興", "after": "櫃，", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 2545.28, "pos": 15, "before": "我自己的", "from": "禁止", "to": "淨值", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
 {"start": 2578.68, "pos": 2, "before": "像是", "from": "SCR", "to": "Astera", "after": " Lab", "source": "git:d43172a"}

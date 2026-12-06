@@ -14,10 +14,12 @@
 {"start": 2072.97, "pos": 3, "before": "那預祝", "from": "矮", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2087.07, "pos": 38, "before": "到，就叫", "from": "Vanchi", "to": "Venchi", "after": "", "source": "git:a4277a0"}
 {"start": 2093.11, "pos": 0, "before": "", "from": "Vanchi", "to": "Venchi", "after": "就吃得到", "source": "git:a4277a0"}
+{"start": 2392.91, "pos": 0, "before": "", "from": "蕭明慧", "to": "小迷妹", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "蕭明慧→小迷妹 (term)"}
 {"start": 2395.99, "pos": 5, "before": "我選我，", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2607.57, "pos": 12, "before": "本面研究", "from": "架頭", "to": "價投", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2683.61, "pos": 19, "before": "有研究的", "from": "架頭", "to": "價投", "after": "，然後就", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 2731.71, "pos": 12, "before": "在IG跟", "from": "FREDZ", "to": "Threads", "after": "上面滑過", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDZ→Threads"}
+{"start": 2766.31, "pos": 20, "before": "為了老黃", "from": "GB100", "to": "GB200", "after": "拼出貨，", "source": "llm:qwen/qwen3.8-27b", "note": "GB100→GB200 (term)"}
 {"start": 2841.25, "pos": 29, "before": "h & ", "from": "Walensky", "to": "Wollensky", "after": "巧遇孟恭", "source": "git:a4277a0"}
 {"start": 2851.41, "pos": 10, "before": "月28號", "from": "商業", "to": "生日", "after": "快樂，不", "source": "git:a4277a0"}
 {"start": 2851.41, "pos": 24, "before": "就只會講", "from": "商業", "to": "生日", "after": "快樂，你", "source": "git:a4277a0"}

@@ -29,6 +29,9 @@
 {"start": 2328.91, "pos": 1, "before": "看", "from": "多拉", "to": "哆啦", "after": "王比較好", "source": "git:bc19257"}
 {"start": 2346.38, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2529.97, "pos": 6, "before": "蘇媽還是", "from": "Jostinger", "to": "Gelsinger", "after": "？", "source": "git:bc19257"}
+{"start": 2605.52, "pos": 9, "before": "PU是用", "from": "EcoStream", "to": "Eagle Stream", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EcoStream→Eagle Stream (term)"}
+{"start": 2611.43, "pos": 13, "before": "些也是用", "from": "EcoStream", "to": "Eagle Stream", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EcoStream→Eagle Stream (term)"}
+{"start": 2621.11, "pos": 15, "before": "tel的", "from": "EcoStream", "to": "Eagle Stream", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EcoStream→Eagle Stream (term)"}
 {"start": 2691.95, "pos": 6, "before": "次講他的", "from": "PCNP", "to": "PC", "after": "不好，", "source": "git:bc19257"}
 {"start": 2921.59, "pos": 11, "before": "在買遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2961.37, "pos": 4, "before": "現在你去", "from": "道格", "to": "大魯閣", "after": "，", "source": "git:bc19257"}

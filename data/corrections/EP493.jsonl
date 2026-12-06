@@ -27,6 +27,7 @@
 {"start": 2005.96, "pos": 14, "before": "去做一些", "from": "臺紙", "to": "台指", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 2162.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大喬五爸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2171.74, "pos": 8, "before": "這邊詢問", "from": "挨", "to": "癌", "after": "大爸爸該", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2275.48, "pos": 7, "before": "要早賣華", "from": "晨", "to": "城", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "華晨→華城 (company)"}
 {"start": 2399.85, "pos": 2, "before": "恩智", "from": "普", "to": "浦", "after": "嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 2400.83, "pos": 2, "before": "恩智", "from": "普", "to": "浦", "after": "應該", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 2412.76, "pos": 6, "before": "聽諾牙跟", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

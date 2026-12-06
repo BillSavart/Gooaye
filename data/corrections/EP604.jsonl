@@ -1,5 +1,8 @@
 {"start": 241.54, "pos": 6, "before": "想到一個", "from": "Takira", "to": "Tequila", "after": "為核心的", "source": "git:d43172a"}
+{"start": 838.82, "pos": 2, "before": "這個", "from": "文", "to": "聞", "after": "泰下面", "source": "llm:qwen/qwen3.8-27b", "note": "文泰→聞泰 (company)"}
+{"start": 839.56, "pos": 4, "before": "有一個金", "from": "基姆", "to": "雞母", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "金基姆→金雞母 (term)"}
 {"start": 861.62, "pos": 3, "before": "根本連", "from": "跨都跨", "to": "Qual 都 Qual ", "after": "不過", "source": "git:d43172a"}
+{"start": 886.82, "pos": 7, "before": "把這個金", "from": "基姆", "to": "雞母", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "金基姆→金雞母 (term)"}
 {"start": 902.44, "pos": 3, "before": "或者廣", "from": "大", "to": "達", "after": "集團做", "source": "qwen:qwen/qwen3.8-27b", "note": "廣大→廣達"}
 {"start": 909.42, "pos": 2, "before": "持有", "from": "Nextperiod", "to": "Nexperia", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Nextperiod→Nexperia"}
 {"start": 1115.34, "pos": 11, "before": "a這邊的", "from": "頭", "to": "投", "after": "片去搶單", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
@@ -7,6 +10,8 @@
 {"start": 1446.68, "pos": 6, "before": "果說他的", "from": "Robotex", "to": "Robotaxi", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1582.8, "pos": 6, "before": "於要看到", "from": "Robotex", "to": "Robotaxi", "after": "要上路", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1585.1, "pos": 0, "before": "", "from": "Cybercap", "to": "Cybercab", "after": "要放量", "source": "qwen:qwen/qwen3.8-27b", "note": "Cybercap→Cybercab"}
+{"start": 1710.0, "pos": 2, "before": "什麼", "from": "斜坡", "to": "諧波", "after": "減速性", "source": "llm:qwen/qwen3.8-27b", "note": "斜坡減速性→諧波減速機 (term)"}
+{"start": 1710.0, "pos": 6, "before": "諧波減速", "from": "性", "to": "機", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "斜坡減速性→諧波減速機 (term)"}
 {"start": 1836.24, "pos": 7, "before": "設定一些", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1958.97, "pos": 11, "before": "PC龍頭", "from": "煙花", "to": "研華", "after": "滑汗的事", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 1958.97, "pos": 13, "before": "龍頭研華", "from": "滑汗", "to": "樺漢", "after": "的事情", "source": "qwen:qwen/qwen3.8-27b", "note": "滑汗→樺漢; 煙花→研華"}
@@ -19,5 +24,10 @@
 {"start": 2482.01, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "應該會看", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 2496.91, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "跟Goo", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 2573.13, "pos": 1, "before": "是", "from": "Entropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Entropic→Anthropic"}
+{"start": 2617.55, "pos": 5, "before": "那個什麼", "from": "FreeStack", "to": "Fluidstack", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "FreeStack→Fluidstack (company)"}
 {"start": 2832.62, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2834.86, "pos": 1, "before": "那", "from": "中", "to": "棕", "after": "二有上過", "source": "llm:qwen/qwen3.8-27b", "note": "中二→棕二 (proper_noun)"}
 {"start": 2839.16, "pos": 2, "before": "如果", "from": "艾", "to": "癌", "after": "大是輕度", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2851.72, "pos": 1, "before": "那", "from": "中", "to": "棕", "after": "二的話", "source": "llm:qwen/qwen3.8-27b", "note": "中二→棕二 (proper_noun)"}
+{"start": 2854.44, "pos": 2, "before": "因為", "from": "中", "to": "棕", "after": "二其實我", "source": "llm:qwen/qwen3.8-27b", "note": "中二→棕二 (proper_noun)"}
+{"start": 2858.78, "pos": 4, "before": "當然這個", "from": "中", "to": "棕", "after": "二廚可能", "source": "llm:qwen/qwen3.8-27b", "note": "中二→棕二 (proper_noun)"}

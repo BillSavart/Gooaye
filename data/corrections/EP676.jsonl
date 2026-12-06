@@ -7,3 +7,4 @@
 {"start": 2240.12, "pos": 15, "before": "會單純用", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 2319.9, "pos": 10, "before": "還是會用", "from": "Cloud", "to": "Claude", "after": "為主，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 2656.98, "pos": 0, "before": "", "from": "炎掉", "to": "研調", "after": "機構跑去", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
+{"start": 2877.36, "pos": 4, "before": "一堆還在", "from": "Block on", "to": "Backlog", "after": "上面，", "source": "llm:qwen/qwen3.8-27b", "note": "Block on→Backlog (term)"}

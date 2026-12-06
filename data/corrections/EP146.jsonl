@@ -1,3 +1,4 @@
+{"start": 111.76, "pos": 49, "before": "00多，", "from": "浴褲", "to": "欲哭", "after": "無淚。", "source": "llm:qwen/qwen3.8-27b", "note": "浴褲無淚→欲哭無淚 (term)"}
 {"start": 676.81, "pos": 4, "before": "就所謂的", "from": "瓶蓋", "to": "蘋概", "after": "股表現也", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 804.83, "pos": 4, "before": "那像是富", "from": "彩", "to": "采", "after": "就是mi", "source": "git:bc19257"}
 {"start": 815.59, "pos": 8, "before": "跟人家玩", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
@@ -5,6 +6,8 @@
 {"start": 848.11, "pos": 4, "before": "康控是做", "from": "升", "to": "聲", "after": "學元件的", "source": "git:bc19257"}
 {"start": 850.89, "pos": 2, "before": "這個", "from": "佳", "to": "嘉", "after": "澤也是我", "source": "git:bc19257"}
 {"start": 1319.78, "pos": 0, "before": "", "from": "Compcast", "to": "Comcast", "after": "他有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "Compcast→Comcast"}
+{"start": 1338.2, "pos": 10, "before": "比方說像", "from": "殷思", "to": "陰屍", "after": "路啦，", "source": "llm:qwen/qwen3.8-27b", "note": "殷思路→陰屍路 (proper_noun)"}
+{"start": 1340.62, "pos": 0, "before": "", "from": "殷思", "to": "陰屍", "after": "路就是他", "source": "llm:qwen/qwen3.8-27b", "note": "殷思路→陰屍路 (proper_noun)"}
 {"start": 1920.4, "pos": 11, "before": "就是使用", "from": "TradingStop", "to": "Trailing Stop", "after": ",", "source": "git:bc19257"}
 {"start": 1928.26, "pos": 4, "before": "比方說我", "from": "TradingStop", "to": "Trailing Stop", "after": "設10%", "source": "qwen:qwen/qwen3.8-27b", "note": "TradingStop→Trailing Stop"}
 {"start": 2088.18, "pos": 6, "before": "說像什麼", "from": "音", "to": "英", "after": "業達，", "source": "git:bc19257"}

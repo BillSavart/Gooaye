@@ -3,6 +3,7 @@
 {"start": 552.41, "pos": 2, "before": "一個", "from": "life", "to": "live", "after": " spa", "source": "git:a4277a0"}
 {"start": 824.91, "pos": 11, "before": "有遲到回", "from": "答", "to": "檔", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1053.05, "pos": 3, "before": "他上的", "from": "臺子騎", "to": "台指期", "after": "的口數是", "source": "git:a4277a0"}
+{"start": 1361.53, "pos": 5, "before": "媽的幹我", "from": "左邊高盤多", "to": "整根大盤倒", "after": "下來給你", "source": "llm:qwen/qwen3.8-27b", "note": "左邊高盤多→整根大盤倒 (term)"}
 {"start": 1598.3, "pos": 4, "before": "或是一些", "from": "付", "to": "複", "after": "委託的錢", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1860.82, "pos": 4, "before": "因為這個", "from": "Robotex", "to": "Robotaxi", "after": "的上限", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1934.22, "pos": 7, "before": "給出一些", "from": "質疑", "to": "指引", "after": "嗎", "source": "git:a4277a0"}

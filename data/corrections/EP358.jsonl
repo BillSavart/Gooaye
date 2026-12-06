@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 21, "before": "由台灣拜", "from": "爾", "to": "耳", "after": "利杜森贊", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
+{"start": 561.96, "pos": 15, "before": "蠻喜歡的", "from": "國語", "to": "股友", "after": "，就是我", "source": "llm:qwen/qwen3.8-27b", "note": "國語→股友 (term)"}
 {"start": 582.45, "pos": 8, "before": "，我遊戲", "from": "網", "to": "王", "after": "卡就跑去", "source": "git:bc19257"}
 {"start": 582.45, "pos": 29, "before": "十個遊戲", "from": "網", "to": "王", "after": "卡，不要", "source": "git:bc19257"}
 {"start": 582.45, "pos": 44, "before": "收藏遊戲", "from": "網", "to": "王", "after": "卡，我還", "source": "git:bc19257"}
@@ -20,6 +21,7 @@
 {"start": 1510.62, "pos": 17, "before": "持他壓榨", "from": "揮打", "to": "輝達", "after": "，不然我", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1515.78, "pos": 9, "before": "該是會被", "from": "揮打", "to": "輝達", "after": "成幹爆，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1528.5, "pos": 6, "before": "效能是比", "from": "揮打", "to": "輝達", "after": "的單卡來", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1568.04, "pos": 21, "before": "象，他的", "from": "RCM", "to": "ROCm", "after": "可能會慢", "source": "llm:qwen/qwen3.8-27b", "note": "RCM→ROCm (term)"}
 {"start": 1571.84, "pos": 2, "before": "吃掉", "from": "揮打", "to": "輝達", "after": "的一個試", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1578.02, "pos": 2, "before": "就是", "from": "揮打", "to": "輝達", "after": "掉試戰的", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1606.7, "pos": 3, "before": "我知道", "from": "揮打", "to": "輝達", "after": "他有很大", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}

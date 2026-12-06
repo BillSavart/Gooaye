@@ -4,6 +4,7 @@
 {"start": 486.24, "pos": 10, "before": "麼寶齡富", "from": "井", "to": "錦", "after": "", "source": "git:bc19257"}
 {"start": 487.72, "pos": 3, "before": "巨油 ", "from": "翼龍", "to": "義隆", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "翼龍→義隆"}
 {"start": 637.84, "pos": 6, "before": "人就像是", "from": "伯恩登治癒文", "to": "捕蚊燈之於蚊", "after": "子", "source": "git:bc19257"}
+{"start": 780.74, "pos": 2, "before": "回來", "from": "東北市", "to": "頂多是", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "東北市→頂多是 (term)"}
 {"start": 894.65, "pos": 3, "before": "像這個", "from": "奧馮", "to": "澳豐基金", "after": "", "source": "git:bc19257"}
 {"start": 970.43, "pos": 5, "before": "個什麼瑞", "from": "幸", "to": "信", "after": "的AT1", "source": "git:bc19257"}
 {"start": 1053.57, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}

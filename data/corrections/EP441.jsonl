@@ -3,6 +3,8 @@
 {"start": 43.86, "pos": 27, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 43.86, "pos": 53, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 187.23, "pos": 47, "before": "走全部的", "from": "CZL", "to": "CCL", "after": "嗎，什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "CZL→CCL"}
+{"start": 187.23, "pos": 40, "before": "說什麼，", "from": "抖三", "to": "斗山", "after": "拿走全部", "source": "llm:qwen/qwen3.8-27b", "note": "抖三→斗山 (company)"}
+{"start": 195.73, "pos": 20, "before": "的，那個", "from": "抖三", "to": "斗山", "after": "只是因為", "source": "llm:qwen/qwen3.8-27b", "note": "抖三→斗山 (company)"}
 {"start": 203.25, "pos": 2, "before": "那個", "from": "CZL", "to": "CCL", "after": "不是說什", "source": "git:bc19257"}
 {"start": 391.19, "pos": 13, "before": "西，什麼", "from": "揮打", "to": "輝達", "after": "，現在要", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 414.01, "pos": 14, "before": "的，到底", "from": "Inferential", "to": "Inferentia", "after": " 3在誰", "source": "git:bc19257"}

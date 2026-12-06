@@ -11,6 +11,7 @@
 {"start": 943.66, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "可能有些", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 947.44, "pos": 3, "before": "才會去", "from": "new tap out", "to": "New Tape-Out", "after": "或NTO", "source": "git:bc19257"}
 {"start": 1012.18, "pos": 10, "before": "ORV3", "from": "的Operon", "to": " 的 Oberon", "after": ",", "source": "git:bc19257"}
+{"start": 1014.08, "pos": 13, "before": "DGX的", "from": "Umbria", "to": "UBB", "after": "板子，", "source": "llm:qwen/qwen3.8-27b", "note": "Umbria→UBB (term)"}
 {"start": 1038.18, "pos": 5, "before": "知道就是", "from": "揮打", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1076.04, "pos": 2, "before": "透過", "from": "Coas-L", "to": "CoWoS-L", "after": "的封裝技", "source": "git:bc19257"}
 {"start": 1078.76, "pos": 6, "before": "02是用", "from": "Coas-S", "to": "CoWoS-S", "after": "的一個封", "source": "git:bc19257"}
@@ -32,6 +33,7 @@
 {"start": 1641.74, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "做到生日", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 1643.78, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1683.76, "pos": 4, "before": "跟天穗之", "from": "孝道", "to": "咲稻", "after": "姬，", "source": "git:bc19257"}
+{"start": 1702.9, "pos": 0, "before": "", "from": "愛孤", "to": "哎咕", "after": "島消失的", "source": "llm:qwen/qwen3.8-27b", "note": "愛孤島→哎咕島 (proper_noun)"}
 {"start": 1730.28, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1731.6, "pos": 9, "before": "大對於微", "from": "星臺子", "to": "型台指", "after": "的看法，", "source": "git:bc19257"}
 {"start": 1731.6, "pos": 4, "before": "一，請問", "from": "愛", "to": "癌", "after": "大對於微", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

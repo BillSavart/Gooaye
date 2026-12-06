@@ -4,6 +4,7 @@
 {"start": 46.52, "pos": 7, "before": "中派請選", "from": "棉", "to": "眠", "after": "豆腐2.", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 55.86, "pos": 13, "before": "E可以享", "from": "棉", "to": "眠", "after": "豆腐芝麻", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 61.56, "pos": 7, "before": "非常推薦", "from": "棉", "to": "眠", "after": "豆腐的床", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
+{"start": 574.6, "pos": 18, "before": "說可能在", "from": "NTMP", "to": "NTM P/E", "after": " Rat", "source": "llm:qwen/qwen3.8-27b", "note": "NTMP Ratio→NTM P/E Ratio (term)"}
 {"start": 646.4, "pos": 9, "before": "行的就是", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON,→Broadcom,; BRAKON→Broadcom; 就是BRAKON,→就是Broadcom,; 就是BRAKON→就是Broadcom; 是BRAKON,→是Broadcom,; 是BRAKON→是Broadcom"}
 {"start": 648.0, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 654.64, "pos": 9, "before": "鏈的一些", "from": "頭", "to": "投", "after": "片生產量", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
@@ -14,6 +15,7 @@
 {"start": 917.29, "pos": 21, "before": "加起來的", "from": "REX", "to": "racks", "after": "數量是非", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
 {"start": 922.67, "pos": 22, "before": "6-7千", "from": "REX", "to": "racks", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
 {"start": 1041.75, "pos": 24, "before": "40G ", "from": "Service", "to": "SerDes", "after": "還有AE", "source": "git:a4277a0"}
+{"start": 1041.75, "pos": 19, "before": "ink跟", "from": "240G", "to": "224G", "after": " Ser", "source": "llm:qwen/qwen3.8-27b", "note": "240G→224G (term)"}
 {"start": 1138.48, "pos": 15, "before": "是像是世", "from": "信", "to": "芯", "after": "或是創意", "source": "qwen:qwen/qwen3.8-27b", "note": "世信→世芯"}
 {"start": 1457.76, "pos": 8, "before": "語QQ做", "from": "愛", "to": "癌", "after": "大的甜點", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1765.98, "pos": 13, "before": "佳選擇龍", "from": "眼", "to": "巖", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖; 龍眼，→龍巖，"}

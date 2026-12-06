@@ -5,6 +5,7 @@
 {"start": 512.64, "pos": 9, "before": "是你去搭", "from": "Fuel", "to": "Fjord", "after": "的渡輪，", "source": "git:bc19257"}
 {"start": 840.06, "pos": 4, "before": "孟恭或是", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 858.04, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "下一代產", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 886.72, "pos": 14, "before": "FIA跟", "from": "紅白", "to": "鴻海", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "紅白→鴻海 (company)"}
 {"start": 1296.88, "pos": 5, "before": "接去採用", "from": "靜默", "to": "浸沒", "after": "式，", "source": "git:bc19257"}
 {"start": 1312.2, "pos": 1, "before": "那", "from": "Single Face跟Two Face", "to": "Single-phase跟Two-phase", "after": "都有人使", "source": "git:bc19257"}
 {"start": 1360.7, "pos": 16, "before": "名詞就是", "from": "Coplate", "to": "Cold Plate", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplate→Cold Plate"}

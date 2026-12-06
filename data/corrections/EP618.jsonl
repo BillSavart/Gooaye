@@ -5,8 +5,11 @@
 {"start": 724.03, "pos": 7, "before": "說會不會", "from": "柏", "to": "博", "after": "通他講了", "source": "qwen:qwen/qwen3.8-27b", "note": "柏通→博通"}
 {"start": 849.17, "pos": 12, "before": "應該就是", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 892.97, "pos": 3, "before": "那這個", "from": "Enthropic", "to": "Anthropic", "after": "去作為G", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 902.55, "pos": 8, "before": "搭配像是", "from": "FleaStack", "to": "Fluidstack", "after": "這樣的一", "source": "llm:qwen/qwen3.8-27b", "note": "FleaStack→Fluidstack (company)"}
+{"start": 905.79, "pos": 8, "before": "是直接用", "from": "Horax", "to": "Whole Rack", "after": " Sol", "source": "llm:qwen/qwen3.8-27b", "note": "Horax→Whole Rack (term)"}
 {"start": 909.37, "pos": 7, "before": "晶片去給", "from": "Enthropic", "to": "Anthropic", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
 {"start": 952.25, "pos": 5, "before": "後去賣給", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 960.85, "pos": 5, "before": "是把整個", "from": "Horax", "to": "Whole Rack", "after": " Sol", "source": "llm:qwen/qwen3.8-27b", "note": "Horax→Whole Rack (term)"}
 {"start": 1020.99, "pos": 2, "before": "就是", "from": "偽", "to": "緯", "after": "創的毛利", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1024.45, "pos": 8, "before": "是受一個", "from": "NVA", "to": "MVA ", "after": "代工費用", "source": "git:d43172a"}
 {"start": 1112.05, "pos": 8, "before": "新公佈的", "from": "IonWare", "to": "Ironwood", "after": "它是寫V", "source": "git:d43172a"}

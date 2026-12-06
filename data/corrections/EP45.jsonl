@@ -13,6 +13,7 @@
 {"start": 1120.05, "pos": 2, "before": "一個", "from": "註冊", "to": "租車", "after": "公司，", "source": "git:bc19257"}
 {"start": 1199.16, "pos": 7, "before": "買的一個", "from": "表弟", "to": "標的", "after": "，", "source": "git:bc19257"}
 {"start": 1200.56, "pos": 7, "before": "買的一個", "from": "表弟", "to": "標的", "after": "，", "source": "git:bc19257"}
+{"start": 1243.42, "pos": 10, "before": "英文叫做", "from": "FANGD", "to": "Fangdd", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "FANGD→Fangdd (company)"}
 {"start": 1253.0, "pos": 4, "before": "就是可能", "from": "蔡基", "to": "菜雞", "after": "本來是想", "source": "git:bc19257"}
 {"start": 1348.4, "pos": 13, "before": "在幹那些", "from": "PM", "to": "屁眼", "after": "小的人嘛", "source": "git:bc19257"}
 {"start": 1362.09, "pos": 8, "before": "子喜歡聽", "from": "古埃", "to": "股癌", "after": "，", "source": "git:bc19257"}
@@ -30,4 +31,6 @@
 {"start": 1884.97, "pos": 0, "before": "", "from": "谷", "to": "股", "after": "癌你可以", "source": "git:bc19257"}
 {"start": 1913.95, "pos": 9, "before": "以回股市", "from": "猜忌", "to": "菜雞", "after": "問題嗎？", "source": "git:bc19257"}
 {"start": 1964.37, "pos": 5, "before": "想請問股", "from": "外大", "to": "癌", "after": "，", "source": "git:bc19257"}
+{"start": 1981.07, "pos": 4, "before": "是智慧佛", "from": "祖", "to": "珠", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "智慧佛祖→智慧佛珠 (term)"}
 {"start": 2050.14, "pos": 3, "before": "我真的", "from": "都沒掉", "to": "快沒電", "after": "了，", "source": "git:bc19257"}
+{"start": 2080.32, "pos": 22, "before": "面的這個", "from": "攝影", "to": "社友", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "攝影→社友 (term)"}

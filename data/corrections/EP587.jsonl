@@ -64,6 +64,8 @@
 {"start": 1856.06, "pos": 3, "before": "或是正", "from": "惡", "to": "二", "after": "在什麼時", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1858.68, "pos": 8, "before": "拿一些正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1862.0, "pos": 10, "before": "拿一些正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 2004.99, "pos": 9, "before": "的名字是", "from": "Kelocidrus", "to": "Calocedrus", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Kelocidrus→Calocedrus (proper_noun)"}
+{"start": 2010.01, "pos": 2, "before": "就是", "from": "Kelocidrus", "to": "Calocedrus", "after": " VC,", "source": "llm:qwen/qwen3.8-27b", "note": "Kelocidrus→Calocedrus (proper_noun)"}
 {"start": 2127.73, "pos": 0, "before": "", "from": "骨牌", "to": "股癌", "after": "大一級棒", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2128.61, "pos": 2, "before": "抱歉", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2293.36, "pos": 5, "before": "們去外帶", "from": "頂颱風", "to": "鼎泰豐", "after": "，", "source": "git:a4277a0"}

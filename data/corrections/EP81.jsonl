@@ -19,6 +19,7 @@
 {"start": 1240.75, "pos": 17, "before": "一家叫做", "from": "金", "to": "晶", "after": "科能源的", "source": "git:bc19257"}
 {"start": 1245.71, "pos": 0, "before": "", "from": "Ginkgo Solar", "to": "JinkoSolar", "after": ",", "source": "git:bc19257"}
 {"start": 1259.97, "pos": 12, "before": "大概12", "from": "萬", "to": " 塊", "after": "，", "source": "git:bc19257"}
+{"start": 1320.31, "pos": 0, "before": "", "from": "Macon", "to": "Ackman", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Macon→Ackman (company)"}
 {"start": 1331.19, "pos": 0, "before": "", "from": "Hylian", "to": "Hyliion", "after": "是有被成", "source": "qwen:qwen/qwen3.8-27b", "note": "Hylian→Hyliion"}
 {"start": 1361.97, "pos": 0, "before": "", "from": "Hylian", "to": "Hyliion", "after": "的關鍵技", "source": "qwen:qwen/qwen3.8-27b", "note": "Hylian→Hyliion"}
 {"start": 1413.87, "pos": 7, "before": "na還幫", "from": "Hylian", "to": "Hyliion", "after": "的全動力", "source": "qwen:qwen/qwen3.8-27b", "note": "Hylian→Hyliion"}

@@ -1,6 +1,8 @@
 {"start": 713.33, "pos": 5, "before": "台灣的跟", "from": "Cube", "to": "Q布", "after": "相關的公", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 739.01, "pos": 6, "before": "意到像漢", "from": "堂", "to": "唐", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 762.19, "pos": 2, "before": "這個", "from": "CPU", "to": "CPO", "after": "會不會對", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 796.55, "pos": 1, "before": "那", "from": "Eton", "to": "Eaton", "after": "也是整個", "source": "llm:qwen/qwen3.8-27b", "note": "Eton→Eaton (company)"}
+{"start": 798.35, "pos": 1, "before": "那", "from": "Eton", "to": "Eaton", "after": "在過去也", "source": "llm:qwen/qwen3.8-27b", "note": "Eton→Eaton (company)"}
 {"start": 860.51, "pos": 3, "before": "這個是", "from": "店主", "to": "電阻", "after": "的。", "source": "qwen:qwen/qwen3.8-27b", "note": "店主→電阻"}
 {"start": 861.71, "pos": 0, "before": "", "from": "店主", "to": "電阻", "after": "的漲價信", "source": "qwen:qwen/qwen3.8-27b", "note": "店主→電阻"}
 {"start": 868.79, "pos": 0, "before": "", "from": "店主", "to": "電阻", "after": "是還好。", "source": "qwen:qwen/qwen3.8-27b", "note": "店主→電阻"}
@@ -8,7 +10,13 @@
 {"start": 914.28, "pos": 9, "before": "看到一些", "from": "店主", "to": "電阻", "after": "的漲價。", "source": "qwen:qwen/qwen3.8-27b", "note": "店主→電阻"}
 {"start": 990.3, "pos": 0, "before": "", "from": "Cube", "to": "Q布", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 1100.24, "pos": 1, "before": "像", "from": "Bear", "to": "Vera", "after": " Rub", "source": "git:d43172a"}
+{"start": 1329.04, "pos": 3, "before": "它還是", "from": "Cbase", "to": "Seat-based", "after": "的東西，", "source": "llm:qwen/qwen3.8-27b", "note": "Cbase→Seat-based (term)"}
+{"start": 1337.08, "pos": 6, "before": "果說你是", "from": "Cbase", "to": "Seat-based", "after": "的東西，", "source": "llm:qwen/qwen3.8-27b", "note": "Cbase→Seat-based (term)"}
 {"start": 1371.26, "pos": 2, "before": "其實", "from": "Enthropic", "to": "Anthropic", "after": "它的營收", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1560.47, "pos": 6, "before": "都會講說", "from": "Resolve", "to": "Result", "after": " bas", "source": "llm:qwen/qwen3.8-27b", "note": "Resolve→Result (term)"}
+{"start": 1561.83, "pos": 4, "before": "可是這個", "from": "Resolve", "to": "Result", "after": "大家願意", "source": "llm:qwen/qwen3.8-27b", "note": "Resolve→Result (term)"}
+{"start": 1564.03, "pos": 2, "before": "這個", "from": "Resolve", "to": "Result", "after": "會不會是", "source": "llm:qwen/qwen3.8-27b", "note": "Resolve→Result (term)"}
+{"start": 1566.71, "pos": 8, "before": "你變成是", "from": "Resolve", "to": "Result", "after": " bas", "source": "llm:qwen/qwen3.8-27b", "note": "Resolve→Result (term)"}
 {"start": 1756.46, "pos": 1, "before": "孟", "from": "宗", "to": "恭", "after": "大大您好", "source": "git:d43172a"}
 {"start": 1791.7, "pos": 2, "before": "拜託", "from": "AIDA", "to": "癌大", "after": "永遠都要", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1889.77, "pos": 1, "before": "在", "from": "FREDZ", "to": "Threads", "after": "上面看到", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDZ→Threads"}

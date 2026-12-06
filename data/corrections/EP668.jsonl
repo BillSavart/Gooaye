@@ -29,6 +29,7 @@
 {"start": 1946.35, "pos": 3, "before": "那種股", "from": "息", "to": "期", "after": "槓最大，", "source": "git:d43172a"}
 {"start": 1946.35, "pos": 15, "before": "一大堆股", "from": "息", "to": "期", "after": "", "source": "git:d43172a"}
 {"start": 2065.75, "pos": 5, "before": "或是用跟", "from": "秋口", "to": "Choco", "after": "的聲音祝", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2123.17, "pos": 6, "before": "知道孟恭", "from": "Chika", "to": "Choco", "after": "的腳趾頭", "source": "llm:qwen/qwen3.8-27b", "note": "Chika→Choco (proper_noun)"}
 {"start": 2193.43, "pos": 4, "before": "一直看到", "from": "Frez", "to": "Threads", "after": "有人在謝", "source": "git:d43172a"}
 {"start": 2193.43, "pos": 18, "before": "謝謝你講", "from": "Marvel", "to": "Marvell", "after": "跟被動零", "source": "git:d43172a"}
 {"start": 2193.43, "pos": 28, "before": "l跟被動", "from": "零", "to": "元", "after": "件什麼的", "source": "git:d43172a"}
@@ -37,3 +38,4 @@
 {"start": 2335.17, "pos": 9, "before": "人就是拿", "from": "槍跟敗", "to": "香跟拜", "after": "的，啊拿", "source": "git:d43172a"}
 {"start": 2335.17, "pos": 16, "before": "的，啊拿", "from": "槍跟敗", "to": "香跟拜", "after": "的", "source": "git:d43172a"}
 {"start": 2337.91, "pos": 8, "before": "哪一個拿", "from": "槍跟敗", "to": "香跟拜", "after": "的最後面", "source": "git:d43172a"}
+{"start": 2365.69, "pos": 16, "before": "，歡迎來", "from": "素宰", "to": "樹仔", "after": "下農場走", "source": "llm:qwen/qwen3.8-27b", "note": "素宰下→樹仔下 (proper_noun)"}

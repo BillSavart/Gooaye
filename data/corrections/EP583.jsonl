@@ -4,16 +4,20 @@
 {"start": 55.12, "pos": 19, "before": "真心大推", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 58.68, "pos": 22, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "下載AP", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
 {"start": 62.5, "pos": 14, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "就能享有", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
+{"start": 67.26, "pos": 10, "before": "大家介紹", "from": "蕭南", "to": "肖楠", "after": "資本山山", "source": "llm:qwen/qwen3.8-27b", "note": "蕭南資本→肖楠資本 (company)"}
+{"start": 165.02, "pos": 8, "before": "開始這個", "from": "蕭南", "to": "肖楠", "after": "資本公佈", "source": "llm:qwen/qwen3.8-27b", "note": "蕭南資本→肖楠資本 (company)"}
 {"start": 241.13, "pos": 9, "before": "mily", "from": "", "to": ",", "after": " Fri", "source": "git:a4277a0"}
 {"start": 241.13, "pos": 18, "before": "ends", "from": "", "to": ",", "after": " and", "source": "git:a4277a0"}
 {"start": 241.13, "pos": 24, "before": "and ", "from": "Foo", "to": "Fools", "after": "", "source": "git:a4277a0"}
 {"start": 461.07, "pos": 4, "before": "然後我懂", "from": "刺激", "to": "次級", "after": "市場的股", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 886.48, "pos": 13, "before": "戲的紅眼", "from": "鹿", "to": "露", "after": "比", "source": "git:a4277a0"}
+{"start": 900.5, "pos": 7, "before": "個團隊本", "from": "期", "to": "氣", "after": "遊戲的N", "source": "llm:qwen/qwen3.8-27b", "note": "本期遊戲→本氣遊戲 (company)"}
 {"start": 1319.24, "pos": 9, "before": "有聊到像", "from": "Andrew", "to": "Anduril", "after": "來台灣之", "source": "git:a4277a0"}
 {"start": 1328.82, "pos": 0, "before": "", "from": "Co-op", "to": "CoWoP", "after": "的題材也", "source": "git:a4277a0"}
 {"start": 1409.26, "pos": 7, "before": "然就是像", "from": "Cradle", "to": "Credo", "after": "", "source": "git:a4277a0"}
 {"start": 1410.92, "pos": 7, "before": "者是這個", "from": "Asteria", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 1445.32, "pos": 13, "before": "m可能在", "from": "CPU", "to": "CPO", "after": "的投入", "source": "git:a4277a0"}
+{"start": 1459.7, "pos": 5, "before": "把更多的", "from": "Diarex", "to": "Dies", "after": "把它弄在", "source": "llm:qwen/qwen3.8-27b", "note": "Diarex→Dies (term)"}
 {"start": 1484.08, "pos": 4, "before": "因為最近", "from": "CPU", "to": "CPO", "after": "就是", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1492.4, "pos": 2, "before": "其實", "from": "CPU", "to": "CPO", "after": "是一個比", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1502.7, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "其實就算", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -31,6 +35,9 @@
 {"start": 1963.24, "pos": 0, "before": "", "from": "骨骸", "to": "股癌", "after": "身體健康", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2063.58, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2079.58, "pos": 2, "before": "看到", "from": "愛", "to": "癌", "after": "大跟小島", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2175.32, "pos": 2, "before": "大寶", "from": "新", "to": "心", "after": "室中格缺", "source": "llm:qwen/qwen3.8-27b", "note": "新室中格→心室中隔 (term)"}
+{"start": 2175.32, "pos": 5, "before": "寶心室中", "from": "格", "to": "隔", "after": "缺損", "source": "llm:qwen/qwen3.8-27b", "note": "新室中格→心室中隔 (term)"}
+{"start": 2178.02, "pos": 2, "before": "二寶", "from": "新樓", "to": "心漏", "after": "管", "source": "llm:qwen/qwen3.8-27b", "note": "新樓管→心漏管 (term)"}
 {"start": 2392.95, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "有說過", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2402.93, "pos": 5, "before": "來這就是", "from": "Ida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2414.09, "pos": 2, "before": "哪天", "from": "Ida", "to": "癌大", "after": "不講了", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

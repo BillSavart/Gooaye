@@ -15,6 +15,8 @@
 {"start": 904.67, "pos": 12, "before": "接把我的", "from": "銷扣", "to": "Sell Call", "after": "的部位回", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 911.21, "pos": 3, "before": "就是說", "from": "臺子", "to": "台指", "after": "期待搭配", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 914.77, "pos": 10, "before": "臺配4口", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
+{"start": 1107.78, "pos": 0, "before": "", "from": "N31", "to": "N3E", "after": "他們覺得", "source": "llm:qwen/qwen3.8-27b", "note": "N31→N3E (term)"}
+{"start": 1124.76, "pos": 0, "before": "", "from": "N31", "to": "N3E", "after": "應該是下", "source": "llm:qwen/qwen3.8-27b", "note": "N31→N3E (term)"}
 {"start": 1340.29, "pos": 12, "before": "e或者是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1343.11, "pos": 2, "before": "但是", "from": "Marvel", "to": "Marvell", "after": "現在也是", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1410.67, "pos": 8, "before": "波的小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}

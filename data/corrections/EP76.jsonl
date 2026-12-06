@@ -6,6 +6,7 @@
 {"start": 198.99, "pos": 157, "before": "啦，那邱", "from": "薇潔", "to": "威傑", "after": "本人很小", "source": "git:bc19257"}
 {"start": 318.99, "pos": 132, "before": "其實他在", "from": "201913", "to": "2019 E3", "after": "的時候他", "source": "git:bc19257"}
 {"start": 406.53, "pos": 113, "before": "的遊戲，", "from": "Other Scroll", "to": "The Elder Scrolls", "after": ",Fal", "source": "git:bc19257"}
+{"start": 466.53, "pos": 61, "before": "y，就是", "from": "SME", "to": "SIE", "after": "，所以這", "source": "llm:qwen/qwen3.8-27b", "note": "SME→SIE (company)"}
 {"start": 527.51, "pos": 56, "before": "，我有在", "from": "古來", "to": "股癌", "after": "的Tel", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 646.51, "pos": 62, "before": "英國的-", "from": "1100", "to": "FTSE 100", "after": "是直接跌", "source": "git:bc19257"}
 {"start": 646.51, "pos": 81, "before": "，然後-", "from": "", "to": "FTSE ", "after": "250好", "source": "git:bc19257"}
@@ -19,6 +20,7 @@
 {"start": 1493.98, "pos": 8, "before": "解的是，", "from": "挨", "to": "癌", "after": "大家也是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1573.81, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "的無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1580.75, "pos": 3, "before": "想請教", "from": "AIDA", "to": "癌大", "after": "一個問題", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1595.17, "pos": 15, "before": "全部轉成", "from": "ETL翻", "to": "ETF", "after": "股票嗎？", "source": "llm:qwen/qwen3.8-27b", "note": "ETL翻→ETF (term)"}
 {"start": 1599.39, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "，祝福生", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1881.92, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1907.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -5,6 +5,7 @@
 {"start": 47.04, "pos": 6, "before": "你用的是", "from": "Sally", "to": "Saily", "after": "超級方案", "source": "git:d43172a"}
 {"start": 56.72, "pos": 5, "before": "在要下載", "from": "Sally", "to": "Saily", "after": " APP", "source": "git:d43172a"}
 {"start": 75.4, "pos": 29, "before": "說像去大", "from": "陸格", "to": "魯閣", "after": "打擊訓練", "source": "qwen:qwen/qwen3.8-27b", "note": "大陸格→大魯閣"}
+{"start": 578.05, "pos": 7, "before": "西你去鎖", "from": "掌亭", "to": "漲停", "after": "隔天已經", "source": "llm:qwen/qwen3.8-27b", "note": "鎖掌亭→鎖漲停 (term)"}
 {"start": 698.51, "pos": 2, "before": "就是", "from": "MetaMuse", "to": "Meta Muse", "after": "。", "source": "git:d43172a"}
 {"start": 813.69, "pos": 7, "before": "就會跑到", "from": "1.21", "to": "1.2 億", "after": "去。", "source": "git:d43172a"}
 {"start": 821.65, "pos": 5, "before": "Meta", "from": "的MUSE", "to": " 的 Muse", "after": "在市場上", "source": "git:d43172a"}
@@ -20,6 +21,7 @@
 {"start": 1452.6, "pos": 7, "before": "是在使用", "from": "CPU", "to": "CPO", "after": "的話。", "source": "git:d43172a"}
 {"start": 1459.94, "pos": 3, "before": "就是在", "from": "CPU", "to": "CPO", "after": "已經放出", "source": "git:d43172a"}
 {"start": 1462.24, "pos": 3, "before": "但是在", "from": "CPU", "to": "CPO", "after": "出來之前", "source": "git:d43172a"}
+{"start": 1495.24, "pos": 3, "before": "那一些", "from": "臺積", "to": "台系", "after": "廠商。", "source": "llm:qwen/qwen3.8-27b", "note": "臺積→台系 (term)"}
 {"start": 1518.28, "pos": 2, "before": "像是", "from": "CPU", "to": "CPO", "after": "的話。", "source": "git:d43172a"}
 {"start": 1579.24, "pos": 7, "before": "天是走到", "from": "CPU", "to": "CPO", "after": "或是說L", "source": "git:d43172a"}
 {"start": 1579.24, "pos": 13, "before": "O或是說", "from": "LPU", "to": "LPO", "after": "的話。", "source": "git:d43172a"}

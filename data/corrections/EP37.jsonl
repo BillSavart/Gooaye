@@ -1,10 +1,14 @@
 {"start": 253.03, "pos": 75, "before": "Kobo", "from": "古埃", "to": "股癌", "after": "，K-O", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 253.03, "pos": 102, "before": "Kobo", "from": "古埃", "to": "股癌", "after": "，那這三", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 284.03, "pos": 141, "before": "了一個說", "from": "古埃", "to": "股癌", "after": "評論台積", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 284.03, "pos": 78, "before": "去說明在", "from": "PTD", "to": "PTT", "after": "上面發生", "source": "llm:qwen/qwen3.8-27b", "note": "PTD→PTT (term)"}
+{"start": 437.61, "pos": 9, "before": "那種開訂", "from": "員", "to": "閱", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "開訂員→開訂閱 (term)"}
+{"start": 439.27, "pos": 4, "before": "很多開訂", "from": "員", "to": "閱", "after": "那種妖魔", "source": "llm:qwen/qwen3.8-27b", "note": "開訂員→開訂閱 (term)"}
 {"start": 875.71, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "我們到底", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1299.96, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "就是把很", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1648.49, "pos": 2, "before": "他說", "from": "古埃", "to": "股癌", "after": "您好", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2053.45, "pos": 3, "before": "想請問", "from": "古埃", "to": "股癌", "after": "大大", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2087.95, "pos": 2, "before": "就是", "from": "給供", "to": "假空", "after": "的", "source": "llm:qwen/qwen3.8-27b", "note": "給供的→假空的 (term)"}
 {"start": 2126.9, "pos": 2, "before": "中原", "from": "大壽", "to": "教授", "after": "", "source": "git:bc19257"}
 {"start": 2192.8, "pos": 3, "before": "不知道", "from": "古來", "to": "股癌", "after": "大大", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2340.24, "pos": 2, "before": "什麼", "from": "HyperCloud", "to": "HyperX Cloud", "after": "", "source": "git:bc19257"}

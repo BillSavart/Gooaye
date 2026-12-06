@@ -1,6 +1,8 @@
 {"start": 651.11, "pos": 2, "before": "或是", "from": "Percy Squire", "to": "Pershing Square", "after": "的", "source": "git:bc19257"}
 {"start": 662.27, "pos": 2, "before": "就是", "from": "Winkelvoss", "to": "Winklevoss", "after": "兄弟", "source": "git:bc19257"}
 {"start": 710.63, "pos": 0, "before": "", "from": "Harvard", "to": "Howard", "after": " Mar", "source": "git:bc19257"}
+{"start": 1024.06, "pos": 7, "before": "摸到大概", "from": "100", "to": "1000", "after": "億美元左", "source": "llm:qwen/qwen3.8-27b", "note": "100億美元→1000億美元 (number)"}
+{"start": 1027.14, "pos": 1, "before": "那", "from": "100", "to": "1000", "after": "億美元其", "source": "llm:qwen/qwen3.8-27b", "note": "100億美元→1000億美元 (number)"}
 {"start": 1060.5, "pos": 1, "before": "那", "from": "T.com", "to": "Trip.com", "after": "交易到T", "source": "qwen:qwen/qwen3.8-27b", "note": "T.com→Trip.com"}
 {"start": 1349.03, "pos": 4, "before": "或甚至是", "from": "T.com", "to": "Trip.com", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "T.com→Trip.com"}
 {"start": 1470.57, "pos": 0, "before": "", "from": "HLTE", "to": "Hilton", "after": "集團", "source": "git:bc19257"}

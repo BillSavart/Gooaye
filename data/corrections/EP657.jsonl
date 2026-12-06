@@ -19,6 +19,7 @@
 {"start": 1014.23, "pos": 12, "before": "是如果你", "from": "Eme", "to": "EMIB", "after": "產出來的", "source": "git:d43172a"}
 {"start": 1076.01, "pos": 6, "before": "如果出現", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 1264.27, "pos": 7, "before": "給我一個", "from": "Agenti", "to": "Agentic", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Agenti AI→Agentic"}
+{"start": 1746.79, "pos": 12, "before": "東京吃入", "from": "路", "to": "鹿", "after": "的那個男", "source": "llm:qwen/qwen3.8-27b", "note": "吃入路→吃入鹿 (proper_noun)"}
 {"start": 1890.31, "pos": 11, "before": "050跟", "from": "00608", "to": "006208", "after": "跟VOO", "source": "git:d43172a"}
 {"start": 2023.55, "pos": 9, "before": "下最新的", "from": "Ken", "to": "Kanye", "after": " Wes", "source": "git:d43172a"}
 {"start": 2476.81, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

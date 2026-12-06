@@ -4,10 +4,13 @@
 {"start": 811.31, "pos": 4, "before": "因為這個", "from": "Kager", "to": "CAGR", "after": "就是可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 個Kager→個CAGR"}
 {"start": 875.75, "pos": 27, "before": "也去買了", "from": "偽", "to": "緯", "after": "創力。", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 879.95, "pos": 7, "before": "個台灣的", "from": "偽", "to": "緯", "after": "創，是在", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 892.43, "pos": 71, "before": "外一個是", "from": "JBL", "to": "Jabil", "after": "，這三家", "source": "llm:qwen/qwen3.8-27b", "note": "JBL→Jabil (company)"}
+{"start": 905.05, "pos": 0, "before": "", "from": "JBL", "to": "Jabil", "after": "是因為他", "source": "llm:qwen/qwen3.8-27b", "note": "JBL→Jabil (company)"}
 {"start": 947.15, "pos": 35, "before": "東西，用", "from": "4P", "to": "Forward P/E", "after": "一看，反", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 1153.79, "pos": 21, "before": "可能就是", "from": "星星", "to": "欣興", "after": "跟金像電", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 1159.65, "pos": 1, "before": "那", "from": "星星", "to": "欣興", "after": "的話，現", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 1164.07, "pos": 13, "before": "去的IC", "from": "宅版", "to": "載板", "after": "三雄現在", "source": "qwen:qwen/qwen3.8-27b", "note": "宅版→載板"}
+{"start": 1394.69, "pos": 7, "before": "過去的波", "from": "安", "to": "灣", "after": "危機差不", "source": "llm:qwen/qwen3.8-27b", "note": "波安危機→波灣危機 (term)"}
 {"start": 1725.06, "pos": 2, "before": "被動", "from": "原", "to": "元", "after": "件也就差", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 1834.86, "pos": 12, "before": "人在買的", "from": "季家", "to": "技嘉", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "季家→技嘉"}
 {"start": 1837.2, "pos": 6, "before": "在買他的", "from": "季缸", "to": "技鋼", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "季缸→技鋼"}
@@ -22,6 +25,9 @@
 {"start": 1853.38, "pos": 9, "before": "只能夠買", "from": "季家", "to": "技嘉", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "季家→技嘉"}
 {"start": 1861.74, "pos": 2, "before": "就是", "from": "微影", "to": "緯穎", "after": "要上的時", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1863.48, "pos": 1, "before": "那", "from": "偽", "to": "緯", "after": "創是有放", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1880.38, "pos": 4, "before": "後來跟展", "from": "惠", "to": "匯", "after": "並，", "source": "llm:qwen/qwen3.8-27b", "note": "展惠→展匯 (company)"}
+{"start": 1881.46, "pos": 2, "before": "那展", "from": "惠", "to": "匯", "after": "現在就拆", "source": "llm:qwen/qwen3.8-27b", "note": "展惠→展匯 (company)"}
+{"start": 1887.94, "pos": 5, "before": "要做那個", "from": "AID", "to": "AI低", "after": "功率的晶", "source": "llm:qwen/qwen3.8-27b", "note": "AID→AI低 (term)"}
 {"start": 2134.24, "pos": 4, "before": "下面這個", "from": "挨", "to": "癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2137.64, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2149.24, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大會想把", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

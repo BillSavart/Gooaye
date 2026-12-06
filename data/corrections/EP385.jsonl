@@ -27,6 +27,7 @@
 {"start": 2719.54, "pos": 6, "before": "似說那個", "from": "臺辦", "to": "台半", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺辦→台半"}
 {"start": 2821.36, "pos": 4, "before": "他說請問", "from": "愛", "to": "癌", "after": "大基本面", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2824.36, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大台股0", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2826.34, "pos": 5, "before": "終標的是", "from": "BXIIBBLTIND", "to": "BBIIBBLTIND", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "BXIIBBLTIND→BBIIBBLTIND (ticker)"}
 {"start": 2830.5, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大這個標", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2844.26, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2852.32, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大有股票", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

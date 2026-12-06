@@ -22,6 +22,7 @@
 {"start": 1553.42, "pos": 6, "before": "有差不多", "from": "Meetings", "to": "mid-teens", "after": "的一個衰", "source": "git:bc19257"}
 {"start": 1710.14, "pos": 5, "before": "後一個自", "from": "正式", "to": "證", "after": "預言", "source": "git:bc19257"}
 {"start": 1872.89, "pos": 6, "before": "直忠實聽", "from": "海", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1883.25, "pos": 2, "before": "像是", "from": "臺尼亞尼", "to": "台泥、亞泥", "after": "聯茂", "source": "llm:qwen/qwen3.8-27b", "note": "臺尼亞尼→台泥、亞泥 (company)"}
 {"start": 1892.99, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大這種職", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1899.17, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大好人一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2420.77, "pos": 0, "before": "", "from": "除序", "to": "儲蓄", "after": "險", "source": "git:bc19257"}

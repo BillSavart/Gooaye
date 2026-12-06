@@ -2,6 +2,7 @@
 {"start": 378.48, "pos": 0, "before": "", "from": "去給予", "to": "集雨水", "after": "的一些設", "source": "git:bc19257"}
 {"start": 847.9, "pos": 27, "before": "去看一下", "from": "Harmux", "to": "Howard Marks", "after": "他最新的", "source": "qwen:qwen/qwen3.8-27b", "note": "Harmux→Howard Marks"}
 {"start": 927.36, "pos": 7, "before": "三個月的", "from": "Trading", "to": "Trailing", "after": " Bas", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1175.13, "pos": 11, "before": "定，像日", "from": "揚", "to": "央", "after": "現在正在", "source": "llm:qwen/qwen3.8-27b", "note": "日揚→日央 (term)"}
 {"start": 1621.17, "pos": 10, "before": "如果這個", "from": "CRS", "to": "CLS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CRS→CLS"}
 {"start": 1646.19, "pos": 2, "before": "美超", "from": "尾", "to": "微", "after": "大家對他", "source": "qwen:qwen/qwen3.8-27b", "note": "美超尾→美超微; 超尾→超微"}
 {"start": 1687.87, "pos": 0, "before": "", "from": "微影", "to": "緯穎", "after": "這邊去做", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
@@ -10,6 +11,7 @@
 {"start": 1696.97, "pos": 21, "before": "嬉笑入罵", "from": "微影", "to": "緯穎", "after": "嘛那沒關", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1696.97, "pos": 28, "before": "那沒關係", "from": "微影", "to": "緯穎", "after": "的這個營", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1715.49, "pos": 12, "before": "去看一下", "from": "微影", "to": "緯穎", "after": "的營收就", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 2020.53, "pos": 21, "before": "就要抓大", "from": "於", "to": "魚", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "抓大於→抓大魚 (term)"}
 {"start": 2071.87, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好想", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2138.43, "pos": 0, "before": "", "from": "P1", "to": "P/E", "after": "潮到一個", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 2464.74, "pos": 12, "before": "樂好男啊", "from": "挨", "to": "癌", "after": "大你好小", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

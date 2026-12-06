@@ -2,8 +2,10 @@
 {"start": 0.0, "pos": 42, "before": "拉珍選 ", "from": "Polar's", "to": "Paula's", "after": " Cho", "source": "git:bc19257"}
 {"start": 144.2, "pos": 13, "before": "屬折扣碼", "from": "goay120", "to": "gooaye120", "after": "，就可以", "source": "git:bc19257"}
 {"start": 317.78, "pos": 9, "before": "的像是張", "from": "嘉", "to": "家", "after": "倫跟李奕", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
+{"start": 333.3, "pos": 10, "before": "想說就連", "from": "維裡", "to": "韋禮", "after": "安來這邊", "source": "llm:qwen/qwen3.8-27b", "note": "維裡安→韋禮安 (proper_noun)"}
 {"start": 356.66, "pos": 6, "before": "因為聽了", "from": "古來", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 362.44, "pos": 6, "before": "因為聽了", "from": "古來", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 406.06, "pos": 8, "before": "當初在買", "from": "CDNS", "to": "CDNs", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "CDNS→CDNs (term)"}
 {"start": 544.2, "pos": 5, "before": "我早上去", "from": "泛起肥", "to": "范琪斐", "after": "的節目錄", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐; 泛起肥的→范琪斐的"}
 {"start": 551.34, "pos": 3, "before": "那其實", "from": "泛起肥", "to": "范琪斐", "after": "對我也一", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
 {"start": 558.2, "pos": 4, "before": "因為其實", "from": "泛起肥", "to": "范琪斐", "after": "是偏民主", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}

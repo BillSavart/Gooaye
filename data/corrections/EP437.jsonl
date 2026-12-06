@@ -1,3 +1,6 @@
+{"start": 687.48, "pos": 0, "before": "", "from": "怪物", "to": "關鍵", "after": "的鐵幣沒", "source": "llm:qwen/qwen3.8-27b", "note": "怪物的鐵幣→關鍵的鐵壁 (term)"}
+{"start": 687.48, "pos": 4, "before": "關鍵的鐵", "from": "幣", "to": "壁", "after": "沒有破的", "source": "llm:qwen/qwen3.8-27b", "note": "怪物的鐵幣→關鍵的鐵壁 (term)"}
+{"start": 1270.24, "pos": 16, "before": "成一樣是", "from": "80", "to": "8顆", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "80→8顆 (number)"}
 {"start": 1284.3, "pos": 22, "before": "垂直式的", "from": "RAC", "to": "Rack", "after": "架構，", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 1300.58, "pos": 20, "before": "式的水冷", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 1376.0, "pos": 2, "before": "就是", "from": "Vertib", "to": "Vertiv", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "Vertib→Vertiv"}
@@ -15,6 +18,7 @@
 {"start": 2455.64, "pos": 3, "before": "華通跟", "from": "耀", "to": "燿", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 2457.3, "pos": 5, "before": "再來可能", "from": "聖達克", "to": "昇達科", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聖達克→昇達科"}
 {"start": 2472.74, "pos": 2, "before": "孟恭", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2488.28, "pos": 0, "before": "", "from": "檳榔", "to": "品項", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "檳榔→品項 (term)"}
 {"start": 2505.54, "pos": 0, "before": "", "from": "林", "to": "凌", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}
 {"start": 2529.04, "pos": 7, "before": "們廣義的", "from": "AGE", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 2532.58, "pos": 3, "before": "這都是", "from": "AGE", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
@@ -22,3 +26,4 @@
 {"start": 2597.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2636.47, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2648.67, "pos": 4, "before": "這種心態", "from": "挨", "to": "癌", "after": "大曾經有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2901.7, "pos": 4, "before": "所以我就", "from": "解罵", "to": "減碼", "after": "了，", "source": "llm:qwen/qwen3.8-27b", "note": "解罵→減碼 (term)"}

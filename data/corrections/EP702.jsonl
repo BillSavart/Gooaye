@@ -1,9 +1,12 @@
 {"start": 177.0, "pos": 53, "before": "遊，那種", "from": "泥雞", "to": "妮姬", "after": "，每次要", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}
 {"start": 565.23, "pos": 4, "before": "那最近在", "from": "Fres", "to": "Threads", "after": "上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "Fres→Threads"}
+{"start": 1184.75, "pos": 9, "before": "講說什麼", "from": "稀", "to": "洗", "after": "產地嗎，", "source": "llm:qwen/qwen3.8-27b", "note": "稀產地→洗產地 (term)"}
+{"start": 1409.53, "pos": 0, "before": "", "from": "黑色原", "to": "雷射元", "after": "件，", "source": "llm:qwen/qwen3.8-27b", "note": "黑色原件→雷射元件 (term)"}
 {"start": 1425.07, "pos": 4, "before": "像是可能", "from": "BRACOM", "to": "Broadcom", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1429.85, "pos": 5, "before": "後或者說", "from": "SAMTECH", "to": "Semtech", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SAMTECH→Semtech"}
 {"start": 1431.37, "pos": 0, "before": "", "from": "LUMENTON", "to": "Lumentum", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "LUMENTON→Lumentum"}
 {"start": 1730.2, "pos": 9, "before": "下面的達", "from": "法", "to": "發", "after": "，", "source": "git:d43172a"}
+{"start": 1812.16, "pos": 15, "before": "戳出一臺", "from": "EUVZ", "to": "EUV", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EUVZ→EUV (term)"}
 {"start": 1882.52, "pos": 7, "before": "海外也有", "from": "炎掉", "to": "研調", "after": "發，", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
 {"start": 2194.4, "pos": 12, "before": "要好好的", "from": "優好", "to": "有孝", "after": "你的爸爸", "source": "git:d43172a"}
 {"start": 2197.66, "pos": 3, "before": "那這個", "from": "優好", "to": "有孝", "after": "，", "source": "git:d43172a"}

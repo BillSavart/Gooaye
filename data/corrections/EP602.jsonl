@@ -2,6 +2,8 @@
 {"start": 0.05, "pos": 18, "before": "集節目由", "from": "Sally", "to": "Saily", "after": "贊助。", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily; 谷癌→股癌"}
 {"start": 8.05, "pos": 24, "before": "來直接用", "from": "Sally", "to": "Saily", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 11.85, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": "的APP", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 39.99, "pos": 19, "before": "訊欄下載", "from": "SallyAPP", "to": "SailyAPP", "after": "，結賬的", "source": "llm:qwen/qwen3.8-27b", "note": "SallyAPP→SailyAPP (company); 結賬→結帳 (term)"}
+{"start": 39.99, "pos": 29, "before": "PP，結", "from": "賬", "to": "帳", "after": "的時候輸", "source": "llm:qwen/qwen3.8-27b", "note": "SallyAPP→SailyAPP (company); 結賬→結帳 (term)"}
 {"start": 47.65, "pos": 9, "before": "件事情用", "from": "Sally", "to": "Saily", "after": "真的超輕", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 50.35, "pos": 8, "before": "本身也是", "from": "Sally", "to": "Saily", "after": "的忠實用", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 50.35, "pos": 35, "before": "是會先上", "from": "Sally", "to": "Saily", "after": "去確定好", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
@@ -17,7 +19,10 @@
 {"start": 1588.17, "pos": 1, "before": "在", "from": "Fres", "to": "Threads", "after": "上面，", "source": "git:d43172a"}
 {"start": 1596.75, "pos": 3, "before": "可是在", "from": "Fres", "to": "Threads", "after": "上面，", "source": "git:d43172a"}
 {"start": 1607.85, "pos": 4, "before": "然後但是", "from": "Fres", "to": "Threads", "after": "的那個主", "source": "git:d43172a"}
+{"start": 1847.29, "pos": 2, "before": "然後", "from": "EU", "to": "LEU", "after": "在202", "source": "llm:qwen/qwen3.8-27b", "note": "EU→LEU (company); 濃縮鑰→濃縮鈾 (term)"}
+{"start": 1847.29, "pos": 23, "before": "升的濃縮", "from": "鑰", "to": "鈾", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "EU→LEU (company); 濃縮鑰→濃縮鈾 (term)"}
 {"start": 1868.69, "pos": 3, "before": "漲什麼", "from": "偽", "to": "緯", "after": "創嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1896.33, "pos": 2, "before": "什麼", "from": "UUU", "to": "UUUU", "after": "啊，", "source": "llm:qwen/qwen3.8-27b", "note": "UUU→UUUU (ticker)"}
 {"start": 2006.77, "pos": 12, "before": "設定一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2075.69, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2249.17, "pos": 6, "before": "一起聽著", "from": "AIDA", "to": "癌大", "after": "的Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

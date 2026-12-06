@@ -10,6 +10,8 @@
 {"start": 619.16, "pos": 7, "before": "法就是買", "from": "原", "to": "遠", "after": "期合約", "source": "git:bc19257"}
 {"start": 766.0, "pos": 1, "before": "那", "from": "袁", "to": "元", "after": "大寫兩千", "source": "git:bc19257"}
 {"start": 898.73, "pos": 4, "before": "一種你是", "from": "壽星", "to": "受薪", "after": "階級", "source": "git:bc19257"}
+{"start": 941.33, "pos": 14, "before": "以穩定的", "from": "0.5", "to": "5", "after": "%", "source": "llm:qwen/qwen3.8-27b", "note": "0.5%→5% (number)"}
+{"start": 944.21, "pos": 16, "before": "以買的到", "from": "0.5", "to": "5", "after": "%", "source": "llm:qwen/qwen3.8-27b", "note": "0.5%→5% (number)"}
 {"start": 1001.77, "pos": 0, "before": "", "from": "除息權", "to": "儲蓄險", "after": "給你利息", "source": "git:bc19257"}
 {"start": 1011.15, "pos": 9, "before": "一個國際", "from": "版", "to": "板", "after": "", "source": "git:bc19257"}
 {"start": 1012.65, "pos": 2, "before": "國際", "from": "版", "to": "板", "after": "就是各國", "source": "git:bc19257"}
@@ -17,6 +19,7 @@
 {"start": 1272.97, "pos": 2, "before": "台幣", "from": "主", "to": "阻", "after": "升不主貶", "source": "git:bc19257"}
 {"start": 1272.97, "pos": 5, "before": "幣阻升不", "from": "主", "to": "阻", "after": "貶", "source": "git:bc19257"}
 {"start": 1351.8, "pos": 2, "before": "薪資", "from": "動", "to": "凍", "after": "漲", "source": "git:bc19257"}
+{"start": 1475.15, "pos": 8, "before": "指揮部特", "from": "役", "to": "一", "after": "營的特戰", "source": "llm:qwen/qwen3.8-27b", "note": "特役營→特一營 (term)"}
 {"start": 1564.96, "pos": 6, "before": "就是眾人", "from": "知識", "to": "之事", "after": "", "source": "git:bc19257"}
 {"start": 1680.03, "pos": 11, "before": "媽的跑到", "from": "成", "to": "誠", "after": "品去找", "source": "git:bc19257"}
 {"start": 1687.17, "pos": 2, "before": "好像", "from": "顏", "to": "嚴", "after": "長壽最喜", "source": "git:bc19257"}

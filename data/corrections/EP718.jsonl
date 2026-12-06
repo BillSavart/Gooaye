@@ -6,6 +6,7 @@
 {"start": 1113.82, "pos": 9, "before": "貴買這邊", "from": "瞎子", "to": "現在", "after": "，", "source": "git:d43172a"}
 {"start": 1137.84, "pos": 5, "before": "以我覺得", "from": "瞎子", "to": "現在", "after": "市場之所", "source": "git:d43172a"}
 {"start": 1143.28, "pos": 0, "before": "", "from": "瞎子", "to": "現在", "after": "這個地方", "source": "git:d43172a"}
+{"start": 1428.77, "pos": 7, "before": "對樂觀跟", "from": "文件", "to": "穩健", "after": "的，", "source": "llm:qwen/qwen3.8-27b", "note": "文件→穩健 (term)"}
 {"start": 2016.04, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2212.2, "pos": 2, "before": "問個", "from": "萌公", "to": "孟恭", "after": "去嘎，", "source": "qwen:qwen/qwen3.8-27b", "note": "萌公→孟恭"}
 {"start": 2213.46, "pos": 2, "before": "問個", "from": "萌公", "to": "孟恭", "after": "寶貝，", "source": "qwen:qwen/qwen3.8-27b", "note": "萌公→孟恭"}
@@ -17,6 +18,7 @@
 {"start": 2496.08, "pos": 12, "before": "回頭買了", "from": "Enfino", "to": "Amphenol", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enfino→Amphenol"}
 {"start": 2498.66, "pos": 10, "before": "告都在寫", "from": "Enfino", "to": "Amphenol", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enfino→Amphenol"}
 {"start": 2527.82, "pos": 7, "before": "得如果是", "from": "CPU", "to": "CPO ", "after": "的一些設", "source": "git:d43172a"}
+{"start": 2537.98, "pos": 9, "before": "懂為什麼", "from": "臺亞", "to": "台達", "after": "電可以摔", "source": "llm:qwen/qwen3.8-27b", "note": "臺亞電→台達電 (company)"}
 {"start": 2594.56, "pos": 3, "before": "可以交", "from": "封", "to": "風", "after": "控嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 2602.78, "pos": 6, "before": "就是一種", "from": "封", "to": "風", "after": "控啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 2605.5, "pos": 3, "before": "這一種", "from": "封", "to": "風", "after": "控啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
@@ -28,3 +30,4 @@
 {"start": 2809.39, "pos": 5, "before": "最後想請", "from": "猛工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 2816.47, "pos": 0, "before": "", "from": "猛工", "to": "孟恭", "after": "每次學川", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 2830.29, "pos": 8, "before": "時候會聽", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2977.85, "pos": 0, "before": "", "from": "桌售把人", "to": "左手把仁", "after": "勳請回", "source": "llm:qwen/qwen3.8-27b", "note": "桌售→左手 (term); 人勳→仁勳 (proper_noun)"}

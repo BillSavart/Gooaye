@@ -3,7 +3,9 @@
 {"start": 7.62, "pos": 5, "before": "一樣的是", "from": "棉", "to": "眠", "after": "豆腐2.", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 18.52, "pos": 0, "before": "", "from": "棉", "to": "眠", "after": "豆腐3.", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 34.1, "pos": 9, "before": "來得晚，", "from": "棉", "to": "眠", "after": "豆腐棉被", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
+{"start": 139.08, "pos": 23, "before": "感謝這個", "from": "軍旗", "to": "君綺", "after": "的邀請啊", "source": "llm:qwen/qwen3.8-27b", "note": "軍旗→君綺 (company)"}
 {"start": 654.12, "pos": 3, "before": "它本身", "from": "駕", "to": "稼", "after": "動率是沒", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 731.08, "pos": 7, "before": "的一些長", "from": "刺的眉毛", "to": "持的標的", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "長刺的眉毛→長持的標的 (term)"}
 {"start": 775.26, "pos": 2, "before": "因為", "from": "加", "to": "稼", "after": "動率有關", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 777.08, "pos": 4, "before": "如果今天", "from": "加", "to": "稼", "after": "動率往上", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 787.88, "pos": 2, "before": "現在", "from": "加", "to": "稼", "after": "動率開滿", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
@@ -22,10 +24,12 @@
 {"start": 1016.39, "pos": 6, "before": "現在這個", "from": "Co-op", "to": "CoWoP", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
 {"start": 1028.93, "pos": 5, "before": "是說這個", "from": "Co-op", "to": "CoWoP", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
 {"start": 1143.43, "pos": 10, "before": "去弄一些", "from": "coop", "to": "CoWoP", "after": "的概念股", "source": "qwen:qwen/qwen3.8-27b", "note": "coop→CoWoP"}
+{"start": 1148.31, "pos": 4, "before": "就是那些", "from": "Lead", "to": "Lid", "after": "或者說M", "source": "llm:qwen/qwen3.8-27b", "note": "Lead→Lid (term)"}
 {"start": 1168.79, "pos": 10, "before": "在看那個", "from": "coop", "to": "CoWoP", "after": "本身，", "source": "qwen:qwen/qwen3.8-27b", "note": "coop→CoWoP"}
 {"start": 1357.77, "pos": 10, "before": "一些新藥", "from": "骨", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "新藥骨→新藥股"}
 {"start": 1359.35, "pos": 10, "before": "喜歡新藥", "from": "骨", "to": "股", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "新藥骨→新藥股"}
 {"start": 1722.49, "pos": 8, "before": "候還會用", "from": "挨", "to": "癌", "after": "大的話互", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1722.49, "pos": 14, "before": "的話互相", "from": "風水", "to": "諷刺", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "風水→諷刺 (term)"}
 {"start": 1731.83, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大祝男友", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1802.21, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1803.15, "pos": 5, "before": "請教您對", "from": "銀劍", "to": "營建", "after": "股的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "銀劍股→營建股"}

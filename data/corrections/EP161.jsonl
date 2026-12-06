@@ -1,5 +1,6 @@
 {"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾", "to": "耳", "after": "力度生贊", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 62.44, "pos": 17, "before": "，因為拜", "from": "爾", "to": "耳", "after": "已經多次", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
+{"start": 670.28, "pos": 2, "before": "就是", "from": "1", "to": "18", "after": "%多，", "source": "llm:qwen/qwen3.8-27b", "note": "1%多→18%多 (number)"}
 {"start": 773.68, "pos": 2, "before": "這個", "from": "臺子", "to": "台指", "after": "期的部位", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 860.36, "pos": 10, "before": "投入這個", "from": "臺子企", "to": "台指期", "after": "業空單部", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 894.58, "pos": 11, "before": "一批這個", "from": "臺子企", "to": "台指期", "after": "業空單，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
@@ -9,6 +10,8 @@
 {"start": 1454.33, "pos": 5, "before": "看到富邦", "from": "煤", "to": "媒", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}
 {"start": 1463.73, "pos": 3, "before": "比如說", "from": "Joyeapp", "to": "91APP", "after": ",", "source": "git:bc19257"}
 {"start": 1865.54, "pos": 2, "before": "你的", "from": "瓶蓋", "to": "蘋概", "after": "股偏軟什", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 2099.26, "pos": 2, "before": "隔在", "from": "金", "to": "京", "after": "華城，", "source": "llm:qwen/qwen3.8-27b", "note": "金華城→京華城 (proper_noun)"}
+{"start": 2102.52, "pos": 0, "before": "", "from": "金", "to": "京", "after": "華城整個", "source": "llm:qwen/qwen3.8-27b", "note": "金華城→京華城 (proper_noun)"}
 {"start": 2210.32, "pos": 2, "before": "想問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2221.01, "pos": 5, "before": "另外請問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2345.27, "pos": 6, "before": "五星菜雞", "from": "來", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -20,5 +20,8 @@
 {"start": 1869.94, "pos": 2, "before": "肯請", "from": "AIDA", "to": "癌大", "after": "解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1871.1, "pos": 6, "before": "來大家祝", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2182.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大分享的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2362.19, "pos": 4, "before": "大家對於", "from": "育韻股", "to": "伊雲谷", "after": "這家公司", "source": "llm:qwen/qwen3.8-27b", "note": "育韻股→伊雲谷 (company)"}
 {"start": 2397.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2400.99, "pos": 2, "before": "推薦", "from": "挨", "to": "癌", "after": "大可以選", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2486.71, "pos": 0, "before": "", "from": "弟", "to": "地", "after": "跟我獨自", "source": "llm:qwen/qwen3.8-27b", "note": "弟→地 (proper_noun)"}
+{"start": 2504.01, "pos": 9, "before": "da對於", "from": "必思", "to": "BESI", "after": "未來的看", "source": "llm:qwen/qwen3.8-27b", "note": "必思→BESI (company)"}

@@ -1,4 +1,5 @@
 {"start": 4.26, "pos": 26, "before": "All ", "from": "Years", "to": "Ears", "after": " Eng", "source": "git:bc19257"}
+{"start": 400.12, "pos": 4, "before": "所以像是", "from": "OTGL", "to": "OTGLY", "after": "還在我帳", "source": "llm:qwen/qwen3.8-27b", "note": "OTGL→OTGLY (ticker)"}
 {"start": 877.64, "pos": 2, "before": "就是", "from": "Tapper", "to": "Taper", "after": "結束，", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
 {"start": 978.8, "pos": 0, "before": "", "from": "IUT", "to": "RUT", "after": "的元素在", "source": "git:bc19257"}
 {"start": 987.02, "pos": 1, "before": "小", "from": "新", "to": "型", "after": "股在市場", "source": "qwen:qwen/qwen3.8-27b", "note": "小新股→小型股"}

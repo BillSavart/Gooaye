@@ -7,12 +7,14 @@
 {"start": 874.88, "pos": 1, "before": "在", "from": "臺子", "to": "台指", "after": "的選擇圈", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 912.42, "pos": 2, "before": "因為", "from": "臺子", "to": "台指", "after": "很難在一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 920.26, "pos": 6, "before": "你勝率是", "from": "96.99", "to": "96%~99%", "after": ",", "source": "git:bc19257"}
+{"start": 973.88, "pos": 13, "before": "ut都鎖", "from": "掌鐵", "to": "漲停", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "鎖掌鐵→鎖漲停 (term)"}
 {"start": 1022.96, "pos": 3, "before": "那些進", "from": "關財", "to": "棺材", "after": "的選擇權", "source": "git:bc19257"}
 {"start": 1022.96, "pos": 9, "before": "的選擇權", "from": "爆", "to": "包", "after": "租公，", "source": "git:bc19257"}
 {"start": 1114.62, "pos": 11, "before": "一個戰爭", "from": "樂趣", "to": "熱區", "after": "，", "source": "git:bc19257"}
 {"start": 1143.38, "pos": 2, "before": "你找", "from": "世", "to": "四", "after": "大的那種", "source": "git:bc19257"}
 {"start": 1358.24, "pos": 5, "before": "時候原油", "from": "增額", "to": "正2", "after": "歸零的時", "source": "git:bc19257"}
 {"start": 1366.36, "pos": 10, "before": "去買原油", "from": "增", "to": "正", "after": "額，", "source": "qwen:qwen/qwen3.8-27b", "note": "原油增→原油正"}
+{"start": 1399.04, "pos": 3, "before": "假設有", "from": "出貨", "to": "贖回", "after": "狀況的話", "source": "llm:qwen/qwen3.8-27b", "note": "出貨→贖回 (term)"}
 {"start": 1468.62, "pos": 6, "before": "石油的正", "from": "額", "to": "二", "after": "，", "source": "git:bc19257"}
 {"start": 1555.78, "pos": 8, "before": "才可以出", "from": "鏡", "to": "金", "after": "之後他會", "source": "git:bc19257"}
 {"start": 1557.62, "pos": 14, "before": "就可以出", "from": "鏡", "to": "金", "after": "，", "source": "git:bc19257"}

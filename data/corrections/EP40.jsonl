@@ -4,6 +4,7 @@
 {"start": 184.66, "pos": 12, "before": "訊，還有", "from": "牢獄", "to": "老嫗", "after": "能懂，淺", "source": "git:bc19257"}
 {"start": 293.7, "pos": 36, "before": "n 9跟", "from": "Cool", "to": "Crew", "after": " Dra", "source": "git:bc19257"}
 {"start": 540.28, "pos": 14, "before": "y，就是", "from": "Patient", "to": "陪審", "after": "團，然後", "source": "git:bc19257"}
+{"start": 691.24, "pos": 5, "before": "後之前的", "from": "租位", "to": "主委", "after": "怎麼樣放", "source": "llm:qwen/qwen3.8-27b", "note": "租位→主委 (term)"}
 {"start": 1014.47, "pos": 18, "before": "就是一個", "from": "欺商權", "to": "七傷拳", "after": "。", "source": "git:bc19257"}
 {"start": 1170.05, "pos": 14, "before": "是被強制", "from": "計", "to": "技", "after": "轉。", "source": "git:bc19257"}
 {"start": 1172.93, "pos": 5, "before": "後被強制", "from": "計", "to": "技", "after": "轉，被偷", "source": "git:bc19257"}
@@ -20,6 +21,9 @@
 {"start": 1911.12, "pos": 9, "before": "說股市菜", "from": "肌", "to": "雞", "after": "想問。", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 1962.42, "pos": 16, "before": "遛狗聽果", "from": "愛", "to": "癌", "after": "大大的節", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1965.92, "pos": 16, "before": "遛狗聽果", "from": "愛", "to": "癌", "after": "大大的節", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1977.38, "pos": 0, "before": "", "from": "路", "to": "陸", "after": "商在馬來", "source": "llm:qwen/qwen3.8-27b", "note": "路商→陸商 (term)"}
+{"start": 1981.44, "pos": 0, "before": "", "from": "路", "to": "陸", "after": "商在馬來", "source": "llm:qwen/qwen3.8-27b", "note": "路商→陸商 (term)"}
+{"start": 2010.98, "pos": 9, "before": "知道很多", "from": "中協", "to": "仲介", "after": "會坑你", "source": "llm:qwen/qwen3.8-27b", "note": "中協→仲介 (term)"}
 {"start": 2115.28, "pos": 4, "before": "很極端的", "from": "戶宿", "to": "護樹", "after": "團體", "source": "git:bc19257"}
 {"start": 2130.26, "pos": 8, "before": "這個蘇花", "from": "蓋", "to": "改", "after": "", "source": "git:bc19257"}
 {"start": 2287.56, "pos": 7, "before": "很多是用", "from": "城市", "to": "程式", "after": "單去下的", "source": "git:bc19257"}

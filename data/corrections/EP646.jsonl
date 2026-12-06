@@ -2,7 +2,11 @@
 {"start": 69.5, "pos": 48, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 276.66, "pos": 6, "before": "都說什麼", "from": "源泰", "to": "元太", "after": "的電子紙", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
 {"start": 332.66, "pos": 4, "before": "我都是拿", "from": "CPU", "to": "CPO", "after": "或是光設", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 460.51, "pos": 12, "before": "一個這個", "from": "產物", "to": "廠務", "after": "相關的股", "source": "llm:qwen/qwen3.8-27b", "note": "產物→廠務 (term)"}
+{"start": 775.05, "pos": 6, "before": "一些什麼", "from": "lonely", "to": "long-only", "after": " fun", "source": "llm:qwen/qwen3.8-27b", "note": "lonely funds→long-only funds (term)"}
 {"start": 979.13, "pos": 5, "before": "者是一些", "from": "搬", "to": "板", "after": "卡廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "搬卡→板卡; 搬卡廠→板卡廠"}
+{"start": 1023.44, "pos": 12, "before": "那些什麼", "from": "Chief", "to": "Chip", "after": " Ven", "source": "llm:qwen/qwen3.8-27b", "note": "Chief Vendor→Chip Vendor (term)"}
+{"start": 1287.89, "pos": 7, "before": "它會用到", "from": "硬", "to": "銀", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "硬→銀 (term)"}
 {"start": 1296.81, "pos": 8, "before": "是像什麼", "from": "TELVR", "to": "TLVR", "after": "電感，", "source": "qwen:qwen/qwen3.8-27b", "note": "TELVR→TLVR"}
 {"start": 1431.1, "pos": 4, "before": "那可是像", "from": "Enthropic", "to": "Anthropic", "after": "他是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1514.36, "pos": 7, "before": "候就是烏", "from": "鴉", "to": "俄", "after": "戰爭可能", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
@@ -17,6 +21,7 @@
 {"start": 1792.94, "pos": 4, "before": "應該不是", "from": "GDT4958", "to": "ZDT 4958", "after": ",", "source": "git:d43172a"}
 {"start": 1796.28, "pos": 10, "before": "如果要看", "from": "CPU", "to": "CPO", "after": "的話題的", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1802.4, "pos": 7, "before": "隻就是在", "from": "COOP", "to": "CoWoP", "after": "方面，", "source": "qwen:qwen/qwen3.8-27b", "note": "COOP→CoWoP"}
+{"start": 2107.3, "pos": 3, "before": "用我的", "from": "ProplexD", "to": "Perplexity", "after": " Com", "source": "llm:qwen/qwen3.8-27b", "note": "ProplexD Computer→Perplexity Computer (company)"}
 {"start": 2304.97, "pos": 9, "before": "部都搞到", "from": "紙", "to": "直", "after": "上，", "source": "git:d43172a"}
 {"start": 2306.53, "pos": 9, "before": "全部搞到", "from": "紙", "to": "直", "after": "上，", "source": "git:d43172a"}
 {"start": 2610.81, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

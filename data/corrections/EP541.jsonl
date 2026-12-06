@@ -1,3 +1,4 @@
+{"start": 586.48, "pos": 1, "before": "是", "from": "Fyman", "to": "Feynman", "after": "，就是", "source": "llm:qwen/qwen3.8-27b", "note": "Fyman→Feynman (term)"}
 {"start": 796.76, "pos": 19, "before": "的就是安", "from": "飛", "to": "費", "after": "諾，那可", "source": "qwen:qwen/qwen3.8-27b", "note": "安飛諾→安費諾"}
 {"start": 898.78, "pos": 8, "before": "的模型是", "from": "幀六", "to": "蒸餾", "after": "化的一個", "source": "git:a4277a0"}
 {"start": 997.18, "pos": 32, "before": "把他經過", "from": "Coas L", "to": "CoWoS-L", "after": "之後去封", "source": "git:a4277a0"}
@@ -10,6 +11,9 @@
 {"start": 1502.14, "pos": 0, "before": "", "from": "A", "to": "癌", "after": "大有些話", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 1509.38, "pos": 26, "before": "，親愛的", "from": "A", "to": "癌", "after": "大用諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 1522.24, "pos": 2, "before": "也祝", "from": "A", "to": "癌", "after": "大跟聽眾", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
+{"start": 1532.72, "pos": 43, "before": "購了擁有", "from": "NILT", "to": "NIL", "after": "這樣技術", "source": "llm:qwen/qwen3.8-27b", "note": "NILT→NIL (term)"}
+{"start": 1544.04, "pos": 3, "before": "還有在", "from": "韌劣", "to": "認列", "after": "之前的擴", "source": "llm:qwen/qwen3.8-27b", "note": "韌劣→認列 (term); 擴敞→擴廠 (term)"}
+{"start": 1544.04, "pos": 9, "before": "之前的擴", "from": "敞", "to": "廠", "after": "虧損行為", "source": "llm:qwen/qwen3.8-27b", "note": "韌劣→認列 (term); 擴敞→擴廠 (term)"}
 {"start": 1584.62, "pos": 16, "before": "他的那個", "from": "營收跌了", "to": "應收疊得", "after": "很高，然", "source": "git:a4277a0"}
 {"start": 1617.76, "pos": 21, "before": "的話，瑞", "from": "宜", "to": "儀", "after": "喔，我很", "source": "git:a4277a0"}
 {"start": 1774.46, "pos": 31, "before": "GBT啊", "from": "GRUG", "to": "Grok", "after": "或者是怎", "source": "qwen:qwen/qwen3.8-27b", "note": "GRUG→Grok"}

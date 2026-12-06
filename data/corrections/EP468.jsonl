@@ -27,7 +27,9 @@
 {"start": 2613.99, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的蛋蛋真", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2628.25, "pos": 3, "before": "想問問", "from": "愛", "to": "癌", "after": "大有聽過", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2629.41, "pos": 1, "before": "在", "from": "愛", "to": "癌", "after": "大有看過", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2629.41, "pos": 11, "before": "秘的艦長", "from": "接", "to": "解", "after": "快訊嗎？", "source": "llm:qwen/qwen3.8-27b", "note": "接快訊→解快訊 (term)"}
 {"start": 2664.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你不知", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2671.41, "pos": 7, "before": "講說艦長", "from": "接", "to": "解", "after": "快訊，", "source": "llm:qwen/qwen3.8-27b", "note": "接快訊→解快訊 (term)"}
 {"start": 2805.63, "pos": 3, "before": "想尋求", "from": "挨", "to": "癌", "after": "大的建議", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2832.12, "pos": 3, "before": "想問問", "from": "挨", "to": "癌", "after": "大的意見", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2965.97, "pos": 10, "before": "我買小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}

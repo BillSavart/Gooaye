@@ -7,6 +7,7 @@
 {"start": 1080.46, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 1081.3, "pos": 0, "before": "", "from": "志義", "to": "智易", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "志義→智易"}
 {"start": 1084.68, "pos": 0, "before": "", "from": "蓮芽", "to": "聯亞", "after": "也是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "蓮芽→聯亞"}
+{"start": 1596.1, "pos": 7, "before": "真的是像", "from": "Buckley", "to": "Barclays", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Buckley→Barclays (company)"}
 {"start": 1612.04, "pos": 1, "before": "就", "from": "連永", "to": "聯詠", "after": "泰也跌了", "source": "qwen:qwen/qwen3.8-27b", "note": "連永→聯詠"}
 {"start": 1613.92, "pos": 2, "before": "那瑞", "from": "玉", "to": "昱", "after": "也跌了2", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 1637.2, "pos": 0, "before": "", "from": "麗", "to": "力", "after": "積電 聯", "source": "qwen:qwen/qwen3.8-27b", "note": "麗積電→力積電"}
@@ -25,6 +26,7 @@
 {"start": 1876.32, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大不要誤", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1878.38, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1902.2, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大變成首", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1996.42, "pos": 6, "before": "會有一點", "from": "無", "to": "五", "after": "碼的空間", "source": "llm:qwen/qwen3.8-27b", "note": "無碼→五碼 (term)"}
 {"start": 2053.0, "pos": 6, "before": "ve g", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2055.4, "pos": 1, "before": "那", "from": "古埃", "to": "股癌", "after": "台股", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2058.92, "pos": 3, "before": "想問問", "from": "文茂", "to": "穩懋", "after": "和聯發科", "source": "qwen:qwen/qwen3.8-27b", "note": "文茂→穩懋"}

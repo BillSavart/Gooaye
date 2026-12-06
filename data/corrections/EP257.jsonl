@@ -1,3 +1,4 @@
+{"start": 26.52, "pos": 17, "before": "劑，三氯", "from": "砂氯極", "to": "沙、氯己", "after": "定，不含", "source": "llm:qwen/qwen3.8-27b", "note": "三氯砂氯極定→三氯沙、氯己定 (term)"}
 {"start": 35.0, "pos": 0, "before": "", "from": "P1E3 Plus", "to": "P113+ ", "after": "抗菌生態", "source": "git:bc19257"}
 {"start": 35.0, "pos": 8, "before": "+ 抗菌", "from": "生態", "to": "胜肽", "after": "是美國波", "source": "git:bc19257"}
 {"start": 35.0, "pos": 14, "before": "是美國波", "from": "順", "to": "士頓", "after": "大學教授", "source": "git:bc19257"}
@@ -5,6 +6,7 @@
 {"start": 578.33, "pos": 5, "before": "們看一下", "from": "卡山卓", "to": "Cassandra", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
 {"start": 585.91, "pos": 0, "before": "", "from": "卡山卓", "to": "Cassandra", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
 {"start": 1256.62, "pos": 3, "before": "上面的", "from": "駕", "to": "稼", "after": "動率會全", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1658.2, "pos": 4, "before": "按照你的", "from": "session", "to": "system", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "session→system (term)"}
 {"start": 1787.28, "pos": 9, "before": "是打不贏", "from": "四肢", "to": "市值", "after": "型的，", "source": "qwen:qwen/qwen3.8-27b", "note": "四肢型→市值型"}
 {"start": 1955.8, "pos": 0, "before": "", "from": "收納器", "to": "費波那契", "after": "數列，", "source": "git:bc19257"}
 {"start": 2046.72, "pos": 4, "before": "每週收聽", "from": "海", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

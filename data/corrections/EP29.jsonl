@@ -1,6 +1,8 @@
 {"start": 69.8, "pos": 187, "before": "把東西搞", "from": "完", "to": "彎", "after": "，", "source": "git:bc19257"}
+{"start": 189.78, "pos": 145, "before": "行銷，跟", "from": "餐館", "to": "產管", "after": "，物流，", "source": "llm:qwen/qwen3.8-27b", "note": "餐館→產管 (term)"}
 {"start": 219.78, "pos": 42, "before": "能之後，", "from": "原餐", "to": "圓山", "after": "飯店打一", "source": "git:bc19257"}
 {"start": 219.78, "pos": 78, "before": "跑出一個", "from": "盤石間", "to": "磐石艦", "after": "這樣，然", "source": "git:bc19257"}
+{"start": 309.78, "pos": 91, "before": "在旁邊當", "from": "職", "to": "汁", "after": "男，就站", "source": "llm:qwen/qwen3.8-27b", "note": "當職男→當汁男 (term)"}
 {"start": 389.74, "pos": 32, "before": "台灣一些", "from": "產", "to": "散", "after": "戶們呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "產戶→散戶"}
 {"start": 433.44, "pos": 22, "before": "人在玩權", "from": "振", "to": "證", "after": "，權振還", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
 {"start": 433.44, "pos": 25, "before": "權證，權", "from": "振", "to": "證", "after": "還有時間", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}

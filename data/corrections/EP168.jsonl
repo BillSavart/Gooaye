@@ -5,6 +5,7 @@
 {"start": 109.32, "pos": 33, "before": "種月卡、", "from": "計", "to": "季", "after": "票，那這", "source": "git:bc19257"}
 {"start": 438.75, "pos": 32, "before": "給他一個", "from": "P1", "to": "P/E", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 536.57, "pos": 22, "before": "比較純血", "from": "架頭", "to": "價投", "after": "，沒有在", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 642.34, "pos": 20, "before": "在大概是", "from": "45", "to": "14、15", "after": "倍左右", "source": "llm:qwen/qwen3.8-27b", "note": "45倍→14、15倍 (number)"}
 {"start": 803.14, "pos": 12, "before": "像這種高", "from": "利貸", "to": "麗菜", "after": "", "source": "git:bc19257"}
 {"start": 806.52, "pos": 1, "before": "搶", "from": "中", "to": "種", "after": "這樣，就", "source": "git:bc19257"}
 {"start": 987.32, "pos": 13, "before": "，人家講", "from": "重量", "to": "從良", "after": "啦，什麼", "source": "git:bc19257"}

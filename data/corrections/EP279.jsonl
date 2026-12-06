@@ -6,6 +6,7 @@
 {"start": 1042.69, "pos": 7, "before": "有想到說", "from": "那支", "to": "內資", "after": "還真的蠻", "source": "git:bc19257"}
 {"start": 1127.34, "pos": 4, "before": "類似這種", "from": "秋口", "to": "Choco", "after": "中，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1346.1, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1352.3, "pos": 2, "before": "感覺", "from": "經驗", "to": "晶圓", "after": "代工只能", "source": "llm:qwen/qwen3.8-27b", "note": "經驗代工→晶圓代工 (term)"}
 {"start": 1357.24, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "個股期，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1363.22, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會car", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1368.16, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "要怎麼去", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

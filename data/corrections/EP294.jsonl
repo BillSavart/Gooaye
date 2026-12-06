@@ -10,6 +10,12 @@
 {"start": 744.88, "pos": 9, "before": "實也對我", "from": "業務", "to": "岳母", "after": "非常好，", "source": "git:bc19257"}
 {"start": 746.76, "pos": 15, "before": "母親給我", "from": "業務", "to": "岳母", "after": "認識，", "source": "git:bc19257"}
 {"start": 761.3, "pos": 6, "before": "所以沒有", "from": "業務", "to": "岳母", "after": "還是沒有", "source": "git:bc19257"}
+{"start": 1072.72, "pos": 10, "before": "一個新的", "from": "供", "to": "公", "after": "鏈叫做A", "source": "llm:qwen/qwen3.8-27b", "note": "供鏈→公鏈 (term); Allio→Aleo (company)"}
+{"start": 1072.72, "pos": 14, "before": "公鏈叫做", "from": "Allio", "to": "Aleo", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "供鏈→公鏈 (term); Allio→Aleo (company)"}
+{"start": 1076.02, "pos": 2, "before": "這個", "from": "Allio", "to": "Aleo", "after": "他在背後", "source": "llm:qwen/qwen3.8-27b", "note": "Allio→Aleo (company)"}
+{"start": 1080.8, "pos": 6, "before": "所知這條", "from": "供", "to": "公", "after": "鏈是還蠻", "source": "llm:qwen/qwen3.8-27b", "note": "供鏈→公鏈 (term)"}
+{"start": 1092.74, "pos": 2, "before": "這個", "from": "Allio", "to": "Aleo", "after": "是可以挖", "source": "llm:qwen/qwen3.8-27b", "note": "Allio→Aleo (company)"}
+{"start": 1144.14, "pos": 6, "before": "一個就是", "from": "Allio", "to": "Aleo", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Allio→Aleo (company)"}
 {"start": 1160.24, "pos": 13, "before": "電子標籤", "from": "ESA", "to": "ESL", "after": ",", "source": "git:bc19257"}
 {"start": 1163.14, "pos": 0, "before": "", "from": "ESA", "to": "ESL", "after": "這個題材", "source": "git:bc19257"}
 {"start": 1165.84, "pos": 16, "before": "看的就是", "from": "源泰", "to": "元太", "after": "，", "source": "git:bc19257"}
@@ -41,6 +47,7 @@
 {"start": 2148.5, "pos": 9, "before": "是要想問", "from": "AIDA", "to": "癌大", "after": "對於Mo", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2160.86, "pos": 2, "before": "聽到", "from": "AIDA", "to": "癌大", "after": "唸到留言", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2163.82, "pos": 11, "before": "領口遇到", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2198.98, "pos": 12, "before": "車用的資", "from": "歷", "to": "料", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "資歷→資料 (term)"}
 {"start": 2321.0, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2333.86, "pos": 2, "before": "依據", "from": "愛", "to": "癌", "after": "大經驗來", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2342.84, "pos": 4, "before": "另外聽到", "from": "愛", "to": "癌", "after": "大回覆之", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

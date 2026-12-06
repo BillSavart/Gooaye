@@ -2,6 +2,7 @@
 {"start": 1016.77, "pos": 5, "before": "亞馬遜是", "from": "Tranium", "to": "Trainium", "after": "跟Inf", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium; 是Tranium→是Trainium"}
 {"start": 1018.49, "pos": 12, "before": "vel跟", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip"}
 {"start": 1018.49, "pos": 5, "before": "個是因為", "from": "Marvel", "to": "Marvell", "after": "跟Alc", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip; Marvel→Marvell"}
+{"start": 1136.49, "pos": 2, "before": "就是", "from": "挖工", "to": "歪哥", "after": "才會炒這", "source": "llm:qwen/qwen3.8-27b", "note": "挖工→歪哥 (term)"}
 {"start": 1254.44, "pos": 2, "before": "除了", "from": "揮打", "to": "輝達", "after": "一枝獨秀", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1292.28, "pos": 0, "before": "", "from": "換肉", "to": "ROI", "after": "就可以全", "source": "git:bc19257"}
 {"start": 1563.06, "pos": 6, "before": "說什麼信", "from": "華", "to": "驊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
@@ -11,6 +12,7 @@
 {"start": 1718.96, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1740.95, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "最近除了", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1790.61, "pos": 5, "before": "為我看到", "from": "Many", "to": "Manny", "after": "又在吹原", "source": "git:bc19257"}
+{"start": 1868.5, "pos": 6, "before": "另外兩個", "from": "郵", "to": "油", "after": "國的伺服", "source": "llm:qwen/qwen3.8-27b", "note": "郵國→油國 (term)"}
 {"start": 1883.14, "pos": 6, "before": "開始就是", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1925.97, "pos": 2, "before": "認識", "from": "來", "to": "癌", "after": "大的是前", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2033.51, "pos": 2, "before": "他說", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

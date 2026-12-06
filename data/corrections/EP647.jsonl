@@ -4,6 +4,7 @@
 {"start": 1428.62, "pos": 4, "before": "傳統的廠", "from": "物", "to": "務", "after": "跟設備啦", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1595.0, "pos": 7, "before": "連什麼光", "from": "照", "to": "罩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1851.18, "pos": 5, "before": "是在光跟", "from": "CPU", "to": "CPO", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1978.84, "pos": 5, "before": "之前聽過", "from": "臺通和和", "to": "台通何A", "after": "說", "source": "llm:qwen/qwen3.8-27b", "note": "臺通和和→台通何A (proper_noun)"}
 {"start": 2060.66, "pos": 0, "before": "", "from": "CPU細光紫", "to": "CPO矽光子", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; 細光紫→矽光子"}
 {"start": 2092.16, "pos": 1, "before": "那", "from": "CPU跟細光紙", "to": "CPO跟矽光子", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; 細光紙→矽光子"}
 {"start": 2097.16, "pos": 6, "before": "己都是買", "from": "CPU", "to": "CPO", "after": "相關的設", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}

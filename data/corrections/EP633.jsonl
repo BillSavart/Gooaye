@@ -43,6 +43,7 @@
 {"start": 2100.82, "pos": 1, "before": "鴻", "from": "愛", "to": "海", "after": "集團", "source": "git:d43172a"}
 {"start": 2145.4, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2151.4, "pos": 15, "before": "、安哥、", "from": "秋口", "to": "Choco", "after": "平安健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2720.2, "pos": 39, "before": "的東京入", "from": "路", "to": "鹿", "after": "拉麵", "source": "llm:qwen/qwen3.8-27b", "note": "入路→入鹿 (proper_noun)"}
 {"start": 2986.69, "pos": 31, "before": "什麼戴森", "from": "華", "to": "球", "after": "之類的是", "source": "git:d43172a"}
 {"start": 2997.81, "pos": 9, "before": "快，掛號", "from": "挨", "to": "癌", "after": "大放假，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 3136.5, "pos": 3, "before": "就像是", "from": "Payant", "to": "Palantir", "after": "也為什麼", "source": "git:d43172a"}

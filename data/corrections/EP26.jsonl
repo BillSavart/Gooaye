@@ -2,6 +2,8 @@
 {"start": 328.89, "pos": 1, "before": "那", "from": "白雲過", "to": "百靈果", "after": "也被攻擊", "source": "git:bc19257"}
 {"start": 562.6, "pos": 2, "before": "我在", "from": "白雲國", "to": "百靈果", "after": "的節目，", "source": "git:bc19257"}
 {"start": 611.16, "pos": 4, "before": "我一開始", "from": "國外", "to": "股癌", "after": "，", "source": "git:bc19257"}
+{"start": 654.26, "pos": 8, "before": "我們聊到", "from": "合金", "to": "何晶", "after": "跟淡馬息", "source": "llm:qwen/qwen3.8-27b", "note": "合金→何晶 (proper_noun); 淡馬息→淡馬錫 (company)"}
+{"start": 654.26, "pos": 13, "before": "晶跟淡馬", "from": "息", "to": "錫", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "合金→何晶 (proper_noun); 淡馬息→淡馬錫 (company)"}
 {"start": 699.19, "pos": 7, "before": "外神叫做", "from": "Alter", "to": "Outer", "after": " God", "source": "git:bc19257"}
 {"start": 734.65, "pos": 10, "before": "一個培養", "from": "品", "to": "皿", "after": "裡面，", "source": "git:bc19257"}
 {"start": 1039.91, "pos": 5, "before": "如果你是", "from": "壽星", "to": "受薪", "after": "階級，", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}

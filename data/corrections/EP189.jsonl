@@ -2,6 +2,8 @@
 {"start": 31.18, "pos": 17, "before": "拿來訓練", "from": "秋口", "to": "Choco", "after": "的凍乾，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 264.14, "pos": 27, "before": "市上櫃，", "from": "新", "to": "興", "after": "櫃都在殺", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 264.14, "pos": 70, "before": "，可能大", "from": "全職", "to": "權值", "after": "股是沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值; 新櫃→興櫃"}
+{"start": 635.57, "pos": 6, "before": "來說可能", "from": "MCU", "to": "MU", "after": "的盤不好", "source": "llm:qwen/qwen3.8-27b", "note": "MCU→MU (company)"}
+{"start": 637.17, "pos": 4, "before": "就是晚上", "from": "MCU", "to": "MU", "after": "的盤不好", "source": "llm:qwen/qwen3.8-27b", "note": "MCU→MU (company)"}
 {"start": 1976.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1976.74, "pos": 4, "before": "想請問像", "from": "愛", "to": "癌", "after": "大這樣海", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2438.88, "pos": 11, "before": "城市交易", "from": "臺紙", "to": "台指", "after": "期貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}

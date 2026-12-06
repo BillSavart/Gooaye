@@ -11,6 +11,7 @@
 {"start": 1125.34, "pos": 9, "before": "一大堆的", "from": "尊傑", "to": "撙節", "after": "", "source": "git:a4277a0"}
 {"start": 1128.2, "pos": 2, "before": "那個", "from": "Dodge", "to": "DOGE", "after": " Dep", "source": "git:a4277a0"}
 {"start": 1341.35, "pos": 2, "before": "那個", "from": "金", "to": "晶", "after": "片要磕1", "source": "qwen:qwen/qwen3.8-27b", "note": "金片→晶片"}
+{"start": 1423.99, "pos": 0, "before": "", "from": "據", "to": "拒", "after": "認美國國", "source": "llm:qwen/qwen3.8-27b", "note": "據認→拒認 (term)"}
 {"start": 1618.56, "pos": 4, "before": "就要說像", "from": "平", "to": "蘋", "after": "概股", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1621.1, "pos": 3, "before": "但現在", "from": "平", "to": "蘋", "after": "概股", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1749.43, "pos": 2, "before": "像那", "from": "Coplay", "to": "Coldplay", "after": "唱的", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}

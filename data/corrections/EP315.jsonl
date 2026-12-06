@@ -1,3 +1,4 @@
+{"start": 59.04, "pos": 23, "before": "伊萊克斯", "from": "即時", "to": "極適", "after": "家居70", "source": "llm:qwen/qwen3.8-27b", "note": "即時家居→極適家居 (term)"}
 {"start": 410.36, "pos": 184, "before": "，go ", "from": "dodge", "to": "Dutch", "after": "，就超累", "source": "git:bc19257"}
 {"start": 610.47, "pos": 27, "before": "期，然後", "from": "00685", "to": "00685L", "after": "，還有一", "source": "git:bc19257"}
 {"start": 610.47, "pos": 21, "before": "導體期、", "from": "胎質", "to": "台指", "after": "期，然後", "source": "qwen:qwen/qwen3.8-27b", "note": "胎質期→台指期"}
@@ -19,4 +20,5 @@
 {"start": 2151.64, "pos": 3, "before": "最後問", "from": "Ida", "to": "癌大", "after": "跟Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2263.56, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2291.9, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大釣魚嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2963.36, "pos": 6, "before": "就沒有小", "from": "麥", "to": "賣", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "小麥→小賣 (term)"}
 {"start": 2970.8, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

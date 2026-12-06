@@ -1,3 +1,7 @@
+{"start": 27.36, "pos": 32, "before": "折燈和正", "from": "極", "to": "脊", "after": "坐墊優雅", "source": "llm:qwen/qwen3.8-27b", "note": "正極→正脊 (term)"}
+{"start": 32.48, "pos": 19, "before": "地方在於", "from": "顏", "to": "演", "after": "色性95", "source": "llm:qwen/qwen3.8-27b", "note": "顏色性→演色性 (term)"}
+{"start": 60.72, "pos": 11, "before": "n 的正", "from": "極", "to": "脊", "after": "坐墊就像", "source": "llm:qwen/qwen3.8-27b", "note": "正極→正脊 (term); 耳提面面→耳提面命 (term)"}
+{"start": 60.72, "pos": 30, "before": "天耳提面", "from": "面", "to": "命", "after": "做資料好", "source": "llm:qwen/qwen3.8-27b", "note": "正極→正脊 (term); 耳提面面→耳提面命 (term)"}
 {"start": 92.98, "pos": 16, "before": "邊下單，", "from": "骨牌", "to": "股癌", "after": "的聽眾有", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
 {"start": 700.03, "pos": 1, "before": "以", "from": "泰國", "to": "台股", "after": "來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 710.17, "pos": 0, "before": "", "from": "Andreal", "to": "Anduril", "after": "的CEO", "source": "git:a4277a0"}
@@ -13,6 +17,7 @@
 {"start": 1424.75, "pos": 3, "before": "然後加", "from": "Coplay", "to": "Coldplate", "after": "的一個s", "source": "git:a4277a0"}
 {"start": 1458.21, "pos": 4, "before": "然後又是", "from": "Socam", "to": "SOCAMM", "after": "的一個新", "source": "qwen:qwen/qwen3.8-27b", "note": "Socam→SOCAMM"}
 {"start": 1470.69, "pos": 8, "before": "再出一個", "from": "jewel", "to": "dual", "after": " die", "source": "git:a4277a0"}
+{"start": 1527.13, "pos": 13, "before": "美股那個", "from": "簡", "to": "警", "after": "訊之後呢", "source": "llm:qwen/qwen3.8-27b", "note": "簡訊→警訊 (term)"}
 {"start": 1576.17, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "大大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 1628.89, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1634.73, "pos": 6, "before": "問挨大養", "from": "秋口", "to": "Choco", "after": "跟美國店", "source": "git:a4277a0"}
@@ -20,6 +25,8 @@
 {"start": 1634.73, "pos": 3, "before": "想問問", "from": "挨", "to": "癌", "after": "大養Ch", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1644.83, "pos": 5, "before": "老婆還在", "from": "賭", "to": "讀", "after": "博，", "source": "git:a4277a0"}
 {"start": 1858.25, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大的兩個", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1951.27, "pos": 2, "before": "就用", "from": "TOTO", "to": "偷偷", "after": "的啦，", "source": "llm:qwen/qwen3.8-27b", "note": "TOTO→偷偷 (term)"}
+{"start": 1957.33, "pos": 4, "before": "就怎麼樣", "from": "TOTO", "to": "偷偷", "after": "進去啊，", "source": "llm:qwen/qwen3.8-27b", "note": "TOTO→偷偷 (term)"}
 {"start": 2018.97, "pos": 11, "before": "此的最佳", "from": "基歐", "to": "績優", "after": "骨，", "source": "qwen:qwen/qwen3.8-27b", "note": "基歐→績優"}
 {"start": 2023.11, "pos": 3, "before": "那感謝", "from": "蒙公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 2024.29, "pos": 2, "before": "讚嘆", "from": "蒙公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}

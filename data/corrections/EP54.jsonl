@@ -1,6 +1,8 @@
 {"start": 259.56, "pos": 0, "before": "", "from": "治", "to": "資", "after": "安危機", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
 {"start": 452.92, "pos": 2, "before": "可能", "from": "治", "to": "資", "after": "安防禦的", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
 {"start": 522.68, "pos": 0, "before": "", "from": "治", "to": "資", "after": "安專家A", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
+{"start": 522.68, "pos": 9, "before": "lex ", "from": "Thomas", "to": "Stamos", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Alex Thomas→Alex Stamos (proper_noun)"}
+{"start": 597.2, "pos": 8, "before": "lex ", "from": "Thomas", "to": "Stamos", "after": "也認為說", "source": "llm:qwen/qwen3.8-27b", "note": "Alex Thomas→Alex Stamos (proper_noun)"}
 {"start": 630.13, "pos": 32, "before": "士天國一", "from": "揮", "to": "輝", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
 {"start": 635.83, "pos": 12, "before": "士天國一", "from": "揮", "to": "輝", "after": "是什麼的", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
 {"start": 694.86, "pos": 6, "before": "來有一個", "from": "忠玉", "to": "中裕", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "忠玉→中裕"}
@@ -9,6 +11,7 @@
 {"start": 709.24, "pos": 2, "before": "何大", "from": "義", "to": "一", "after": "博士就是", "source": "git:bc19257"}
 {"start": 721.7, "pos": 0, "before": "", "from": "忠玉", "to": "中裕", "after": "啦那或者", "source": "qwen:qwen/qwen3.8-27b", "note": "忠玉→中裕"}
 {"start": 735.0, "pos": 4, "before": "浩鼎基亞", "from": "忠玉", "to": "中裕", "after": "就把他的", "source": "qwen:qwen/qwen3.8-27b", "note": "忠玉→中裕"}
+{"start": 803.9, "pos": 8, "before": "的暈船的", "from": "趙孟哲", "to": "造夢者", "after": "講的這個", "source": "llm:qwen/qwen3.8-27b", "note": "趙孟哲→造夢者 (term)"}
 {"start": 811.78, "pos": 19, "before": "獄的這個", "from": "TNB355", "to": "TMB-355", "after": "", "source": "git:bc19257"}
 {"start": 811.78, "pos": 15, "before": "就是以中", "from": "獄", "to": "裕", "after": "的這個T", "source": "qwen:qwen/qwen3.8-27b", "note": "中獄→中裕"}
 {"start": 866.65, "pos": 7, "before": "士天國一", "from": "揮", "to": "輝", "after": "呢他們已", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}

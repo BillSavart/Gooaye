@@ -21,6 +21,7 @@
 {"start": 1575.57, "pos": 40, "before": "可能像是", "from": "利基", "to": "立積", "after": "什麼，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}
 {"start": 1589.83, "pos": 15, "before": "，就是像", "from": "銳裕", "to": "瑞昱", "after": "這種公司", "source": "qwen:qwen/qwen3.8-27b", "note": "銳裕→瑞昱"}
 {"start": 1592.67, "pos": 12, "before": "的，因為", "from": "銳裕", "to": "瑞昱", "after": "它就是在", "source": "qwen:qwen/qwen3.8-27b", "note": "銳裕→瑞昱"}
+{"start": 1642.7, "pos": 9, "before": "上也是回", "from": "滿身", "to": "蠻深", "after": "的，可是", "source": "llm:qwen/qwen3.8-27b", "note": "回滿身的→回蠻深的 (term)"}
 {"start": 1771.6, "pos": 15, "before": "，挖弓是", "from": "夢弓", "to": "孟恭", "after": "。嗨大家", "source": "qwen:qwen/qwen3.8-27b", "note": "夢弓→孟恭"}
 {"start": 2011.88, "pos": 71, "before": "好可愛，", "from": "愛", "to": "癌", "after": "大好，先", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2011.88, "pos": 92, "before": "情，希望", "from": "愛", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -29,6 +30,7 @@
 {"start": 2042.18, "pos": 20, "before": "奢望他有", "from": "愛", "to": "癌", "after": "大的成就", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2042.18, "pos": 53, "before": "呆，謝謝", "from": "愛", "to": "癌", "after": "大，希望", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2167.38, "pos": 95, "before": "啊，那個", "from": "古埃", "to": "股癌", "after": "是節目的", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2197.39, "pos": 4, "before": "事實小社", "from": "處", "to": "畜", "after": "，我處我", "source": "llm:qwen/qwen3.8-27b", "note": "社處→社畜 (term)"}
 {"start": 2224.69, "pos": 8, "before": "如何能從", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2227.39, "pos": 1, "before": "聽", "from": "古埃", "to": "股癌", "after": "就能領悟", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2508.75, "pos": 2, "before": "希望", "from": "古", "to": "股", "after": "癌每集的", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
@@ -39,3 +41,5 @@
 {"start": 2674.82, "pos": 3, "before": "最後祝", "from": "艾", "to": "癌", "after": "大績效噴", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2842.83, "pos": 3, "before": "我覺得", "from": "Flamingo", "to": "Flamenco", "after": "可以看一", "source": "git:bc19257"}
 {"start": 2846.01, "pos": 11, "before": "很喜歡吃", "from": "Cheros", "to": "Churros", "after": ",", "source": "git:bc19257"}
+{"start": 2913.41, "pos": 4, "before": "他媽自小", "from": "勤勞", "to": "情勒", "after": "家暴又性", "source": "llm:qwen/qwen3.8-27b", "note": "勤勞→情勒 (term); 性教→信教 (term)"}
+{"start": 2913.41, "pos": 9, "before": "勒家暴又", "from": "性", "to": "信", "after": "教且有憂", "source": "llm:qwen/qwen3.8-27b", "note": "勤勞→情勒 (term); 性教→信教 (term)"}

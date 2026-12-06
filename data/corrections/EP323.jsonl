@@ -15,9 +15,12 @@
 {"start": 2125.24, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "有沒有聽", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2137.64, "pos": 5, "before": "然只能夠", "from": "AIDA", "to": "癌大", "after": "線上陪我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2160.5, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2161.24, "pos": 11, "before": "開集嘴臭", "from": "必宣載", "to": "幣圈仔", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "必宣載→幣圈仔 (term)"}
 {"start": 2165.36, "pos": 2, "before": "還是", "from": "AIDA", "to": "癌大", "after": "現在是善", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2171.52, "pos": 5, "before": "後另外請", "from": "AIDA", "to": "癌大", "after": "幫我住在", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2184.02, "pos": 3, "before": "那謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2190.66, "pos": 0, "before": "", "from": "必宣載", "to": "幣圈仔", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "必宣載→幣圈仔 (term)"}
+{"start": 2191.5, "pos": 6, "before": "幾個詐騙", "from": "載", "to": "仔", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "詐騙載→詐騙仔 (term)"}
 {"start": 2221.22, "pos": 1, "before": "但", "from": "A", "to": "癌", "after": "大總說活", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 2233.62, "pos": 4, "before": "記得之前", "from": "A", "to": "癌", "after": "大說，", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 2240.34, "pos": 2, "before": "好奇", "from": "A", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}

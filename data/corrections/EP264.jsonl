@@ -1,3 +1,5 @@
+{"start": 238.32, "pos": 123, "before": "一直丟對", "from": "張", "to": "帳", "after": "單，其實", "source": "llm:qwen/qwen3.8-27b", "note": "對張單→對帳單 (term)"}
+{"start": 419.31, "pos": 5, "before": "為我也是", "from": "太", "to": "挑", "after": "攻擊的股", "source": "llm:qwen/qwen3.8-27b", "note": "太攻擊→挑攻擊 (term)"}
 {"start": 596.11, "pos": 1, "before": "威", "from": "慎", "to": "盛", "after": "她就很喜", "source": "git:bc19257"}
 {"start": 881.39, "pos": 6, "before": "種大型的", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 992.19, "pos": 5, "before": "地生產的", "from": "BRD", "to": "BYD", "after": "跟小鵬", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}

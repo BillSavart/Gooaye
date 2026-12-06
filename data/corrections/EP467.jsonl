@@ -1,6 +1,7 @@
 {"start": 73.96, "pos": 26, "before": "時候輸入", "from": "谷", "to": "股", "after": "癌專屬的", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 73.96, "pos": 34, "before": "的折扣碼", "from": "谷", "to": "股", "after": "癌450", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 625.42, "pos": 3, "before": "所以像", "from": "FREZ", "to": "Threads", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads"}
+{"start": 678.14, "pos": 4, "before": "你就不是", "from": "潮市中心", "to": "曹氏宗親", "after": "會的話，", "source": "llm:qwen/qwen3.8-27b", "note": "潮市中心會→曹氏宗親會 (term)"}
 {"start": 1069.47, "pos": 13, "before": "訴你說它", "from": "Robotex", "to": "Robotaxi", "after": "要取消掉", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1101.55, "pos": 5, "before": "後美光的", "from": "炫耀", "to": "share ", "after": "掉，", "source": "git:bc19257"}
 {"start": 1107.55, "pos": 14, "before": "爆炸性的", "from": "毛巾", "to": "margin", "after": "去給它估", "source": "git:bc19257"}
@@ -23,6 +24,7 @@
 {"start": 2592.08, "pos": 8, "before": "sla的", "from": "Robotex", "to": "Robotaxi", "after": "也能夠帶", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 2596.52, "pos": 7, "before": "泰山的菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2724.22, "pos": 14, "before": "很傳統的", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 2840.78, "pos": 0, "before": "", "from": "福利連", "to": "芙莉蓮", "after": "裡面用砍", "source": "llm:qwen/qwen3.8-27b", "note": "福利連→芙莉蓮 (proper_noun)"}
 {"start": 2849.56, "pos": 2, "before": "不是", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2868.7, "pos": 1, "before": "請", "from": "艾", "to": "癌", "after": "大鑑定此", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2925.74, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

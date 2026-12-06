@@ -21,6 +21,7 @@
 {"start": 1637.5, "pos": 20, "before": "集要推薦", "from": "蘇丹", "to": "書單", "after": "，", "source": "git:bc19257"}
 {"start": 1645.96, "pos": 0, "before": "", "from": "骨牌", "to": "股癌", "after": "都有點悵", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1647.84, "pos": 13, "before": "t都沒有", "from": "骨牌", "to": "股癌", "after": "好聽，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 1656.14, "pos": 7, "before": "是有一個", "from": "淑女", "to": "書啦", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "淑女→書啦 (term)"}
 {"start": 1820.88, "pos": 14, "before": "些不錯的", "from": "基歐", "to": "績優", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "基歐→績優; 基歐股→績優股"}
 {"start": 1838.32, "pos": 5, "before": "為我看到", "from": "多拉網", "to": "哆啦王", "after": "有寫一篇", "source": "git:bc19257"}
 {"start": 1949.48, "pos": 2, "before": "聽了", "from": "AIDA", "to": "癌大", "after": "跟其他交", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -37,3 +38,4 @@
 {"start": 2941.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大比較看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2946.04, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，祝愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2946.04, "pos": 6, "before": "癌大，祝", "from": "愛", "to": "癌", "after": "大家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3014.36, "pos": 0, "before": "", "from": "新", "to": "心", "after": "字的凱，", "source": "llm:qwen/qwen3.8-27b", "note": "新字→心字 (term)"}

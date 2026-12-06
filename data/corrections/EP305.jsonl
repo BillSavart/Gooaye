@@ -24,6 +24,8 @@
 {"start": 2659.98, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2676.46, "pos": 5, "before": "後最近聽", "from": "愛", "to": "癌", "after": "大節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2680.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大最近是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2759.04, "pos": 9, "before": "是人家要", "from": "綱", "to": "空", "after": "你，", "source": "llm:qwen/qwen3.8-27b", "note": "綱你→空你 (term)"}
+{"start": 2760.74, "pos": 4, "before": "真的是要", "from": "綱", "to": "空", "after": "你啊，", "source": "llm:qwen/qwen3.8-27b", "note": "綱你→空你 (term)"}
 {"start": 2786.08, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2869.82, "pos": 5, "before": "那天看到", "from": "A16G", "to": "a16z", "after": "的老闆，", "source": "git:bc19257"}
 {"start": 2934.78, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

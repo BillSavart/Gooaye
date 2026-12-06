@@ -1,4 +1,5 @@
 {"start": 12.8, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "新款壁掛", "source": "git:d43172a"}
+{"start": 230.64, "pos": 27, "before": "勢股，要", "from": "泰洛", "to": "汰弱", "after": "留強，", "source": "llm:qwen/qwen3.8-27b", "note": "泰洛留強→汰弱留強 (term)"}
 {"start": 953.28, "pos": 3, "before": "然後被", "from": "9E APP", "to": "91APP", "after": "買去，", "source": "git:d43172a"}
 {"start": 1160.9, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "這兩項指", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1350.4, "pos": 2, "before": "我去", "from": "全", "to": "群", "after": "聯的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "全聯→群聯"}

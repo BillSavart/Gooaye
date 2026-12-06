@@ -1,4 +1,6 @@
 {"start": 377.0, "pos": 5, "before": "是跑去摸", "from": "秋口", "to": "Choco", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 546.48, "pos": 5, "before": "種硬體的", "from": "毛巾", "to": "母雞", "after": "啦", "source": "llm:qwen/qwen3.8-27b", "note": "毛巾→母雞 (term)"}
+{"start": 583.22, "pos": 1, "before": "像", "from": "毛巾", "to": "母雞", "after": "的角色", "source": "llm:qwen/qwen3.8-27b", "note": "毛巾→母雞 (term)"}
 {"start": 632.58, "pos": 3, "before": "那這個", "from": "Adaptive", "to": "aiDAPTIV+", "after": "方案是什", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 764.66, "pos": 9, "before": "型就像說", "from": "Lama", "to": "Llama", "after": "模型可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 773.56, "pos": 3, "before": "甚至是", "from": "HPM", "to": "HBM", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "HPM→HBM"}
@@ -13,6 +15,7 @@
 {"start": 1572.9, "pos": 26, "before": "哪一個是", "from": "儲值", "to": "除息", "after": "股哪一個", "source": "git:bc19257"}
 {"start": 1623.32, "pos": 41, "before": "是這些高", "from": "谷希", "to": "股息", "after": "的表地在", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
 {"start": 1826.76, "pos": 11, "before": "是經濟的", "from": "儲存", "to": "櫥窗", "after": "啊", "source": "git:bc19257"}
+{"start": 1830.22, "pos": 26, "before": "供應鏈狂", "from": "瘸", "to": "缺", "after": "啊", "source": "llm:qwen/qwen3.8-27b", "note": "狂瘸→狂缺 (term)"}
 {"start": 1961.14, "pos": 5, "before": "茫交易宅", "from": "愛", "to": "癌", "after": "大您好想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2088.82, "pos": 26, "before": "個可能是", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2296.41, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安希望", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

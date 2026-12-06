@@ -9,6 +9,7 @@
 {"start": 450.83, "pos": 18, "before": "，像之前", "from": "新", "to": "星", "after": "宇航空剛", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 459.45, "pos": 23, "before": "同體家在", "from": "新", "to": "星", "after": "宇嘛，那", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 482.49, "pos": 1, "before": "那", "from": "新", "to": "星", "after": "宇航空我", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
+{"start": 524.61, "pos": 9, "before": "我自己在", "from": "解罵", "to": "減碼", "after": "之後，就", "source": "llm:qwen/qwen3.8-27b", "note": "解罵→減碼 (term)"}
 {"start": 552.09, "pos": 41, "before": "己要買小", "from": "規固", "to": "鬼股", "after": "了嘛，所", "source": "qwen:qwen/qwen3.8-27b", "note": "小規固→小鬼股"}
 {"start": 756.7, "pos": 8, "before": "，或像是", "from": "華", "to": "樺", "after": "漢，或像", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華; 華漢→樺漢"}
 {"start": 756.7, "pos": 14, "before": "，或像是", "from": "林", "to": "凌", "after": "華，其實", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華; 華漢→樺漢"}
@@ -32,11 +33,13 @@
 {"start": 1194.08, "pos": 6, "before": "是什麼星", "from": "雲", "to": "宇", "after": "航空在那", "source": "qwen:qwen/qwen3.8-27b", "note": "星雲→星宇"}
 {"start": 1298.78, "pos": 12, "before": "這些小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1452.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大從平凡", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1585.13, "pos": 4, "before": "我說什麼", "from": "在", "to": "債", "after": "的觀念是", "source": "llm:qwen/qwen3.8-27b", "note": "在的→債的 (term)"}
 {"start": 1915.48, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "小弟是電", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1941.26, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家要怎", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2325.6, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "很好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2341.28, "pos": 2, "before": "還請", "from": "Aida", "to": "癌大", "after": "指點迷津", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2445.42, "pos": 5, "before": "個策略的", "from": "未", "to": "胃", "after": "納量放不", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 2582.44, "pos": 5, "before": "後有一個", "from": "古外", "to": "股癌", "after": "的節目，", "source": "llm:qwen/qwen3.8-27b", "note": "古外→股癌 (proper_noun)"}
 {"start": 2627.58, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大陪我度", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2633.96, "pos": 2, "before": "希望", "from": "海", "to": "癌", "after": "大幫忙念", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2649.0, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大來到你", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

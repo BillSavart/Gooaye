@@ -1,4 +1,6 @@
 {"start": 52.25, "pos": 22, "before": "，買到全", "from": "年", "to": "聯", "after": "必須要請", "source": "git:bc19257"}
+{"start": 52.25, "pos": 27, "before": "必須要請", "from": "志願收贏", "to": "支援收銀", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "志願收贏→支援收銀 (term)"}
+{"start": 84.43, "pos": 9, "before": "入折扣碼", "from": "GOAYE", "to": "GOOAYE", "after": "的話，還", "source": "llm:qwen/qwen3.8-27b", "note": "GOAYE→GOOAYE (proper_noun)"}
 {"start": 542.74, "pos": 8, "before": "給你給到", "from": "4P1", "to": "Forward P/E", "after": "到20到", "source": "git:bc19257"}
 {"start": 1018.22, "pos": 2, "before": "下面", "from": "鵬城", "to": "朋程", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程; 鵬城，→朋程，"}
 {"start": 1019.84, "pos": 6, "before": "086宏", "from": "傑", "to": "捷", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 傑科，→捷科，; 宏傑科→宏捷科; 宏傑科，→宏捷科，"}
@@ -14,6 +16,9 @@
 {"start": 1108.72, "pos": 4, "before": "還有一個", "from": "星邁", "to": "新麥", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "星邁→新麥"}
 {"start": 1109.32, "pos": 0, "before": "", "from": "星邁", "to": "新麥", "after": "是賣這個", "source": "qwen:qwen/qwen3.8-27b", "note": "星邁→新麥"}
 {"start": 1118.44, "pos": 5, "before": "方說像是", "from": "利", "to": "麗", "after": "豐KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "利豐→麗豐"}
+{"start": 1309.38, "pos": 6, "before": "叫做《反", "from": "制", "to": "智", "after": "》，", "source": "llm:qwen/qwen3.8-27b", "note": "反制→反智 (term)"}
+{"start": 1311.5, "pos": 3, "before": "那《反", "from": "制", "to": "智", "after": "》這本我", "source": "llm:qwen/qwen3.8-27b", "note": "反制→反智 (term)"}
+{"start": 1326.28, "pos": 11, "before": "看看《反", "from": "制", "to": "智", "after": "》這本書", "source": "llm:qwen/qwen3.8-27b", "note": "反制→反智 (term)"}
 {"start": 1534.16, "pos": 6, "before": "ETF ", "from": "Power", "to": "Bubble", "after": ",", "source": "git:bc19257"}
 {"start": 2082.8, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2083.92, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有交過台", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}

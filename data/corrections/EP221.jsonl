@@ -27,6 +27,7 @@
 {"start": 1504.86, "pos": 4, "before": "有注意到", "from": "駕", "to": "稼", "after": "動率的部", "source": "git:bc19257"}
 {"start": 1515.44, "pos": 10, "before": "到九成的", "from": "駕", "to": "稼", "after": "動率", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1732.54, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1818.72, "pos": 9, "before": "能只要在", "from": "consult", "to": "Costco", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "consult→Costco (company)"}
 {"start": 1916.37, "pos": 0, "before": "", "from": "融", "to": "榮", "after": "成一直狀", "source": "git:bc19257"}
 {"start": 1921.09, "pos": 0, "before": "", "from": "陣容", "to": "正隆", "after": "就是龍頭", "source": "git:bc19257"}
 {"start": 1923.71, "pos": 2, "before": "永豐", "from": "於", "to": "餘", "after": "水處理教", "source": "git:bc19257"}

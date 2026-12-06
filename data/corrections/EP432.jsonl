@@ -4,8 +4,14 @@
 {"start": 353.66, "pos": 70, "before": "聽一下法", "from": "術", "to": "說", "after": "會。", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說; 秋口→Choco"}
 {"start": 647.78, "pos": 215, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面算是", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 677.78, "pos": 31, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，他", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 889.74, "pos": 207, "before": "大概是在", "from": "4", "to": "", "after": "十幾倍左", "source": "llm:qwen/qwen3.8-27b", "note": "4十幾倍→十幾倍 (number)"}
+{"start": 920.74, "pos": 185, "before": "0%，那", "from": "羈", "to": "積", "after": "壓訂單b", "source": "llm:qwen/qwen3.8-27b", "note": "羈壓訂單→積壓訂單 (term); 什麼叫做羈壓訂單→什麼叫做積壓訂單 (term)"}
+{"start": 920.74, "pos": 222, "before": "什麼叫做", "from": "羈", "to": "積", "after": "壓訂單呢", "source": "llm:qwen/qwen3.8-27b", "note": "羈壓訂單→積壓訂單 (term); 什麼叫做羈壓訂單→什麼叫做積壓訂單 (term)"}
+{"start": 950.74, "pos": 69, "before": "提到說像", "from": "羈", "to": "積", "after": "壓的le", "source": "llm:qwen/qwen3.8-27b", "note": "羈壓的lead time→積壓的lead time (term)"}
 {"start": 980.74, "pos": 2, "before": "應該", "from": "COWAS", "to": "CoWoS", "after": "這邊是順", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
 {"start": 980.74, "pos": 57, "before": "能本來在", "from": "COWAS", "to": "CoWoS", "after": "這邊，然", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
+{"start": 1338.44, "pos": 0, "before": "", "from": "公衛電", "to": "供應鏈", "after": "做出來的", "source": "llm:qwen/qwen3.8-27b", "note": "公衛電→供應鏈 (term)"}
+{"start": 1381.62, "pos": 17, "before": "海或是說", "from": "FIA", "to": "FIH", "after": "就整個大", "source": "llm:qwen/qwen3.8-27b", "note": "FIA→FIH (company)"}
 {"start": 1682.16, "pos": 5, "before": "像說一個", "from": "G12", "to": "G42", "after": ",", "source": "git:bc19257"}
 {"start": 1775.56, "pos": 18, "before": "再做一波", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1778.84, "pos": 6, "before": "底誰會是", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}

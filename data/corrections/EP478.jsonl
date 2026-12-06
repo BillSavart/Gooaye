@@ -23,9 +23,12 @@
 {"start": 1182.03, "pos": 0, "before": "", "from": "文茂", "to": "穩懋", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "文茂→穩懋"}
 {"start": 1187.41, "pos": 11, "before": "86宏捷", "from": "克", "to": "科", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏捷克→宏捷科"}
 {"start": 1193.49, "pos": 2, "before": "宏捷", "from": "克", "to": "科", "after": "在上半年", "source": "qwen:qwen/qwen3.8-27b", "note": "宏捷克→宏捷科"}
+{"start": 1195.23, "pos": 3, "before": "因為中", "from": "矽", "to": "系", "after": "這邊有蠻", "source": "llm:qwen/qwen3.8-27b", "note": "中矽→中系 (term)"}
 {"start": 1198.29, "pos": 3, "before": "然後在", "from": "文茂", "to": "穩懋", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "文茂→穩懋"}
+{"start": 1242.79, "pos": 4, "before": "變成是延", "from": "東", "to": "宕", "after": "的狀態，", "source": "llm:qwen/qwen3.8-27b", "note": "延東→延宕 (term)"}
 {"start": 1259.85, "pos": 9, "before": "那時候的", "from": "鬱金", "to": "玉晶", "after": "光也是這", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 1276.57, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "這邊在下", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
+{"start": 1283.77, "pos": 8, "before": "我們在中", "from": "矽", "to": "系", "after": "的代理商", "source": "llm:qwen/qwen3.8-27b", "note": "中矽→中系 (term)"}
 {"start": 1313.71, "pos": 0, "before": "", "from": "加", "to": "稼", "after": "動率上升", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1444.87, "pos": 7, "before": "老公你對", "from": "靈異", "to": "零壹", "after": "的看法，", "source": "qwen:qwen/qwen3.8-27b", "note": "靈異→零壹"}
 {"start": 1453.97, "pos": 0, "before": "", "from": "靈異", "to": "零壹", "after": "就是台灣", "source": "git:bc19257"}

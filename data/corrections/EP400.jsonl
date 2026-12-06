@@ -9,6 +9,7 @@
 {"start": 386.54, "pos": 6, "before": "不好先用", "from": "Sysco", "to": "Cisco", "after": "之類的。", "source": "git:bc19257"}
 {"start": 410.8, "pos": 34, "before": "道那個光", "from": "照", "to": "罩", "after": "就多了好", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 416.22, "pos": 13, "before": "去做這個", "from": "EDA2", "to": "EDA tools", "after": "的運用跟", "source": "git:bc19257"}
+{"start": 527.06, "pos": 18, "before": "它可能是", "from": "810W", "to": "80~100W", "after": "吧。", "source": "llm:qwen/qwen3.8-27b", "note": "810W→80~100W (number)"}
 {"start": 616.3, "pos": 28, "before": "DIA的", "from": "SPAC", "to": "Spec", "after": "。", "source": "git:bc19257"}
 {"start": 652.92, "pos": 16, "before": "是確實的", "from": "回答", "to": "輝達", "after": "去針對美", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 751.64, "pos": 6, "before": "個應該是", "from": "XXM", "to": "SXM", "after": "的一個結", "source": "git:bc19257"}

@@ -30,9 +30,11 @@
 {"start": 2160.31, "pos": 12, "before": "講說這些", "from": "薩斯", "to": "SaaS ", "after": "公司長啥", "source": "git:bc19257"}
 {"start": 2217.14, "pos": 6, "before": "PS或是", "from": "P1", "to": "P/E", "after": ",", "source": "git:bc19257"}
 {"start": 2259.2, "pos": 6, "before": "你可以用", "from": "P1", "to": "P/E", "after": "去分析的", "source": "git:bc19257"}
+{"start": 2363.92, "pos": 5, "before": "沖航運賠", "from": "報", "to": "爆", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "賠報→賠爆 (term)"}
 {"start": 2374.08, "pos": 3, "before": "那恭喜", "from": "矮", "to": "癌", "after": "大寶寶出", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2377.12, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大全家天", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2378.36, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "永遠可愛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2385.64, "pos": 0, "before": "", "from": "合售", "to": "和碩", "after": "才是屬於", "source": "llm:qwen/qwen3.8-27b", "note": "合售→和碩 (company)"}
 {"start": 2439.74, "pos": 7, "before": "多人都把", "from": "骨骸", "to": "股癌", "after": "當助眠，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2642.36, "pos": 5, "before": "個聯茂、", "from": "臺耀", "to": "台燿", "after": "、臺光電", "source": "git:bc19257"}
 {"start": 2649.56, "pos": 1, "before": "啟", "from": "機跟太陽", "to": "碁跟台揚", "after": "，", "source": "git:bc19257"}

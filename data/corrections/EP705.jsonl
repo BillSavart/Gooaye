@@ -10,10 +10,13 @@
 {"start": 731.49, "pos": 11, "before": "後面開的", "from": "EPI", "to": "EPS", "after": ",", "source": "git:d43172a"}
 {"start": 733.35, "pos": 0, "before": "", "from": "PS", "to": "EPS", "after": "會很好，", "source": "git:d43172a"}
 {"start": 918.23, "pos": 7, "before": "這樣子的", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 1053.69, "pos": 0, "before": "", "from": "HUG", "to": "Hock", "after": "這一段在", "source": "llm:qwen/qwen3.8-27b", "note": "HUG→Hock (term)"}
 {"start": 1084.43, "pos": 7, "before": "nAI跟", "from": "Amplify", "to": "Anthropic", "after": ",", "source": "git:d43172a"}
 {"start": 1297.85, "pos": 7, "before": "過額外的", "from": "AGE", "to": "Edge", "after": "獲得的東", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1690.61, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1759.09, "pos": 8, "before": "兩次錄製", "from": "幼稚島", "to": "優質的", "after": "節目，", "source": "git:d43172a"}
+{"start": 2040.42, "pos": 2, "before": "我看", "from": "新商店", "to": "信昌電", "after": "一直上去", "source": "llm:qwen/qwen3.8-27b", "note": "新商店→信昌電 (company)"}
+{"start": 2056.6, "pos": 2, "before": "你看", "from": "新商店", "to": "信昌電", "after": "上去，", "source": "llm:qwen/qwen3.8-27b", "note": "新商店→信昌電 (company)"}
 {"start": 2072.76, "pos": 5, "before": "家跑去拿", "from": "鬱金", "to": "玉晶", "after": "光，", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 2074.14, "pos": 0, "before": "", "from": "鬱金", "to": "玉晶", "after": "光反而噴", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 2077.54, "pos": 1, "before": "但", "from": "鬱金", "to": "玉晶", "after": "光就是比", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
@@ -22,6 +25,8 @@
 {"start": 2117.84, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "愛惜我那", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2120.04, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2123.64, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "武安想跟", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 2258.14, "pos": 2, "before": "滿手", "from": "SPCX", "to": "SpaceX", "after": "的我開始", "source": "llm:qwen/qwen3.8-27b", "note": "SPCX→SpaceX (company)"}
+{"start": 2266.12, "pos": 3, "before": "我目前", "from": "SPCX", "to": "SpaceX", "after": "可能也有", "source": "llm:qwen/qwen3.8-27b", "note": "SPCX→SpaceX (company)"}
 {"start": 2336.42, "pos": 1, "before": "祝", "from": "猛宮", "to": "孟恭", "after": "Q4績效", "source": "qwen:qwen/qwen3.8-27b", "note": "猛宮→孟恭"}
 {"start": 2544.02, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2561.92, "pos": 2, "before": "希望", "from": "猛攻", "to": "孟恭", "after": "也開始感", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
@@ -32,3 +37,4 @@
 {"start": 2861.74, "pos": 3, "before": "就是說", "from": "頭", "to": "投", "after": "片我都掌", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 2881.42, "pos": 5, "before": "恭會去聽", "from": "滕景峰", "to": "藤井風", "after": "的演唱會", "source": "git:d43172a"}
 {"start": 2971.37, "pos": 12, "before": "man ", "from": "Meter", "to": "Miller", "after": ",", "source": "git:d43172a"}
+{"start": 2974.03, "pos": 15, "before": "in的正", "from": "級", "to": "脊", "after": "坐墊，", "source": "llm:qwen/qwen3.8-27b", "note": "正級→正脊 (term)"}

@@ -37,7 +37,10 @@
 {"start": 1440.92, "pos": 9, "before": "的一些法", "from": "術", "to": "說", "after": "會資料跟", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1482.24, "pos": 2, "before": "所以", "from": "CPU", "to": "CPO", "after": "的道理是", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1501.5, "pos": 2, "before": "所以", "from": "CPU", "to": "CPO", "after": "可能要稍", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1559.98, "pos": 5, "before": "是連一些", "from": "Amago", "to": "阿貓阿狗", "after": "我覺得都", "source": "llm:qwen/qwen3.8-27b", "note": "Amago→阿貓阿狗 (term)"}
 {"start": 1634.14, "pos": 7, "before": "雅我女婿", "from": "古愛", "to": "股癌", "after": "我親家，", "source": "qwen:qwen/qwen3.8-27b", "note": "古愛→股癌"}
+{"start": 1701.36, "pos": 1, "before": "小", "from": "英", "to": "贏", "after": "柬埔寨的", "source": "llm:qwen/qwen3.8-27b", "note": "小英→小贏 (term)"}
+{"start": 1717.56, "pos": 5, "before": "後提一下", "from": "乃趙", "to": "奶罩", "after": "三寶我笑", "source": "llm:qwen/qwen3.8-27b", "note": "乃趙三寶→奶罩三寶 (term)"}
 {"start": 1805.92, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好久不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1818.68, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1848.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大平常會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -54,6 +57,7 @@
 {"start": 2559.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大美極結", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2562.24, "pos": 5, "before": "是從EP", "from": "往", "to": "網", "after": "飛往天上", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}
 {"start": 2573.0, "pos": 0, "before": "", "from": "全職", "to": "權值", "after": "股像是A", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 2592.55, "pos": 4, "before": "覺得不愛", "from": "洗", "to": "惜", "after": "羽毛，", "source": "llm:qwen/qwen3.8-27b", "note": "不愛洗羽毛→不愛惜羽毛 (term)"}
 {"start": 2784.1, "pos": 2, "before": "請問", "from": "每", "to": "美", "after": "股指數投", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2812.14, "pos": 4, "before": "那另外請", "from": "AIDA", "to": "癌大", "after": "幫我跟誤", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2816.26, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

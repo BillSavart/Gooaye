@@ -2,6 +2,10 @@
 {"start": 62.18, "pos": 45, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即想", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; gooay1→gooaye"}
 {"start": 192.42, "pos": 22, "before": "壓了一個", "from": "BRAKON", "to": "Broadcom", "after": "，那BR", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 192.42, "pos": 32, "before": "om，那", "from": "BRAKON", "to": "Broadcom", "after": "後來就爆", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
+{"start": 221.12, "pos": 41, "before": "起來的是", "from": "廣", "to": "光", "after": "通嘛。", "source": "llm:qwen/qwen3.8-27b", "note": "廣通→光通 (term)"}
+{"start": 239.54, "pos": 8, "before": "一些當然", "from": "廣", "to": "光", "after": "通還有蠻", "source": "llm:qwen/qwen3.8-27b", "note": "廣通→光通 (term)"}
+{"start": 261.08, "pos": 24, "before": "是差不多", "from": "廣", "to": "光", "after": "通是今年", "source": "llm:qwen/qwen3.8-27b", "note": "廣通→光通 (term)"}
+{"start": 274.06, "pos": 7, "before": "來就進入", "from": "廣", "to": "光", "after": "通嘛，所", "source": "llm:qwen/qwen3.8-27b", "note": "廣通→光通 (term)"}
 {"start": 691.01, "pos": 4, "before": "跟晶片的", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 702.91, "pos": 18, "before": "到的一些", "from": "頭", "to": "投", "after": "片量，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 759.71, "pos": 11, "before": "nAI的", "from": "Hardpanel", "to": "Jalapeño", "after": "呢，", "source": "git:d43172a"}
@@ -15,5 +19,6 @@
 {"start": 1421.76, "pos": 2, "before": "這個", "from": "常", "to": "廠", "after": "務相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "常務→廠務"}
 {"start": 1935.04, "pos": 8, "before": "家四口和", "from": "秋口", "to": "Choco", "after": "一切平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2116.72, "pos": 16, "before": "說十字笛", "from": "猛攻", "to": "孟恭", "after": "會入手嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 2116.72, "pos": 13, "before": "爾達傳說", "from": "十字", "to": "時之", "after": "笛孟恭會", "source": "llm:qwen/qwen3.8-27b", "note": "十字笛→時之笛 (term)"}
 {"start": 2485.46, "pos": 7, "before": "這種都是", "from": "下外民主", "to": "卸世卸眾", "after": "，", "source": "git:d43172a"}
 {"start": 2608.88, "pos": 4, "before": "一個那個", "from": "Gebrae Champotin", "to": "Gevrey-Chambertin", "after": "的紅酒啦", "source": "git:d43172a"}

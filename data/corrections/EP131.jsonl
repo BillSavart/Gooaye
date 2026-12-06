@@ -23,4 +23,6 @@
 {"start": 2440.82, "pos": 2, "before": "那塞", "from": "林斯", "to": "靈思", "after": "就大公司", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思"}
 {"start": 2468.74, "pos": 2, "before": "據說", "from": "愛", "to": "癌", "after": "大以前是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2475.96, "pos": 3, "before": "想知道", "from": "愛", "to": "癌", "after": "大跳傘的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2495.9, "pos": 3, "before": "我是特", "from": "役", "to": "戰", "after": "營特役聯", "source": "llm:qwen/qwen3.8-27b", "note": "特役營特役聯→特戰營特戰連 (term)"}
+{"start": 2495.9, "pos": 6, "before": "特戰營特", "from": "役聯", "to": "戰連", "after": "的傘兵，", "source": "llm:qwen/qwen3.8-27b", "note": "特役營特役聯→特戰營特戰連 (term)"}
 {"start": 2499.44, "pos": 11, "before": "候是在大", "from": "五", "to": "武", "after": "營，", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}

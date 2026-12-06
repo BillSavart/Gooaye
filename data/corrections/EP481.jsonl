@@ -10,6 +10,8 @@
 {"start": 736.54, "pos": 1, "before": "鴻", "from": "百", "to": "佰", "after": "，", "source": "git:bc19257"}
 {"start": 738.9, "pos": 5, "before": "當然還有", "from": "音", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
 {"start": 740.04, "pos": 2, "before": "因為", "from": "音", "to": "英", "after": "業達本身", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
+{"start": 932.38, "pos": 18, "before": "個是一個", "from": "OCL", "to": "OCP", "after": "的架構，", "source": "llm:qwen/qwen3.8-27b", "note": "OCL→OCP (term)"}
+{"start": 935.9, "pos": 6, "before": "到現在的", "from": "ORV3", "to": "ORv3", "after": "獲得了蠻", "source": "llm:qwen/qwen3.8-27b", "note": "ORV3→ORv3 (term)"}
 {"start": 955.72, "pos": 11, "before": "可能像是", "from": "REC", "to": "Rack", "after": " lev", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 1136.25, "pos": 5, "before": "是說可能", "from": "惠", "to": "輝", "after": "達這邊要", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
 {"start": 1178.47, "pos": 7, "before": "目前去追", "from": "惠", "to": "輝", "after": "達除了這", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
@@ -47,6 +49,7 @@
 {"start": 1794.36, "pos": 0, "before": "", "from": "FREZ", "to": "Threads", "after": "上面人手", "source": "git:bc19257"}
 {"start": 1800.86, "pos": 3, "before": "你就是", "from": "FREZ", "to": "Threads", "after": "裡面的其", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads"}
 {"start": 1813.12, "pos": 4, "before": "你就是光", "from": "陽", "to": "洋", "after": "科股東的", "source": "qwen:qwen/qwen3.8-27b", "note": "光陽科→光洋科"}
+{"start": 1817.62, "pos": 15, "before": "馬博士在", "from": "政證", "to": "爭執", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "政證→爭執 (term)"}
 {"start": 1871.34, "pos": 3, "before": "愛您也", "from": "愛", "to": "癌", "after": "大逼哥，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1894.98, "pos": 2, "before": "我愛", "from": "矮", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1896.72, "pos": 3, "before": "五星吹", "from": "矮", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}

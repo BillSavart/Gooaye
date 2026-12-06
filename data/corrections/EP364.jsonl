@@ -5,7 +5,12 @@
 {"start": 318.22, "pos": 1, "before": "就", "from": "退職", "to": "Toyz", "after": "去打他的", "source": "qwen:qwen/qwen3.8-27b", "note": "退職→Toyz"}
 {"start": 329.88, "pos": 8, "before": "家和萬事", "from": "心", "to": "興", "after": "的一個秘", "source": "qwen:qwen/qwen3.8-27b", "note": "事心→世芯"}
 {"start": 358.6, "pos": 2, "before": "那個", "from": "Toys", "to": "Toyz", "after": "看起來真", "source": "git:bc19257"}
+{"start": 363.68, "pos": 7, "before": "面跑去吃", "from": "豆", "to": "毒", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "吃豆→吃毒 (term)"}
 {"start": 443.1, "pos": 3, "before": "那反而", "from": "退職", "to": "Toyz", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "退職→Toyz"}
+{"start": 499.08, "pos": 6, "before": "後來他吃", "from": "豆", "to": "毒", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "吃豆→吃毒 (term)"}
+{"start": 500.1, "pos": 1, "before": "吃", "from": "豆", "to": "毒", "after": "他那個小", "source": "llm:qwen/qwen3.8-27b", "note": "吃豆→吃毒 (term)"}
+{"start": 509.8, "pos": 1, "before": "吃", "from": "豆", "to": "毒", "after": "是一個好", "source": "llm:qwen/qwen3.8-27b", "note": "吃豆→吃毒 (term)"}
+{"start": 572.72, "pos": 9, "before": "就跑去吃", "from": "豆", "to": "毒", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "吃豆→吃毒 (term)"}
 {"start": 606.9, "pos": 1, "before": "那", "from": "Frez", "to": "Threads", "after": "這個平台", "source": "git:bc19257"}
 {"start": 641.98, "pos": 1, "before": "在", "from": "Fresh", "to": "Threads", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
 {"start": 644.24, "pos": 4, "before": "然後這個", "from": "Fresh", "to": "Threads", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}

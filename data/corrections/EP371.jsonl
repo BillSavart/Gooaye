@@ -4,6 +4,7 @@
 {"start": 520.22, "pos": 8, "before": "買一下超", "from": "達", "to": "導", "after": "，", "source": "git:bc19257"}
 {"start": 522.86, "pos": 5, "before": "實這個超", "from": "達", "to": "導", "after": "的股票，", "source": "git:bc19257"}
 {"start": 658.98, "pos": 9, "before": "什麼銅箔", "from": "機", "to": "基", "after": "板，", "source": "qwen:qwen/qwen3.8-27b", "note": "銅箔機板→銅箔基板"}
+{"start": 967.0, "pos": 4, "before": "所以這個", "from": "still", "to": "stealth", "after": " sta", "source": "llm:qwen/qwen3.8-27b", "note": "still→stealth (term)"}
 {"start": 1209.49, "pos": 12, "before": "它稱為是", "from": "酷嘛", "to": "訊凱", "after": "，", "source": "git:bc19257"}
 {"start": 1211.65, "pos": 3, "before": "公司叫", "from": "迅", "to": "訊", "after": "凱，", "source": "git:bc19257"}
 {"start": 1260.59, "pos": 3, "before": "在那個", "from": "baseball", "to": "baseboard", "after": "上面，", "source": "git:bc19257"}

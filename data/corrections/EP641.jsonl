@@ -1,4 +1,6 @@
 {"start": 595.05, "pos": 6, "before": "用了那個", "from": "Proplexity", "to": "Perplexity", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Proplexity→Perplexity"}
+{"start": 599.95, "pos": 2, "before": "類似", "from": "Open Cloud", "to": "OpenClaw", "after": "的一個雲", "source": "llm:qwen/qwen3.8-27b", "note": "Open Cloud→OpenClaw (term); 雲端板→雲端版 (term)"}
+{"start": 599.95, "pos": 15, "before": "一個雲端", "from": "板", "to": "版", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "Open Cloud→OpenClaw (term); 雲端板→雲端版 (term)"}
 {"start": 1238.16, "pos": 0, "before": "", "from": "零化銀", "to": "磷化銦", "after": "的一個原", "source": "qwen:qwen/qwen3.8-27b", "note": "零化銀→磷化銦; 零化銀的→磷化銦的"}
 {"start": 1325.53, "pos": 11, "before": "可以用在", "from": "CPU", "to": "CPO", "after": "的一些封", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1368.77, "pos": 5, "before": "講說玻璃", "from": "機", "to": "基", "after": "板的封裝", "source": "qwen:qwen/qwen3.8-27b", "note": "玻璃機板→玻璃基板"}
@@ -31,3 +33,4 @@
 {"start": 2982.1, "pos": 1, "before": "元", "from": "泰", "to": "太", "after": "是今天的", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
 {"start": 2994.22, "pos": 4, "before": "然後當然", "from": "炎", "to": "研", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "炎華→研華"}
 {"start": 3015.18, "pos": 2, "before": "那元", "from": "泰", "to": "太", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
+{"start": 3049.72, "pos": 11, "before": "一個什麼", "from": "滷芋", "to": "魯豫", "after": "麵館，", "source": "llm:qwen/qwen3.8-27b", "note": "滷芋麵館→魯豫麵館 (proper_noun)"}

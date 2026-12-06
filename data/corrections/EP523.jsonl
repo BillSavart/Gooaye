@@ -53,6 +53,7 @@
 {"start": 2181.64, "pos": 2, "before": "上次", "from": "來", "to": "癌", "after": "大家說的", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2206.2, "pos": 3, "before": "祝今年", "from": "挨", "to": "癌", "after": "大不吃黑", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2215.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "別鬧，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2470.08, "pos": 15, "before": "用其他的", "from": "原", "to": "元", "after": "件來取代", "source": "llm:qwen/qwen3.8-27b", "note": "原件→元件 (term)"}
 {"start": 2570.94, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安聽你", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2581.44, "pos": 3, "before": "那也祝", "from": "艾", "to": "癌", "after": "大一家五", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2588.42, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大外語能", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -61,8 +62,10 @@
 {"start": 2602.08, "pos": 3, "before": "艾大對", "from": "羽崎", "to": "雨琦", "after": "的喜歡是", "source": "git:a4277a0"}
 {"start": 2602.08, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大對雨琦", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2605.52, "pos": 10, "before": "的很瞭解", "from": "羽崎", "to": "雨琦", "after": "弟弟，", "source": "git:a4277a0"}
+{"start": 2605.52, "pos": 5, "before": "是奶味藍", "from": "斑", "to": "", "after": "的很瞭解", "source": "llm:qwen/qwen3.8-27b", "note": "奶味藍斑→奶味藍 (term)"}
 {"start": 2609.84, "pos": 10, "before": "艾大看著", "from": "羽崎", "to": "雨琦", "after": "弟弟的影", "source": "git:a4277a0"}
 {"start": 2609.84, "pos": 6, "before": "很難想像", "from": "艾", "to": "癌", "after": "大看著雨", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2609.84, "pos": 18, "before": "的影片在", "from": "撒", "to": "傻", "after": "笑，", "source": "llm:qwen/qwen3.8-27b", "note": "撒笑→傻笑 (term)"}
 {"start": 2612.8, "pos": 10, "before": "醒來看著", "from": "羽崎", "to": "雨琦", "after": "在枕邊嘟", "source": "git:a4277a0"}
 {"start": 2619.28, "pos": 3, "before": "那這個", "from": "羽崎", "to": "雨琦", "after": "呢是因為", "source": "git:a4277a0"}
 {"start": 2885.71, "pos": 10, "before": "明顯違反", "from": "遺", "to": "醫", "after": "囑，", "source": "git:a4277a0"}

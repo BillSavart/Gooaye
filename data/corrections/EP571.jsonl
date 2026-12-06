@@ -4,6 +4,7 @@
 {"start": 635.18, "pos": 2, "before": "像是", "from": "Notebook LAM", "to": "NotebookLM", "after": ",", "source": "git:a4277a0"}
 {"start": 741.26, "pos": 7, "before": "gle ", "from": "LMA", "to": "NotebookLM", "after": "更是有它", "source": "git:a4277a0"}
 {"start": 922.66, "pos": 1, "before": "但", "from": "NobleGalaxy", "to": "NotebookLM", "after": "至少我去", "source": "git:a4277a0"}
+{"start": 934.16, "pos": 7, "before": "一個就是", "from": "Mark and Jason", "to": "Marc Andreessen", "after": "的一個訪", "source": "llm:qwen/qwen3.8-27b", "note": "Mark and Jason→Marc Andreessen (proper_noun)"}
 {"start": 989.74, "pos": 5, "before": "像說像是", "from": "波仙部", "to": "玻纖布", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙部→玻纖布"}
 {"start": 992.5, "pos": 2, "before": "那你", "from": "波仙部", "to": "玻纖布", "after": "跟石英部", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙部→玻纖布"}
 {"start": 1241.94, "pos": 0, "before": "", "from": "波", "to": "玻", "after": "纖布啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}

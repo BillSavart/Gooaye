@@ -1,3 +1,6 @@
+{"start": 73.86, "pos": 0, "before": "", "from": "機箱", "to": "激賞", "after": "主委聽眾", "source": "llm:qwen/qwen3.8-27b", "note": "機箱→激賞 (term); 吳二喆→五二折 (term)"}
+{"start": 73.86, "pos": 6, "before": "主委聽眾", "from": "吳二喆", "to": "五二折", "after": "愛您優惠", "source": "llm:qwen/qwen3.8-27b", "note": "機箱→激賞 (term); 吳二喆→五二折 (term)"}
+{"start": 692.2, "pos": 3, "before": "你看，", "from": "回答", "to": "輝達", "after": "這個就是", "source": "llm:qwen/qwen3.8-27b", "note": "回答→輝達 (company)"}
 {"start": 973.86, "pos": 16, "before": "大的一個", "from": "頭", "to": "投", "after": "片生產方", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1047.94, "pos": 12, "before": "棒的一個", "from": "ERROR", "to": "ROE", "after": ",", "source": "git:bc19257"}
 {"start": 1050.0, "pos": 8, "before": "New ", "from": "Game", "to": "Market", "after": " Sha", "source": "git:bc19257"}

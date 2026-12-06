@@ -3,6 +3,7 @@
 {"start": 258.9, "pos": 8, "before": "賣西班牙", "from": "Cherry", "to": "churros", "after": "", "source": "git:a4277a0"}
 {"start": 267.24, "pos": 9, "before": "最喜歡的", "from": "Valour", "to": "Valor", "after": "", "source": "git:a4277a0"}
 {"start": 269.04, "pos": 7, "before": "家店做的", "from": "Cherry", "to": "churros", "after": "", "source": "git:a4277a0"}
+{"start": 433.82, "pos": 5, "before": "只是後來", "from": "騎完", "to": "崎頂", "after": "夜市好像", "source": "llm:qwen/qwen3.8-27b", "note": "騎完夜市→崎頂夜市 (proper_noun)"}
 {"start": 660.88, "pos": 5, "before": "個禮拜像", "from": "偽", "to": "緯", "after": "創的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 663.6, "pos": 2, "before": "其實", "from": "偽", "to": "緯", "after": "創這個故", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 743.52, "pos": 4, "before": "像是這種", "from": "紅白", "to": "鴻佰", "after": "", "source": "git:a4277a0"}
@@ -21,6 +22,7 @@
 {"start": 986.76, "pos": 10, "before": "017 ", "from": "齊鴻", "to": "奇鋐", "after": "所去供應", "source": "qwen:qwen/qwen3.8-27b", "note": "齊鴻→奇鋐"}
 {"start": 1082.28, "pos": 6, "before": "200、", "from": "GP300", "to": "GB300", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "GP300→GB300"}
 {"start": 1317.21, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1723.75, "pos": 8, "before": "做一個多", "from": "礦", "to": "空", "after": "配置", "source": "llm:qwen/qwen3.8-27b", "note": "多礦→多空 (term)"}
 {"start": 1951.75, "pos": 2, "before": "怪我", "from": "挨", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1998.7, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "爾任城", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2041.04, "pos": 2, "before": "我愛", "from": "艾", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

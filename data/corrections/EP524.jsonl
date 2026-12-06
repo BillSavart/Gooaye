@@ -1,5 +1,6 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 104.08, "pos": 37, "before": "特別是在", "from": "太鼓", "to": "台股", "after": "的方面。", "source": "git:a4277a0"}
+{"start": 322.04, "pos": 13, "before": "們平常在", "from": "攀簽", "to": "盤前", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "攀簽→盤前 (term)"}
 {"start": 548.32, "pos": 10, "before": "家都在發", "from": "訪詞", "to": "紡織", "after": "相關的，", "source": "git:a4277a0"}
 {"start": 749.48, "pos": 9, "before": "是做這個", "from": "PowerPimic", "to": "PMIC", "after": "的，", "source": "git:a4277a0"}
 {"start": 1079.66, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的一個財", "source": "git:a4277a0"}

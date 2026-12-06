@@ -18,6 +18,7 @@
 {"start": 1154.8, "pos": 4, "before": "那算下來", "from": "Marvel", "to": "Marvell", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1256.86, "pos": 12, "before": "財報也跟", "from": "Marvel", "to": "Marvell", "after": "太像了吧", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1267.28, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面給了", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1284.18, "pos": 1, "before": "有", "from": "100萬臺", "to": "一千萬台", "after": "啦，", "source": "llm:qwen/qwen3.8-27b", "note": "100萬臺→一千萬台 (number)"}
 {"start": 1327.54, "pos": 7, "before": "下去討論", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1405.24, "pos": 0, "before": "", "from": "Thomahawk", "to": "Tomahawk", "after": "也是一個", "source": "git:bc19257"}
 {"start": 1436.04, "pos": 2, "before": "一些", "from": "銷賽", "to": "Sell-side", "after": "報告你翻", "source": "git:bc19257"}

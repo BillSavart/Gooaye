@@ -28,6 +28,8 @@
 {"start": 2311.87, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "也健康，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2391.97, "pos": 2, "before": "參加", "from": "夫人", "to": "扶輪", "after": "社，", "source": "git:d43172a"}
 {"start": 2394.07, "pos": 3, "before": "什麼青", "from": "山社", "to": "商會", "after": "，", "source": "git:d43172a"}
+{"start": 2728.07, "pos": 8, "before": "噴掉一個", "from": "硝", "to": "肖", "after": "楠嘛，", "source": "llm:qwen/qwen3.8-27b", "note": "硝楠→肖楠 (term)"}
+{"start": 2734.39, "pos": 9, "before": "是好幾個", "from": "硝", "to": "肖", "after": "楠，", "source": "llm:qwen/qwen3.8-27b", "note": "硝楠→肖楠 (term)"}
 {"start": 2882.8, "pos": 0, "before": "", "from": "Nabeus", "to": "Nebius", "after": "的中文怎", "source": "qwen:qwen/qwen3.8-27b", "note": "Nabeus→Nebius"}
 {"start": 2972.46, "pos": 10, "before": "有買過信", "from": "華", "to": "驊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 2975.08, "pos": 11, "before": "自己有信", "from": "華", "to": "驊", "after": "10張，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}

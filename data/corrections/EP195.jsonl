@@ -3,6 +3,7 @@
 {"start": 1162.32, "pos": 13, "before": "較單純的", "from": "四子", "to": "市值", "after": "型的ET", "source": "qwen:qwen/qwen3.8-27b", "note": "四子型→市值型"}
 {"start": 1456.47, "pos": 2, "before": "就是", "from": "每", "to": "美", "after": "股一個我", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1622.21, "pos": 7, "before": "oom跟", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
+{"start": 1743.43, "pos": 6, "before": "ric ", "from": "Pachunas", "to": "Balchunas", "after": "在幾季前", "source": "llm:qwen/qwen3.8-27b", "note": "Pachunas→Balchunas (proper_noun)"}
 {"start": 1777.59, "pos": 5, "before": "為我覺得", "from": "Pentier", "to": "Palantir", "after": "的相關資", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
 {"start": 1812.75, "pos": 4, "before": "就是說以", "from": "Pentier", "to": "Palantir", "after": "的角度來", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
 {"start": 1828.37, "pos": 3, "before": "五星給", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -12,6 +13,7 @@
 {"start": 1897.03, "pos": 12, "before": "候買那個", "from": "耀", "to": "燿", "after": "華嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 2114.21, "pos": 11, "before": "別是因為", "from": "挨", "to": "癌", "after": "大金錢買", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2259.33, "pos": 6, "before": "跑來問你", "from": "骨牌", "to": "股癌", "after": "說怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 2516.56, "pos": 1, "before": "那", "from": "一", "to": "癌", "after": "大你好，", "source": "llm:qwen/qwen3.8-27b", "note": "一大→癌大 (proper_noun)"}
 {"start": 2523.86, "pos": 15, "before": "人都在請", "from": "AIDA", "to": "癌大", "after": "推薦Po", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2533.88, "pos": 13, "before": "鐘來闡述", "from": "AIDA", "to": "癌大", "after": "對於某個", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2538.44, "pos": 2, "before": "畢竟", "from": "AIDA", "to": "癌大", "after": "已經算前", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

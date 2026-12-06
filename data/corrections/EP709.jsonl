@@ -5,6 +5,7 @@
 {"start": 1068.88, "pos": 5, "before": "後要去買", "from": "Amthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 1077.74, "pos": 2, "before": "什麼", "from": "Amthropic", "to": "Anthropic", "after": "的內部人", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 1083.06, "pos": 2, "before": "所以", "from": "Amthropic", "to": "Anthropic", "after": "下什麼掉", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
+{"start": 1145.64, "pos": 2, "before": "或是", "from": "DARIAL MODY", "to": "DARIO AMODEI", "after": "的一些內", "source": "llm:qwen/qwen3.8-27b", "note": "DARIAL MODY→DARIO AMODEI (proper_noun)"}
 {"start": 1385.69, "pos": 2, "before": "付給", "from": "Enthropic", "to": "Anthropic", "after": "的錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
 {"start": 1402.11, "pos": 1, "before": "用", "from": "Cloud", "to": "Claude", "after": " Cod", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1615.89, "pos": 4, "before": "你看整個", "from": "Enthropic", "to": "Anthropic", "after": "的這些員", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
@@ -24,4 +25,5 @@
 {"start": 2497.71, "pos": 1, "before": "請", "from": "夢工", "to": "孟恭", "after": "川普的雲", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2500.39, "pos": 2, "before": "也祝", "from": "夢工", "to": "孟恭", "after": "一家與各", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2516.97, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "我又來問", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2518.89, "pos": 2, "before": "介紹", "from": "cleo", "to": "Kaleo", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "cleo→Kaleo (proper_noun)"}
 {"start": 3007.37, "pos": 2, "before": "客家", "from": "猛攻", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}

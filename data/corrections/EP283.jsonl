@@ -1,4 +1,6 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "阿斗", "to": "Alto", "after": "贊助。", "source": "git:bc19257"}
+{"start": 113.78, "pos": 28, "before": "校聯幫的", "from": "議", "to": "一", "after": "員，校聯", "source": "llm:qwen/qwen3.8-27b", "note": "議員→一員 (term)"}
+{"start": 190.86, "pos": 83, "before": "有聞到林", "from": "香", "to": "襄", "after": "的味道啊", "source": "llm:qwen/qwen3.8-27b", "note": "林香→林襄 (proper_noun)"}
 {"start": 263.76, "pos": 58, "before": "一個是高", "from": "鴻", "to": "虹", "after": "安，然後", "source": "git:bc19257"}
 {"start": 263.76, "pos": 77, "before": "麼，林靜", "from": "怡", "to": "儀", "after": "，林靜怡", "source": "git:bc19257"}
 {"start": 263.76, "pos": 81, "before": "儀，林靜", "from": "怡", "to": "儀", "after": "醫生，反", "source": "git:bc19257"}
@@ -33,6 +35,7 @@
 {"start": 2030.14, "pos": 3, "before": "想問問", "from": "AIDA", "to": "癌大", "after": "都是買進", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2039.92, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2040.5, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "投資路上", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2089.82, "pos": 8, "before": "時候在做", "from": "spam", "to": "SPAN", "after": "雙sel", "source": "llm:qwen/qwen3.8-27b", "note": "spam→SPAN (term)"}
 {"start": 2287.86, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示哪種", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2290.84, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2326.98, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}

@@ -25,6 +25,7 @@
 {"start": 878.4, "pos": 2, "before": "因為", "from": "Kager", "to": "CAGR", "after": "就是50", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}
 {"start": 1076.02, "pos": 2, "before": "像是", "from": "奇仰", "to": "其陽", "after": "，", "source": "git:bc19257"}
 {"start": 1211.8, "pos": 17, "before": "ndry", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1371.67, "pos": 13, "before": "個有效的", "from": "斬貨", "to": "戰果", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "斬貨→戰果 (term)"}
 {"start": 1391.59, "pos": 5, "before": "下來就等", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1392.77, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "二月多會", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1409.29, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}

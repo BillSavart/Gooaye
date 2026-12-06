@@ -7,6 +7,8 @@
 {"start": 1797.71, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "陪我度過", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1803.05, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1806.55, "pos": 2, "before": "想聽", "from": "AIDA", "to": "癌大", "after": "分享對於", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1909.17, "pos": 10, "before": "進市場的", "from": "知", "to": "汁", "after": "男，", "source": "llm:qwen/qwen3.8-27b", "note": "知男→汁男 (term)"}
+{"start": 1955.95, "pos": 2, "before": "明年", "from": "初六創", "to": "出來烙", "after": "賽，", "source": "llm:qwen/qwen3.8-27b", "note": "初六創賽→出來烙賽 (term)"}
 {"start": 1962.37, "pos": 0, "before": "", "from": "打理由", "to": "達里歐", "after": "，", "source": "git:bc19257"}
 {"start": 1962.83, "pos": 0, "before": "", "from": "打理由", "to": "達里歐", "after": "今年被笑", "source": "git:bc19257"}
 {"start": 1966.33, "pos": 1, "before": "那", "from": "打理由", "to": "達里歐", "after": "被笑得要", "source": "git:bc19257"}

@@ -2,6 +2,10 @@
 {"start": 244.41, "pos": 4, "before": "最早彭博", "from": "士", "to": "社", "after": "寫700", "source": "git:bc19257"}
 {"start": 296.97, "pos": 22, "before": "，他去買", "from": "玉幣", "to": "育碧", "after": "之類的，", "source": "git:bc19257"}
 {"start": 371.41, "pos": 6, "before": "才變成動", "from": "勢", "to": "視", "after": "暴雪，但", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
+{"start": 678.83, "pos": 19, "before": "h台灣前", "from": "市民", "to": "四名", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "前市民→前四名 (term)"}
+{"start": 686.15, "pos": 11, "before": "後玩到前", "from": "市民", "to": "四名", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "前市民→前四名 (term)"}
+{"start": 693.03, "pos": 9, "before": "用的甘之", "from": "魯夷", "to": "如飴", "after": "這樣，", "source": "llm:qwen/qwen3.8-27b", "note": "甘之魯夷→甘之如飴 (term)"}
+{"start": 702.13, "pos": 8, "before": "他就是前", "from": "市民", "to": "四名", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "前市民→前四名 (term)"}
 {"start": 795.17, "pos": 12, "before": "可以把動", "from": "勢", "to": "視", "after": "暴雪四億", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
 {"start": 1460.39, "pos": 5, "before": "他手上的", "from": "狗屎", "to": "個股", "after": "，", "source": "git:bc19257"}
 {"start": 1908.6, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -26,3 +30,4 @@
 {"start": 2452.13, "pos": 8, "before": "自從聽到", "from": "挨", "to": "癌", "after": "大說不要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2460.21, "pos": 7, "before": "自從聽到", "from": "挨", "to": "癌", "after": "大之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2465.89, "pos": 4, "before": "真的超愛", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2544.8, "pos": 7, "before": "跑去買中", "from": "碳層", "to": "探針", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "中碳層→中探針 (company)"}

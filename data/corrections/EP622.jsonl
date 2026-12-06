@@ -1,9 +1,13 @@
+{"start": 10.63, "pos": 7, "before": "身救人的", "from": "意識", "to": "義士", "after": "與家常，", "source": "llm:qwen/qwen3.8-27b", "note": "意識與家常→義士與家屬 (term); 餘媽媽→余媽媽 (proper_noun)"}
+{"start": 10.63, "pos": 11, "before": "義士與家", "from": "常", "to": "屬", "after": "，以及展", "source": "llm:qwen/qwen3.8-27b", "note": "意識與家常→義士與家屬 (term); 餘媽媽→余媽媽 (proper_noun)"}
+{"start": 10.63, "pos": 26, "before": "與尊嚴的", "from": "餘", "to": "余", "after": "媽媽，", "source": "llm:qwen/qwen3.8-27b", "note": "意識與家常→義士與家屬 (term); 餘媽媽→余媽媽 (proper_noun)"}
 {"start": 793.85, "pos": 10, "before": "元去買了", "from": "Grok", "to": "Groq", "after": "的團隊，", "source": "git:d43172a"}
 {"start": 800.49, "pos": 8, "before": "軟跑去買", "from": "Infliction", "to": "Inflection", "after": " AI喔", "source": "qwen:qwen/qwen3.8-27b", "note": "Infliction AI→Inflection; Infliction→Inflection"}
 {"start": 815.05, "pos": 3, "before": "那這個", "from": "Grok", "to": "Groq", "after": "呢，", "source": "git:d43172a"}
 {"start": 816.53, "pos": 3, "before": "然後跟", "from": "Infliction", "to": "Inflection", "after": " AI可", "source": "qwen:qwen/qwen3.8-27b", "note": "Infliction AI→Inflection; Infliction→Inflection"}
 {"start": 873.63, "pos": 13, "before": "A會去買", "from": "Grok", "to": "Groq", "after": "呢？", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
 {"start": 946.31, "pos": 2, "before": "結合", "from": "Grok", "to": "Groq", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
+{"start": 983.07, "pos": 3, "before": "就覺得", "from": "阿多順", "to": "大多數人", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "阿多順→大多數人 (term)"}
 {"start": 986.47, "pos": 2, "before": "處理", "from": "會計", "to": "灰階", "after": "的，", "source": "git:d43172a"}
 {"start": 1068.81, "pos": 5, "before": "為那時候", "from": "Gruck", "to": "Groq", "after": "就是跑出", "source": "git:d43172a"}
 {"start": 1126.21, "pos": 5, "before": "以像之前", "from": "Grok", "to": "Groq", "after": "它如果要", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
@@ -19,5 +23,6 @@
 {"start": 2474.55, "pos": 13, "before": "司買下納", "from": "茲", "to": "智", "after": "捷的新聞", "source": "qwen:qwen/qwen3.8-27b", "note": "茲捷→智捷"}
 {"start": 2536.84, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2549.44, "pos": 1, "before": "做", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2583.48, "pos": 3, "before": "把你當", "from": "跳蛋", "to": "踏墊", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "跳蛋→踏墊 (term)"}
 {"start": 2902.62, "pos": 5, "before": "前有提到", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch,→Impinj,; Inpinch→Impinj"}
 {"start": 2917.44, "pos": 6, "before": "其實像是", "from": "Inpinch", "to": "Impinj", "after": "的RFI", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch→Impinj"}

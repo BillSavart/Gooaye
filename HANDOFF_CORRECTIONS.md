@@ -12,23 +12,22 @@
 
 ---
 
-## 0.5 最新進度（2026-12-04）：接手先看這裡
+## 0.5 最新進度（2026-12-06）：接手先看這裡
 
 - **完成**：
   - 第 1 步：修正紀錄接進主程式。
   - 第 2 步：Qwen 逐處判斷，包含第 4b 輪和 CrowdStrike。
   - 第 3 步：外部詞庫加拼音比對的第一輪，以及「回答／回檔／輝達」補問。
-  - **第 5A 步（2026-12-04）**：擴充 `src/qwen_judge.py --pairs-file`，用既有的逐處選擇架構完成高投資報酬率三批判斷（`lexicon review --min-support 1`、精選 125 組財經／公司／交易錯字對 `step5a_finance_pairs.txt`、精選 21 組節目／業配／Threads 錯字對 `step5a_podcast_pairs.txt`）。共 6,649 題（0 error），全數人工覆核後新增 288 筆覆寫至 `qwen_review.json`（總計 596 筆），寫入 4,257 處（淨增 4,239 筆 overlay 紀錄，涵蓋 672 集）。
-  - 目前狀態：修正紀錄 **25,575 筆**（涵蓋全部 719 集），`rebuild --check` `json=0 md=0`、0 conflict；`pytest` **70 passed**（尚未 commit／push，待使用者確認）。細節見第 5 節。
+  - **第 5A 步（2026-12-04，`d571a3b`）**：擴充 `src/qwen_judge.py --pairs-file`，完成高投資報酬率三批判斷（6,649 題、0 error），新增 288 筆覆寫至 `qwen_review.json`（總計 596 筆），寫入 4,257 處（涵蓋 672 集）。
+  - **新集補轉與精修（2026-12-06，`594b0ae`）**：完成 `EP720 | 🌰`（2026-12-05，50:49）本地 RTX 3080 無幻覺重轉（0 警告）、269 筆 `source="review"` 逐字稿打磨與 Stage 4 報告，並清空 `data/audio/` 全部本地 MP3；已推送至 `origin/main`。
+  - **第 5B 步（2026-12-06，已完成並套用）**：實作 `src/qwen_correct.py`、`data/corrections/queue/step5b_extra_spots.jsonl` 與 `tests/test_qwen_correct.py`（`pytest` **79 passed**）；跑完 `--confirm --workers 2` 共 2,451 chunk（14 筆 JSON 截斷 error），產出 1,344 筆通過驗證之候選修改（agreed=1,114、disagreed=230）與 819 筆自動擋下。全數 1,344 筆經人工＋前後文＋網路查證覆核，建立 `data/corrections/queue/qwen_correct_review.json`（132 筆覆寫：75 筆駁回、57 筆修正為查證後正名），套用 **1,267 處**（跨 537 集，0 stale、0 overlap）。
+  - 目前狀態：修正紀錄 **27,122 筆**（涵蓋全部 720 集），`rebuild --check` `json=0 md=0`、**0 conflict**；待使用者確認後 commit & push 第 5B 步成果。
 - **跳過**：第 4 步（評估基準）。使用者不想人工校對。
-- **下一步：第 5B 步（Qwen 受限自由修正，`src/qwen_correct.py`）**。開工前條件已盤點完成：
-  1. **範圍（Stage 5A 套用後剩餘量）**：
-     - Stage 4 報告 `review_terms` 總計 3,610 筆，Stage 5A 後仍存在於逐字稿者降至 2,598 筆（683 集）；**排除聽眾 ID／暱稱後剩 1,842 筆（652 集）**，其中 1,398 筆有具體 `suspected_term`、444 筆屬開放／待確認項目。
-     - 加上第 3 步補問存疑保留的 3 處「回答」（EP497、EP718、EP329）。
-  2. **輸出格式**：Qwen 回修改清單 JSON，程式逐筆驗證（原文存在、發音／編輯距離相似、禁改髒話與語助詞、長度變化上限）。LM Studio 的 OpenAI 相容 API 用 `response_format` 指定 JSON schema。
-  3. **怎麼確認沒改壞**：沒有第 4 步的基準，沿用 Claude 全審／高風險抽查覆寫到 review 檔的做法。
+- **下一步選項**：
+  1. **收尾選項（可選）**：重跑或手動處理第 5B 步剩餘的 14 筆截斷 error chunk（其中明確可修者包含 EP588 `湘南資本→肖楠資本`、EP707 `笑男子文→肖楠資本`、EP79 `那下有理所→那下好離手`），以及檢視 772 筆因 `not_similar_sound` 被擋下的跨語系候選。
+  2. **第 6 步（見下方）**：視需求導入第二模型交叉比對或本機音檔審核頁；日常維護則隨新集數發布持續轉錄＋精修＋產出 Stage 4 報告。
 - **工作方式**：
-  - 審核交給 Claude 決定。使用者說過「我懶得審 你覺得是什麼就是什麼」。
+  - 審核交給助手決定。使用者說過「我懶得審 你覺得是什麼就是什麼」。
   - 長時間的 Qwen 工作給使用者 PowerShell 指令，在自己的終端機跑。跑完一定要 `lms unload --all`。
   - commit 和 push 前先問。
 
@@ -385,7 +384,26 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
   - 同段重疊解耦（11 處）：保留較短候選（如 `臺子`、`臺紙`、`直立`、`利基`）與 `Marvel CPU`，讓較長詞（`臺子啟→台指期`、`直立率→殖利率`、`利基店→力積電`）或拆分詞（`Marvell CPO`）無衝突生效
 - **套用與驗證**：`qwen_judge apply --write` 寫入 4,257 處（0 overlap、新項目 0 stale）；`rebuild` 更新 672 集 JSON 與 `.md`；`rebuild --check` 回報 `json=0 md=0`、總計 **25,575 筆**（涵蓋全部 719 集，淨增 4,239 筆 overlay 紀錄）、**0 conflict**；`pytest` **70 passed**。
 
-#### 第 5B 步：受限自由修正（`src/qwen_correct.py`，下一步）
+#### 第 5B 步：受限自由修正（`src/qwen_correct.py`）— ✅ 2026-12-06 完成並套用
+
+**實作（2026-12-04～12-06）**：`src/qwen_correct.py`、`data/corrections/queue/step5b_extra_spots.jsonl`、`tests/test_qwen_correct.py`（9 項單元測試，全套 `pytest` 79 passed）：
+
+- **候選切塊（`build_chunks`）**：
+  - 掃描 `data/reports/EP*_report.json` 尚存於現行逐字稿的 `review_terms`（精準排除聽眾 ID／暱稱類備註，保留 QA 內容中的真實財經／專有名詞錯字），依報告時間戳 ±120 秒精準定位（避免命中同集其他已被修過的常見詞），若屬罕見詞且全集 ≤12 處則自動展開同集全部出現位置；並納入 `step5b_extra_spots.jsonl`（EP497/EP718/EP329 存疑「回答」）。
+  - 每個命中段前後各擴 1 段為「可修改段落」，相近（≤6 段且 ≤45 秒）合併為單一 chunk（上限 20 段），另附前 6 段／後 4 段「僅供上下文，勿改」段落、集數日期、`tickers_and_sectors`、`context_watch_terms`、`qwen_hints.json` 說明與報告備註。
+  - `run --dry-run` 實測：**2,465 個 chunk**（679 集、8,669 可修改段落、prompt 長度 525–2,147 字、中位數 820 字）。
+- **嚴格驗證（`validate_edit`）**：
+  - 拒絕：非可修改段落、空／無變化、純臺/台異體字、純標點空白、超過長度上限或核心長度變化過大、找不到原文或切斷英文／數字詞邊界、刪除或替換髒話（幹／他媽／靠北／三小等）、刪改語助詞／填充詞、核心讀音不相似（中文字母聲母＋韻母逐音節相似度 ≥ 0.55、英文拼字＋子音鍵、中文口語數字展開如 `200億↔210`、`55↔550`、跨語系拼音／縮寫首字母 ≥ 0.50）、同段重疊。
+  - 通過與被拒項目（含 `reject_reason` 與 `similarity`）一併寫入 `data/corrections/queue/qwen_correct.jsonl`（可續跑）。
+- **兩次驗證（`--confirm` / `--passes 2`）**：`--confirm` 先以 `temperature=0` 跑 Pass 1，有提出 ≥1 筆通過驗證的修改時才以 `temperature=0.3` 跑 Pass 2 標記 `agreed: true/false`，省去空白段重複推論約 35–40% 時間，並以 `edit_core_key()` 正規化兩次比對（避免 `文件→穩健` 與 `文件的→穩健的` 被誤判為不一致）。
+- **全量執行與審核套用（2026-12-06）**：
+  - **執行結果**：`qwen_correct.jsonl` 完成 **2,451 chunks**（14 筆 JSON 截斷 error），接受 **1,344 筆**（`agreed=1,114`、`disagreed=230`；high 1,092 / medium 246 / low 6），自動拒絕 **819 筆**（`not_similar_sound` 772、`punct_only` 11、`length_ratio` 9、`not_editable_segment` 9 等）。
+  - **全量人工＋查證覆核**：逐筆讀完全部 1,344 筆接受修改，於 `data/corrections/queue/qwen_correct_review.json` 寫入 **132 筆覆寫**（**75 筆駁回**＋**57 筆修正**）：
+    - 重大誤改攔截：EP353 `辛耘→星雲`（辛耘 3583 為真實 CoWoS 設備股；並同步抓出 3 處 Qwen 幻覺代號 `6183`）、EP699 `宙斯→週四`（實為奧德賽宙斯法則）、EP599 `打羊蹄山戰鬼→玩羊蹄山之魂`（台灣官方譯名本為《羊蹄山戰鬼》）、EP312 `N3B→N3E`（蘋果實為 N3B）、EP2 `買回來→賣出來`（極性反轉 ×2）、EP30 `鹿→肉`（好市多大玩偶鹿）、EP88 `富士康→富世康`（實為台灣富士康廣告吸金案）、EP426 `八點傳感→八點觸感`、EP302 `秋→強`、EP326 `奇蒙子→氣悶子`、EP507 `黑菇→黑狗`、EP699 `做八大→做八代`、EP416/419 `AP5`、以及含 `...`／`XX` 佔位符等。
+    - 查證後精準正名覆寫：節目經典梗 `汁男`（6 處，原被改為吃瓜／直男／宅男／紙男）、`黑屌T`（EP98 ×3，Cyberpunk 2077 聯名周邊）、`喬致庸`（EP384/408/433/442 ×4）、`林智勝`（EP590 ×3）、`肖楠資本／肖楠`（EP584/586/703 ×4）、`佳銥國際`（EP626 ×2）、`時晴`（EP710）、`杯狗遊戲`（EP681）、`樹仔下`（EP668 宜蘭農場）、`宙斯`（EP696）、`捏軟陣線`（EP696）、`國際四和弦`（EP103/399 ×2）、`K砲`（EP260 ×2）、`騎馬與`（EP92 騎馬與砍殺）、`Marc Andreessen`（EP571）、`Fluidstack`（EP618）、`Perplexity Computer`（EP646）、`Anduril的Red Hat`（EP521）、`VIAV、TER`（EP673）、`8、90奈米`（EP445）、`優式資本`（EP559）、`堵麥`（EP560）、`選股`（EP581）、`孟恭你老公`（EP588）、`債蛙亡魂`（EP535）、`甘之如飴`（EP211）、`荷葉`（EP356 修正簡體字）、`雞雞`（EP444）等。
+  - **套用與驗證**：`qwen_correct apply --write` 寫入 **1,267 處**（`already: 2`、0 stale、0 overlap）；`rebuild` 更新 **537 集** JSON 與 `.md`；`rebuild --check` 回報 `json=0 md=0`、全 720 集累計 **27,122 筆** overlay 紀錄、**0 conflict**。
+
+原始規劃（留作參考）：
 
 **不能讓 Qwen 整段重寫**：它會把口語順成書面語、刪掉「他媽」「幹」、自己修文法，而且你分不出哪裡被改過。
 

@@ -4,6 +4,7 @@
 {"start": 58.86, "pos": 10, "before": "好，阿北", "from": "出事", "to": "初四", "after": "了，終於", "source": "git:bc19257"}
 {"start": 58.86, "pos": 18, "before": "終於來到", "from": "出事", "to": "初四", "after": "，很快的", "source": "git:bc19257"}
 {"start": 86.26, "pos": 4, "before": "我的遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 123.26, "pos": 6, "before": "在還怎麼", "from": "提價額", "to": "T+2", "after": "，你知道", "source": "llm:qwen/qwen3.8-27b", "note": "提價額→T+2 (term)"}
 {"start": 355.06, "pos": 0, "before": "", "from": "McDonnell", "to": "McDonald's", "after": ",", "source": "git:bc19257"}
 {"start": 355.74, "pos": 0, "before": "", "from": "Axon Mobile", "to": "ExxonMobil", "after": ",", "source": "git:bc19257"}
 {"start": 409.02, "pos": 11, "before": "使用像是", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}

@@ -19,6 +19,7 @@
 {"start": 1543.46, "pos": 2, "before": "就像", "from": "古埃", "to": "股癌", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1567.36, "pos": 5, "before": "也不用喝", "from": "廚師", "to": "除濕", "after": "機的水，", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
 {"start": 1568.88, "pos": 3, "before": "不用拿", "from": "廚師", "to": "除濕", "after": "機的水去", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
+{"start": 1797.93, "pos": 4, "before": "就上下交", "from": "鄉", "to": "相", "after": "賊啊，", "source": "llm:qwen/qwen3.8-27b", "note": "上下交鄉賊→上下交相賊 (term)"}
 {"start": 1855.14, "pos": 4, "before": "古萊大我", "from": "興建", "to": "新進", "after": "一家公司", "source": "git:bc19257"}
 {"start": 1928.14, "pos": 7, "before": "底什麼是", "from": "積極", "to": "基期", "after": "低？", "source": "git:bc19257"}
 {"start": 1929.88, "pos": 0, "before": "", "from": "積極", "to": "基期", "after": "低是一個", "source": "git:bc19257"}

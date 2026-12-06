@@ -30,6 +30,7 @@
 {"start": 3015.22, "pos": 51, "before": "說這個是", "from": "國外", "to": "股癌", "after": "在買", "source": "git:bc19257"}
 {"start": 3048.0, "pos": 19, "before": "麼，我買", "from": "普", "to": "譜", "after": "瑞再加這", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 3051.82, "pos": 1, "before": "那", "from": "普", "to": "譜", "after": "瑞出掉自", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
+{"start": 3051.82, "pos": 5, "before": "譜瑞出掉", "from": "自制", "to": "這隻", "after": "有留", "source": "llm:qwen/qwen3.8-27b", "note": "自制→這隻 (term)"}
 {"start": 3056.98, "pos": 31, "before": "個，就是", "from": "普", "to": "譜", "after": "瑞，威鋒", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 3061.74, "pos": 1, "before": "聯", "from": "揚", "to": "陽", "after": "，然後可", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩; 聯揚→聯陽"}
 {"start": 3061.74, "pos": 11, "before": "再加一個", "from": "翔", "to": "祥", "after": "碩", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩; 聯揚→聯陽"}

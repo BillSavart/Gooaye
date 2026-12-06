@@ -16,6 +16,7 @@
 {"start": 1742.64, "pos": 3, "before": "然後是", "from": "Coplay", "to": "Cold Plate", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 1749.68, "pos": 6, "before": "太可能放", "from": "Coplay", "to": "Cold Plate", "after": "進去，", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 1780.25, "pos": 8, "before": "都是一個", "from": "Coplay", "to": "Cold Plate", "after": "壓在晶片", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 1863.86, "pos": 6, "before": "道就像是", "from": "GP", "to": "GB200", "after": "本來講說", "source": "llm:qwen/qwen3.8-27b", "note": "GP→GB200 (term)"}
 {"start": 1916.5, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大安男友", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2005.08, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "優質節目", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2007.88, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大; 祝福AIDA→祝福癌大; 福AIDA→福癌大"}

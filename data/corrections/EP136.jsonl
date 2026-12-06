@@ -5,6 +5,12 @@
 {"start": 47.77, "pos": 3, "before": "我覺得", "from": "Cobo", "to": "Kobo", "after": "這段寫的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 53.79, "pos": 7, "before": "覺得樂天", "from": "Cobo", "to": "Kobo", "after": "的閱讀器", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 589.51, "pos": 12, "before": "中國的中", "from": "興", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
+{"start": 957.7, "pos": 8, "before": "一個叫做", "from": "SENHANS", "to": "Senhance", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
+{"start": 960.8, "pos": 5, "before": "們中文叫", "from": "SENHANS", "to": "Senhance", "after": "的一個醫", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
+{"start": 963.98, "pos": 8, "before": "講說這個", "from": "SENHANS", "to": "Senhance", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
+{"start": 969.42, "pos": 4, "before": "然後這個", "from": "SENHANS", "to": "Senhance", "after": "手術系統", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
+{"start": 971.46, "pos": 3, "before": "但其實", "from": "SENHANS", "to": "Senhance", "after": "這家公司", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
+{"start": 995.5, "pos": 3, "before": "那這個", "from": "SENHANS", "to": "Senhance", "after": "的系統呢", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (company)"}
 {"start": 1038.02, "pos": 9, "before": "到比方說", "from": "四星", "to": "世芯", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1041.22, "pos": 3, "before": "或是說", "from": "藥燈", "to": "耀登", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "藥燈→耀登"}
 {"start": 1187.74, "pos": 2, "before": "好像", "from": "連", "to": "聯", "after": "電也就漲", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}

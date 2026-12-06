@@ -1,6 +1,8 @@
 {"start": 71.53, "pos": 16, "before": "n的官網", "from": "古埃", "to": "股癌", "after": "專屬賣場", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 79.05, "pos": 9, "before": "輸入我們", "from": "古埃", "to": "股癌", "after": "的專屬優", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 79.05, "pos": 34, "before": "賣場還有", "from": "4期", "to": "47 ", "after": "折起的商", "source": "llm:qwen/qwen3.8-27b", "note": "4期折起→47 折起 (number)"}
 {"start": 205.47, "pos": 179, "before": "就是一種", "from": "封", "to": "風", "after": "控了啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 897.0, "pos": 7, "before": "一下什麼", "from": "MOSFET-553", "to": "MOSFET-五四三", "after": "小，", "source": "llm:qwen/qwen3.8-27b", "note": "553小→五四三小 (term)"}
 {"start": 1580.74, "pos": 0, "before": "", "from": "Ritz", "to": "REITs", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ritz→REITs"}
 {"start": 1748.86, "pos": 4, "before": "那時候烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1750.92, "pos": 4, "before": "那時候是", "from": "JPN", "to": "JPM", "after": "還哪一家", "source": "git:bc19257"}

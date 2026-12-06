@@ -7,6 +7,7 @@
 {"start": 901.99, "pos": 0, "before": "", "from": "Bart", "to": "Bard", "after": "在後面追", "source": "git:bc19257"}
 {"start": 1064.69, "pos": 13, "before": "說法叫做", "from": "Prime", "to": "Prompt", "after": " Eng", "source": "git:bc19257"}
 {"start": 1196.57, "pos": 2, "before": "像是", "from": "NEVER", "to": "NAVER", "after": ",", "source": "git:bc19257"}
+{"start": 1208.91, "pos": 2, "before": "像是", "from": "DPEX", "to": "DeepX", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "DPEX→DeepX (company)"}
 {"start": 1214.57, "pos": 14, "before": "過創意跟", "from": "試行", "to": "世芯", "after": "來做執行", "source": "qwen:qwen/qwen3.8-27b", "note": "試行→世芯"}
 {"start": 1443.81, "pos": 12, "before": "的一個年", "from": "負額", "to": "複合", "after": "成長，", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
 {"start": 1457.25, "pos": 4, "before": "AI的年", "from": "負額", "to": "複合", "after": "成長是多", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}

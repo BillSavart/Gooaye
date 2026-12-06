@@ -20,6 +20,7 @@
 {"start": 1363.33, "pos": 24, "before": "U或者說", "from": "VRubin", "to": "Vera Rubin", "after": ",", "source": "git:d43172a"}
 {"start": 1369.53, "pos": 28, "before": "個，呃，", "from": "Epic", "to": "EPYC", "after": " Zen", "source": "git:d43172a"}
 {"start": 1453.17, "pos": 11, "before": "的朋友跟", "from": "CSV", "to": "CSP ", "after": "的朋友請", "source": "git:d43172a"}
+{"start": 1464.75, "pos": 10, "before": "個，呃，", "from": "SuperPath", "to": "SuperPOD", "after": "或是一個", "source": "llm:qwen/qwen3.8-27b", "note": "SuperPath→SuperPOD (term)"}
 {"start": 1485.49, "pos": 4, "before": "特別是在", "from": "Agentive", "to": "Agentic", "after": " Wor", "source": "qwen:qwen/qwen3.8-27b", "note": "Agentive→Agentic"}
 {"start": 1567.39, "pos": 2, "before": "或是", "from": "Agenti", "to": "Agentic", "after": " AI的", "source": "git:d43172a"}
 {"start": 2050.9, "pos": 2, "before": "有個", "from": "降卸", "to": "醬蟹", "after": "啊，", "source": "git:d43172a"}

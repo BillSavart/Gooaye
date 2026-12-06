@@ -1,3 +1,6 @@
+{"start": 250.92, "pos": 147, "before": "計在渣打", "from": "麻", "to": "馬", "after": "那時候才", "source": "llm:qwen/qwen3.8-27b", "note": "渣打麻→渣打馬 (proper_noun)"}
+{"start": 464.6, "pos": 139, "before": "果膠外加", "from": "煙", "to": "鹽", "after": "錠，煙錠", "source": "llm:qwen/qwen3.8-27b", "note": "煙錠→鹽錠 (term)"}
+{"start": 591.68, "pos": 109, "before": "來他跟蒙", "from": "哥", "to": "格", "after": "結合之後", "source": "llm:qwen/qwen3.8-27b", "note": "蒙哥→蒙格 (proper_noun)"}
 {"start": 672.92, "pos": 73, "before": "還是在我", "from": "架頭", "to": "價投", "after": "的範圍，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 712.38, "pos": 1, "before": "有", "from": "架頭", "to": "價投", "after": "者，有動", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 742.0, "pos": 1, "before": "嘴", "from": "架頭", "to": "價投", "after": "，嘴左側", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
@@ -8,6 +11,7 @@
 {"start": 1290.62, "pos": 7, "before": "你可能聽", "from": "古來", "to": "股癌", "after": "這個節目", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1437.92, "pos": 2, "before": "就是", "from": "Amthropic", "to": "Anthropic", "after": "這邊去跟", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 1502.18, "pos": 9, "before": "可能像是", "from": "Enthropic", "to": "Anthropic", "after": "或是Op", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1543.86, "pos": 11, "before": "就是誰是", "from": "Skinning", "to": "Skin in the game", "after": "的人，", "source": "llm:qwen/qwen3.8-27b", "note": "Skinning→Skin in the game (term)"}
 {"start": 1916.68, "pos": 2, "before": "安安", "from": "猛工", "to": "孟恭", "after": "自己標題", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 1921.38, "pos": 6, "before": "道小奶頭", "from": "猛工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 1936.88, "pos": 3, "before": "不知道", "from": "猛工", "to": "孟恭", "after": "怎麼洗屁", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}

@@ -2,6 +2,7 @@
 {"start": 51.5, "pos": 45, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 992.52, "pos": 117, "before": "是在這個", "from": "回答", "to": "輝達", "after": "這邊，你", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1084.02, "pos": 196, "before": "以像最近", "from": "臺大店", "to": "台達電", "after": "或者說，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺大店→台達電"}
+{"start": 1114.02, "pos": 0, "before": "", "from": "廣", "to": "光", "after": "寶出來講", "source": "llm:qwen/qwen3.8-27b", "note": "廣寶→光寶 (company)"}
 {"start": 1171.54, "pos": 61, "before": "或者說在", "from": "BRAKON", "to": "Broadcom", "after": "這裡，大", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; BRAKON這→Broadcom這"}
 {"start": 1241.84, "pos": 30, "before": "邊掌握了", "from": "零化銀", "to": "磷化銦", "after": "基板，算", "source": "qwen:qwen/qwen3.8-27b", "note": "零化銀→磷化銦"}
 {"start": 1261.5, "pos": 19, "before": "就卡你的", "from": "零化銀", "to": "磷化銦", "after": "或是有的", "source": "qwen:qwen/qwen3.8-27b", "note": "零化銀→磷化銦"}

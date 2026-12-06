@@ -8,7 +8,10 @@
 {"start": 586.26, "pos": 7, "before": "一些小鬼", "from": "谷", "to": "股", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 876.85, "pos": 4, "before": "我選擇了", "from": "Centure", "to": "Accenture", "after": "", "source": "git:a4277a0"}
 {"start": 878.01, "pos": 0, "before": "", "from": "Centure", "to": "Accenture", "after": "其實表現", "source": "git:a4277a0"}
+{"start": 1283.05, "pos": 6, "before": "在炒一些", "from": "BPU", "to": "BBU", "after": "股", "source": "llm:qwen/qwen3.8-27b", "note": "BPU→BBU (term)"}
+{"start": 1284.01, "pos": 2, "before": "那個", "from": "BPU", "to": "BBU", "after": "股就是大", "source": "llm:qwen/qwen3.8-27b", "note": "BPU→BBU (term)"}
 {"start": 1350.59, "pos": 4, "before": "然後什麼", "from": "偽", "to": "緯", "after": "創", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1492.39, "pos": 15, "before": "種相對匪", "from": "劣", "to": "類", "after": "的操作", "source": "llm:qwen/qwen3.8-27b", "note": "匪劣→匪類 (term)"}
 {"start": 1574.93, "pos": 13, "before": "Put ", "from": "Code", "to": "Call", "after": "都可以賺", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1598.01, "pos": 10, "before": "Put ", "from": "Code", "to": "Call", "after": "都可以賺", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1612.87, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大教我實", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

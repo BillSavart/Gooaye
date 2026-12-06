@@ -1,7 +1,9 @@
+{"start": 129.94, "pos": 5, "before": "次看的 ", "from": "KIDO", "to": "起肚爛", "after": " 啦，", "source": "llm:qwen/qwen3.8-27b", "note": "KIDO→起肚爛 (term)"}
 {"start": 556.97, "pos": 5, "before": "後火燒本", "from": "正", "to": "陣", "after": "的時候，", "source": "git:bc19257"}
 {"start": 828.06, "pos": 0, "before": "", "from": "都在講三的", "to": "講一堆", "after": "很好笑的", "source": "git:bc19257"}
 {"start": 1224.83, "pos": 0, "before": "", "from": "Octree", "to": "Oaktree", "after": "就是在做", "source": "qwen:qwen/qwen3.8-27b", "note": "Octree→Oaktree"}
 {"start": 1758.88, "pos": 2, "before": "因為", "from": "揮打", "to": "輝達", "after": "回省了嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1804.0, "pos": 0, "before": "", "from": "Jock Miller", "to": "Druckenmiller", "after": "就跟你講", "source": "llm:qwen/qwen3.8-27b", "note": "Jock Miller→Druckenmiller (proper_noun)"}
 {"start": 1873.02, "pos": 0, "before": "", "from": "Harmux", "to": "Howard Marks", "after": "稍微給了", "source": "qwen:qwen/qwen3.8-27b", "note": "Harmux→Howard Marks"}
 {"start": 2269.58, "pos": 5, "before": "實能夠被", "from": "AIDA", "to": "癌大", "after": "唸到祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2274.34, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對於哪一", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
@@ -9,6 +11,7 @@
 {"start": 2588.35, "pos": 2, "before": "相信", "from": "AIDA", "to": "癌大", "after": "也願意分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2598.31, "pos": 3, "before": "PS,", "from": "AIDA", "to": "癌大", "after": "前幾天有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2601.47, "pos": 4, "before": "這個三重", "from": "蟹夢工", "to": "謝孟恭", "after": "講的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "蟹夢工→謝孟恭"}
+{"start": 2642.66, "pos": 0, "before": "", "from": "省宮玉林", "to": "沈公玉琳", "after": "大師來詮", "source": "llm:qwen/qwen3.8-27b", "note": "省宮玉林→沈公玉琳 (proper_noun)"}
 {"start": 2683.15, "pos": 4, "before": "最後祝福", "from": "來", "to": "癌", "after": "大家，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2684.05, "pos": 4, "before": "全家早日", "from": "租金，", "to": "住進陶", "after": "", "source": "git:bc19257"}
 {"start": 2685.07, "pos": 0, "before": "", "from": "逃租引元", "to": "朱隱園", "after": "，", "source": "git:bc19257"}

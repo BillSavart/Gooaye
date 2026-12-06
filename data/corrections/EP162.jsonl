@@ -21,3 +21,4 @@
 {"start": 2655.32, "pos": 2, "before": "將由", "from": "Jobby", "to": "Joby", "after": " Avi", "source": "qwen:qwen/qwen3.8-27b", "note": "Jobby Aviation→Joby Aviation; Jobby→Joby"}
 {"start": 2726.7, "pos": 1, "before": "定", "from": "義", "to": "翼", "after": "機跟旋翼", "source": "git:bc19257"}
 {"start": 2728.08, "pos": 3, "before": "所以定", "from": "義", "to": "翼", "after": "機就是A", "source": "git:bc19257"}
+{"start": 2728.08, "pos": 7, "before": "翼機就是", "from": "Aeron", "to": "Aero", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Aeron→Aero (term)"}

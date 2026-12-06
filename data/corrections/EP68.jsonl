@@ -9,6 +9,8 @@
 {"start": 1083.53, "pos": 7, "before": "軟銀他買", "from": "Code", "to": "Call", "after": "在這家現", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1135.21, "pos": 1, "before": "軟", "from": "硬", "to": "銀", "after": "持有的T", "source": "qwen:qwen/qwen3.8-27b", "note": "軟硬→軟銀"}
 {"start": 1190.27, "pos": 3, "before": "你看軟", "from": "硬", "to": "銀", "after": "的孫正義", "source": "qwen:qwen/qwen3.8-27b", "note": "軟硬→軟銀"}
+{"start": 1411.38, "pos": 2, "before": "搭配", "from": "古", "to": "股", "after": "癌的新客", "source": "llm:qwen/qwen3.8-27b", "note": "古癌→股癌 (proper_noun)"}
+{"start": 1413.24, "pos": 12, "before": "yena", "from": "古", "to": "股", "after": "癌", "source": "llm:qwen/qwen3.8-27b", "note": "古癌→股癌 (proper_noun)"}
 {"start": 1438.56, "pos": 2, "before": "如合", "from": "醫", "to": "一、", "after": "生華科", "source": "git:bc19257"}
 {"start": 1501.27, "pos": 0, "before": "", "from": "壽星", "to": "受薪", "after": "階級都還", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 1540.95, "pos": 1, "before": "中", "from": "育", "to": "裕", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "中育→中裕"}

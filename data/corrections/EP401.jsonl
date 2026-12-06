@@ -11,6 +11,7 @@
 {"start": 550.06, "pos": 4, "before": "因為你是", "from": "Coplay", "to": "Coldplay", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 818.75, "pos": 9, "before": "坡看那個", "from": "Manskin", "to": "Måneskin", "after": ",", "source": "git:bc19257"}
 {"start": 820.67, "pos": 9, "before": "去日本看", "from": "Terra", "to": "Taylor", "after": " Swi", "source": "git:bc19257"}
+{"start": 921.89, "pos": 17, "before": "一個這種", "from": "爵士", "to": "絕世", "after": "大噴的狀", "source": "llm:qwen/qwen3.8-27b", "note": "爵士大噴→絕世大噴 (term)"}
 {"start": 1173.33, "pos": 1, "before": "那", "from": "回答", "to": "輝達", "after": "不算，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1346.63, "pos": 15, "before": "費性一個", "from": "K格", "to": "CAGR", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 1368.89, "pos": 6, "before": "一個叫做", "from": "LPCMM", "to": "LPCAMM", "after": ",", "source": "git:bc19257"}

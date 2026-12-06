@@ -7,6 +7,7 @@
 {"start": 1698.98, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "也重新站", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋; 文貿也→穩懋也"}
 {"start": 1876.14, "pos": 3, "before": "但看到", "from": "愛", "to": "癌", "after": "大排行榜", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1884.44, "pos": 4, "before": "沒有買賣", "from": "沒", "to": "美", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "沒股→美股"}
+{"start": 2027.5, "pos": 23, "before": "準還有聯", "from": "佳", "to": "嘉", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "聯佳→聯嘉 (company)"}
 {"start": 2063.34, "pos": 2, "before": "就是", "from": "通心", "to": "同欣", "after": "電，", "source": "qwen:qwen/qwen3.8-27b", "note": "通心電→同欣電"}
 {"start": 2064.06, "pos": 0, "before": "", "from": "通心", "to": "同欣", "after": "電它去並", "source": "qwen:qwen/qwen3.8-27b", "note": "勝利→勝麗; 通心電→同欣電"}
 {"start": 2064.06, "pos": 8, "before": "去並了勝", "from": "利", "to": "麗", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "勝利→勝麗; 通心電→同欣電"}
@@ -18,6 +19,9 @@
 {"start": 2132.16, "pos": 8, "before": "麥奶不是", "from": "Odley", "to": "Oatly", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Odley→Oatly"}
 {"start": 2137.52, "pos": 2, "before": "因為", "from": "Odley", "to": "Oatly", "after": "他本來就", "source": "qwen:qwen/qwen3.8-27b", "note": "Odley→Oatly"}
 {"start": 2214.84, "pos": 2, "before": "懇請", "from": "挨", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2405.37, "pos": 4, "before": "下面這個", "from": "柏佑", "to": "博幼", "after": "客服小書", "source": "llm:qwen/qwen3.8-27b", "note": "柏佑→博幼 (proper_noun)"}
+{"start": 2431.51, "pos": 0, "before": "", "from": "柏佑", "to": "博幼", "after": "基金公司", "source": "llm:qwen/qwen3.8-27b", "note": "柏佑→博幼 (company)"}
+{"start": 2437.27, "pos": 1, "before": "而", "from": "柏佑", "to": "博幼", "after": "基金會就", "source": "llm:qwen/qwen3.8-27b", "note": "柏佑→博幼 (company)"}
 {"start": 2606.36, "pos": 1, "before": "住", "from": "愛", "to": "癌", "after": "大全家幸", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2607.8, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "好可愛，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2608.38, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大家講髒", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

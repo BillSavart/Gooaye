@@ -6,6 +6,7 @@
 {"start": 798.58, "pos": 3, "before": "跟他的", "from": "Trade", "to": "Track", "after": " rec", "source": "git:a4277a0"}
 {"start": 887.66, "pos": 10, "before": "RTX ", "from": "Pro6前", "to": "Pro 6000", "after": "，其實是", "source": "git:a4277a0"}
 {"start": 898.64, "pos": 8, "before": "可能像是", "from": "音", "to": "英", "after": "業達或是", "source": "git:a4277a0"}
+{"start": 898.64, "pos": 13, "before": "業達或是", "from": "聲", "to": "神", "after": "達，這類", "source": "llm:qwen/qwen3.8-27b", "note": "聲達→神達 (company)"}
 {"start": 1167.7, "pos": 39, "before": "大家分享", "from": "Grog", "to": "Grok", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
 {"start": 1176.54, "pos": 51, "before": "掉，可是", "from": "Grog", "to": "Grok", "after": "他會先生", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
 {"start": 1203.82, "pos": 7, "before": "面去開啟", "from": "Grog", "to": "Grok", "after": "，甚至在", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}

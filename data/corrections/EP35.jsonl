@@ -12,6 +12,7 @@
 {"start": 215.68, "pos": 14, "before": "人進來，", "from": "MULA", "to": "Miula", "after": "可以帶著", "source": "git:bc19257"}
 {"start": 222.58, "pos": 8, "before": "他人看到", "from": "MULA", "to": "Miula", "after": "的經驗之", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula; MULA的→Miula的"}
 {"start": 257.37, "pos": 52, "before": "前面講的", "from": "MULA", "to": "Miula", "after": "就在裡面", "source": "git:bc19257"}
+{"start": 264.73, "pos": 11, "before": "在裡面，", "from": "金", "to": "筋", "after": "肉人，就", "source": "llm:qwen/qwen3.8-27b", "note": "金肉人→筋肉人 (proper_noun)"}
 {"start": 298.49, "pos": 13, "before": "呢，就是", "from": "古埃跟古埃", "to": "股癌跟股癌", "after": "相關的所", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 523.98, "pos": 14, "before": "ear,", "from": "YOI", "to": "YoY", "after": "是，", "source": "git:bc19257"}
 {"start": 529.12, "pos": 7, "before": "是講說，", "from": "事", "to": "失", "after": "業人口很", "source": "git:bc19257"}

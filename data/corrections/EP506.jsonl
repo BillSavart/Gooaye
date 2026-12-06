@@ -3,6 +3,7 @@
 {"start": 70.42, "pos": 10, "before": "幾集，在", "from": "尖", "to": "緘", "after": "默期的狀", "source": "git:a4277a0"}
 {"start": 202.02, "pos": 19, "before": "超喜歡大", "from": "股香瓶", "to": "谷翔平", "after": "，而且這", "source": "git:a4277a0"}
 {"start": 234.0, "pos": 147, "before": "不是什麼", "from": "郭仲亮", "to": "辜仲諒", "after": "，是不是", "source": "git:a4277a0"}
+{"start": 234.0, "pos": 168, "before": "個球就一", "from": "一式", "to": "億四", "after": "啦，你說", "source": "llm:qwen/qwen3.8-27b", "note": "一一式→一億四 (number)"}
 {"start": 299.0, "pos": 139, "before": "Ken ", "from": "Golding", "to": "Goldin", "after": "，然後他", "source": "git:a4277a0"}
 {"start": 388.83, "pos": 61, "before": "t還是說", "from": "戒", "to": "接", "after": "殺，反正", "source": "git:a4277a0"}
 {"start": 418.43, "pos": 111, "before": "，或者說", "from": "Baby", "to": "Babe", "after": " Rut", "source": "git:a4277a0"}
@@ -10,6 +11,8 @@
 {"start": 604.69, "pos": 110, "before": "餐廳叫做", "from": "布達坎", "to": "Buddakan", "after": "，那這個", "source": "git:a4277a0"}
 {"start": 767.68, "pos": 23, "before": "就像是我", "from": "院文", "to": "岳母", "after": "那時候跟", "source": "git:a4277a0"}
 {"start": 772.18, "pos": 20, "before": "那不就是", "from": "SixTONES", "to": "stones", "after": "，就是對", "source": "git:a4277a0"}
+{"start": 832.02, "pos": 29, "before": "是乾脆放", "from": "個牙", "to": "給它", "after": "套，就是", "source": "llm:qwen/qwen3.8-27b", "note": "放個牙套→放給它套 (term)"}
+{"start": 838.98, "pos": 21, "before": "乾脆就放", "from": "個牙", "to": "給它", "after": "套，因為", "source": "llm:qwen/qwen3.8-27b", "note": "放個牙套→放給它套 (term)"}
 {"start": 1084.1, "pos": 4, "before": "好，所以", "from": "回答", "to": "輝達", "after": "財報基本", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1290.37, "pos": 12, "before": "我自己的", "from": "刺激", "to": "次級", "after": "市場的一", "source": "git:a4277a0"}
 {"start": 1451.17, "pos": 10, "before": "些所謂的", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
@@ -31,6 +34,7 @@
 {"start": 2353.04, "pos": 17, "before": "一些那種", "from": "架頭", "to": "價投", "after": "朋友爆炸", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2573.37, "pos": 2, "before": "請問", "from": "Pairtiner", "to": "Palantir", "after": "從28入", "source": "git:a4277a0"}
 {"start": 2594.73, "pos": 0, "before": "", "from": "SARS", "to": "SaaS ", "after": "之亂的時", "source": "git:a4277a0"}
+{"start": 2753.36, "pos": 10, "before": "去當一個", "from": "PR995", "to": "PR 90 到 95", "after": "之間的人", "source": "llm:qwen/qwen3.8-27b", "note": "PR995→PR 90 到 95 (term)"}
 {"start": 2767.26, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "模仿川普", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2776.24, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2915.0, "pos": 3, "before": "親愛的", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

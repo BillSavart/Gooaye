@@ -2,6 +2,8 @@
 {"start": 247.5, "pos": 52, "before": "000 ", "from": "REC", "to": "Rack", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 284.86, "pos": 33, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，我", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 403.56, "pos": 7, "before": "沒有用到", "from": "COWAS", "to": "CoWoS", "after": "的封裝，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
+{"start": 411.74, "pos": 22, "before": "800到", "from": "1Mg", "to": "1M 顆", "after": "左右，", "source": "llm:qwen/qwen3.8-27b", "note": "1Mg→1M 顆 (term)"}
+{"start": 416.54, "pos": 42, "before": "出一些特", "from": "貴", "to": "規", "after": "的產品，", "source": "llm:qwen/qwen3.8-27b", "note": "特貴→特規 (term)"}
 {"start": 427.4, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面這次", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 690.44, "pos": 8, "before": "貼到這個", "from": "Amthropic", "to": "Anthropic", "after": "的CEO", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 721.54, "pos": 7, "before": "來其他的", "from": "Amthropic", "to": "Anthropic", "after": "的研究員", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
@@ -30,6 +32,13 @@
 {"start": 2495.6, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2511.5, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大有興趣", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2611.63, "pos": 4, "before": "那也恭喜", "from": "來", "to": "癌", "after": "大榮生二", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2856.43, "pos": 5, "before": "去買什麼", "from": "00632", "to": "00632R", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "00632→00632R (ticker)"}
 {"start": 2857.75, "pos": 8, "before": "我去做空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2896.26, "pos": 10, "before": "自研的玄", "from": "界", "to": "戒", "after": "O1,", "source": "llm:qwen/qwen3.8-27b", "note": "玄界→玄戒 (term)"}
+{"start": 2899.0, "pos": 6, "before": "是神山的", "from": "N31", "to": "N3E", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "N31→N3E (term)"}
+{"start": 2910.32, "pos": 2, "before": "而是", "from": "GA", "to": "GAA", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "GA→GAA (term)"}
+{"start": 2911.06, "pos": 1, "before": "而", "from": "N31", "to": "N3E", "after": "還是Fi", "source": "llm:qwen/qwen3.8-27b", "note": "N31→N3E (term)"}
 {"start": 2912.86, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示下，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2915.34, "pos": 5, "before": "不是等於", "from": "AIDA", "to": "癌大", "after": "隱居北極", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2931.4, "pos": 5, "before": "他是使用", "from": "N31", "to": "N3E", "after": "或什麼，", "source": "llm:qwen/qwen3.8-27b", "note": "N31→N3E (term)"}
+{"start": 2949.0, "pos": 2, "before": "天璣", "from": "939", "to": "9300", "after": "是怎麼進", "source": "llm:qwen/qwen3.8-27b", "note": "天璣939→天璣9300 (term)"}

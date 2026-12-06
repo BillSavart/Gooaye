@@ -3,6 +3,7 @@
 {"start": 41.16, "pos": 1, "before": "那", "from": "棉", "to": "眠", "after": "豆腐說他", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 61.78, "pos": 18, "before": "歡迎去找", "from": "棉", "to": "眠", "after": "豆腐，使", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 66.48, "pos": 3, "before": "我覺得", "from": "棉", "to": "眠", "after": "豆腐有趣", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
+{"start": 510.54, "pos": 14, "before": "是台灣的", "from": "0067和00642", "to": "00672L和00642U", "after": "一樣，", "source": "llm:qwen/qwen3.8-27b", "note": "0067→00672L (ticker); 00642→00642U (ticker)"}
 {"start": 938.84, "pos": 4, "before": "那時候藍", "from": "營", "to": "洞", "after": "，", "source": "git:bc19257"}
 {"start": 1290.27, "pos": 3, "before": "華碩、", "from": "人", "to": "仁", "after": "寶、明基", "source": "qwen:qwen/qwen3.8-27b", "note": "人寶→仁寶"}
 {"start": 1307.39, "pos": 6, "before": "、鴻海、", "from": "人", "to": "仁", "after": "寶、明基", "source": "qwen:qwen/qwen3.8-27b", "note": "人寶→仁寶"}

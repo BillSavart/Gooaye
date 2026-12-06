@@ -14,6 +14,7 @@
 {"start": 1486.79, "pos": 34, "before": "又是採用", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1498.01, "pos": 17, "before": "片去生產", "from": "Cowas", "to": "CoWoS", "after": "，一樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1498.01, "pos": 12, "before": "是幫微軟", "from": "頭", "to": "投", "after": "片去生產", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS; 頭片→投片"}
+{"start": 1532.31, "pos": 0, "before": "", "from": "EC2G", "to": "1C2G", "after": "的", "source": "llm:qwen/qwen3.8-27b", "note": "EC2G→1C2G (term)"}
 {"start": 1632.9, "pos": 0, "before": "", "from": "五分", "to": "", "after": "母親永和", "source": "git:bc19257"}
 {"start": 2091.69, "pos": 12, "before": "了，感謝", "from": "AIDA", "to": "癌大", "after": "每週分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2091.69, "pos": 24, "before": "內容，藉", "from": "AIDA", "to": "癌大", "after": "金口祝3", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}

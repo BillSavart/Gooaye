@@ -5,6 +5,7 @@
 {"start": 602.15, "pos": 136, "before": "，那什麼", "from": "Paramera", "to": "Panamera", "after": " GTS", "source": "git:d43172a"}
 {"start": 664.15, "pos": 134, "before": "l X ", "from": "Play", "to": "Plaid", "after": "在，最近", "source": "git:d43172a"}
 {"start": 994.83, "pos": 218, "before": "上跑去大", "from": "家和平國", "to": "安森林公園", "after": "人跟朋友", "source": "git:d43172a"}
+{"start": 1024.81, "pos": 185, "before": "的，呃，", "from": "雷霆沉積", "to": "亮眼成績", "after": "，我覺得", "source": "llm:qwen/qwen3.8-27b", "note": "雷霆沉積→亮眼成績 (term)"}
 {"start": 1219.78, "pos": 8, "before": "眾說他買", "from": "Navius", "to": "Nebius", "after": ",", "source": "git:d43172a"}
 {"start": 1221.1, "pos": 17, "before": "ave跟", "from": "Navius", "to": "Nebius", "after": "是沒那麼", "source": "git:d43172a"}
 {"start": 1262.28, "pos": 8, "before": "看一下那", "from": "CoreVid", "to": "CoreWeave", "after": "跟Nav", "source": "git:d43172a"}
@@ -24,6 +25,7 @@
 {"start": 2747.46, "pos": 5, "before": "就代表說", "from": "BRACOM", "to": "Broadcom", "after": "他一定會", "source": "git:d43172a"}
 {"start": 2791.0, "pos": 2, "before": "那下", "from": "BRACOM", "to": "Broadcom", "after": "我就是有", "source": "git:d43172a"}
 {"start": 2801.32, "pos": 5, "before": "以呢那個", "from": "HUK", "to": "Hock", "after": "在一些什", "source": "git:d43172a"}
+{"start": 2914.64, "pos": 6, "before": "是大概在", "from": "2725", "to": "25725", "after": "多，差不", "source": "llm:qwen/qwen3.8-27b", "note": "2725多→25725多 (number)"}
 {"start": 2953.36, "pos": 5, "before": "也可以抽", "from": "roaster", "to": "Roadster", "after": "嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "roaster→Astera"}
 {"start": 2958.04, "pos": 1, "before": "抽", "from": "roaster", "to": "Roadster", "after": "那個太貴", "source": "qwen:qwen/qwen3.8-27b", "note": "roaster→Astera"}
 {"start": 2961.52, "pos": 11, "before": "會可以抽", "from": "roaster", "to": "Roadster", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "roaster→Astera"}

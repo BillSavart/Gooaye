@@ -15,6 +15,7 @@
 {"start": 1927.41, "pos": 11, "before": "tem跟", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 1937.55, "pos": 3, "before": "垂直式", "from": "RAC", "to": "Rack", "after": "的伺服器", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 1984.87, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "是一個很", "source": "git:bc19257"}
+{"start": 1989.19, "pos": 9, "before": "ASIC", "from": "裝潢", "to": "狀況", "after": "非常好，", "source": "llm:qwen/qwen3.8-27b", "note": "裝潢→狀況 (term)"}
 {"start": 2158.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大樂不樂", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2340.65, "pos": 4, "before": "他跟一般", "from": "壽星", "to": "受薪", "after": "的主管階", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪"}
 {"start": 2458.72, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

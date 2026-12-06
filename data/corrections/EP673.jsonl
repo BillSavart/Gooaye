@@ -38,6 +38,7 @@
 {"start": 2753.95, "pos": 2, "before": "即便", "from": "福利聯", "to": "芙莉蓮", "after": "在遙遠的", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 2904.62, "pos": 7, "before": "你有提過", "from": "Cohen", "to": "Coherent", "after": ",", "source": "git:d43172a"}
 {"start": 2906.72, "pos": 0, "before": "", "from": "Lumenton", "to": "Lumentum", "after": "跟Mar", "source": "git:d43172a"}
+{"start": 2909.42, "pos": 7, "before": "通測試的", "from": "VIAVTR", "to": "VIAV、TER", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "VIAVTR→VIAV、TER (company)"}
 {"start": 2912.82, "pos": 0, "before": "", "from": "Taradon", "to": "Teradyne", "after": "喜歡，非", "source": "qwen:qwen/qwen3.8-27b", "note": "Taradon→Teradyne"}
 {"start": 2928.1, "pos": 9, "before": "就跑去買", "from": "CPU", "to": "CPO", "after": "跟其他東", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2932.54, "pos": 9, "before": "歡的就是", "from": "Lumenton跟Cohen", "to": "Lumentum跟Coherent", "after": ",", "source": "git:d43172a"}

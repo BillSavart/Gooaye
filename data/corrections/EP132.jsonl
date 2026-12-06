@@ -1,3 +1,4 @@
+{"start": 94.58, "pos": 40, "before": "年前在做", "from": "國", "to": "股", "after": "票那個很", "source": "llm:qwen/qwen3.8-27b", "note": "國票→股票 (term)"}
 {"start": 231.34, "pos": 4, "before": "然後魏哲", "from": "嘉", "to": "家", "after": "有提到這", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 388.08, "pos": 5, "before": "國電動車", "from": "山長", "to": "三傻", "after": "，", "source": "git:bc19257"}
 {"start": 1498.28, "pos": 4, "before": "到聽完股", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -11,6 +12,8 @@
 {"start": 1650.17, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1692.83, "pos": 12, "before": "天我看定", "from": "毛", "to": "錨", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
 {"start": 1695.83, "pos": 3, "before": "就是定", "from": "毛", "to": "錨", "after": "是一個在", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
+{"start": 1708.19, "pos": 4, "before": "自從那個", "from": "融", "to": "榮", "after": "化的爆炸", "source": "llm:qwen/qwen3.8-27b", "note": "融化→榮化 (company)"}
+{"start": 1710.69, "pos": 6, "before": "家公司叫", "from": "融", "to": "榮", "after": "化，", "source": "llm:qwen/qwen3.8-27b", "note": "融化→榮化 (company)"}
 {"start": 1736.25, "pos": 2, "before": "像康", "from": "有", "to": "友", "after": "，", "source": "git:bc19257"}
 {"start": 1968.57, "pos": 3, "before": "終於把", "from": "骨牌", "to": "股癌", "after": "聽完了，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1995.11, "pos": 6, "before": "面就有個", "from": "骨牌", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

@@ -1,4 +1,8 @@
 {"start": 81.24, "pos": 8, "before": "也提供了", "from": "骨骸", "to": "股癌", "after": "專屬的9", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 1090.22, "pos": 9, "before": "，PC跟", "from": "NP", "to": "NB", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "NP→NB (term)"}
+{"start": 1094.76, "pos": 9, "before": "大家以為", "from": "NP", "to": "NB", "after": "跟PC的", "source": "llm:qwen/qwen3.8-27b", "note": "NP→NB (term)"}
+{"start": 1109.78, "pos": 3, "before": "PC跟", "from": "NP", "to": "NB", "after": "竟然有意", "source": "llm:qwen/qwen3.8-27b", "note": "NP→NB (term)"}
+{"start": 1133.48, "pos": 3, "before": "PC、", "from": "NP", "to": "NB", "after": "跟Cel", "source": "llm:qwen/qwen3.8-27b", "note": "NP→NB (term)"}
 {"start": 1248.14, "pos": 16, "before": "ive跟", "from": "Comps", "to": "Comms", "after": "可以看，", "source": "git:bc19257"}
 {"start": 1377.92, "pos": 5, "before": "是什麼安", "from": "生", "to": "森", "after": "美，", "source": "qwen:qwen/qwen3.8-27b", "note": "安生美→安森美"}
 {"start": 1379.52, "pos": 2, "before": "恩智", "from": "普", "to": "浦", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
@@ -16,6 +20,7 @@
 {"start": 1909.0, "pos": 3, "before": "反正法", "from": "輪", "to": "人", "after": "玩什麼，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2033.2, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2052.64, "pos": 11, "before": "的八股光", "from": "付", "to": "複", "after": "委託來回", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2052.64, "pos": 24, "before": "就要70", "from": "倍", "to": "塊", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "70倍→70塊 (term)"}
 {"start": 2059.76, "pos": 8, "before": "一邊看著", "from": "矮", "to": "癌", "after": "大的FB", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2067.36, "pos": 2, "before": "希望", "from": "矮", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2123.94, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}

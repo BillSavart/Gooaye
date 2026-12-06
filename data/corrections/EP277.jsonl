@@ -11,6 +11,7 @@
 {"start": 2101.82, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2102.52, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "在熊市反", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2106.96, "pos": 1, "before": "和", "from": "AIDA", "to": "癌大", "after": "一樣也是", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2106.96, "pos": 9, "before": "也是滿手", "from": "宰", "to": "債", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "滿手宰→滿手債 (term)"}
 {"start": 2115.86, "pos": 4, "before": "當時聽到", "from": "AIDA", "to": "癌大", "after": "說績效回", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2308.68, "pos": 2, "before": "我的", "from": "GI", "to": "職涯", "after": "發展保險", "source": "git:bc19257"}
 {"start": 2482.15, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是怎麼養", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

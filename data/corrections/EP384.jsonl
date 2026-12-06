@@ -1,3 +1,4 @@
+{"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "llm:qwen/qwen3.8-27b", "note": "喬治庸→喬致庸 (company)"}
 {"start": 722.03, "pos": 3, "before": "像是聯", "from": "揚", "to": "陽", "after": "靠北在那", "source": "qwen:qwen/qwen3.8-27b", "note": "聯揚→聯陽"}
 {"start": 724.83, "pos": 0, "before": "", "from": "PIMIC", "to": "PMIC", "after": "很多表現", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 1343.82, "pos": 12, "before": "的輝達跟", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -22,3 +23,5 @@
 {"start": 2458.66, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2473.2, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2729.36, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大念QA", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 3133.91, "pos": 9, "before": "面沒有當", "from": "濟世", "to": "技師", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "濟世→技師 (term)"}
+{"start": 3135.13, "pos": 8, "before": "已經考到", "from": "濟世", "to": "技師", "after": "了", "source": "llm:qwen/qwen3.8-27b", "note": "濟世→技師 (term)"}

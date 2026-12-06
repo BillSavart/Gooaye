@@ -2,6 +2,7 @@
 {"start": 3.6, "pos": 29, "before": "在使用的", "from": "封", "to": "豐", "after": "存股。", "source": "git:bc19257"}
 {"start": 30.66, "pos": 4, "before": "封存股將", "from": "每", "to": "美", "after": "股扣款日", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 41.54, "pos": 33, "before": "費，讓你", "from": "每", "to": "美", "after": "股定期定", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 70.22, "pos": 7, "before": "說謝謝你", "from": "夢工人", "to": "孟恭", "after": "我的超人", "source": "llm:qwen/qwen3.8-27b", "note": "夢工人我的超人→孟恭我的超人 (proper_noun)"}
 {"start": 79.54, "pos": 5, "before": "果你是有", "from": "每", "to": "美", "after": "股定期定", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 101.72, "pos": 26, "before": "看到一個", "from": "爵士", "to": "絕世", "after": "大屌嘎。", "source": "git:bc19257"}
 {"start": 101.72, "pos": 30, "before": "絕世大屌", "from": "嘎", "to": "軋", "after": "。", "source": "git:bc19257"}
@@ -14,6 +15,7 @@
 {"start": 569.11, "pos": 2, "before": "長江", "from": "跟長興", "to": "存儲與長鑫存儲", "after": "的東西應", "source": "git:bc19257"}
 {"start": 593.95, "pos": 7, "before": "拿到一份", "from": "柯", "to": "科", "after": "林研發他", "source": "git:bc19257"}
 {"start": 638.89, "pos": 13, "before": "ry在中", "from": "心", "to": "芯", "after": "裡面的，", "source": "git:bc19257"}
+{"start": 843.88, "pos": 12, "before": "講到什麼", "from": "細胞之", "to": "習包子", "after": "為什麼，", "source": "llm:qwen/qwen3.8-27b", "note": "細胞之→習包子 (term)"}
 {"start": 849.3, "pos": 4, "before": "我不知道", "from": "Charterball", "to": "Chartable", "after": "的統計是", "source": "git:bc19257"}
 {"start": 930.38, "pos": 8, "before": "是海關三", "from": "全", "to": "旬", "after": "報價，", "source": "git:bc19257"}
 {"start": 960.98, "pos": 27, "before": "屌打這些", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "git:bc19257"}

@@ -1,3 +1,6 @@
+{"start": 20.14, "pos": 15, "before": "最新重磅", "from": "笑話", "to": "校花", "after": "雙響炮飛", "source": "llm:qwen/qwen3.8-27b", "note": "笑話→校花 (term)"}
+{"start": 25.86, "pos": 25, "before": "感的兩位", "from": "笑話", "to": "校花", "after": "信也秉雲", "source": "llm:qwen/qwen3.8-27b", "note": "笑話→校花 (term)"}
+{"start": 321.51, "pos": 5, "before": "常感謝六", "from": "探", "to": "嘆", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "六探→六嘆 (proper_noun)"}
 {"start": 492.59, "pos": 3, "before": "就是黃", "from": "人", "to": "仁", "after": "勳的那一", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
 {"start": 498.09, "pos": 4, "before": "就是說黃", "from": "人", "to": "仁", "after": "勳的Di", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
 {"start": 518.27, "pos": 6, "before": "她看到黃", "from": "人", "to": "仁", "after": "勳在人家", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
@@ -5,6 +8,7 @@
 {"start": 892.4, "pos": 143, "before": "浪尖什麼", "from": "CIFBI", "to": "CIA、FBI", "after": "都在看的", "source": "git:d43172a"}
 {"start": 1300.32, "pos": 3, "before": "可是像", "from": "波仙部", "to": "玻纖布", "after": "這一塊還", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙部→玻纖布"}
 {"start": 1320.3, "pos": 18, "before": "傳嘛那個", "from": "CASL", "to": "Kessel", "after": "的一個我", "source": "user", "note": "Castle=Kessel: NVIDIA 跟 SpaceX 的太空運算平台（使用者說明，2026-12-03）"}
+{"start": 1438.46, "pos": 15, "before": "到川普小", "from": "版", "to": "本", "after": "本事件的", "source": "llm:qwen/qwen3.8-27b", "note": "小版本→小本本 (term)"}
 {"start": 1594.24, "pos": 7, "before": "續找一些", "from": "惡工", "to": "二供", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 2154.37, "pos": 1, "before": "用", "from": "乃哥", "to": "AI", "after": "", "source": "git:d43172a"}
 {"start": 2155.73, "pos": 0, "before": "", "from": "括號", "to": "（", "after": "Gemi", "source": "git:d43172a"}

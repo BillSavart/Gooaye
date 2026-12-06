@@ -28,6 +28,7 @@
 {"start": 2582.57, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "在股市很", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2588.25, "pos": 3, "before": "謝謝做", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2616.59, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "你好", "source": "git:bc19257"}
+{"start": 2630.23, "pos": 10, "before": "F只有買", "from": "BOXLK", "to": "VOO、XLK", "after": "跟SMH", "source": "llm:qwen/qwen3.8-27b", "note": "BOXLK→VOO、XLK (ticker)"}
 {"start": 2709.58, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大開創優", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2725.06, "pos": 5, "before": "後最後祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2778.52, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}

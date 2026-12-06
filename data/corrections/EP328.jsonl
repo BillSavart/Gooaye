@@ -32,6 +32,7 @@
 {"start": 1386.87, "pos": 11, "before": "電的封裝", "from": "Info", "to": "InFO ", "after": "或是Co", "source": "git:bc19257"}
 {"start": 1386.87, "pos": 18, "before": "O 或是", "from": "Coas", "to": " CoWoS", "after": ",", "source": "git:bc19257"}
 {"start": 1394.63, "pos": 9, "before": "家看一些", "from": "OSET", "to": "OSAT", "after": "廠，", "source": "git:bc19257"}
+{"start": 1438.97, "pos": 10, "before": "一點那種", "from": "通尿", "to": "駝鳥", "after": "心態，", "source": "llm:qwen/qwen3.8-27b", "note": "通尿→駝鳥 (term)"}
 {"start": 1444.81, "pos": 2, "before": "除了", "from": "SEACON CARBIDE", "to": "Silicon Carbide", "after": "縮掉75", "source": "git:bc19257"}
 {"start": 1458.31, "pos": 11, "before": "含稀土的", "from": "泳池", "to": "永磁", "after": "馬達，", "source": "git:bc19257"}
 {"start": 1728.88, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好人一生", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -48,6 +49,7 @@
 {"start": 2451.44, "pos": 6, "before": "得就是像", "from": "蓮花", "to": "聯華", "after": "食品，", "source": "git:bc19257"}
 {"start": 2707.24, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大吉貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2784.79, "pos": 5, "before": "次想要借", "from": "愛", "to": "癌", "after": "大的高人", "source": "git:bc19257"}
+{"start": 2787.47, "pos": 4, "before": "有我陪你", "from": "係", "to": "系", "after": "列書籍，", "source": "llm:qwen/qwen3.8-27b", "note": "係列→系列 (term)"}
 {"start": 2802.23, "pos": 2, "before": "那祝", "from": "愛", "to": "癌", "after": "大平安喜", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3018.06, "pos": 0, "before": "", "from": "Hexo", "to": "Hacksaw", "after": " Rid", "source": "git:bc19257"}
 {"start": 3021.53, "pos": 2, "before": "鋼鋸", "from": "鱗", "to": "嶺", "after": "吧，", "source": "git:bc19257"}

@@ -24,3 +24,5 @@
 {"start": 2498.31, "pos": 7, "before": "多買一點", "from": "穿參", "to": "傳產", "after": "股，", "source": "git:bc19257"}
 {"start": 2630.42, "pos": 11, "before": "相對的防", "from": "受", "to": "守", "after": "領域，", "source": "git:bc19257"}
 {"start": 2690.51, "pos": 4, "before": "今天聽到", "from": "艾", "to": "癌", "after": "大這集，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2696.91, "pos": 2, "before": "極清", "from": "靈", "to": "零", "after": "的極度反", "source": "llm:qwen/qwen3.8-27b", "note": "極清靈→極清零 (term)"}
+{"start": 2698.03, "pos": 3, "before": "甚至極", "from": "度", "to": "端", "after": "分子們都", "source": "llm:qwen/qwen3.8-27b", "note": "極度分子→極端分子 (term)"}

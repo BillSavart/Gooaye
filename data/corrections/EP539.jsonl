@@ -11,5 +11,7 @@
 {"start": 2165.65, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大低階的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2199.17, "pos": 9, "before": "自己在做", "from": "儲", "to": "處", "after": "置股的朋", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 2308.19, "pos": 11, "before": "上限去做", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 2924.45, "pos": 4, "before": "現在跌到", "from": "初始", "to": "吃屎", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "初始→吃屎 (term)"}
+{"start": 2927.15, "pos": 6, "before": "該是切入", "from": "AOI", "to": "AAOI", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "AOI→AAOI (company)"}
 {"start": 2965.41, "pos": 12, "before": "會去講說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:a4277a0"}
 {"start": 2967.77, "pos": 6, "before": "他嘴巴講", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}

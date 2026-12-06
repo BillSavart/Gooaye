@@ -1,3 +1,4 @@
+{"start": 805.92, "pos": 3, "before": "比那個", "from": "BMS", "to": "BMC", "after": "晶片來的", "source": "llm:qwen/qwen3.8-27b", "note": "BMS→BMC (term)"}
 {"start": 956.26, "pos": 8, "before": "個說法叫", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 959.34, "pos": 8, "before": "道怎麼叫", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 960.66, "pos": 6, "before": "我們都講", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
@@ -13,12 +14,14 @@
 {"start": 1871.38, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大豪不知", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1968.84, "pos": 7, "before": "就會去把", "from": "翼", "to": "腋", "after": "毛給t掉", "source": "git:bc19257"}
 {"start": 1968.84, "pos": 10, "before": "把腋毛給", "from": "t", "to": "剃", "after": "掉，", "source": "git:bc19257"}
+{"start": 2113.84, "pos": 6, "before": "他也是從", "from": "三角", "to": "山腳", "after": "下就開始", "source": "llm:qwen/qwen3.8-27b", "note": "三角下→山腳下 (term)"}
 {"start": 2160.76, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 2185.99, "pos": 11, "before": "的投行法", "from": "輪", "to": "人", "after": "機構都覺", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2206.89, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 2251.07, "pos": 5, "before": "到有人請", "from": "來", "to": "癌", "after": "大幫忙祝", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2253.33, "pos": 8, "before": "是硬要請", "from": "來", "to": "癌", "after": "大幫忙了", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2258.83, "pos": 3, "before": "還是請", "from": "來", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2693.21, "pos": 6, "before": "什麼口袋", "from": "正確", "to": "證券", "after": "的蛋也跑", "source": "llm:qwen/qwen3.8-27b", "note": "口袋正確的蛋→口袋證券的蛋 (company)"}
 {"start": 2764.21, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的慶請齊", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2809.77, "pos": 6, "before": "我玩哥德", "from": "爾", "to": "", "after": "一樣，", "source": "git:bc19257"}
 {"start": 2866.32, "pos": 1, "before": "依", "from": "挨", "to": "癌", "after": "大相信風", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -10,6 +10,7 @@
 {"start": 1741.63, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安一年", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1748.79, "pos": 5, "before": "另外想用", "from": "愛", "to": "癌", "after": "大最新的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1765.73, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大最喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1876.15, "pos": 4, "before": "當時買的", "from": "00500", "to": "0050 零", "after": "股，", "source": "llm:qwen/qwen3.8-27b", "note": "00500股→0050 零股 (term)"}
 {"start": 1882.39, "pos": 7, "before": "陣子的正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1888.39, "pos": 1, "before": "正", "from": "惡", "to": "2", "after": "直接到現", "source": "git:a4277a0"}
 {"start": 1890.83, "pos": 7, "before": "抱著搭完", "from": "穿頭褲", "to": "川投顧", "after": "的雲霄飛", "source": "git:a4277a0"}
@@ -24,6 +25,7 @@
 {"start": 2361.92, "pos": 11, "before": "續的去做", "from": "債評", "to": "再平衡", "after": "等等，", "source": "git:a4277a0"}
 {"start": 2381.16, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "幫五星謀", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2386.34, "pos": 4, "before": "最後恭喜", "from": "AIDA", "to": "癌大", "after": "喜得二寶", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2609.44, "pos": 0, "before": "", "from": "葡萄可樂", "to": "Put Call", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "葡萄可樂→Put Call (term)"}
 {"start": 2733.55, "pos": 3, "before": "最愛果", "from": "愛", "to": "癌", "after": "大大念我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2735.79, "pos": 1, "before": "果", "from": "愛", "to": "癌", "after": "大大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2754.57, "pos": 3, "before": "請問果", "from": "愛", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

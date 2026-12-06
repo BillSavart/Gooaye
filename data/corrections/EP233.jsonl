@@ -4,6 +4,9 @@
 {"start": 617.56, "pos": 6, "before": "他操盤的", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
 {"start": 1026.04, "pos": 8, "before": "可以做內", "from": "巡", "to": "循環", "after": "，", "source": "git:bc19257"}
 {"start": 1027.24, "pos": 3, "before": "所以內", "from": "巡", "to": "循環", "after": "就是說你", "source": "git:bc19257"}
+{"start": 1249.71, "pos": 6, "before": "隻上面有", "from": "燕娘", "to": "尹衍樑", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "燕娘→尹衍樑 (company)"}
+{"start": 1292.77, "pos": 1, "before": "那", "from": "燕娘", "to": "尹衍樑", "after": "呢，", "source": "llm:qwen/qwen3.8-27b", "note": "燕娘→尹衍樑 (company)"}
+{"start": 1293.47, "pos": 0, "before": "", "from": "燕娘她", "to": "尹衍樑他", "after": "是一個，", "source": "llm:qwen/qwen3.8-27b", "note": "燕娘→尹衍樑 (company); 她→他 (term)"}
 {"start": 1296.73, "pos": 11, "before": "投一些生", "from": "計", "to": "技", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
 {"start": 1298.39, "pos": 3, "before": "這些生", "from": "計", "to": "技", "after": "應該一噸", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
 {"start": 1355.43, "pos": 8, "before": "前你買進", "from": "Google", "to": "Gogoro", "after": ",", "source": "git:bc19257"}

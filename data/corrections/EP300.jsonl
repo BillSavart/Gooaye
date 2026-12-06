@@ -1,5 +1,6 @@
 {"start": 792.87, "pos": 6, "before": "是直接把", "from": "償", "to": "長", "after": "債，", "source": "git:bc19257"}
 {"start": 799.41, "pos": 3, "before": "你就得", "from": "這樣洗", "to": "降息", "after": "，", "source": "git:bc19257"}
+{"start": 800.49, "pos": 3, "before": "他現在", "from": "FedPool", "to": "Fed tool", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "FedPool→Fed tool (term)"}
 {"start": 873.34, "pos": 3, "before": "一個是", "from": "二", "to": "俄", "after": "元計價，", "source": "git:bc19257"}
 {"start": 1582.38, "pos": 2, "before": "我配", "from": "QQM", "to": "QQQM", "after": "加TLT", "source": "git:bc19257"}
 {"start": 1669.82, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大祝我生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -18,6 +19,7 @@
 {"start": 2029.09, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股的部分", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2072.78, "pos": 2, "before": "若是", "from": "AIDA", "to": "癌大", "after": "會如何調", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 2076.02, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2140.0, "pos": 15, "before": "瘋狂的大", "from": "刁賣", "to": "屌買", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "大刁賣→大屌買 (term)"}
 {"start": 2179.94, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": " EP2", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2187.32, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "是如何學", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2199.61, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "用什麼方", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -26,3 +28,4 @@
 {"start": 2483.08, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2487.44, "pos": 3, "before": "不曉得", "from": "愛", "to": "癌", "after": "大對此有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2489.58, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2780.44, "pos": 12, "before": "克真的是", "from": "Lassamia", "to": "垃圾咪呀", "after": "之類的，", "source": "llm:qwen/qwen3.8-27b", "note": "Lassamia→垃圾咪呀 (term)"}

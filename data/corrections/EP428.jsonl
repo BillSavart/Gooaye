@@ -8,6 +8,7 @@
 {"start": 1499.72, "pos": 2, "before": "那在", "from": "CoreOS", "to": "CoWoS", "after": "這邊有跟", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS; 在CoreOS→在CoWoS"}
 {"start": 1504.72, "pos": 6, "before": "去推測在", "from": "M-Core", "to": "Amkor", "after": "跟Int", "source": "git:bc19257"}
 {"start": 1507.04, "pos": 7, "before": "第三方的", "from": "OSET", "to": "OSAT", "after": ",", "source": "git:bc19257"}
+{"start": 1543.09, "pos": 13, "before": "sis跟", "from": "Widstrong", "to": "Wistron", "after": "在做，", "source": "llm:qwen/qwen3.8-27b", "note": "Widstrong→Wistron (company)"}
 {"start": 1824.01, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大愛寧", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1826.27, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1829.31, "pos": 2, "before": "我愛", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

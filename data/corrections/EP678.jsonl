@@ -12,6 +12,7 @@
 {"start": 435.62, "pos": 9, "before": "有在瘦瘦", "from": "症", "to": "針", "after": "加速的狀", "source": "git:d43172a"}
 {"start": 688.1, "pos": 26, "before": "er這個", "from": "GWAS", "to": "GW ", "after": "數是很高", "source": "git:d43172a"}
 {"start": 707.74, "pos": 9, "before": "出的這個", "from": "VRuby", "to": "Vera Rubin", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VRuby→Vera Rubin"}
+{"start": 736.08, "pos": 10, "before": "算是一個", "from": "Sexy Back", "to": "Slap back", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Sexy Back→Slap back (term)"}
 {"start": 947.73, "pos": 11, "before": "我們在講", "from": "鬼", "to": "緯", "after": "創的時候", "source": "git:d43172a"}
 {"start": 958.89, "pos": 8, "before": "部買在水", "from": "安", "to": "岸", "after": "第一排，", "source": "git:d43172a"}
 {"start": 1288.89, "pos": 7, "before": "注意到說", "from": "Scythe", "to": "SiPh", "after": ",", "source": "git:d43172a"}
@@ -29,7 +30,9 @@
 {"start": 1507.77, "pos": 6, "before": "說可能在", "from": "IMREC", "to": "in-rack", "after": "裡面，", "source": "git:d43172a"}
 {"start": 1567.11, "pos": 4, "before": "就甚至比", "from": "CPU", "to": "CPO", "after": "還遠的東", "source": "git:d43172a"}
 {"start": 1597.11, "pos": 4, "before": "你知道說", "from": "Safe", "to": "SiPh", "after": "它還是可", "source": "git:d43172a"}
+{"start": 1740.88, "pos": 1, "before": "快", "from": "關快打", "to": "問快答", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "快關快打→快問快答 (term)"}
 {"start": 1796.03, "pos": 9, "before": "不用導線", "from": "價", "to": "架", "after": "改用溢價", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}
+{"start": 1814.35, "pos": 8, "before": "我們在做", "from": "閃訊", "to": "新訓", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "閃訊→新訓 (term)"}
 {"start": 1940.83, "pos": 5, "before": "你說導線", "from": "價", "to": "架", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}
 {"start": 1946.83, "pos": 5, "before": "蠻多導線", "from": "價", "to": "架", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架; 導線價，→導線架，"}
 {"start": 2070.09, "pos": 6, "before": "你說導線", "from": "價", "to": "架", "after": "在基本面", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}

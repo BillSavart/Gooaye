@@ -1,5 +1,6 @@
 {"start": 73.56, "pos": 16, "before": "屬連結 ", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye"}
 {"start": 77.54, "pos": 12, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
+{"start": 189.08, "pos": 6, "before": "們是辦在", "from": "佳佩的", "to": "嘉佩樂", "after": "飯店喔，", "source": "llm:qwen/qwen3.8-27b", "note": "佳佩的飯店→嘉佩樂飯店 (company)"}
 {"start": 416.06, "pos": 11, "before": "在玩遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 742.88, "pos": 0, "before": "", "from": "Mario", "to": "Marvell", "after": "可能是下", "source": "git:d43172a"}
 {"start": 742.88, "pos": 13, "before": "是下一個", "from": "造源", "to": "兆元", "after": "企業之後", "source": "git:d43172a"}
@@ -9,14 +10,17 @@
 {"start": 789.9, "pos": 4, "before": "不管是在", "from": "REC", "to": "rack", "after": "裡面的一", "source": "git:d43172a"}
 {"start": 794.92, "pos": 1, "before": "跨", "from": "REC", "to": "rack", "after": ",", "source": "git:d43172a"}
 {"start": 817.36, "pos": 17, "before": "e到現在", "from": "CPU", "to": "CPO", "after": "已經算是", "source": "git:d43172a"}
+{"start": 822.74, "pos": 6, "before": "然實際的", "from": "共同", "to": "貢獻", "after": "性呢，", "source": "llm:qwen/qwen3.8-27b", "note": "共同性→貢獻性 (term)"}
 {"start": 839.14, "pos": 5, "before": "只是你說", "from": "Mario", "to": "Marvell", "after": "這樣子噴", "source": "git:d43172a"}
 {"start": 843.3, "pos": 1, "before": "那", "from": "Mario", "to": "Marvell", "after": "算是我自", "source": "git:d43172a"}
 {"start": 860.46, "pos": 9, "before": "程度上的", "from": "E反應", "to": "已反映", "after": "，", "source": "git:d43172a"}
+{"start": 900.38, "pos": 7, "before": "外一個是", "from": "側", "to": "車", "after": "用，", "source": "llm:qwen/qwen3.8-27b", "note": "側用→車用 (term)"}
 {"start": 1125.88, "pos": 0, "before": "", "from": "市值", "to": "汐止", "after": "跟南港不", "source": "git:d43172a"}
 {"start": 1133.3, "pos": 6, "before": "接衝進去", "from": "所長廳", "to": "鎖漲停", "after": "，", "source": "git:d43172a"}
 {"start": 1213.24, "pos": 6, "before": "變成是賣", "from": "HOREC Solution", "to": "whole rack solution", "after": ",", "source": "git:d43172a"}
 {"start": 1248.86, "pos": 5, "before": "現在可能", "from": "Marvel", "to": "Marvell", "after": "這邊在c", "source": "git:d43172a"}
 {"start": 1372.7, "pos": 9, "before": "DIA跟", "from": "Marvel", "to": "Marvell", "after": ",", "source": "git:d43172a"}
+{"start": 1435.44, "pos": 3, "before": "就是當", "from": "Open Cloud", "to": "OpenClaw", "after": "剛出來的", "source": "llm:qwen/qwen3.8-27b", "note": "Open Cloud→OpenClaw (term)"}
 {"start": 1536.72, "pos": 7, "before": "終端裝置", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1601.6, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "家，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1710.0, "pos": 5, "before": "恭去搞黃", "from": "人", "to": "仁", "after": "勳點石沉", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}

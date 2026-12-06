@@ -14,6 +14,7 @@
 {"start": 1219.6, "pos": 9, "before": "這家公司", "from": "Staggering Down", "to": "Staggeringly Dumb", "after": "，很蠢這", "source": "git:bc19257"}
 {"start": 1231.54, "pos": 17, "before": "r，還有", "from": "Bellard", "to": "Ballard", "after": " Pow", "source": "qwen:qwen/qwen3.8-27b", "note": "Bellard Power→Ballard Power; Bellard→Ballard"}
 {"start": 1516.91, "pos": 0, "before": "", "from": "Dog Dossi", "to": "Doug Ducey", "after": "也轉貼了", "source": "git:bc19257"}
+{"start": 1570.51, "pos": 2, "before": "那叫", "from": "Trevor", "to": "Travis", "after": " Mil", "source": "llm:qwen/qwen3.8-27b", "note": "Trevor Milton→Travis Milton (proper_noun)"}
 {"start": 1606.91, "pos": 9, "before": "ware", "from": "", "to": " ", "after": "就是物體", "source": "git:bc19257"}
 {"start": 1606.91, "pos": 12, "before": "e 就是", "from": "物體", "to": "霧件", "after": "。", "source": "git:bc19257"}
 {"start": 1702.41, "pos": 22, "before": "lug,", "from": "Bellard", "to": "Ballard", "after": "，還有B", "source": "qwen:qwen/qwen3.8-27b", "note": "Bellard→Ballard"}

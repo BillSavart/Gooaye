@@ -9,6 +9,7 @@
 {"start": 461.2, "pos": 7, "before": "要的幾個", "from": "COWAS", "to": "CoWoS", "after": "的Big", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 林斯→靈思; 賽林斯→賽靈思"}
 {"start": 461.2, "pos": 47, "before": "MD，賽", "from": "林斯", "to": "靈思", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 林斯→靈思; 賽林斯→賽靈思"}
 {"start": 467.12, "pos": 28, "before": "再來像是", "from": "Marvel", "to": "Marvell", "after": "，這個都", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 496.6, "pos": 6, "before": "tel的", "from": "Golia", "to": "Goya", "after": "，然後還", "source": "llm:qwen/qwen3.8-27b", "note": "Golia→Goya (term)"}
 {"start": 503.12, "pos": 10, "before": "該是在做", "from": "CoreOS", "to": "CoWoS", "after": "的後段，", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS; CoreOS的→CoWoS的"}
 {"start": 513.86, "pos": 16, "before": "啦，像是", "from": "Tranium", "to": "Trainium", "after": "跟Inf", "source": "git:bc19257"}
 {"start": 513.86, "pos": 40, "before": "AWS、", "from": "Anaprena", "to": "Annapurna Labs", "after": "晶片", "source": "git:bc19257"}
@@ -50,3 +51,4 @@
 {"start": 2900.71, "pos": 25, "before": "最後感謝", "from": "AIDA", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2913.44, "pos": 6, "before": "收集遊戲", "from": "網", "to": "王", "after": "卡，然後", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2937.58, "pos": 3, "before": "他說，", "from": "AIDA", "to": "癌大", "after": "你好，在", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 3138.1, "pos": 34, "before": "一隻叫展", "from": "惠", "to": "匯", "after": "的公司，", "source": "llm:qwen/qwen3.8-27b", "note": "展惠→展匯 (company)"}

@@ -8,6 +8,7 @@
 {"start": 433.57, "pos": 3, "before": "他是跟", "from": "淨", "to": "近", "after": "月期貨。", "source": "git:bc19257"}
 {"start": 438.69, "pos": 8, "before": "把他轉成", "from": "原", "to": "遠", "after": "月期貨。", "source": "git:bc19257"}
 {"start": 467.51, "pos": 3, "before": "他還從", "from": "3016", "to": "3.16", "after": "跌到2.", "source": "git:bc19257"}
+{"start": 950.71, "pos": 0, "before": "", "from": "證券", "to": "政權", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "證券→政權 (term)"}
 {"start": 1193.54, "pos": 2, "before": "就是", "from": "柱", "to": "駐", "after": "龍啊。", "source": "git:bc19257"}
 {"start": 1194.7, "pos": 2, "before": "豐達", "from": "克", "to": "科", "after": "啊。", "source": "git:bc19257"}
 {"start": 1311.27, "pos": 8, "before": "推薦玉山", "from": "復國", "to": "富果", "after": "。", "source": "git:bc19257"}
@@ -17,9 +18,12 @@
 {"start": 1392.09, "pos": 4, "before": "比方說像", "from": "耀悅", "to": "曜越", "after": "。", "source": "git:bc19257"}
 {"start": 1393.25, "pos": 0, "before": "", "from": "耀悅", "to": "曜越", "after": "他也是純", "source": "git:bc19257"}
 {"start": 1416.63, "pos": 12, "before": "長很兇的", "from": "細", "to": "系", "after": "微有什麼", "source": "git:bc19257"}
+{"start": 1453.23, "pos": 2, "before": "他很", "from": "勤耐", "to": "青睞", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "勤耐→青睞 (term)"}
 {"start": 1628.3, "pos": 1, "before": "那", "from": "玉龍", "to": "裕隆", "after": "呢。", "source": "git:bc19257"}
 {"start": 1781.68, "pos": 1, "before": "請", "from": "古來", "to": "股癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 1801.84, "pos": 4, "before": "這個三五", "from": "畫公主的", "to": "族化合物", "after": "。", "source": "git:bc19257"}
+{"start": 1912.75, "pos": 9, "before": "胡版的陳", "from": "志源", "to": "致遠", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "陳志源→陳致遠 (proper_noun)"}
+{"start": 1916.91, "pos": 13, "before": "講我像陳", "from": "志源", "to": "致遠", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "陳志源→陳致遠 (proper_noun)"}
 {"start": 2134.03, "pos": 5, "before": "方說這個", "from": "稷", "to": "幾", "after": "個。", "source": "git:bc19257"}
 {"start": 2149.49, "pos": 5, "before": "般都是以", "from": "爛", "to": "LINE", "after": "群為主的", "source": "git:bc19257"}
 {"start": 2152.43, "pos": 3, "before": "那這種", "from": "爛", "to": "LINE", "after": "群的特色", "source": "git:bc19257"}

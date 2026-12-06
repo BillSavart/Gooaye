@@ -1,5 +1,6 @@
 {"start": 0.0, "pos": 19, "before": "節目由米", "from": "紅", "to": "鴻", "after": "生醫贊助", "source": "git:bc19257"}
 {"start": 11.04, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "生醫全新", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻; 紅生醫→鴻生醫"}
+{"start": 11.04, "pos": 12, "before": "了第三代", "from": "吉農", "to": "極濃", "after": "私令黑紅", "source": "llm:qwen/qwen3.8-27b", "note": "吉農私令→極濃私令 (term)"}
 {"start": 16.52, "pos": 18, "before": "好評，米", "from": "紅", "to": "鴻", "after": "生醫再度", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻; 紅生醫→鴻生醫"}
 {"start": 33.22, "pos": 9, "before": "濃縮南非", "from": "最邪、相聲", "to": "醉茄、西洋參", "after": "與人聲，", "source": "git:bc19257"}
 {"start": 33.22, "pos": 17, "before": "洋參與人", "from": "聲", "to": "參", "after": "，一包就", "source": "git:bc19257"}

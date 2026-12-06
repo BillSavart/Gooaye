@@ -7,6 +7,7 @@
 {"start": 228.87, "pos": 1, "before": "有", "from": "古來", "to": "股癌", "after": "大大的正", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 402.8, "pos": 2, "before": "麻煩", "from": "愛", "to": "癌", "after": "大祝福我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 409.42, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 430.1, "pos": 7, "before": "謝彰化縣", "from": "20", "to": "二林", "after": "高中的陳", "source": "llm:qwen/qwen3.8-27b", "note": "20→二林 (proper_noun)"}
 {"start": 452.38, "pos": 3, "before": "想知道", "from": "古來", "to": "股癌", "after": "大道的M", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 579.66, "pos": 9, "before": "現金流有", "from": "四", "to": "十", "after": "五萬的，", "source": "git:bc19257"}
 {"start": 750.38, "pos": 8, "before": "遊戲叫做", "from": "Paper", "to": "Papers,", "after": " Ple", "source": "git:bc19257"}

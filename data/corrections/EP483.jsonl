@@ -1,5 +1,6 @@
 {"start": 12.26, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat"}
 {"start": 15.94, "pos": 22, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 770.73, "pos": 10, "before": "是有網站", "from": "PCOM.NET", "to": "PConline", "after": "，他是有", "source": "llm:qwen/qwen3.8-27b", "note": "PCOM.NET→PConline (company)"}
 {"start": 939.15, "pos": 0, "before": "", "from": "Extra", "to": "Astro", "after": " Bot", "source": "git:bc19257"}
 {"start": 975.71, "pos": 8, "before": "戲他是由", "from": "Fireworks", "to": "Firewalk", "after": " Stu", "source": "git:bc19257"}
 {"start": 1496.79, "pos": 6, "before": "rry,", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}

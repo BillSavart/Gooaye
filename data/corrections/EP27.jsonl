@@ -2,6 +2,7 @@
 {"start": 149.7, "pos": 44, "before": "00年的", "from": "Dacom", "to": "Dot-com", "after": "泡沫一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "Dacom→Dot-com"}
 {"start": 175.9, "pos": 4, "before": "就比方說", "from": "Dacom", "to": "Dot-com", "after": "之後呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Dacom→Dot-com"}
 {"start": 205.89, "pos": 8, "before": "認為說，", "from": "Dacom", "to": "Dot-com", "after": "之後呢，", "source": "git:bc19257"}
+{"start": 325.02, "pos": 12, "before": "的話，我", "from": "", "to": "不", "after": "建議你去", "source": "llm:qwen/qwen3.8-27b", "note": "我建議→我不建議 (term)"}
 {"start": 331.58, "pos": 56, "before": "ora、", "from": "Telray", "to": "Tilray", "after": "都包在裡", "source": "git:bc19257"}
 {"start": 576.65, "pos": 10, "before": "的那一隻", "from": "星", "to": "鈊", "after": "象", "source": "git:bc19257"}
 {"start": 578.67, "pos": 5, "before": "是明星三", "from": "雀翼", "to": "缺一", "after": "的公司", "source": "git:bc19257"}

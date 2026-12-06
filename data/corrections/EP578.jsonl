@@ -4,6 +4,7 @@
 {"start": 48.19, "pos": 1, "before": "讓", "from": "棉", "to": "眠", "after": "豆腐一秒", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 66.05, "pos": 4, "before": "現在就上", "from": "棉", "to": "眠", "after": "豆腐的官", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 76.85, "pos": 4, "before": "那這一集", "from": "棉", "to": "眠", "after": "豆腐開頭", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
+{"start": 852.42, "pos": 14, "before": "這個就是", "from": "9", "to": "99", "after": "美元的方", "source": "llm:qwen/qwen3.8-27b", "note": "9美元→99美元 (number)"}
 {"start": 879.28, "pos": 6, "before": "再來就是", "from": "Robotexy", "to": "Robotaxi", "after": ",", "source": "git:a4277a0"}
 {"start": 890.2, "pos": 0, "before": "", "from": "Robotexy", "to": "Robotaxi", "after": "的話，", "source": "git:a4277a0"}
 {"start": 924.3, "pos": 4, "before": "舉例來說", "from": "vamo", "to": "Waymo", "after": ",", "source": "git:a4277a0"}

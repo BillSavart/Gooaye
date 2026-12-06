@@ -14,6 +14,8 @@
 {"start": 1110.52, "pos": 43, "before": "覺得那個", "from": "農業", "to": "傳統", "after": "伺服器，", "source": "git:bc19257"}
 {"start": 1115.94, "pos": 2, "before": "然後", "from": "Mura", "to": " Nomura", "after": "的報告應", "source": "git:bc19257"}
 {"start": 1334.1, "pos": 17, "before": "AND跟", "from": "DRAMD", "to": "DRAM", "after": "的一個發", "source": "git:bc19257"}
+{"start": 1366.64, "pos": 44, "before": "個消費大", "from": "忌", "to": "季", "after": "，那最主", "source": "llm:qwen/qwen3.8-27b", "note": "消費大忌→消費大季 (term)"}
+{"start": 1376.38, "pos": 6, "before": "一些地方", "from": "BOB", "to": "爸爸", "after": "朋友就傳", "source": "llm:qwen/qwen3.8-27b", "note": "地方BOB→地方爸爸 (term)"}
 {"start": 1415.98, "pos": 58, "before": "是看他的", "from": "當購", "to": "Dongle", "after": "，就是轉", "source": "git:bc19257"}
 {"start": 1671.86, "pos": 3, "before": "他說，", "from": "愛", "to": "癌", "after": "大安，好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1761.1, "pos": 48, "before": "行，感謝", "from": "AIDA", "to": "癌大", "after": "製作優質", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}

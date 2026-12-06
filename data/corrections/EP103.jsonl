@@ -1,4 +1,5 @@
 {"start": 258.02, "pos": 6, "before": "個紐西蘭", "from": "基石", "to": "機師", "after": "", "source": "git:bc19257"}
+{"start": 339.64, "pos": 8, "before": "國際四和", "from": "絃", "to": "弦", "after": "啊", "source": "llm:qwen/qwen3.8-27b", "note": "國際四和絃→國際四和弦 (term)"}
 {"start": 341.42, "pos": 0, "before": "", "from": "CMIFG", "to": "C、Am、F、G", "after": "", "source": "git:bc19257"}
 {"start": 397.64, "pos": 2, "before": "丹麥", "from": "握蓄", "to": "沃旭", "after": "要怎麼買", "source": "git:bc19257"}
 {"start": 403.86, "pos": 5, "before": "INDA", "from": "", "to": " ", "after": "還是IN", "source": "git:bc19257"}
@@ -15,6 +16,7 @@
 {"start": 983.78, "pos": 6, "before": "來才太陽", "from": "優", "to": "誘", "after": "電", "source": "git:bc19257"}
 {"start": 998.86, "pos": 1, "before": "是", "from": "春", "to": "村", "after": "田", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 1151.98, "pos": 1, "before": "在", "from": "漢", "to": "撼", "after": "訊那時候", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訊→撼訊"}
+{"start": 1199.54, "pos": 9, "before": "生很多的", "from": "輪輪", "to": "人倫", "after": "悲劇", "source": "llm:qwen/qwen3.8-27b", "note": "輪輪悲劇→人倫悲劇 (term)"}
 {"start": 1253.24, "pos": 2, "before": "就像", "from": "何生", "to": "禾伸", "after": "堂在20", "source": "git:bc19257"}
 {"start": 1274.32, "pos": 2, "before": "就像", "from": "強重高利貸", "to": "搶種高麗菜", "after": "差不多的", "source": "git:bc19257"}
 {"start": 1419.98, "pos": 3, "before": "你使用", "from": "骨牌", "to": "股癌", "after": "的折扣碼", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
@@ -25,6 +27,7 @@
 {"start": 1531.18, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1531.66, "pos": 1, "before": "買", "from": "0150", "to": "0050", "after": "的目的是", "source": "git:bc19257"}
 {"start": 1534.4, "pos": 4, "before": "那買大小", "from": "臺子騎", "to": "台指期", "after": "的績效", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
+{"start": 1571.88, "pos": 2, "before": "什麼", "from": "非收子", "to": "被收走", "after": "的狀況", "source": "llm:qwen/qwen3.8-27b", "note": "非收子→被收走 (term)"}
 {"start": 1589.46, "pos": 7, "before": "月開始聽", "from": "AIDA", "to": "癌大", "after": "的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1595.28, "pos": 2, "before": "相信", "from": "AIDA", "to": "癌大", "after": "保險", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1605.92, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "的看法", "source": "git:bc19257"}

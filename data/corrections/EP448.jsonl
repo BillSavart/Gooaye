@@ -1,3 +1,4 @@
+{"start": 180.24, "pos": 11, "before": "眾那種水", "from": "安", "to": "岸", "after": "第一排的", "source": "llm:qwen/qwen3.8-27b", "note": "水安→水岸 (term)"}
 {"start": 766.68, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦的單，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 767.78, "pos": 2, "before": "當然", "from": "志", "to": "智", "after": "邦也不是", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 809.4, "pos": 5, "before": "為這東西", "from": "揮打", "to": "輝達", "after": "有些是不", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -30,6 +31,8 @@
 {"start": 2532.26, "pos": 4, "before": "那謝謝孟", "from": "宮", "to": "恭", "after": "大佬的分", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
 {"start": 2534.26, "pos": 3, "before": "希望孟", "from": "宮", "to": "恭", "after": "跟聽友們", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2631.1, "pos": 2, "before": "祝福", "from": "秋口", "to": "Choco", "after": "健康，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2713.18, "pos": 11, "before": "東賣老搶", "from": "牌修", "to": "排休", "after": "了，", "source": "llm:qwen/qwen3.8-27b", "note": "搶牌修→搶排休 (term)"}
+{"start": 2749.12, "pos": 9, "before": "有時候是", "from": "宣佈有疾", "to": "先不要急", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "宣佈有疾→先不要急 (term)"}
 {"start": 2828.26, "pos": 2, "before": "感謝", "from": "挨大挨", "to": "癌大癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2831.36, "pos": 3, "before": "沒想到", "from": "挨", "to": "癌", "after": "大回台灣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2833.8, "pos": 9, "before": "這麼愛高", "from": "谷錫", "to": "股息", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷錫→高股息"}

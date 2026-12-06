@@ -3,6 +3,7 @@
 {"start": 697.18, "pos": 9, "before": "現在在錄", "from": "OM", "to": "All-In", "after": " Pod", "source": "git:bc19257"}
 {"start": 697.18, "pos": 24, "before": "ast的", "from": "Chemex", "to": "Chamath", "after": " Pal", "source": "git:bc19257"}
 {"start": 739.56, "pos": 28, "before": "在做這種", "from": "Spec", "to": "SPAC ", "after": "公司的嘛", "source": "git:bc19257"}
+{"start": 866.78, "pos": 11, "before": "的有去卡", "from": "丁倒置", "to": "進董事", "after": "啊。", "source": "llm:qwen/qwen3.8-27b", "note": "卡丁倒置→卡進董事 (term)"}
 {"start": 945.14, "pos": 9, "before": "們的碳化", "from": "系", "to": "矽", "after": "佈局，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
 {"start": 985.06, "pos": 0, "before": "", "from": "RAVI26", "to": "II-VI", "after": ",", "source": "git:bc19257"}
 {"start": 994.38, "pos": 2, "before": "碳化", "from": "系", "to": "矽", "after": "的一個基", "source": "git:bc19257"}

@@ -25,6 +25,7 @@
 {"start": 2013.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大嗨嗨，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2013.98, "pos": 4, "before": "想要請問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2022.1, "pos": 4, "before": "回不到也", "from": "挨", "to": "癌", "after": "大以前在", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2283.63, "pos": 6, "before": "閣現在是", "from": "煤礦獄", "to": "沒空去", "after": "下，", "source": "llm:qwen/qwen3.8-27b", "note": "煤礦獄下→沒空去下 (term)"}
 {"start": 2384.91, "pos": 6, "before": "想問一下", "from": "來", "to": "癌", "after": "大最近出", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2395.07, "pos": 5, "before": "問如果是", "from": "來", "to": "癌", "after": "大是一拳", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2506.23, "pos": 4, "before": "食用前請", "from": "姚均雲", "to": "搖均勻", "after": "，", "source": "git:bc19257"}

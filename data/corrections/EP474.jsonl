@@ -36,6 +36,7 @@
 {"start": 2414.69, "pos": 0, "before": "", "from": "P2LINCH", "to": "Peter Lynch", "after": "講的那個", "source": "git:bc19257"}
 {"start": 2588.43, "pos": 4, "before": "至少比起", "from": "羅波鐵錫", "to": "RoboTaxi", "after": "的部分", "source": "git:bc19257"}
 {"start": 2741.2, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大大一律", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2743.92, "pos": 6, "before": "小孩已經", "from": "40", "to": "4", "after": "歲了", "source": "llm:qwen/qwen3.8-27b", "note": "40歲→4歲 (number)"}
 {"start": 2768.12, "pos": 1, "before": "圍", "from": "臺子旗", "to": "台指期", "after": "很酷", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2770.28, "pos": 10, "before": "出現圍圍", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2797.72, "pos": 1, "before": "就", "from": "臺子", "to": "台指", "after": "搞不好", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}

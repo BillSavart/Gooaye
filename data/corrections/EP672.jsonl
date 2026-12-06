@@ -1,4 +1,6 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 196.22, "pos": 18, "before": "個喜劇劇", "from": "", "to": "團", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "喜劇劇→喜劇劇團 (term)"}
+{"start": 207.54, "pos": 5, "before": "就可能就", "from": "寫專業", "to": "先賺一", "after": "筆，", "source": "llm:qwen/qwen3.8-27b", "note": "寫專業筆→先賺一筆 (term)"}
 {"start": 313.0, "pos": 0, "before": "", "from": "蠶", "to": "蟬", "after": "算是蟲嗎", "source": "git:d43172a"}
 {"start": 314.6, "pos": 7, "before": "是有一個", "from": "蠶", "to": "蟬", "after": "，", "source": "git:d43172a"}
 {"start": 315.7, "pos": 6, "before": "然聽到我", "from": "殺蟲", "to": "紗窗", "after": "上面超大", "source": "git:d43172a"}
@@ -6,16 +8,20 @@
 {"start": 344.44, "pos": 3, "before": "好像有", "from": "蠶", "to": "蟬", "after": "到你家裡", "source": "git:d43172a"}
 {"start": 358.16, "pos": 11, "before": "都會停個", "from": "蠶", "to": "蟬", "after": "，", "source": "git:d43172a"}
 {"start": 675.4, "pos": 1, "before": "安", "from": "生", "to": "森", "after": "美啊，", "source": "git:d43172a"}
+{"start": 690.48, "pos": 2, "before": "照樣", "from": "居所長亭", "to": "繼續鎖漲停", "after": "跟做壞掉", "source": "llm:qwen/qwen3.8-27b", "note": "居所長亭→繼續鎖漲停 (term)"}
 {"start": 757.54, "pos": 3, "before": "那一些", "from": "旅店", "to": "鋁電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "旅店→鋁電"}
 {"start": 915.36, "pos": 10, "before": "去找一些", "from": "惡工", "to": "二供", "after": "的廠商進", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 918.42, "pos": 1, "before": "那", "from": "惡工", "to": "二供", "after": "當然不一", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 919.92, "pos": 2, "before": "有些", "from": "惡工", "to": "二供", "after": "可能也是", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
+{"start": 929.14, "pos": 4, "before": "或是一些", "from": "C5G", "to": "5G", "after": "應用的M", "source": "llm:qwen/qwen3.8-27b", "note": "C5G→5G (term)"}
 {"start": 978.66, "pos": 4, "before": "它可能是", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 991.96, "pos": 14, "before": "r或者說", "from": "MostFed", "to": "MOSFET", "after": "這邊的一", "source": "qwen:qwen/qwen3.8-27b", "note": "MostFed→MOSFET"}
 {"start": 1060.36, "pos": 11, "before": "意到說在", "from": "Pimic", "to": "PMIC", "after": "或者說M", "source": "qwen:qwen/qwen3.8-27b", "note": "Pimic→PMIC"}
 {"start": 1120.99, "pos": 9, "before": "較偏向是", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1147.83, "pos": 12, "before": "觀察它的", "from": "駕", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1149.45, "pos": 5, "before": "般就是說", "from": "駕", "to": "稼", "after": "動率只要", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1214.35, "pos": 10, "before": "的像什麼", "from": "世南圍", "to": "士蘭微", "after": "、華倫圍", "source": "llm:qwen/qwen3.8-27b", "note": "世南圍→士蘭微 (company); 華倫圍→華潤微 (company)"}
+{"start": 1214.35, "pos": 15, "before": "蘭微、華", "from": "倫圍", "to": "潤微", "after": "之類的，", "source": "llm:qwen/qwen3.8-27b", "note": "世南圍→士蘭微 (company); 華倫圍→華潤微 (company)"}
 {"start": 1260.41, "pos": 8, "before": "自己在追", "from": "Vichay", "to": "Vishay", "after": "的話，", "source": "git:d43172a"}
 {"start": 1265.17, "pos": 3, "before": "那只是", "from": "Vichay", "to": "Vishay", "after": ",", "source": "git:d43172a"}
 {"start": 1265.99, "pos": 0, "before": "", "from": "Vichay", "to": "Vishay", "after": "這家公司", "source": "git:d43172a"}
@@ -39,3 +45,4 @@
 {"start": 2836.16, "pos": 4, "before": "因為本來", "from": "Marvel", "to": "Marvell", "after": "我回去我", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2840.42, "pos": 3, "before": "其實在", "from": "Marvel", "to": "Marvell", "after": "我掌握的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2851.26, "pos": 2, "before": "其實", "from": "CPU", "to": "CPO", "after": "類股也是", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 3168.81, "pos": 4, "before": "他的那個", "from": "Hirin說", "to": "Hiring 數", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "Hirin說→Hiring 數 (term)"}

@@ -6,12 +6,18 @@
 {"start": 1679.85, "pos": 2, "before": "因為", "from": "揮打", "to": "輝達", "after": "的晶片就", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1787.95, "pos": 13, "before": "，每次聊", "from": "回答", "to": "輝達", "after": "會聊到什", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1941.74, "pos": 10, "before": "縫起來，", "from": "愛", "to": "癌", "after": "大好小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1946.02, "pos": 13, "before": "42% ", "from": "TNF", "to": "TMF", "after": " 28%", "source": "llm:qwen/qwen3.8-27b", "note": "TNF→TMF (ticker)"}
 {"start": 1953.62, "pos": 16, "before": "險，還請", "from": "愛", "to": "癌", "after": "大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1971.74, "pos": 0, "before": "", "from": "TNF", "to": "TMF", "after": "就是槓桿", "source": "llm:qwen/qwen3.8-27b", "note": "TNF→TMF (ticker)"}
 {"start": 2288.75, "pos": 3, "before": "那危災", "from": "來", "to": "癌", "after": "大，特此", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2304.09, "pos": 2, "before": "好像", "from": "受", "to": "壽", "after": "險一大堆", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2360.53, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大說要快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2364.87, "pos": 23, "before": "作，感恩", "from": "挨", "to": "癌", "after": "大我愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2419.81, "pos": 2, "before": "這個", "from": "原", "to": "二元", "after": "思考", "source": "git:bc19257"}
+{"start": 2566.66, "pos": 0, "before": "", "from": "果凍", "to": "國動", "after": "的醋啊", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}
+{"start": 2567.92, "pos": 10, "before": "比較少看", "from": "果凍", "to": "國動", "after": "了", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}
+{"start": 2572.92, "pos": 5, "before": "之前我看", "from": "果凍", "to": "國動", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}
+{"start": 2581.06, "pos": 20, "before": "因為我上", "from": "果凍", "to": "國動", "after": "節目他就", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}
 {"start": 2914.31, "pos": 17, "before": "，像是華", "from": "晨", "to": "城", "after": "中興電都", "source": "git:bc19257"}
 {"start": 2976.51, "pos": 26, "before": "家推薦，", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2981.01, "pos": 12, "before": "就開始聽", "from": "愛", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

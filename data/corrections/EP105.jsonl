@@ -12,6 +12,7 @@
 {"start": 533.57, "pos": 2, "before": "像是", "from": "Otis", "to": "Altis", "after": ",", "source": "git:bc19257"}
 {"start": 534.31, "pos": 2, "before": "雖然", "from": "Otis", "to": "Altis", "after": "是一臺便", "source": "git:bc19257"}
 {"start": 546.69, "pos": 11, "before": "天買一個", "from": "Mastiz", "to": "Mercedes", "after": " E-C", "source": "git:bc19257"}
+{"start": 606.95, "pos": 9, "before": "得那也是", "from": "營養賽道", "to": "硬要猜的", "after": "的，", "source": "llm:qwen/qwen3.8-27b", "note": "營養賽道→硬要猜的 (term)"}
 {"start": 664.73, "pos": 11, "before": "的去放空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 698.17, "pos": 4, "before": "其實你報", "from": "償", "to": "酬", "after": "基本上等", "source": "git:bc19257"}
 {"start": 698.17, "pos": 11, "before": "上等於是", "from": "文書", "to": "穩輸", "after": "，", "source": "git:bc19257"}

@@ -1,7 +1,9 @@
 {"start": 0.05, "pos": 19, "before": "節目是由", "from": "Alpsin", "to": "Alpecin", "after": "贊助。", "source": "git:bc19257"}
 {"start": 172.93, "pos": 2, "before": "像是", "from": "Tesla Key", "to": "Teslaquila", "after": "啦，就是", "source": "git:bc19257"}
 {"start": 388.41, "pos": 7, "before": "些東西是", "from": "機非程式", "to": "積非成是", "after": "。", "source": "git:bc19257"}
+{"start": 405.21, "pos": 14, "before": "的勢頭對", "from": "坐", "to": "撞", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "對坐→對撞 (term)"}
 {"start": 450.23, "pos": 12, "before": "造成一個", "from": "欠債", "to": "潛在", "after": "的賣壓。", "source": "git:bc19257"}
+{"start": 676.74, "pos": 8, "before": "都像是趙", "from": "騰", "to": "藤", "after": "雄這樣幹", "source": "llm:qwen/qwen3.8-27b", "note": "趙騰雄→趙藤雄 (proper_noun)"}
 {"start": 934.28, "pos": 7, "before": "會有這麼", "from": "訓練", "to": "迅雷", "after": "不及言而", "source": "git:bc19257"}
 {"start": 934.28, "pos": 11, "before": "迅雷不及", "from": "言而", "to": "掩耳", "after": "。", "source": "git:bc19257"}
 {"start": 1065.6, "pos": 13, "before": "個上下交", "from": "箱", "to": "相", "after": "賊。", "source": "git:bc19257"}
@@ -51,3 +53,4 @@
 {"start": 2319.0, "pos": 2, "before": "單買", "from": "全職", "to": "權值", "after": "股.", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2380.1, "pos": 3, "before": "你是全", "from": "資", "to": "知", "after": "的話.", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2430.38, "pos": 3, "before": "只要是", "from": "四", "to": "市", "after": "值型追大", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
+{"start": 2462.2, "pos": 4, "before": "一個就是", "from": "0060", "to": "006208", "after": "吧.", "source": "llm:qwen/qwen3.8-27b", "note": "0060→006208 (ticker)"}

@@ -16,8 +16,10 @@
 {"start": 1353.49, "pos": 5, "before": "也是台股", "from": "平", "to": "蘋", "after": "概股你要", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1361.71, "pos": 0, "before": "", "from": "預進", "to": "玉晶", "after": "光看到順", "source": "qwen:qwen/qwen3.8-27b", "note": "預進光→玉晶光"}
 {"start": 1394.19, "pos": 1, "before": "那", "from": "平", "to": "蘋", "after": "概股，", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
+{"start": 1400.93, "pos": 8, "before": "變成是消", "from": "下金玉", "to": "化警語", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "消下金玉→消化警語 (term)"}
 {"start": 1577.74, "pos": 4, "before": "因為像它", "from": "襯金潤良", "to": "秤斤論兩", "after": "，", "source": "git:bc19257"}
 {"start": 1628.62, "pos": 4, "before": "可能是法", "from": "輪", "to": "人", "after": "去槓桿，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 1684.98, "pos": 0, "before": "", "from": "KBOX", "to": "KKBOX", "after": "一個活動", "source": "llm:qwen/qwen3.8-27b", "note": "KBOX→KKBOX (company)"}
 {"start": 1813.24, "pos": 4, "before": "他說感謝", "from": "AIDA", "to": "癌大", "after": "各種優質", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1816.92, "pos": 9, "before": "題想要問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1830.28, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

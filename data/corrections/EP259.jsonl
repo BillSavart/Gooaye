@@ -6,10 +6,14 @@
 {"start": 753.63, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "蝦也追了", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 945.81, "pos": 6, "before": "發生了烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1004.81, "pos": 5, "before": "箔一些電", "from": "磷", "to": "零", "after": "組件，", "source": "qwen:qwen/qwen3.8-27b", "note": "磷組件→零組件"}
+{"start": 1436.4, "pos": 0, "before": "", "from": "IPC制裁", "to": "IP矽智財", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "IPC制裁→IP矽智財 (term)"}
 {"start": 1873.77, "pos": 8, "before": "電旗下的", "from": "彩域", "to": "采鈺", "after": "有在做，", "source": "qwen:qwen/qwen3.8-27b", "note": "彩域→采鈺"}
+{"start": 1941.09, "pos": 8, "before": "30%的", "from": "Invidia", "to": "NVIDIA", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Invidia→NVIDIA (company)"}
 {"start": 2187.75, "pos": 17, "before": "下金利的", "from": "負財", "to": "富采", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "負財→富采"}
 {"start": 2313.93, "pos": 5, "before": "近在回聽", "from": "愛", "to": "癌", "after": "大以前的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2315.23, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2375.13, "pos": 1, "before": "萬", "from": "事", "to": "四", "after": "你反而不", "source": "llm:qwen/qwen3.8-27b", "note": "萬事→萬四 (number)"}
+{"start": 2607.03, "pos": 8, "before": "候有什麼", "from": "AQ", "to": "AQR", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "AQ→AQR (company)"}
 {"start": 2655.37, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2659.93, "pos": 2, "before": "想聽", "from": "愛", "to": "癌", "after": "大分享平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2695.67, "pos": 13, "before": "年可以像", "from": "愛", "to": "癌", "after": "大一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

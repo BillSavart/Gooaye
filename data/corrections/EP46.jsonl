@@ -5,6 +5,7 @@
 {"start": 173.47, "pos": 24, "before": "就是百萬", "from": "族裔", "to": "主意", "after": "分享給大", "source": "git:bc19257"}
 {"start": 635.82, "pos": 10, "before": "董事長梁", "from": "赤正", "to": "次震", "after": "，他們兩", "source": "git:bc19257"}
 {"start": 1319.73, "pos": 5, "before": "說之前聽", "from": "古埃", "to": "股癌", "after": "大說黃建", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1327.23, "pos": 1, "before": "在", "from": "白領國", "to": "百靈果", "after": "聽到還去", "source": "llm:qwen/qwen3.8-27b", "note": "白領國→百靈果 (proper_noun)"}
 {"start": 1341.77, "pos": 10, "before": "中也看了", "from": "Poverty", "to": "Pavarotti", "after": ",", "source": "git:bc19257"}
 {"start": 1372.55, "pos": 5, "before": "說謝謝谷", "from": "愛", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1372.55, "pos": 4, "before": "他說謝謝", "from": "谷", "to": "股", "after": "癌大的分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
@@ -25,6 +26,7 @@
 {"start": 1969.49, "pos": 8, "before": "外大對於", "from": "歷經", "to": "力晶", "after": "成立利基", "source": "git:bc19257"}
 {"start": 1969.49, "pos": 12, "before": "力晶成立", "from": "利基", "to": "力積", "after": "電，", "source": "git:bc19257"}
 {"start": 1982.13, "pos": 0, "before": "", "from": "利基", "to": "力積", "after": "電我還沒", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電"}
+{"start": 1986.09, "pos": 11, "before": "我也會在", "from": "國外", "to": "股癌", "after": "裡面寫，", "source": "llm:qwen/qwen3.8-27b", "note": "國外→股癌 (proper_noun)"}
 {"start": 1993.93, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大對於旅", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2001.31, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大是否覺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2043.39, "pos": 4, "before": "跟比方說", "from": "問獎", "to": "運將", "after": "、計程車", "source": "git:bc19257"}

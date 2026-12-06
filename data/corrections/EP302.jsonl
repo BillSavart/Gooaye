@@ -14,6 +14,7 @@
 {"start": 1392.99, "pos": 2, "before": "玉米", "from": "CRN", "to": "CORN", "after": "", "source": "git:bc19257"}
 {"start": 1394.41, "pos": 2, "before": "小麥", "from": "WHET", "to": "WEAT", "after": "，天然氣", "source": "git:bc19257"}
 {"start": 1403.35, "pos": 0, "before": "", "from": "SEO", "to": "SCO", "after": "，那或是", "source": "git:bc19257"}
+{"start": 1408.49, "pos": 5, "before": "IXY,", "from": "SIXY", "to": "VIXY", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "SIXY→VIXY (ticker)"}
 {"start": 1538.61, "pos": 2, "before": "相信", "from": "AIDA", "to": "癌大", "after": "在未來五", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1543.31, "pos": 31, "before": "資，還請", "from": "AIDA", "to": "癌大", "after": "指點迷津", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1604.27, "pos": 36, "before": "，想藉由", "from": "AIDA", "to": "癌大", "after": "的影響力", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

@@ -4,6 +4,7 @@
 {"start": 417.96, "pos": 5, "before": "而不管是", "from": "RAC", "to": "RAG", "after": "或是em", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 510.44, "pos": 4, "before": "不然像是", "from": "Cloud", "to": "Claude", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 514.58, "pos": 2, "before": "像是", "from": "Mistro", "to": "Mistral", "after": "", "source": "git:bc19257"}
+{"start": 1040.71, "pos": 7, "before": "外一個是", "from": "Brixie", "to": "Breeze", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Brixie→Breeze (term)"}
 {"start": 1048.17, "pos": 3, "before": "然後有", "from": "Mistralog", "to": "Mistral", "after": "", "source": "git:bc19257"}
 {"start": 1049.47, "pos": 1, "before": "有", "from": "Enthropic Cloud", "to": "Anthropic Claude", "after": " 3", "source": "git:bc19257"}
 {"start": 1092.53, "pos": 0, "before": "", "from": "Operon", "to": "Oberon", "after": "它是一個", "source": "git:bc19257"}

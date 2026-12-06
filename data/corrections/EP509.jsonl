@@ -15,6 +15,7 @@
 {"start": 837.65, "pos": 4, "before": "然後以及", "from": "揮打", "to": "輝達", "after": "去指定", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1001.35, "pos": 10, "before": "就是在瓜", "from": "德爾哈", "to": "達拉哈拉", "after": "", "source": "git:a4277a0"}
 {"start": 1006.41, "pos": 4, "before": "然後在和", "from": "朔", "to": "碩", "after": "可能是去", "source": "qwen:qwen/qwen3.8-27b", "note": "和朔→和碩"}
+{"start": 1140.69, "pos": 2, "before": "什麼", "from": "充", "to": "沖", "after": "件", "source": "llm:qwen/qwen3.8-27b", "note": "充件→沖件 (term)"}
 {"start": 1183.63, "pos": 5, "before": "是什麼廣", "from": "大", "to": "達", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "廣大→廣達"}
 {"start": 1397.24, "pos": 2, "before": "就是", "from": "GPE200", "to": "GB200", "after": "", "source": "git:a4277a0"}
 {"start": 1426.38, "pos": 8, "before": "enol", "from": "的Cottridge", "to": " 的 Cartridge", "after": "", "source": "git:a4277a0"}
@@ -36,7 +37,10 @@
 {"start": 1941.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1952.34, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的勉勵", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1958.3, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1995.56, "pos": 2, "before": "我在", "from": "場景錄", "to": "長頸鹿", "after": "的介紹之", "source": "llm:qwen/qwen3.8-27b", "note": "場景錄→長頸鹿 (proper_noun)"}
+{"start": 2007.82, "pos": 3, "before": "也希望", "from": "場景錄", "to": "長頸鹿", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "場景錄→長頸鹿 (proper_noun)"}
 {"start": 2327.64, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安在I", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2336.68, "pos": 5, "before": "以去黑山", "from": "洋", "to": "羊", "after": "體能學習", "source": "llm:qwen/qwen3.8-27b", "note": "黑山洋→黑山羊 (proper_noun)"}
 {"start": 2381.39, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2382.79, "pos": 5, "before": "著老公聽", "from": "矮", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2398.75, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大家祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

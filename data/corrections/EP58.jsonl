@@ -1,4 +1,5 @@
 {"start": 64.58, "pos": 9, "before": "侶天國一", "from": "揮", "to": "輝", "after": "包。", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
+{"start": 339.02, "pos": 129, "before": "是北歐的", "from": "O-Path", "to": "Opeth", "after": "，這種重", "source": "llm:qwen/qwen3.8-27b", "note": "O-Path→Opeth (proper_noun)"}
 {"start": 399.02, "pos": 86, "before": "的這個張", "from": "嘉", "to": "家", "after": "倫還有李", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 429.02, "pos": 81, "before": "然這個張", "from": "嘉", "to": "家", "after": "倫就說他", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 455.66, "pos": 3, "before": "但是張", "from": "嘉", "to": "家", "after": "倫這樣先", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
@@ -6,6 +7,7 @@
 {"start": 525.47, "pos": 2, "before": "跟張", "from": "嘉", "to": "家", "after": "倫推的歌", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 1116.87, "pos": 7, "before": "vil ", "from": "Corps", "to": "Corp", "after": "", "source": "git:bc19257"}
 {"start": 1284.35, "pos": 16, "before": "易代號是", "from": "Tim", "to": "TEAM", "after": "", "source": "git:bc19257"}
+{"start": 1410.29, "pos": 5, "before": "2.9%", "from": "時尚", "to": "史上", "after": "最高", "source": "llm:qwen/qwen3.8-27b", "note": "時尚最高→史上最高 (term)"}
 {"start": 1457.93, "pos": 7, "before": "拜還會開", "from": "Navidia", "to": "NVIDIA", "after": "的財報", "source": "qwen:qwen/qwen3.8-27b", "note": "Navidia→NVIDIA"}
 {"start": 1638.75, "pos": 7, "before": "要加入龍", "from": "眼", "to": "巖", "after": "了", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 1641.87, "pos": 5, "before": "近很多龍", "from": "眼", "to": "巖", "after": "的人跑來", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}

@@ -2,10 +2,12 @@
 {"start": 11.0, "pos": 58, "before": "討厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 910.49, "pos": 2, "before": "一些", "from": "智銀", "to": "自營", "after": "或是一些", "source": "git:a4277a0"}
 {"start": 960.85, "pos": 4, "before": "一些這種", "from": "Anapurna", "to": "Annapurna", "after": "的供應鏈", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
+{"start": 1082.82, "pos": 9, "before": "可能會有", "from": "LGA", "to": "LGD", "after": "一起加入", "source": "llm:qwen/qwen3.8-27b", "note": "LGA→LGD (company)"}
 {"start": 1175.66, "pos": 6, "before": "在臺系的", "from": "ODN", "to": "ODM", "after": "這邊是有", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM; ODN這→ODM這; ODN這邊→ODM這邊"}
 {"start": 1190.2, "pos": 6, "before": "近呢因為", "from": "GV兩部機", "to": "GB200", "after": "。", "source": "git:a4277a0"}
 {"start": 1191.52, "pos": 3, "before": "重新的", "from": "RAM", "to": "ramp ", "after": "上去。", "source": "git:a4277a0"}
 {"start": 1198.0, "pos": 16, "before": "AWS、", "from": "Anapurna", "to": "Annapurna", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
+{"start": 1221.52, "pos": 2, "before": "就是", "from": "MTI的T-V1", "to": "MTIA的v1", "after": "喔。", "source": "llm:qwen/qwen3.8-27b", "note": "MTI→MTIA (term); T-V1→v1 (term)"}
 {"start": 1231.64, "pos": 10, "before": "a它也是", "from": "BRACOM", "to": "Broadcom", "after": "的客戶之", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1234.38, "pos": 1, "before": "那", "from": "BRACOM", "to": "Broadcom", "after": "它可以拿", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1234.38, "pos": 17, "before": "到的一個", "from": "Koas", "to": "CoWoS", "after": "片數呢。", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom; Koas→CoWoS"}
@@ -21,6 +23,8 @@
 {"start": 1363.78, "pos": 4, "before": "那當然在", "from": "BRACOM", "to": "Broadcom", "after": "這邊他們", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1429.8, "pos": 3, "before": "或是說", "from": "ODN", "to": "ODM", "after": "這邊去選", "source": "git:a4277a0"}
 {"start": 1441.82, "pos": 13, "before": "ASE到", "from": "RAC", "to": "Rack", "after": "的組裝的", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
+{"start": 1448.44, "pos": 14, "before": "大家聊到", "from": "CRADLE", "to": "Credo", "after": "嘛。", "source": "llm:qwen/qwen3.8-27b", "note": "CRADLE→Credo (company)"}
+{"start": 1450.62, "pos": 1, "before": "跟", "from": "CRADLE", "to": "Credo", "after": "相關的S", "source": "llm:qwen/qwen3.8-27b", "note": "CRADLE→Credo (company)"}
 {"start": 1505.04, "pos": 21, "before": "可以看到", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:a4277a0"}
 {"start": 1513.06, "pos": 16, "before": "要配一個", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 1544.96, "pos": 4, "before": "就像說以", "from": "萬", "to": "旺", "after": "宏的這個", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR; 萬宏→旺宏"}

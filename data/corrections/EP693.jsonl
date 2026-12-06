@@ -1,3 +1,4 @@
+{"start": 51.86, "pos": 1, "before": "三", "from": "生", "to": "牲", "after": "買這是做", "source": "llm:qwen/qwen3.8-27b", "note": "三生買→三牲買 (term)"}
 {"start": 603.97, "pos": 9, "before": "我滿手大", "from": "力", "to": "立", "after": "光加預警", "source": "qwen:qwen/qwen3.8-27b", "note": "大力光→大立光; 預警光→玉晶光"}
 {"start": 603.97, "pos": 12, "before": "大立光加", "from": "預警", "to": "玉晶", "after": "光", "source": "qwen:qwen/qwen3.8-27b", "note": "大力光→大立光; 預警光→玉晶光"}
 {"start": 909.89, "pos": 23, "before": "DIA的", "from": "RAC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
@@ -6,10 +7,13 @@
 {"start": 1049.3, "pos": 0, "before": "", "from": "會搭", "to": "輝達", "after": "晶片", "source": "qwen:qwen/qwen3.8-27b", "note": "會搭→輝達"}
 {"start": 1076.7, "pos": 5, "before": "包含像是", "from": "GROG", "to": "Groq", "after": " 3", "source": "qwen:qwen/qwen3.8-27b", "note": "GROG→Groq"}
 {"start": 1080.26, "pos": 2, "before": "或是", "from": "BlueFill 4", "to": "BlueField-4", "after": " STX", "source": "git:d43172a"}
+{"start": 1185.12, "pos": 2, "before": "它比", "from": "HBM41", "to": "HBM4E", "after": "的頻寬再", "source": "llm:qwen/qwen3.8-27b", "note": "HBM41→HBM4E (term)"}
 {"start": 1224.65, "pos": 10, "before": "BM那個", "from": "Base帶", "to": "base die", "after": "", "source": "git:d43172a"}
 {"start": 1232.39, "pos": 5, "before": "該就是把", "from": "Base帶", "to": "base die", "after": "會交給台", "source": "git:d43172a"}
 {"start": 1239.73, "pos": 9, "before": "是直接把", "from": "Base帶", "to": "base die", "after": "去丟給T", "source": "git:d43172a"}
+{"start": 1327.89, "pos": 5, "before": "為前面有", "from": "RTX", "to": "DGX", "after": " Spa", "source": "llm:qwen/qwen3.8-27b", "note": "RTX Spark→DGX Spark (term)"}
 {"start": 1363.47, "pos": 6, "before": "像是什麼", "from": "四星", "to": "世芯", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
+{"start": 1425.51, "pos": 12, "before": "剛提到說", "from": "HotPanel", "to": "Hock Tan", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "HotPanel→Hock Tan (company)"}
 {"start": 1596.91, "pos": 3, "before": "就是跟", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1607.25, "pos": 2, "before": "想從", "from": "揮打", "to": "輝達", "after": "身上搶一", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1787.66, "pos": 4, "before": "是不是在", "from": "FRED", "to": "Threads", "after": "上面什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}

@@ -1,6 +1,7 @@
 {"start": 38.36, "pos": 27, "before": "com/", "from": ".gooay1", "to": "gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
 {"start": 38.36, "pos": 46, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，就能夠", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
 {"start": 122.8, "pos": 18, "before": "的話，那", "from": "骨骸", "to": "股癌", "after": "就是講到", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 136.66, "pos": 83, "before": "什麼講，", "from": "Mordovan", "to": "Moldovan", "after": " Bla", "source": "llm:qwen/qwen3.8-27b", "note": "Mordovan→Moldovan (proper_noun)"}
 {"start": 166.96, "pos": 14, "before": "只是透過", "from": "里程", "to": "毅誠", "after": "的角度，", "source": "git:d43172a"}
 {"start": 166.96, "pos": 136, "before": "真的像是", "from": "和也", "to": "何A", "after": "或者說張", "source": "git:d43172a"}
 {"start": 166.96, "pos": 142, "before": "或者說張", "from": "嘉", "to": "家", "after": "倫講的，", "source": "git:d43172a"}
@@ -55,3 +56,5 @@
 {"start": 2585.39, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大祝你生", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2587.27, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大會把質", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2712.21, "pos": 4, "before": "0050", "from": "每", "to": "美", "after": "股民營出", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2712.21, "pos": 6, "before": "50美股", "from": "民營", "to": "迷因", "after": "出清，", "source": "llm:qwen/qwen3.8-27b", "note": "民營→迷因 (term)"}
+{"start": 2778.63, "pos": 0, "before": "", "from": "吉時辛勒", "to": "其實心累", "after": "啊，", "source": "llm:qwen/qwen3.8-27b", "note": "吉時辛勒→其實心累 (term)"}

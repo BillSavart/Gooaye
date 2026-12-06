@@ -28,6 +28,7 @@
 {"start": 2462.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2535.14, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2545.3, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以多說", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
+{"start": 2590.5, "pos": 6, "before": "sla ", "from": "TSL", "to": "TSLA", "after": "要付60", "source": "llm:qwen/qwen3.8-27b", "note": "TSL→TSLA (ticker)"}
 {"start": 2814.82, "pos": 2, "before": "是美", "from": "麗", "to": "利", "after": "達跟維新", "source": "qwen:qwen/qwen3.8-27b", "note": "美麗達→美利達"}
 {"start": 2814.82, "pos": 5, "before": "美利達跟", "from": "維新", "to": "微星", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "維新→微星; 美麗達→美利達"}
 {"start": 2864.18, "pos": 3, "before": "想請問", "from": "古來", "to": "股癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}

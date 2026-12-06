@@ -5,6 +5,7 @@
 {"start": 473.86, "pos": 10, "before": "從資本公", "from": "司", "to": "積", "after": "裡面拉出", "source": "git:bc19257"}
 {"start": 930.88, "pos": 2, "before": "就是", "from": "直立", "to": "殖利率", "after": "這件事情", "source": "qwen:qwen/qwen3.8-27b", "note": "直立→殖利率"}
 {"start": 950.52, "pos": 9, "before": "要去買有", "from": "直立", "to": "殖利率", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "直立→殖利率"}
+{"start": 1112.34, "pos": 1, "before": "那", "from": "押注", "to": "壓鑄", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "押注→壓鑄 (term)"}
 {"start": 1142.0, "pos": 7, "before": "交接給劉", "from": "安", "to": "揚", "after": "偉，", "source": "git:bc19257"}
 {"start": 1359.38, "pos": 3, "before": "他其實", "from": "服務", "to": "幅", "after": "員非常廣", "source": "git:bc19257"}
 {"start": 1482.54, "pos": 2, "before": "好像", "from": "地", "to": "帝", "after": "寶跟TV", "source": "git:bc19257"}

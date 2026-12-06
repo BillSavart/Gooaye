@@ -33,6 +33,7 @@
 {"start": 1754.76, "pos": 3, "before": "我知道", "from": "AIDA", "to": "癌大", "after": "不推eT", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1756.42, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "可以推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
 {"start": 1761.52, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "回答，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA回→癌大回; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大; 謝AIDA回→謝癌大回"}
+{"start": 1768.68, "pos": 0, "before": "", "from": "鮪魚", "to": "微牛", "after": "我自己也", "source": "llm:qwen/qwen3.8-27b", "note": "鮪魚→微牛 (company)"}
 {"start": 1799.72, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "尿尿，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1800.92, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1814.8, "pos": 2, "before": "感謝", "from": "骨骸", "to": "股癌", "after": "改善我們", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}

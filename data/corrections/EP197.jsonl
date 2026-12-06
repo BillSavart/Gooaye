@@ -5,6 +5,7 @@
 {"start": 763.56, "pos": 4, "before": "所以一般", "from": "產", "to": "散", "after": "戶你要去", "source": "qwen:qwen/qwen3.8-27b", "note": "產戶→散戶"}
 {"start": 771.6, "pos": 8, "before": "人覺得用", "from": "臺紙", "to": "台指", "after": "期去避險", "source": "git:bc19257"}
 {"start": 992.84, "pos": 0, "before": "", "from": "SARS", "to": "SaaS", "after": "股飆翻掉", "source": "git:bc19257"}
+{"start": 993.94, "pos": 10, "before": "納斯達克", "from": "距今", "to": "巨鯨", "after": "事件先修", "source": "llm:qwen/qwen3.8-27b", "note": "距今→巨鯨 (term)"}
 {"start": 1179.42, "pos": 4, "before": "所以其實", "from": "ARG", "to": "ARK", "after": "他整體表", "source": "git:bc19257"}
 {"start": 1579.33, "pos": 1, "before": "砍", "from": "先好", "to": "鮮花", "after": "，", "source": "git:bc19257"}
 {"start": 1579.75, "pos": 2, "before": "然後", "from": "他", "to": "去", "after": "補雜草，", "source": "git:bc19257"}
@@ -19,8 +20,11 @@
 {"start": 1885.71, "pos": 1, "before": "那", "from": "太陽", "to": "台揚", "after": "我在之前", "source": "qwen:qwen/qwen3.8-27b", "note": "太陽→台揚"}
 {"start": 1973.13, "pos": 9, "before": "些所謂的", "from": "架頭", "to": "價投", "after": "大師可能", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2120.19, "pos": 6, "before": "熱身原油", "from": "鎮餓", "to": "正二", "after": "自救會的", "source": "git:bc19257"}
+{"start": 2120.19, "pos": 2, "before": "身為", "from": "熱身", "to": "瑞幸", "after": "原油正二", "source": "llm:qwen/qwen3.8-27b", "note": "熱身→瑞幸 (company)"}
 {"start": 2127.69, "pos": 4, "before": "那想請教", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2149.95, "pos": 3, "before": "那謝謝", "from": "來", "to": "癌", "after": "大爺，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2162.52, "pos": 5, "before": "是你遇到", "from": "熱身", "to": "瑞幸", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "熱身→瑞幸 (company)"}
+{"start": 2163.66, "pos": 7, "before": "就是原油", "from": "鎮餓", "to": "正2", "after": "自救會，", "source": "llm:qwen/qwen3.8-27b", "note": "原油鎮餓→原油正2 (term)"}
 {"start": 2240.68, "pos": 5, "before": "說我有買", "from": "回接", "to": "《灰階", "after": "思考，", "source": "git:bc19257"}
 {"start": 2240.68, "pos": 10, "before": "灰階思考", "from": "", "to": "》", "after": "，", "source": "git:bc19257"}
 {"start": 2451.57, "pos": 19, "before": "在做這個", "from": "BNP票", "to": "BNPL", "after": "，", "source": "git:bc19257"}

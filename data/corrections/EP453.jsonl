@@ -6,10 +6,12 @@
 {"start": 1215.94, "pos": 15, "before": "垂直式的", "from": "RAC", "to": "Rack", "after": ",", "source": "git:bc19257"}
 {"start": 1239.76, "pos": 9, "before": "說我們在", "from": "音", "to": "英", "after": "業達最近", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
 {"start": 1340.15, "pos": 4, "before": "就是一個", "from": "RAC", "to": "Rack", "after": ",", "source": "git:bc19257"}
+{"start": 1406.39, "pos": 3, "before": "那甚至", "from": "Cottridge", "to": "Cartridge", "after": "也是要跟", "source": "llm:qwen/qwen3.8-27b", "note": "Cottridge→Cartridge (term)"}
 {"start": 1430.12, "pos": 18, "before": "50K ", "from": "REC", "to": "Rack", "after": ",", "source": "git:bc19257"}
 {"start": 1433.6, "pos": 13, "before": "30K ", "from": "REC", "to": "Rack", "after": ",", "source": "git:bc19257"}
 {"start": 1437.82, "pos": 10, "before": "30K ", "from": "REC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 1482.18, "pos": 9, "before": "50K ", "from": "REC", "to": "Rack", "after": "是非常有", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
+{"start": 1490.28, "pos": 0, "before": "", "from": "FI INGRESSES", "to": "FII、Ingrasys", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "FI INGRESSES→FII、Ingrasys (company)"}
 {"start": 1491.38, "pos": 3, "before": "然後跟", "from": "偽", "to": "緯", "after": "創集團，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1492.7, "pos": 2, "before": "就是", "from": "偽", "to": "緯", "after": "創跟偽銀", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1492.7, "pos": 5, "before": "是緯創跟", "from": "偽銀", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 偽銀→緯穎"}
@@ -24,6 +26,7 @@
 {"start": 1559.02, "pos": 7, "before": "你可以把", "from": "TRAINIAN", "to": "Trainium", "after": "跟INF", "source": "qwen:qwen/qwen3.8-27b", "note": "TRAINIAN→Trainium"}
 {"start": 1630.9, "pos": 6, "before": "一直覺得", "from": "VERTIF", "to": "Vertiv", "after": "的東西，", "source": "git:bc19257"}
 {"start": 1668.55, "pos": 8, "before": "表說他跟", "from": "Marvel", "to": "Marvell", "after": "沒有繼續", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1674.39, "pos": 11, "before": "tel的", "from": "高低", "to": "Gaudi", "after": "上面，", "source": "llm:qwen/qwen3.8-27b", "note": "高低→Gaudi (term)"}
 {"start": 1730.35, "pos": 14, "before": "一個高度", "from": "E", "to": "已", "after": "反應的狀", "source": "git:bc19257"}
 {"start": 1961.22, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2923.49, "pos": 4, "before": "五星吹捧", "from": "挨", "to": "癌", "after": "大好厲害", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

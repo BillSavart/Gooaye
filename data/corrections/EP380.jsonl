@@ -21,6 +21,9 @@
 {"start": 1643.41, "pos": 3, "before": "博通跟", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1650.01, "pos": 0, "before": "", "from": "社平", "to": "射頻", "after": "通訊，", "source": "qwen:qwen/qwen3.8-27b", "note": "社平→射頻"}
 {"start": 1651.19, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "你想到的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1657.01, "pos": 5, "before": "跟台灣的", "from": "Fargo", "to": "發哥", "after": "一樣，", "source": "llm:qwen/qwen3.8-27b", "note": "Fargo→發哥 (company)"}
+{"start": 1658.25, "pos": 0, "before": "", "from": "Fargo", "to": "發哥", "after": "現在很多", "source": "llm:qwen/qwen3.8-27b", "note": "Fargo→發哥 (company)"}
+{"start": 1660.95, "pos": 2, "before": "就是", "from": "Fargo", "to": "發哥", "after": "之後面，", "source": "llm:qwen/qwen3.8-27b", "note": "Fargo→發哥 (company)"}
 {"start": 1681.69, "pos": 3, "before": "博通跟", "from": "Marvel", "to": "Marvell", "after": "的數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1915.37, "pos": 3, "before": "感受到", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1924.57, "pos": 6, "before": "在此推薦", "from": "挨", "to": "癌", "after": "大植物圈", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

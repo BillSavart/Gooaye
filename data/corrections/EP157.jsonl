@@ -26,5 +26,8 @@
 {"start": 1945.64, "pos": 6, "before": "我是不太", "from": "貪貧", "to": "攤平", "after": "啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 1969.87, "pos": 10, "before": "不要硬去", "from": "貪貧", "to": "攤平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 1983.29, "pos": 6, "before": "整天去做", "from": "貪貧", "to": "攤平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
+{"start": 2322.57, "pos": 1, "before": "股", "from": "外", "to": "癌", "after": "即將來到", "source": "llm:qwen/qwen3.8-27b", "note": "股外→股癌 (proper_noun); 市上→世上 (term)"}
+{"start": 2322.57, "pos": 6, "before": "即將來到", "from": "市", "to": "世", "after": "上，", "source": "llm:qwen/qwen3.8-27b", "note": "股外→股癌 (proper_noun); 市上→世上 (term)"}
+{"start": 2323.85, "pos": 1, "before": "股", "from": "外", "to": "癌", "after": "結尾的掰", "source": "llm:qwen/qwen3.8-27b", "note": "股外→股癌 (proper_noun)"}
 {"start": 2527.07, "pos": 4, "before": "那也希望", "from": "AIDA", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2529.07, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

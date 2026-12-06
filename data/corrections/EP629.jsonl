@@ -9,6 +9,7 @@
 {"start": 805.36, "pos": 2, "before": "因為", "from": "Rion Air", "to": "Ryanair", "after": "真的是，", "source": "git:d43172a"}
 {"start": 832.28, "pos": 11, "before": "已經是被", "from": "Rion Air", "to": "Ryanair", "after": "踩著了，", "source": "git:d43172a"}
 {"start": 871.42, "pos": 3, "before": "像什麼", "from": "Rionair", "to": "Ryanair", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
+{"start": 872.68, "pos": 0, "before": "", "from": "Iberico", "to": "Iberia", "after": "這樣子，", "source": "llm:qwen/qwen3.8-27b", "note": "Iberico→Iberia (company)"}
 {"start": 874.64, "pos": 1, "before": "那", "from": "Rionair", "to": "Ryanair", "after": "更是便宜", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
 {"start": 876.66, "pos": 3, "before": "那自然", "from": "Rionair", "to": "Ryanair", "after": "的便宜，", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
 {"start": 909.02, "pos": 5, "before": "蠻多都被", "from": "Rionair", "to": "Ryanair", "after": "打爆了，", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
@@ -32,5 +33,8 @@
 {"start": 2483.38, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2492.12, "pos": 2, "before": "想請", "from": "挨", "to": "癌", "after": "大幫我跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2519.26, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2651.12, "pos": 0, "before": "", "from": "亦伯", "to": "義薄", "after": "雲天是這", "source": "llm:qwen/qwen3.8-27b", "note": "亦伯雲天→義薄雲天 (term)"}
+{"start": 2654.22, "pos": 0, "before": "", "from": "亦伯", "to": "義薄", "after": "雲天不是", "source": "llm:qwen/qwen3.8-27b", "note": "亦伯雲天→義薄雲天 (term)"}
+{"start": 2655.58, "pos": 0, "before": "", "from": "觀雲場", "to": "關雲長", "after": "類似的，", "source": "llm:qwen/qwen3.8-27b", "note": "觀雲場→關雲長 (proper_noun)"}
 {"start": 2846.43, "pos": 5, "before": "希望藉由", "from": "谷", "to": "股", "after": "癌的進口", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 2861.91, "pos": 5, "before": "一集聽到", "from": "谷", "to": "股", "after": "癌說，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}

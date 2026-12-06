@@ -28,13 +28,17 @@
 {"start": 2149.41, "pos": 2, "before": "請問", "from": "來", "to": "癌", "after": "大上一集", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2166.48, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一生平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2399.72, "pos": 8, "before": "中興通訊", "from": "戈", "to": "歌", "after": "爾股份三", "source": "git:bc19257"}
+{"start": 2399.72, "pos": 0, "before": "", "from": "利訊金米", "to": "立訊精密", "after": "中興通訊", "source": "llm:qwen/qwen3.8-27b", "note": "利訊金米→立訊精密 (company)"}
 {"start": 2405.24, "pos": 0, "before": "", "from": "著勝為蘭斯", "to": "卓勝微藍思", "after": "科技，", "source": "git:bc19257"}
 {"start": 2415.58, "pos": 8, "before": "之前講說", "from": "紅", "to": "鴻", "after": "海最大的", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 2418.44, "pos": 2, "before": "就是", "from": "紅", "to": "鴻", "after": "海自己養", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 2420.78, "pos": 4, "before": "要去取代", "from": "紅", "to": "鴻", "after": "海，", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 2421.7, "pos": 16, "before": "者之一的", "from": "利", "to": "立", "after": "訊，", "source": "git:bc19257"}
 {"start": 2427.52, "pos": 1, "before": "那", "from": "利", "to": "立", "after": "訊他在裡", "source": "git:bc19257"}
+{"start": 2492.3, "pos": 2, "before": "因為", "from": "利潤", "to": "立訊", "after": "最近就跌", "source": "llm:qwen/qwen3.8-27b", "note": "利潤→立訊 (company)"}
+{"start": 2493.6, "pos": 1, "before": "他", "from": "利潤", "to": "立訊", "after": "跌到爆掉", "source": "llm:qwen/qwen3.8-27b", "note": "利潤→立訊 (company)"}
 {"start": 2497.9, "pos": 9, "before": "因為郭明", "from": "琦", "to": "錘", "after": "寫一個報", "source": "git:bc19257"}
 {"start": 2501.8, "pos": 4, "before": "其實郭明", "from": "琦", "to": "錘", "after": "真的是寒", "source": "git:bc19257"}
+{"start": 2503.54, "pos": 4, "before": "然後之後", "from": "利潤", "to": "立訊", "after": "就開始烙", "source": "llm:qwen/qwen3.8-27b", "note": "利潤→立訊 (company)"}
 {"start": 2514.5, "pos": 0, "before": "", "from": "005、006、008", "to": "0050、006208", "after": "一定也不", "source": "git:bc19257"}
 {"start": 2639.32, "pos": 6, "before": "給人家法", "from": "輪", "to": "人", "after": "大戶套利", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}

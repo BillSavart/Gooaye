@@ -1,6 +1,10 @@
+{"start": 0.0, "pos": 42, "before": "gle ", "from": "Mold", "to": "Malt", "after": " Whi", "source": "llm:qwen/qwen3.8-27b", "note": "Mold→Malt (term)"}
 {"start": 186.21, "pos": 2, "before": "然後", "from": "金", "to": "京", "after": "站好像有", "source": "git:bc19257"}
 {"start": 1044.96, "pos": 13, "before": "還有持續", "from": "的路徑", "to": "入金", "after": "。", "source": "git:bc19257"}
+{"start": 1461.82, "pos": 2, "before": "分批", "from": "抽差", "to": "操作", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "分批抽差→分批操作 (term)"}
 {"start": 1508.32, "pos": 10, "before": "in環球", "from": "金", "to": "晶", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
+{"start": 1571.95, "pos": 2, "before": "可能", "from": "910", "to": "九百、一千", "after": "我覺得都", "source": "llm:qwen/qwen3.8-27b", "note": "910→九百、一千 (number)"}
+{"start": 1573.81, "pos": 1, "before": "但", "from": "病", "to": "併", "after": "失敗你就", "source": "llm:qwen/qwen3.8-27b", "note": "病→併 (term)"}
 {"start": 1639.37, "pos": 3, "before": "可以請", "from": "海", "to": "癌", "after": "大幫忙開", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1641.13, "pos": 2, "before": "那祝", "from": "海", "to": "癌", "after": "大永遠清", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1669.77, "pos": 2, "before": "實用", "from": "臺子", "to": "台指", "after": "期才對的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}

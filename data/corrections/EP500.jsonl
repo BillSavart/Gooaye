@@ -1,3 +1,6 @@
+{"start": 70.26, "pos": 11, "before": "有看到大", "from": "股", "to": "谷", "after": "翔平的球", "source": "llm:qwen/qwen3.8-27b", "note": "大股→大谷 (proper_noun)"}
+{"start": 74.9, "pos": 7, "before": "是中信的", "from": "菇", "to": "辜", "after": "董，還是", "source": "llm:qwen/qwen3.8-27b", "note": "菇董→辜董 (proper_noun); 優勢→優式 (company)"}
+{"start": 74.9, "pos": 35, "before": "道說是優", "from": "勢", "to": "式", "after": "的劉董啦", "source": "llm:qwen/qwen3.8-27b", "note": "菇董→辜董 (proper_noun); 優勢→優式 (company)"}
 {"start": 554.06, "pos": 1, "before": "在", "from": "Type", "to": "台股", "after": "方面還是", "source": "git:bc19257"}
 {"start": 824.72, "pos": 11, "before": "年相關的", "from": "頭", "to": "投", "after": "片量，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1601.16, "pos": 15, "before": "ck去轉", "from": "營", "to": "盈", "after": "，", "source": "git:bc19257"}

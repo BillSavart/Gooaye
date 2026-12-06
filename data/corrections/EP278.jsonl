@@ -6,6 +6,10 @@
 {"start": 54.72, "pos": 16, "before": "店，移植", "from": "戴", "to": "代", "after": "官山的鳥", "source": "git:bc19257"}
 {"start": 1136.47, "pos": 0, "before": "", "from": "Gset", "to": "GSAT", "after": "這家公司", "source": "git:bc19257"}
 {"start": 1144.47, "pos": 1, "before": "像", "from": "Gset", "to": "GSAT", "after": ",", "source": "git:bc19257"}
+{"start": 1252.25, "pos": 9, "before": "個時代的", "from": "昌隆", "to": "長榮", "after": "的感覺，", "source": "llm:qwen/qwen3.8-27b", "note": "昌隆→長榮 (company)"}
+{"start": 1257.53, "pos": 3, "before": "元太跟", "from": "昌隆", "to": "長榮", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "昌隆→長榮 (company)"}
+{"start": 1258.53, "pos": 0, "before": "", "from": "昌隆", "to": "長榮", "after": "已經是老", "source": "llm:qwen/qwen3.8-27b", "note": "昌隆→長榮 (company)"}
+{"start": 1269.93, "pos": 6, "before": "沒有買到", "from": "昌隆", "to": "長榮", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "昌隆→長榮 (company)"}
 {"start": 1286.05, "pos": 2, "before": "所以", "from": "Globestar", "to": "Globalstar", "after": "高點出現", "source": "qwen:qwen/qwen3.8-27b", "note": "Globestar→Globalstar"}
 {"start": 1336.41, "pos": 0, "before": "", "from": "耀", "to": "燿", "after": "華跟華通", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 1354.77, "pos": 7, "before": "星相關的", "from": "攝品", "to": "射頻", "after": "和習，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝品→射頻"}

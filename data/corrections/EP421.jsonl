@@ -6,6 +6,7 @@
 {"start": 453.53, "pos": 54, "before": "像是什麼", "from": "細", "to": "矽", "after": "品，什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT; 細品→矽品"}
 {"start": 490.69, "pos": 68, "before": "我們講的", "from": "Coas", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Coas→CoWoS"}
 {"start": 566.55, "pos": 33, "before": "下面就是", "from": "Anapurna", "to": "Annapurna", "after": "在設計自", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
+{"start": 637.13, "pos": 28, "before": "邊，那個", "from": "WeWin", "to": "緯穎", "after": "就有跟他", "source": "llm:qwen/qwen3.8-27b", "note": "WeWin→緯穎 (company)"}
 {"start": 849.63, "pos": 15, "before": "ber是", "from": "Color", "to": "Cooler", "after": "", "source": "git:bc19257"}
 {"start": 1105.19, "pos": 0, "before": "", "from": "NVC", "to": "MEC", "after": "會不會大", "source": "git:bc19257"}
 {"start": 1106.69, "pos": 3, "before": "所謂的", "from": "NVC", "to": "MEC", "after": "就是", "source": "git:bc19257"}
@@ -23,6 +24,7 @@
 {"start": 1691.43, "pos": 4, "before": "偶爾聽著", "from": "愛", "to": "癌", "after": "大分享爸", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1708.01, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大給我們", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1779.73, "pos": 0, "before": "", "from": "臺辦", "to": "台半", "after": "跟順德", "source": "git:bc19257"}
+{"start": 1796.05, "pos": 5, "before": "解套就隔", "from": "袋中", "to": "代沖", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "隔袋中→隔代沖 (term)"}
 {"start": 1879.73, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2046.05, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "疫情前有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2069.73, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "可以分享", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}

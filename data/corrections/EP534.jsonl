@@ -12,6 +12,7 @@
 {"start": 957.34, "pos": 12, "before": "去試看看", "from": "Grog3", "to": "Grok 3", "after": ",", "source": "git:a4277a0"}
 {"start": 1114.74, "pos": 4, "before": "接下來在", "from": "GBE", "to": "GB", "after": " ser", "source": "git:a4277a0"}
 {"start": 1116.72, "pos": 0, "before": "", "from": "GP300", "to": "GB300", "after": "他們也會", "source": "git:a4277a0"}
+{"start": 1131.54, "pos": 4, "before": "再加他的", "from": "GP200", "to": "GB200", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "GP200→GB200 (term)"}
 {"start": 1137.7, "pos": 7, "before": "要的一個", "from": "RAC", "to": "Rack ", "after": "數還來的", "source": "git:a4277a0"}
 {"start": 1172.5, "pos": 7, "before": "來的這個", "from": "Grog Free", "to": "Grok 3", "after": "就可見一", "source": "git:a4277a0"}
 {"start": 1209.2, "pos": 10, "before": "XAI的", "from": "GRAG", "to": "Grok", "after": "的模型，", "source": "git:a4277a0"}
@@ -36,6 +37,7 @@
 {"start": 1820.55, "pos": 2, "before": "就讓", "from": "AIDA", "to": "癌大", "after": "會喜歡，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1927.22, "pos": 5, "before": "虎之前說", "from": "Pantier", "to": "Palantir", "after": "的估值已", "source": "git:a4277a0"}
 {"start": 2019.06, "pos": 0, "before": "", "from": "Parentier", "to": "Palantir", "after": "跟Tes", "source": "git:a4277a0"}
+{"start": 2275.79, "pos": 13, "before": "笑自己是", "from": "Rive City", "to": "rice eating", "after": " mot", "source": "llm:qwen/qwen3.8-27b", "note": "Rive City→rice eating (term)"}
 {"start": 2381.37, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是否會屌", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2849.84, "pos": 0, "before": "", "from": "虛的P", "to": "Shiller P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 2850.74, "pos": 8, "before": "大家覺得", "from": "虛的P", "to": "Shiller P/E", "after": " Rat", "source": "git:a4277a0"}

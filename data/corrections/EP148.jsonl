@@ -23,5 +23,8 @@
 {"start": 2323.39, "pos": 3, "before": "想聽聽", "from": "AIDA", "to": "癌大", "after": "對於創業", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2325.71, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2348.43, "pos": 3, "before": "也希望", "from": "AIDA", "to": "癌大", "after": "可以跟全", "source": "git:bc19257"}
+{"start": 2354.35, "pos": 3, "before": "這個居", "from": "留", "to": "琉", "after": "潛水揹包", "source": "llm:qwen/qwen3.8-27b", "note": "居留→居琉 (proper_noun); 揹包→背包 (term)"}
+{"start": 2354.35, "pos": 6, "before": "居琉潛水", "from": "揹", "to": "背", "after": "包客棧，", "source": "llm:qwen/qwen3.8-27b", "note": "居留→居琉 (proper_noun); 揹包→背包 (term)"}
+{"start": 2357.61, "pos": 2, "before": "有水", "from": "費", "to": "肺", "after": "潛水，", "source": "llm:qwen/qwen3.8-27b", "note": "水費→水肺 (term)"}
 {"start": 2361.21, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有空吸加", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2535.89, "pos": 8, "before": "是主要的", "from": "Buds War", "to": "Buzzword", "after": ",", "source": "git:bc19257"}

@@ -42,5 +42,9 @@
 {"start": 2786.35, "pos": 8, "before": "要去使用", "from": "Cube", "to": "Q布", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 2788.37, "pos": 3, "before": "就亂殺", "from": "Nitobo", "to": "Nittobo", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Nitobo,→Nittobo,; Nitobo→Nittobo"}
 {"start": 2792.31, "pos": 4, "before": "結果後來", "from": "Nitobo", "to": "Nittobo", "after": "狂噴，", "source": "qwen:qwen/qwen3.8-27b", "note": "Nitobo→Nittobo"}
+{"start": 2802.77, "pos": 10, "before": "edo跟", "from": "SR", "to": "Astera", "after": " Lab", "source": "llm:qwen/qwen3.8-27b", "note": "SR Labs→Astera Labs (company)"}
+{"start": 2804.23, "pos": 3, "before": "然後跟", "from": "366", "to": "3665", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "366→3665 (ticker)"}
+{"start": 2810.01, "pos": 3, "before": "就只有", "from": "SR", "to": "Astera", "after": " Lab", "source": "llm:qwen/qwen3.8-27b", "note": "SR Labs→Astera Labs (company)"}
+{"start": 2811.33, "pos": 2, "before": "因為", "from": "366", "to": "3665", "after": "本質上跟", "source": "llm:qwen/qwen3.8-27b", "note": "366→3665 (ticker)"}
 {"start": 2934.15, "pos": 1, "before": "那", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2935.73, "pos": 7, "before": "車上班聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}

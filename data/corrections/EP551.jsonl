@@ -25,6 +25,7 @@
 {"start": 2421.33, "pos": 2, "before": "祝孟", "from": "宮", "to": "恭", "after": "錢包", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2439.71, "pos": 3, "before": "恭喜孟", "from": "宮", "to": "恭", "after": "爸爸", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2440.59, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "哥你好", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2584.73, "pos": 2, "before": "過往", "from": "乘風", "to": "層峰", "after": "等級的人", "source": "llm:qwen/qwen3.8-27b", "note": "乘風→層峰 (term)"}
 {"start": 2601.75, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大安", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2616.13, "pos": 2, "before": "想請", "from": "矮", "to": "癌", "after": "大罵醒我", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2621.31, "pos": 5, "before": "者如果是", "from": "矮", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
@@ -34,3 +35,4 @@
 {"start": 2791.25, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2857.43, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2929.85, "pos": 0, "before": "", "from": "陳建平", "to": "程建評", "after": "", "source": "git:a4277a0"}
+{"start": 2946.05, "pos": 0, "before": "", "from": "LIT", "to": "LITE", "after": " CSC", "source": "llm:qwen/qwen3.8-27b", "note": "LIT→LITE (company)"}

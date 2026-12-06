@@ -14,6 +14,7 @@
 {"start": 1183.03, "pos": 10, "before": "個警示到", "from": "BNC", "to": "BMC", "after": "通知，", "source": "git:bc19257"}
 {"start": 1207.47, "pos": 3, "before": "只是說", "from": "回答", "to": "輝達", "after": "一下就是", "source": "git:bc19257"}
 {"start": 1418.6, "pos": 10, "before": "在看IC", "from": "甲", "to": " 載", "after": "板三雄的", "source": "git:bc19257"}
+{"start": 1495.74, "pos": 0, "before": "", "from": "GaKong", "to": "軋空", "after": "或是可能", "source": "llm:qwen/qwen3.8-27b", "note": "GaKong→軋空 (term)"}
 {"start": 1637.66, "pos": 5, "before": "關的一些", "from": "攝", "to": "射", "after": "頻跟代工", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1674.78, "pos": 4, "before": "一個就是", "from": "元", "to": "原", "after": "相，", "source": "git:bc19257"}
 {"start": 1680.08, "pos": 8, "before": "說裡面的", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:bc19257"}

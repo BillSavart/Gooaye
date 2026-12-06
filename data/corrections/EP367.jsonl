@@ -8,6 +8,7 @@
 {"start": 1022.4, "pos": 1, "before": "那", "from": "回答", "to": "輝達", "after": "的DGX", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1192.89, "pos": 5, "before": "是臉書的", "from": "Lama", "to": "Llama", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 1194.61, "pos": 0, "before": "", "from": "Lama", "to": "Llama", "after": "現在可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
+{"start": 1194.61, "pos": 11, "before": "可能要跟", "from": "薇菈", "to": "微軟", "after": "合作，", "source": "llm:qwen/qwen3.8-27b", "note": "薇菈→微軟 (company)"}
 {"start": 1435.23, "pos": 11, "before": "它透過拉", "from": "回答", "to": "輝達", "after": "的東西來", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1741.24, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大幫我念", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1759.5, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創和當年", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}

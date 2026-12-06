@@ -1,9 +1,18 @@
+{"start": 5.03, "pos": 6, "before": "節目是由", "from": "TTN", "to": "TTM", "after": "贊助。", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
+{"start": 7.46, "pos": 0, "before": "", "from": "TTN", "to": "TTM", "after": "是台灣首", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
 {"start": 18.36, "pos": 4, "before": "還要經過", "from": "獨", "to": "毒", "after": "物專家的", "source": "git:bc19257"}
 {"start": 23.82, "pos": 24, "before": "藥妝店、", "from": "玄武", "to": "選物", "after": "店、義大", "source": "git:bc19257"}
 {"start": 23.82, "pos": 34, "before": "利的百貨", "from": "Rena Chante", "to": "La Rinascente", "after": " 英國、", "source": "git:bc19257"}
+{"start": 23.82, "pos": 0, "before": "", "from": "TTN", "to": "TTM", "after": "上架的通", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
 {"start": 38.92, "pos": 33, "before": "是ODT", "from": "精", "to": "經", "after": "皮吸收的", "source": "git:bc19257"}
 {"start": 51.66, "pos": 0, "before": "", "from": "淨化", "to": "精華", "after": "液會在1", "source": "git:bc19257"}
 {"start": 53.54, "pos": 13, "before": "的許多菜", "from": "肌", "to": "雞", "after": "，我想在", "source": "git:bc19257"}
+{"start": 76.41, "pos": 10, "before": "了，因為", "from": "TTN", "to": "TTM", "after": "他們寄了", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
+{"start": 97.13, "pos": 1, "before": "那", "from": "TTN", "to": "TTM", "after": "他們這一", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
+{"start": 113.55, "pos": 2, "before": "可是", "from": "TTN", "to": "TTM", "after": "這個等於", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
+{"start": 118.29, "pos": 1, "before": "全", "from": "管", "to": "館", "after": "單片面膜", "source": "llm:qwen/qwen3.8-27b", "note": "全管→全館 (term); TTN→TTM (company)"}
+{"start": 118.29, "pos": 24, "before": "，包含說", "from": "TTN", "to": "TTM", "after": "的經典入", "source": "llm:qwen/qwen3.8-27b", "note": "全管→全館 (term); TTN→TTM (company)"}
+{"start": 165.67, "pos": 32, "before": "面膜品牌", "from": "TTN", "to": "TTM", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
 {"start": 619.16, "pos": 14, "before": "他買環球", "from": "金", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 623.02, "pos": 2, "before": "買了", "from": "文貿", "to": "穩懋", "after": "也賠了2", "source": "git:bc19257"}
 {"start": 683.04, "pos": 7, "before": "司就叫龍", "from": "眼", "to": "巖", "after": "，", "source": "git:bc19257"}
@@ -51,3 +60,4 @@
 {"start": 2177.48, "pos": 1, "before": "如", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "git:bc19257"}
 {"start": 2178.44, "pos": 0, "before": "", "from": "阿卡麥", "to": "Akamai", "after": "，", "source": "git:bc19257"}
 {"start": 2262.31, "pos": 16, "before": "注意一些", "from": "最", "to": "追", "after": "高的風險", "source": "git:bc19257"}
+{"start": 2289.83, "pos": 2, "before": "你開", "from": "越州", "to": "歐洲", "after": "券商的好", "source": "llm:qwen/qwen3.8-27b", "note": "越州→歐洲 (term)"}

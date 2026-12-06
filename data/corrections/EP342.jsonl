@@ -1,11 +1,14 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 4.14, "pos": 22, "before": "蟎真的好", "from": "睏", "to": "困", "after": "擾，所以", "source": "llm:qwen/qwen3.8-27b", "note": "睏擾→困擾 (term)"}
 {"start": 744.7, "pos": 5, "before": "然你是在", "from": "窗邊", "to": "產業鏈", "after": "的尾，", "source": "git:bc19257"}
+{"start": 811.66, "pos": 14, "before": "下更多的", "from": "試戰", "to": "市占", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "試戰→市占 (term)"}
 {"start": 899.67, "pos": 33, "before": "ces的", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 974.73, "pos": 2, "before": "要用", "from": "M", "to": "LLM ", "after": "模型，", "source": "git:bc19257"}
 {"start": 983.43, "pos": 11, "before": "片的一個", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 989.81, "pos": 5, "before": "能要等到", "from": "AGE", "to": "Edge", "after": "這邊放量", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 997.57, "pos": 0, "before": "", "from": "AGE", "to": "Edge", "after": "這邊出來", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1021.89, "pos": 3, "before": "它就是", "from": "Coloss", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Coloss→CoWoS"}
+{"start": 1383.55, "pos": 5, "before": "是回去開", "from": "Bennu", "to": "賓士", "after": "什麼的，", "source": "llm:qwen/qwen3.8-27b", "note": "Bennu→賓士 (company)"}
 {"start": 1501.8, "pos": 5, "before": "似說當時", "from": "Aculus", "to": "Oculus", "after": "出來的時", "source": "qwen:qwen/qwen3.8-27b", "note": "Aculus→Oculus"}
 {"start": 1754.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好最近", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1765.76, "pos": 3, "before": "還想請", "from": "愛", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -19,6 +22,7 @@
 {"start": 2232.8, "pos": 1, "before": "奈", "from": "明", "to": "米", "after": "醫材的，", "source": "git:bc19257"}
 {"start": 2234.0, "pos": 5, "before": "來那個奈", "from": "明", "to": "米", "after": "醫材碰到", "source": "git:bc19257"}
 {"start": 2316.54, "pos": 6, "before": "路邊黑狗", "from": "秋口", "to": "Choco", "after": "的忠實聽", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2343.23, "pos": 13, "before": "埔寨報名", "from": "賀", "to": "荷", "after": "官，", "source": "llm:qwen/qwen3.8-27b", "note": "賀官→荷官 (term)"}
 {"start": 2560.06, "pos": 11, "before": "樣的小菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2575.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2575.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大說不想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

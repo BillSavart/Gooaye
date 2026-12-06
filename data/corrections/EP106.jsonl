@@ -3,6 +3,8 @@
 {"start": 351.17, "pos": 13, "before": "註定會扣", "from": "息", "to": "血", "after": "的", "source": "git:bc19257"}
 {"start": 419.4, "pos": 6, "before": "是三天之", "from": "下", "to": "類", "after": "好像變成", "source": "git:bc19257"}
 {"start": 421.0, "pos": 7, "before": "成三天之", "from": "下", "to": "類", "after": "好像變成", "source": "git:bc19257"}
+{"start": 460.2, "pos": 16, "before": "跟GG對", "from": "座", "to": "做", "after": "NVID", "source": "llm:qwen/qwen3.8-27b", "note": "對座→對做 (term)"}
+{"start": 467.86, "pos": 4, "before": "決定來對", "from": "座", "to": "做", "after": "一下", "source": "llm:qwen/qwen3.8-27b", "note": "對座→對做 (term)"}
 {"start": 759.8, "pos": 4, "before": "比方說像", "from": "VTIVO", "to": "VTI、VOO", "after": "", "source": "git:bc19257"}
 {"start": 761.0, "pos": 3, "before": "或是像", "from": "QQQQM", "to": " QQQ、QQQM", "after": "", "source": "git:bc19257"}
 {"start": 794.4, "pos": 0, "before": "", "from": "得收", "to": "德州", "after": "儀器博通", "source": "git:bc19257"}
@@ -18,6 +20,9 @@
 {"start": 1626.44, "pos": 6, "before": "家好我是", "from": "谷來", "to": "股癌", "after": "謝鳳公", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 1635.92, "pos": 6, "before": "歡迎收聽", "from": "谷來", "to": "股癌", "after": "也想收掉", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 1674.92, "pos": 0, "before": "", "from": "還", "to": "癌", "after": "大最近兩", "source": "git:bc19257"}
+{"start": 1751.36, "pos": 7, "before": "57統一", "from": "FANG PLUS", "to": "FANG+", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "FANG PLUS→FANG+ (term)"}
+{"start": 1754.0, "pos": 2, "before": "以及", "from": "0066", "to": "00646", "after": "元大SP", "source": "llm:qwen/qwen3.8-27b", "note": "0066→00646 (number); SPF→S&P (term)"}
+{"start": 1754.0, "pos": 9, "before": "46元大", "from": "SPF", "to": "S&P", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "0066→00646 (number); SPF→S&P (term)"}
 {"start": 1756.24, "pos": 2, "before": "都是", "from": "來", "to": "癌", "after": "大節目上", "source": "git:bc19257"}
 {"start": 1761.2, "pos": 3, "before": "想請教", "from": "來", "to": "癌", "after": "大買這類", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1770.95, "pos": 3, "before": "想請教", "from": "來", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

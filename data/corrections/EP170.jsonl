@@ -26,15 +26,20 @@
 {"start": 1186.23, "pos": 7, "before": "應該就是", "from": "Pfizer", "to": "Phison", "after": ",", "source": "git:bc19257"}
 {"start": 1209.91, "pos": 2, "before": "就是", "from": "翔", "to": "祥", "after": "碩跟信華", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊; 翔碩→祥碩"}
 {"start": 1209.91, "pos": 6, "before": "祥碩跟信", "from": "華", "to": "驊", "after": "就是沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊; 翔碩→祥碩"}
+{"start": 1396.54, "pos": 0, "before": "", "from": "鮪魚", "to": "微牛", "after": "不知道有", "source": "llm:qwen/qwen3.8-27b", "note": "鮪魚→微牛 (company)"}
 {"start": 1398.36, "pos": 10, "before": "個思路給", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1400.94, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "創一個基", "source": "git:bc19257"}
+{"start": 1403.46, "pos": 2, "before": "透過", "from": "鮪魚", "to": "微牛", "after": "買那種超", "source": "llm:qwen/qwen3.8-27b", "note": "鮪魚→微牛 (company)"}
+{"start": 1414.86, "pos": 6, "before": "你講那個", "from": "鮪魚", "to": "微牛", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "鮪魚→微牛 (company)"}
 {"start": 1433.24, "pos": 6, "before": "說如果在", "from": "刺激", "to": "次級", "after": "市場流通", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
+{"start": 1446.84, "pos": 7, "before": "都沒有在", "from": "鮪魚", "to": "微牛", "after": "上面然後", "source": "llm:qwen/qwen3.8-27b", "note": "鮪魚→微牛 (company)"}
 {"start": 1472.17, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "git:bc19257"}
 {"start": 1506.29, "pos": 5, "before": "另外想問", "from": "海", "to": "癌", "after": "大是在何", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1515.13, "pos": 2, "before": "麻煩", "from": "海", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1721.93, "pos": 5, "before": "先想拜託", "from": "AIDA", "to": "癌大", "after": "幫忙宣導", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1747.27, "pos": 5, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": "幫俊宇祝", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 1849.85, "pos": 4, "before": "那先恭喜", "from": "艾", "to": "癌", "after": "大麗莎小", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 1863.87, "pos": 5, "before": "先前因為", "from": "DTA", "to": "DCA", "after": "蓋牌總會", "source": "llm:qwen/qwen3.8-27b", "note": "DTA→DCA (term)"}
 {"start": 1984.7, "pos": 4, "before": "後來跑去", "from": "古崖", "to": "國外", "after": "念書，", "source": "git:bc19257"}
 {"start": 2018.83, "pos": 0, "before": "", "from": "找卸載空肝嗎", "to": "早洩仔空乾媽", "after": "？", "source": "git:bc19257"}
 {"start": 2022.83, "pos": 15, "before": "ry做空", "from": "肝嗎", "to": "乾媽", "after": "？", "source": "git:bc19257"}

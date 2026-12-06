@@ -1,8 +1,10 @@
+{"start": 283.37, "pos": 8, "before": "一瓶紅酒", "from": "Latash", "to": "La Tâche", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "Latash→La Tâche (proper_noun)"}
 {"start": 532.33, "pos": 5, "before": "且他還在", "from": "無", "to": "五", "after": "日線上耶", "source": "qwen:qwen/qwen3.8-27b", "note": "無日線→五日線"}
 {"start": 664.58, "pos": 4, "before": "像是一些", "from": "常", "to": "廠", "after": "務類型的", "source": "qwen:qwen/qwen3.8-27b", "note": "常務→廠務"}
 {"start": 698.42, "pos": 5, "before": "當然魏哲", "from": "嘉", "to": "家", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 733.1, "pos": 6, "before": "e了這個", "from": "CPU", "to": "CPO", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 741.34, "pos": 0, "before": "", "from": "VRubin", "to": "Vera Rubin", "after": "的發言有", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
+{"start": 773.36, "pos": 5, "before": "一大堆中", "from": "繼續", "to": "際旭", "after": "創", "source": "llm:qwen/qwen3.8-27b", "note": "中繼續創→中際旭創 (company)"}
 {"start": 875.0, "pos": 2, "before": "可能", "from": "CPU", "to": "CPO", "after": "的東西會", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 877.92, "pos": 0, "before": "", "from": "CPU", "to": "CPO", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 891.18, "pos": 7, "before": "可能前面", "from": "CPU", "to": "CPO", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -10,6 +12,8 @@
 {"start": 1011.14, "pos": 5, "before": "者說什麼", "from": "CPU", "to": "CPO", "after": "相關東西", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1019.64, "pos": 2, "before": "可能", "from": "CPU", "to": "CPO", "after": "的東西會", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1138.14, "pos": 1, "before": "像", "from": "新", "to": "興", "after": "櫃就是大", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 1197.08, "pos": 0, "before": "", "from": "反", "to": "泛", "after": "光類的", "source": "llm:qwen/qwen3.8-27b", "note": "反光→泛光 (term)"}
 {"start": 1607.56, "pos": 2, "before": "因為", "from": "Agenting", "to": "Agentic", "after": " AI", "source": "qwen:qwen/qwen3.8-27b", "note": "Agenting AI→Agentic; Agenting→Agentic"}
 {"start": 1821.52, "pos": 0, "before": "", "from": "英雅", "to": "瘖啞", "after": "人士", "source": "git:d43172a"}
 {"start": 2461.59, "pos": 6, "before": "相信魏哲", "from": "嘉", "to": "家", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
+{"start": 2931.02, "pos": 6, "before": "有我抽中", "from": "Vondi", "to": "Vaundy", "after": "的票啦", "source": "llm:qwen/qwen3.8-27b", "note": "Vondi→Vaundy (proper_noun)"}

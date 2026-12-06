@@ -28,6 +28,7 @@
 {"start": 1877.54, "pos": 5, "before": "以他是跟", "from": "Cedial", "to": "Citadel", "after": "合作，", "source": "git:bc19257"}
 {"start": 1935.33, "pos": 10, "before": "黃仁勳做", "from": "金援", "to": "晶圓", "after": "的，", "source": "git:bc19257"}
 {"start": 2057.59, "pos": 13, "before": "受祝福的", "from": "秋口", "to": "Choco", "after": "掛號揮舞", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2106.05, "pos": 0, "before": "", "from": "新明兒", "to": "辛美爾", "after": "的描寫", "source": "llm:qwen/qwen3.8-27b", "note": "新明兒→辛美爾 (proper_noun)"}
 {"start": 2113.73, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2124.71, "pos": 5, "before": "望可以借", "from": "挨", "to": "癌", "after": "大之意", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2129.29, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -1,4 +1,5 @@
 {"start": 625.82, "pos": 4, "before": "就是偏法", "from": "輪", "to": "人", "after": "白賽這一", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 1110.46, "pos": 7, "before": "他盤中拉", "from": "40", "to": "4", "after": "%", "source": "llm:qwen/qwen3.8-27b", "note": "拉40%→拉4% (number)"}
 {"start": 1120.26, "pos": 7, "before": "換到隔日", "from": "重建", "to": "沖", "after": "來接手", "source": "git:bc19257"}
 {"start": 1147.2, "pos": 13, "before": "去做一個", "from": "封孔", "to": "風控", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "封孔→風控"}
 {"start": 1211.22, "pos": 3, "before": "像隔日", "from": "從頭", "to": "沖", "after": "進來跟著", "source": "git:bc19257"}

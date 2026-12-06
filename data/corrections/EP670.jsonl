@@ -1,15 +1,20 @@
+{"start": 0.0, "pos": 27, "before": "hen正", "from": "級", "to": "脊", "after": "坐墊EX", "source": "llm:qwen/qwen3.8-27b", "note": "正級→正脊 (term)"}
 {"start": 4.68, "pos": 19, "before": "行，結果", "from": "臺子", "to": "台指", "after": "期夜盤殺", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 10.7, "pos": 17, "before": "開報價，", "from": "臺子", "to": "台指", "after": "期先瘦一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 60.46, "pos": 75, "before": "hen正", "from": "級", "to": "脊", "after": "坐墊EX", "source": "llm:qwen/qwen3.8-27b", "note": "正級→正脊 (term)"}
 {"start": 922.76, "pos": 6, "before": "自己去看", "from": "春", "to": "村", "after": "田，", "source": "git:d43172a"}
 {"start": 923.74, "pos": 4, "before": "我也覺得", "from": "春", "to": "村", "after": "田很貴，", "source": "git:d43172a"}
 {"start": 924.84, "pos": 5, "before": "是如果說", "from": "春", "to": "村", "after": "田後來的", "source": "git:d43172a"}
 {"start": 998.32, "pos": 4, "before": "不管什麼", "from": "RKLV", "to": "RKLB", "after": ",", "source": "git:d43172a"}
+{"start": 1037.42, "pos": 6, "before": "像日股的", "from": "meco", "to": "Meiko", "after": "的話，", "source": "llm:qwen/qwen3.8-27b", "note": "meco→Meiko (company)"}
+{"start": 1042.86, "pos": 5, "before": "也注意到", "from": "meco", "to": "Meiko", "after": "其實也是", "source": "llm:qwen/qwen3.8-27b", "note": "meco→Meiko (company)"}
 {"start": 1510.82, "pos": 9, "before": "是蠻認同", "from": "Pantheon的", "to": "Palantir 的 ", "after": "Alex", "source": "git:d43172a"}
 {"start": 1510.82, "pos": 25, "before": "lex ", "from": "Carp", "to": "Karp", "after": "講的，", "source": "git:d43172a"}
 {"start": 1516.66, "pos": 3, "before": "然後跟", "from": "Enferpy", "to": "Anthropic", "after": "的Dar", "source": "git:d43172a"}
 {"start": 1516.66, "pos": 19, "before": "rio ", "from": "Amodi", "to": "Amodei", "after": ",", "source": "git:d43172a"}
 {"start": 1563.58, "pos": 17, "before": "裡面那個", "from": "Polyhabity", "to": "Chamath Palihapitiya", "after": ",", "source": "git:d43172a"}
 {"start": 1693.26, "pos": 18, "before": "開始跑去", "from": "AGE", "to": "Edge", "after": "那邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
+{"start": 2001.9, "pos": 9, "before": "哥會喜歡", "from": "Queens Town", "to": "Queenstown", "after": "的Sky", "source": "llm:qwen/qwen3.8-27b", "note": "Queens Town→Queenstown (proper_noun)"}
 {"start": 2394.67, "pos": 7, "before": "開一個法", "from": "輪", "to": "人", "after": "部的戶頭", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2396.97, "pos": 5, "before": "這樣子法", "from": "輪", "to": "人", "after": "部的戶頭", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2434.23, "pos": 7, "before": "後面那個", "from": "編輯", "to": "邊際", "after": "效益會遞", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}

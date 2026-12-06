@@ -1,6 +1,7 @@
 {"start": 54.68, "pos": 9, "before": "、廣達、", "from": "音", "to": "英", "after": "業達、微", "source": "git:a4277a0"}
 {"start": 54.68, "pos": 13, "before": "英業達、", "from": "微影", "to": "緯穎", "after": "、智邦、", "source": "git:a4277a0"}
 {"start": 54.68, "pos": 19, "before": "、智邦、", "from": "加斯", "to": "佳世", "after": "達等高層", "source": "git:a4277a0"}
+{"start": 111.6, "pos": 7, "before": "現在透過", "from": "職", "to": "直", "after": "男小五專", "source": "llm:qwen/qwen3.8-27b", "note": "職男小五→直男小五 (proper_noun)"}
 {"start": 144.82, "pos": 0, "before": "", "from": "Anapurna", "to": "Annapurna", "after": "設計出來", "source": "git:a4277a0"}
 {"start": 146.08, "pos": 6, "before": "後來走到", "from": "TSN", "to": "TSMC", "after": "這邊去做", "source": "git:a4277a0"}
 {"start": 149.9, "pos": 13, "before": "灣的一些", "from": "CCR", "to": "CCL", "after": "或者說P", "source": "git:a4277a0"}
@@ -44,6 +45,8 @@
 {"start": 2489.38, "pos": 9, "before": "2號準備", "from": "受", "to": "碩", "after": "班口試，", "source": "git:a4277a0"}
 {"start": 2491.68, "pos": 6, "before": "可以獲得", "from": "挨", "to": "癌", "after": "大祝福，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2498.6, "pos": 6, "before": "希望你的", "from": "受", "to": "碩", "after": "班口試順", "source": "git:a4277a0"}
+{"start": 2540.22, "pos": 3, "before": "那另外", "from": "Caleo", "to": "Kaleo", "after": "的USA", "source": "llm:qwen/qwen3.8-27b", "note": "Caleo→Kaleo (proper_noun)"}
+{"start": 2546.96, "pos": 0, "before": "", "from": "Caleo", "to": "Kaleo", "after": "真的是超", "source": "llm:qwen/qwen3.8-27b", "note": "Caleo→Kaleo (proper_noun)"}
 {"start": 2563.14, "pos": 6, "before": "來也有送", "from": "投影", "to": "托嬰", "after": "中心，", "source": "git:a4277a0"}
 {"start": 2599.38, "pos": 4, "before": "他想聽到", "from": "猛公", "to": "孟恭", "after": "的祝福，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2643.4, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}

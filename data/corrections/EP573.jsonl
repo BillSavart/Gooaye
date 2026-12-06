@@ -3,6 +3,8 @@
 {"start": 29.46, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "咖啡因系", "source": "git:a4277a0"}
 {"start": 68.2, "pos": 0, "before": "", "from": "桑歐裡養泉", "to": "森歐黎漾全", "after": "系列洗目", "source": "git:a4277a0"}
 {"start": 163.44, "pos": 0, "before": "", "from": "乾隆", "to": "潛龍", "after": "諜影系列", "source": "git:a4277a0"}
+{"start": 200.36, "pos": 16, "before": "作品就是", "from": "乾隆", "to": "潛龍", "after": "諜影幻痛", "source": "llm:qwen/qwen3.8-27b", "note": "乾隆→潛龍 (proper_noun)"}
+{"start": 207.02, "pos": 8, "before": "面有一個", "from": "小徑", "to": "靜靜", "after": "的設定是", "source": "llm:qwen/qwen3.8-27b", "note": "小徑→靜靜 (proper_noun)"}
 {"start": 329.02, "pos": 9, "before": "這個新川", "from": "楊絲", "to": "洋司", "after": "的一個彩", "source": "git:a4277a0"}
 {"start": 402.87, "pos": 2, "before": "昆汀", "from": "討論", "to": "·塔倫", "after": "提諾，就", "source": "git:a4277a0"}
 {"start": 599.33, "pos": 10, "before": "司不是在", "from": "刺激", "to": "次級", "after": "市場去交", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}

@@ -7,6 +7,8 @@
 {"start": 367.48, "pos": 3, "before": "像今天", "from": "茂", "to": "貿", "after": "聯在跌嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 382.6, "pos": 6, "before": "他其實跟", "from": "茂", "to": "貿", "after": "聯是沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 384.66, "pos": 2, "before": "因為", "from": "茂", "to": "貿", "after": "聯做的東", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 389.92, "pos": 19, "before": "話是像是", "from": "Evanol", "to": "Amphenol", "after": "這樣，", "source": "llm:qwen/qwen3.8-27b", "note": "Evanol→Amphenol (company)"}
+{"start": 392.72, "pos": 2, "before": "可是", "from": "Evanol", "to": "Amphenol", "after": "你說他有", "source": "llm:qwen/qwen3.8-27b", "note": "Evanol→Amphenol (company)"}
 {"start": 425.88, "pos": 4, "before": "那再來在", "from": "臺光店", "to": "台光電", "after": "這邊，", "source": "git:d43172a"}
 {"start": 446.66, "pos": 5, "before": "反而只有", "from": "臺光店", "to": "台光電", "after": "在跌，", "source": "git:d43172a"}
 {"start": 465.56, "pos": 3, "before": "很多法", "from": "輪", "to": "人", "after": "圈的人或", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
@@ -44,8 +46,10 @@
 {"start": 2752.1, "pos": 2, "before": "希望", "from": "艾", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2762.58, "pos": 1, "before": "推", "from": "艾", "to": "癌", "after": "大玩一個", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2772.02, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2776.0, "pos": 12, "before": "部門的大", "from": "男", "to": "奶", "after": "女業務搞", "source": "llm:qwen/qwen3.8-27b", "note": "大男女業務→大奶女業務 (term)"}
 {"start": 2791.94, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2898.58, "pos": 2, "before": "以及", "from": "CPU", "to": "CPO", "after": "的問題獲", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2916.3, "pos": 3, "before": "可能請", "from": "來", "to": "癌", "after": "大家解或", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2951.42, "pos": 13, "before": "就是說在", "from": "CPU", "to": "CPO", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2971.84, "pos": 3, "before": "就是上", "from": "泉", "to": "詮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "上泉→上詮"}
+{"start": 2982.1, "pos": 2, "before": "那個", "from": "私事", "to": "濕式", "after": "製程到底", "source": "llm:qwen/qwen3.8-27b", "note": "私事→濕式 (term)"}

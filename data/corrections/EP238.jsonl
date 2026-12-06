@@ -4,6 +4,7 @@
 {"start": 788.6, "pos": 14, "before": "去做鋁壓", "from": "柱", "to": "鑄", "after": "機，", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
 {"start": 792.26, "pos": 4, "before": "這個鋁壓", "from": "柱", "to": "鑄", "after": "機它本身", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
 {"start": 1039.4, "pos": 4, "before": "開什麼車", "from": "商", "to": "行", "after": "，", "source": "git:bc19257"}
+{"start": 1553.54, "pos": 6, "before": "知道五大", "from": "ADM", "to": "IDM", "after": "他們的業", "source": "llm:qwen/qwen3.8-27b", "note": "ADM→IDM (term)"}
 {"start": 1829.78, "pos": 2, "before": "記得", "from": "AIDA", "to": "癌大", "after": "說過，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1856.04, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "知道20", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2240.64, "pos": 1, "before": "幣", "from": "券", "to": "圈", "after": "的世界裡", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}

@@ -19,7 +19,10 @@
 {"start": 1781.4, "pos": 36, "before": "子的，就", "from": "偽", "to": "緯", "after": "創去陪他", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1788.3, "pos": 14, "before": "樣就說，", "from": "偽", "to": "緯", "after": "創就沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2006.14, "pos": 13, "before": "時候，在", "from": "頂颱風", "to": "鼎泰豐", "after": "的門口遇", "source": "qwen:qwen/qwen3.8-27b", "note": "頂颱風→鼎泰豐"}
+{"start": 2070.82, "pos": 20, "before": "是受寵若", "from": "緊", "to": "驚", "after": "啊，其實", "source": "llm:qwen/qwen3.8-27b", "note": "受寵若緊→受寵若驚 (term)"}
 {"start": 2135.36, "pos": 1, "before": "幸", "from": "挨", "to": "癌", "after": "大跟我一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2195.66, "pos": 7, "before": "是不知道", "from": "SRLAB", "to": "ALAB", "after": "在跌什麼", "source": "llm:qwen/qwen3.8-27b", "note": "SRLAB→ALAB (company)"}
+{"start": 2224.3, "pos": 15, "before": "去暗示說", "from": "SRLAB", "to": "ALAB", "after": "一定會噴", "source": "llm:qwen/qwen3.8-27b", "note": "SRLAB→ALAB (company)"}
 {"start": 2361.33, "pos": 12, "before": "覺得說像", "from": "Pentier", "to": "Palantir", "after": "，現在大", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir; 像Pentier→像Palantir"}
 {"start": 2382.47, "pos": 22, "before": "eap ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 2387.41, "pos": 10, "before": "eap ", "from": "Code", "to": "Call", "after": "全部變歸", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
@@ -42,3 +45,4 @@
 {"start": 2767.36, "pos": 15, "before": "候，聽到", "from": "挨", "to": "癌", "after": "大某一集", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2778.38, "pos": 3, "before": "那聽到", "from": "挨", "to": "癌", "after": "大從孟恭", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2796.4, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2838.4, "pos": 28, "before": "麼不買海", "from": "域", "to": "運", "after": "，你為什", "source": "llm:qwen/qwen3.8-27b", "note": "海域→海運 (company)"}

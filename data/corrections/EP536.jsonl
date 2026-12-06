@@ -19,6 +19,7 @@
 {"start": 1152.76, "pos": 11, "before": "部都是買", "from": "愛3點", "to": "在山頂", "after": "，", "source": "git:a4277a0"}
 {"start": 1633.21, "pos": 4, "before": "這東西加", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 1689.75, "pos": 0, "before": "", "from": "Johan", "to": "Warren", "after": " Buf", "source": "git:a4277a0"}
+{"start": 2128.69, "pos": 9, "before": "次冰島的", "from": "RECKY ADLER", "to": "Reykjadalur", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "RECKY ADLER→Reykjadalur (proper_noun)"}
 {"start": 2278.5, "pos": 11, "before": ".K. ", "from": "Grock", "to": "Grok", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grock→Grok; M.K. Grock→Grok"}
 {"start": 2280.12, "pos": 6, "before": "per ", "from": "Grock", "to": "Grok", "after": "的要價是", "source": "qwen:qwen/qwen3.8-27b", "note": "Grock→Grok"}
 {"start": 2285.74, "pos": 6, "before": "得免費的", "from": "Grock", "to": "Grok", "after": " 3就已", "source": "qwen:qwen/qwen3.8-27b", "note": "Grock→Grok"}

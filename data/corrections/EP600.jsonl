@@ -1,4 +1,6 @@
 {"start": 49.05, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "限定隱藏", "source": "git:a4277a0"}
+{"start": 146.21, "pos": 13, "before": "是開高噴", "from": "-", "to": " ", "after": "8-9%", "source": "llm:qwen/qwen3.8-27b", "note": "開高噴-8-9%→開高噴 8-9% (term)"}
+{"start": 416.63, "pos": 3, "before": "這種殺", "from": "雞", "to": "急", "after": "殺或什麼", "source": "llm:qwen/qwen3.8-27b", "note": "殺雞殺→殺急殺 (term)"}
 {"start": 781.96, "pos": 7, "before": "以用他的", "from": "EDA2", "to": "EDA tool", "after": "或什麼有", "source": "git:a4277a0"}
 {"start": 824.8, "pos": 11, "before": "麼川普就", "from": "他口", "to": "TACO ", "after": "掉了，", "source": "git:a4277a0"}
 {"start": 875.06, "pos": 2, "before": "然後", "from": "Bender", "to": "Vendor", "after": " Fin", "source": "git:a4277a0"}
@@ -24,3 +26,4 @@
 {"start": 2323.5, "pos": 5, "before": "股息VS", "from": "四字", "to": "市值", "after": "型要買哪", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 2325.74, "pos": 9, "before": "都跟你講", "from": "四字", "to": "市值", "after": "型，", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 2371.39, "pos": 5, "before": "安哥諾亞", "from": "秋口", "to": "Choco", "after": "一切平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2577.66, "pos": 4, "before": "搶籌碼跟", "from": "織譜", "to": "芝浦", "after": "事件一樣", "source": "llm:qwen/qwen3.8-27b", "note": "織譜→芝浦 (company)"}

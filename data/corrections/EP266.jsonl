@@ -2,18 +2,22 @@
 {"start": 262.15, "pos": 18, "before": "個餐廳叫", "from": "Mira Wynn", "to": "MiraWan", "after": "，它是一", "source": "git:bc19257"}
 {"start": 285.11, "pos": 29, "before": "ith ", "from": "Walensky", "to": "& Wollensky", "after": "訂不到，", "source": "git:bc19257"}
 {"start": 741.47, "pos": 6, "before": "聯詠、瑞", "from": "譽", "to": "昱", "after": "什麼的，", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
+{"start": 778.59, "pos": 7, "before": "的是人文", "from": "繪粹", "to": "薈萃", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "人文繪粹→人文薈萃 (term)"}
+{"start": 780.25, "pos": 3, "before": "應該是", "from": "和拳堂", "to": "喝全糖", "after": "的關係，", "source": "llm:qwen/qwen3.8-27b", "note": "和拳堂→喝全糖 (term)"}
 {"start": 789.51, "pos": 1, "before": "蘇", "from": "資豐", "to": "姿丰", "after": "是在麻生", "source": "git:bc19257"}
 {"start": 789.51, "pos": 6, "before": "丰是在麻", "from": "生", "to": "省", "after": "理工畢業", "source": "git:bc19257"}
 {"start": 952.21, "pos": 6, "before": "四季要追", "from": "幾", "to": "急", "after": "單，", "source": "git:bc19257"}
 {"start": 1123.95, "pos": 14, "before": "跟高通的", "from": "Agent1", "to": "8 Gen 1", "after": "是並駕齊", "source": "git:bc19257"}
 {"start": 1614.35, "pos": 2, "before": "記得", "from": "AIDA", "to": "癌大", "after": "之前有說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1639.11, "pos": 2, "before": "另外", "from": "AIDA", "to": "癌大", "after": "用海外券", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1717.37, "pos": 9, "before": "會有人像", "from": "李綠", "to": "理律", "after": "事件一樣", "source": "llm:qwen/qwen3.8-27b", "note": "李綠→理律 (proper_noun)"}
 {"start": 1766.81, "pos": 5, "before": "菲林恩智", "from": "普", "to": "浦", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1766.81, "pos": 1, "before": "英", "from": "菲林", "to": "飛凌", "after": "恩智浦，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦; 英菲林→英飛凌"}
 {"start": 1780.85, "pos": 2, "before": "那英", "from": "菲林", "to": "飛凌", "after": "也是不錯", "source": "qwen:qwen/qwen3.8-27b", "note": "英菲林→英飛凌"}
 {"start": 1838.11, "pos": 2, "before": "它的", "from": "SP", "to": "ASP", "after": "是很好的", "source": "git:bc19257"}
 {"start": 1869.69, "pos": 5, "before": "外想請教", "from": "Aida", "to": "癌大", "after": "的問題是", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
 {"start": 1993.37, "pos": 15, "before": "的特斯拉", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 2101.82, "pos": 1, "before": "如", "from": "寶城", "to": "保誠", "after": "中立等，", "source": "llm:qwen/qwen3.8-27b", "note": "寶城→保誠 (company)"}
 {"start": 2107.78, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "是不是有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2110.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2191.3, "pos": 2, "before": "再來", "from": "IR", "to": "IRR", "after": "也要去算", "source": "git:bc19257"}
@@ -25,4 +29,5 @@
 {"start": 2321.44, "pos": 9, "before": "sa諾亞", "from": "秋口", "to": "Choco", "after": "平安健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco; 艾大→癌大"}
 {"start": 2414.2, "pos": 10, "before": "五張宏達", "from": "店", "to": "電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}
 {"start": 2446.2, "pos": 13, "before": "五張宏達", "from": "店", "to": "電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}
+{"start": 2619.64, "pos": 14, "before": "衛豪廣東", "from": "州", "to": "粥", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "廣東州→廣東粥 (term)"}
 {"start": 2628.56, "pos": 3, "before": "我也是", "from": "古來", "to": "股癌", "after": "的聽眾，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
