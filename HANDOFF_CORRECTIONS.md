@@ -20,11 +20,11 @@
   - 第 3 步：外部詞庫加拼音比對的第一輪，以及「回答／回檔／輝達」補問。
   - **第 5A 步（2026-12-04，`d571a3b`）**：擴充 `src/qwen_judge.py --pairs-file`，完成高投資報酬率三批判斷（6,649 題、0 error），新增 288 筆覆寫至 `qwen_review.json`（總計 596 筆），寫入 4,257 處（涵蓋 672 集）。
   - **新集補轉與精修（2026-12-06，`594b0ae`）**：完成 `EP720 | 🌰`（2026-12-05，50:49）本地 RTX 3080 無幻覺重轉（0 警告）、269 筆 `source="review"` 逐字稿打磨與 Stage 4 報告，並清空 `data/audio/` 全部本地 MP3；已推送至 `origin/main`。
-  - **第 5B 步（2026-12-06，已完成並套用）**：實作 `src/qwen_correct.py`、`data/corrections/queue/step5b_extra_spots.jsonl` 與 `tests/test_qwen_correct.py`（`pytest` **79 passed**）；跑完 `--confirm --workers 2` 共 2,451 chunk（14 筆 JSON 截斷 error），產出 1,344 筆通過驗證之候選修改（agreed=1,114、disagreed=230）與 819 筆自動擋下。全數 1,344 筆經人工＋前後文＋網路查證覆核，建立 `data/corrections/queue/qwen_correct_review.json`（132 筆覆寫：75 筆駁回、57 筆修正為查證後正名），套用 **1,267 處**（跨 537 集，0 stale、0 overlap）。
-  - 目前狀態：修正紀錄 **27,122 筆**（涵蓋全部 720 集），`rebuild --check` `json=0 md=0`、**0 conflict**；待使用者確認後 commit & push 第 5B 步成果。
+  - **第 5B 步（2026-12-06，`8d0edb0`＋error 區塊補收）**：實作 `src/qwen_correct.py`、`data/corrections/queue/step5b_extra_spots.jsonl` 與 `tests/test_qwen_correct.py`（`pytest` **79 passed**）；跑完 `--confirm --workers 2` 共 2,451 chunk（14 筆 JSON 截斷 error），產出 1,344 筆通過驗證之候選修改（agreed=1,114、disagreed=230）與 819 筆自動擋下。全數 1,344 筆經人工＋前後文＋網路查證覆核，建立 `data/corrections/queue/qwen_correct_review.json`（132 筆覆寫：75 筆駁回、57 筆修正為查證後正名），套用 **1,267 處**（跨 537 集，0 stale、0 overlap）；另逐一檢視全數 14 筆截斷 error 區塊，補收 8 集 14 處（15 筆 `source="review"` 覆寫：`EP64 汁男`、`EP79 下好離手`、`EP230 FOMO仔`、`EP333 癌大/青旅/集數`、`EP380 Dojo`、`EP588 紅眼露比/肖楠資本`、`EP628 phase out/Bumping`、`EP707 肖楠資本/數位陽痿/睪丸/活俠傳`），剩餘 6 處語意含糊保留原文。
+  - 目前狀態：修正紀錄 **27,137 筆**（涵蓋全部 720 集），`rebuild --check` `json=0 md=0`、**0 conflict**。
 - **跳過**：第 4 步（評估基準）。使用者不想人工校對。
 - **下一步選項**：
-  1. **收尾選項（可選）**：重跑或手動處理第 5B 步剩餘的 14 筆截斷 error chunk（其中明確可修者包含 EP588 `湘南資本→肖楠資本`、EP707 `笑男子文→肖楠資本`、EP79 `那下有理所→那下好離手`），以及檢視 772 筆因 `not_similar_sound` 被擋下的跨語系候選。
+  1. **收尾選項（可選）**：檢視第 5B 步 772 筆因 `not_similar_sound` 被擋下的跨語系候選。
   2. **第 6 步（見下方）**：視需求導入第二模型交叉比對或本機音檔審核頁；日常維護則隨新集數發布持續轉錄＋精修＋產出 Stage 4 報告。
 - **工作方式**：
   - 審核交給助手決定。使用者說過「我懶得審 你覺得是什麼就是什麼」。

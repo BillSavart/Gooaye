@@ -3,6 +3,7 @@
 {"start": 42.12, "pos": 45, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，點擊專", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 132.52, "pos": 34, "before": "歡的一個", "from": "板", "to": "班", "after": "機，之前", "source": "git:bc19257"}
 {"start": 142.12, "pos": 7, "before": "所以這個", "from": "板", "to": "班", "after": "機很方便", "source": "git:bc19257"}
+{"start": 959.78, "pos": 1, "before": "他", "from": "多久", "to": "Dojo", "after": "的相關供", "source": "review", "note": "特斯拉 Dojo 供應鏈同音誤辨"}
 {"start": 1315.69, "pos": 8, "before": "都知道說", "from": "PCMB", "to": "PC/NB", "after": "算已經講", "source": "qwen:qwen/qwen3.8-27b", "note": "PCMB→PC/NB"}
 {"start": 1547.58, "pos": 6, "before": "像博通跟", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1571.14, "pos": 7, "before": "也想戒掉", "from": "HUK", "to": "Hock", "after": "的一個陰", "source": "git:bc19257"}

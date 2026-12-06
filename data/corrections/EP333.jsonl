@@ -25,5 +25,8 @@
 {"start": 2651.59, "pos": 5, "before": "可能是雲", "from": "報", "to": "豹", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "雲報→雲豹 (company)"}
 {"start": 2653.75, "pos": 5, "before": "可能是北", "from": "極", "to": "基", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "北極→北基 (company)"}
 {"start": 2743.23, "pos": 2, "before": "四 ", "from": "國愛", "to": "股癌", "after": "的log", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
+{"start": 2747.39, "pos": 2, "before": "五 ", "from": "艾達", "to": "癌大", "after": "跟犬爺經", "source": "review", "note": "主持人暱稱與青旅同音誤辨"}
+{"start": 2747.39, "pos": 10, "before": "爺經營的", "from": "輕", "to": "青", "after": "旅是古早", "source": "review", "note": "主持人暱稱與青旅同音誤辨"}
+{"start": 2749.61, "pos": 0, "before": "", "from": "極速", "to": "集數", "after": "業配的茄", "source": "review", "note": "同音誤辨"}
 {"start": 2854.91, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2875.14, "pos": 2, "before": "請問", "from": "艾", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
