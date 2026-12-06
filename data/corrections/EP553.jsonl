@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 33, "before": "美保養修", "from": "理殼", "to": "麗可", "after": "品牌贊助", "source": "git:a4277a0"}
+{"start": 0.0, "pos": 21, "before": "由台灣萊", "from": "亞", "to": "雅", "after": "集團頂級", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 241.44, "pos": 5, "before": "非常感謝", "from": "陌生", "to": "禾馨", "after": "的呂醫師", "source": "git:d43172a"}
 {"start": 278.58, "pos": 8, "before": "就是像在", "from": "陌生", "to": "禾馨", "after": "這邊的什", "source": "git:d43172a"}
 {"start": 687.61, "pos": 5, "before": "是白宮的", "from": "法院", "to": "發言", "after": "人去針對", "source": "git:a4277a0"}
@@ -24,6 +25,7 @@
 {"start": 2440.6, "pos": 6, "before": "瘋子碰到", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2591.39, "pos": 13, "before": "五星吹吹", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2612.61, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大也會有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2686.27, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你娘阿媽", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2904.68, "pos": 6, "before": "更覺得是", "from": "秋口", "to": "Choco", "after": "在弄你笑", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2909.94, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "也是很多", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2912.8, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "咬東西一", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

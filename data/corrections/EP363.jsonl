@@ -1,6 +1,8 @@
+{"start": 718.03, "pos": 7, "before": "剛才看到", "from": "9man", "to": "Joeman", "after": "千集集有", "source": "review", "note": "tier1b: Joeman"}
 {"start": 1112.85, "pos": 4, "before": "但是它的", "from": "PoE", "to": "PUE", "after": "效果是最", "source": "git:bc19257"}
 {"start": 1348.57, "pos": 4, "before": "就是什麼", "from": "生化家", "to": "砷化鎵", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "生化家→砷化鎵"}
 {"start": 1442.16, "pos": 8, "before": "沒有這個", "from": "APP WIFER", "to": "Epi Wafer", "after": "的技術，", "source": "git:bc19257"}
+{"start": 1449.5, "pos": 4, "before": "然後最後", "from": "麵", "to": "面", "after": "人家沒有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1497.32, "pos": 11, "before": "這個其他", "from": "色品", "to": "射頻", "after": "相關，", "source": "qwen:qwen/qwen3.8-27b", "note": "色品→射頻"}
 {"start": 1574.06, "pos": 4, "before": "後來轉院", "from": "靈活腸根", "to": "林口長庚", "after": "才發現是", "source": "git:bc19257"}
 {"start": 1766.11, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "愛你妹他", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -17,6 +19,7 @@
 {"start": 2141.3, "pos": 4, "before": "我的工廠", "from": "駕", "to": "稼", "after": "動率掉下", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 2189.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大推薦你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2207.8, "pos": 8, "before": "進入苗栗", "from": "劍", "to": "建", "after": "中任教，", "source": "git:bc19257"}
+{"start": 2267.49, "pos": 0, "before": "", "from": "就是我覺得高中的時候是在一個掙扎的，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2339.52, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2447.31, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大會這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2457.25, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大不知道", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -24,6 +27,7 @@
 {"start": 2550.65, "pos": 3, "before": "想請教", "from": "AIDA", "to": "癌大", "after": "對於導線", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2553.09, "pos": 5, "before": "DI長科", "from": "借鈴", "to": "界霖", "after": "的看法", "source": "git:bc19257"}
 {"start": 2559.03, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2570.35, "pos": 0, "before": "", "from": "Invidia", "to": "NVIDIA", "after": " Tes", "source": "review", "note": "tier1c: NVIDIA"}
 {"start": 2570.95, "pos": 3, "before": "ON ", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2582.57, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "在股市很", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2588.25, "pos": 3, "before": "謝謝做", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

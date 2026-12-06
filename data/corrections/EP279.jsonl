@@ -1,3 +1,6 @@
+{"start": 16.06, "pos": 53, "before": "動提醒你", "from": "賬", "to": "帳", "after": "戶餘額不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 41.8, "pos": 9, "before": "P優化了", "from": "賬", "to": "帳", "after": "戶系統，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 41.8, "pos": 33, "before": "有在交割", "from": "賬", "to": "帳", "after": "戶交易的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 188.24, "pos": 26, "before": "，只是在", "from": "秋口", "to": "Choco", "after": "這個事件", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 674.38, "pos": 3, "before": "頂尖的", "from": "壽星", "to": "受薪", "after": "階級，", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 856.63, "pos": 0, "before": "", "from": "原來", "to": "能源", "after": "那部分是", "source": "git:bc19257"}
@@ -11,6 +14,8 @@
 {"start": 1363.22, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會car", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1368.16, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "要怎麼去", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1377.2, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 1426.72, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積跟發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1426.72, "pos": 17, "before": "例應該是", "from": "臺", "to": "台", "after": "積二發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1642.92, "pos": 7, "before": "天是在用", "from": "臺子騎", "to": "台指期", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 1676.26, "pos": 13, "before": "說自己是", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 1707.6, "pos": 6, "before": "會用這種", "from": "trading", "to": "trailing", "after": " sto", "source": "git:bc19257"}

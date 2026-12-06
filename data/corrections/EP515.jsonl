@@ -16,6 +16,8 @@
 {"start": 1739.9, "pos": 12, "before": "會做得比", "from": "Gruck", "to": "Grok", "after": "更差", "source": "qwen:qwen/qwen3.8-27b", "note": "Gruck→Grok"}
 {"start": 1742.3, "pos": 0, "before": "", "from": "Gruck", "to": "Grok", "after": "這邊讓我", "source": "qwen:qwen/qwen3.8-27b", "note": "Gruck→Grok"}
 {"start": 1767.54, "pos": 3, "before": "自己的", "from": "AGE", "to": "Edge ", "after": "這邊去做", "source": "git:a4277a0"}
+{"start": 1881.94, "pos": 5, "before": "是一些網", "from": "絡", "to": "路", "after": "的報道新", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1881.94, "pos": 8, "before": "網路的報", "from": "道", "to": "導", "after": "新聞", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1895.58, "pos": 3, "before": "第一位", "from": "挨", "to": "癌", "after": "大好神只", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1912.4, "pos": 7, "before": "聖帝君謝", "from": "蒙公", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 1977.16, "pos": 4, "before": "我一聽完", "from": "挨", "to": "癌", "after": "大唱歌真", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

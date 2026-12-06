@@ -37,5 +37,6 @@
 {"start": 2573.9, "pos": 3, "before": "想請教", "from": "猛公", "to": "孟恭", "after": "倒垃圾的", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2583.74, "pos": 4, "before": "另外想請", "from": "猛公", "to": "孟恭", "after": "用不小心", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2601.42, "pos": 4, "before": "那另外祝", "from": "猛公", "to": "孟恭", "after": "莉莎諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 2805.53, "pos": 2, "before": "駐在", "from": "臺", "to": "台", "after": "積工作的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2841.93, "pos": 11, "before": "開始當債", "from": "挖王", "to": "蛙亡", "after": "魂，", "source": "llm:qwen/qwen3.8-27b", "note": "債挖王魂→債蛙亡魂 (term)"}
 {"start": 2858.27, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

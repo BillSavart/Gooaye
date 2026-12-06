@@ -1,11 +1,15 @@
 {"start": 55.78, "pos": 64, "before": "是知名江", "from": "昆", "to": "坤", "after": "俊醫師唯", "source": "git:bc19257"}
 {"start": 103.02, "pos": 39, "before": "，一次是", "from": "鄭博文", "to": "曾博恩", "after": "演唱會，", "source": "llm:qwen/qwen3.8-27b", "note": "鄭博文→曾博恩 (proper_noun); 形勢→形式 (term)"}
 {"start": 103.02, "pos": 99, "before": "，這個形", "from": "勢", "to": "式", "after": "竟然在台", "source": "llm:qwen/qwen3.8-27b", "note": "鄭博文→曾博恩 (proper_noun); 形勢→形式 (term)"}
+{"start": 103.02, "pos": 133, "before": "抓彼此的", "from": "窗巴", "to": "瘡疤", "after": "出來吐槽", "source": "review", "note": "tier1b: scars"}
 {"start": 491.1, "pos": 2, "before": "什麼", "from": "Dario", "to": "Ray Dalio", "after": "啊，Ho", "source": "git:bc19257"}
 {"start": 491.1, "pos": 42, "before": "像台灣的", "from": "骨牌", "to": "股癌", "after": "啊，這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 590.98, "pos": 27, "before": "到郭董的", "from": "賬", "to": "帳", "after": "戶，然後", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 806.2, "pos": 35, "before": "、9月，", "from": "一而然一而", "to": "YoY ", "after": "成長是", "source": "llm:qwen/qwen3.8-27b", "note": "一而然一而成長→YoY 成長 (term)"}
 {"start": 1223.57, "pos": 35, "before": "那個觀念", "from": "FedTel", "to": "Fat Tail", "after": "", "source": "git:bc19257"}
 {"start": 1749.85, "pos": 0, "before": "", "from": "會計", "to": "灰色", "after": "思考一樣", "source": "git:bc19257"}
+{"start": 1902.89, "pos": 16, "before": "一年多，", "from": "掛", "to": "括", "after": "號三刷", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1908.39, "pos": 9, "before": "的投資上", "from": "掛", "to": "括", "after": "號求援卡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1931.49, "pos": 4, "before": "歡迎收聽", "from": "古萊", "to": "股癌", "after": "，我是小", "source": "llm:qwen/qwen3.8-27b", "note": "古萊→股癌 (proper_noun); 小夢光→謝孟恭 (proper_noun); 愛哥哥→癌哥哥 (proper_noun)"}
 {"start": 1931.49, "pos": 9, "before": "癌，我是", "from": "小夢光", "to": "謝孟恭", "after": "，本期就", "source": "llm:qwen/qwen3.8-27b", "note": "古萊→股癌 (proper_noun); 小夢光→謝孟恭 (proper_noun); 愛哥哥→癌哥哥 (proper_noun)"}
 {"start": 1931.49, "pos": 26, "before": "助，謝謝", "from": "愛", "to": "癌", "after": "哥哥", "source": "llm:qwen/qwen3.8-27b", "note": "古萊→股癌 (proper_noun); 小夢光→謝孟恭 (proper_noun); 愛哥哥→癌哥哥 (proper_noun)"}

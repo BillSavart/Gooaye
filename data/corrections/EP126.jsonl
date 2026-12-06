@@ -18,9 +18,13 @@
 {"start": 1970.83, "pos": 4, "before": "最後祝福", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2019.17, "pos": 7, "before": "就是股票", "from": "起火", "to": "期貨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起火→股票期貨"}
 {"start": 2020.63, "pos": 4, "before": "其實股票", "from": "起火", "to": "期貨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起火→股票期貨"}
+{"start": 2237.55, "pos": 5, "before": "然發現幹", "from": "核", "to": "哲", "after": "A是很有", "source": "review", "note": "tier1b: 哲A"}
+{"start": 2239.31, "pos": 0, "before": "", "from": "核", "to": "哲", "after": "A講的那", "source": "review", "note": "tier1b: 哲A"}
 {"start": 2293.85, "pos": 2, "before": "聽到", "from": "AIDA", "to": "癌大", "after": "要來台中", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2298.57, "pos": 2, "before": "歡迎", "from": "AIDA", "to": "癌大", "after": "來當鄰居", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2308.71, "pos": 6, "before": "外想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2310.89, "pos": 1, "before": "對", "from": "臺", "to": "台", "after": "積會不會", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2395.87, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "媽的因為", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2485.57, "pos": 7, "before": "這要幫中", "from": "興", "to": "芯", "after": "解套啦，", "source": "git:bc19257"}
 {"start": 2487.31, "pos": 4, "before": "那確實中", "from": "興", "to": "芯", "after": "也解套了", "source": "git:bc19257"}
 {"start": 2570.89, "pos": 6, "before": "自從重播", "from": "秋口", "to": "Choco", "after": "幹你娘六", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

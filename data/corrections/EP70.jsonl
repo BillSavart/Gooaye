@@ -1,3 +1,4 @@
+{"start": 225.58, "pos": 25, "before": "要有一個", "from": "Flutter", "to": "Throttle", "after": "你才可以", "source": "review", "note": "tier1b: flight sim throttle"}
 {"start": 658.32, "pos": 16, "before": "在瘋這個", "from": "勇士", "to": "又是", "after": "天國一揮", "source": "git:bc19257"}
 {"start": 658.32, "pos": 21, "before": "是天國一", "from": "揮", "to": "輝", "after": "。", "source": "git:bc19257"}
 {"start": 777.04, "pos": 17, "before": "是範德，", "from": "範", "to": "汎", "after": "德永業，", "source": "git:bc19257"}
@@ -11,8 +12,10 @@
 {"start": 933.12, "pos": 28, "before": "或像是金", "from": "魚", "to": "雨", "after": "這樣，他", "source": "qwen:qwen/qwen3.8-27b", "note": "金魚→金雨"}
 {"start": 1043.64, "pos": 38, "before": "外一個是", "from": "蘇姿", "to": "舒茲", "after": "。", "source": "git:bc19257"}
 {"start": 1119.0, "pos": 13, "before": "d的這個", "from": "Ferranos", "to": "Theranos", "after": "公司呢，", "source": "git:bc19257"}
+{"start": 1134.48, "pos": 28, "before": "2.0,", "from": "Ferranos", "to": "Theranos", "after": " 2.0", "source": "review", "note": "tier1c: Theranos"}
 {"start": 1219.6, "pos": 9, "before": "這家公司", "from": "Staggering Down", "to": "Staggeringly Dumb", "after": "，很蠢這", "source": "git:bc19257"}
 {"start": 1231.54, "pos": 17, "before": "r，還有", "from": "Bellard", "to": "Ballard", "after": " Pow", "source": "qwen:qwen/qwen3.8-27b", "note": "Bellard Power→Ballard Power; Bellard→Ballard"}
+{"start": 1513.11, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "放一個影", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1516.91, "pos": 0, "before": "", "from": "Dog Dossi", "to": "Doug Ducey", "after": "也轉貼了", "source": "git:bc19257"}
 {"start": 1570.51, "pos": 2, "before": "那叫", "from": "Trevor", "to": "Travis", "after": " Mil", "source": "llm:qwen/qwen3.8-27b", "note": "Trevor Milton→Travis Milton (proper_noun)"}
 {"start": 1606.91, "pos": 9, "before": "ware", "from": "", "to": " ", "after": "就是物體", "source": "git:bc19257"}

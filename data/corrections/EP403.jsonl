@@ -2,8 +2,10 @@
 {"start": 103.5, "pos": 41, "before": "自己的小", "from": "龜", "to": "鬼", "after": "股啊什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "小龜股→小鬼股"}
 {"start": 103.5, "pos": 54, "before": "天盤中小", "from": "龜", "to": "鬼", "after": "股又開兩", "source": "qwen:qwen/qwen3.8-27b", "note": "小龜股→小鬼股"}
 {"start": 131.14, "pos": 9, "before": "新加坡看", "from": "Manskin", "to": "Måneskin", "after": "的演唱會", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
+{"start": 131.14, "pos": 27, "before": "想說就是", "from": "隻", "to": "只", "after": "去看演唱", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 453.48, "pos": 2, "before": "這個", "from": "艾", "to": "癌", "after": "大，朱偉", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 483.12, "pos": 17, "before": "是他媽多", "from": "一多隻", "to": "力多滋", "after": "吃太多吃", "source": "git:bc19257"}
+{"start": 921.4, "pos": 1, "before": "裡", "from": "麵", "to": "面", "after": "人才都被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1023.06, "pos": 34, "before": "體AI的", "from": "Kager", "to": "CAGR", "after": "造成太大", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 1286.36, "pos": 33, "before": "，我覺得", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1311.8, "pos": 11, "before": "公司的法", "from": "術", "to": "說", "after": "會裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
@@ -27,6 +29,7 @@
 {"start": 2200.2, "pos": 22, "before": "到冥想，", "from": "愛", "to": "癌", "after": "大上次提", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2297.26, "pos": 10, "before": "，他說聽", "from": "骨骸", "to": "股癌", "after": "不留言之", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2297.26, "pos": 29, "before": "想到期待", "from": "矮", "to": "癌", "after": "大公告什", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大; 骨骸→股癌"}
+{"start": 2305.64, "pos": 26, "before": "抽完了，", "from": "掛", "to": "括", "after": "號吶喊，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2312.04, "pos": 14, "before": "，祝佛星", "from": "矮", "to": "癌", "after": "大好人一", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2320.18, "pos": 7, "before": "C，感謝", "from": "骨骸", "to": "股癌", "after": "抽PS5", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2326.58, "pos": 21, "before": "，很開心", "from": "矮", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}

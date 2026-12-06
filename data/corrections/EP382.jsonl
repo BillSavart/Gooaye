@@ -9,12 +9,14 @@
 {"start": 848.28, "pos": 7, "before": "你跑去問", "from": "OSET", "to": "OSAT", "after": ",", "source": "git:bc19257"}
 {"start": 1170.22, "pos": 16, "before": "tha ", "from": "Laduk", "to": "LaDuc", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Laduk→LaDuc (proper_noun)"}
 {"start": 1183.98, "pos": 0, "before": "", "from": "一人一人", "to": "YoY", "after": "是下降的", "source": "git:bc19257"}
+{"start": 1196.4, "pos": 20, "before": "的人說明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1215.38, "pos": 10, "before": "TSM的", "from": "加", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1244.6, "pos": 8, "before": "電的這個", "from": "ERROR", "to": "YoY", "after": "是負的，", "source": "git:bc19257"}
 {"start": 1259.71, "pos": 8, "before": "全部都是", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1263.41, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "的銷售跟", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1267.39, "pos": 4, "before": "就是假設", "from": "揮打", "to": "輝達", "after": "ERRO", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1292.39, "pos": 8, "before": "可以拿到", "from": "揮打", "to": "輝達", "after": "的財報數", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達; 揮打的→輝達的"}
+{"start": 1296.17, "pos": 0, "before": "", "from": "CoreWeave", "to": "CoWoS", "after": " Int", "source": "review", "note": "tier1c: CoWoS Interposer"}
 {"start": 1572.59, "pos": 4, "before": "但我不是", "from": "揮打", "to": "輝達", "after": "到PR部", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1577.49, "pos": 5, "before": "是說因為", "from": "揮打", "to": "輝達", "after": "畢竟是我", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1579.61, "pos": 4, "before": "所以當然", "from": "揮打", "to": "輝達", "after": "有發生什", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}

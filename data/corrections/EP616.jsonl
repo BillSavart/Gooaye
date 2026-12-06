@@ -2,15 +2,18 @@
 {"start": 30.14, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "的司令黑", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 39.52, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "的雙馬卡", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 86.48, "pos": 2, "before": "那米", "from": "紅", "to": "鴻", "after": "這兩樣酷", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
+{"start": 102.2, "pos": 12, "before": "子給我們", "from": "國外", "to": "股癌", "after": "聽眾最簡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 206.0, "pos": 8, "before": "在那邊打", "from": "泥雞", "to": "妮姬", "after": "的，那所", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬; 泥雞的→妮姬的"}
 {"start": 210.2, "pos": 26, "before": "都是因為", "from": "泥雞", "to": "妮姬", "after": "而聚在一", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}
 {"start": 290.22, "pos": 15, "before": "有那個新", "from": "鎮", "to": "政", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "新鎮→新政"}
 {"start": 298.44, "pos": 8, "before": "代啊，新", "from": "鎮", "to": "政", "after": "啊，什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "新鎮→新政"}
 {"start": 737.74, "pos": 3, "before": "什麼家", "from": "頭", "to": "投", "after": "片數字怎", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 740.68, "pos": 8, "before": "麼在後段", "from": "SPIO", "to": "SPIL", "after": "看到怎麼", "source": "review", "note": "tier1b: SPIL OSAT"}
 {"start": 807.66, "pos": 0, "before": "", "from": "BRAKON", "to": "Broadcom", "after": "有漲價，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 808.98, "pos": 1, "before": "那", "from": "BRAKON", "to": "Broadcom", "after": "有漲價，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 809.58, "pos": 1, "before": "那", "from": "波", "to": "博", "after": "通的漲價", "source": "qwen:qwen/qwen3.8-27b", "note": "波通→博通"}
 {"start": 851.9, "pos": 4, "before": "也就是說", "from": "BRAKON", "to": "Broadcom", "after": "可能在接", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
+{"start": 880.42, "pos": 2, "before": "因為", "from": "HAK", "to": "Hock Tan", "after": "有在內部", "source": "review", "note": "tier1b: Broadcom CEO Hock Tan"}
 {"start": 976.42, "pos": 11, "before": "段的這些", "from": "OSET", "to": "OSAT", "after": "廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1010.82, "pos": 12, "before": "以做進去", "from": "OSET", "to": "OSAT", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1029.38, "pos": 6, "before": "溢給這些", "from": "OSET", "to": "OSAT", "after": "廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}

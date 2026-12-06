@@ -1,6 +1,7 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "雅興", "to": "亞昕", "after": "集團贊助", "source": "qwen:qwen/qwen3.8-27b", "note": "雅興→亞昕"}
 {"start": 32.8, "pos": 0, "before": "", "from": "雅興", "to": "亞昕", "after": "天惠基地", "source": "qwen:qwen/qwen3.8-27b", "note": "雅興→亞昕"}
 {"start": 60.28, "pos": 12, "before": "新蘭海、", "from": "雅興", "to": "亞昕", "after": "天惠、自", "source": "qwen:qwen/qwen3.8-27b", "note": "雅興→亞昕"}
+{"start": 64.08, "pos": 29, "before": "結，透過", "from": "國外", "to": "股癌", "after": "專屬的連", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 365.78, "pos": 1, "before": "以", "from": "泰國", "to": "台股", "after": "來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 673.74, "pos": 9, "before": "都是跟在", "from": "荒泉", "to": "黃仁勳", "after": "後面，", "source": "git:bc19257"}
 {"start": 682.48, "pos": 8, "before": "ntel", "from": "的高低", "to": " 的 Gaudi", "after": "還是說是", "source": "git:bc19257"}
@@ -20,6 +21,8 @@
 {"start": 1766.49, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "抱歉，前", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1768.49, "pos": 3, "before": "打擾到", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1771.69, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有600", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 1830.89, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號對我來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2017.86, "pos": 4, "before": "然後最後", "from": "麵", "to": "面", "after": "人家怎麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2115.12, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 2127.86, "pos": 1, "before": "請", "from": "Aida", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2135.48, "pos": 4, "before": "那最後就", "from": "Aida", "to": "癌大", "after": "全家快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}

@@ -1,3 +1,4 @@
+{"start": 430.77, "pos": 0, "before": "", "from": "Monish Pablai", "to": "Mohnish Pabrai", "after": "", "source": "review", "note": "tier1c: Mohnish Pabrai"}
 {"start": 654.12, "pos": 7, "before": "從他賀寶", "from": "福", "to": "芙", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 720.48, "pos": 0, "before": "", "from": "建亞", "to": "尖牙", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "建亞→尖牙; 建亞股→尖牙股"}
 {"start": 788.7, "pos": 3, "before": "那像是", "from": "Parenting", "to": "Palantir", "after": "那時候也", "source": "llm:qwen/qwen3.8-27b", "note": "Parenting→Palantir (company)"}
@@ -37,3 +38,4 @@
 {"start": 2375.83, "pos": 2, "before": "請問", "from": "艾", "to": "癌", "after": "大最近有", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2393.95, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "終於有新", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2415.82, "pos": 6, "before": "都直接找", "from": "蘇丹", "to": "書單", "after": "的書", "source": "git:bc19257"}
+{"start": 2495.24, "pos": 0, "before": "", "from": "KDRSI ", "to": "KD、RSI、", "after": "MACD", "source": "review", "note": "tier1c: technical indicators"}

@@ -21,6 +21,8 @@
 {"start": 1474.98, "pos": 12, "before": "10%的", "from": "伊朗伊爾", "to": "Year-over-Year", "after": "，", "source": "git:bc19257"}
 {"start": 1582.98, "pos": 10, "before": "前面講的", "from": "Dopplot", "to": "Dot Plot", "after": ",", "source": "git:bc19257"}
 {"start": 1593.42, "pos": 9, "before": "們專注在", "from": "ButtonUp", "to": "Bottom-Up", "after": "的分析，", "source": "git:bc19257"}
+{"start": 1653.5, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號老師從", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1656.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1787.4, "pos": 6, "before": "自認半個", "from": "架頭", "to": "價投", "after": "仔，", "source": "qwen:qwen/qwen3.8-27b", "note": "個架頭→個價投; 架頭→價投"}
 {"start": 1793.58, "pos": 13, "before": "6月買元", "from": "鈦", "to": "太", "after": "，", "source": "git:bc19257"}
 {"start": 1814.74, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大塗鴉往", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -41,5 +43,6 @@
 {"start": 2802.36, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2802.76, "pos": 13, "before": "的新手菜", "from": "肌", "to": "雞", "after": "優質節目", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2814.22, "pos": 1, "before": "小", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2825.54, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號本人大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2845.9, "pos": 4, "before": "想來詢問", "from": "挨", "to": "癌", "after": "大意見，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2882.1, "pos": 10, "before": "媽的找阿", "from": "吉斯", "to": "基師", "after": "學嗎，", "source": "git:bc19257"}

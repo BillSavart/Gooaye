@@ -1,16 +1,23 @@
 {"start": 89.06, "pos": 15, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 89.06, "pos": 46, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 803.88, "pos": 4, "before": "就是你說", "from": "臺紙", "to": "台指", "after": "上去的肉", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
+{"start": 889.02, "pos": 10, "before": "到的一些", "from": "Quartz", "to": "CoWoS", "after": "片數的話", "source": "review", "note": "tier1b: CoWoS"}
 {"start": 958.42, "pos": 2, "before": "這個", "from": "Mandai", "to": "Main die", "after": "是由Go", "source": "llm:qwen/qwen3.8-27b", "note": "Mandai→Main die (term)"}
 {"start": 973.46, "pos": 13, "before": "由發哥的", "from": "Surges的", "to": "SerDes 的 ", "after": "IP", "source": "git:d43172a"}
 {"start": 1102.29, "pos": 8, "before": "沒有看到", "from": "普", "to": "博", "after": "通對應的", "source": "qwen:qwen/qwen3.8-27b", "note": "普通→博通"}
 {"start": 1147.33, "pos": 12, "before": "去討論在", "from": "災辦", "to": "載板", "after": "裡面的I", "source": "qwen:qwen/qwen3.8-27b", "note": "災辦→載板"}
 {"start": 1295.81, "pos": 14, "before": "在的一個", "from": "頭", "to": "投", "after": "片數字", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1593.63, "pos": 2, "before": "就是", "from": "春", "to": "村", "after": "田、佑電", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 1593.63, "pos": 8, "before": "、佑電、", "from": "TTK", "to": "TDK", "after": "", "source": "review", "note": "tier1c: TDK MLCC"}
 {"start": 1630.27, "pos": 3, "before": "這個國", "from": "劇", "to": "巨", "after": "可能正在", "source": "qwen:qwen/qwen3.8-27b", "note": "國劇→國巨"}
 {"start": 1632.01, "pos": 12, "before": "看一下國", "from": "劇", "to": "巨", "after": "講什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "國劇→國巨"}
+{"start": 1685.37, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號猛男生", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1686.17, "pos": 9, "before": "猛男生要", "from": "掛", "to": "括", "after": "號在前面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1688.65, "pos": 2, "before": "但你", "from": "掛", "to": "括", "after": "號之後", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1746.01, "pos": 1, "before": "像", "from": "Nomentum", "to": "Lumentum", "after": "跟Coh", "source": "git:d43172a"}
 {"start": 2103.81, "pos": 3, "before": "或是像", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2105.29, "pos": 6, "before": "第三次遠", "from": "徵", "to": "征", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2106.33, "pos": 11, "before": "面兩次遠", "from": "徵", "to": "征", "after": "的錢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2113.09, "pos": 6, "before": "最早去買", "from": "Marvel", "to": "Marvell", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2676.04, "pos": 1, "before": "喂", "from": "夢公", "to": "孟恭", "after": "主", "source": "qwen:qwen/qwen3.8-27b", "note": "夢公→孟恭"}
 {"start": 2703.24, "pos": 1, "before": "嗨", "from": "夢公", "to": "孟恭", "after": "大哥", "source": "qwen:qwen/qwen3.8-27b", "note": "夢公→孟恭"}

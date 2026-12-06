@@ -22,9 +22,11 @@
 {"start": 1203.95, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "在我進入", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1215.75, "pos": 2, "before": "果然", "from": "AIDA", "to": "癌大", "after": "約佔了5", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1240.97, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1245.17, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號工作方", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1251.67, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 1329.13, "pos": 15, "before": "是一般的", "from": "壽星", "to": "受薪", "after": "階級買得", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 1350.4, "pos": 5, "before": "車時常聽", "from": "古來", "to": "股癌", "after": "打嘴炮，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 1358.7, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號是在哈", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1469.97, "pos": 3, "before": "我覺得", "from": "愛", "to": "癌", "after": "大有時候", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1484.55, "pos": 3, "before": "聽到古", "from": "愛", "to": "癌", "after": "大在中共", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1484.55, "pos": 2, "before": "聽到", "from": "古", "to": "股", "after": "癌大在中", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌; 愛大→癌大"}
@@ -51,3 +53,4 @@
 {"start": 2322.54, "pos": 3, "before": "那假設", "from": "TTW", "to": "TTWO", "after": "一買，", "source": "qwen:qwen/qwen3.8-27b", "note": "TTW→TTWO"}
 {"start": 2350.86, "pos": 14, "before": "前面那個", "from": "TTW", "to": "TTWO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "TTW→TTWO"}
 {"start": 2369.78, "pos": 7, "before": "加到這個", "from": "TTW", "to": "TTWO", "after": "上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "TTW→TTWO"}
+{"start": 2493.9, "pos": 0, "before": "", "from": "你看起來覺得好像是比較爛的在漲，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}

@@ -1,4 +1,5 @@
 {"start": 76.0, "pos": 29, "before": "正就是在", "from": "Alderman", "to": "Elden", "after": " Rin", "source": "llm:qwen/qwen3.8-27b", "note": "Alderman Ring→Elden Ring (proper_noun)"}
+{"start": 76.0, "pos": 16, "before": "的是那個", "from": "Medicav", "to": "Maliketh", "after": "，反正就", "source": "review", "note": "tier1b: Elden Ring Maliketh"}
 {"start": 717.52, "pos": 16, "before": "要拿來做", "from": "FLPLP", "to": "FOPLP", "after": ",", "source": "git:bc19257"}
 {"start": 721.36, "pos": 8, "before": "是拿來做", "from": "COWAS S", "to": "CoWoS-S", "after": "封裝的，", "source": "git:bc19257"}
 {"start": 723.54, "pos": 4, "before": "所以針對", "from": "COWAS", "to": "CoWoS", "after": "的一些供", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
@@ -13,6 +14,7 @@
 {"start": 1188.28, "pos": 2, "before": "只是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1376.0, "pos": 2, "before": "欸，", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1378.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大覺得臺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1378.14, "pos": 4, "before": "癌大覺得", "from": "臺", "to": "台", "after": "積買在3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1388.81, "pos": 4, "before": "但想不起", "from": "挨", "to": "癌", "after": "大會被卡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1396.11, "pos": 3, "before": "老公是", "from": "挨", "to": "癌", "after": "大的鐵粉", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1411.41, "pos": 8, "before": "可以聽到", "from": "挨", "to": "癌", "after": "大那最後", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -20,10 +22,15 @@
 {"start": 1507.85, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1567.45, "pos": 11, "before": "家分享的", "from": "Odari Jeep", "to": "烏達里家", "after": ",", "source": "git:bc19257"}
 {"start": 1604.13, "pos": 9, "before": "有烏達里", "from": "加", "to": "家", "after": "可以跟他", "source": "git:bc19257"}
+{"start": 1861.28, "pos": 0, "before": "", "from": "然後還碰到上1000,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1913.63, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大概是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2075.36, "pos": 5, "before": "是有些有", "from": "Foley hedge", "to": "Fully hedged", "after": ",", "source": "git:bc19257"}
 {"start": 2103.8, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2137.84, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2187.0, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號蹦蛙老", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2188.4, "pos": 0, "before": "", "from": "idea", "to": "癌大", "after": "你好，", "source": "git:bc19257"}
+{"start": 2189.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號上次沒", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2229.72, "pos": 3, "before": "像什麼", "from": "皮塔哥哥", "to": "Peeta葛格", "after": "啊，", "source": "review", "note": "tier1b: Peeta Gege"}
 {"start": 2717.32, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2775.94, "pos": 8, "before": "人認為說", "from": "Cloud", "to": "Claude", "after": "是比較好", "source": "git:bc19257"}
 {"start": 2779.1, "pos": 11, "before": "用比較多", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}

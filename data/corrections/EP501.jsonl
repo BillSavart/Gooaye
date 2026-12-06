@@ -14,6 +14,7 @@
 {"start": 1036.47, "pos": 19, "before": "片是就連", "from": "PMIX", "to": "PMIC", "after": "這種晶片", "source": "git:a4277a0"}
 {"start": 1176.37, "pos": 0, "before": "", "from": "微", "to": "緯", "after": "創，微營", "source": "git:a4277a0"}
 {"start": 1176.37, "pos": 3, "before": "緯創，", "from": "微營，音樂", "to": "緯穎，英業", "after": "達之類的", "source": "git:a4277a0"}
+{"start": 1345.62, "pos": 32, "before": "嘴巴上是", "from": "隻", "to": "只", "after": "講說我去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1383.96, "pos": 0, "before": "", "from": "質質", "to": "值", "after": "跟平衡，", "source": "git:a4277a0"}
 {"start": 1698.31, "pos": 9, "before": "好媽子，", "from": "伊朗", "to": "Elon ", "after": "要打火箭", "source": "git:a4277a0"}
 {"start": 1915.16, "pos": 10, "before": "7，膽大", "from": "，膽", "to": "黨", "after": "大膽，膽", "source": "git:a4277a0"}
@@ -25,6 +26,7 @@
 {"start": 1978.27, "pos": 0, "before": "", "from": "夢光", "to": "、孟恭", "after": "安，有同", "source": "git:a4277a0"}
 {"start": 2009.61, "pos": 8, "before": "沒多久，", "from": "金", "to": "京", "after": "華城案就", "source": "git:a4277a0"}
 {"start": 2013.89, "pos": 1, "before": "中", "from": "宮", "to": "工", "after": "真的也被", "source": "git:a4277a0"}
+{"start": 2068.71, "pos": 28, "before": "加速卡，", "from": "掛", "to": "括", "after": "號DPU", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2074.97, "pos": 18, "before": "，以及瑞", "from": "奇", "to": "祺", "after": "電通智邦", "source": "git:a4277a0"}
 {"start": 2074.97, "pos": 23, "before": "電通智邦", "from": "利", "to": "立", "after": "端在AI", "source": "git:a4277a0"}
 {"start": 2084.58, "pos": 4, "before": "而智邦跟", "from": "利", "to": "立", "after": "端則是在", "source": "qwen:qwen/qwen3.8-27b", "note": "利端→立端"}
@@ -42,6 +44,7 @@
 {"start": 2555.45, "pos": 35, "before": "，諾亞，", "from": "秋口", "to": "Choco", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2944.34, "pos": 34, "before": "念，祝福", "from": "來", "to": "癌", "after": "大全家喜", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2960.8, "pos": 9, "before": "有八成是", "from": "全職", "to": "權值", "after": "，兩成小", "source": "git:a4277a0"}
+{"start": 2972.28, "pos": 10, "before": "的是現金", "from": "賬", "to": "帳", "after": "戶累積起", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3006.3, "pos": 2, "before": "那種", "from": "全職", "to": "權值", "after": "ETF，", "source": "git:a4277a0"}
 {"start": 3012.12, "pos": 28, "before": "算你是挑", "from": "全職", "to": "權值", "after": "股，你要", "source": "git:a4277a0"}
 {"start": 3012.12, "pos": 37, "before": "要知道這", "from": "全職", "to": "權值", "after": "股可能在", "source": "git:a4277a0"}

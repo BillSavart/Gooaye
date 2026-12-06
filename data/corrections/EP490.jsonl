@@ -1,8 +1,12 @@
+{"start": 2.0, "pos": 0, "before": "", "from": "字幕", "to": "歡迎收聽股癌，我是謝孟恭。本集節目", "after": "由 No", "source": "review", "note": "tier1a: audio-verified intro recovery"}
 {"start": 11.5, "pos": 13, "before": "威脅防護", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat; 彈珠式→彈出式"}
 {"start": 11.5, "pos": 61, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat; 彈珠式→彈出式"}
+{"start": 58.74, "pos": 27, "before": "帳時輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 241.9, "pos": 26, "before": "們在產業", "from": "炎掉", "to": "研調", "after": "的時候會", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
 {"start": 377.28, "pos": 22, "before": "給它一個", "from": "PV", "to": "P/E", "after": " Rat", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
 {"start": 570.67, "pos": 11, "before": "是成熟製", "from": "成", "to": "程", "after": "的爛貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
+{"start": 1381.42, "pos": 8, "before": "面就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1382.26, "pos": 8, "before": "看就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1465.0, "pos": 11, "before": "持續性的", "from": "激", "to": "季", "after": "增，", "source": "git:bc19257"}
 {"start": 1492.42, "pos": 10, "before": "是順德跟", "from": "介林", "to": "界霖", "after": "還有昌科", "source": "qwen:qwen/qwen3.8-27b", "note": "介林→界霖"}
 {"start": 1496.46, "pos": 5, "before": "近順德跟", "from": "介林", "to": "界霖", "after": "的表現是", "source": "qwen:qwen/qwen3.8-27b", "note": "介林→界霖"}
@@ -23,6 +27,7 @@
 {"start": 1804.9, "pos": 10, "before": "代也會買", "from": "G", "to": "17", "after": " Pro", "source": "git:bc19257"}
 {"start": 2531.28, "pos": 7, "before": "一個小鬼", "from": "谷", "to": "股", "after": "的問題，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2718.13, "pos": 0, "before": "", "from": "現在", "to": "聲帶", "after": "會受損，", "source": "git:bc19257"}
+{"start": 2794.94, "pos": 8, "before": "家和萬事", "from": "心", "to": "興", "after": "的一個小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2820.28, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2823.18, "pos": 12, "before": "睡前收聽", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2839.0, "pos": 5, "before": "也希望陳", "from": "靜才", "to": "進財", "after": "盡快還錢", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
@@ -31,3 +36,5 @@
 {"start": 2870.8, "pos": 11, "before": "13也是", "from": "靜才", "to": "進財", "after": "的股票嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "靜才→進財"}
 {"start": 2881.14, "pos": 1, "before": "但", "from": "310", "to": "3105", "after": "我覺得還", "source": "git:bc19257"}
 {"start": 2891.36, "pos": 13, "before": "說什麼陳", "from": "靜才", "to": "進財", "after": "還錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
+{"start": 2937.84, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號充電，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2940.88, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號領包硬", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -8,6 +8,10 @@
 {"start": 1319.78, "pos": 0, "before": "", "from": "Compcast", "to": "Comcast", "after": "他有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "Compcast→Comcast"}
 {"start": 1338.2, "pos": 10, "before": "比方說像", "from": "殷思", "to": "陰屍", "after": "路啦，", "source": "llm:qwen/qwen3.8-27b", "note": "殷思路→陰屍路 (proper_noun)"}
 {"start": 1340.62, "pos": 0, "before": "", "from": "殷思", "to": "陰屍", "after": "路就是他", "source": "llm:qwen/qwen3.8-27b", "note": "殷思路→陰屍路 (proper_noun)"}
+{"start": 1586.72, "pos": 2, "before": "不是", "from": "隻", "to": "只", "after": "看說價格", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1854.24, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "會一直把", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1887.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號分批出", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1892.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號因為一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1920.4, "pos": 11, "before": "就是使用", "from": "TradingStop", "to": "Trailing Stop", "after": ",", "source": "git:bc19257"}
 {"start": 1928.26, "pos": 4, "before": "比方說我", "from": "TradingStop", "to": "Trailing Stop", "after": "設10%", "source": "qwen:qwen/qwen3.8-27b", "note": "TradingStop→Trailing Stop"}
 {"start": 2088.18, "pos": 6, "before": "說像什麼", "from": "音", "to": "英", "after": "業達，", "source": "git:bc19257"}
@@ -18,3 +22,4 @@
 {"start": 2330.15, "pos": 1, "before": "跟", "from": "愛", "to": "癌", "after": "大祝福愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2330.15, "pos": 5, "before": "癌大祝福", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2385.65, "pos": 8, "before": "是買什麼", "from": "未", "to": "蔚", "after": "來啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
+{"start": 2468.27, "pos": 2, "before": "他裡", "from": "麵", "to": "面", "after": "包的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

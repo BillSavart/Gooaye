@@ -1,3 +1,4 @@
+{"start": 30.07, "pos": 25, "before": "年，發明", "from": "瞭", "to": "了", "after": "第一個休", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 828.81, "pos": 10, "before": "都有一個", "from": "升隆權", "to": "神龍拳", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "升隆權→神龍拳 (term)"}
 {"start": 830.89, "pos": 6, "before": "什麼會有", "from": "升隆權", "to": "神龍拳", "after": "？", "source": "llm:qwen/qwen3.8-27b", "note": "升隆權→神龍拳 (term)"}
 {"start": 881.99, "pos": 5, "before": "天我有在", "from": "古來", "to": "股癌", "after": "貼文，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
@@ -10,6 +11,7 @@
 {"start": 1504.26, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1562.34, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大對於E", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1569.32, "pos": 4, "before": "但是想聽", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1690.78, "pos": 0, "before": "", "from": "然後多因子選股的我也買一點", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1707.32, "pos": 7, "before": "古海明燈", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1714.52, "pos": 7, "before": "觀光類股", "from": "金", "to": "晶", "after": "華", "source": "git:bc19257"}
 {"start": 1724.66, "pos": 3, "before": "如果是", "from": "挨", "to": "癌", "after": "大的話", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

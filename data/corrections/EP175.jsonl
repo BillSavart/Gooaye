@@ -1,3 +1,4 @@
+{"start": 392.61, "pos": 9, "before": "養蘋果裡", "from": "麵", "to": "面", "after": "人當間諜", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 441.91, "pos": 12, "before": "會炒一下", "from": "瓶蓋", "to": "蘋概", "after": "鼓，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 441.91, "pos": 14, "before": "一下蘋概", "from": "鼓", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概; 蘋概鼓→蘋概股"}
 {"start": 443.89, "pos": 12, "before": "不怎麼炒", "from": "瓶蓋", "to": "蘋概", "after": "鼓，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
@@ -46,6 +47,7 @@
 {"start": 1234.98, "pos": 6, "before": "就會問說", "from": "愛", "to": "癌", "after": "大你還抱", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1236.66, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你有除", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1529.74, "pos": 4, "before": "要玩這個", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1879.67, "pos": 4, "before": "那就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2025.89, "pos": 6, "before": "它不會有", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2095.01, "pos": 12, "before": "會有一個", "from": "未", "to": "胃", "after": "納量，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2102.27, "pos": 2, "before": "先給", "from": "AIDA", "to": "癌大", "after": "可3秒，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可"}

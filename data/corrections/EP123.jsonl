@@ -27,6 +27,7 @@
 {"start": 1910.56, "pos": 5, "before": "有在那個", "from": "DDCC", "to": "DTCC", "after": ",", "source": "git:bc19257"}
 {"start": 2194.33, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於私募", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2206.09, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
+{"start": 2236.5, "pos": 3, "before": "就擺明", "from": "瞭", "to": "了", "after": "他就是在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2314.54, "pos": 8, "before": "解釋一下", "from": "SPEX", "to": "SPAC", "after": "的功能和", "source": "qwen:qwen/qwen3.8-27b", "note": "SPEX→SPCE"}
 {"start": 2331.25, "pos": 0, "before": "", "from": "SPEX", "to": "SPAC", "after": "就是Sp", "source": "qwen:qwen/qwen3.8-27b", "note": "SPEX→SPCE"}
 {"start": 2343.95, "pos": 0, "before": "", "from": "SPEX", "to": "SPAC", "after": "他的做法", "source": "qwen:qwen/qwen3.8-27b", "note": "SPEX→SPCE"}

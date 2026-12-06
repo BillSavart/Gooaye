@@ -7,7 +7,9 @@
 {"start": 1596.3, "pos": 7, "before": "有些像瑞", "from": "宜", "to": "儀", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞宜→瑞儀"}
 {"start": 1789.98, "pos": 7, "before": "那一種從", "from": "0SK", "to": "0加速", "after": "到100", "source": "git:a4277a0"}
 {"start": 1793.1, "pos": 3, "before": "比他媽", "from": "普學量", "to": "卜學亮", "after": "還快，", "source": "git:a4277a0"}
+{"start": 1974.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不是頂", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1988.52, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "健康平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2051.64, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號十週年", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2287.91, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2366.57, "pos": 0, "before": "", "from": "惠", "to": "輝", "after": "達停損沒", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
 {"start": 2719.97, "pos": 1, "before": "淡", "from": "清", "to": "季", "after": "、軟清、", "source": "llm:qwen/qwen3.8-27b", "note": "淡清→淡季 (term)"}

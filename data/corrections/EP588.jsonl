@@ -12,11 +12,15 @@
 {"start": 1605.75, "pos": 5, "before": "覺得像是", "from": "九天", "to": "酒田", "after": "戰法這種", "source": "llm:qwen/qwen3.8-27b", "note": "九天戰法→酒田戰法 (term)"}
 {"start": 1770.13, "pos": 15, "before": "很不推正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1774.19, "pos": 13, "before": "候會買正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 1801.26, "pos": 8, "before": "你現貨的", "from": "賬", "to": "帳", "after": "號這邊，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1805.18, "pos": 9, "before": "到期貨的", "from": "賬", "to": "帳", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1834.38, "pos": 9, "before": "另外一個", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1835.5, "pos": 7, "before": "買一點正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 1858.76, "pos": 6, "before": "你就買正", "from": "額", "to": "二", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2073.25, "pos": 7, "before": "會是買到", "from": "竹尖", "to": "築間", "after": "吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尖→築間"}
 {"start": 2074.57, "pos": 11, "before": "下撞的就", "from": "竹尖", "to": "築間", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尖→築間"}
 {"start": 2091.79, "pos": 0, "before": "", "from": "架頭", "to": "價投", "after": "達人，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 2159.81, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我知道", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2184.17, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大陸，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2186.89, "pos": 2, "before": "想請", "from": "來", "to": "癌", "after": "大家用猛", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2229.26, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "的優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

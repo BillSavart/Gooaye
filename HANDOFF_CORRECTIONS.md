@@ -20,12 +20,35 @@
   - 第 3 步：外部詞庫加拼音比對的第一輪，以及「回答／回檔／輝達」補問。
   - **第 5A 步（2026-12-04，`d571a3b`）**：擴充 `src/qwen_judge.py --pairs-file`，完成高投資報酬率三批判斷（6,649 題、0 error），新增 288 筆覆寫至 `qwen_review.json`（總計 596 筆），寫入 4,257 處（涵蓋 672 集）。
   - **新集補轉與精修（2026-12-06，`594b0ae`）**：完成 `EP720 | 🌰`（2026-12-05，50:49）本地 RTX 3080 無幻覺重轉（0 警告）、269 筆 `source="review"` 逐字稿打磨與 Stage 4 報告，並清空 `data/audio/` 全部本地 MP3；已推送至 `origin/main`。
-  - **第 5B 步（2026-12-06，`8d0edb0`＋error 區塊補收）**：實作 `src/qwen_correct.py`、`data/corrections/queue/step5b_extra_spots.jsonl` 與 `tests/test_qwen_correct.py`（`pytest` **79 passed**）；跑完 `--confirm --workers 2` 共 2,451 chunk（14 筆 JSON 截斷 error），產出 1,344 筆通過驗證之候選修改（agreed=1,114、disagreed=230）與 819 筆自動擋下。全數 1,344 筆經人工＋前後文＋網路查證覆核，建立 `data/corrections/queue/qwen_correct_review.json`（132 筆覆寫：75 筆駁回、57 筆修正為查證後正名），套用 **1,267 處**（跨 537 集，0 stale、0 overlap）；另逐一檢視全數 14 筆截斷 error 區塊，補收 8 集 14 處（15 筆 `source="review"` 覆寫：`EP64 汁男`、`EP79 下好離手`、`EP230 FOMO仔`、`EP333 癌大/青旅/集數`、`EP380 Dojo`、`EP588 紅眼露比/肖楠資本`、`EP628 phase out/Bumping`、`EP707 肖楠資本/數位陽痿/睪丸/活俠傳`），剩餘 6 處語意含糊保留原文。
-  - 目前狀態：修正紀錄 **27,137 筆**（涵蓋全部 720 集），`rebuild --check` `json=0 md=0`、**0 conflict**。
+  - **第 5B 步（2026-12-06，`8d0edb0`＋error 區塊補收，`f13ba77`）**：實作 `src/qwen_correct.py`、`data/corrections/queue/step5b_extra_spots.jsonl` 與 `tests/test_qwen_correct.py`（`pytest` **79 passed**）；跑完 `--confirm --workers 2` 共 2,451 chunk（14 筆 JSON 截斷 error），套用 **1,267 處**（跨 537 集）＋ 14 筆 error 區塊補收 8 集 15 筆 `source="review"`。
+  - **極致打磨計畫 Tier 1 → Tier 5（2026-12-06）**：
+    - **Tier 1（幻覺／被拒候選／英文 OOV／回音重複）**：下載本機快取 `Breeze-ASR-25` FP16 進行 14 段音檔交叉實測，清理 18 集 46 處幻覺與跨語系亂碼（並確認 EP248 55.1s 空窗為〈單車變摩托〉迷因歌）；完整挖掘 Stage 5B 全部 794 筆被拒候選寫入 126 集 174 處；稽核全庫 1,461 個 OOV 英文詞修補 95 集 125 處（並音檔確認 EP351 英文段為真實 AI 配音展示）；刪除 142 集 205 處物理不可能的 Whisper 邊界回音重複段。
+    - **Tier 2（OpenCC＋台灣正體＋贊助商全庫掃蕩）**：精準套用 605 集 2,037 處＋10 集 31 處贊助商補收（`掛號→括號` 687 處並保留全 6 處醫療掛號、`賬*→帳*`、`臺積→台積`、`網絡→網路`、`是隻*→是只*`、`報道→報導`、`裡麵/後麵/雙麵`、`為瞭/說明瞭/證明瞭`、`槓杆→槓桿`、`國外→股癌` 60 處業配、百靈果／犀牛盾／飛利浦／天賺法師／喬致庸／五倍魚油／森歐黎漾等）。
+    - **Tier 3（Dual-ASR 管線＋全庫崩潰段音檔搶救）**：實作 `src/dual_asr.py` 與 `tests/test_dual_asr.py`（Breeze-ASR-25 串流轉錄即刪 MP3、Breeze 區段雙側錨點對齊 diff、Qwen 雙模型仲裁＋聲學背書驗證）；實測 `EP720` 全集 `20.0x RT`（2.54 分/集、24 高訊號區塊、救回 7 處漏句／誤聽）；另以 `avg_logprob < -0.5`＋重複迴圈掃描揪出並音檔救回 16 集 63 處重災區（含 `EP718` 30 秒 `呃呃呃` 迴圈完整還原、`EP536`/`EP529` 英文川普口音、`EP704 destin.me→曼報Pro`、`EP271` 西文幻覺、`EP239` 明鏡幻覺等）。
+    - **Tier 4（全庫受限 LLM 掃描模式）**：擴充 `src/qwen_correct.py` 支援 `--mode low-conf`（23,109 區塊，自動濾除單字虛詞並標註低信心詞）與 `--mode full`（67,876 區塊，覆蓋 100% 全部 1,080,329 非空段落），附 `--ep-range`、`--newest-first` 與保護 2024–2026 新詞的 `SWEEP_SYSTEM_PROMPT`。
+    - **Tier 5（`glossary.json` 升級＋全檢）**：新增 39 條零誤傷規則、2024+ `era_initial_prompts`／`era_hotwords` 與 `掛號→括號` 觀察詞；`pytest` **88 passed**，全 720 集累計 **29,825 筆** overlay 紀錄、`rebuild --check` **0 conflict**。
 - **跳過**：第 4 步（評估基準）。使用者不想人工校對。
-- **下一步選項**：
-  1. **收尾選項（可選）**：檢視第 5B 步 772 筆因 `not_similar_sound` 被擋下的跨語系候選。
-  2. **第 6 步（見下方）**：視需求導入第二模型交叉比對或本機音檔審核頁；日常維護則隨新集數發布持續轉錄＋精修＋產出 Stage 4 報告。
+- **後續長時間 GPU 批次（皆支援斷點續跑，直接貼於 PowerShell 執行）**：
+  1. **全庫 Dual-ASR（Breeze-ASR-25 串流轉錄＋自動刪 MP3，約 2.5 分/集，可分批跑）**：
+     ```powershell
+     $env:PYTHONUTF8="1"
+     .venv\Scripts\python.exe -m src.dual_asr transcribe --newest-first --batch-size 16
+     .venv\Scripts\python.exe -m src.dual_asr diff
+     $env:LMSTUDIO_URL="http://localhost:1235/v1"
+     .venv\Scripts\python.exe -m src.dual_asr arbitrate --confirm --workers 2
+     lms unload --all
+     .venv\Scripts\python.exe -m src.dual_asr apply --agreed-only --write
+     .venv\Scripts\python.exe -m src.corrections rebuild
+     ```
+  2. **全庫低信心／全段落受限 LLM 掃描（`--mode low-conf` 23,109 塊，或 `--mode full` 67,876 塊）**：
+     ```powershell
+     $env:PYTHONUTF8="1"; $env:LMSTUDIO_URL="http://localhost:1235/v1"
+     .venv\Scripts\python.exe -m src.qwen_correct run --mode low-conf --newest-first --confirm --workers 2
+     lms unload --all
+     .venv\Scripts\python.exe -m src.qwen_correct report --mode low-conf
+     .venv\Scripts\python.exe -m src.qwen_correct apply --mode low-conf --only-agreed --min-confidence high --write
+     .venv\Scripts\python.exe -m src.corrections rebuild
+     ```
 - **工作方式**：
   - 審核交給助手決定。使用者說過「我懶得審 你覺得是什麼就是什麼」。
   - 長時間的 Qwen 工作給使用者 PowerShell 指令，在自己的終端機跑。跑完一定要 `lms unload --all`。
@@ -421,18 +444,17 @@ wc -l data/corrections/queue/qwen_validation.jsonl data/corrections/queue/qwen_j
   - 每次給模型的上下文保持短（2–4k tokens），避免快取吃掉顯示記憶體
 - 先在第 4 步的評估基準上比較加 Qwen 前後的數字，確認有改善再擴大
 
-### 第 6 步：回到音檔，加上人工審核介面
+### 第 6 步：Dual-ASR 交叉比對與全庫掃描 — ✅ 管線實作完成＋重災區已音檔修復（2026-12-06）
 
-- **第二個辨識模型交叉比對**（需要 GPU）：用另一個中文強的模型重轉全集，兩個模型結果不同的地方，就是最可能出錯的地方。這比 `min_word_prob` 可靠得多：抽樣看到「告訴你沒有一個是絕對對或錯的」完全正確，`min_word_prob` 卻是 0.0。要用哪個模型，先在第 4 步的評估基準上比
-- 純同音字（捅羊 vs 統洋）聽音檔也分不出來，只能靠上下文；亂碼、漏字、台語和英文名，回去聽很有用
-- **本機審核頁面**：
-  - 待審項目依重要性排序：公司名 > 術語 > 一般字詞
-  - 每一筆顯示前後文和候選詞
-  - 播放那幾秒的音檔，可以直接用 `audio_url#t=開始,結束`
-  - 用鍵盤接受、拒絕或改寫
-  - 每個決定用 `record_change(source="human")` 寫入修正紀錄，同時回饋到第 2 步的字典
-- 第一批工作清單可以直接用報告裡那 3,591 筆 `review_terms`
-- 這個頁面只在本機使用，**公開網站維持純文字、不嵌入音檔**的既有原則
+- **`src/dual_asr.py`（Breeze-ASR-25 vs Whisper large-v3）**：
+  - 使用 MediaTek Research 針對台灣中文＋中英夾雜特化的 `Breeze-ASR-25`（CTranslate2 FP16，已快取於本機 HuggingFace cache），單集串流下載→批次推論（RTX 3080 實測 `20.0x RT`、約 2.5 分/集）→立刻刪除暫存 MP3，磁碟零累積。
+  - 採用 Breeze 區段 1:1 時間對齊＋雙側 4 字錨點保護演算法，並自動跳過已經過人工 overlay 校對的詞彙；`EP720` 實測將差異從 124 處濃縮為 24 個高訊號區塊，並成功抓出 7 處連 269 筆人工精修都無法察覺的漏詞／誤聽（含漏字 `data center`、`你出場不了` 與 `我家隊友→我現在對他`、`當然→癌大`）。
+  - 內建 `arbitrate`（雙模型並列交由本機 Qwen 仲裁，僅在有 Breeze 聲學背書時放寬同音門檻以支援漏句還原與幻覺清除）與 `apply`（支援 `dual_asr_review.json` 覆寫）。
+  - 單集可先以 `--ep EP719` 或 `--range 600 720` 分批執行，支援斷點續跑（已完成之 `data/corrections/queue/breeze_asr/EP*.json` 已列於 `.gitignore`）。
+- **`src/qwen_correct.py --mode low-conf | full`（Tier 4 全庫受限掃描）**：
+  - `--mode low-conf`：鎖定全庫 Whisper `min_word_prob < 0.05`（自動濾除單字虛詞）或 `avg_logprob < -0.45` 之高風險區段（23,109 chunks / 88,300 段），並將低信心詞直接作為備註提示給 Qwen。
+  - `--mode full`：以 16 段為單位滑動掃描全庫 100% 非空段落（67,876 chunks / 1,080,329 段），搭配 `--ep-range`、`--newest-first`、`--confirm` 與 `SWEEP_SYSTEM_PROMPT`。
+- **原本機審核頁規劃（保留參考）**：若有需要人工逐句聽審，可再加本機審核頁（`audio_url#t=開始,結束`），**公開網站維持純文字、不嵌入音檔**的既有原則。
 
 ### 長期選項
 

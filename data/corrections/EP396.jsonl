@@ -10,6 +10,7 @@
 {"start": 1153.79, "pos": 21, "before": "可能就是", "from": "星星", "to": "欣興", "after": "跟金像電", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 1159.65, "pos": 1, "before": "那", "from": "星星", "to": "欣興", "after": "的話，現", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 1164.07, "pos": 13, "before": "去的IC", "from": "宅版", "to": "載板", "after": "三雄現在", "source": "qwen:qwen/qwen3.8-27b", "note": "宅版→載板"}
+{"start": 1242.25, "pos": 4, "before": "那也證明", "from": "瞭", "to": "了", "after": "中南海的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1394.69, "pos": 7, "before": "過去的波", "from": "安", "to": "灣", "after": "危機差不", "source": "llm:qwen/qwen3.8-27b", "note": "波安危機→波灣危機 (term)"}
 {"start": 1725.06, "pos": 2, "before": "被動", "from": "原", "to": "元", "after": "件也就差", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 1834.86, "pos": 12, "before": "人在買的", "from": "季家", "to": "技嘉", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "季家→技嘉"}
@@ -36,6 +37,7 @@
 {"start": 2505.4, "pos": 2, "before": "感謝", "from": "古埃", "to": "股癌", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2515.32, "pos": 1, "before": "祝", "from": "古埃", "to": "股癌", "after": "天天順風", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2635.93, "pos": 22, "before": "n他賣的", "from": "Fuji Ryoki", "to": "Fujiiryoki", "after": ",", "source": "git:bc19257"}
+{"start": 2635.93, "pos": 2, "before": "是在", "from": "Johnson & Johnson", "to": "喬山", "after": "他賣的F", "source": "review", "note": "tier1b: Johnson Health Tech Fujiiryoki"}
 {"start": 2639.09, "pos": 4, "before": "富士醫療", "from": "系", "to": "器", "after": "，", "source": "git:bc19257"}
 {"start": 2745.61, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2792.01, "pos": 4, "before": "回答留言", "from": "矮矮", "to": "癌癌", "after": "有較高的", "source": "git:bc19257"}

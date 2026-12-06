@@ -14,8 +14,12 @@
 {"start": 949.78, "pos": 14, "before": " IC ", "from": "災阪", "to": "載板", "after": "三雄嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "災阪→載板; 災阪三雄→載板三雄"}
 {"start": 1005.22, "pos": 11, "before": "去做一些", "from": "封孔", "to": "風控", "after": "的做法，", "source": "qwen:qwen/qwen3.8-27b", "note": "封孔→風控"}
 {"start": 1017.86, "pos": 0, "before": "", "from": "BRAKAM", "to": "Broadcom", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKAM→Broadcom"}
+{"start": 1022.02, "pos": 8, "before": "有鎖著 ", "from": "TrainStop", "to": "Trailing Stop", "after": " 在那邊", "source": "review", "note": "tier1c: Trailing Stop"}
+{"start": 1024.36, "pos": 4, "before": "之後的 ", "from": "TrainStop", "to": "Trailing Stop", "after": " 不是所", "source": "review", "note": "tier1c: Trailing Stop"}
+{"start": 1027.76, "pos": 3, "before": "我的 ", "from": "TrainStop", "to": "Trailing Stop", "after": " 可能有", "source": "review", "note": "tier1c: Trailing Stop"}
 {"start": 1076.16, "pos": 0, "before": "", "from": "CPU", "to": "CPO", "after": " 相關類", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1159.76, "pos": 17, "before": "ock ", "from": "Review", "to": "Repurchase", "after": ",", "source": "git:a4277a0"}
+{"start": 1501.51, "pos": 11, "before": "不可以吃", "from": "金子", "to": "精緻", "after": "澱粉，", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
 {"start": 1593.02, "pos": 1, "before": "是", "from": "建", "to": "健", "after": "策 智邦", "source": "qwen:qwen/qwen3.8-27b", "note": "奇鴻→奇鋐; 建策→健策"}
 {"start": 1593.02, "pos": 8, "before": "智邦 奇", "from": "鴻", "to": "鋐", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "奇鴻→奇鋐; 建策→健策"}
 {"start": 1610.34, "pos": 0, "before": "", "from": "建", "to": "健", "after": "策的話", "source": "qwen:qwen/qwen3.8-27b", "note": "建策→健策"}
@@ -29,12 +33,14 @@
 {"start": 2078.51, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2083.47, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2085.83, "pos": 3, "before": "也希望", "from": "挨", "to": "癌", "after": "大用", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2465.76, "pos": 0, "before": "", "from": "LION NELL", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2524.12, "pos": 7, "before": "能睡前聽", "from": "古來", "to": "股癌", "after": "的關係", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2535.16, "pos": 0, "before": "", "from": "LORA", "to": "Noah", "after": "在臺前拿", "source": "git:a4277a0"}
 {"start": 2568.54, "pos": 0, "before": "", "from": "LORA", "to": "Noah", "after": "拿著麥克", "source": "git:a4277a0"}
 {"start": 2604.31, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2614.67, "pos": 1, "before": "嗨", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2620.43, "pos": 4, "before": "很榮幸跟", "from": "挨", "to": "癌", "after": "大是同年", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2671.26, "pos": 7, "before": "是我在網", "from": "絡", "to": "路", "after": "上看到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2877.38, "pos": 3, "before": "聽聽果", "from": "來", "to": "癌", "after": "大的建議", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2920.82, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2922.0, "pos": 1, "before": "我", "from": "骨骸", "to": "股癌", "after": "已經第四", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}

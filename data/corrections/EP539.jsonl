@@ -3,14 +3,20 @@
 {"start": 266.38, "pos": 5, "before": "在那一條", "from": "VR", "to": "Via", "after": ",", "source": "git:a4277a0"}
 {"start": 882.38, "pos": 6, "before": "多人在轉", "from": "Raters", "to": "Reuters", "after": "的那一篇", "source": "git:a4277a0"}
 {"start": 923.28, "pos": 4, "before": "然後現在", "from": "Raters", "to": "Reuters", "after": "又把這個", "source": "qwen:qwen/qwen3.8-27b", "note": "Raters→Reuters"}
+{"start": 923.28, "pos": 16, "before": "把這個報", "from": "道", "to": "導", "after": "再一次的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1625.94, "pos": 2, "before": "地位", "from": "挨", "to": "癌", "after": "大擔擔大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1696.92, "pos": 0, "before": "", "from": "Stan Lee", "to": "Stanley", "after": " Dru", "source": "git:a4277a0"}
 {"start": 1774.32, "pos": 0, "before": "", "from": "Bondi怪獸腦花貝", "to": "Vaundy《怪獣の花唄》", "after": "，", "source": "git:a4277a0"}
 {"start": 1788.4, "pos": 3, "before": "那這個", "from": "Bondi", "to": "Vaundy", "after": ",", "source": "git:a4277a0"}
 {"start": 1805.98, "pos": 0, "before": "", "from": "著是金飛", "to": "昨是今非", "after": "的美國，", "source": "git:a4277a0"}
+{"start": 2010.72, "pos": 5, "before": "是如果是", "from": "隻", "to": "只", "after": "看這個環", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2165.65, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大低階的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2199.17, "pos": 9, "before": "自己在做", "from": "儲", "to": "處", "after": "置股的朋", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 2308.19, "pos": 11, "before": "上限去做", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 2603.6, "pos": 10, "before": "丟一個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2609.92, "pos": 11, "before": "1億的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2661.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號復讀牛", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2921.61, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號去年切", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2924.45, "pos": 4, "before": "現在跌到", "from": "初始", "to": "吃屎", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "初始→吃屎 (term)"}
 {"start": 2927.15, "pos": 6, "before": "該是切入", "from": "AOI", "to": "AAOI", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "AOI→AAOI (company)"}
 {"start": 2965.41, "pos": 12, "before": "會去講說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:a4277a0"}

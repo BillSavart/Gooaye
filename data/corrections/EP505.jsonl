@@ -5,9 +5,11 @@
 {"start": 69.6, "pos": 5, "before": "了含一顆", "from": "Quby", "to": "Qubii", "after": " Pow", "source": "git:a4277a0"}
 {"start": 71.5, "pos": 4, "before": "也搭配了", "from": "Mecta", "to": "Maktar", "after": "另外一款", "source": "git:a4277a0"}
 {"start": 81.82, "pos": 5, "before": "內備份用", "from": "Quby", "to": "Qubii", "after": " Pow", "source": "git:a4277a0"}
+{"start": 86.62, "pos": 5, "before": "次要透過", "from": "國外", "to": "股癌", "after": "的連結即", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 586.26, "pos": 7, "before": "一些小鬼", "from": "谷", "to": "股", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 876.85, "pos": 4, "before": "我選擇了", "from": "Centure", "to": "Accenture", "after": "", "source": "git:a4277a0"}
 {"start": 878.01, "pos": 0, "before": "", "from": "Centure", "to": "Accenture", "after": "其實表現", "source": "git:a4277a0"}
+{"start": 1073.39, "pos": 4, "before": "就這些軟", "from": "件", "to": "體", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1283.05, "pos": 6, "before": "在炒一些", "from": "BPU", "to": "BBU", "after": "股", "source": "llm:qwen/qwen3.8-27b", "note": "BPU→BBU (term)"}
 {"start": 1284.01, "pos": 2, "before": "那個", "from": "BPU", "to": "BBU", "after": "股就是大", "source": "llm:qwen/qwen3.8-27b", "note": "BPU→BBU (term)"}
 {"start": 1350.59, "pos": 4, "before": "然後什麼", "from": "偽", "to": "緯", "after": "創", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -22,6 +24,7 @@
 {"start": 1699.74, "pos": 0, "before": "", "from": "COW跟", "to": "CoW 與", "after": "", "source": "git:a4277a0"}
 {"start": 1701.4, "pos": 0, "before": "", "from": "SOW", "to": "SoW", "after": "去做進來", "source": "git:a4277a0"}
 {"start": 1714.66, "pos": 2, "before": "玻璃", "from": "機", "to": "基", "after": "板吧", "source": "qwen:qwen/qwen3.8-27b", "note": "玻璃機板→玻璃基板"}
+{"start": 1817.44, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號老蟹是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1825.3, "pos": 1, "before": "你", "from": "每", "to": "美", "after": "股持股大", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1862.52, "pos": 2, "before": "歡迎", "from": "愛", "to": "癌", "after": "大麗玲紐", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1864.54, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大五星吹", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

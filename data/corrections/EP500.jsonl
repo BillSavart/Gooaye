@@ -5,6 +5,7 @@
 {"start": 824.72, "pos": 11, "before": "年相關的", "from": "頭", "to": "投", "after": "片量，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1601.16, "pos": 15, "before": "ck去轉", "from": "營", "to": "盈", "after": "，", "source": "git:bc19257"}
 {"start": 1735.56, "pos": 2, "before": "廣大", "from": "iPhone", "to": "癌粉", "after": "點紐約地", "source": "git:bc19257"}
+{"start": 2212.09, "pos": 2, "before": "都會", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2248.33, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2269.65, "pos": 3, "before": "那也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2601.16, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -13,5 +14,6 @@
 {"start": 2637.76, "pos": 5, "before": "買進一口", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2640.5, "pos": 2, "before": "一口", "from": "臺子旗", "to": "台指期", "after": "嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2644.12, "pos": 8, "before": "動性的謝", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2918.24, "pos": 0, "before": "", "from": "Saporo", "to": "Sapporo", "after": " Bee", "source": "review", "note": "tier1c: Sapporo Beer"}
 {"start": 3239.35, "pos": 3, "before": "因為像", "from": "呂蘇葉", "to": "旅宿業", "after": "也是這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}
 {"start": 3248.25, "pos": 5, "before": "們看這個", "from": "呂蘇葉", "to": "旅宿業", "after": "黃牛", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}

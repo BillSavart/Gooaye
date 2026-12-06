@@ -22,6 +22,7 @@
 {"start": 2405.37, "pos": 4, "before": "下面這個", "from": "柏佑", "to": "博幼", "after": "客服小書", "source": "llm:qwen/qwen3.8-27b", "note": "柏佑→博幼 (proper_noun)"}
 {"start": 2431.51, "pos": 0, "before": "", "from": "柏佑", "to": "博幼", "after": "基金公司", "source": "llm:qwen/qwen3.8-27b", "note": "柏佑→博幼 (company)"}
 {"start": 2437.27, "pos": 1, "before": "而", "from": "柏佑", "to": "博幼", "after": "基金會就", "source": "llm:qwen/qwen3.8-27b", "note": "柏佑→博幼 (company)"}
+{"start": 2443.27, "pos": 9, "before": "定良好的", "from": "因素", "to": "英數", "after": "基礎，", "source": "review", "note": "tier1b: English & math"}
 {"start": 2606.36, "pos": 1, "before": "住", "from": "愛", "to": "癌", "after": "大全家幸", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2607.8, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "好可愛，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2608.38, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大家講髒", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -1,5 +1,6 @@
 {"start": 17.02, "pos": 14, "before": "年瑞典老", "from": "項目", "to": "橡木", "after": "打造的小", "source": "llm:qwen/qwen3.8-27b", "note": "老項目→老橡木 (term)"}
 {"start": 23.18, "pos": 3, "before": "主打款", "from": "Granteer", "to": "Grönt Te", "after": "綠茶嚴選", "source": "llm:qwen/qwen3.8-27b", "note": "Granteer→Grönt Te (company)"}
+{"start": 23.18, "pos": 29, "before": "煎茶、香", "from": "蚌貝", "to": "棒焙", "after": "茶、八女", "source": "review", "note": "tier1b: Mackmyra Gront Te tea"}
 {"start": 30.08, "pos": 22, "before": "本綠茶在", "from": "香", "to": "橡", "after": "木桶裡面", "source": "llm:qwen/qwen3.8-27b", "note": "香木桶→橡木桶 (term); 潤潼→潤桶 (term)"}
 {"start": 30.08, "pos": 30, "before": "面進行潤", "from": "潼", "to": "桶", "after": "後成熟，", "source": "llm:qwen/qwen3.8-27b", "note": "香木桶→橡木桶 (term); 潤潼→潤桶 (term)"}
 {"start": 66.26, "pos": 25, "before": "跟芬蘭的", "from": "4KIND", "to": "Fourkind", "after": "認知服務", "source": "git:bc19257"}

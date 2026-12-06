@@ -1,4 +1,6 @@
 {"start": 44.52, "pos": 22, "before": "曬，畢竟", "from": "CPU", "to": "CPO", "after": "漲停不一", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 75.84, "pos": 10, "before": "癌專屬的", "from": "鏈接", "to": "連結", "after": "輸入我們", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 232.46, "pos": 2, "before": "知道", "from": "里", "to": "裡", "after": "面有什麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 404.14, "pos": 6, "before": "一個什麼", "from": "Montbrave", "to": "Mount Brave", "after": ",", "source": "git:d43172a"}
 {"start": 413.38, "pos": 12, "before": "的是一個", "from": "Harland", "to": "Harlan", "after": ",", "source": "git:d43172a"}
 {"start": 421.06, "pos": 12, "before": "Cask", "from": "二散", "to": " 23", "after": "，", "source": "git:d43172a"}
@@ -10,6 +12,7 @@
 {"start": 567.34, "pos": 8, "before": "搭一點呃", "from": "Carbonate", "to": "Cabernet", "after": " Sau", "source": "git:d43172a"}
 {"start": 596.92, "pos": 8, "before": "一個叫做", "from": "Familmas", "to": "Famille Masse", "after": ",", "source": "git:d43172a"}
 {"start": 608.84, "pos": 4, "before": "總之你用", "from": "Familmas", "to": "Famille Masse", "after": "應該就可", "source": "git:d43172a"}
+{"start": 612.0, "pos": 0, "before": "", "from": "Borgone", "to": "Bourgogne", "after": " Cha", "source": "review", "note": "tier1c: Bourgogne"}
 {"start": 684.86, "pos": 6, "before": "後一個是", "from": "Matoa", "to": "Matua", "after": " Sau", "source": "git:d43172a"}
 {"start": 837.42, "pos": 2, "before": "去搞", "from": "Payantier", "to": "Palantir", "after": ",", "source": "git:d43172a"}
 {"start": 855.44, "pos": 18, "before": "egos", "from": "比歐皇", "to": " Bill Hwang", "after": "，", "source": "git:d43172a"}
@@ -29,7 +32,10 @@
 {"start": 1306.64, "pos": 5, "before": "為它那個", "from": "駕", "to": "稼", "after": "動率就是", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1391.02, "pos": 9, "before": "些成熟製", "from": "成", "to": "程", "after": "的廠房，", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
 {"start": 1392.7, "pos": 5, "before": "是後段的", "from": "風車", "to": "封測", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "風車→封測"}
+{"start": 1647.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有現", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1752.08, "pos": 8, "before": "辦了一個", "from": "賬", "to": "帳", "after": "戶嘛，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1758.38, "pos": 3, "before": "然後讓", "from": "秋口", "to": "Choco", "after": "可以跑，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1760.52, "pos": 7, "before": "不然這個", "from": "賬", "to": "帳", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2165.23, "pos": 4, "before": "SK海力", "from": "是", "to": "士", "after": "8月要在", "source": "qwen:qwen/qwen3.8-27b", "note": "力是→力士"}
 {"start": 2168.27, "pos": 3, "before": "你認為", "from": "傑瑪", "to": "加碼", "after": "美光配置", "source": "git:d43172a"}
 {"start": 2176.57, "pos": 7, "before": "光有一些", "from": "報紙", "to": "部位", "after": "這樣的，", "source": "git:d43172a"}

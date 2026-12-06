@@ -1,7 +1,9 @@
+{"start": 60.28, "pos": 38, "before": "的折扣碼", "from": "GOOAY1666", "to": "GOOAYE666", "after": "，直接限", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 142.08, "pos": 114, "before": "子有在打", "from": "Astrobar", "to": "Astro Bot", "after": "，所以他", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar→Astro Bot"}
 {"start": 142.08, "pos": 140, "before": "的兒子玩", "from": "Astrobar", "to": "Astro Bot", "after": "，就他兒", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar→Astro Bot"}
 {"start": 357.54, "pos": 3, "before": "問那個", "from": "CheckGP", "to": "ChatGPT", "after": "的手法回", "source": "git:d43172a"}
 {"start": 773.21, "pos": 11, "before": "像是那個", "from": "Pantheon", "to": "Palantir", "after": "的Boo", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
+{"start": 972.15, "pos": 0, "before": "", "from": "那當時跟大家講的一個說法，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1005.27, "pos": 16, "before": "大家聊到", "from": "微", "to": "緯", "after": "創的故事", "source": "git:d43172a"}
 {"start": 1008.75, "pos": 2, "before": "就是", "from": "微創蝦", "to": "緯創", "after": "跟鴻海集", "source": "git:d43172a"}
 {"start": 1034.99, "pos": 14, "before": "演像之前", "from": "GBE", "to": "GB200", "after": "會有的D", "source": "llm:qwen/qwen3.8-27b", "note": "GBE→GB200 (term)"}
@@ -17,12 +19,17 @@
 {"start": 1608.24, "pos": 11, "before": "會聚焦在", "from": "COWAS L", "to": "CoWoS-L", "after": ",", "source": "git:d43172a"}
 {"start": 1610.56, "pos": 3, "before": "而不是", "from": "COWAS S", "to": "CoWoS-S", "after": ",", "source": "git:d43172a"}
 {"start": 1611.66, "pos": 10, "before": "給其他的", "from": "瘋狂", "to": "封裝", "after": "廠去做，", "source": "git:d43172a"}
+{"start": 1669.53, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號嘴砲仔", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1682.79, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號是在哭", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1815.66, "pos": 6, "before": "蔡姬來報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1865.91, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "在11月", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1877.45, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "給我一個", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1881.51, "pos": 5, "before": "最後祝福", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2041.44, "pos": 6, "before": "per ", "from": "Psycho", "to": "Cycle", "after": "之類的，", "source": "git:d43172a"}
 {"start": 2045.4, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大玩，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2053.76, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號40集", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2064.4, "pos": 5, "before": "為考量到", "from": "挨", "to": "癌", "after": "大會看畫", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2066.76, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號動畫是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2068.4, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2070.26, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2235.34, "pos": 7, "before": "直整天吃", "from": "甜筍", "to": "停損", "after": "嘛，", "source": "git:d43172a"}

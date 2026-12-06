@@ -26,6 +26,7 @@
 {"start": 1076.02, "pos": 2, "before": "像是", "from": "奇仰", "to": "其陽", "after": "，", "source": "git:bc19257"}
 {"start": 1211.8, "pos": 17, "before": "ndry", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1371.67, "pos": 13, "before": "個有效的", "from": "斬貨", "to": "戰果", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "斬貨→戰果 (term)"}
+{"start": 1381.91, "pos": 3, "before": "也證明", "from": "瞭", "to": "了", "after": "其實整體", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1391.59, "pos": 5, "before": "下來就等", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1392.77, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "二月多會", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1409.29, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -37,8 +38,10 @@
 {"start": 1726.73, "pos": 7, "before": "是說熟悉", "from": "臺子", "to": "台指", "after": "期之後的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1733.53, "pos": 8, "before": "開始去做", "from": "臺子", "to": "台指", "after": "期的無限", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1756.85, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期我開個", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2084.64, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號利息1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2120.94, "pos": 2, "before": "還請", "from": "來", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2121.8, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家今年", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2200.12, "pos": 2, "before": "直接", "from": "掛", "to": "括", "after": "號說，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2295.16, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2300.8, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大指點迷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2302.76, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大推薦窮", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -52,4 +55,5 @@
 {"start": 2423.6, "pos": 7, "before": "到的遊戲", "from": "網", "to": "王", "after": "卡就是這", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2624.05, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大的新年", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2655.53, "pos": 2, "before": "皇家", "from": "戲頓", "to": "矽盾", "after": "國家隊，", "source": "git:bc19257"}
+{"start": 2671.65, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我幫你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2763.22, "pos": 6, "before": "這個改成", "from": "戲", "to": "矽", "after": "盾，", "source": "git:bc19257"}

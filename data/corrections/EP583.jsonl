@@ -10,6 +10,7 @@
 {"start": 241.13, "pos": 18, "before": "ends", "from": "", "to": ",", "after": " and", "source": "git:a4277a0"}
 {"start": 241.13, "pos": 24, "before": "and ", "from": "Foo", "to": "Fools", "after": "", "source": "git:a4277a0"}
 {"start": 461.07, "pos": 4, "before": "然後我懂", "from": "刺激", "to": "次級", "after": "市場的股", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
+{"start": 478.01, "pos": 0, "before": "", "from": "然後可能也會在過程中會遇到很多的挫折", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 886.48, "pos": 13, "before": "戲的紅眼", "from": "鹿", "to": "露", "after": "比", "source": "git:a4277a0"}
 {"start": 900.5, "pos": 7, "before": "個團隊本", "from": "期", "to": "氣", "after": "遊戲的N", "source": "llm:qwen/qwen3.8-27b", "note": "本期遊戲→本氣遊戲 (company)"}
 {"start": 1319.24, "pos": 9, "before": "有聊到像", "from": "Andrew", "to": "Anduril", "after": "來台灣之", "source": "git:a4277a0"}
@@ -26,6 +27,7 @@
 {"start": 1602.36, "pos": 0, "before": "", "from": "Socam", "to": "SOCAMM", "after": "開始出來", "source": "git:a4277a0"}
 {"start": 1657.22, "pos": 13, "before": "一點的回", "from": "答", "to": "檔", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1715.62, "pos": 2, "before": "使用", "from": "付", "to": "複", "after": "委託選擇", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 1719.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號海外券", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1784.44, "pos": 0, "before": "", "from": "沒值的", "to": "美指", "after": "期貨", "source": "git:a4277a0"}
 {"start": 1813.44, "pos": 2, "before": "或者", "from": "IBE", "to": "IB", "after": "", "source": "git:a4277a0"}
 {"start": 1821.53, "pos": 2, "before": "張榮", "from": "林", "to": "麟", "after": "突然逝世", "source": "git:a4277a0"}
@@ -45,6 +47,8 @@
 {"start": 2551.97, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2565.95, "pos": 5, "before": "的很謝謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2567.75, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大育兒", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2653.33, "pos": 9, "before": "work", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2663.23, "pos": 11, "before": "另外一個", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2714.17, "pos": 3, "before": "你提到", "from": "Estera", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 2726.57, "pos": 8, "before": "以去叫板", "from": "撥", "to": "博", "after": "通", "source": "qwen:qwen/qwen3.8-27b", "note": "撥通→博通"}
 {"start": 2745.47, "pos": 2, "before": "它的", "from": "頭", "to": "投", "after": "片的數字", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}

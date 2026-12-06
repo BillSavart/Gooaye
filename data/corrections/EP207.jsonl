@@ -1,8 +1,14 @@
+{"start": 12.79, "pos": 8, "before": "士更發明", "from": "瞭", "to": "了", "after": "全球第一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 63.87, "pos": 6, "before": "就是我們", "from": "國外", "to": "股癌", "after": "的專屬折", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 191.75, "pos": 1, "before": "說", "from": "乾", "to": "幹", "after": "你今天花", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 360.59, "pos": 3, "before": "想要解", "from": "職", "to": "質", "after": "，", "source": "git:bc19257"}
 {"start": 361.27, "pos": 7, "before": "不給我解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
 {"start": 392.93, "pos": 7, "before": "不給我解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
 {"start": 980.67, "pos": 18, "before": "的台灣大", "from": "全職", "to": "權值", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 986.29, "pos": 5, "before": "完台積電", "from": "臺", "to": "台", "after": "積噴，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 987.53, "pos": 8, "before": "什麼發哥", "from": "臺", "to": "台", "after": "積主力那", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1128.51, "pos": 1, "before": "像", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
+{"start": 1234.39, "pos": 3, "before": "蠻多家", "from": "髮", "to": "法", "after": "人以及台", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1319.01, "pos": 10, "before": "到更多的", "from": "WiFi", "to": "wafer", "after": "這樣，", "source": "git:bc19257"}
 {"start": 1632.53, "pos": 7, "before": "無情辣定", "from": "毛", "to": "錨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨; 定毛，→定錨，"}
 {"start": 1655.43, "pos": 7, "before": "的這個定", "from": "毛", "to": "錨", "after": "跟毛大，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
@@ -14,6 +20,7 @@
 {"start": 1696.2, "pos": 0, "before": "", "from": "臺光店", "to": "台光電", "after": "拉一根馬", "source": "qwen:qwen/qwen3.8-27b", "note": "臺光店→台光電"}
 {"start": 1748.16, "pos": 5, "before": "五星吹捧", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1986.49, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1991.67, "pos": 13, "before": "買了9張", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2011.05, "pos": 11, "before": "個人不是", "from": "在意", "to": "債", "after": "的信奉者", "source": "git:bc19257"}
 {"start": 2013.29, "pos": 9, "before": "去挑戰股", "from": "災", "to": "債", "after": "配置這件", "source": "git:bc19257"}
 {"start": 2184.62, "pos": 10, "before": "是有人肥", "from": "瘦子", "to": "手指", "after": "或什麼，", "source": "git:bc19257"}
@@ -24,4 +31,5 @@
 {"start": 2260.62, "pos": 0, "before": "", "from": "秋口2022", "to": "Choco2022", "after": "繼續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2476.5, "pos": 1, "before": "那", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2519.28, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
+{"start": 2577.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號英文沒", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2659.52, "pos": 10, "before": "關鍵意見", "from": "理想", "to": "領袖", "after": "要講什麼", "source": "git:bc19257"}

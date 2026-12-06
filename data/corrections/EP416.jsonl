@@ -13,6 +13,8 @@
 {"start": 503.12, "pos": 10, "before": "該是在做", "from": "CoreOS", "to": "CoWoS", "after": "的後段，", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS; CoreOS的→CoWoS的"}
 {"start": 513.86, "pos": 16, "before": "啦，像是", "from": "Tranium", "to": "Trainium", "after": "跟Inf", "source": "git:bc19257"}
 {"start": 513.86, "pos": 40, "before": "AWS、", "from": "Anaprena", "to": "Annapurna Labs", "after": "晶片", "source": "git:bc19257"}
+{"start": 575.92, "pos": 6, "before": "都會抓是", "from": "LCHIP", "to": "Alchip", "after": "", "source": "review", "note": "tier1c: Alchip 3661"}
+{"start": 577.6, "pos": 13, "before": "GUC ", "from": "LCHIP", "to": "Alchip", "after": "，然後跟", "source": "review", "note": "tier1c: Alchip 3661"}
 {"start": 646.5, "pos": 7, "before": "要就兩家", "from": "Marvel", "to": "Marvell", "after": "跟", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 673.16, "pos": 47, "before": "可能就是", "from": "Lchip", "to": "Alchip", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 714.24, "pos": 46, "before": "那到底是", "from": "Lchip", "to": "Alchip", "after": "還是Me", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
@@ -23,6 +25,7 @@
 {"start": 768.48, "pos": 4, "before": "那在整個", "from": "Cowas", "to": "CoWoS", "after": "的成長佔", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 781.54, "pos": 12, "before": "MD，賽", "from": "林斯", "to": "靈思", "after": "，然後跟", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思; 賽林斯→賽靈思"}
 {"start": 1661.3, "pos": 0, "before": "", "from": "Glock", "to": "Grok", "after": "就是在X", "source": "git:bc19257"}
+{"start": 1681.82, "pos": 8, "before": "是變聰明", "from": "瞭", "to": "了", "after": "嘛對不對", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1733.28, "pos": 42, "before": "微帶一下", "from": "AGE", "to": "Edge", "after": "，那反正", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 2148.34, "pos": 22, "before": "請問小鬼", "from": "谷", "to": "股", "after": "是怎麼找", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2194.78, "pos": 7, "before": "講說小鬼", "from": "谷", "to": "股", "after": "怎麼找的", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}

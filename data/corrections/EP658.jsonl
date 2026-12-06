@@ -1,8 +1,11 @@
 {"start": 68.88, "pos": 16, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 68.88, "pos": 47, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 277.5, "pos": 50, "before": "類似心理", "from": "賬", "to": "帳", "after": "戶的心態", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 706.5, "pos": 73, "before": "喜歡像是", "from": "Enthropic", "to": "Anthropic", "after": "的，但他", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
 {"start": 786.36, "pos": 207, "before": "後看這個", "from": "Cloud", "to": "Claude", "after": "怎麼樣去", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1000.65, "pos": 133, "before": "最近看到", "from": "Alessian", "to": "Atlassian", "after": "的財報，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
+{"start": 1034.23, "pos": 56, "before": "像是那個", "from": "OEM", "to": "All-In", "after": " Pod", "source": "review", "note": "tier1b: All-In Podcast"}
+{"start": 1034.23, "pos": 88, "before": "典的那個", "from": "Navo", "to": "Naval", "after": "，那他過", "source": "review", "note": "tier1b: Naval Ravikant"}
 {"start": 1135.41, "pos": 1, "before": "那", "from": "Alessian", "to": "Atlassian", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
 {"start": 1140.01, "pos": 13, "before": "面跟那個", "from": "Check", "to": "Chegg", "after": "一樣，", "source": "llm:qwen/qwen3.8-27b", "note": "Check→Chegg (company)"}
 {"start": 1146.07, "pos": 2, "before": "或是", "from": "CrossTrack", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
@@ -16,8 +19,11 @@
 {"start": 1420.97, "pos": 3, "before": "或者說", "from": "CrossTrial", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1421.73, "pos": 8, "before": "像前面的", "from": "Enthropic", "to": "Anthropic", "after": "的產品發", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
 {"start": 1606.61, "pos": 9, "before": "進封裝的", "from": "COWAS", "to": "CoWoS", "after": "這邊呢，", "source": "git:d43172a"}
+{"start": 1626.7, "pos": 10, "before": "tel的", "from": "Inmib", "to": "EMIB", "after": "那邊去做", "source": "review", "note": "tier1b: Intel EMIB packaging"}
+{"start": 1628.58, "pos": 9, "before": "會討論到", "from": "Inmib", "to": "EMIB", "after": "的良率到", "source": "review", "note": "tier1b: Intel EMIB packaging"}
 {"start": 1653.78, "pos": 15, "before": "想要留在", "from": "CoreOS", "to": "CoWoS", "after": "或者說C", "source": "git:d43172a"}
 {"start": 1653.78, "pos": 23, "before": "S或者說", "from": "CorePulse", "to": "CoPoS", "after": "裡面去做", "source": "git:d43172a"}
+{"start": 1738.46, "pos": 5, "before": "位就是前", "from": "臺", "to": "台", "after": "積的高層", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1750.98, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的挑戰，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1752.74, "pos": 29, "before": "會威脅到", "from": "揮打", "to": "輝達", "after": "嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達"}
 {"start": 1757.4, "pos": 2, "before": "感謝", "from": "蒙公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}

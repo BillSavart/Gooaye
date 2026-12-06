@@ -1,5 +1,7 @@
 {"start": 0.0, "pos": 42, "before": "gle ", "from": "Mold", "to": "Malt", "after": " Whi", "source": "llm:qwen/qwen3.8-27b", "note": "Mold→Malt (term)"}
+{"start": 151.5, "pos": 7, "before": "期就是在", "from": "第一", "to": "低", "after": "檔那邊震", "source": "review", "note": "tier1b: low range"}
 {"start": 186.21, "pos": 2, "before": "然後", "from": "金", "to": "京", "after": "站好像有", "source": "git:bc19257"}
+{"start": 484.09, "pos": 15, "before": "ETF ", "from": "IVVVOO ", "to": "IVV、VOO、", "after": "SPY為", "source": "review", "note": "tier1c: ETF tickers"}
 {"start": 1044.96, "pos": 13, "before": "還有持續", "from": "的路徑", "to": "入金", "after": "。", "source": "git:bc19257"}
 {"start": 1461.82, "pos": 2, "before": "分批", "from": "抽差", "to": "操作", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "分批抽差→分批操作 (term)"}
 {"start": 1508.32, "pos": 10, "before": "in環球", "from": "金", "to": "晶", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}

@@ -1,16 +1,19 @@
 {"start": 25.1, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:bc19257"}
 {"start": 25.1, "pos": 49, "before": "，甚至是", "from": "桃園宴", "to": "討人厭", "after": "的彈珠式", "source": "git:bc19257"}
 {"start": 25.1, "pos": 54, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "git:bc19257"}
+{"start": 42.86, "pos": 44, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 128.04, "pos": 35, "before": "去吃一個", "from": "二次", "to": "俄式", "after": "料理，他", "source": "git:bc19257"}
 {"start": 128.04, "pos": 47, "before": "現在看到", "from": "二次", "to": "俄式", "after": "料理我就", "source": "git:bc19257"}
 {"start": 136.78, "pos": 8, "before": "ing ", "from": "Smedana", "to": "Smetana", "after": "，什麼東", "source": "git:bc19257"}
 {"start": 136.78, "pos": 22, "before": "東西都加", "from": "Smedana", "to": "Smetana", "after": "，幹你娘", "source": "git:bc19257"}
 {"start": 136.78, "pos": 42, "before": "裡面他媽", "from": "Smedana", "to": "Smetana", "after": "塞爆。", "source": "git:bc19257"}
+{"start": 364.54, "pos": 16, "before": "家和萬事", "from": "心", "to": "興", "after": "就是互相", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 522.54, "pos": 0, "before": "", "from": "Princepe", "to": "Principe", "after": " di ", "source": "llm:qwen/qwen3.8-27b", "note": "Princepe→Principe (proper_noun)"}
 {"start": 642.49, "pos": 12, "before": "後面要被", "from": "揮打", "to": "輝達", "after": "的GB2", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 653.69, "pos": 15, "before": "博通像是", "from": "Marvel", "to": "Marvell", "after": "，其實在", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 770.69, "pos": 25, "before": "去養一個", "from": "惡工", "to": "二供", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供; 惡工，→二供，"}
 {"start": 777.25, "pos": 10, "before": "帶光這邊", "from": "頭", "to": "投", "after": "片也是嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 777.25, "pos": 25, "before": "東西都在", "from": "臺", "to": "台", "after": "積這邊做", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 824.95, "pos": 3, "before": "就說啊", "from": "回答", "to": "輝達", "after": "不行了，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 836.97, "pos": 10, "before": "就是他被", "from": "回答", "to": "輝達", "after": "競爭掉，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 873.79, "pos": 8, "before": "前面提到", "from": "CCR", "to": "CCL", "after": "的競爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "CCR→CCL"}
@@ -26,6 +29,7 @@
 {"start": 1621.91, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "洗的風險", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1638.17, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "洗就是全", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2156.94, "pos": 3, "before": "想請問", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2160.5, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2160.78, "pos": 0, "before": "", "from": "維銀", "to": "緯穎", "after": "廣達和品", "source": "qwen:qwen/qwen3.8-27b", "note": "維銀→緯穎"}
 {"start": 2162.72, "pos": 0, "before": "", "from": "DAO", "to": "Dell", "after": "跟SMC", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
 {"start": 2209.2, "pos": 3, "before": "老公愛", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -34,6 +38,8 @@
 {"start": 2230.11, "pos": 10, "before": "掛嘴邊的", "from": "挨", "to": "癌", "after": "大說挨大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2230.11, "pos": 13, "before": "的癌大說", "from": "挨", "to": "癌", "after": "大說，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2436.73, "pos": 0, "before": "", "from": "Kyropractor", "to": "Chiropractor", "after": "的股票嘛", "source": "git:bc19257"}
+{"start": 2670.76, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2681.38, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2884.62, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": " 202", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2887.16, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "會開始研", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 2983.43, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

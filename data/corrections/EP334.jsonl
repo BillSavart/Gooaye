@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 21, "before": "由台灣拜", "from": "爾", "to": "耳", "after": "拜維加贊", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
+{"start": 53.0, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "聽眾點擊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 243.68, "pos": 35, "before": "我自己在", "from": "刺激", "to": "次級", "after": "市場做就", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 603.25, "pos": 3, "before": "就這個", "from": "Kulitho", "to": "cuLitho", "after": "的部分，", "source": "git:bc19257"}
 {"start": 634.53, "pos": 4, "before": "甚至是光", "from": "照", "to": "罩", "after": "生產機臺", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
@@ -19,6 +20,7 @@
 {"start": 916.6, "pos": 6, "before": "40倍光", "from": "照", "to": "罩", "after": "5倍的話", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 931.52, "pos": 6, "before": "的可以光", "from": "照", "to": "罩", "after": "多5倍，", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1387.39, "pos": 4, "before": "今年第一", "from": "屆", "to": "季", "after": "表現就是", "source": "git:bc19257"}
+{"start": 1390.27, "pos": 3, "before": "甚至是", "from": "隻", "to": "只", "after": "差一點，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1462.24, "pos": 19, "before": "nch的", "from": "Majority", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
 {"start": 1477.5, "pos": 2, "before": "但是", "from": "複雜", "to": "富達", "after": "去對這些", "source": "git:bc19257"}
 {"start": 1559.1, "pos": 3, "before": "一樣是", "from": "複雜", "to": "富達", "after": "的統計，", "source": "git:bc19257"}

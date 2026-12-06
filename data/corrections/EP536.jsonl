@@ -17,8 +17,10 @@
 {"start": 990.18, "pos": 11, "before": "ngs ", "from": "Code", "to": "Call", "after": "的一些說", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1140.94, "pos": 12, "before": "一定都是", "from": "最愛3點", "to": "買在山頂", "after": "的人，", "source": "git:a4277a0"}
 {"start": 1152.76, "pos": 11, "before": "部都是買", "from": "愛3點", "to": "在山頂", "after": "，", "source": "git:a4277a0"}
+{"start": 1584.67, "pos": 10, "before": "000塊", "from": "臺", "to": "台", "after": "積的時候", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1633.21, "pos": 4, "before": "這東西加", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 1689.75, "pos": 0, "before": "", "from": "Johan", "to": "Warren", "after": " Buf", "source": "git:a4277a0"}
+{"start": 1691.89, "pos": 6, "before": "經是有對", "from": "賬", "to": "帳", "after": "單直接擺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2128.69, "pos": 9, "before": "次冰島的", "from": "RECKY ADLER", "to": "Reykjadalur", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "RECKY ADLER→Reykjadalur (proper_noun)"}
 {"start": 2278.5, "pos": 11, "before": ".K. ", "from": "Grock", "to": "Grok", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grock→Grok; M.K. Grock→Grok"}
 {"start": 2280.12, "pos": 6, "before": "per ", "from": "Grock", "to": "Grok", "after": "的要價是", "source": "qwen:qwen/qwen3.8-27b", "note": "Grock→Grok"}
@@ -26,6 +28,18 @@
 {"start": 2312.96, "pos": 10, "before": "per ", "from": "Grock", "to": "Grok", "after": "要999", "source": "qwen:qwen/qwen3.8-27b", "note": "Grock→Grok"}
 {"start": 2316.2, "pos": 8, "before": "在使用的", "from": "Grock", "to": "Grok", "after": "就是，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grock→Grok"}
 {"start": 2358.66, "pos": 2, "before": "一片", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2374.34, "pos": 0, "before": "", "from": "生日快樂，", "to": "They're better than I do, believe me.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery (avg_logprob=-3.42)"}
+{"start": 2377.04, "pos": 0, "before": "", "from": "不熟ade你，", "to": "We're gonna have a big birthday party, so big, so huge.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2379.16, "pos": 0, "before": "", "from": "祝你想的生日快樂！", "to": "Everybody will show up.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2381.62, "pos": 0, "before": "", "from": "接下來我們 onion 3D bells", "to": "There's gonna be a tremendously big birthday party, and it's free.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2389.6, "pos": 0, "before": "", "from": "兩uuray!", "to": "The best part is it's free, it's gonna be paid by China.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2391.44, "pos": 0, "before": "", "from": "你要按時鐘點 undel gambles", "to": "OK，那下面一位，床的世界 3月3號新化王識賢生日快樂。", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2395.06, "pos": 0, "before": "", "from": "即時賠？?？", "to": "主委你好，想請你幫我用川普的聲音或是肌肉猛男的聲音，", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2397.34, "pos": 0, "before": "", "from": "好，", "to": "", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery (merged into adjacent)"}
+{"start": 2398.14, "pos": 0, "before": "", "from": "王嗣賢 Children's Day", "to": "祝福加入微軟陣線半年的凱登學長 a.k.a. 台南王識賢，", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2400.44, "pos": 0, "before": "", "from": "Ultimate Family Picture", "to": "a.k.a. 捷運的老爸，", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2403.18, "pos": 2, "before": "然後", "from": "再加", "to": "在家", "after": "拼個二寶", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2404.06, "pos": 9, "before": "羅績效大", "from": "報社", "to": "暴射", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 / Gooaye slang"}
 {"start": 2482.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大我好癢", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2483.38, "pos": 2, "before": "各位", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2495.34, "pos": 5, "before": "說他有吃", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -42,4 +56,5 @@
 {"start": 2848.98, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2854.32, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以幫", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2866.1, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大一家身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2899.76, "pos": 5, "before": "看蠻多報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2921.3, "pos": 4, "before": "開放中國", "from": "醫青", "to": "依親", "after": "", "source": "git:a4277a0"}

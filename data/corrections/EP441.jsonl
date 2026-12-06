@@ -17,6 +17,7 @@
 {"start": 545.61, "pos": 6, "before": "在之後的", "from": "CoreOS L", "to": "CoWoS-L", "after": "的封裝上", "source": "git:bc19257"}
 {"start": 692.53, "pos": 3, "before": "用它的", "from": "Bone", "to": "BOM ", "after": "表來看還", "source": "git:bc19257"}
 {"start": 694.89, "pos": 2, "before": "它的", "from": "Bone", "to": "BOM", "after": " Cos", "source": "git:bc19257"}
+{"start": 768.91, "pos": 3, "before": "他不是", "from": "隻", "to": "只", "after": "賣一些什", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 921.28, "pos": 12, "before": "理想以及", "from": "BRD", "to": "BYD", "after": "造成的影", "source": "git:bc19257"}
 {"start": 921.28, "pos": 3, "before": "或者說", "from": "未", "to": "蔚", "after": "來小鵬跟", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
 {"start": 991.88, "pos": 16, "before": "那種就是", "from": "A-HON", "to": "A-hole", "after": "幹的，", "source": "git:bc19257"}
@@ -38,6 +39,7 @@
 {"start": 2050.46, "pos": 1, "before": "請", "from": "Aida", "to": "癌大", "after": "用肥宅曖", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2053.62, "pos": 3, "before": "那另外", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2537.4, "pos": 9, "before": "za諾亞", "from": "秋口", "to": "Choco", "after": "身體健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2544.86, "pos": 9, "before": "O給我對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2637.9, "pos": 2, "before": "想跟", "from": "挨", "to": "癌", "after": "大分享第", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2953.39, "pos": 6, "before": "幹你孃的", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2963.09, "pos": 3, "before": "藏送的", "from": "福利聯", "to": "芙莉蓮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}

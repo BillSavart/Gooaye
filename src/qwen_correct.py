@@ -70,7 +70,14 @@ from src.qwen_judge import (
 
 OUTPUT_FILE = "qwen_correct.jsonl"
 REVIEW_FILE = "qwen_correct_review.json"
+LOWCONF_OUTPUT_FILE = "qwen_sweep_lowconf.jsonl"
+LOWCONF_REVIEW_FILE = "qwen_sweep_lowconf_review.json"
+FULL_OUTPUT_FILE = "qwen_sweep_full.jsonl"
+FULL_REVIEW_FILE = "qwen_sweep_full_review.json"
 DEFAULT_EXTRA_SPOTS = "step5b_extra_spots.jsonl"
+DEFAULT_LOWCONF_MAX_PROB = 0.05
+DEFAULT_LOWCONF_AVG_LOGPROB = -0.45
+DEFAULT_FULL_WINDOW_SEGS = 16
 
 TS_WINDOW_SECONDS = 120.0
 EDIT_PAD_SEGS = 1
@@ -170,6 +177,19 @@ SYSTEM_PROMPT = (
     "段落：[200.00] 現在很多這種 updiner 手上也是握有很多籌碼。\n"
     "備註：「updiner」→ 待確認\n"
     "輸出：{\"check\": \"updiner 無法由上下文確定原詞，略過不改。\", \"edits\": []}"
+)
+
+
+SWEEP_SYSTEM_PROMPT = (
+    "你是台灣投資 podcast《股癌》（主持人：謝孟恭）全庫逐字稿的精準語音辨識（ASR）掃描校對員。\n"
+    "這些段落已經過 2.9 萬筆專有名詞詞庫校對，大多數句子原本就是正確的。\n"
+    "請只在「確定有明顯語音辨識同音／近音錯字、漏字或專有名詞誤辨」時才輸出修改；若段落無明顯錯誤，請直接回傳空的 edits: []。\n\n"
+    "嚴格規則：\n"
+    "1. 只修正「可修改段落」裡的語音辨識錯字；絕對不可改動前文／後文。\n"
+    "2. 不可潤飾、改寫語氣、修文法、改口語為書面語，或刪改髒話（幹、他媽、靠北、三小等）與語助詞（啦、嘛、欸、啊、喔、耶、呢、吧、齁等）。\n"
+    "3. 不可將 2024–2026 真實科技與投資詞彙誤改成舊詞（如 OpenAI Jalapeño、Claude Fable、TPU Sunfish/Zebrafish/Humufish、Axion Maple、NVIDIA Bianca、Intel EMIB、ORV3、MCL、龍蝦/OpenClaw、瑤池金母、沉默循環、CoPoS、Alchip 等）。\n"
+    "4. 每筆修改的 from 必須是該段落中逐字精確存在的最短錯誤片段，且 from 與 to 讀音必須相近。\n"
+    "5. 沒有把握時寧缺勿濫，回傳 edits: []。"
 )
 
 
@@ -483,6 +503,154 @@ def build_chunks(
                     tickers=ep_tickers,
                     hints=chunk_hints,
                     review_notes=dedup_notes,
+                )
+            )
+    return chunks
+
+
+def _ep_num(ep: str) -> float:
+    m = re.search(r"(\d+(?:\.\d+)?)", ep)
+    return float(m.group(1)) if m else 0.0
+
+
+def build_sweep_chunks(
+    mode: str,
+    transcripts_dir: Path = TRANSCRIPTS_DIR,
+    reports_dir: Path = REPORTS_DIR,
+    hints_path: Path | None = None,
+    glossary_path: Path = GLOSSARY_PATH,
+    manifest_path: Path = MANIFEST_PATH,
+    episodes: Sequence[str] | None = None,
+    ep_range: tuple[float, float] | None = None,
+    newest_first: bool = False,
+    max_word_prob: float = DEFAULT_LOWCONF_MAX_PROB,
+    max_avg_logprob: float = DEFAULT_LOWCONF_AVG_LOGPROB,
+    window_segs: int = DEFAULT_FULL_WINDOW_SEGS,
+) -> list[Chunk]:
+    """Build chunks for full-corpus constrained LLM sweep (``low-conf`` or ``full`` mode)."""
+    if mode not in ("low-conf", "full"):
+        raise ValueError(f"unsupported sweep mode: {mode}")
+
+    hints = load_hints(hints_path) if hints_path else {}
+    watch_terms = load_watch_terms(glossary_path)
+    dates = load_episode_dates(manifest_path)
+    tickers_by_ep = load_report_tickers(reports_dir)
+    ep_filter = {episode_key(e) for e in episodes} if episodes else None
+
+    transcript_files: dict[str, Path] = {}
+    for p in sorted(transcripts_dir.glob("EP*_*.json")):
+        transcript_files[episode_key(p.stem)] = p
+
+    selected_eps = sorted(transcript_files, key=_ep_num, reverse=newest_first)
+    if ep_filter is not None:
+        selected_eps = [e for e in selected_eps if e in ep_filter]
+    if ep_range is not None:
+        lo_ep, hi_ep = min(ep_range), max(ep_range)
+        selected_eps = [e for e in selected_eps if lo_ep <= _ep_num(e) <= hi_ep]
+
+    chunks: list[Chunk] = []
+    win_size = max(4, min(MAX_EDITABLE_SEGS, window_segs))
+
+    for ep in selected_eps:
+        segments = json.loads(transcript_files[ep].read_text(encoding="utf-8")).get("segments", [])
+        if not segments:
+            continue
+        ep_date = dates.get(ep, "")
+        ep_tickers = tickers_by_ep.get(ep, [])[:MAX_TICKERS_IN_PROMPT]
+
+        windows: list[tuple[int, int]] = []
+        seg_notes: dict[int, list[dict[str, str]]] = defaultdict(list)
+
+        if mode == "full":
+            for lo in range(0, len(segments), win_size):
+                hi = min(len(segments) - 1, lo + win_size - 1)
+                if any(str(segments[i].get("text", "")).strip() for i in range(lo, hi + 1)):
+                    windows.append((lo, hi))
+        else:
+            _TRIVIAL_LOWCONF = set("的了個不是在就也都這那有我你他她它我們你們他們與和跟把被讓給對向從到著過會要能可以想說去來上下的啊呢吧嘛喔哦啦欸耶呀咧齁嗯，。、？！?!；;：:")
+            flagged_idxs: list[int] = []
+            for idx, seg in enumerate(segments):
+                text = str(seg.get("text", "")).strip()
+                if not text:
+                    continue
+                mp = seg.get("min_word_prob")
+                lp = seg.get("avg_logprob")
+                is_low_lp = lp is not None and float(lp) < max_avg_logprob
+                lcw = seg.get("low_confidence_words") or []
+                low_words: list[str] = []
+                for w in lcw:
+                    if not isinstance(w, dict):
+                        continue
+                    wtxt = _PUNCT_WS_RE.sub("", str(w.get("word", "")).strip())
+                    wprob = float(w.get("prob", w.get("probability", 1.0)))
+                    if not wtxt or wprob >= max_word_prob:
+                        continue
+                    if len(wtxt) == 1 and wtxt in _TRIVIAL_LOWCONF:
+                        continue
+                    low_words.append(wtxt)
+                is_low_p = bool(low_words) if lcw else (mp is not None and float(mp) < max_word_prob)
+                if not (is_low_p or is_low_lp):
+                    continue
+                flagged_idxs.append(idx)
+                if low_words:
+                    seg_notes[idx].append(
+                        {
+                            "raw_term": " / ".join(low_words[:4]),
+                            "suspected_term": "",
+                            "note": f"Whisper 低信心詞 (min_p={mp}, lp={lp})",
+                            "timestamp": f"{float(seg['start']):.2f}s",
+                        }
+                    )
+
+            for idx in flagged_idxs:
+                t_idx = float(segments[idx]["start"])
+                lo = idx
+                while lo > max(0, idx - EDIT_PAD_SEGS) and abs(t_idx - float(segments[lo - 1]["start"])) <= MAX_MERGE_GAP_SECONDS:
+                    lo -= 1
+                hi = idx
+                while (
+                    hi < min(len(segments) - 1, idx + EDIT_PAD_SEGS)
+                    and abs(float(segments[hi + 1]["start"]) - t_idx) <= MAX_MERGE_GAP_SECONDS
+                ):
+                    hi += 1
+                if (
+                    windows
+                    and lo - windows[-1][1] <= MERGE_GAP_SEGS
+                    and (float(segments[lo]["start"]) - float(segments[windows[-1][1]]["start"])) <= MAX_MERGE_GAP_SECONDS
+                    and (hi - windows[-1][0] + 1) <= win_size
+                ):
+                    windows[-1] = (windows[-1][0], max(windows[-1][1], hi))
+                else:
+                    windows.append((lo, hi))
+
+        prefix = "lowconf" if mode == "low-conf" else "full"
+        for lo, hi in windows:
+            editable = [
+                {"start": round(float(segments[i]["start"]), 2), "text": segments[i]["text"]}
+                for i in range(lo, hi + 1)
+                if str(segments[i].get("text", "")).strip()
+            ]
+            if not editable:
+                continue
+            ctx_before = _trim_context(segments[max(0, lo - CTX_BEFORE_SEGS) : lo], MAX_CTX_BEFORE_CHARS, from_end=True)
+            ctx_after = _trim_context(segments[hi + 1 : hi + 1 + CTX_AFTER_SEGS], MAX_CTX_AFTER_CHARS, from_end=False)
+            notes: list[dict[str, str]] = []
+            for i in range(lo, hi + 1):
+                notes.extend(seg_notes.get(i, ()))
+            editable_blob = "\n".join(s["text"] for s in editable)
+            chunk_hints = _collect_chunk_hints(editable_blob, notes[:8], hints, watch_terms)
+            cid = f"{ep}:{prefix}@{editable[0]['start']:.2f}-{editable[-1]['start']:.2f}"
+            chunks.append(
+                Chunk(
+                    id=cid,
+                    ep=ep,
+                    date=ep_date,
+                    context_before=ctx_before,
+                    editable=editable,
+                    context_after=ctx_after,
+                    tickers=ep_tickers,
+                    hints=chunk_hints,
+                    review_notes=notes[:8],
                 )
             )
     return chunks
@@ -882,6 +1050,7 @@ def ask_chunk(
     model: str,
     temperature: float = PASS1_TEMP,
     timeout: float = 600.0,
+    system_prompt: str = SYSTEM_PROMPT,
 ) -> tuple[str, list[dict[str, Any]]]:
     body = {
         "model": model,
@@ -889,7 +1058,7 @@ def ask_chunk(
         "max_tokens": 640,
         "reasoning_effort": "none",
         "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "system", "content": system_prompt},
             {"role": "user", "content": build_prompt(chunk)},
         ],
         "response_format": {
@@ -913,12 +1082,12 @@ def ask_chunk(
 
 
 def _ask_with_retry(
-    chunk: Chunk, url: str, model: str, temperature: float
+    chunk: Chunk, url: str, model: str, temperature: float, system_prompt: str = SYSTEM_PROMPT
 ) -> tuple[str, list[dict[str, Any]] | None, str | None]:
     last: Exception | None = None
     for attempt in range(3):
         try:
-            check, edits = ask_chunk(chunk, url, model, temperature=temperature)
+            check, edits = ask_chunk(chunk, url, model, temperature=temperature, system_prompt=system_prompt)
             return check, edits, None
         except Exception as exc:  # noqa: BLE001 - transient server/network/parse hiccup
             last = exc
@@ -939,9 +1108,10 @@ def process_chunk(
     model: str,
     passes: int = 1,
     confirm: bool = False,
+    system_prompt: str = SYSTEM_PROMPT,
 ) -> dict[str, Any]:
     """Run pass 1 (and optionally pass 2 / confirm) and validate all edits for one chunk."""
-    check1, p1_raw, err1 = _ask_with_retry(chunk, url, model, PASS1_TEMP)
+    check1, p1_raw, err1 = _ask_with_retry(chunk, url, model, PASS1_TEMP, system_prompt=system_prompt)
     if err1 is not None or p1_raw is None:
         return {
             "id": chunk.id,
@@ -958,7 +1128,7 @@ def process_chunk(
     p2_raw: list[dict[str, Any]] | None = None
     err2: str | None = None
     if run_pass2:
-        _, p2_raw, err2 = _ask_with_retry(chunk, url, model, PASS2_TEMP)
+        _, p2_raw, err2 = _ask_with_retry(chunk, url, model, PASS2_TEMP, system_prompt=system_prompt)
         if err2 is None and p2_raw is not None:
             acc2, _ = validate_chunk_edits(chunk, p2_raw)
             keys2 = {edit_core_key(e) for e in acc2}
@@ -998,6 +1168,7 @@ def run_corrections(
     passes: int = 1,
     confirm: bool = False,
     limit: int | None = None,
+    system_prompt: str = SYSTEM_PROMPT,
 ) -> Counter:
     done = {r["id"] for r in read_rows(out_path) if not r.get("error")}
     todo = [c for c in chunks if c.id not in done]
@@ -1014,9 +1185,15 @@ def run_corrections(
     out_path.parent.mkdir(parents=True, exist_ok=True)
     pool = ThreadPoolExecutor(workers)
     completed = 0
+    max_in_flight = max(1, workers) * 4
+    it = iter(todo)
     try:
         with out_path.open("a", encoding="utf-8", newline="\n") as out:
-            pending = {pool.submit(process_chunk, c, url, model, passes, confirm) for c in todo}
+            pending = set()
+            for _ in range(min(len(todo), max_in_flight)):
+                nxt = next(it, None)
+                if nxt is not None:
+                    pending.add(pool.submit(process_chunk, nxt, url, model, passes, confirm, system_prompt))
             while pending:
                 finished, pending = wait(pending, timeout=0.5, return_when=FIRST_COMPLETED)
                 for future in finished:
@@ -1039,6 +1216,9 @@ def run_corrections(
                             f"{completed}/{len(todo)}  {dict(counts)}  {rate:.1f}s/chunk, ~{eta:.1f} min left",
                             flush=True,
                         )
+                    nxt = next(it, None)
+                    if nxt is not None:
+                        pending.add(pool.submit(process_chunk, nxt, url, model, passes, confirm, system_prompt))
     except KeyboardInterrupt:
         print(
             f"\nInterrupted after {completed}/{len(todo)} chunks (progress flushed). Re-run the same command to resume.",
@@ -1212,6 +1392,12 @@ def apply_corrections(
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("command", choices=["run", "report", "apply"])
+    parser.add_argument(
+        "--mode",
+        choices=["review-terms", "low-conf", "full"],
+        default="review-terms",
+        help="review-terms (Stage 5B default) | low-conf (Whisper low-prob clusters) | full (all segments sliding window)",
+    )
     parser.add_argument("--url", default=DEFAULT_URL, help="OpenAI-compatible base URL (env LMSTUDIO_URL)")
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--workers", type=int, default=4)
@@ -1224,6 +1410,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="run: only count chunks and print a sample prompt")
     parser.add_argument("--limit", type=int, default=None, help="run: process at most this many chunks (resumable)")
     parser.add_argument("--episodes", default="", help="comma-separated episode filter, e.g. EP497,EP718,EP329")
+    parser.add_argument("--ep-range", type=float, nargs=2, metavar=("START", "END"), help="sweep: episode number range")
+    parser.add_argument("--newest-first", action="store_true", help="sweep: order episodes newest first")
+    parser.add_argument("--max-word-prob", type=float, default=DEFAULT_LOWCONF_MAX_PROB, help="low-conf threshold")
+    parser.add_argument("--window-segs", type=int, default=DEFAULT_FULL_WINDOW_SEGS, help="full-mode segments per chunk")
     parser.add_argument("--include-listener-ids", action="store_true", help="include listener ID/nickname review_terms")
     parser.add_argument("--spots-file", type=Path, default=None, help="JSONL of extra target spots")
     parser.add_argument("--no-default-spots", action="store_true", help="skip default step5b_extra_spots.jsonl")
@@ -1233,6 +1423,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--glossary", type=Path, default=GLOSSARY_PATH)
     parser.add_argument("--manifest", type=Path, default=MANIFEST_PATH)
     parser.add_argument("--out", type=Path, default=None)
+    parser.add_argument("--review-file", type=Path, default=None)
     parser.add_argument("--export-review", type=Path, default=None, help="report: dump readable edit list to file")
     parser.add_argument("--write", action="store_true", help="apply: save overlay edits (default: dry-run)")
     parser.add_argument("--only-agreed", action="store_true", help="apply: only auto-apply two-pass agreed edits")
@@ -1240,14 +1431,21 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     queue_dir = args.corrections_dir / "queue" if args.corrections_dir != CORRECTIONS_DIR else QUEUE_DIR
-    out_path = args.out or queue_dir / OUTPUT_FILE
+    default_out = (
+        LOWCONF_OUTPUT_FILE if args.mode == "low-conf" else FULL_OUTPUT_FILE if args.mode == "full" else OUTPUT_FILE
+    )
+    default_rev = (
+        LOWCONF_REVIEW_FILE if args.mode == "low-conf" else FULL_REVIEW_FILE if args.mode == "full" else REVIEW_FILE
+    )
+    out_path = args.out or queue_dir / default_out
+    review_path = args.review_file or queue_dir / default_rev
 
     if args.command == "report":
         return print_report(out_path, args.export_review)
     if args.command == "apply":
         return apply_corrections(
             out_path,
-            queue_dir / REVIEW_FILE,
+            review_path,
             args.transcripts_dir,
             args.corrections_dir,
             write=args.write,
@@ -1255,22 +1453,40 @@ def main(argv: Sequence[str] | None = None) -> int:
             min_confidence=args.min_confidence,
         )
 
-    spots = args.spots_file
-    if spots is None and not args.no_default_spots:
-        default_spots = queue_dir / DEFAULT_EXTRA_SPOTS
-        if default_spots.exists():
-            spots = default_spots
     ep_list = [e.strip() for e in args.episodes.split(",") if e.strip()] or None
-    chunks = build_chunks(
-        transcripts_dir=args.transcripts_dir,
-        reports_dir=args.reports_dir,
-        hints_path=queue_dir / HINTS,
-        glossary_path=args.glossary,
-        manifest_path=args.manifest,
-        spots_file=spots,
-        episodes=ep_list,
-        include_listener_ids=args.include_listener_ids,
-    )
+    if args.mode == "review-terms":
+        spots = args.spots_file
+        if spots is None and not args.no_default_spots:
+            default_spots = queue_dir / DEFAULT_EXTRA_SPOTS
+            if default_spots.exists():
+                spots = default_spots
+        chunks = build_chunks(
+            transcripts_dir=args.transcripts_dir,
+            reports_dir=args.reports_dir,
+            hints_path=queue_dir / HINTS,
+            glossary_path=args.glossary,
+            manifest_path=args.manifest,
+            spots_file=spots,
+            episodes=ep_list,
+            include_listener_ids=args.include_listener_ids,
+        )
+        sys_prompt = SYSTEM_PROMPT
+    else:
+        chunks = build_sweep_chunks(
+            mode=args.mode,
+            transcripts_dir=args.transcripts_dir,
+            reports_dir=args.reports_dir,
+            hints_path=queue_dir / HINTS,
+            glossary_path=args.glossary,
+            manifest_path=args.manifest,
+            episodes=ep_list,
+            ep_range=tuple(args.ep_range) if args.ep_range else None,
+            newest_first=args.newest_first,
+            max_word_prob=args.max_word_prob,
+            window_segs=args.window_segs,
+        )
+        sys_prompt = SWEEP_SYSTEM_PROMPT
+
     if args.dry_run:
         done = {r["id"] for r in read_rows(out_path) if not r.get("error")}
         todo = [c for c in chunks if c.id not in done]
@@ -1278,8 +1494,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         total_notes = sum(len(c.review_notes) for c in chunks)
         eps_n = len({c.ep for c in chunks})
         print(
-            f"chunks: {len(chunks)} across {eps_n} episodes "
-            f"(editable segs={total_editable}, review_notes={total_notes}, already_done={len(chunks) - len(todo)}, to_go={len(todo)})"
+            f"mode={args.mode} chunks: {len(chunks)} across {eps_n} episodes "
+            f"(editable segs={total_editable}, notes={total_notes}, already_done={len(chunks) - len(todo)}, to_go={len(todo)})"
         )
         if chunks:
             sample = chunks[0]
@@ -1295,6 +1511,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         passes=args.passes,
         confirm=args.confirm,
         limit=args.limit,
+        system_prompt=sys_prompt,
     )
     return 0
 

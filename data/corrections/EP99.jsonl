@@ -1,4 +1,8 @@
 {"start": 58.27, "pos": 52, "before": "優惠碼，", "from": "吉祥", "to": "旗下", "after": "臉部保養", "source": "llm:qwen/qwen3.8-27b", "note": "吉祥→旗下 (term)"}
+{"start": 998.45, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不會餓", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1006.41, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號並不是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1007.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號詢問我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1080.35, "pos": 0, "before": "", "from": "白", "to": "百", "after": "靈果教徒", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1224.85, "pos": 1, "before": "《", "from": "古矮", "to": "股癌", "after": "耳認聲》", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 1252.21, "pos": 2, "before": "服用", "from": "AIDA", "to": "癌大", "after": "的Spo", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1268.29, "pos": 2, "before": "雖然", "from": "AIDA", "to": "癌大", "after": "說不要跟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -12,12 +16,15 @@
 {"start": 1365.37, "pos": 2, "before": "現在", "from": "挨", "to": "癌", "after": "大花時間", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1368.83, "pos": 3, "before": "各位請", "from": "挨", "to": "癌", "after": "大分享一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1371.17, "pos": 2, "before": "知道", "from": "挨", "to": "癌", "after": "大以前有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1374.11, "pos": 8, "before": "其他方式", "from": "掛", "to": "括", "after": "號投資副", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1378.09, "pos": 2, "before": "同意", "from": "挨", "to": "癌", "after": "大說的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1381.35, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1394.17, "pos": 5, "before": "時候去百", "from": "年廣大", "to": "靈果", "after": "訪問才知", "source": "review", "note": "tier1b: Bailingguo Podcast"}
 {"start": 1562.55, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大是優質", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1576.81, "pos": 4, "before": "另外想請", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1585.15, "pos": 4, "before": "ikeg", "from": "底線", "to": "_", "after": "19的男", "source": "git:bc19257"}
 {"start": 1589.49, "pos": 6, "before": "想聽看看", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1624.66, "pos": 9, "before": "去看它裡", "from": "麵", "to": "面", "after": "包的是什", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1873.42, "pos": 5, "before": "碼了多張", "from": "續婦", "to": "旭富", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "續婦→旭富"}
 {"start": 1882.7, "pos": 8, "before": "慰他看看", "from": "星星", "to": "欣興", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 1892.18, "pos": 3, "before": "禮拜一", "from": "續婦", "to": "旭富", "after": "發重訊說", "source": "qwen:qwen/qwen3.8-27b", "note": "續婦→旭富"}

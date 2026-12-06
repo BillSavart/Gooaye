@@ -1,3 +1,6 @@
+{"start": 43.68, "pos": 25, "before": "新品——", "from": "Oposite", "to": "Alpecin", "after": " 咖啡因", "source": "review", "note": "tier1c: Alpecin caffeine serum"}
+{"start": 78.52, "pos": 0, "before": "", "from": "Alpacin", "to": "Alpecin", "after": " 咖啡因", "source": "review", "note": "tier1c: Alpecin"}
+{"start": 78.52, "pos": 24, "before": "搭配新品", "from": "Alpacin", "to": "Alpecin", "after": " 咖啡因", "source": "review", "note": "tier1c: Alpecin"}
 {"start": 260.74, "pos": 3, "before": "那關於", "from": "Coplay", "to": "Coldplay", "after": "的演唱會", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 277.4, "pos": 20, "before": "我想像是", "from": "Coplay", "to": "Coldplay", "after": "的門票應", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 289.82, "pos": 2, "before": "因為", "from": "Coplay", "to": "Coldplay", "after": "他是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
@@ -12,6 +15,7 @@
 {"start": 1605.7, "pos": 6, "before": "票叫三商", "from": "加", "to": "家", "after": "購，", "source": "qwen:qwen/qwen3.8-27b", "note": "三商加購→三商家購"}
 {"start": 1714.44, "pos": 8, "before": "意到三商", "from": "加", "to": "家", "after": "購，", "source": "qwen:qwen/qwen3.8-27b", "note": "三商加購→三商家購"}
 {"start": 1785.04, "pos": 1, "before": "那", "from": "4P", "to": "Forward P/E", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
+{"start": 1796.8, "pos": 2, "before": "就是", "from": "臺", "to": "台", "after": "積發哥這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1869.68, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "對於帶嬰", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1871.58, "pos": 3, "before": "那另外", "from": "Ida", "to": "癌大", "after": "有提到E", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1876.84, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "可以聊他", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

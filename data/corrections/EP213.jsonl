@@ -1,3 +1,4 @@
+{"start": 207.52, "pos": 0, "before": "", "from": "你不談錢才傷感情", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 654.88, "pos": 0, "before": "", "from": "SARS", "to": "、SaaS", "after": "", "source": "git:bc19257"}
 {"start": 698.4, "pos": 5, "before": "灣的三大", "from": "全職", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 766.84, "pos": 9, "before": "公司環球", "from": "金", "to": "晶", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
@@ -41,9 +42,12 @@
 {"start": 1482.91, "pos": 10, "before": "再加放空", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1526.51, "pos": 4, "before": "有些在做", "from": "架頭", "to": "價投", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 1561.27, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 1566.75, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號累積起", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1570.37, "pos": 4, "before": "想要請教", "from": "AIDA", "to": "癌大", "after": "其他種操", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1580.13, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1594.01, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "也祝福您", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1604.53, "pos": 12, "before": "tly跟", "from": "Cloudfare", "to": "Cloudflare", "after": "的時候", "source": "git:bc19257"}
+{"start": 1741.79, "pos": 4, "before": "100萬", "from": "里", "to": "裡", "after": "面規劃3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1787.05, "pos": 2, "before": "雖然", "from": "Calfair", "to": "Cloudflare", "after": "最近也下", "source": "git:bc19257"}
 {"start": 1829.84, "pos": 6, "before": "問愛達對", "from": "原態", "to": "元太", "after": "電子紙的", "source": "git:bc19257"}
 {"start": 1849.56, "pos": 5, "before": "你說這個", "from": "原態", "to": "元太", "after": "電子紙", "source": "git:bc19257"}

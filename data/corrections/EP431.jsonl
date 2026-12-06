@@ -6,6 +6,8 @@
 {"start": 419.5, "pos": 17, "before": "是，因為", "from": "深耕國", "to": "申根區", "after": "內的旅遊", "source": "git:bc19257"}
 {"start": 580.12, "pos": 20, "before": "也是因為", "from": "秋口", "to": "Choco", "after": "啦。", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 582.9, "pos": 7, "before": "為你要帶", "from": "秋口", "to": "Choco", "after": "去公園嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 787.81, "pos": 28, "before": "指標就是", "from": "臺", "to": "台", "after": "積跟發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 792.73, "pos": 1, "before": "那", "from": "臺", "to": "台", "after": "積的EP", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 801.81, "pos": 49, "before": "，就一個", "from": "4P", "to": "Forward P/E", "after": "來回推的", "source": "git:bc19257"}
 {"start": 981.13, "pos": 13, "before": "大家聊到", "from": "Paulo Auto Network", "to": "Palo Alto Networks", "after": "這個資安", "source": "git:bc19257"}
 {"start": 1066.37, "pos": 0, "before": "", "from": "Power Auto Network", "to": "Palo Alto Networks", "after": "在禮拜二", "source": "git:bc19257"}
@@ -22,7 +24,9 @@
 {"start": 1589.83, "pos": 15, "before": "，就是像", "from": "銳裕", "to": "瑞昱", "after": "這種公司", "source": "qwen:qwen/qwen3.8-27b", "note": "銳裕→瑞昱"}
 {"start": 1592.67, "pos": 12, "before": "的，因為", "from": "銳裕", "to": "瑞昱", "after": "它就是在", "source": "qwen:qwen/qwen3.8-27b", "note": "銳裕→瑞昱"}
 {"start": 1642.7, "pos": 9, "before": "上也是回", "from": "滿身", "to": "蠻深", "after": "的，可是", "source": "llm:qwen/qwen3.8-27b", "note": "回滿身的→回蠻深的 (term)"}
+{"start": 1659.76, "pos": 53, "before": "樣，就是", "from": "隻", "to": "只", "after": "會上漲。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1771.6, "pos": 15, "before": "，挖弓是", "from": "夢弓", "to": "孟恭", "after": "。嗨大家", "source": "qwen:qwen/qwen3.8-27b", "note": "夢弓→孟恭"}
+{"start": 1999.84, "pos": 35, "before": "，我也是", "from": "隻", "to": "只", "after": "會約中午", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2011.88, "pos": 71, "before": "好可愛，", "from": "愛", "to": "癌", "after": "大好，先", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2011.88, "pos": 92, "before": "情，希望", "from": "愛", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2031.1, "pos": 28, "before": "會講了，", "from": "愛", "to": "癌", "after": "大是他的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

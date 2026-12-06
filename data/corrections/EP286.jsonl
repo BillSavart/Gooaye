@@ -13,6 +13,7 @@
 {"start": 840.0, "pos": 10, "before": "要還是以", "from": "稱", "to": "成", "after": "機整機市", "source": "git:bc19257"}
 {"start": 840.0, "pos": 16, "before": "整機市場", "from": "PCNP", "to": "PC/NB", "after": "為主，", "source": "git:bc19257"}
 {"start": 849.58, "pos": 0, "before": "", "from": "PCNP", "to": "PC/NB", "after": "這整條供", "source": "git:bc19257"}
+{"start": 893.87, "pos": 8, "before": "錢一定對", "from": "賬", "to": "帳", "after": "單就會發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 907.83, "pos": 1, "before": "分", "from": "掉", "to": "析", "after": "能力一定", "source": "git:bc19257"}
 {"start": 938.69, "pos": 7, "before": "tel的", "from": "DCI", "to": "DCAI", "after": "部門，", "source": "git:bc19257"}
 {"start": 940.57, "pos": 1, "before": "在", "from": "Quad 2", "to": "Q2", "after": "的時候是", "source": "git:bc19257"}
@@ -22,6 +23,8 @@
 {"start": 1001.83, "pos": 17, "before": "rgin", "from": "跟Code", "to": " 跟 Call", "after": "進去買，", "source": "git:bc19257"}
 {"start": 1099.07, "pos": 18, "before": "FET跟", "from": "GAFET", "to": "GAAFET", "after": "的邏輯晶", "source": "git:bc19257"}
 {"start": 1117.49, "pos": 5, "before": "有128", "from": "成數", "to": " 層", "after": "以上的N", "source": "git:bc19257"}
+{"start": 1133.59, "pos": 14, "before": "去封殺你", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1233.53, "pos": 6, "before": "能就在講", "from": "臺", "to": "台", "after": "積金南京", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1475.43, "pos": 4, "before": "像是什麼", "from": "硬", "to": "應", "after": "材，", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
 {"start": 1541.75, "pos": 2, "before": "想跟", "from": "海", "to": "癌", "after": "大分享一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1593.32, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "我這樣先", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

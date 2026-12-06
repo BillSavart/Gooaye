@@ -9,6 +9,7 @@
 {"start": 256.9, "pos": 154, "before": "出來一群", "from": "福利熊", "to": "顧立雄", "after": "的後援會", "source": "git:bc19257"}
 {"start": 256.9, "pos": 165, "before": "說，感謝", "from": "朱偉家嘛", "to": "主委加碼", "after": "，救了大", "source": "git:bc19257"}
 {"start": 382.5, "pos": 8, "before": "想說，那", "from": "古埃", "to": "股癌", "after": "尼勒，你", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 561.2, "pos": 12, "before": "是先說明", "from": "瞭", "to": "了", "after": "，他現在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 569.28, "pos": 20, "before": "名字叫做", "from": "XH-A12", "to": "X Æ A-12", "after": "，反正就", "source": "git:bc19257"}
 {"start": 581.64, "pos": 1, "before": "那", "from": "H", "to": "Æ", "after": "呢，H就", "source": "git:bc19257"}
 {"start": 581.64, "pos": 4, "before": "那Æ呢，", "from": "H", "to": "Æ", "after": "就是A跟", "source": "git:bc19257"}

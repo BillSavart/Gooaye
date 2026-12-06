@@ -9,4 +9,7 @@
 {"start": 2046.67, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "每週的陪", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2057.83, "pos": 3, "before": "一想問", "from": "AIDA", "to": "癌大", "after": "目前對於", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2102.58, "pos": 4, "before": "然後以及", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2177.66, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號留言密", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2875.69, "pos": 6, "before": "您可以用", "from": "福利聯", "to": "芙莉蓮", "after": "的語音包", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
+{"start": 2884.33, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號門檻5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2887.53, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

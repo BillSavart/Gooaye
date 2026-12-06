@@ -2,6 +2,7 @@
 {"start": 6.92, "pos": 68, "before": "en 正", "from": "極", "to": "脊", "after": "坐墊支撐", "source": "llm:qwen/qwen3.8-27b", "note": "正極→正脊 (term)"}
 {"start": 20.1, "pos": 10, "before": "en 正", "from": "極", "to": "脊", "after": "坐墊是市", "source": "llm:qwen/qwen3.8-27b", "note": "正極→正脊 (term); 正極→正脊 (term)"}
 {"start": 20.1, "pos": 26, "before": "體型的正", "from": "極", "to": "脊", "after": "坐墊，他", "source": "llm:qwen/qwen3.8-27b", "note": "正極→正脊 (term); 正極→正脊 (term)"}
+{"start": 81.82, "pos": 3, "before": "即可享", "from": "國外", "to": "股癌", "after": "聽眾無二", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 706.0, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "講的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 841.82, "pos": 8, "before": "場裡面有", "from": "AGE", "to": "Edge", "after": "的人，", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 985.83, "pos": 4, "before": "輝達他在", "from": "CPU", "to": "CPO", "after": "的部分，", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -13,6 +14,7 @@
 {"start": 1342.31, "pos": 7, "before": "中磊、智", "from": "益、企基、深圳", "to": "易、啟碁、神準", "after": "、宇智，", "source": "git:bc19257"}
 {"start": 1419.36, "pos": 3, "before": "明年的", "from": "4P", "to": "Forward P/E", "after": "這樣給其", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 1436.3, "pos": 14, "before": "A轉移到", "from": "ROCKEN", "to": "ROCm 5.4", "after": "上面，", "source": "git:bc19257"}
+{"start": 1444.24, "pos": 15, "before": "的東西是", "from": "隻", "to": "只", "after": "用幾個G", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1472.2, "pos": 9, "before": "可能這種", "from": "RAC", "to": "Rack", "after": "伺服器2", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 1643.22, "pos": 3, "before": "一些電", "from": "", "to": "子", "after": "零組，", "source": "git:bc19257"}
 {"start": 1643.22, "pos": 6, "before": "電子零組", "from": "", "to": "件", "after": "，", "source": "git:bc19257"}

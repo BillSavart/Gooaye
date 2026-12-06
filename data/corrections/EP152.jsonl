@@ -56,14 +56,17 @@
 {"start": 1866.56, "pos": 8, "before": "才開始聽", "from": "AIDA", "to": "癌大", "after": "的Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1903.24, "pos": 4, "before": "目前知道", "from": "AIDA", "to": "癌大", "after": "是順勢交", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1907.14, "pos": 6, "before": "想要請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1911.16, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號巴菲特", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1952.3, "pos": 4, "before": "真心謝謝", "from": "AIDA", "to": "癌大", "after": "持續的讓", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1972.68, "pos": 14, "before": "講到這個", "from": "蓬城", "to": "朋程", "after": "跟臺郡，", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 1981.9, "pos": 8, "before": "是我看到", "from": "蓬城", "to": "朋程", "after": "有可能轉", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 2150.86, "pos": 0, "before": "", "from": "Calfair跟阿卡麥", "to": "Cloudflare跟Akamai", "after": "，", "source": "git:bc19257"}
 {"start": 2154.28, "pos": 2, "before": "那留", "from": "Calfair", "to": "Cloudflare", "after": "跟阿卡麥", "source": "qwen:qwen/qwen3.8-27b", "note": "Calfair→Cloudflare"}
+{"start": 2244.36, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號算是一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2250.1, "pos": 7, "before": "現確實比", "from": "GASA", "to": "GaAs", "after": ",", "source": "git:bc19257"}
 {"start": 2252.74, "pos": 3, "before": "應該說", "from": "GAS", "to": "GaAs", "after": ",", "source": "git:bc19257"}
 {"start": 2253.98, "pos": 0, "before": "", "from": "生化家", "to": "GaAs", "after": "等二三代", "source": "git:bc19257"}
+{"start": 2274.7, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號這個知", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2326.66, "pos": 6, "before": "個這個做", "from": "生化家", "to": "砷化鎵", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "生化家→砷化鎵"}
 {"start": 2333.8, "pos": 6, "before": "不是在講", "from": "利基", "to": "立積", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基，→立積，"}
 {"start": 2335.14, "pos": 4, "before": "應該在講", "from": "利基", "to": "立積", "after": "吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}

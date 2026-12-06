@@ -13,6 +13,7 @@
 {"start": 926.38, "pos": 1, "before": "大", "from": "力廣告", "to": "立光", "after": "那個匯率", "source": "llm:qwen/qwen3.8-27b", "note": "大力廣告→大立光 (company)"}
 {"start": 931.7, "pos": 1, "before": "那", "from": "臺大店", "to": "台達電", "after": "看起來就", "source": "qwen:qwen/qwen3.8-27b", "note": "臺大店→台達電"}
 {"start": 1129.94, "pos": 3, "before": "如果說", "from": "AIM", "to": "AI", "after": "有整個軟", "source": "llm:qwen/qwen3.8-27b", "note": "AIM→AI (term)"}
+{"start": 1266.64, "pos": 8, "before": "其實去把", "from": "臺", "to": "台", "after": "積跟SM", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1381.24, "pos": 10, "before": "ing ", "from": "education", "to": "indicator", "after": "來看的話", "source": "git:a4277a0"}
 {"start": 1387.24, "pos": 7, "before": "半年已經", "from": "poin", "to": "pull-in", "after": "太多了，", "source": "git:a4277a0"}
 {"start": 1607.12, "pos": 6, "before": "外可以請", "from": "Aida", "to": "癌大", "after": "確認，", "source": "git:a4277a0"}
@@ -40,6 +41,7 @@
 {"start": 2211.45, "pos": 9, "before": "峇里島的", "from": "IANA", "to": " AYANA", "after": ",", "source": "git:a4277a0"}
 {"start": 2259.05, "pos": 3, "before": "冰島的", "from": "蘭西", "to": "藍潟", "after": "湖的那個", "source": "git:a4277a0"}
 {"start": 2314.48, "pos": 6, "before": "個月要去", "from": "OSIS", "to": "Oasis", "after": "的，", "source": "git:a4277a0"}
+{"start": 2400.11, "pos": 3, "before": "有些是", "from": "隻", "to": "只", "after": "跟你講2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2464.82, "pos": 1, "before": "吃", "from": "I真實", "to": " i 珍食", "after": "，", "source": "git:a4277a0"}
 {"start": 2496.0, "pos": 15, "before": "l X ", "from": "Play", "to": "Plaid", "after": ",", "source": "git:a4277a0"}
 {"start": 2696.86, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大棒棒愛", "source": "git:a4277a0"}

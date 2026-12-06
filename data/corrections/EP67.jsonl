@@ -1,4 +1,5 @@
 {"start": 4.18, "pos": 9, "before": "由海尼根", "from": "0.009斤", "to": "0.0 零酒精", "after": "贊助。", "source": "git:bc19257"}
+{"start": 270.31, "pos": 0, "before": "", "from": "好那總之我就想推薦一下說，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 286.39, "pos": 6, "before": "先呢這個", "from": "TZBag", "to": "Tizzy Bac", "after": "我喜歡他", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
 {"start": 600.59, "pos": 8, "before": "創辦人袁", "from": "真", "to": "征", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "袁真→袁征; 袁真，→袁征，"}
 {"start": 730.19, "pos": 14, "before": "徐旭東跟", "from": "雅妮", "to": "亞泥", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅妮→亞泥"}
@@ -7,6 +8,7 @@
 {"start": 833.93, "pos": 2, "before": "你去", "from": "刺激", "to": "次級", "after": "市場買股", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 981.56, "pos": 7, "before": "ARK的", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 1378.7, "pos": 5, "before": "直接跟你", "from": "套繞", "to": "透露", "after": "，", "source": "git:bc19257"}
+{"start": 1467.92, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號除了鮪", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1542.58, "pos": 3, "before": "最近從", "from": "愛", "to": "癌", "after": "大的書單", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1815.15, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1815.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大節目一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

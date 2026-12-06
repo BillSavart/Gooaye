@@ -9,6 +9,8 @@
 {"start": 1422.8, "pos": 0, "before": "", "from": "Peer", "to": "Peter", "after": " Lyn", "source": "git:bc19257"}
 {"start": 1677.57, "pos": 12, "before": "的那種小", "from": "心", "to": "型", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "小心股→小型股"}
 {"start": 1845.47, "pos": 5, "before": "近接觸到", "from": "MidTrade", "to": "Mitrade", "after": "這個軟體", "source": "llm:qwen/qwen3.8-27b", "note": "MidTrade→Mitrade (company)"}
+{"start": 1849.65, "pos": 9, "before": "他的虛擬", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1851.43, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號就是給", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1861.65, "pos": 3, "before": "想知道", "from": "AIDA", "to": "癌大", "after": "您對這個", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2079.87, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大如果想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2108.15, "pos": 4, "before": "那再麻煩", "from": "愛", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -16,6 +18,7 @@
 {"start": 2160.87, "pos": 15, "before": "拿去放空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2164.15, "pos": 16, "before": "拿去放空", "from": "臺子", "to": "台指", "after": "期就好，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2177.47, "pos": 5, "before": "直接去空", "from": "臺子", "to": "台指", "after": "期應該是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2263.61, "pos": 4, "before": "ETF裡", "from": "麵", "to": "面", "after": "包什麼，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2285.65, "pos": 0, "before": "", "from": "0608", "to": "006208", "after": "是妥當的", "source": "git:bc19257"}
 {"start": 2450.33, "pos": 8, "before": "多錢可以", "from": "OE", "to": "All-in", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 2578.07, "pos": 10, "before": "弟兄聽著", "from": "挨", "to": "癌", "after": "大優美的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -52,6 +52,7 @@
 {"start": 2643.73, "pos": 7, "before": "本上那個", "from": "一人一人", "to": "year-on-year", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "一人一人→year-on-year"}
 {"start": 2651.89, "pos": 20, "before": "啊，什麼", "from": "宏樹", "to": "弘塑", "after": "啊，星雲", "source": "qwen:qwen/qwen3.8-27b", "note": "宏樹→弘塑; 星雲→辛耘"}
 {"start": 2651.89, "pos": 24, "before": "弘塑啊，", "from": "星雲", "to": "辛耘", "after": "啊，或是", "source": "qwen:qwen/qwen3.8-27b", "note": "宏樹→弘塑; 星雲→辛耘"}
+{"start": 2734.2, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2974.42, "pos": 6, "before": "男巧虎，", "from": "愛", "to": "癌", "after": "大好，直", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2983.36, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，是個", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3046.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大讚讚讚", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

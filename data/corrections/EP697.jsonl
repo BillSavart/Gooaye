@@ -1,9 +1,11 @@
+{"start": 27.18, "pos": 10, "before": "朋友在網", "from": "絡", "to": "路", "after": "上誤觸危", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 64.08, "pos": 14, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 64.08, "pos": 45, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 90.3, "pos": 41, "before": "點擔心在", "from": "牧章", "to": "幕張", "after": "那附近會", "source": "llm:qwen/qwen3.8-27b", "note": "牧章→幕張 (proper_noun)"}
 {"start": 583.76, "pos": 9, "before": "有在打猛", "from": "劍的", "to": "健樂", "after": "，雖然我", "source": "git:d43172a"}
 {"start": 731.94, "pos": 29, "before": "人跑去抽", "from": "汗", "to": "漢", "after": "測，就像", "source": "qwen:qwen/qwen3.8-27b", "note": "汗測→漢測"}
 {"start": 792.42, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "的Dar", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
+{"start": 813.28, "pos": 4, "before": "比較偏網", "from": "絡", "to": "路", "after": "的方向去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 836.2, "pos": 0, "before": "", "from": "Ci", "to": "xAI", "after": "", "source": "git:d43172a"}
 {"start": 851.8, "pos": 16, "before": "其實自從", "from": "Enthropic", "to": "Anthropic", "after": "去跟他租", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 858.86, "pos": 18, "before": "意人，在", "from": "Enthropic", "to": "Anthropic", "after": "去跟他租", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
@@ -14,11 +16,15 @@
 {"start": 1047.37, "pos": 12, "before": "者，那是", "from": "Enthropy", "to": "Anthropic", "after": "自己會先", "source": "llm:qwen/qwen3.8-27b", "note": "Enthropy→Anthropic (company)"}
 {"start": 1054.41, "pos": 10, "before": "些離職的", "from": "Enthropy", "to": "Anthropic", "after": "員工跑進", "source": "llm:qwen/qwen3.8-27b", "note": "Enthropy→Anthropic (company)"}
 {"start": 1198.18, "pos": 11, "before": "是我認為", "from": "Enthropic", "to": "Anthropic", "after": "跟Ope", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1406.53, "pos": 0, "before": "", "from": "Suscaver", "to": "Sutskever", "after": "，就是後", "source": "review", "note": "tier1c: Ilya Sutskever"}
 {"start": 1734.42, "pos": 14, "before": "就是最新", "from": "CloudStrike", "to": "CrowdStrike", "after": "所推出的", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1746.1, "pos": 8, "before": "前說什麼", "from": "Methos", "to": "Mythos", "after": "要把資安", "source": "llm:qwen/qwen3.8-27b", "note": "Methos→Mythos (term)"}
+{"start": 1909.42, "pos": 2, "before": "大戶", "from": "掛", "to": "括", "after": "號你們會", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1911.94, "pos": 7, "before": "知道世紀", "from": "星號", "to": "*", "after": "嗎之前還", "source": "git:d43172a"}
 {"start": 2099.14, "pos": 0, "before": "", "from": "露", "to": "陸", "after": "股然後現", "source": "qwen:qwen/qwen3.8-27b", "note": "露股→陸股"}
 {"start": 2101.2, "pos": 18, "before": "一些什麼", "from": "護身", "to": "滬深", "after": "證額之類", "source": "qwen:qwen/qwen3.8-27b", "note": "護身→滬深"}
 {"start": 2167.56, "pos": 3, "before": "親愛的", "from": "Ida", "to": "癌大", "after": "可以跟我", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2338.84, "pos": 10, "before": "的跟就對", "from": "瞭", "to": "了", "after": "如果說表", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2884.54, "pos": 3, "before": "祝安安", "from": "掛", "to": "括", "after": "號現在還", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2892.72, "pos": 14, "before": "叫你什麼", "from": "古矮", "to": "股癌", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 2898.22, "pos": 5, "before": "信寫怪寫", "from": "古矮", "to": "股癌", "after": "的我就連", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}

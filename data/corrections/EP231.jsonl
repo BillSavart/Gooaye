@@ -38,13 +38,17 @@
 {"start": 1596.98, "pos": 3, "before": "旺宏跟", "from": "花幫店", "to": "華邦電", "after": "可能多多", "source": "qwen:qwen/qwen3.8-27b", "note": "花幫店→華邦電"}
 {"start": 1682.62, "pos": 12, "before": "下面的原", "from": "項", "to": "相", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "原項→原相"}
 {"start": 1717.66, "pos": 12, "before": "想要請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1728.5, "pos": 0, "before": "", "from": "Invidia", "to": "NVIDIA", "after": ",", "source": "review", "note": "tier1c: NVIDIA"}
 {"start": 1744.98, "pos": 8, "before": "小組委給", "from": "AIDA", "to": "癌大", "after": "態度矯正", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1744.98, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "聯合小組", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 秋口→Choco"}
+{"start": 1769.58, "pos": 0, "before": "", "from": "Invidia", "to": "NVIDIA", "after": ",", "source": "review", "note": "tier1c: NVIDIA"}
 {"start": 1818.92, "pos": 4, "before": "像台灣陳", "from": "忠剛", "to": "中鋼", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "忠剛→中鋼"}
 {"start": 1821.18, "pos": 0, "before": "", "from": "忠剛", "to": "中鋼", "after": "後來有飆", "source": "qwen:qwen/qwen3.8-27b", "note": "忠剛→中鋼"}
 {"start": 1833.28, "pos": 2, "before": "因為", "from": "VO", "to": "VOO", "after": "它的特性", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 1850.84, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大相信有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1852.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大相信有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1861.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號1.2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1864.64, "pos": 7, "before": "假設明年", "from": "賬", "to": "帳", "after": "戶總值變", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1870.66, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1872.08, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大這集，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2103.18, "pos": 2, "before": "恩智", "from": "普", "to": "浦", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
@@ -59,6 +63,7 @@
 {"start": 2375.67, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大廚藝精", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2378.93, "pos": 2, "before": "諾亞", "from": "秋口", "to": "Choco", "after": "健康可愛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2410.75, "pos": 4, "before": "可能是法", "from": "輪", "to": "人", "after": "圈的貸客", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 2505.31, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號環保節", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2543.23, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2660.98, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大鳥小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2692.88, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -3,11 +3,17 @@
 {"start": 56.05, "pos": 20, "before": "厭的那種", "from": "妖宮", "to": "邀功", "after": "型的老師", "source": "llm:qwen/qwen3.8-27b", "note": "妖宮型→邀功型 (term)"}
 {"start": 63.63, "pos": 8, "before": "這博智跟", "from": "蒼河", "to": "倉和", "after": "，就是進", "source": "qwen:qwen/qwen3.8-27b", "note": "蒼河→倉和"}
 {"start": 70.53, "pos": 12, "before": "你發文的", "from": "蒼河", "to": "倉和", "after": "跟博智，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒼河→倉和"}
+{"start": 81.43, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號以檢討", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 95.85, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號在13", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 116.22, "pos": 6, "before": "了一個對", "from": "賬", "to": "帳", "after": "單，就對", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 116.22, "pos": 11, "before": "單，就對", "from": "賬", "to": "帳", "after": "單一看更", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 120.97, "pos": 10, "before": "智，他空", "from": "蒼河", "to": "倉和", "after": "，就像他", "source": "qwen:qwen/qwen3.8-27b", "note": "蒼河→倉和"}
 {"start": 126.46, "pos": 3, "before": "但是他", "from": "蒼河", "to": "倉和", "after": "空的位置", "source": "qwen:qwen/qwen3.8-27b", "note": "蒼河→倉和"}
 {"start": 170.1, "pos": 7, "before": "天博智跟", "from": "蒼河", "to": "倉和", "after": "所長停。", "source": "qwen:qwen/qwen3.8-27b", "note": "蒼河→倉和"}
 {"start": 191.44, "pos": 0, "before": "", "from": "BB Benz", "to": "BBands", "after": "。", "source": "git:bc19257"}
+{"start": 380.56, "pos": 12, "before": "易系統，", "from": "掛", "to": "括", "after": "號，資金", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 502.01, "pos": 20, "before": "說像以康", "from": "有", "to": "友", "after": "的例子，", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
+{"start": 552.11, "pos": 9, "before": "時候是雙", "from": "麵", "to": "面", "after": "人，有時", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 829.38, "pos": 5, "before": "以他們出", "from": "報", "to": "包", "after": "的機會也", "source": "git:bc19257"}
 {"start": 1124.01, "pos": 8, "before": "數是採購", "from": "淨利", "to": "經理人", "after": "指數，", "source": "git:bc19257"}
 {"start": 1236.93, "pos": 15, "before": "度很高的", "from": "態度", "to": "台灣", "after": "，", "source": "git:bc19257"}

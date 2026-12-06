@@ -1,8 +1,12 @@
 {"start": 64.2, "pos": 33, "before": "在日本的", "from": "奇異", "to": "埼玉", "after": "縣有這樣", "source": "git:bc19257"}
+{"start": 150.6, "pos": 26, "before": "跟他講說", "from": "乾", "to": "幹", "after": "你當然蠻", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 176.08, "pos": 29, "before": "我就想說", "from": "乾", "to": "幹", "after": "你不是很", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 801.08, "pos": 5, "before": "是可能在", "from": "墨", "to": "摩爾", "after": "多瓦這邊", "source": "git:bc19257"}
 {"start": 817.0, "pos": 11, "before": "其實在推", "from": "趣二話", "to": "去俄化", "after": "", "source": "git:bc19257"}
+{"start": 1020.6, "pos": 6, "before": "封鎖你的", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1122.5, "pos": 10, "before": "有後端的", "from": "風策", "to": "封測", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "風策→封測"}
 {"start": 1179.88, "pos": 3, "before": "記憶體", "from": "領動", "to": "凜冬", "after": "", "source": "git:bc19257"}
+{"start": 1193.26, "pos": 6, "before": "你除非是", "from": "隻", "to": "只", "after": "看一兩個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1208.16, "pos": 0, "before": "", "from": "Nord跟", "to": "NOR 跟 ", "after": "NAND", "source": "git:bc19257"}
 {"start": 1209.3, "pos": 6, "before": "搞不清楚", "from": "D-RAN", "to": "DRAM", "after": "跟NAN", "source": "git:bc19257"}
 {"start": 1220.12, "pos": 0, "before": "", "from": "凱蝦", "to": "鎧俠", "after": "的汙染事", "source": "git:bc19257"}
@@ -11,6 +15,7 @@
 {"start": 1321.72, "pos": 18, "before": "one ", "from": "RFSAMS", "to": "RF Semis", "after": "", "source": "git:bc19257"}
 {"start": 1326.5, "pos": 8, "before": "裡面又以", "from": "紅街科跟文貌", "to": "宏捷科與穩懋", "after": "", "source": "git:bc19257"}
 {"start": 1329.34, "pos": 4, "before": "他是放在", "from": "on the way", "to": "Underweight", "after": "這邊", "source": "git:bc19257"}
+{"start": 1340.6, "pos": 0, "before": "", "from": "其實有很多的網通商品", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1341.58, "pos": 7, "before": "紅街科跟", "from": "文貌", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1341.58, "pos": 3, "before": "你就想", "from": "紅街", "to": "宏捷", "after": "科跟穩懋", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 紅街科→宏捷科"}
 {"start": 1351.08, "pos": 0, "before": "", "from": "紅街", "to": "宏捷", "after": "科其實在", "source": "qwen:qwen/qwen3.8-27b", "note": "紅街科→宏捷科"}
@@ -38,6 +43,7 @@
 {"start": 1994.43, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2096.63, "pos": 8, "before": "效都超過", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2098.45, "pos": 3, "before": "最後做", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2105.45, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2109.75, "pos": 4, "before": "今年開局", "from": "每", "to": "美", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2302.61, "pos": 4, "before": "或是像讓", "from": "挨", "to": "癌", "after": "大一樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2533.52, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -1,8 +1,11 @@
+{"start": 26.08, "pos": 8, "before": "護你的網", "from": "絡", "to": "路", "after": "安全", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 46.68, "pos": 6, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "", "source": "git:a4277a0"}
 {"start": 48.92, "pos": 5, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "", "source": "git:a4277a0"}
 {"start": 552.41, "pos": 2, "before": "一個", "from": "life", "to": "live", "after": " spa", "source": "git:a4277a0"}
 {"start": 824.91, "pos": 11, "before": "有遲到回", "from": "答", "to": "檔", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 864.69, "pos": 4, "before": "其中一個", "from": "賬", "to": "帳", "after": "號就是這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1053.05, "pos": 3, "before": "他上的", "from": "臺子騎", "to": "台指期", "after": "的口數是", "source": "git:a4277a0"}
+{"start": 1292.03, "pos": 5, "before": "的最低的", "from": "賬", "to": "帳", "after": "戶是18", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1361.53, "pos": 5, "before": "媽的幹我", "from": "左邊高盤多", "to": "整根大盤倒", "after": "下來給你", "source": "llm:qwen/qwen3.8-27b", "note": "左邊高盤多→整根大盤倒 (term)"}
 {"start": 1598.3, "pos": 4, "before": "或是一些", "from": "付", "to": "複", "after": "委託的錢", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1860.82, "pos": 4, "before": "因為這個", "from": "Robotex", "to": "Robotaxi", "after": "的上限", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
@@ -16,11 +19,13 @@
 {"start": 2150.72, "pos": 3, "before": "也祝福", "from": "來", "to": "癌", "after": "大家一切", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2205.42, "pos": 6, "before": "的留言被", "from": "古來", "to": "股癌", "after": "唸到了", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2206.84, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2210.8, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "上說法很", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2217.38, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2293.52, "pos": 7, "before": "有跟那個", "from": "Andrew", "to": "Anduril", "after": "", "source": "git:a4277a0"}
 {"start": 2294.82, "pos": 0, "before": "", "from": "我", "to": "", "after": "去買一些", "source": "git:a4277a0"}
 {"start": 2303.5, "pos": 3, "before": "那你說", "from": "路", "to": "陸", "after": "路接廊的", "source": "git:a4277a0"}
 {"start": 2303.5, "pos": 6, "before": "說陸路接", "from": "廊", "to": "壤", "after": "的俄羅斯", "source": "git:a4277a0"}
+{"start": 2413.98, "pos": 2, "before": "我是", "from": "隻", "to": "只", "after": "對於我自", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2442.8, "pos": 4, "before": "只是當時", "from": "付", "to": "複", "after": "委託手續", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2445.94, "pos": 2, "before": "現在", "from": "付", "to": "複", "after": "委託的手", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2618.88, "pos": 10, "before": "要我取消", "from": "親身", "to": "慶生", "after": "旅遊", "source": "qwen:qwen/qwen3.8-27b", "note": "親身→慶生"}
@@ -28,3 +33,4 @@
 {"start": 2767.43, "pos": 11, "before": "ow或是", "from": "風", "to": "楓", "after": "之谷RT", "source": "git:a4277a0"}
 {"start": 2767.43, "pos": 14, "before": "是楓之谷", "from": "RTL", "to": " Artale", "after": "嗎？", "source": "git:a4277a0"}
 {"start": 2866.99, "pos": 2, "before": "相親", "from": "來", "to": "癌", "after": "大能夠接", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2983.47, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前就", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

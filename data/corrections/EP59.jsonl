@@ -8,6 +8,7 @@
 {"start": 1395.07, "pos": 5, "before": "以如果在", "from": "電影", "to": "疫情", "after": "裡面，", "source": "git:bc19257"}
 {"start": 1395.49, "pos": 1, "before": "再", "from": "居", "to": "繼續", "after": "這樣燒下", "source": "git:bc19257"}
 {"start": 1564.17, "pos": 4, "before": "他說請問", "from": "古來", "to": "股癌", "after": "大大一週", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 1574.95, "pos": 2, "before": "插低", "from": "掛", "to": "括", "after": "號我朋友", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1674.65, "pos": 9, "before": "灣券商的", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1811.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好五", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1814.16, "pos": 4, "before": "可是感覺", "from": "挨", "to": "癌", "after": "大的人生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

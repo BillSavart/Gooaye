@@ -24,6 +24,7 @@
 {"start": 1705.26, "pos": 11, "before": "會討論金", "from": "利", "to": "麗", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "金利→金麗; 金利科→金麗科"}
 {"start": 1707.04, "pos": 1, "before": "金", "from": "利", "to": "麗", "after": "科可能差", "source": "qwen:qwen/qwen3.8-27b", "note": "金利→金麗; 金利科→金麗科"}
 {"start": 1761.94, "pos": 5, "before": "是最近在", "from": "拼命", "to": "PMIC", "after": "市場的一", "source": "git:bc19257"}
+{"start": 1814.88, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號左蛋大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2005.96, "pos": 14, "before": "去做一些", "from": "臺紙", "to": "台指", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 2162.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大喬五爸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2171.74, "pos": 8, "before": "這邊詢問", "from": "挨", "to": "癌", "after": "大爸爸該", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

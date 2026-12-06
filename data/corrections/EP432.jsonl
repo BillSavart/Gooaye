@@ -11,6 +11,7 @@
 {"start": 980.74, "pos": 2, "before": "應該", "from": "COWAS", "to": "CoWoS", "after": "這邊是順", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
 {"start": 980.74, "pos": 57, "before": "能本來在", "from": "COWAS", "to": "CoWoS", "after": "這邊，然", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
 {"start": 1338.44, "pos": 0, "before": "", "from": "公衛電", "to": "供應鏈", "after": "做出來的", "source": "llm:qwen/qwen3.8-27b", "note": "公衛電→供應鏈 (term)"}
+{"start": 1368.38, "pos": 0, "before": "", "from": "那只是我們都是在看更好的一個未來，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1381.62, "pos": 17, "before": "海或是說", "from": "FIA", "to": "FIH", "after": "就整個大", "source": "llm:qwen/qwen3.8-27b", "note": "FIA→FIH (company)"}
 {"start": 1682.16, "pos": 5, "before": "像說一個", "from": "G12", "to": "G42", "after": ",", "source": "git:bc19257"}
 {"start": 1775.56, "pos": 18, "before": "再做一波", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
@@ -18,6 +19,7 @@
 {"start": 1790.92, "pos": 15, "before": "va或是", "from": "Crawlweave", "to": "CoreWeave", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Crawlweave→CoreWeave"}
 {"start": 1837.34, "pos": 8, "before": "妒為什麼", "from": "愛", "to": "癌", "after": "大跟我一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1847.62, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大還是繼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1912.16, "pos": 4, "before": "像可能網", "from": "絡", "to": "路", "after": "上一些吵", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1919.78, "pos": 16, "before": "非常喜歡", "from": "揮打", "to": "輝達", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 2149.07, "pos": 2, "before": "請教", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2165.88, "pos": 9, "before": "任何一個", "from": "壽星", "to": "受薪", "after": "階級來講", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}

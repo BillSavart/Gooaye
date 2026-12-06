@@ -23,10 +23,13 @@
 {"start": 1431.26, "pos": 2, "before": "再來", "from": "Unicor", "to": "Uniqlo", "after": ",", "source": "git:bc19257"}
 {"start": 1435.44, "pos": 0, "before": "", "from": "Unicor", "to": "Uniqlo", "after": "是買得到", "source": "qwen:qwen/qwen3.8-27b", "note": "Unicor→Uniqlo"}
 {"start": 1436.26, "pos": 5, "before": "就跟我說", "from": "Unicor", "to": "Uniqlo", "after": "還是比Z", "source": "qwen:qwen/qwen3.8-27b", "note": "Unicor→Uniqlo"}
+{"start": 1609.53, "pos": 12, "before": "的價值股", "from": "付P", "to": "復辟", "after": ",", "source": "review", "note": "tier1b: value stock revival"}
 {"start": 1711.57, "pos": 11, "before": "一個會有", "from": "painting", "to": "panic", "after": " att", "source": "git:bc19257"}
 {"start": 1982.09, "pos": 11, "before": "接開一桌", "from": "古埃", "to": "股癌", "after": "雙北韭菜", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1992.15, "pos": 6, "before": "想來感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2104.79, "pos": 4, "before": "白衛我聽", "from": "來", "to": "癌", "after": "大這麼久", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2397.48, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有金", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2402.98, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號預算5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2480.46, "pos": 12, "before": "那種什麼", "from": "TikTrak", "to": "Tick Trade", "after": "之類的，", "source": "git:bc19257"}
 {"start": 2693.67, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2694.05, "pos": 12, "before": "開始收聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

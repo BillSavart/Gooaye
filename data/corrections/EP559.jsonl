@@ -27,16 +27,21 @@
 {"start": 1483.29, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大優質的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1487.41, "pos": 1, "before": "向", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1491.85, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大大二寶", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1531.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1738.59, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不少家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1751.59, "pos": 6, "before": "拜託直男", "from": "俏婦", "to": "教父", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "直男俏婦→直男教父 (term)"}
+{"start": 1885.81, "pos": 16, "before": "ano ", "from": "Dabi", "to": "David", "after": ",", "source": "review", "note": "tier1c: Maneskin Damiano David"}
 {"start": 1954.63, "pos": 3, "before": "我想對", "from": "艾", "to": "癌", "after": "大跟所有", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1961.31, "pos": 2, "before": "如果", "from": "艾", "to": "癌", "after": "大和眾多", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1964.99, "pos": 2, "before": "希望", "from": "艾", "to": "癌", "after": "大可以助", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1970.53, "pos": 2, "before": "祝福", "from": "艾", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2040.65, "pos": 4, "before": "我更喜歡", "from": "硬", "to": "應", "after": "材，", "source": "git:a4277a0"}
 {"start": 2047.13, "pos": 6, "before": "果想要跳", "from": "硬", "to": "應", "after": "材的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
+{"start": 2054.55, "pos": 8, "before": "有實力跳", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2100.61, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2184.97, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2189.83, "pos": 2, "before": "還有", "from": "AIDA", "to": "癌大", "after": "對於美股", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2192.55, "pos": 6, "before": "短進短出", "from": "掛", "to": "括", "after": "號持有幾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2243.37, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "最愛款是", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2244.81, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好，小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2253.19, "pos": 2, "before": "聽到", "from": "AIDA", "to": "癌大", "after": "也會玩小", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

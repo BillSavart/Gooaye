@@ -4,6 +4,7 @@
 {"start": 48.19, "pos": 1, "before": "讓", "from": "棉", "to": "眠", "after": "豆腐一秒", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 66.05, "pos": 4, "before": "現在就上", "from": "棉", "to": "眠", "after": "豆腐的官", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 76.85, "pos": 4, "before": "那這一集", "from": "棉", "to": "眠", "after": "豆腐開頭", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
+{"start": 645.43, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "看有料的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 852.42, "pos": 14, "before": "這個就是", "from": "9", "to": "99", "after": "美元的方", "source": "llm:qwen/qwen3.8-27b", "note": "9美元→99美元 (number)"}
 {"start": 879.28, "pos": 6, "before": "再來就是", "from": "Robotexy", "to": "Robotaxi", "after": ",", "source": "git:a4277a0"}
 {"start": 890.2, "pos": 0, "before": "", "from": "Robotexy", "to": "Robotaxi", "after": "的話，", "source": "git:a4277a0"}
@@ -14,12 +15,14 @@
 {"start": 1074.04, "pos": 8, "before": "接叫這種", "from": "Robotex或Cybercap", "to": "Robotaxi或Cybercab", "after": ",", "source": "git:a4277a0"}
 {"start": 1084.7, "pos": 6, "before": "我們在估", "from": "Robotex", "to": "Robotaxi", "after": "市場的時", "source": "git:a4277a0"}
 {"start": 1103.58, "pos": 6, "before": "時為什麼", "from": "Cybercap", "to": "Cybercab", "after": "的價格可", "source": "git:a4277a0"}
+{"start": 1229.14, "pos": 0, "before": "", "from": "然後在外加媒體一定會幫忙，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1293.42, "pos": 12, "before": "像是魏哲", "from": "嘉", "to": "家", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 1421.33, "pos": 0, "before": "", "from": "Cybercap", "to": "Cybercab", "after": ",", "source": "git:a4277a0"}
 {"start": 1457.29, "pos": 4, "before": "五星吹捧", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1458.17, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大這幾年", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1467.73, "pos": 5, "before": "希望透過", "from": "愛", "to": "癌", "after": "大的金口", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1471.11, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大一家大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1576.18, "pos": 10, "before": "一家安康", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1664.62, "pos": 11, "before": "去爭一些", "from": "WIFE", "to": "Waifu", "after": " eng", "source": "git:a4277a0"}
 {"start": 1859.94, "pos": 4, "before": "現在除了", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1890.74, "pos": 4, "before": "新手爸媽", "from": "挨", "to": "癌", "after": "大好經歷", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -27,10 +30,13 @@
 {"start": 2304.83, "pos": 10, "before": "都要聽著", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2309.17, "pos": 3, "before": "那想請", "from": "來", "to": "癌", "after": "大家祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2313.25, "pos": 3, "before": "也祝福", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2455.53, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號諸位的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2564.09, "pos": 3, "before": "拿來買", "from": "付", "to": "複", "after": "委託存美", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2640.22, "pos": 12, "before": "這種大盤", "from": "植樹", "to": "指數", "after": "型的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "大盤植樹→大盤指數"}
 {"start": 2651.28, "pos": 10, "before": "遠徵33", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2651.28, "pos": 7, "before": "位33遠", "from": "徵", "to": "征", "after": "33癌大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2748.8, "pos": 3, "before": "10%", "from": "VO", "to": "VOO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 2749.8, "pos": 2, "before": "5%", "from": "PENTIR", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "PENTIR→Palantir"}
 {"start": 2841.43, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2853.05, "pos": 9, "before": "錯過任何", "from": "挨", "to": "癌", "after": "大的集數", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2885.37, "pos": 1, "before": "裡", "from": "麵", "to": "面", "after": "包含了棉", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

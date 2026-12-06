@@ -17,14 +17,18 @@
 {"start": 1958.97, "pos": 13, "before": "龍頭研華", "from": "滑汗", "to": "樺漢", "after": "的事情", "source": "qwen:qwen/qwen3.8-27b", "note": "滑汗→樺漢; 煙花→研華"}
 {"start": 1964.01, "pos": 3, "before": "可能請", "from": "來", "to": "癌", "after": "大家解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1965.43, "pos": 2, "before": "所以", "from": "煙花", "to": "研華", "after": "是我自己", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
+{"start": 2007.81, "pos": 0, "before": "", "from": "可能CDE正在一個往下走的", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2051.6, "pos": 1, "before": "那", "from": "華", "to": "樺", "after": "漢的話", "source": "qwen:qwen/qwen3.8-27b", "note": "華漢→樺漢"}
 {"start": 2063.0, "pos": 1, "before": "瑞", "from": "奇", "to": "祺", "after": " 華漢", "source": "git:d43172a"}
 {"start": 2063.0, "pos": 3, "before": "瑞祺 ", "from": "華", "to": "樺", "after": "漢", "source": "qwen:qwen/qwen3.8-27b", "note": "華漢→樺漢"}
 {"start": 2157.94, "pos": 1, "before": "聽", "from": "古來", "to": "股癌", "after": "最喜歡聽", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2252.22, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號神明來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2270.54, "pos": 6, "before": "不知道臭", "from": "白", "to": "百", "after": "靈果", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2482.01, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "應該會看", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 2496.91, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "跟Goo", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 2573.13, "pos": 1, "before": "是", "from": "Entropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Entropic→Anthropic"}
 {"start": 2617.55, "pos": 5, "before": "那個什麼", "from": "FreeStack", "to": "Fluidstack", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "FreeStack→Fluidstack (company)"}
+{"start": 2716.56, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號童年創", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2832.62, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2834.86, "pos": 1, "before": "那", "from": "中", "to": "棕", "after": "二有上過", "source": "llm:qwen/qwen3.8-27b", "note": "中二→棕二 (proper_noun)"}
 {"start": 2839.16, "pos": 2, "before": "如果", "from": "艾", "to": "癌", "after": "大是輕度", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

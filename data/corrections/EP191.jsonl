@@ -21,6 +21,7 @@
 {"start": 2456.35, "pos": 8, "before": "打比較多", "from": "太鼓", "to": "台股", "after": "這樣", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
 {"start": 2459.87, "pos": 0, "before": "", "from": "太鼓", "to": "台股", "after": "的一些小", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
 {"start": 2468.73, "pos": 0, "before": "", "from": "太鼓", "to": "台股", "after": "真的有像", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
+{"start": 2547.53, "pos": 0, "before": "", "from": "我可能只有拖了一半", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2572.79, "pos": 4, "before": "然後金狙", "from": "臺藥", "to": "台燿", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿"}
 {"start": 2572.79, "pos": 3, "before": "然後金", "from": "狙", "to": "居", "after": "台燿", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 金狙→金居"}
 {"start": 2575.47, "pos": 3, "before": "那這個", "from": "臺藥", "to": "台燿", "after": "是銅箔機", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿; 銅箔機板→銅箔基板"}

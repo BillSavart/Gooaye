@@ -3,6 +3,7 @@
 {"start": 79.64, "pos": 20, "before": "的MIT", "from": "席幕", "to": " 洗沐", "after": "品牌SE", "source": "git:bc19257"}
 {"start": 79.64, "pos": 25, "before": "洗沐品牌", "from": "SENORIAN SAHOLIA", "to": "森歐黎漾 Saholia", "after": "連續三年", "source": "git:bc19257"}
 {"start": 88.0, "pos": 24, "before": "絲限定，", "from": "直徑", "to": "植淨", "after": "化30天", "source": "git:bc19257"}
+{"start": 88.0, "pos": 17, "before": "網購買，", "from": "國外", "to": "股癌", "after": "粉絲限定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 454.96, "pos": 23, "before": "一個那個", "from": "古埃", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 454.96, "pos": 50, "before": "下面那個", "from": "古埃", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 720.69, "pos": 15, "before": "邊有一個", "from": "骨牌", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
@@ -30,6 +31,7 @@
 {"start": 2885.15, "pos": 1, "before": "做", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2886.33, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好; 他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 2900.81, "pos": 3, "before": "再謝謝", "from": "AIDA", "to": "癌大", "after": "用心的分", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2904.75, "pos": 3, "before": "臺達，", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2905.51, "pos": 0, "before": "", "from": "源泰", "to": "元太", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
 {"start": 2905.89, "pos": 6, "before": "都是跟著", "from": "AIDA", "to": "癌大", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2910.45, "pos": 4, "before": "總之謝謝", "from": "AIDA", "to": "癌大", "after": "開這個節", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開; 謝AIDA→謝癌大; 謝AIDA開→謝癌大開; 謝謝AIDA→謝謝癌大"}

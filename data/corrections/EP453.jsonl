@@ -1,6 +1,7 @@
 {"start": 27.92, "pos": 8, "before": "人宴的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 41.16, "pos": 21, "before": "com/", "from": ".gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1，或→gooaye，或"}
 {"start": 41.16, "pos": 45, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 41.16, "pos": 37, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 518.38, "pos": 4, "before": "那是不是", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 588.11, "pos": 2, "before": "一些", "from": "AGE", "to": "Edge", "after": "的解放，", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1215.94, "pos": 15, "before": "垂直式的", "from": "RAC", "to": "Rack", "after": ",", "source": "git:bc19257"}
@@ -29,6 +30,8 @@
 {"start": 1674.39, "pos": 11, "before": "tel的", "from": "高低", "to": "Gaudi", "after": "上面，", "source": "llm:qwen/qwen3.8-27b", "note": "高低→Gaudi (term)"}
 {"start": 1730.35, "pos": 14, "before": "一個高度", "from": "E", "to": "已", "after": "反應的狀", "source": "git:bc19257"}
 {"start": 1961.22, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2162.67, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號捲舌，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2550.7, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號八行，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2923.49, "pos": 4, "before": "五星吹捧", "from": "挨", "to": "癌", "after": "大好厲害", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2932.31, "pos": 4, "before": "在這邊請", "from": "挨", "to": "癌", "after": "大用客家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2952.31, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安今年", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

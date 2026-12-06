@@ -38,7 +38,10 @@
 {"start": 1927.22, "pos": 5, "before": "虎之前說", "from": "Pantier", "to": "Palantir", "after": "的估值已", "source": "git:a4277a0"}
 {"start": 2019.06, "pos": 0, "before": "", "from": "Parentier", "to": "Palantir", "after": "跟Tes", "source": "git:a4277a0"}
 {"start": 2275.79, "pos": 13, "before": "笑自己是", "from": "Rive City", "to": "rice eating", "after": " mot", "source": "llm:qwen/qwen3.8-27b", "note": "Rive City→rice eating (term)"}
+{"start": 2370.77, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不含年", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2376.57, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號繳完頭", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2381.37, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是否會屌", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2384.89, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號預售屋", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2849.84, "pos": 0, "before": "", "from": "虛的P", "to": "Shiller P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 2850.74, "pos": 8, "before": "大家覺得", "from": "虛的P", "to": "Shiller P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 2921.88, "pos": 18, "before": "就開始聽", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

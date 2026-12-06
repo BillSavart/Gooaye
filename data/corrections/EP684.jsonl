@@ -1,3 +1,6 @@
+{"start": 15.18, "pos": 10, "before": "會打開對", "from": "賬", "to": "帳", "after": "單，看到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 194.56, "pos": 0, "before": "", "from": "那像他這個時代，基本上就不會對孩子做這些東西。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 224.82, "pos": 0, "before": "", "from": "那所以想想就覺得非常的有道理啦，就是，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 500.34, "pos": 10, "before": "到那個黃", "from": "蟲人", "to": "崇仁", "after": "逝世的新", "source": "llm:qwen/qwen3.8-27b", "note": "黃蟲人→黃崇仁 (proper_noun); 鷹眼涼→尹衍樑 (proper_noun)"}
 {"start": 500.34, "pos": 24, "before": "前陣子是", "from": "鷹眼涼", "to": "尹衍樑", "after": "，那其實", "source": "llm:qwen/qwen3.8-27b", "note": "黃蟲人→黃崇仁 (proper_noun); 鷹眼涼→尹衍樑 (proper_noun)"}
 {"start": 514.36, "pos": 8, "before": "厭這種各", "from": "達", "to": "打", "after": "五十大板", "source": "llm:qwen/qwen3.8-27b", "note": "各達五十大板→各打五十大板 (term)"}
@@ -12,12 +15,15 @@
 {"start": 1037.22, "pos": 15, "before": "經變成是", "from": "Enthropic", "to": "Anthropic", "after": " SPV", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1041.92, "pos": 7, "before": "能要去買", "from": "Enthropic", "to": "Anthropic", "after": "未來潛在", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1159.62, "pos": 5, "before": "然以這個", "from": "未", "to": "胃", "after": "納量來講", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 1373.3, "pos": 3, "before": "看什麼", "from": "Gentry", "to": "Jane Street", "after": ",", "source": "review", "note": "tier1b: Jane Street quant"}
 {"start": 1398.34, "pos": 2, "before": "這個", "from": "儲", "to": "處", "after": "置股的制", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 1406.1, "pos": 6, "before": "到這種縮", "from": "儲值", "to": "處置", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
 {"start": 1411.2, "pos": 13, "before": "個小型的", "from": "儲值", "to": "處置", "after": "股裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 1477.8, "pos": 2, "before": "你在", "from": "泰國", "to": "台股", "after": "市場，", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 1761.56, "pos": 9, "before": "打過紅眼", "from": "錄筆", "to": "露比", "after": "的二週目", "source": "llm:qwen/qwen3.8-27b", "note": "紅眼錄筆→紅眼露比 (proper_noun)"}
+{"start": 1956.07, "pos": 16, "before": "是職業操", "from": "守", "to": "盤手", "after": "，", "source": "review", "note": "tier1b: professional trader"}
 {"start": 1961.69, "pos": 8, "before": "要請教天", "from": "鑽", "to": "賺", "after": "法師開示", "source": "llm:qwen/qwen3.8-27b", "note": "天鑽→天賺 (proper_noun)"}
+{"start": 1988.93, "pos": 16, "before": "是職業操", "from": "守", "to": "盤手", "after": "，", "source": "review", "note": "tier1b: professional trader"}
 {"start": 2105.18, "pos": 12, "before": "可以保佑", "from": "利基", "to": "力積", "after": "電早日破", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電"}
 {"start": 2125.16, "pos": 6, "before": "再來講說", "from": "利基", "to": "力積", "after": "電早日破", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電"}
 {"start": 2127.04, "pos": 11, "before": "要只有說", "from": "利基", "to": "力積", "after": "電，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電; 利基電，→力積電，"}
@@ -26,4 +32,5 @@
 {"start": 2292.18, "pos": 2, "before": "其實", "from": "付", "to": "複", "after": "委託這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2401.1, "pos": 3, "before": "避開如", "from": "打抗", "to": "達康", "after": "泡沫的崩", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 2450.38, "pos": 3, "before": "像那個", "from": "Monich Public", "to": "Mohnish Pabrai", "after": "以前就有", "source": "git:d43172a"}
+{"start": 2631.61, "pos": 4, "before": "今天就是", "from": "隻", "to": "只", "after": "用股價去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2662.83, "pos": 6, "before": "不停的去", "from": "貪貧", "to": "攤平", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}

@@ -1,6 +1,8 @@
 {"start": 53.8, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的獨家折", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 489.88, "pos": 6, "before": "大家都是", "from": "隻", "to": "只", "after": "會看多的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 758.08, "pos": 6, "before": "重新關進", "from": "星星", "to": "新興", "after": "市場裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 星星市場→新興市場"}
 {"start": 903.18, "pos": 14, "before": "已經開始", "from": "滅絲", "to": "消失", "after": "了", "source": "git:bc19257"}
+{"start": 1389.82, "pos": 8, "before": "S EV", "from": " EVIDA", "to": "/EBITDA", "after": "", "source": "review", "note": "tier1c: EV/EBITDA"}
 {"start": 1488.1, "pos": 3, "before": "這個年", "from": "負額", "to": "複合", "after": "成長是多", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
 {"start": 1612.04, "pos": 3, "before": "最後祝", "from": "來", "to": "癌", "after": "大家全家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1637.08, "pos": 3, "before": "卻要買", "from": "三萬塊錢上市", "to": "兩三千塊甚至", "after": "", "source": "git:bc19257"}

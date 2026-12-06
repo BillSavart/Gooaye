@@ -6,6 +6,7 @@
 {"start": 59.6, "pos": 53, "before": "AYE，", "from": "想包5", "to": "享85", "after": "折的優惠", "source": "git:d43172a"}
 {"start": 119.6, "pos": 22, "before": "，先去買", "from": "紫蘇", "to": "指數", "after": "，因為我", "source": "git:d43172a"}
 {"start": 176.08, "pos": 5, "before": "麼講，以", "from": "騙蓋權", "to": "偏概全", "after": "，或是以", "source": "git:d43172a"}
+{"start": 188.08, "pos": 2, "before": "我是", "from": "隻", "to": "只", "after": "會覺得說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 225.28, "pos": 8, "before": "到哪都是", "from": "文", "to": "仁", "after": "勳哥的簽", "source": "git:d43172a"}
 {"start": 473.34, "pos": 15, "before": "就是用在", "from": "Argentic", "to": "Agentic", "after": "的AI ", "source": "git:d43172a"}
 {"start": 478.06, "pos": 39, "before": "為現在的", "from": "Argentic", "to": "Agentic", "after": " Wor", "source": "git:d43172a"}
@@ -30,6 +31,8 @@
 {"start": 1946.35, "pos": 15, "before": "一大堆股", "from": "息", "to": "期", "after": "", "source": "git:d43172a"}
 {"start": 2065.75, "pos": 5, "before": "或是用跟", "from": "秋口", "to": "Choco", "after": "的聲音祝", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2123.17, "pos": 6, "before": "知道孟恭", "from": "Chika", "to": "Choco", "after": "的腳趾頭", "source": "llm:qwen/qwen3.8-27b", "note": "Chika→Choco (proper_noun)"}
+{"start": 2176.11, "pos": 33, "before": "玩就好，", "from": "掛", "to": "括", "after": "號每天都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2183.53, "pos": 7, "before": "程盯著，", "from": "掛", "to": "括", "after": "號非生父", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2193.43, "pos": 4, "before": "一直看到", "from": "Frez", "to": "Threads", "after": "有人在謝", "source": "git:d43172a"}
 {"start": 2193.43, "pos": 18, "before": "謝謝你講", "from": "Marvel", "to": "Marvell", "after": "跟被動零", "source": "git:d43172a"}
 {"start": 2193.43, "pos": 28, "before": "l跟被動", "from": "零", "to": "元", "after": "件什麼的", "source": "git:d43172a"}

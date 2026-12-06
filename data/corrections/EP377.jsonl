@@ -12,6 +12,7 @@
 {"start": 1718.96, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1740.95, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "最近除了", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1790.61, "pos": 5, "before": "為我看到", "from": "Many", "to": "Manny", "after": "又在吹原", "source": "git:bc19257"}
+{"start": 1865.7, "pos": 13, "before": "科威特的", "from": "OVNIVA", "to": "Omniva", "after": ",", "source": "review", "note": "tier1b: Kuwait Omniva immersion cooling"}
 {"start": 1868.5, "pos": 6, "before": "另外兩個", "from": "郵", "to": "油", "after": "國的伺服", "source": "llm:qwen/qwen3.8-27b", "note": "郵國→油國 (term)"}
 {"start": 1883.14, "pos": 6, "before": "開始就是", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1925.97, "pos": 2, "before": "認識", "from": "來", "to": "癌", "after": "大的是前", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -21,6 +22,8 @@
 {"start": 2077.69, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2078.63, "pos": 14, "before": "猛男看到", "from": "挨", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2084.57, "pos": 1, "before": "有", "from": "挨", "to": "癌", "after": "大的十分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2189.27, "pos": 4, "before": "所以到底", "from": "乾", "to": "干", "after": "你屁事，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2190.79, "pos": 7, "before": "真的是把", "from": "乾", "to": "干", "after": "你屁事，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2303.15, "pos": 4, "before": "會不會有", "from": "頂太風", "to": "鼎泰豐", "after": "，", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：鼎泰豐（「頂／點」+「太風」）"}
 {"start": 2354.85, "pos": 4, "before": "會不會有", "from": "頂太風", "to": "鼎泰豐", "after": "，", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：鼎泰豐（「頂／點」+「太風」）"}
 {"start": 2361.89, "pos": 1, "before": "但", "from": "頂太風", "to": "鼎泰豐", "after": "我們也是", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：鼎泰豐（「頂／點」+「太風」）"}

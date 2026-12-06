@@ -2,6 +2,7 @@
 {"start": 240.28, "pos": 23, "before": "要覺得說", "from": "W", "to": "網美", "after": "很無腦，", "source": "git:bc19257"}
 {"start": 240.28, "pos": 111, "before": "就是這個", "from": "磁盤", "to": "池畔", "after": "，又是那", "source": "git:bc19257"}
 {"start": 240.28, "pos": 147, "before": "傳，所以", "from": "W", "to": "網美", "after": "也很辛苦", "source": "git:bc19257"}
+{"start": 484.98, "pos": 27, "before": "進去，我", "from": "賬", "to": "帳", "after": "戶有現金", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 846.26, "pos": 0, "before": "", "from": "DTR", "to": "DT", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "DTR→DT (company)"}
 {"start": 883.62, "pos": 7, "before": "導體五大", "from": "ADM", "to": " IDM", "after": ",", "source": "git:bc19257"}
 {"start": 1071.14, "pos": 0, "before": "", "from": "Celantis", "to": "Stellantis", "after": " 202", "source": "qwen:qwen/qwen3.8-27b", "note": "Celantis→Stellantis"}
@@ -24,6 +25,7 @@
 {"start": 2055.74, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "對於初級", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2065.46, "pos": 3, "before": "想了解", "from": "AIDA", "to": "癌大", "after": "的看法，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2114.42, "pos": 0, "before": "", "from": "新", "to": "興", "after": "櫃的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 2126.28, "pos": 2, "before": "可能", "from": "賬", "to": "帳", "after": "戶也會給", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2185.68, "pos": 5, "before": "以跟這個", "from": "刺激", "to": "次級", "after": "市場的投", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 2206.88, "pos": 2, "before": "聽了", "from": "來", "to": "癌", "after": "大上博恩", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2219.7, "pos": 5, "before": "含即便是", "from": "AIDA", "to": "癌大", "after": "的忠實粉", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

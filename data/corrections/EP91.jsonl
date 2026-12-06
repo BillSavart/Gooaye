@@ -1,6 +1,8 @@
+{"start": 64.84, "pos": 6, "before": "折扣碼 ", "from": "GOAYE", "to": "GOOAYE", "after": " 就再達", "source": "review", "note": "tier1c: promo code"}
 {"start": 95.56, "pos": 10, "before": "創辦人，", "from": "Ree", "to": "Reed", "after": " Has", "source": "git:bc19257"}
 {"start": 203.9, "pos": 20, "before": "ill ", "from": "Philps", "to": "Felps", "after": ",", "source": "git:bc19257"}
 {"start": 355.62, "pos": 6, "before": "能會導致", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "git:bc19257"}
+{"start": 387.4, "pos": 3, "before": "那它裡", "from": "麵", "to": "面", "after": "包的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 441.48, "pos": 17, "before": "家提到的", "from": "IPC制裁", "to": "IP 矽智財", "after": "，", "source": "git:bc19257"}
 {"start": 586.2, "pos": 5, "before": "像現在的", "from": "連樹", "to": "臉書", "after": "一樣，", "source": "git:bc19257"}
 {"start": 669.0, "pos": 8, "before": "拉是走在", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
@@ -24,10 +26,13 @@
 {"start": 1342.9, "pos": 1, "before": "這", "from": "Restall", "to": "Resolute", "after": "很沒品，", "source": "git:bc19257"}
 {"start": 1356.34, "pos": 5, "before": "為搞不好", "from": "Kevin Woods", "to": "Cathie Wood", "after": "雖然他失", "source": "git:bc19257"}
 {"start": 1386.22, "pos": 12, "before": "RK假設", "from": "Kevin Woods", "to": "Cathie Wood", "after": "被股權搶", "source": "git:bc19257"}
+{"start": 1477.38, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號現在已", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1495.88, "pos": 0, "before": "", "from": "我記得我第一次進場的時候是533塊，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1512.56, "pos": 7, "before": "國的小鵬", "from": "未", "to": "蔚", "after": "來理想，", "source": "git:bc19257"}
 {"start": 1514.94, "pos": 21, "before": "PPO、", "from": "Vivi", "to": "vivo", "after": "的發展軌", "source": "git:bc19257"}
 {"start": 1625.18, "pos": 10, "before": "到的理想", "from": "未", "to": "蔚", "after": "來小鵬，", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
 {"start": 1654.7, "pos": 12, "before": "直沒有被", "from": "挨", "to": "癌", "after": "大點名，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1806.44, "pos": 6, "before": "我把我對", "from": "賬", "to": "帳", "after": "單丟出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1924.86, "pos": 4, "before": "他說感謝", "from": "海", "to": "癌", "after": "大提供這", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1926.44, "pos": 3, "before": "向請問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 1927.06, "pos": 5, "before": "果想要做", "from": "露骨", "to": "陸股", "after": "的話有什", "source": "git:bc19257"}
@@ -38,6 +43,7 @@
 {"start": 2018.88, "pos": 2, "before": "然後", "from": "詩恩生", "to": "耳妊", "after": "，", "source": "git:bc19257"}
 {"start": 2025.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好像", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2026.92, "pos": 2, "before": "聽了", "from": "挨", "to": "癌", "after": "大pod", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2029.96, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號一萬上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2030.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大會推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2079.74, "pos": 6, "before": "五星大推", "from": "來", "to": "癌", "after": "大吹上天", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2142.44, "pos": 0, "before": "", "from": "青黃", "to": "秦皇", "after": "島Spo", "source": "git:bc19257"}

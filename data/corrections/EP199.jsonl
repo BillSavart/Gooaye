@@ -24,7 +24,10 @@
 {"start": 2669.36, "pos": 0, "before": "", "from": "骨骸", "to": "股癌", "after": "怎麼樣怎", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2703.16, "pos": 1, "before": "那", "from": "阿里巴巴", "to": "癌大", "after": "你好", "source": "git:bc19257"}
 {"start": 2707.44, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "給大家的", "source": "git:bc19257"}
+{"start": 2710.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號小弟前", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2716.1, "pos": 3, "before": "感恩跟", "from": "AIDA", "to": "癌大", "after": "讚嘆AI", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2716.1, "pos": 7, "before": "癌大讚嘆", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2733.2, "pos": 4, "before": "那想要請", "from": "竹尾", "to": "主委", "after": "幫我的女", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2733.2, "pos": 11, "before": "我的女友", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2744.46, "pos": 0, "before": "", "from": "竹尾", "to": "主委", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2760.56, "pos": 5, "before": "後還去追", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

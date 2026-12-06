@@ -1,5 +1,6 @@
 {"start": 11.56, "pos": 13, "before": "脅防護、", "from": "Fret", "to": "Threat", "after": " Pro", "source": "git:a4277a0"}
 {"start": 27.08, "pos": 48, "before": "如果遇到", "from": "所需", "to": "鎖區", "after": "的問題也", "source": "git:a4277a0"}
+{"start": 58.1, "pos": 9, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 643.9, "pos": 7, "before": "應該只有", "from": "Besson", "to": "Bessent", "after": "有話語權", "source": "git:a4277a0"}
 {"start": 650.68, "pos": 0, "before": "", "from": "Ludnick", "to": "Lutnick", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ludnick→Lutnick"}
 {"start": 682.86, "pos": 2, "before": "明天", "from": "Ludnick", "to": "Lutnick", "after": "又講另外", "source": "git:a4277a0"}
@@ -22,6 +23,7 @@
 {"start": 2201.64, "pos": 16, "before": "50或是", "from": "VO", "to": "VOO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 2256.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2267.66, "pos": 3, "before": "那就祝", "from": "愛", "to": "癌", "after": "大家全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2273.68, "pos": 2, "before": "只有", "from": "臺", "to": "台", "after": "積狂殺，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2361.92, "pos": 11, "before": "續的去做", "from": "債評", "to": "再平衡", "after": "等等，", "source": "git:a4277a0"}
 {"start": 2381.16, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "幫五星謀", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2386.34, "pos": 4, "before": "最後恭喜", "from": "AIDA", "to": "癌大", "after": "喜得二寶", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

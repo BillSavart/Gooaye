@@ -1,6 +1,11 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂Sacholia", "to": "黎漾 Saholea", "after": "贊助。", "source": "git:bc19257"}
+{"start": 17.24, "pos": 31, "before": "交給森歐", "from": "里昂", "to": "黎漾", "after": "直徑化咖", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 83.04, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "全系列洗", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 96.26, "pos": 12, "before": "網購買，", "from": "國外", "to": "股癌", "after": "粉絲限定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 96.26, "pos": 5, "before": "喜至森歐", "from": "里昂", "to": "黎漾", "after": "官網購買", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 422.08, "pos": 3, "before": "那個大", "from": "胃肌肉膜", "to": "衛·吉爾摩", "after": "都已經七", "source": "git:bc19257"}
 {"start": 807.88, "pos": 4, "before": "那這個金", "from": "高坡", "to": "阿波羅", "after": "也蠻屌的", "source": "git:bc19257"}
+{"start": 810.02, "pos": 5, "before": "也是看報", "from": "道", "to": "導", "after": "才知道說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1137.54, "pos": 6, "before": "就問你像", "from": "Pedro Singer", "to": "Pat Gelsinger", "after": "跟你講說", "source": "git:bc19257"}
 {"start": 1294.22, "pos": 0, "before": "", "from": "鏡華", "to": "信驊", "after": "2379", "source": "git:bc19257"}
 {"start": 1295.5, "pos": 1, "before": "瑞", "from": "玉", "to": "昱", "after": "都被降頻", "source": "git:bc19257"}
@@ -18,6 +23,8 @@
 {"start": 2131.52, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2139.58, "pos": 4, "before": "但是希望", "from": "艾", "to": "癌", "after": "大用溫暖", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2435.06, "pos": 5, "before": "如果你的", "from": "Millenia", "to": "瑪蓮妮亞", "after": "公仔活過", "source": "git:bc19257"}
+{"start": 2555.78, "pos": 5, "before": "根本就是", "from": "隻", "to": "只", "after": "想要逃避", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2970.75, "pos": 4, "before": "績效大爆", "from": "色", "to": "射", "after": "，", "source": "review", "note": "tier1b: Gooaye slang"}
 {"start": 2974.93, "pos": 6, "before": "我的神和", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2976.91, "pos": 2, "before": "感謝", "from": "秋口", "to": "Choco", "after": "在我臉上", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2986.35, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "狂舔你的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

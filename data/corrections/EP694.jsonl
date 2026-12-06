@@ -18,4 +18,5 @@
 {"start": 2085.9, "pos": 33, "before": "跌破四萬", "from": "航", "to": "喊", "after": "空的開課", "source": "git:d43172a"}
 {"start": 2154.8, "pos": 9, "before": "些產業的", "from": "Age", "to": "Edge", "after": "，像那個", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 2173.22, "pos": 4, "before": "你在那種", "from": "Fresh", "to": "Threads", "after": "上面或是", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 2377.02, "pos": 13, "before": "不是說為", "from": "瞭", "to": "了", "after": "解這件事", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2911.28, "pos": 11, "before": "口祝福，", "from": "決絕期", "to": "九月七", "after": "號生日的", "source": "llm:qwen/qwen3.8-27b", "note": "決絕期號→九月七號 (number)"}

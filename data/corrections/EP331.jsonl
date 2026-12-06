@@ -1,4 +1,6 @@
 {"start": 1006.39, "pos": 4, "before": "這種生成", "from": "是", "to": "式", "after": "AI的風", "source": "qwen:qwen/qwen3.8-27b", "note": "生成是→生成式"}
+{"start": 1206.25, "pos": 0, "before": "", "from": "技能", "to": "晶圓", "after": "代工，", "source": "review", "note": "tier1b: foundry"}
+{"start": 1207.19, "pos": 4, "before": "然後到邊", "from": "際", "to": "緣", "after": "運算，", "source": "review", "note": "tier1b: edge computing"}
 {"start": 1390.77, "pos": 8, "before": "具機大廠", "from": "雅德克", "to": "亞德客", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅德克→亞德客"}
 {"start": 1794.12, "pos": 2, "before": "請問", "from": "來", "to": "癌", "after": "大除了遊", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1896.44, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -14,3 +16,4 @@
 {"start": 2546.49, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2548.83, "pos": 10, "before": "國出身的", "from": "竹尾", "to": "主委", "after": "是否知道", "source": "qwen:qwen/qwen3.8-27b", "note": "的竹尾→的主委; 竹尾→主委"}
 {"start": 2564.72, "pos": 7, "before": "想再請問", "from": "竹尾", "to": "主委", "after": "是講像叉", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2825.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號臺語，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

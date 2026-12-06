@@ -9,7 +9,10 @@
 {"start": 696.21, "pos": 4, "before": "可能小鬼", "from": "谷", "to": "股", "after": "的一個投", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 700.49, "pos": 2, "before": "小鬼", "from": "谷", "to": "股", "after": "他本身波", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 738.61, "pos": 19, "before": "有在使用", "from": "鼓旗", "to": "股期", "after": "去槓。槓", "source": "git:bc19257"}
+{"start": 762.73, "pos": 3, "before": "發哥啊", "from": "臺", "to": "台", "after": "積啊。今", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 762.73, "pos": 16, "before": "蠻不錯。", "from": "臺", "to": "台", "after": "積就從3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 774.13, "pos": 44, "before": "拿他那個", "from": "鼓旗", "to": "股期", "after": "。", "source": "git:bc19257"}
+{"start": 799.89, "pos": 17, "before": "了。然後", "from": "臺", "to": "台", "after": "積要回6", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 873.54, "pos": 13, "before": "。或像是", "from": "PIMIC", "to": "PMIC", "after": "", "source": "git:bc19257"}
 {"start": 877.0, "pos": 7, "before": "東西就是", "from": "PIMIC", "to": "PMIC", "after": "。其實P", "source": "git:bc19257"}
 {"start": 877.0, "pos": 14, "before": "C。其實", "from": "PIMIC", "to": "PMIC", "after": "距離打底", "source": "git:bc19257"}
@@ -31,6 +34,8 @@
 {"start": 1197.51, "pos": 13, "before": "茂達、矽", "from": "蒂", "to": "力-KY", "after": "或什麼的", "source": "git:bc19257"}
 {"start": 1197.51, "pos": 24, "before": "的。其實", "from": "PIMIC", "to": "PMIC", "after": "都還沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 1394.14, "pos": 3, "before": "那小鬼", "from": "谷", "to": "股", "after": "的地方就", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 1503.86, "pos": 26, "before": "長媽媽。", "from": "掛", "to": "括", "after": "號第三次", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1522.4, "pos": 22, "before": "萬的房。", "from": "掛", "to": "括", "after": "號和先生", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1535.8, "pos": 21, "before": "為寶爸。", "from": "矮", "to": "癌", "after": "大。以我", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1727.82, "pos": 64, "before": "尋找大師", "from": "挨", "to": "癌", "after": "大好感謝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1758.62, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好小", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -45,5 +50,6 @@
 {"start": 2052.38, "pos": 2, "before": "明天", "from": "才嫁婚", "to": "來呷薰", "after": "", "source": "git:bc19257"}
 {"start": 2117.04, "pos": 2, "before": "覺得", "from": "骨骸", "to": "股海", "after": "血海無涯", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2124.06, "pos": 8, "before": "服且欣賞", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2163.43, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號第九次", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2833.74, "pos": 9, "before": "直在霸凌", "from": "新", "to": "星", "after": "爺", "source": "git:bc19257"}
 {"start": 2835.78, "pos": 2, "before": "然後", "from": "新", "to": "星", "after": "爺想把他", "source": "git:bc19257"}

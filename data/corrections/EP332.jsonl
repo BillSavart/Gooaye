@@ -1,4 +1,5 @@
 {"start": 24.8, "pos": 57, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 35.66, "pos": 21, "before": "或是輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 56.74, "pos": 103, "before": "唱歌，在", "from": "鴻輝", "to": "宏匯", "after": "廣場裡面", "source": "git:bc19257"}
 {"start": 220.14, "pos": 13, "before": "說，挪威", "from": "爾伯", "to": "卑爾", "after": "根這個地", "source": "git:bc19257"}
 {"start": 264.15, "pos": 27, "before": "會在那邊", "from": "mushpiece", "to": "mosh pit", "after": "，在那邊", "source": "git:bc19257"}
@@ -30,8 +31,12 @@
 {"start": 2178.16, "pos": 3, "before": "像富邦", "from": "煤", "to": "媒", "after": "跟寶雅，", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}
 {"start": 2235.34, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "再繼續上", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2387.82, "pos": 20, "before": "ast聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2405.33, "pos": 6, "before": "上你要摳", "from": "臺", "to": "台", "after": "積發哥，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2407.43, "pos": 3, "before": "就要摳", "from": "臺", "to": "台", "after": "積發哥，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2507.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2510.98, "pos": 5, "before": "我不想讓", "from": "挨", "to": "癌", "after": "大恭喜他", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2525.2, "pos": 2, "before": "那請", "from": "挨", "to": "癌", "after": "大幫忙勸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2761.26, "pos": 4, "before": "那不知道", "from": "AIDA", "to": "癌大", "after": "有沒有什", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2968.09, "pos": 7, "before": "留言請附", "from": "帳", "to": "上", "after": "時間，", "source": "review", "note": "tier1b: attach"}
+{"start": 2981.49, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號改ID", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3009.48, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

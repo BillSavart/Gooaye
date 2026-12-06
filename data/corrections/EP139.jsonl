@@ -1,7 +1,12 @@
+{"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 13.44, "pos": 9, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 56.4, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "Sach", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 72.1, "pos": 9, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Sach", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 176.64, "pos": 24, "before": "也沒有要", "from": "當", "to": "噹", "after": "大家的意", "source": "llm:qwen/qwen3.8-27b", "note": "當→噹 (term)"}
 {"start": 721.07, "pos": 5, "before": "的融資的", "from": "幅", "to": "餘", "after": "額是偏高", "source": "git:bc19257"}
 {"start": 804.03, "pos": 7, "before": "之前講的", "from": "援遊政惡", "to": "元油正2", "after": "的時候，", "source": "git:bc19257"}
 {"start": 804.03, "pos": 7, "before": "之前講的", "from": "元", "to": "原", "after": "油正2的", "source": "qwen:qwen/qwen3.8-27b", "note": "元油正→原油正"}
+{"start": 965.77, "pos": 0, "before": "", "from": "然後成長率，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1107.43, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率拉上", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1144.39, "pos": 6, "before": "去算一個", "from": "For", "to": "Forward", "after": " PE來", "source": "git:bc19257"}
 {"start": 1184.51, "pos": 6, "before": "你再去把", "from": "漢", "to": "撼", "after": "訊，", "source": "git:bc19257"}
@@ -15,5 +20,7 @@
 {"start": 1782.67, "pos": 8, "before": "是會出現", "from": "挨", "to": "癌", "after": "大的種種", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1918.28, "pos": 3, "before": "不知道", "from": "古來", "to": "股癌", "after": "大大對於", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2052.0, "pos": 9, "before": "專製作了", "from": "Pionnext", "to": "Pionex", "after": ",", "source": "git:bc19257"}
+{"start": 2054.8, "pos": 0, "before": "", "from": "Pionnext", "to": "Pionex", "after": ",", "source": "review", "note": "tier1c: Pionex"}
+{"start": 2055.72, "pos": 0, "before": "", "from": "Pionnext", "to": "Pionex", "after": ",", "source": "review", "note": "tier1c: Pionex"}
 {"start": 2079.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大對於這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2327.77, "pos": 4, "before": "癌大新出", "from": "會計", "to": "灰階", "after": "思考，", "source": "git:bc19257"}

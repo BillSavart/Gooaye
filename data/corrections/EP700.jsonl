@@ -32,6 +32,7 @@
 {"start": 2477.62, "pos": 5, "before": "天任陪旺", "from": "系", "to": "矽", "after": "轉倉到某", "source": "qwen:qwen/qwen3.8-27b", "note": "旺系→旺矽"}
 {"start": 2520.64, "pos": 4, "before": "專門在殺", "from": "中", "to": "", "after": "追高的，", "source": "llm:qwen/qwen3.8-27b", "note": "殺中追高→殺追高 (term)"}
 {"start": 2646.26, "pos": 8, "before": "類似那種", "from": "架頭", "to": "價投", "after": "的心態去", "source": "git:d43172a"}
+{"start": 2706.27, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號烤的都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2739.17, "pos": 8, "before": "人超多的", "from": "9分", "to": "九份", "after": "，", "source": "git:d43172a"}
 {"start": 2754.27, "pos": 3, "before": "你要去", "from": "9分", "to": "九份", "after": "的路上，", "source": "git:d43172a"}
 {"start": 2807.19, "pos": 4, "before": "然後吃個", "from": "鹿鞭灘", "to": "路邊攤", "after": "之類的，", "source": "git:d43172a"}

@@ -4,16 +4,21 @@
 {"start": 428.88, "pos": 16, "before": "，那難道", "from": "臺子", "to": "台指", "after": "我們對未", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 433.58, "pos": 7, "before": "不是，像", "from": "臺子", "to": "台指", "after": "的逆價差", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 458.54, "pos": 16, "before": "是我們在", "from": "臺子", "to": "台指", "after": "看到的一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 473.62, "pos": 0, "before": "", "from": "雖然講到這邊，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 484.12, "pos": 2, "before": "但是", "from": "臺子", "to": "台指", "after": "期它是反", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 773.28, "pos": 1, "before": "在", "from": "每", "to": "美", "after": "股的計量", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 1266.18, "pos": 0, "before": "", "from": "然後也有一些新創，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1350.6, "pos": 22, "before": "ay就是", "from": "Porsche", "to": "Berkshire", "after": " Hat", "source": "qwen:qwen/qwen3.8-27b", "note": "Porsche Hathaway→Berkshire Hathaway"}
 {"start": 1435.46, "pos": 0, "before": "", "from": "Crowstrike", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
 {"start": 1437.48, "pos": 11, "before": "一家就是", "from": "Crowstrike", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
 {"start": 1439.86, "pos": 4, "before": "所以如果", "from": "Crowstrike", "to": "CrowdStrike", "after": "烙賽，", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
 {"start": 1445.9, "pos": 2, "before": "然後", "from": "Liotto", "to": "Li Auto", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Liotto→Li Auto (company)"}
 {"start": 1472.84, "pos": 9, "before": "已經跌到", "from": "4P", "to": "Forward P/E", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
+{"start": 1520.68, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "做多，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1629.49, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "解惑與分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1635.25, "pos": 14, "before": "TF或是", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1641.11, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "相信價值", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1646.23, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號也就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1816.78, "pos": 2, "before": "就用", "from": "trading", "to": "trailing", "after": " sto", "source": "qwen:qwen/qwen3.8-27b", "note": "trading→trailing"}
 {"start": 1829.28, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1834.34, "pos": 6, "before": "另外想問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -29,6 +34,7 @@
 {"start": 2475.62, "pos": 5, "before": "你說去壓", "from": "SARS", "to": "SaaS", "after": "可能風險", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 2674.9, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大早安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2675.72, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大四季有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2707.26, "pos": 0, "before": "", "from": "所以我看很多類似的帳號，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2782.68, "pos": 2, "before": "然後", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2791.56, "pos": 1, "before": "跟", "from": "愛", "to": "癌", "after": "大看法，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2793.62, "pos": 3, "before": "那想問", "from": "愛", "to": "癌", "after": "大最近在", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

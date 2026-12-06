@@ -9,6 +9,8 @@
 {"start": 89.32, "pos": 32, "before": "然後灌到", "from": "MULA", "to": "Miula", "after": "這邊去，", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula; MULA的→Miula的"}
 {"start": 89.32, "pos": 52, "before": "呢，就是", "from": "MULA", "to": "Miula", "after": "的節目從", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula; MULA的→Miula的"}
 {"start": 154.58, "pos": 33, "before": "可以分享", "from": "Mula", "to": "Miula", "after": "的東西給", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 193.26, "pos": 0, "before": "", "from": "白", "to": "百", "after": "靈果應該", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 200.18, "pos": 4, "before": "對於我跟", "from": "白", "to": "百", "after": "靈果來講", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 215.68, "pos": 14, "before": "人進來，", "from": "MULA", "to": "Miula", "after": "可以帶著", "source": "git:bc19257"}
 {"start": 222.58, "pos": 8, "before": "他人看到", "from": "MULA", "to": "Miula", "after": "的經驗之", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula; MULA的→Miula的"}
 {"start": 257.37, "pos": 52, "before": "前面講的", "from": "MULA", "to": "Miula", "after": "就在裡面", "source": "git:bc19257"}
@@ -21,6 +23,7 @@
 {"start": 851.88, "pos": 8, "before": "是325", "from": "", "to": "萬", "after": ",", "source": "git:bc19257"}
 {"start": 869.12, "pos": 7, "before": "的貨運的", "from": "積負", "to": "機腹", "after": "能載的量", "source": "git:bc19257"}
 {"start": 1149.56, "pos": 2, "before": "美國", "from": "資料科技全教育", "to": "芝加哥期權交易", "after": "所的，", "source": "git:bc19257"}
+{"start": 1266.6, "pos": 2, "before": "整個", "from": "賬", "to": "帳", "after": "號大概一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1291.62, "pos": 7, "before": "個大賺的", "from": "BO Eggman", "to": "Bill Ackman", "after": "就是這樣", "source": "git:bc19257"}
 {"start": 1374.78, "pos": 5, "before": "後一支是", "from": "SURE", "to": "Shure", "after": "的SM7", "source": "git:bc19257"}
 {"start": 1389.07, "pos": 8, "before": "次我安慰", "from": "資源翼", "to": "志願役", "after": "朋友，", "source": "git:bc19257"}

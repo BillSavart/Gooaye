@@ -1,3 +1,4 @@
+{"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 10.5, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "行動電源", "source": "git:bc19257"}
 {"start": 55.26, "pos": 0, "before": "", "from": "古海", "to": "股癌", "after": "優惠價", "source": "git:bc19257"}
 {"start": 254.34, "pos": 18, "before": "太，像是", "from": "福利聯", "to": "葬送的芙莉蓮", "after": "EP14", "source": "git:bc19257"}
@@ -19,6 +20,7 @@
 {"start": 956.29, "pos": 5, "before": "後可能有", "from": "Spiel", "to": "SPIL", "after": ",", "source": "git:bc19257"}
 {"start": 957.03, "pos": 2, "before": "就是", "from": "細", "to": "矽", "after": "品，", "source": "git:bc19257"}
 {"start": 964.27, "pos": 14, "before": "後段封裝", "from": "OS", "to": "CoWoS", "after": "的部分，", "source": "git:bc19257"}
+{"start": 976.19, "pos": 2, "before": "但是", "from": "隻", "to": "只", "after": "給出15", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 983.03, "pos": 4, "before": "就算他家", "from": "CoreOS", "to": "CoWoS", "after": "的機臺擴", "source": "git:bc19257"}
 {"start": 1041.89, "pos": 9, "before": "能之後在", "from": "COWAS", "to": "CoWoS", "after": "這邊的一", "source": "git:bc19257"}
 {"start": 1068.29, "pos": 8, "before": "低了一些", "from": "揮打", "to": "輝達", "after": "的下單，", "source": "git:bc19257"}
@@ -56,6 +58,7 @@
 {"start": 1905.44, "pos": 6, "before": "給他媽的", "from": "稻妻", "to": "道奇", "after": "隊，", "source": "git:bc19257"}
 {"start": 2129.5, "pos": 4, "before": "那最後做", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2161.86, "pos": 9, "before": "些會玩鬼", "from": "谷", "to": "股", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "鬼谷→鬼股"}
+{"start": 2244.0, "pos": 2, "before": "或是", "from": "隻", "to": "只", "after": "會存錢的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2467.88, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大祝我飛", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2509.76, "pos": 4, "before": "沒有比較", "from": "鄉親", "to": "先進", "after": "啊，", "source": "llm:qwen/qwen3.8-27b", "note": "鄉親→先進 (term)"}
 {"start": 2600.03, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安第一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

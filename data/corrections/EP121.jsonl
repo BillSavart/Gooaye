@@ -13,6 +13,8 @@
 {"start": 1876.85, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大分享投", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1879.71, "pos": 3, "before": "想請教", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 1988.39, "pos": 4, "before": "我會知道", "from": "挨", "to": "癌", "after": "大是因為", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2000.95, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號祝婦女", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2003.57, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號今天是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2214.46, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大節目是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2222.2, "pos": 7, "before": "了近日的", "from": "每", "to": "美", "after": "股下殺大", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2289.29, "pos": 11, "before": "特斯拉彈", "from": "28", "to": " 20%", "after": ",", "source": "git:bc19257"}

@@ -4,6 +4,7 @@
 {"start": 323.41, "pos": 8, "before": "很相信看", "from": "生命", "to": "神明", "after": "會不會幫", "source": "git:bc19257"}
 {"start": 325.37, "pos": 7, "before": "在就覺得", "from": "生命", "to": "神明", "after": "沒有屌用", "source": "git:bc19257"}
 {"start": 367.41, "pos": 0, "before": "", "from": "生命", "to": "神明", "after": "也是這樣", "source": "git:bc19257"}
+{"start": 410.53, "pos": 0, "before": "", "from": "就是我不是那種死忠宰，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 482.63, "pos": 4, "before": "那早期我", "from": "預謀", "to": "岳母", "after": "他確實也", "source": "git:bc19257"}
 {"start": 675.74, "pos": 3, "before": "反正我", "from": "業務", "to": "岳母", "after": "就是覺得", "source": "git:bc19257"}
 {"start": 738.6, "pos": 2, "before": "叫我", "from": "業務", "to": "岳母", "after": "一定要跟", "source": "git:bc19257"}
@@ -35,6 +36,7 @@
 {"start": 1960.04, "pos": 2, "before": "他說", "from": "挨大挨", "to": "癌大癌", "after": "大帥到吊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1967.84, "pos": 5, "before": "望可以讓", "from": "挨", "to": "癌", "after": "大唸到，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1977.8, "pos": 6, "before": "有要請問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1995.26, "pos": 4, "before": "購買公司", "from": "掛", "to": "括", "after": "號小弟目", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1998.18, "pos": 6, "before": "有想了解", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2003.58, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2006.02, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "依然天天", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -56,6 +58,7 @@
 {"start": 2615.56, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "幫我說H", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2627.5, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2629.1, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2638.46, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號未婚，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2900.24, "pos": 5, "before": "要一直去", "from": "嫖", "to": "領", "after": "他的固定", "source": "git:bc19257"}
 {"start": 2913.18, "pos": 11, "before": "去買一些", "from": "跌窗價物", "to": "疊床架屋", "after": "的商品，", "source": "git:bc19257"}
 {"start": 2941.78, "pos": 6, "before": "會變成被", "from": "霸道", "to": "巴到", "after": "，", "source": "git:bc19257"}

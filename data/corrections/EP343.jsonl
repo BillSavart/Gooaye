@@ -33,6 +33,7 @@
 {"start": 2552.68, "pos": 5, "before": "露谷農夫", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2554.3, "pos": 6, "before": "就很喜歡", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2556.68, "pos": 2, "before": "聽到", "from": "挨", "to": "癌", "after": "大也玩，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2557.76, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號還破關", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2566.92, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2567.32, "pos": 2, "before": "麗莎", "from": "秋口", "to": "Choco", "after": "諾亞一家", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2848.07, "pos": 2, "before": "聽子", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -2,12 +2,17 @@
 {"start": 20.48, "pos": 54, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 293.54, "pos": 4, "before": "那長榮航", "from": "泰", "to": "太", "after": "可能比較", "source": "qwen:qwen/qwen3.8-27b", "note": "長榮航泰→長榮航太"}
 {"start": 303.18, "pos": 19, "before": "司叫做長", "from": "益", "to": "異", "after": "嘛。", "source": "git:bc19257"}
+{"start": 479.48, "pos": 8, "before": "直接擺明", "from": "瞭", "to": "了", "after": "就讓你們", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 726.84, "pos": 2, "before": "什麼", "from": "金", "to": "晶", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "金華→晶華"}
+{"start": 797.27, "pos": 3, "before": "去年中", "from": "臺", "to": "台", "after": "積不是有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 821.69, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積的良率", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 841.75, "pos": 16, "before": "於台積電", "from": "駕", "to": "稼", "after": "動率數字", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 855.03, "pos": 5, "before": "果說我在", "from": "Fabulous", "to": "Fabless", "after": "這邊有掌", "source": "git:bc19257"}
+{"start": 998.55, "pos": 13, "before": "zon的", "from": "Anna Purna", "to": "Annapurna", "after": ",", "source": "review", "note": "tier1c: AWS Annapurna Labs"}
 {"start": 1121.73, "pos": 6, "before": "類似說在", "from": "PD", "to": "PTT", "after": "上有一個", "source": "git:bc19257"}
 {"start": 1262.05, "pos": 19, "before": "第二季的", "from": "加", "to": "稼", "after": "動率不好", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1419.66, "pos": 4, "before": "按照那種", "from": "架頭", "to": "價投", "after": "的壓法，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
+{"start": 1536.9, "pos": 3, "before": "到最後", "from": "麵", "to": "面", "after": "人生的所", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1564.08, "pos": 7, "before": "麼樣做好", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 1578.22, "pos": 5, "before": "外一個做", "from": "架頭", "to": "價投", "after": "是賺錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 1579.66, "pos": 3, "before": "那個做", "from": "架頭", "to": "價投", "after": "以為是他", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
@@ -18,6 +23,8 @@
 {"start": 1870.35, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大幫忙解", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1871.85, "pos": 3, "before": "那祝福", "from": "來", "to": "癌", "after": "大每年資", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2456.34, "pos": 11, "before": "雅跟富邦", "from": "美", "to": "媒", "after": "嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦美→富邦媒"}
+{"start": 2562.7, "pos": 3, "before": "而不是", "from": "隻", "to": "只", "after": "想聽你說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2601.65, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號被迪士", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2641.71, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "想法才是", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2644.69, "pos": 3, "before": "很羨慕", "from": "AIDA", "to": "癌大", "after": "的特戰營", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2649.71, "pos": 3, "before": "最後請", "from": "AIDA", "to": "癌大", "after": "幫忙祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

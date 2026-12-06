@@ -1,10 +1,17 @@
 {"start": 1131.66, "pos": 3, "before": "或者說", "from": "晉緣店", "to": "京元電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "晉緣店→京元電"}
 {"start": 1241.78, "pos": 3, "before": "不管是", "from": "Encore", "to": "Amkor", "after": ",", "source": "git:d43172a"}
+{"start": 1242.76, "pos": 2, "before": "或是", "from": "濾", "to": "日月", "after": "光那樣的", "source": "review", "note": "tier1b: ASE Technology"}
 {"start": 1408.46, "pos": 8, "before": "像是一些", "from": "炎掉", "to": "研調", "after": "的單位，", "source": "qwen:qwen/qwen3.8-27b", "note": "一些炎掉→一些研調; 些炎掉→些研調; 炎掉→研調"}
 {"start": 1921.19, "pos": 2, "before": "掛號", "from": "封", "to": "風", "after": "控回檔時", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 1921.19, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號風控回", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1928.19, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2034.44, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2040.22, "pos": 6, "before": "凹單或是", "from": "貪貧", "to": "攤平", "after": "嗎，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 2240.12, "pos": 15, "before": "會單純用", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 2319.9, "pos": 10, "before": "還是會用", "from": "Cloud", "to": "Claude", "after": "為主，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
+{"start": 2479.25, "pos": 9, "before": "後面前回", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2656.98, "pos": 0, "before": "", "from": "炎掉", "to": "研調", "after": "機構跑去", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
+{"start": 2701.76, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號資訊來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2713.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號月格局", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2735.26, "pos": 4, "before": "我們不是", "from": "隻", "to": "只", "after": "去聊說成", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2877.36, "pos": 4, "before": "一堆還在", "from": "Block on", "to": "Backlog", "after": "上面，", "source": "llm:qwen/qwen3.8-27b", "note": "Block on→Backlog (term)"}

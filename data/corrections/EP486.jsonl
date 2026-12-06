@@ -1,3 +1,6 @@
+{"start": 56.02, "pos": 27, "before": "帳時輸入", "from": "國外", "to": "股癌", "after": "優惠碼 ", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 475.15, "pos": 4, "before": "你不是為", "from": "瞭", "to": "了", "after": "解決這個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 477.05, "pos": 3, "before": "你是為", "from": "瞭", "to": "了", "after": "解決其他", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 542.47, "pos": 2, "before": "大家", "from": "看久變", "to": "Joeman", "after": "上傳一個", "source": "git:bc19257"}
 {"start": 606.49, "pos": 0, "before": "", "from": "酒麵", "to": "Joeman", "after": "算是用一", "source": "git:bc19257"}
 {"start": 1109.78, "pos": 11, "before": "概念股半", "from": "瓶蓋", "to": "蘋概", "after": "股都在動", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
@@ -17,6 +20,7 @@
 {"start": 1984.87, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "是一個很", "source": "git:bc19257"}
 {"start": 1989.19, "pos": 9, "before": "ASIC", "from": "裝潢", "to": "狀況", "after": "非常好，", "source": "llm:qwen/qwen3.8-27b", "note": "裝潢→狀況 (term)"}
 {"start": 2158.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大樂不樂", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2162.35, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號如電商", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2340.65, "pos": 4, "before": "他跟一般", "from": "壽星", "to": "受薪", "after": "的主管階", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪"}
 {"start": 2458.72, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2481.22, "pos": 4, "before": "那最後用", "from": "秋口", "to": "Choco", "after": "的聲音祝", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

@@ -21,6 +21,8 @@
 {"start": 1822.34, "pos": 6, "before": "也不會用", "from": "古來", "to": "股癌", "after": "的角度去", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1856.34, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1864.32, "pos": 34, "before": "上千倍的", "from": "愛", "to": "癌", "after": "大青睞", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1875.66, "pos": 8, "before": "思考退休", "from": "賬", "to": "帳", "after": "戶的執行", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1887.46, "pos": 16, "before": "以讓退休", "from": "賬", "to": "帳", "after": "戶呈現穩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1890.72, "pos": 20, "before": "園再麻煩", "from": "愛", "to": "癌", "after": "大解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1894.36, "pos": 3, "before": "那現在", "from": "愛", "to": "癌", "after": "大無事分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1894.36, "pos": 11, "before": "分享，做", "from": "愛", "to": "癌", "after": "大成為首", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -28,6 +30,7 @@
 {"start": 2076.64, "pos": 31, "before": "只會想到", "from": "源泰", "to": "元太", "after": "", "source": "git:bc19257"}
 {"start": 2080.52, "pos": 1, "before": "那", "from": "源泰", "to": "元太", "after": "的問題就", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
 {"start": 2229.9, "pos": 7, "before": "星真的在", "from": "32", "to": "3奈米、2", "after": "奈米超車", "source": "git:bc19257"}
+{"start": 2229.9, "pos": 21, "before": "話，這樣", "from": "臺", "to": "台", "after": "積還要玩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2367.52, "pos": 16, "before": "運作就像", "from": "P2LINK", "to": "Peter Lynch", "after": "講就算你", "source": "git:bc19257"}
 {"start": 2399.96, "pos": 12, "before": "五星推推", "from": "來", "to": "癌", "after": "大鳥想請", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2419.94, "pos": 2, "before": "啃起", "from": "來", "to": "癌", "after": "大姐或做", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

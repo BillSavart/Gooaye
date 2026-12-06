@@ -1,5 +1,11 @@
 {"start": 57.08, "pos": 0, "before": "", "from": "gooay1", "to": "gooaye", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
 {"start": 58.42, "pos": 16, "before": "的優惠碼", "from": "gooay1", "to": "gooaye", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
+{"start": 58.42, "pos": 10, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 290.08, "pos": 13, "before": "h & ", "from": "Walensky", "to": "Wollensky", "after": ",", "source": "review", "note": "tier1c: Smith & Wollensky"}
+{"start": 953.67, "pos": 12, "before": "總公司的", "from": "賬", "to": "帳", "after": "號在出貨", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 961.11, "pos": 8, "before": "知道買的", "from": "賬", "to": "帳", "after": "號跟賣的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 961.11, "pos": 13, "before": "號跟賣的", "from": "賬", "to": "帳", "after": "號可以不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 963.79, "pos": 15, "before": "透過買賣", "from": "賬", "to": "帳", "after": "號的不同", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1124.21, "pos": 2, "before": "在法", "from": "術", "to": "說", "after": "上面是講", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1139.33, "pos": 6, "before": "近年來的", "from": "揮打", "to": "輝達", "after": "也變這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1145.55, "pos": 7, "before": "進去什麼", "from": "揮打", "to": "輝達", "after": "什麼的嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -13,9 +19,11 @@
 {"start": 1295.53, "pos": 8, "before": "3 9萬", "from": "REC", "to": "Rack", "after": "的什麼N", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 1367.19, "pos": 4, "before": "那他就是", "from": "CORAS S", "to": "CoWoS-S", "after": "的一個封", "source": "git:bc19257"}
 {"start": 1444.47, "pos": 3, "before": "然後跟", "from": "7個", "to": "機櫃", "after": "廠商會再", "source": "llm:qwen/qwen3.8-27b", "note": "7個廠商→機櫃廠商 (term)"}
+{"start": 1475.2, "pos": 6, "before": "在這種高", "from": "優勢", "to": "U數", "after": "的HGX", "source": "review", "note": "tier1b: high-U rack"}
 {"start": 1531.72, "pos": 4, "before": "然後氣冷", "from": "蓄密", "to": "續命", "after": "嘛，", "source": "git:bc19257"}
 {"start": 1586.92, "pos": 5, "before": "是看一下", "from": "BPG", "to": "BBG", "after": "上面的資", "source": "git:bc19257"}
 {"start": 1616.54, "pos": 1, "before": "先", "from": "夢工", "to": "孟恭", "after": "都說沒什", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 1645.48, "pos": 1, "before": "幹", "from": "영", "to": "嘛", "after": "要來一堆", "source": "review", "note": "tier1a: Breeze-ASR-25 audio-verified hangul fix"}
 {"start": 1788.79, "pos": 3, "before": "台灣的", "from": "9EAPP", "to": "91APP*-KY", "after": "的話", "source": "git:bc19257"}
 {"start": 1945.79, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1953.59, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -26,4 +34,9 @@
 {"start": 2167.8, "pos": 6, "before": "時候在微", "from": "行", "to": "星", "after": "的時候", "source": "llm:qwen/qwen3.8-27b", "note": "微行→微星 (company)"}
 {"start": 2353.78, "pos": 2, "before": "投入", "from": "016080050", "to": "006208、0050", "after": "", "source": "git:bc19257"}
 {"start": 2357.78, "pos": 1, "before": "祝", "from": "猛公", "to": "孟恭", "after": "天開心", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 2484.84, "pos": 5, "before": "了我這個", "from": "賬", "to": "帳", "after": "戶的金額", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2683.54, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號小五", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2718.6, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "嫁給我", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2725.88, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號房租家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2729.62, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號多位房", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2849.4, "pos": 0, "before": "", "from": "我又搶到台北場的票", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}

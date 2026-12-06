@@ -14,9 +14,14 @@
 {"start": 1312.79, "pos": 5, "before": "必須要去", "from": "FindChain", "to": "Fine-tune", "after": ",", "source": "git:bc19257"}
 {"start": 1360.28, "pos": 2, "before": "或是", "from": "偽", "to": "緯", "after": "創的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1573.93, "pos": 5, "before": "知道其實", "from": "DAO", "to": "Dell", "after": "的伺服器", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
+{"start": 1781.87, "pos": 15, "before": "的AI軟", "from": "件", "to": "體", "after": "公司，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1784.89, "pos": 5, "before": "是AI軟", "from": "件", "to": "體", "after": "公司在台", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1829.63, "pos": 4, "before": "然後只要", "from": "馬路", "to": "Margin", "after": "出來，", "source": "git:bc19257"}
 {"start": 2063.38, "pos": 0, "before": "", "from": "利基", "to": "力積", "after": "電，", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電; 利基電，→力積電，"}
 {"start": 2207.09, "pos": 0, "before": "", "from": "全資", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 2209.97, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號上有房", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2213.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號槓桿開", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2332.37, "pos": 7, "before": "孟恭一家", "from": "秋口", "to": "Choco", "after": "去喝杯咖", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2350.94, "pos": 6, "before": "講很多是", "from": "隻", "to": "只", "after": "說資料量", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2520.63, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2539.3, "pos": 4, "before": "那最後祝", "from": "Ida", "to": "癌大", "after": "及股友們", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

@@ -1,4 +1,6 @@
 {"start": 95.58, "pos": 8, "before": "呢，就是", "from": "大力", "to": "Dua Lipa", "after": "跑來台灣", "source": "llm:qwen/qwen3.8-27b", "note": "大力→Dua Lipa (proper_noun)"}
+{"start": 100.58, "pos": 46, "before": "我剛好滑", "from": "端", "to": "抖", "after": "音的時候", "source": "review", "note": "tier1b: Douyin"}
+{"start": 100.58, "pos": 12, "before": "歌手叫宋", "from": "語綺", "to": "雨琦", "after": "，然後後", "source": "review", "note": "tier1b: Yuqi"}
 {"start": 383.56, "pos": 12, "before": "很多小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 482.86, "pos": 12, "before": "會做小鬼", "from": "谷", "to": "股", "after": "的朋友，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1218.11, "pos": 3, "before": "反之在", "from": "Marvel", "to": "Marvell", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -22,7 +24,10 @@
 {"start": 2089.58, "pos": 8, "before": "sa送給", "from": "AIDA", "to": "癌大", "after": "的黑人慶", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2092.2, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "方便把連", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2102.48, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2255.31, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號非影戰", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2522.6, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大回臺後", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2533.2, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2657.49, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2658.07, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積今年就", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2949.77, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "諾亞健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2981.71, "pos": 5, "before": "跑去聽法", "from": "術", "to": "說", "after": "會，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}

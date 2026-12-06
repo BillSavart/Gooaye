@@ -1,8 +1,13 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "帥", "to": "率", "after": "土之兵贊", "source": "git:bc19257"}
 {"start": 0.0, "pos": 21, "before": "由率土之", "from": "兵", "to": "濱", "after": "贊助。", "source": "git:bc19257"}
+{"start": 145.54, "pos": 8, "before": "真的可以", "from": "捱揍，我們現在遇到的東西可能就是一個我覺得殊難想像，我們真的可以捱揍，", "to": "安全下莊，", "after": "", "source": "review", "note": "tier1a: audio-verified loop/hallucination fix"}
+{"start": 147.84, "pos": 0, "before": "", "from": "sheriff 在小 людей五年內", "to": "我本來", "after": "就一直是", "source": "review", "note": "tier1a: audio-verified cyrillic meltdown fix"}
+{"start": 147.84, "pos": 25, "before": "真的可以", "from": "手手手", "to": "守守守", "after": "到底這樣", "source": "review", "note": "tier1a: audio-verified cyrillic meltdown fix"}
+{"start": 922.27, "pos": 7, "before": "把你的對", "from": "賬", "to": "帳", "after": "單拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1079.97, "pos": 9, "before": "詠或是瑞", "from": "玉", "to": "昱", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 1213.55, "pos": 14, "before": "凌 恩智", "from": "普", "to": "浦", "after": " STM", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1267.35, "pos": 7, "before": "看印度的", "from": "MICAP", "to": "Midcap", "after": "跟SMO", "source": "qwen:qwen/qwen3.8-27b", "note": "MICAP→Midcap"}
+{"start": 1428.99, "pos": 0, "before": "", "from": "所以每個投資都會有你要承擔的負擔", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1574.17, "pos": 5, "before": "方說這個", "from": "花朔", "to": "華碩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "花朔→華碩"}
 {"start": 1582.75, "pos": 3, "before": "就是新", "from": "埔", "to": "普", "after": "旗下的小", "source": "qwen:qwen/qwen3.8-27b", "note": "新埔→新普"}
 {"start": 1587.37, "pos": 5, "before": "有像富邦", "from": "美", "to": "媒", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦美→富邦媒"}
@@ -25,6 +30,7 @@
 {"start": 1747.81, "pos": 10, "before": "蘭姐水晶", "from": "角", "to": "餃", "after": "", "source": "git:bc19257"}
 {"start": 1750.51, "pos": 0, "before": "", "from": "恩武春淺眸", "to": "阿蘭姐水晶餃", "after": "", "source": "git:bc19257"}
 {"start": 1752.51, "pos": 8, "before": "蘭姐水晶", "from": "角", "to": "餃", "after": "", "source": "git:bc19257"}
+{"start": 1876.67, "pos": 0, "before": "", "from": "雖然知道主委臺語很爛", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1879.21, "pos": 3, "before": "也希望", "from": "文貌", "to": "穩懋", "after": "不要像死", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1882.47, "pos": 9, "before": "人都有買", "from": "文貌", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1884.51, "pos": 3, "before": "然後對", "from": "文貌", "to": "穩懋", "after": "又愛又恨", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}

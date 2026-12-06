@@ -5,6 +5,7 @@
 {"start": 104.01, "pos": 2, "before": "因為", "from": "扣籃", "to": "Klorane", "after": "它提供限", "source": "git:bc19257"}
 {"start": 104.01, "pos": 20, "before": "的古埃蟹", "from": "竹尾", "to": "主委", "after": "，折了再", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 237.52, "pos": 7, "before": "含像沈榮", "from": "金", "to": "津", "after": "他做的一", "source": "git:bc19257"}
+{"start": 275.7, "pos": 7, "before": "天講說吳", "from": "志", "to": "斯", "after": "懷KQ好", "source": "review", "note": "tier1b: Wu Sz-huai"}
 {"start": 682.54, "pos": 3, "before": "這個袁", "from": "真", "to": "征", "after": "，", "source": "git:bc19257"}
 {"start": 709.0, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股大跌1", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 796.79, "pos": 8, "before": "看到這個", "from": "B.O.Eckman", "to": "Bill Ackman", "after": "。", "source": "git:bc19257"}
@@ -17,6 +18,8 @@
 {"start": 1450.1, "pos": 0, "before": "", "from": "廉價", "to": "聯嘉", "after": "這種，", "source": "git:bc19257"}
 {"start": 1450.94, "pos": 2, "before": "因為", "from": "廉價", "to": "聯嘉", "after": "它出貨給", "source": "git:bc19257"}
 {"start": 1495.7, "pos": 5, "before": "在手上有", "from": "偽", "to": "緯", "after": "創和廣達", "source": "git:bc19257"}
+{"start": 1932.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號你已經", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1935.12, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1944.76, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號雙鴨，", "source": "git:bc19257"}
 {"start": 1944.76, "pos": 3, "before": "括號雙", "from": "鴨", "to": "押", "after": "，", "source": "git:bc19257"}
 {"start": 2017.74, "pos": 0, "before": "", "from": "骨牌", "to": "股癌", "after": "不論內容", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

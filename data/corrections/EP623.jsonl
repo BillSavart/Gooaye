@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 19, "before": "節目由大", "from": "巖", "to": "研", "after": "生醫贊助", "source": "git:d43172a"}
+{"start": 3.9, "pos": 7, "before": "上下下，", "from": "賬", "to": "帳", "after": "面天天在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 19.06, "pos": 21, "before": "的就是大", "from": "巖", "to": "研", "after": "生醫的德", "source": "git:d43172a"}
 {"start": 51.6, "pos": 13, "before": "配置，大", "from": "巖", "to": "研", "after": "生醫的德", "source": "git:d43172a"}
 {"start": 365.12, "pos": 9, "before": "一個可能", "from": "食", "to": "使", "after": "用空間，", "source": "llm:qwen/qwen3.8-27b", "note": "食用空間→使用空間 (term)"}
@@ -23,12 +24,14 @@
 {"start": 1693.67, "pos": 0, "before": "", "from": "COWAS", "to": "CoWoS", "after": "什麼那都", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1722.79, "pos": 6, "before": "他各種回", "from": "答", "to": "檔", "after": "各種，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1737.45, "pos": 10, "before": "麼大的回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
+{"start": 1891.19, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號諾亞的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1913.15, "pos": 10, "before": "口的那種", "from": "竹尾", "to": "主委", "after": "的衣服上", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 1963.63, "pos": 2, "before": "今年", "from": "每", "to": "美", "after": "股表現最", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1965.31, "pos": 10, "before": "全相關的", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}
 {"start": 2018.99, "pos": 10, "before": "全相關的", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}
 {"start": 2052.09, "pos": 6, "before": "之前來求", "from": "畫陀", "to": "華佗", "after": "的夢光在", "source": "git:d43172a"}
 {"start": 2058.64, "pos": 5, "before": "次來尋求", "from": "畫陀", "to": "華佗", "after": "儀式，", "source": "git:d43172a"}
+{"start": 2135.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號教育產", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2210.08, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2211.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2226.55, "pos": 3, "before": "那謝謝", "from": "挨", "to": "癌", "after": "大跟Li", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -38,6 +41,7 @@
 {"start": 2428.79, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2507.53, "pos": 4, "before": "一定要聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2658.8, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大第一個", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2682.39, "pos": 14, "before": "rry ", "from": "Boger", "to": "Bogard", "after": ",", "source": "review", "note": "tier1c: Terry Bogard"}
 {"start": 2883.8, "pos": 3, "before": "診斷是", "from": "劍刻", "to": "薦髂", "after": "關節發炎", "source": "git:d43172a"}
 {"start": 2887.41, "pos": 1, "before": "那", "from": "劍刻", "to": "薦髂", "after": "關節是劍", "source": "git:d43172a"}
 {"start": 2904.85, "pos": 6, "before": "望可以借", "from": "骨骸", "to": "股癌", "after": "大大的金", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}

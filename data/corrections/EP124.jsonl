@@ -35,10 +35,17 @@
 {"start": 2420.78, "pos": 4, "before": "要去取代", "from": "紅", "to": "鴻", "after": "海，", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 2421.7, "pos": 16, "before": "者之一的", "from": "利", "to": "立", "after": "訊，", "source": "git:bc19257"}
 {"start": 2427.52, "pos": 1, "before": "那", "from": "利", "to": "立", "after": "訊他在裡", "source": "git:bc19257"}
+{"start": 2456.28, "pos": 10, "before": "要知道裡", "from": "麵", "to": "面", "after": "包什麼啊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2458.6, "pos": 16, "before": "幹你啊裡", "from": "麵", "to": "面", "after": "包什麼我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2487.36, "pos": 10, "before": "要知道裡", "from": "麵", "to": "面", "after": "包了什麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2492.3, "pos": 2, "before": "因為", "from": "利潤", "to": "立訊", "after": "最近就跌", "source": "llm:qwen/qwen3.8-27b", "note": "利潤→立訊 (company)"}
 {"start": 2493.6, "pos": 1, "before": "他", "from": "利潤", "to": "立訊", "after": "跌到爆掉", "source": "llm:qwen/qwen3.8-27b", "note": "利潤→立訊 (company)"}
 {"start": 2497.9, "pos": 9, "before": "因為郭明", "from": "琦", "to": "錘", "after": "寫一個報", "source": "git:bc19257"}
+{"start": 2497.9, "pos": 9, "before": "因為郭明", "from": "錘", "to": "錤", "after": "寫一個報", "source": "review", "note": "tier1b: Ming-Chi Kuo"}
 {"start": 2501.8, "pos": 4, "before": "其實郭明", "from": "琦", "to": "錘", "after": "真的是寒", "source": "git:bc19257"}
+{"start": 2501.8, "pos": 4, "before": "其實郭明", "from": "錘", "to": "錤", "after": "真的是寒", "source": "review", "note": "tier1b: Ming-Chi Kuo + idiom"}
+{"start": 2501.8, "pos": 8, "before": "錤真的是", "from": "寒", "to": "喊", "after": "水會結凍", "source": "review", "note": "tier1b: Ming-Chi Kuo + idiom"}
 {"start": 2503.54, "pos": 4, "before": "然後之後", "from": "利潤", "to": "立訊", "after": "就開始烙", "source": "llm:qwen/qwen3.8-27b", "note": "利潤→立訊 (company)"}
 {"start": 2514.5, "pos": 0, "before": "", "from": "005、006、008", "to": "0050、006208", "after": "一定也不", "source": "git:bc19257"}
+{"start": 2636.56, "pos": 11, "before": "ETF都", "from": "乾", "to": "幹", "after": "你娘一定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2639.32, "pos": 6, "before": "給人家法", "from": "輪", "to": "人", "after": "大戶套利", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}

@@ -1,3 +1,7 @@
+{"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier1b: sponsor legal name"}
+{"start": 4.2, "pos": 28, "before": "、熱賣、", "from": "Logel", "to": "LOJEL", "after": "、絕美、", "source": "review", "note": "tier1c: LOJEL luggage"}
+{"start": 12.2, "pos": 2, "before": "這次", "from": "Logel", "to": "LOJEL", "after": "全新改款", "source": "review", "note": "tier1c: LOJEL luggage"}
+{"start": 52.32, "pos": 14, "before": "夯升級版", "from": "Logel", "to": "LOJEL", "after": "行李箱", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 55.64, "pos": 0, "before": "", "from": "古牌", "to": "股癌", "after": "優惠價最", "source": "git:bc19257"}
 {"start": 578.1, "pos": 3, "before": "因為他", "from": "Cowas", "to": "CoWoS", "after": "的片數", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 595.82, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "一眼給你", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -14,6 +18,7 @@
 {"start": 1482.39, "pos": 5, "before": "後拿去跟", "from": "Aculus", "to": "Oculus", "after": "比", "source": "qwen:qwen/qwen3.8-27b", "note": "Aculus→Oculus"}
 {"start": 1536.47, "pos": 4, "before": "就是你在", "from": "Aculus", "to": "Oculus", "after": "上面看到", "source": "qwen:qwen/qwen3.8-27b", "note": "Aculus→Oculus"}
 {"start": 1607.99, "pos": 2, "before": "跟對", "from": "鬱金", "to": "玉晶", "after": "光的下單", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
+{"start": 1703.15, "pos": 1, "before": "報", "from": "道", "to": "導", "after": "說可能在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2013.07, "pos": 2, "before": "像是", "from": "儲制", "to": "處置", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "儲制股→處置股"}
 {"start": 2018.21, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大家對事", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2023.97, "pos": 4, "before": "然後去做", "from": "儲制", "to": "處置", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "儲制股→處置股"}
@@ -22,6 +27,7 @@
 {"start": 2341.75, "pos": 5, "before": "關的小鬼", "from": "谷", "to": "股", "after": "蠢蠢欲動", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2343.67, "pos": 3, "before": "想聽聽", "from": "Aida", "to": "癌大", "after": "的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
 {"start": 2419.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2424.04, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號長輩覺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2437.94, "pos": 3, "before": "想知道", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2755.66, "pos": 8, "before": "力滿滿的", "from": "竹尾", "to": "主委", "after": "脖子細細", "source": "git:bc19257"}
 {"start": 2758.88, "pos": 4, "before": "太太兒子", "from": "秋口", "to": "Choco", "after": "都天天h", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

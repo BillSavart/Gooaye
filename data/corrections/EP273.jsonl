@@ -1,4 +1,5 @@
 {"start": 41.4, "pos": 21, "before": "或是輸入", "from": "骨牌", "to": "股癌", "after": "的專屬優", "source": "git:bc19257"}
+{"start": 523.1, "pos": 8, "before": "ow獲得", "from": "Andresen", "to": "Andreessen", "after": " Hor", "source": "review", "note": "tier1c: a16z"}
 {"start": 577.58, "pos": 2, "before": "叫做", "from": "Crawler", "to": "Krawlers", "after": "", "source": "git:bc19257"}
 {"start": 578.64, "pos": 0, "before": "", "from": "Crawler", "to": "Krawlers", "after": "這家公司", "source": "git:bc19257"}
 {"start": 689.68, "pos": 7, "before": "那種中租", "from": "抵合", "to": "迪和", "after": "的感覺", "source": "git:bc19257"}
@@ -20,11 +21,17 @@
 {"start": 1521.56, "pos": 0, "before": "", "from": "Qovo", "to": "Qorvo", "after": "是比較中", "source": "qwen:qwen/qwen3.8-27b", "note": "Qovo→Qorvo"}
 {"start": 1548.9, "pos": 1, "before": "那", "from": "Qovo", "to": "Qorvo", "after": "中細手機", "source": "qwen:qwen/qwen3.8-27b", "note": "Qovo→Qorvo"}
 {"start": 1553.42, "pos": 6, "before": "有差不多", "from": "Meetings", "to": "mid-teens", "after": "的一個衰", "source": "git:bc19257"}
+{"start": 1612.44, "pos": 2, "before": "就是", "from": "臺", "to": "台", "after": "積的七耐", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1710.14, "pos": 5, "before": "後一個自", "from": "正式", "to": "證", "after": "預言", "source": "git:bc19257"}
 {"start": 1872.89, "pos": 6, "before": "直忠實聽", "from": "海", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1883.25, "pos": 2, "before": "像是", "from": "臺尼亞尼", "to": "台泥、亞泥", "after": "聯茂", "source": "llm:qwen/qwen3.8-27b", "note": "臺尼亞尼→台泥、亞泥 (company)"}
 {"start": 1892.99, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大這種職", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1899.17, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大好人一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2013.97, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單都假的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2015.47, "pos": 3, "before": "你丟對", "from": "賬", "to": "帳", "after": "單出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2016.37, "pos": 4, "before": "其實丟對", "from": "賬", "to": "帳", "after": "單這件事", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2040.41, "pos": 6, "before": "同時兩個", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2269.45, "pos": 10, "before": "isa ", "from": "Ciocco", "to": "Choco", "after": "", "source": "review", "note": "tier1c: host dog Choco"}
 {"start": 2420.77, "pos": 0, "before": "", "from": "除序", "to": "儲蓄", "after": "險", "source": "git:bc19257"}
 {"start": 2421.77, "pos": 5, "before": "雖然知道", "from": "除序", "to": "儲蓄", "after": "險", "source": "git:bc19257"}
 {"start": 2423.73, "pos": 2, "before": "接下", "from": "來", "to": "癌", "after": "大家每集", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

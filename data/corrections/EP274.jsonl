@@ -1,16 +1,23 @@
 {"start": 47.0, "pos": 32, "before": "原價一瓶", "from": "30mm", "to": "30ml", "after": "的保濕精", "source": "git:bc19257"}
 {"start": 61.28, "pos": 5, "before": "場限定的", "from": "珠圍", "to": "主委", "after": "保濕大補", "source": "git:bc19257"}
 {"start": 61.28, "pos": 11, "before": "保濕大補", "from": "貼", "to": "帖", "after": "組合，一", "source": "git:bc19257"}
+{"start": 178.26, "pos": 3, "before": "因為裡", "from": "麵", "to": "面", "after": "人很多，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 194.44, "pos": 0, "before": "", "from": "然後警察就幫他找到他媽，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 194.54, "pos": 0, "before": "", "from": "然後警察就幫他找到他媽，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 343.1, "pos": 2, "before": "那我", "from": "越沒", "to": "岳母", "after": "來這邊算", "source": "git:bc19257"}
 {"start": 597.48, "pos": 5, "before": "覺得是在", "from": "asset location", "to": "Asset Allocation", "after": ",", "source": "git:bc19257"}
 {"start": 684.1, "pos": 15, "before": "變成說你", "from": "over time", "to": "over-time the", "after": " mar", "source": "git:bc19257"}
+{"start": 766.88, "pos": 18, "before": "ros跟", "from": "Jacquemire", "to": "Druckenmiller", "after": ",", "source": "review", "note": "tier1b: Stanley Druckenmiller"}
+{"start": 769.8, "pos": 0, "before": "", "from": "Jacquemire", "to": "Druckenmiller", "after": "以前是幫", "source": "review", "note": "tier1b: Stanley Druckenmiller"}
 {"start": 874.88, "pos": 1, "before": "在", "from": "臺子", "to": "台指", "after": "的選擇圈", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 912.42, "pos": 2, "before": "因為", "from": "臺子", "to": "台指", "after": "很難在一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 920.26, "pos": 6, "before": "你勝率是", "from": "96.99", "to": "96%~99%", "after": ",", "source": "git:bc19257"}
 {"start": 973.88, "pos": 13, "before": "ut都鎖", "from": "掌鐵", "to": "漲停", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "鎖掌鐵→鎖漲停 (term)"}
+{"start": 987.04, "pos": 5, "before": "時候在網", "from": "絡", "to": "路", "after": "上201", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1022.96, "pos": 3, "before": "那些進", "from": "關財", "to": "棺材", "after": "的選擇權", "source": "git:bc19257"}
 {"start": 1022.96, "pos": 9, "before": "的選擇權", "from": "爆", "to": "包", "after": "租公，", "source": "git:bc19257"}
 {"start": 1114.62, "pos": 11, "before": "一個戰爭", "from": "樂趣", "to": "熱區", "after": "，", "source": "git:bc19257"}
+{"start": 1142.68, "pos": 0, "before": "", "from": "這個東西是你帳面上來看，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1143.38, "pos": 2, "before": "你找", "from": "世", "to": "四", "after": "大的那種", "source": "git:bc19257"}
 {"start": 1358.24, "pos": 5, "before": "時候原油", "from": "增額", "to": "正2", "after": "歸零的時", "source": "git:bc19257"}
 {"start": 1366.36, "pos": 10, "before": "去買原油", "from": "增", "to": "正", "after": "額，", "source": "qwen:qwen/qwen3.8-27b", "note": "原油增→原油正"}
@@ -30,17 +37,20 @@
 {"start": 2047.02, "pos": 11, "before": "多留言被", "from": "AIDA", "to": "癌大", "after": "唸到，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2049.0, "pos": 3, "before": "還是說", "from": "AIDA", "to": "癌大", "after": "下個限制", "source": "qwen:qwen/qwen3.8-27b", "note": "說AIDA→說癌大"}
 {"start": 2093.48, "pos": 5, "before": "說天國一", "from": "揮", "to": "輝", "after": "列車啟動", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
+{"start": 2111.92, "pos": 10, "before": "美國醫財", "from": "掛", "to": "括", "after": "號非藥證", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2155.45, "pos": 6, "before": "像這種要", "from": "貪貧", "to": "攤平", "after": "回歸前面", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 2157.37, "pos": 4, "before": "然後那種", "from": "貪貧", "to": "攤平", "after": "其實沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 2158.83, "pos": 12, "before": "在幹嘛要", "from": "貪貧", "to": "攤平", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 2178.81, "pos": 2, "before": "就是", "from": "貪貧", "to": "攤平", "after": "還是要去", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 2190.11, "pos": 3, "before": "OK他", "from": "貪貧", "to": "攤平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 2197.41, "pos": 1, "before": "漲", "from": "天縮時", "to": "停鎖死", "after": "打開，", "source": "git:bc19257"}
+{"start": 2319.19, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號goo", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2338.17, "pos": 4, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": "能夠用真", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2358.23, "pos": 3, "before": "他說有", "from": "AIDA", "to": "癌大", "after": "的舒適圈", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2363.59, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2366.95, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2368.13, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
+{"start": 2368.13, "pos": 0, "before": "", "from": "希望癌大可以祝我生日快樂，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2368.17, "pos": 2, "before": "收到", "from": "AIDA", "to": "癌大", "after": "的祝福，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2376.59, "pos": 0, "before": "", "from": "32例", "to": "三十而立", "after": "，", "source": "git:bc19257"}
 {"start": 2383.09, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
@@ -68,6 +78,8 @@
 {"start": 2764.16, "pos": 0, "before": "", "from": "i", "to": "癌", "after": "師傅好一", "source": "git:bc19257"}
 {"start": 2773.98, "pos": 1, "before": "那", "from": "地址", "to": "弟子", "after": "目前10", "source": "git:bc19257"}
 {"start": 2857.87, "pos": 9, "before": "碼的戰略", "from": "中心", "to": "縱深", "after": "是比較少", "source": "git:bc19257"}
+{"start": 2970.4, "pos": 5, "before": "其對女兒", "from": "掛", "to": "括", "after": "號我公的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3093.43, "pos": 3, "before": "降溫的", "from": "鋼", "to": "肛", "after": "塞，", "source": "git:bc19257"}
 {"start": 3104.95, "pos": 9, "before": "小孩會變", "from": "爬", "to": "趴", "after": "帶，", "source": "git:bc19257"}
 {"start": 3117.41, "pos": 4, "before": "然後就送", "from": "腸根", "to": "長庚", "after": "，", "source": "git:bc19257"}
+{"start": 3119.99, "pos": 4, "before": "然後最後", "from": "麵", "to": "面", "after": "人家叫你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

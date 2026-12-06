@@ -34,6 +34,7 @@
 {"start": 1530.44, "pos": 5, "before": "看一下黃", "from": "榮", "to": "仁", "after": "勳", "source": "qwen:qwen/qwen3.8-27b", "note": "榮勳→仁勳; 黃榮勳→黃仁勳"}
 {"start": 1571.64, "pos": 5, "before": "可能叫黃", "from": "榮", "to": "仁", "after": "勳不要再", "source": "qwen:qwen/qwen3.8-27b", "note": "榮勳→仁勳; 黃榮勳→黃仁勳"}
 {"start": 1869.39, "pos": 4, "before": "開始收集", "from": "福利聯", "to": "芙莉蓮", "after": "卡", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
+{"start": 2018.14, "pos": 4, "before": "買來就是", "from": "隻", "to": "只", "after": "會漲", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2090.65, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2091.93, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安最近", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2101.47, "pos": 2, "before": "另外", "from": "OE", "to": "All-in", "after": "買房只留", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}

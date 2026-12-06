@@ -36,6 +36,7 @@
 {"start": 1585.13, "pos": 4, "before": "我說什麼", "from": "在", "to": "債", "after": "的觀念是", "source": "llm:qwen/qwen3.8-27b", "note": "在的→債的 (term)"}
 {"start": 1915.48, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "小弟是電", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1941.26, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家要怎", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2159.29, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號閒錢部", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2325.6, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "很好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2341.28, "pos": 2, "before": "還請", "from": "Aida", "to": "癌大", "after": "指點迷津", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2445.42, "pos": 5, "before": "個策略的", "from": "未", "to": "胃", "after": "納量放不", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
@@ -45,5 +46,7 @@
 {"start": 2649.0, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大來到你", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2657.91, "pos": 0, "before": "", "from": "Leo", "to": "Lil", "after": " Yac", "source": "git:bc19257"}
 {"start": 2695.93, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大我該跟", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2699.13, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號雖然也", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2722.2, "pos": 4, "before": "然後最後", "from": "麵", "to": "面", "after": "人家其實", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2815.02, "pos": 4, "before": "3305", "from": "生貌", "to": "昇貿", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "生貌→昇貿"}
 {"start": 2946.57, "pos": 5, "before": "然接觸到", "from": "古來", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}

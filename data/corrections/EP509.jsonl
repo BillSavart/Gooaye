@@ -1,3 +1,7 @@
+{"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier1b: sponsor legal name"}
+{"start": 4.16, "pos": 3, "before": "第一代", "from": "菲利普", "to": "飛利浦", "after": "放心充行", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 7.54, "pos": 2, "before": "這次", "from": "菲利普", "to": "飛利浦", "after": "放心充好", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 24.94, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "放心充2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 119.38, "pos": 181, "before": "呢，吃了", "from": "一年到", "to": " In-N-Out", "after": "之後，我", "source": "git:a4277a0"}
 {"start": 149.38, "pos": 119, "before": "直跑去吃", "from": "硬來", "to": " In-N-Out", "after": "，那當然", "source": "git:a4277a0"}
 {"start": 179.38, "pos": 43, "before": "有注意到", "from": "Andreal", "to": "Anduril", "after": " Ind", "source": "git:a4277a0"}
@@ -15,9 +19,11 @@
 {"start": 837.65, "pos": 4, "before": "然後以及", "from": "揮打", "to": "輝達", "after": "去指定", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1001.35, "pos": 10, "before": "就是在瓜", "from": "德爾哈", "to": "達拉哈拉", "after": "", "source": "git:a4277a0"}
 {"start": 1006.41, "pos": 4, "before": "然後在和", "from": "朔", "to": "碩", "after": "可能是去", "source": "qwen:qwen/qwen3.8-27b", "note": "和朔→和碩"}
+{"start": 1118.75, "pos": 8, "before": "麼所謂的", "from": "RVR", "to": "AVL", "after": "", "source": "review", "note": "tier1b: NVIDIA AVL"}
 {"start": 1140.69, "pos": 2, "before": "什麼", "from": "充", "to": "沖", "after": "件", "source": "llm:qwen/qwen3.8-27b", "note": "充件→沖件 (term)"}
 {"start": 1183.63, "pos": 5, "before": "是什麼廣", "from": "大", "to": "達", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "廣大→廣達"}
 {"start": 1397.24, "pos": 2, "before": "就是", "from": "GPE200", "to": "GB200", "after": "", "source": "git:a4277a0"}
+{"start": 1407.64, "pos": 5, "before": "是哪個報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1426.38, "pos": 8, "before": "enol", "from": "的Cottridge", "to": " 的 Cartridge", "after": "", "source": "git:a4277a0"}
 {"start": 1452.46, "pos": 0, "before": "", "from": "GBR", "to": "GB200", "after": "規劃", "source": "git:a4277a0"}
 {"start": 1472.84, "pos": 6, "before": "5、6萬", "from": "REC", "to": "Rack", "after": "以上的", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
@@ -54,4 +60,5 @@
 {"start": 2695.55, "pos": 4, "before": "讓我今年", "from": "每", "to": "美", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2697.71, "pos": 0, "before": "", "from": "Panty", "to": "Palantir", "after": "的射出", "source": "qwen:qwen/qwen3.8-27b", "note": "Panty→Palantir"}
 {"start": 2977.67, "pos": 1, "before": "用", "from": "P1", "to": "P/E", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
+{"start": 3005.35, "pos": 2, "before": "你看", "from": "臺", "to": "台", "after": "積跌到3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3006.91, "pos": 2, "before": "你媽", "from": "回答", "to": "輝達", "after": "跌到", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}

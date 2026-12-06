@@ -2,6 +2,7 @@
 {"start": 1391.74, "pos": 23, "before": "要開感謝", "from": "季", "to": "祭", "after": "殺小的", "source": "git:bc19257"}
 {"start": 1436.83, "pos": 11, "before": "因為我是", "from": "夢工", "to": "孟恭", "after": "嘛，然後", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1545.07, "pos": 23, "before": "是你跳去", "from": "ChatGBT", "to": "ChatGPT", "after": "，其實很", "source": "qwen:qwen/qwen3.8-27b", "note": "ChatGBT→ChatGPT"}
+{"start": 1702.75, "pos": 21, "before": "於等於，", "from": "掛", "to": "括", "after": "號，以產", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1820.81, "pos": 2, "before": "表示", "from": "直立", "to": "殖利", "after": "率", "source": "qwen:qwen/qwen3.8-27b", "note": "直立率→殖利率"}
 {"start": 1824.67, "pos": 9, "before": "債就好，", "from": "Dragon Miller", "to": "Druckenmiller", "after": "", "source": "git:bc19257"}
 {"start": 1827.69, "pos": 15, "before": "持續放空", "from": "常在", "to": "長債", "after": "，但10", "source": "git:bc19257"}

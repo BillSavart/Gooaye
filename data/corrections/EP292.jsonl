@@ -24,8 +24,12 @@
 {"start": 2703.53, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大要不要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2735.31, "pos": 4, "before": "他說想問", "from": "挨", "to": "癌", "after": "大配息產", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2762.33, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2903.91, "pos": 3, "before": "他就是", "from": "隻", "to": "只", "after": "買美國股", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2933.27, "pos": 5, "before": "打算使用", "from": "臺紙", "to": "台指", "after": "去做長期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
+{"start": 2935.53, "pos": 7, "before": "開個槓桿", "from": "掛", "to": "括", "after": "號兩倍，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2940.21, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號打算放", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2949.99, "pos": 17, "before": "討論分析", "from": "0063EL", "to": "00631L", "after": ",", "source": "git:bc19257"}
+{"start": 2954.29, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號005", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2972.63, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "期長期逆", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 2999.87, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "怎麼看待", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 3018.89, "pos": 6, "before": "是富邦的", "from": "00675", "to": " 00675L", "after": ",", "source": "git:bc19257"}

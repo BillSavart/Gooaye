@@ -1,5 +1,10 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "菲利普Jeddy 結", "to": "飛利浦 Jetdy 潔", "after": "地武士雙", "source": "git:bc19257"}
 {"start": 6.02, "pos": 25, "before": "如其來，", "from": "秋口", "to": "Choco", "after": "整天走來", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 18.92, "pos": 17, "before": "大家介紹", "from": "菲利普Jeddy 結", "to": "飛利浦Jetdy 潔", "after": "地武士雙", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 27.06, "pos": 0, "before": "", "from": "Jeddy 結", "to": "Jetdy 潔", "after": "地武士具", "source": "review", "note": "tier1c: Philips Jetdy"}
+{"start": 68.88, "pos": 4, "before": "百年道場", "from": "菲利普", "to": "飛利浦", "after": "首次在臺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 84.02, "pos": 0, "before": "", "from": "Jeddy 結", "to": "Jetdy 潔", "after": "地武士", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 85.16, "pos": 20, "before": "台預購，", "from": "菲利普", "to": "飛利浦", "after": "更提供兩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 545.08, "pos": 9, "before": "一個水下", "from": "計時", "to": "技師", "after": "。", "source": "git:bc19257"}
 {"start": 788.38, "pos": 2, "before": "所以", "from": "Borscher", "to": "Bullshit", "after": " Rad", "source": "git:bc19257"}
 {"start": 831.02, "pos": 11, "before": "就會去往", "from": "臺子", "to": "台指", "after": "期靠攏。", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
@@ -19,6 +24,7 @@
 {"start": 1467.8, "pos": 3, "before": "我相信", "from": "Joss Inger", "to": "Pat Gelsinger", "after": "應該是會", "source": "git:bc19257"}
 {"start": 1555.96, "pos": 10, "before": "台積電的", "from": "頭", "to": "投", "after": "片之類的", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1667.96, "pos": 22, "before": "am他說", "from": "重達", "to": "眾達-", "after": "KY還我", "source": "llm:qwen/qwen3.8-27b", "note": "重達KY→眾達-KY (company)"}
+{"start": 1694.46, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號原本是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1993.44, "pos": 1, "before": "做", "from": "來", "to": "癌", "after": "大家生活", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2146.1, "pos": 2, "before": "然後", "from": "色屏", "to": "射頻", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "色屏→射頻"}
 {"start": 2166.16, "pos": 3, "before": "所以小", "from": "硅谷", "to": "鬼股", "after": "嘛。", "source": "git:bc19257"}
@@ -30,6 +36,7 @@
 {"start": 2408.93, "pos": 2, "before": "懇請", "from": "挨", "to": "癌", "after": "大解惑。", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2588.11, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大你好。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2601.61, "pos": 0, "before": "", "from": "8780", "to": "00878 10", "after": "%。", "source": "git:bc19257"}
+{"start": 2624.83, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號例如股", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2641.61, "pos": 6, "before": "就是一個", "from": "無二", "to": "5:2 ", "after": "比。", "source": "git:bc19257"}
 {"start": 2643.21, "pos": 1, "before": "那", "from": "無二", "to": "5:2 ", "after": "比我覺得", "source": "git:bc19257"}
 {"start": 2781.89, "pos": 18, "before": "st聽到", "from": "偽", "to": "緯", "after": "創。", "source": "git:bc19257"}
@@ -43,4 +50,5 @@
 {"start": 2855.22, "pos": 1, "before": "像", "from": "偽", "to": "緯", "after": "創就是真", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2884.18, "pos": 4, "before": "可是你說", "from": "偽", "to": "緯", "after": "創。", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2889.26, "pos": 7, "before": "去一直講", "from": "偽", "to": "緯", "after": "創很好。", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 3013.5, "pos": 8, "before": "對你來說", "from": "瞭", "to": "了", "after": "解AI是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3033.32, "pos": 6, "before": "能都是公", "from": "安", "to": "關", "after": "公司洗出", "source": "git:bc19257"}

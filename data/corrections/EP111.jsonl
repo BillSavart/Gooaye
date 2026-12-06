@@ -1,6 +1,8 @@
 {"start": 86.4, "pos": 18, "before": "ome的", "from": "骨牌", "to": "股癌", "after": "專屬，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 88.78, "pos": 18, "before": "iba ", "from": "Canveo", "to": "Canvio", "after": " Gam", "source": "review", "note": "tier1c: Toshiba Canvio"}
 {"start": 138.96, "pos": 25, "before": "因為要有", "from": "抬轎", "to": "胎教", "after": "之類的，", "source": "llm:qwen/qwen3.8-27b", "note": "抬轎→胎教 (term)"}
 {"start": 254.28, "pos": 3, "before": "是針對", "from": "肇事", "to": "造市", "after": "商或是一", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
+{"start": 313.04, "pos": 9, "before": "是AMC", "from": "、Intern", "to": " Entertainment", "after": ",", "source": "review", "note": "tier1b: AMC Entertainment"}
 {"start": 320.42, "pos": 5, "before": "方說像是", "from": "Plantier", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Plantier→Palantir"}
 {"start": 653.38, "pos": 9, "before": "叫做聲網", "from": "Agra", "to": "Agora", "after": "的公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "Agra→Agora"}
 {"start": 660.42, "pos": 1, "before": "那", "from": "Jerry Dao's", "to": "它的代號是", "after": " API", "source": "llm:qwen/qwen3.8-27b", "note": "Jerry Dao's API→它的代號是 API (term)"}
@@ -24,17 +26,20 @@
 {"start": 956.65, "pos": 7, "before": "就會透過", "from": "Agra", "to": "Agora", "after": "的技術，", "source": "qwen:qwen/qwen3.8-27b", "note": "Agra→Agora"}
 {"start": 962.83, "pos": 10, "before": "其實只有", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 972.43, "pos": 8, "before": "美股乾媽", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
+{"start": 993.13, "pos": 7, "before": "部人在裡", "from": "麵", "to": "面", "after": "皮卡皮卡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1002.41, "pos": 13, "before": "那個沖田", "from": "信理", "to": "杏梨", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "沖田信理→沖田杏梨 (proper_noun)"}
 {"start": 1143.03, "pos": 2, "before": "因為", "from": "泰國", "to": "台股", "after": "要去過新", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 1344.37, "pos": 13, "before": "056、", "from": "006、08、69、28、50", "to": "006208、00692、00850", "after": "等等的，", "source": "llm:qwen/qwen3.8-27b", "note": "006、08、69、28、50→006208、00692、00850 (ticker)"}
 {"start": 1388.89, "pos": 5, "before": "後你藉由", "from": "臺子旗", "to": "台指期", "after": "去對沖，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1391.57, "pos": 4, "before": "因為畢竟", "from": "臺子旗", "to": "台指期", "after": "就算是台", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1579.67, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大聲音超", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1582.61, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號星期一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1586.47, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大錄Po", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1652.17, "pos": 5, "before": "聽起來像", "from": "包金", "to": "爆音", "after": "一樣的第", "source": "git:bc19257"}
 {"start": 1659.89, "pos": 2, "before": "這個", "from": "包金", "to": "爆音", "after": "就是因為", "source": "git:bc19257"}
 {"start": 1661.65, "pos": 7, "before": "起來超像", "from": "包金", "to": "爆音", "after": "的，", "source": "git:bc19257"}
 {"start": 1693.73, "pos": 2, "before": "因為", "from": "愛", "to": "癌", "after": "大這麼熱", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1805.19, "pos": 7, "before": "把這個對", "from": "賬", "to": "帳", "after": "單截圖表", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1895.05, "pos": 11, "before": "家講謝金", "from": "和谷悅", "to": "河谷月", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "謝金和→謝金河 (proper_noun); 谷悅→谷月 (proper_noun)"}
 {"start": 1950.51, "pos": 3, "before": "我想問", "from": "挨", "to": "癌", "after": "大一些關", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1953.45, "pos": 9, "before": "我不知道", "from": "挨", "to": "癌", "after": "大工商的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

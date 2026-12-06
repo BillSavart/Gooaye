@@ -17,11 +17,14 @@
 {"start": 1345.05, "pos": 7, "before": "瘋狂轉貼", "from": "microbury", "to": "Michael Burry", "after": ",", "source": "git:d43172a"}
 {"start": 1390.23, "pos": 6, "before": "可能關於", "from": "封", "to": "風", "after": "控相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1596.33, "pos": 4, "before": "以前叫做", "from": "古來", "to": "股癌", "after": "兒任城，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1723.07, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號主觀認", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1740.81, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號你心裡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1899.45, "pos": 2, "before": "什麼", "from": "文貌", "to": "穩懋", "after": "，", "source": "git:d43172a"}
 {"start": 1900.75, "pos": 0, "before": "", "from": "聖", "to": "昇", "after": "達科這種", "source": "git:d43172a"}
 {"start": 2077.95, "pos": 5, "before": "明年要用", "from": "Grak", "to": "Grok", "after": " Ima", "source": "git:d43172a"}
 {"start": 2080.01, "pos": 5, "before": "出最忠於", "from": "援助", "to": "原著", "after": "的AI版", "source": "git:d43172a"}
 {"start": 2099.67, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "無限轉倉", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 2117.23, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號轉現或", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2134.45, "pos": 11, "before": "克的那個", "from": "Grak", "to": "Grok", "after": " Ima", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
 {"start": 2273.53, "pos": 6, "before": "人會用正", "from": "額", "to": "二", "after": "或什麼，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2303.87, "pos": 3, "before": "那想起", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

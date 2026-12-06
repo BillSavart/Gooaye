@@ -23,3 +23,6 @@
 {"start": 1981.25, "pos": 0, "before": "", "from": "Crovo", "to": "Qorvo", "after": "", "source": "git:bc19257"}
 {"start": 1991.13, "pos": 6, "before": "覺得那我", "from": "文貿", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
 {"start": 1996.57, "pos": 2, "before": "可是", "from": "文貿", "to": "穩懋", "after": "如果沒接", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
+{"start": 2089.79, "pos": 3, "before": "幾百股", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2102.63, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號梁靜茹", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2290.34, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號甚至超", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

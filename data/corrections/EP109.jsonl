@@ -13,6 +13,8 @@
 {"start": 750.43, "pos": 8, "before": "電、世界", "from": "線", "to": "先進", "after": "，", "source": "git:bc19257"}
 {"start": 755.95, "pos": 9, "before": "老闆是黃", "from": "種人", "to": "崇仁", "after": "，", "source": "git:bc19257"}
 {"start": 774.95, "pos": 8, "before": "到後端的", "from": "風策", "to": "封測", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "風策→封測"}
+{"start": 780.93, "pos": 0, "before": "", "from": "那可能就是減低你，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 811.39, "pos": 0, "before": "", "from": "我覺得這都是wishful thoughts,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 884.87, "pos": 16, "before": "中國的中", "from": "心", "to": "芯國際", "after": "繼續去做", "source": "git:bc19257"}
 {"start": 922.39, "pos": 3, "before": "用的賽", "from": "林斯", "to": "靈思", "after": "FPGA", "source": "git:bc19257"}
 {"start": 964.14, "pos": 2, "before": "讓中", "from": "興", "to": "芯國際", "after": "有可能繼", "source": "git:bc19257"}
@@ -39,6 +41,7 @@
 {"start": 1490.27, "pos": 9, "before": "前那個宏", "from": "傑", "to": "捷", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 傑科，→捷科，; 宏傑科→宏捷科; 宏傑科，→宏捷科，"}
 {"start": 1594.93, "pos": 5, "before": "買的是以", "from": "全職", "to": "權值", "after": "為主的話", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1618.93, "pos": 9, "before": "你就是分", "from": "p", "to": "批", "after": "丟的，", "source": "git:bc19257"}
+{"start": 1652.65, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號被LI", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1709.23, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好小", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1714.37, "pos": 9, "before": "到正在遛", "from": "秋口", "to": "Choco", "after": "的Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1716.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大老婆真", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -52,6 +55,8 @@
 {"start": 1860.34, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1861.02, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1911.36, "pos": 4, "before": "他說感謝", "from": "矮", "to": "癌", "after": "大以及G", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1967.04, "pos": 9, "before": "GG的對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2030.44, "pos": 7, "before": "為群組裡", "from": "麵", "to": "面", "after": "人這麼多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2060.36, "pos": 8, "before": "什麼中磊", "from": "奇蹟", "to": " 、啟碁", "after": "", "source": "git:bc19257"}
 {"start": 2061.88, "pos": 6, "before": "實中磊跟", "from": "奇蹟", "to": "啟碁", "after": "股性都算", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
 {"start": 2064.96, "pos": 0, "before": "", "from": "奇蹟", "to": "啟碁", "after": "在之前的", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}

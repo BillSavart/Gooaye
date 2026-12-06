@@ -5,6 +5,8 @@
 {"start": 390.09, "pos": 7, "before": "司其實在", "from": "尋價權", "to": "詢價圈", "after": "的時候非", "source": "git:bc19257"}
 {"start": 395.53, "pos": 1, "before": "上", "from": "新", "to": "興", "after": "櫃的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 716.98, "pos": 0, "before": "", "from": "燃酬", "to": "藍籌", "after": "股，", "source": "git:bc19257"}
+{"start": 765.3, "pos": 5, "before": "就是擺明", "from": "瞭", "to": "了", "after": "他要把你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 769.36, "pos": 3, "before": "然後就", "from": "乾", "to": "幹", "after": "你啊，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1111.05, "pos": 6, "before": "最後面上", "from": "新", "to": "興", "after": "櫃上櫃上", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 1124.59, "pos": 4, "before": "這個都是", "from": "黃金國旗", "to": "皇親國戚", "after": "，", "source": "git:bc19257"}
 {"start": 1214.37, "pos": 8, "before": "一下他的", "from": "Broadshare", "to": "brochure", "after": ",", "source": "git:bc19257"}
@@ -28,6 +30,7 @@
 {"start": 2154.86, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2162.8, "pos": 5, "before": "後最後做", "from": "來", "to": "癌", "after": "大秋口諾", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2162.8, "pos": 7, "before": "後做癌大", "from": "秋口", "to": "Choco", "after": "諾亞，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 秋口→Choco"}
+{"start": 2400.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2411.72, "pos": 4, "before": "非常推薦", "from": "Candry", "to": "Kendrick", "after": " Lam", "source": "git:bc19257"}
 {"start": 2411.72, "pos": 18, "before": "amar", "from": "的Dame", "to": " 的《DAMN.》", "after": "跟To ", "source": "git:bc19257"}
 {"start": 2661.97, "pos": 4, "before": "那最後就", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -1,12 +1,14 @@
 {"start": 0.31, "pos": 38, "before": "節目是由", "from": "棉", "to": "眠", "after": "豆腐贊助", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 7.29, "pos": 0, "before": "", "from": "棉", "to": "眠", "after": "豆腐是床", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 16.61, "pos": 42, "before": "送，一百", "from": "碗", "to": "晚", "after": "試睡計畫", "source": "git:bc19257"}
+{"start": 25.59, "pos": 15, "before": "優惠碼，", "from": "GOAYETOFU", "to": "GOOAYETOFU", "after": "，股癌豆", "source": "review", "note": "tier1c: promo code"}
 {"start": 33.28, "pos": 2, "before": "這個", "from": "棉", "to": "眠", "after": "豆腐的廠", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 61.04, "pos": 4, "before": "總之這個", "from": "棉", "to": "眠", "after": "豆腐的老", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 208.8, "pos": 23, "before": "gan ", "from": "O'Taggis", "to": "Ortagus", "after": "，那是題", "source": "git:bc19257"}
 {"start": 265.14, "pos": 5, "before": "美國呢，", "from": "Agent", "to": "Asian", "after": " Com", "source": "git:bc19257"}
 {"start": 618.56, "pos": 30, "before": "今年又被", "from": "Stanley", "to": "Standard", "after": " & P", "source": "git:bc19257"}
 {"start": 618.56, "pos": 41, "before": "d & ", "from": "Poole", "to": "Poor's", "after": "降級，那", "source": "git:bc19257"}
+{"start": 670.57, "pos": 29, "before": "，我就是", "from": "乾", "to": "幹", "after": "你娘回報", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 750.97, "pos": 12, "before": "部署是上", "from": "熔岩", "to": "龍巖", "after": "去訂塔位", "source": "git:bc19257"}
 {"start": 779.55, "pos": 30, "before": "？你講到", "from": "API", "to": "AP", "after": " Rou", "source": "git:bc19257"}
 {"start": 1007.72, "pos": 20, "before": "就是美商", "from": "異店", "to": "藝電", "after": "啦，大家", "source": "git:bc19257"}

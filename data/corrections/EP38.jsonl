@@ -14,6 +14,8 @@
 {"start": 854.08, "pos": 2, "before": "也有", "from": "Hammond", "to": "Hayman", "after": " Cap", "source": "git:bc19257"}
 {"start": 1006.81, "pos": 3, "before": "很喜歡", "from": "古來", "to": "股癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 1010.15, "pos": 3, "before": "想請問", "from": "古來", "to": "股癌", "after": "大對於人", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 1014.61, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號是臺勞", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1078.55, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號頻道，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1123.17, "pos": 8, "before": "謂的什麼", "from": "反出", "to": "販售", "after": "知識，", "source": "git:bc19257"}
 {"start": 1301.19, "pos": 13, "before": "時間的盤", "from": "疊", "to": "跌", "after": "，", "source": "git:bc19257"}
 {"start": 1305.19, "pos": 9, "before": "是那種盤", "from": "疊", "to": "跌", "after": "之後來個", "source": "git:bc19257"}
@@ -23,6 +25,9 @@
 {"start": 1596.36, "pos": 8, "before": "對豆漿本", "from": "能", "to": "人", "after": "造成一些", "source": "git:bc19257"}
 {"start": 1733.88, "pos": 3, "before": "知道股", "from": "來", "to": "癌", "after": "大只有2", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1742.48, "pos": 5, "before": "了請問股", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1788.54, "pos": 8, "before": "過他的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1790.32, "pos": 9, "before": "對不丟對", "from": "賬", "to": "帳", "after": "單的，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1792.72, "pos": 4, "before": "但他丟對", "from": "賬", "to": "帳", "after": "單給我，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1860.88, "pos": 6, "before": "參加什麼", "from": "福倫", "to": "扶輪", "after": "社啊獅子", "source": "git:bc19257"}
 {"start": 1945.36, "pos": 7, "before": "對於市場", "from": "報紙的", "to": "抱持著", "after": "敬畏是最", "source": "git:bc19257"}
 {"start": 1953.76, "pos": 4, "before": "那投資金", "from": "率", "to": "律", "after": "還是哪一", "source": "git:bc19257"}

@@ -4,6 +4,8 @@
 {"start": 752.85, "pos": 7, "before": "去把它的", "from": "CPU", "to": "CPO", "after": " sca", "source": "git:d43172a"}
 {"start": 752.85, "pos": 19, "before": "e up", "from": "跟", "to": " 跟 ", "after": "scal", "source": "git:d43172a"}
 {"start": 918.33, "pos": 4, "before": "就像說像", "from": "援金", "to": "元晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "援金→元晶"}
+{"start": 1189.99, "pos": 0, "before": "", "from": "然後最後面就要65%,75%,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1281.11, "pos": 0, "before": "", "from": "如果美國這邊他們要去加強電力的建制，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1294.83, "pos": 5, "before": "至什麼鋁", "from": "礦", "to": "框", "after": "之類的，", "source": "git:d43172a"}
 {"start": 1586.91, "pos": 2, "before": "這個", "from": "Parley Haberty", "to": "Chamath Palihapitiya", "after": ",", "source": "git:d43172a"}
 {"start": 1833.51, "pos": 1, "before": "嗨", "from": "猛公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
@@ -35,6 +37,7 @@
 {"start": 2724.7, "pos": 0, "before": "", "from": "669", "to": "6269", "after": "的話他上", "source": "git:d43172a"}
 {"start": 2755.76, "pos": 2, "before": "在做", "from": "平", "to": "蘋", "after": "概股的時", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 2770.06, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "有沒有想", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2773.56, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前看", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2778.66, "pos": 5, "before": "另外想問", "from": "AIDA", "to": "癌大", "after": "認為人型", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2782.96, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2804.06, "pos": 12, "before": "e他持有", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}

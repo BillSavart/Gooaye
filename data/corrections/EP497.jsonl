@@ -1,6 +1,7 @@
 {"start": 73.86, "pos": 0, "before": "", "from": "機箱", "to": "激賞", "after": "主委聽眾", "source": "llm:qwen/qwen3.8-27b", "note": "機箱→激賞 (term); 吳二喆→五二折 (term)"}
 {"start": 73.86, "pos": 6, "before": "主委聽眾", "from": "吳二喆", "to": "五二折", "after": "愛您優惠", "source": "llm:qwen/qwen3.8-27b", "note": "機箱→激賞 (term); 吳二喆→五二折 (term)"}
 {"start": 692.2, "pos": 3, "before": "你看，", "from": "回答", "to": "輝達", "after": "這個就是", "source": "llm:qwen/qwen3.8-27b", "note": "回答→輝達 (company)"}
+{"start": 835.28, "pos": 4, "before": "那可能在", "from": "臺", "to": "台", "after": "積的兩耐", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 973.86, "pos": 16, "before": "大的一個", "from": "頭", "to": "投", "after": "片生產方", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1047.94, "pos": 12, "before": "棒的一個", "from": "ERROR", "to": "ROE", "after": ",", "source": "git:bc19257"}
 {"start": 1050.0, "pos": 8, "before": "New ", "from": "Game", "to": "Market", "after": " Sha", "source": "git:bc19257"}
@@ -16,6 +17,7 @@
 {"start": 1780.62, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大家講持", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1780.62, "pos": 11, "before": "要發可轉", "from": "載", "to": "債", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 可轉載→可轉債"}
 {"start": 2085.96, "pos": 3, "before": "想請問", "from": "外大陸", "to": "I大如果", "after": "追求長期", "source": "git:bc19257"}
+{"start": 2117.52, "pos": 0, "before": "", "from": "然後或者是在美國這邊有一些什麼AOR,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2202.87, "pos": 10, "before": "利率可轉", "from": "在", "to": "債", "after": "購買超多", "source": "qwen:qwen/qwen3.8-27b", "note": "可轉在→可轉債"}
 {"start": 2213.91, "pos": 10, "before": "2印錢的", "from": "Kager", "to": "CAGR", "after": "將近是8", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 2224.49, "pos": 18, "before": "會其實跟", "from": "vamo", "to": "Waymo", "after": "不同？", "source": "qwen:qwen/qwen3.8-27b", "note": "vamo→Waymo"}
@@ -28,5 +30,7 @@
 {"start": 2905.94, "pos": 4, "before": "I大巧虎", "from": "夢工", "to": "孟恭", "after": "晚安，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2914.74, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "的聲音太", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2928.54, "pos": 2, "before": "謝謝", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
+{"start": 2956.39, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不亂愛", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2962.91, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號今天看", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2977.75, "pos": 0, "before": "", "from": "梅谷", "to": "美股", "after": "韭菜，", "source": "qwen:qwen/qwen3.8-27b", "note": "梅谷→美股"}
 {"start": 2980.45, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "直男巧虎", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

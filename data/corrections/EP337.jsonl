@@ -3,10 +3,12 @@
 {"start": 7.16, "pos": 40, "before": "obo ", "from": "Ellipsa", "to": "Elipsa", "after": " 2E。", "source": "git:bc19257"}
 {"start": 7.16, "pos": 17, "before": "書閱讀器", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 7.16, "pos": 35, "before": "了第二代", "from": "Cobo", "to": "Kobo", "after": " Eli", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 7.16, "pos": 40, "before": "obo ", "from": "Elipsa", "to": "Ellipsa", "after": " 2E。", "source": "review", "note": "tier1c: Kobo Ellipsa 2E"}
 {"start": 12.8, "pos": 0, "before": "", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 31.02, "pos": 2, "before": "採用", "from": "Comfort Lite", "to": "ComfortLight", "after": " Pro", "source": "git:bc19257"}
 {"start": 41.2, "pos": 13, "before": "可以聆聽", "from": "Cobo", "to": "Kobo", "after": "有聲書，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 49.28, "pos": 21, "before": "保意識的", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 74.08, "pos": 23, "before": "塊，輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 327.74, "pos": 152, "before": "一定是賣", "from": "機器", "to": "即期", "after": "品的啦，", "source": "git:bc19257"}
 {"start": 589.38, "pos": 5, "before": "是說像烏", "from": "鴉", "to": "俄", "after": "戰爭這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 773.32, "pos": 19, "before": "什麼羅馬", "from": "年代", "to": "尼亞語", "after": "，", "source": "git:bc19257"}
@@ -19,9 +21,12 @@
 {"start": 1432.8, "pos": 4, "before": "可是那些", "from": "Hackle", "to": "Hardcore ", "after": "的玩家，", "source": "git:bc19257"}
 {"start": 1589.0, "pos": 7, "before": "只要下個", "from": "金魚", "to": "警語", "after": "，", "source": "git:bc19257"}
 {"start": 1713.24, "pos": 19, "before": "受惠這個", "from": "大低", "to": "打底", "after": "反彈，", "source": "git:bc19257"}
+{"start": 1997.35, "pos": 4, "before": "我加薪過", "from": "掛", "to": "括", "after": "號入職場", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2017.99, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "一直幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2136.67, "pos": 4, "before": "然後有像", "from": "Many", "to": "曼報 Manny", "after": "這種人，", "source": "git:bc19257"}
 {"start": 2138.03, "pos": 6, "before": "的創辦人", "from": "Many跟IEO大雕", "to": "曼報 Manny跟IEObserve", "after": "，", "source": "git:bc19257"}
 {"start": 2461.16, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大感謝文", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2462.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2504.34, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號印象中", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3004.59, "pos": 4, "before": "所以想問", "from": "挨", "to": "癌", "after": "大意見，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 3089.72, "pos": 0, "before": "", "from": "你25歲的200萬跟你45歲200萬，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}

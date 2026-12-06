@@ -23,6 +23,7 @@
 {"start": 2258.83, "pos": 3, "before": "還是請", "from": "來", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2693.21, "pos": 6, "before": "什麼口袋", "from": "正確", "to": "證券", "after": "的蛋也跑", "source": "llm:qwen/qwen3.8-27b", "note": "口袋正確的蛋→口袋證券的蛋 (company)"}
 {"start": 2764.21, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的慶請齊", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2789.21, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "會打順風", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2809.77, "pos": 6, "before": "我玩哥德", "from": "爾", "to": "", "after": "一樣，", "source": "git:bc19257"}
 {"start": 2866.32, "pos": 1, "before": "依", "from": "挨", "to": "癌", "after": "大相信風", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2870.48, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大每年會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

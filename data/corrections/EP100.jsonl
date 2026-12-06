@@ -1,3 +1,4 @@
+{"start": 35.98, "pos": 23, "before": "防毒不是", "from": "隻", "to": "只", "after": "看運氣，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 92.52, "pos": 12, "before": "能很重視", "from": "治", "to": "資", "after": "安的朋友", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
 {"start": 193.48, "pos": 15, "before": "rk，那", "from": "CrossStrike,CrossStrike", "to": "CrowdStrike,CrowdStrike", "after": "應該已經", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 197.76, "pos": 17, "before": "還有就是", "from": "PowerAuto Network", "to": "Palo Alto Networks", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "PowerAuto Network→Palo Alto Networks"}
@@ -13,11 +14,16 @@
 {"start": 1505.4, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "每一次分", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1547.78, "pos": 11, "before": "中的小菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 1549.6, "pos": 6, "before": "要有一帖", "from": "兩", "to": "良", "after": "方，", "source": "git:bc19257"}
+{"start": 1553.8, "pos": 4, "before": "他說這個", "from": "諸位貢三個", "to": "主委工商", "after": "這麼多保", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 1567.18, "pos": 4, "before": "就是我們", "from": "都聽這種的", "to": "的聽眾", "after": "很喜歡買", "source": "dual_asr:breeze25+audio", "note": "ASR homophone fix"}
 {"start": 1602.26, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "新粉絲", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1607.56, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "對於蘋果", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 1621.88, "pos": 5, "before": "路透的報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1747.8, "pos": 3, "before": "回家騎", "from": "Palaton", "to": "Peloton", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Palaton→Peloton"}
 {"start": 1853.42, "pos": 4, "before": "叫做什麼", "from": "EOS", "to": "Mercedes EQS", "after": "吧", "source": "git:bc19257"}
 {"start": 1854.48, "pos": 9, "before": "臺忘記叫", "from": "EO什麼的", "to": "EQ 系列", "after": "", "source": "git:bc19257"}
+{"start": 2081.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號是三年", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2095.92, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2111.98, "pos": 4, "before": "想來請教", "from": "挨", "to": "癌", "after": "大開市", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2277.98, "pos": 4, "before": "他說聽了", "from": "序復", "to": "旭富", "after": "那集", "source": "qwen:qwen/qwen3.8-27b", "note": "序復→旭富"}
 {"start": 2367.98, "pos": 2, "before": "逐漸", "from": "龍冠", "to": "融貫", "after": "形塑了", "source": "llm:qwen/qwen3.8-27b", "note": "龍冠→融貫 (term)"}

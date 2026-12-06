@@ -7,7 +7,9 @@
 {"start": 546.72, "pos": 52, "before": "，鳥熊，", "from": "優惠", "to": "幽火", "after": "老師都是", "source": "git:d43172a"}
 {"start": 756.54, "pos": 129, "before": "後面這個", "from": "Castle", "to": "Kessel", "after": "最後面打", "source": "user", "note": "Castle=Kessel: NVIDIA 跟 SpaceX 的太空運算平台（使用者說明，2026-12-03）"}
 {"start": 1058.19, "pos": 115, "before": "他，呃，", "from": "被歐", "to": "背後", "after": "代表的意", "source": "git:d43172a"}
+{"start": 1315.99, "pos": 13, "before": "人去證明", "from": "瞭", "to": "了", "after": "吧，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1477.2, "pos": 0, "before": "", "from": "XOX", "to": "SOX", "after": ",", "source": "git:d43172a"}
+{"start": 1838.01, "pos": 6, "before": "整天都是", "from": "隻", "to": "只", "after": "講做多的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1876.45, "pos": 3, "before": "或什麼", "from": "Enthropic", "to": "Anthropic", "after": "或什麼，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1899.09, "pos": 5, "before": "是說可能", "from": "Enthropic", "to": "Anthropic", "after": "上來全力", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1905.37, "pos": 2, "before": "反正", "from": "Enthropic", "to": "Anthropic", "after": "有噴我們", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
@@ -15,3 +17,4 @@
 {"start": 2389.82, "pos": 7, "before": "多隔日沖", "from": "繪", "to": "會", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "隔日沖繪→隔日沖會 (term)"}
 {"start": 2680.1, "pos": 0, "before": "", "from": "陳", "to": "誠", "after": "誠跟河爺", "source": "git:d43172a"}
 {"start": 2680.1, "pos": 3, "before": "誠誠跟", "from": "河爺", "to": "何A", "after": "都陸續的", "source": "git:d43172a"}
+{"start": 2996.77, "pos": 14, "before": "nd瑞士", "from": "Sylvania", "to": "Cervinia", "after": "滑雪，", "source": "review", "note": "tier1b: Cervinia Italy ski resort"}

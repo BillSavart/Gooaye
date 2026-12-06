@@ -35,14 +35,18 @@
 {"start": 1740.86, "pos": 3, "before": "先謝謝", "from": "挨", "to": "癌", "after": "大的聲音", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1749.72, "pos": 3, "before": "那想問", "from": "挨", "to": "癌", "after": "大對於聯", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1753.28, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大能夠隨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1758.96, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號無誤，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1811.34, "pos": 13, "before": "269、", "from": "翔", "to": "祥", "after": "碩放在一", "source": "git:d43172a"}
 {"start": 1816.18, "pos": 1, "before": "那", "from": "翔", "to": "祥", "after": "碩最近也", "source": "git:d43172a"}
 {"start": 1897.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1914.22, "pos": 4, "before": "他說祝福", "from": "挨", "to": "癌", "after": "大一家大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1918.98, "pos": 4, "before": "好挨寶報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1921.9, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1934.88, "pos": 8, "before": "好挨寶報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1956.63, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以做", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1973.75, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1982.89, "pos": 2, "before": "想請", "from": "挨", "to": "癌", "after": "大用馬士", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1984.79, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號泰特拉", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2137.91, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2161.65, "pos": 15, "before": "路上遇到", "from": "艾", "to": "癌", "after": "大的啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2169.85, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -54,6 +58,9 @@
 {"start": 2373.02, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2381.5, "pos": 3, "before": "但如同", "from": "挨", "to": "癌", "after": "大分享諾", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2407.32, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2426.46, "pos": 4, "before": "但是父母", "from": "掛", "to": "括", "after": "號60歲", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2432.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號出奇，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2447.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號還是頂", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2685.64, "pos": 7, "before": "孕還要打", "from": "甘肅", "to": "肝素", "after": "的老婆先", "source": "git:d43172a"}
 {"start": 2768.92, "pos": 7, "before": "我那時候", "from": "祁陽", "to": "祈安", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "祁陽→祈安 (proper_noun)"}
 {"start": 2833.54, "pos": 8, "before": "聽出心雜", "from": "營", "to": "音", "after": "，", "source": "git:d43172a"}

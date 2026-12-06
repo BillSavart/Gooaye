@@ -32,7 +32,9 @@
 {"start": 2542.01, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大祝我生", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2547.77, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家出", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2593.66, "pos": 1, "before": "電", "from": "靈", "to": "零", "after": "組件半導", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
+{"start": 2743.3, "pos": 9, "before": "機用的網", "from": "絡", "to": "路", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2764.2, "pos": 0, "before": "", "from": "Frez", "to": "Threads", "after": "的用戶", "source": "git:a4277a0"}
 {"start": 2764.94, "pos": 1, "before": "那", "from": "Frez", "to": "Threads", "after": "用很多", "source": "git:a4277a0"}
 {"start": 2830.08, "pos": 1, "before": "電", "from": "靈", "to": "零", "after": "組件", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
+{"start": 2836.24, "pos": 5, "before": "些人在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2942.31, "pos": 1, "before": "《", "from": "詩意頭補", "to": "失憶投捕", "after": "》", "source": "git:a4277a0"}

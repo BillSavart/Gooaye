@@ -11,9 +11,11 @@
 {"start": 904.13, "pos": 6, "before": "一次的跟", "from": "CRA", "to": "希拉蕊  ", "after": "的選舉呢", "source": "git:bc19257"}
 {"start": 1316.23, "pos": 29, "before": "goda", "from": "跟Bukit", "to": " 跟 Booking", "after": ",", "source": "git:bc19257"}
 {"start": 1349.39, "pos": 6, "before": "看中國會", "from": "議", "to": "", "after": "，", "source": "git:bc19257"}
+{"start": 1529.89, "pos": 0, "before": "", "from": "可能未來就會變成有兩套系統，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1642.51, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "專業又平", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1652.91, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於四個", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 1654.77, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "建議最近", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1659.99, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號操作檯", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1697.41, "pos": 9, "before": "抽猛送推", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1700.57, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1719.59, "pos": 2, "before": "想聽", "from": "AIDA", "to": "癌大", "after": "的看法，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

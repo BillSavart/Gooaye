@@ -4,6 +4,7 @@
 {"start": 38.38, "pos": 5, "before": "外他們的", "from": "Sally", "to": "Saily", "after": "超級方案", "source": "git:d43172a"}
 {"start": 57.44, "pos": 4, "before": "現在下載", "from": "Sally", "to": "Saily", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 761.4, "pos": 6, "before": "出狀況塞", "from": "臺紙", "to": "台指", "after": "塞臺積，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
+{"start": 761.4, "pos": 9, "before": "塞台指塞", "from": "臺", "to": "台", "after": "積，就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 780.62, "pos": 19, "before": "麼高通瑞", "from": "譽", "to": "昱", "after": "還是說什", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
 {"start": 789.84, "pos": 30, "before": "享的那種", "from": "Longshore", "to": "Long-Short", "after": "的配置", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore的→Long-Short的"}
 {"start": 871.12, "pos": 4, "before": "或是以前", "from": "Dario", "to": "Dalio", "after": "他講的什", "source": "git:d43172a"}
@@ -13,6 +14,7 @@
 {"start": 1205.02, "pos": 45, "before": "什麼矽晶", "from": "園", "to": "圓", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "矽晶園→矽晶圓"}
 {"start": 1256.32, "pos": 23, "before": "料像這個", "from": "零化銀", "to": "磷化銦", "after": "的材料我", "source": "git:d43172a"}
 {"start": 1256.32, "pos": 34, "before": "們知道說", "from": "零化銀", "to": "磷化銦", "after": "基板之下", "source": "git:d43172a"}
+{"start": 1290.8, "pos": 13, "before": "我們也是", "from": "隻", "to": "只", "after": "會跟大家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1456.88, "pos": 6, "before": "是晶圓或", "from": "宅版", "to": "載板", "after": "裡面的那", "source": "qwen:qwen/qwen3.8-27b", "note": "宅版→載板"}
 {"start": 1520.16, "pos": 0, "before": "", "from": "PowerX", "to": "Power Rack", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "PowerX→Power Rack (term)"}
 {"start": 1526.32, "pos": 14, "before": "或者像是", "from": "BVU", "to": "BBU", "after": "", "source": "git:d43172a"}
@@ -22,5 +24,7 @@
 {"start": 2085.46, "pos": 10, "before": "過去炒的", "from": "CPU", "to": "CPO", "after": "後來發現", "source": "git:d43172a"}
 {"start": 2085.46, "pos": 31, "before": "需要一些", "from": "Parkable", "to": "Pluggable", "after": "的東西", "source": "git:d43172a"}
 {"start": 2125.74, "pos": 0, "before": "", "from": "Vixel", "to": "VCSEL", "after": "去做堆疊", "source": "git:d43172a"}
+{"start": 2284.15, "pos": 13, "before": "種可能買", "from": "臺", "to": "台", "after": "積的他五", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2292.43, "pos": 3, "before": "這個買", "from": "臺", "to": "台", "after": "積就覺得", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2415.99, "pos": 13, "before": "怎麼知道", "from": "善", "to": "散", "after": "熱要挑這", "source": "qwen:qwen/qwen3.8-27b", "note": "善熱→散熱"}
 {"start": 2420.99, "pos": 0, "before": "", "from": "建設", "to": "健策", "after": "是一個", "source": "git:d43172a"}

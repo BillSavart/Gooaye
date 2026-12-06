@@ -9,16 +9,19 @@
 {"start": 869.17, "pos": 9, "before": "們看到的", "from": "BMPL", "to": "BNPL", "after": ",", "source": "git:bc19257"}
 {"start": 881.61, "pos": 6, "before": "覺得這些", "from": "BMPL", "to": "BNPL", "after": "公司蠻多", "source": "qwen:qwen/qwen3.8-27b", "note": "BMPL→BNPL"}
 {"start": 934.39, "pos": 10, "before": "控下面的", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 1017.05, "pos": 11, "before": "子在秀對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1065.05, "pos": 2, "before": "因為", "from": "CC位", "to": "魏哲家", "after": "在它的法", "source": "git:bc19257"}
 {"start": 1065.05, "pos": 9, "before": "在它的法", "from": "術", "to": "說", "after": "會上面很", "source": "git:bc19257"}
 {"start": 1080.53, "pos": 6, "before": "的部分缺", "from": "掉", "to": "料", "after": "的狀況已", "source": "git:bc19257"}
 {"start": 1616.04, "pos": 10, "before": "一個就是", "from": "Rehasting", "to": "Reed Hastings", "after": ",", "source": "git:bc19257"}
 {"start": 1725.46, "pos": 4, "before": "但是因為", "from": "Hustin", "to": "Reed Hastings", "after": "他本人不", "source": "git:bc19257"}
 {"start": 1843.02, "pos": 9, "before": "更強勁的", "from": "K個人", "to": "CAGR", "after": "拿來給你", "source": "git:bc19257"}
+{"start": 1872.92, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號以增加", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1893.36, "pos": 14, "before": "型或是動", "from": "人", "to": "能", "after": "，", "source": "git:bc19257"}
 {"start": 1897.64, "pos": 9, "before": "件型跟動", "from": "人", "to": "能", "after": "，", "source": "git:bc19257"}
 {"start": 1930.44, "pos": 10, "before": "到什麼上", "from": "尾", "to": "緯", "after": "投控拉一", "source": "qwen:qwen/qwen3.8-27b", "note": "上尾投控→上緯投控"}
 {"start": 1980.32, "pos": 5, "before": "巴菲特的", "from": "撲克下", "to": "波克夏", "after": "是否也有", "source": "git:bc19257"}
+{"start": 2104.03, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號自備2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2196.19, "pos": 7, "before": "來說像是", "from": "卡山卓", "to": "Cassandra", "after": "，", "source": "git:bc19257"}
 {"start": 2240.95, "pos": 6, "before": "人就是用", "from": "Leap Code", "to": "LEAPS Call", "after": ",", "source": "git:bc19257"}
 {"start": 2242.99, "pos": 1, "before": "裴", "from": "若曦", "to": "洛西", "after": "的老公不", "source": "git:bc19257"}
@@ -30,3 +33,4 @@
 {"start": 2425.4, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大的無私", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2438.22, "pos": 2, "before": "就是", "from": "架頭", "to": "價投", "after": "宅，", "source": "git:bc19257"}
 {"start": 2440.68, "pos": 7, "before": "我身邊的", "from": "架頭", "to": "價投", "after": "宅，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 2561.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號倒債", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -3,12 +3,14 @@
 {"start": 812.56, "pos": 8, "before": "今天這些", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 824.24, "pos": 14, "before": "會比這些", "from": "Fabulous", "to": "Fabless", "after": "來得好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 993.84, "pos": 6, "before": "在營收的", "from": "負額", "to": "複合", "after": "成長上面", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
+{"start": 1211.64, "pos": 4, "before": "就是我們", "from": "蘇珊拉基", "to": "俗稱拉積", "after": "盤，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1356.82, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "對於目前", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1360.98, "pos": 4, "before": "或是氫氧", "from": "", "to": "燃料", "after": "電池的看", "source": "llm:qwen/qwen3.8-27b", "note": "氫氧電池→氫氧燃料電池 (term)"}
 {"start": 1365.4, "pos": 1, "before": "祝", "from": "Ida", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1424.5, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1438.18, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1458.2, "pos": 4, "before": "那最後祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1462.82, "pos": 9, "before": "為什麼要", "from": "乾", "to": "幹", "after": "你娘，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1555.54, "pos": 4, "before": "他In ", "from": "Rambles", "to": "Rainbows", "after": "的歌，", "source": "qwen:qwen/qwen3.8-27b", "note": "Rambles→Rainbows"}
 {"start": 1587.36, "pos": 2, "before": "有點", "from": "肥累", "to": "匪類", "after": "肥累的，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
 {"start": 1587.36, "pos": 4, "before": "有點匪類", "from": "肥累", "to": "匪類", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
@@ -42,6 +44,7 @@
 {"start": 2366.72, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大吹上天", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2371.08, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2384.56, "pos": 7, "before": "像是美琪", "from": "", "to": "瑪", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "美琪→美琪瑪 (company)"}
+{"start": 2388.82, "pos": 11, "before": "的賠很多", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2401.48, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大解惑及", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2404.56, "pos": 3, "before": "最後祝", "from": "愛", "to": "癌", "after": "大在國外", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2417.07, "pos": 2, "before": "美琪", "from": "", "to": "瑪", "after": "我是沒有", "source": "llm:qwen/qwen3.8-27b", "note": "美琪→美琪瑪 (company)"}

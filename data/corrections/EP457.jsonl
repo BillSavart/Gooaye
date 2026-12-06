@@ -10,13 +10,22 @@
 {"start": 1063.28, "pos": 0, "before": "", "from": "蘋果", "to": "評估", "after": "上面都是", "source": "git:bc19257"}
 {"start": 1511.22, "pos": 48, "before": "89就是", "from": "財域", "to": "采鈺", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "財域→采鈺"}
 {"start": 1584.34, "pos": 1, "before": "在", "from": "泰國", "to": "台股", "after": "這邊就是", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
+{"start": 1698.43, "pos": 7, "before": "利頗豐，", "from": "掛", "to": "括", "after": "號沒有當", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1702.95, "pos": 22, "before": "種觀念，", "from": "掛", "to": "括", "after": "號特別是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1716.37, "pos": 2, "before": "其實", "from": "臺", "to": "台", "after": "積跟發歌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1727.67, "pos": 11, "before": "煩啊，但", "from": "臺", "to": "台", "after": "積跟發歌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1735.21, "pos": 12, "before": "啊，好像", "from": "臺", "to": "台", "after": "積跟發歌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1761.07, "pos": 7, "before": "灣，相信", "from": "臺", "to": "台", "after": "積的人又", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1797.05, "pos": 8, "before": "公司嘛，", "from": "臺", "to": "台", "after": "積啊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1836.61, "pos": 14, "before": "次到位，", "from": "Aida", "to": "癌大", "after": " bro", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1850.35, "pos": 7, "before": "去蹲點，", "from": "秋口", "to": "Choco", "after": "，嘻嘻", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1883.52, "pos": 2, "before": "想請", "from": "Ida", "to": "癌大", "after": "祝我的前", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1892.48, "pos": 19, "before": "嗎，祝福", "from": "Ida", "to": "癌大", "after": "一家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1957.18, "pos": 20, "before": "除了我的", "from": "臺數", "to": "台塑", "after": "在80以", "source": "qwen:qwen/qwen3.8-27b", "note": "臺數→台塑"}
 {"start": 2013.64, "pos": 8, "before": "80塊在", "from": "臺數", "to": "台塑", "after": "是套多高", "source": "qwen:qwen/qwen3.8-27b", "note": "臺數→台塑"}
+{"start": 2085.18, "pos": 22, "before": "分享推背", "from": "景", "to": "圖", "after": "", "source": "review", "note": "tier1b: Tui Bei Tu"}
 {"start": 2196.43, "pos": 5, "before": "第一啦，", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2215.51, "pos": 3, "before": "重點是", "from": "挨", "to": "癌", "after": "大以前嗆", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2219.17, "pos": 17, "before": "可以麻煩", "from": "挨", "to": "癌", "after": "大確認一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2224.03, "pos": 3, "before": "那希望", "from": "挨", "to": "癌", "after": "大唸到這", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2784.45, "pos": 26, "before": "abs,", "from": "Rumpod", "to": "RunPod", "after": "", "source": "review", "note": "tier1c: RunPod GPU cloud"}

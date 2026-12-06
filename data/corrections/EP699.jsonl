@@ -28,6 +28,7 @@
 {"start": 1715.5, "pos": 15, "before": "、祁安、", "from": "秋口", "to": "Choco", "after": "、孟熙、", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1809.77, "pos": 5, "before": "以他就說", "from": "挨大挨", "to": "癌大癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2530.92, "pos": 12, "before": "孟恭還是", "from": "古來", "to": "股癌", "after": "推的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2635.52, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號笑。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2793.1, "pos": 11, "before": "的AI ", "from": "Slab", "to": "Slop", "after": "。", "source": "git:d43172a"}
 {"start": 2901.36, "pos": 28, "before": "容的這些", "from": "VCR", "to": "VC", "after": "或是一些", "source": "git:d43172a"}
 {"start": 2915.28, "pos": 10, "before": "去找這些", "from": "VCR", "to": "VC", "after": "。", "source": "git:d43172a"}

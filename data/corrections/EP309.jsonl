@@ -9,6 +9,8 @@
 {"start": 728.62, "pos": 4, "before": "像你在大", "from": "五", "to": "武", "after": "營的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 971.92, "pos": 18, "before": "Long", "from": " Show", "to": "/Short", "after": "的多空配", "source": "git:bc19257"}
 {"start": 1538.35, "pos": 9, "before": "想不到烏", "from": "鴉", "to": "俄", "after": "戰爭嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 1567.61, "pos": 3, "before": "你把對", "from": "賬", "to": "帳", "after": "單拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1582.89, "pos": 4, "before": "那你把對", "from": "賬", "to": "帳", "after": "單拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1868.95, "pos": 10, "before": "要有一個", "from": "Age", "to": "Edge", "after": "在那邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1870.99, "pos": 12, "before": "股算是有", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1895.89, "pos": 3, "before": "那對於", "from": "Bitman", "to": "Bitmain", "after": ",", "source": "git:bc19257"}
@@ -20,11 +22,13 @@
 {"start": 2065.49, "pos": 0, "before": "", "from": "yobi快", "to": "Ubiquiti", "after": "，", "source": "git:bc19257"}
 {"start": 2088.29, "pos": 9, "before": "會開始看", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 2105.09, "pos": 2, "before": "雖然", "from": "揮打", "to": "輝達", "after": "的估值還", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 2125.09, "pos": 0, "before": "", "from": "然後再來就是可能明年會去找一些跟AI相關的東西，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2153.49, "pos": 9, "before": "寶雅富邦", "from": "煤", "to": "媒", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}
 {"start": 2220.0, "pos": 3, "before": "希望被", "from": "愛", "to": "癌", "after": "大唸叨", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2220.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2222.32, "pos": 2, "before": "記得", "from": "愛", "to": "癌", "after": "大有一集", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2227.44, "pos": 6, "before": "問題想問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2296.12, "pos": 5, "before": "能都在網", "from": "絡", "to": "路", "after": "論壇上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2394.02, "pos": 7, "before": "建商又有", "from": "受", "to": "壽", "after": "險", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2396.22, "pos": 3, "before": "自己的", "from": "受", "to": "壽", "after": "險買", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2396.98, "pos": 0, "before": "", "from": "受", "to": "壽", "after": "險錢哪來", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
@@ -32,6 +36,8 @@
 {"start": 2488.47, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2503.43, "pos": 2, "before": "還請", "from": "挨", "to": "癌", "after": "大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2666.94, "pos": 1, "before": "那", "from": "艾", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2680.46, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大概1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2686.52, "pos": 6, "before": "的30%", "from": "掛", "to": "括", "after": "號約50", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2694.88, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大這樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2699.86, "pos": 4, "before": "以上感謝", "from": "艾", "to": "癌", "after": "大助順心", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2774.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大如果想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

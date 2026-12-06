@@ -8,7 +8,17 @@
 {"start": 45.33, "pos": 11, "before": "一開始跟", "from": "棉", "to": "眠", "after": "豆腐簽贊", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 59.19, "pos": 38, "before": "但是呢，", "from": "棉", "to": "眠", "after": "豆腐的老", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 72.99, "pos": 11, "before": "感謝乾爹", "from": "棉", "to": "眠", "after": "豆腐跟乾", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
+{"start": 87.19, "pos": 9, "before": "剛從好市", "from": "場", "to": "多", "after": "上來，", "source": "review", "note": "tier1b: Costco"}
+{"start": 89.15, "pos": 9, "before": "剛從好市", "from": "場", "to": "多", "after": "上來，", "source": "review", "note": "tier1b: Costco"}
+{"start": 89.15, "pos": 0, "before": "", "from": "剛才呢，我剛從好市多上來，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 101.75, "pos": 26, "before": "提到嘛，", "from": "Mula", "to": "Miula", "after": "跟我變成", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 118.75, "pos": 0, "before": "", "from": "那前幾天，呱吉呢，在自己的直播上面提到了股癌，而且竟然是各種吹捧，他說呢，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 118.83, "pos": 6, "before": "遲早會把", "from": "白", "to": "百", "after": "靈果給幹", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 118.83, "pos": 31, "before": "就已經把", "from": "白", "to": "百", "after": "靈果給幹", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 125.03, "pos": 0, "before": "", "from": "白", "to": "百", "after": "靈果後來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 144.73, "pos": 10, "before": "邊還是幫", "from": "白", "to": "百", "after": "靈果廣告", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 144.73, "pos": 22, "before": "因為就像", "from": "白", "to": "百", "after": "靈果講的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 155.97, "pos": 7, "before": "拜二呢，", "from": "白", "to": "百", "after": "靈果會訪", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 176.23, "pos": 28, "before": "要談的是", "from": "狗狗肉", "to": "Gogoro", "after": "。", "source": "git:bc19257"}
 {"start": 238.52, "pos": 4, "before": "創辦人，", "from": "入學生", "to": "陸學森", "after": "呢，他希", "source": "git:bc19257"}
 {"start": 264.52, "pos": 4, "before": "包含說，", "from": "血", "to": "王雪", "after": "紅，血紅", "source": "git:bc19257"}
@@ -35,5 +45,6 @@
 {"start": 1794.02, "pos": 3, "before": "那其實", "from": "雅尼", "to": "亞泥", "after": "我講嘛，", "source": "git:bc19257"}
 {"start": 1794.02, "pos": 16, "before": "不贏徐旭", "from": "中", "to": "東", "after": "，所以就", "source": "git:bc19257"}
 {"start": 1794.02, "pos": 27, "before": "買爆他的", "from": "雅尼", "to": "亞泥", "after": "嘛，因為", "source": "git:bc19257"}
+{"start": 1864.86, "pos": 27, "before": "條狗就是", "from": "隻", "to": "只", "after": "會廢而已", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1892.71, "pos": 0, "before": "", "from": "出去顯", "to": "儲蓄險", "after": "不推薦的", "source": "git:bc19257"}
 {"start": 1918.69, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "大平時是", "source": "git:bc19257"}

@@ -1,8 +1,11 @@
 {"start": 0.02, "pos": 18, "before": "節目由拜", "from": "爾", "to": "耳", "after": "力度生贊", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 50.82, "pos": 12, "before": "260,", "from": "10", "to": "4", "after": "月28號", "source": "git:bc19257"}
+{"start": 58.5, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "聽眾使用", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 250.04, "pos": 27, "before": "庫存證明", "from": "瞭", "to": "了", "after": "，我賣掉", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 350.05, "pos": 5, "before": "們可能連", "from": "勝負", "to": "審核", "after": "責任也不", "source": "git:bc19257"}
 {"start": 383.95, "pos": 41, "before": "全部都是", "from": "1.3億", "to": "1.31%", "after": "，最佳條", "source": "git:bc19257"}
 {"start": 749.86, "pos": 25, "before": "話，像旺", "from": "虹", "to": "宏", "after": "現在出來", "source": "git:bc19257"}
+{"start": 830.58, "pos": 0, "before": "", "from": "或是說每個族群最後面都是走出一個很好的結果。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 844.77, "pos": 7, "before": "前在投資", "from": "星耀", "to": "新藥", "after": "公司的時", "source": "llm:qwen/qwen3.8-27b", "note": "星耀公司→新藥公司 (term)"}
 {"start": 927.67, "pos": 7, "before": "去年很多", "from": "填版", "to": "遞延", "after": "的東西，", "source": "llm:qwen/qwen3.8-27b", "note": "填版→遞延 (term)"}
 {"start": 1179.75, "pos": 10, "before": "個股匯雙", "from": "殺", "to": "漲", "after": "，", "source": "git:bc19257"}
@@ -10,6 +13,7 @@
 {"start": 1377.76, "pos": 7, "before": "前的元大", "from": "元有增額", "to": "原油正2", "after": "，", "source": "git:bc19257"}
 {"start": 1487.38, "pos": 15, "before": "TF會有", "from": "逆", "to": "溢", "after": "價，", "source": "git:bc19257"}
 {"start": 1489.58, "pos": 0, "before": "", "from": "逆", "to": "溢", "after": "價也是台", "source": "git:bc19257"}
+{"start": 1730.06, "pos": 12, "before": "的小白報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1753.16, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示指教", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 1759.18, "pos": 6, "before": "D最後祝", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1887.76, "pos": 8, "before": "人去放空", "from": "付綁", "to": "富邦", "after": "VIX,", "source": "qwen:qwen/qwen3.8-27b", "note": "付綁→富邦"}

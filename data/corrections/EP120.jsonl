@@ -1,6 +1,7 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "捅羊", "to": "統洋", "after": "有機豆漿", "source": "git:bc19257"}
 {"start": 41.4, "pos": 19, "before": "品是使用", "from": "南洋", "to": "蘭陽", "after": "泉水再加", "source": "llm:qwen/qwen3.8-27b", "note": "南洋泉水→蘭陽泉水 (proper_noun)"}
 {"start": 406.49, "pos": 6, "before": "他選擇用", "from": "奧德馬", "to": "凹單嘛", "after": "，", "source": "git:bc19257"}
+{"start": 663.62, "pos": 8, "before": "還是他的", "from": "PokéShot還是為", "to": "波克夏海瑟威", "after": "BRK呢", "source": "review", "note": "tier1a: Berkshire Hathaway"}
 {"start": 698.98, "pos": 6, "before": "再拉一個", "from": "PokéShot還是為", "to": "波克夏海瑟威 ", "after": "BRK,", "source": "git:bc19257"}
 {"start": 705.54, "pos": 8, "before": "SDAQ", "from": "聚晶", "to": " 巨鯨", "after": "事件，", "source": "git:bc19257"}
 {"start": 944.47, "pos": 8, "before": "三月遇到", "from": "壟", "to": "熔", "after": "斷，", "source": "git:bc19257"}
@@ -14,6 +15,9 @@
 {"start": 1427.87, "pos": 3, "before": "他旗下", "from": "Spec", "to": "SPAC", "after": "超多的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Spec→SPAC"}
 {"start": 1520.25, "pos": 1, "before": "股", "from": "兒右者齊", "to": "而優則期", "after": "，", "source": "git:bc19257"}
 {"start": 1521.03, "pos": 0, "before": "", "from": "企業右者全", "to": "期而優則權", "after": "，", "source": "git:bc19257"}
+{"start": 1554.63, "pos": 6, "before": "都是丟對", "from": "賬", "to": "帳", "after": "單而已，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1555.99, "pos": 9, "before": "群內丟對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1561.23, "pos": 7, "before": "一次丟對", "from": "賬", "to": "帳", "after": "單就嚇到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1771.33, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "選我，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1772.05, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "傳導正確", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1779.85, "pos": 3, "before": "我請問", "from": "AIDA", "to": "癌大", "after": "對於去年", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
@@ -32,6 +36,7 @@
 {"start": 2331.41, "pos": 8, "before": "繼續聽到", "from": "AIDA", "to": "癌大", "after": "的分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2333.37, "pos": 2, "before": "也祝", "from": "AIDA", "to": "癌大", "after": "一家人健", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2339.91, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "的語速太", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2361.25, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號嘉年華", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2480.25, "pos": 9, "before": "DA對於", "from": "星", "to": "鈊", "after": "象這支股", "source": "git:bc19257"}
 {"start": 2480.25, "pos": 3, "before": "想知道", "from": "AIDA", "to": "癌大", "after": "對於鈊象", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2496.82, "pos": 7, "before": "道我講到", "from": "星", "to": "鈊", "after": "象我會笑", "source": "qwen:qwen/qwen3.8-27b", "note": "星象→鈊象"}

@@ -1,4 +1,5 @@
 {"start": 403.67, "pos": 6, "before": "伺服器的", "from": "RAC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
+{"start": 405.15, "pos": 13, "before": "網路的報", "from": "道", "to": "導", "after": "裡面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 480.05, "pos": 7, "before": "看到這個", "from": "開盤", "to": "Kyber", "after": "", "source": "git:a4277a0"}
 {"start": 503.85, "pos": 0, "before": "", "from": "CyberRacks", "to": "Kyber Racks", "after": "的話", "source": "git:a4277a0"}
 {"start": 642.3, "pos": 4, "before": "就是那個", "from": "Overplast跟Flywire", "to": "Overpass 與 Flyover", "after": "", "source": "git:a4277a0"}
@@ -14,6 +15,7 @@
 {"start": 1812.3, "pos": 3, "before": "你去問", "from": "Grak", "to": "Grok", "after": "或是問G", "source": "git:a4277a0"}
 {"start": 2098.81, "pos": 1, "before": "玩", "from": "胎子棋", "to": "台指期", "after": "算是指數", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子棋→台指期"}
 {"start": 2106.13, "pos": 4, "before": "我之前玩", "from": "胎子棋", "to": "台指期", "after": "都是", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子棋→台指期"}
+{"start": 2111.35, "pos": 2, "before": "也把", "from": "賬", "to": "帳", "after": "戶的錢都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2123.85, "pos": 3, "before": "也祝福", "from": "來", "to": "癌", "after": "大兩位公", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2165.52, "pos": 3, "before": "那你說", "from": "臺子", "to": "台指", "after": "期算是指", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2168.22, "pos": 9, "before": "也是有用", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}

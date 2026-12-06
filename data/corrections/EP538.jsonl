@@ -11,7 +11,9 @@
 {"start": 673.94, "pos": 0, "before": "", "from": "Lchip", "to": "Alchip", "after": "的股價", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 683.22, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "之後再噴", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 744.78, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 747.08, "pos": 0, "before": "", "from": "BlockCon Huck", "to": "Broadcom Hock", "after": "的一個說", "source": "review", "note": "tier1c: Broadcom Hock Tan"}
 {"start": 770.32, "pos": 4, "before": "就是他的", "from": "Async", "to": "ASIC", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Async→ASIC"}
+{"start": 776.36, "pos": 9, "before": "出來去報", "from": "道", "to": "導", "after": "他", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 803.88, "pos": 12, "before": "己的一個", "from": "Async", "to": "ASIC", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Async→ASIC"}
 {"start": 808.58, "pos": 5, "before": "是有些是", "from": "Async", "to": "ASIC", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Async→ASIC"}
 {"start": 894.0, "pos": 6, "before": "之前有跟", "from": "BRACOM", "to": "Broadcom", "after": "去合作", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
@@ -34,15 +36,26 @@
 {"start": 1505.63, "pos": 12, "before": "轉角偶遇", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1536.55, "pos": 8, "before": "去北海道", "from": "新", "to": "星", "after": "野", "source": "qwen:qwen/qwen3.8-27b", "note": "新野→星野"}
 {"start": 1550.39, "pos": 7, "before": "曆年去住", "from": "Rosenair", "to": "RISONARE", "after": "", "source": "git:a4277a0"}
+{"start": 1564.75, "pos": 8, "before": "川普表揚", "from": "臺", "to": "台", "after": "積記者會", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1568.11, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大前幾集", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1671.26, "pos": 6, "before": "以直接跟", "from": "Grog", "to": "Grok", "after": "對話", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
+{"start": 1739.08, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積對美投", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1748.58, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1870.66, "pos": 3, "before": "一些網", "from": "絡", "to": "路", "after": "討論", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1893.86, "pos": 3, "before": "就是網", "from": "絡", "to": "路", "after": "聲量", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1970.14, "pos": 6, "before": "超級多的", "from": "CoreOS", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS"}
+{"start": 2023.98, "pos": 7, "before": "會去跟網", "from": "絡", "to": "路", "after": "上的人嘴", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2056.66, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號玩具是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2194.82, "pos": 5, "before": "突然想念", "from": "挨", "to": "癌", "after": "大來留言", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2293.25, "pos": 10, "before": "地建在海", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2367.31, "pos": 8, "before": "接丟到海", "from": "里", "to": "裡", "after": "面去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2541.7, "pos": 2, "before": "也請", "from": "AIDA", "to": "癌大", "after": "祝福小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 2546.18, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "全家順利", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2555.32, "pos": 2, "before": "因為", "from": "賬", "to": "帳", "after": "號被鎖起", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2560.58, "pos": 4, "before": "然後我的", "from": "賬", "to": "帳", "after": "號直接被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2646.28, "pos": 0, "before": "", "from": "國愛", "to": "股癌", "after": "愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
 {"start": 2648.72, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2682.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號基本V", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2712.5, "pos": 5, "before": "後他們在", "from": "FREZ", "to": "Threads", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面; 在FREZ→在Threads; 在FREZ上→在Threads上; 在FREZ上面→在Threads上面"}
 {"start": 2714.86, "pos": 1, "before": "在", "from": "FREZ", "to": "Threads", "after": "上面就有", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面; 在FREZ→在Threads; 在FREZ上→在Threads上; 在FREZ上面→在Threads上面"}
 {"start": 2909.8, "pos": 2, "before": "那權", "from": "振", "to": "證", "after": "的話沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}

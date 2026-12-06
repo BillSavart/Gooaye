@@ -7,6 +7,7 @@
 {"start": 530.65, "pos": 6, "before": "有一個中", "from": "玉", "to": "裕", "after": "", "source": "git:bc19257"}
 {"start": 1818.66, "pos": 2, "before": "但是", "from": "複果", "to": "富果證券帳戶", "after": "他是可以", "source": "git:bc19257"}
 {"start": 1818.66, "pos": 36, "before": "山旗下的", "from": "複果", "to": "富果證券帳戶", "after": "賬戶", "source": "git:bc19257"}
+{"start": 1818.66, "pos": 42, "before": "證券帳戶", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1852.02, "pos": 4, "before": "他說想問", "from": "挨", "to": "癌", "after": "大第一次", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1855.54, "pos": 17, "before": "快不知道", "from": "挨", "to": "癌", "after": "大是不是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1860.9, "pos": 12, "before": "標想知道", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

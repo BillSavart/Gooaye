@@ -1,8 +1,12 @@
+{"start": 528.47, "pos": 41, "before": "ran,", "from": "Terra", "to": "Taylor", "after": " Swi", "source": "review", "note": "tier1a: Taylor Swift"}
+{"start": 528.47, "pos": 69, "before": "的好朋友", "from": "Terra", "to": "Taylor", "after": " Swi", "source": "review", "note": "tier1a: Taylor Swift"}
 {"start": 546.33, "pos": 55, "before": "坡的那個", "from": "Manskin", "to": "Måneskin", "after": "喔，所以", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 546.33, "pos": 79, "before": "，就如果", "from": "Manskin", "to": "Måneskin", "after": "有到你的", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 559.96, "pos": 81, "before": "什麼的，", "from": "Manskin", "to": "Måneskin", "after": "他們一定", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
+{"start": 636.65, "pos": 181, "before": "，那個對", "from": "賬", "to": "帳", "after": "單怎麼樣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 726.2, "pos": 144, "before": "看到什麼", "from": "古埃", "to": "股癌", "after": "某一集的", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1174.92, "pos": 3, "before": "就像是", "from": "蕭", "to": "像", "after": "歐巴馬開", "source": "llm:qwen/qwen3.8-27b", "note": "蕭歐巴馬→像歐巴馬 (proper_noun)"}
+{"start": 1263.84, "pos": 0, "before": "", "from": "那這樣一來呢，就是如果今天我在我的節目裡面放入廣告的話，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1635.36, "pos": 8, "before": "接下來的", "from": "揮打", "to": "輝達", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1668.14, "pos": 4, "before": "就是假設", "from": "揮打", "to": "輝達", "after": "這個Ob", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1696.3, "pos": 8, "before": "定會看到", "from": "揮打", "to": "輝達", "after": "官方的一", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達"}
@@ -11,6 +15,7 @@
 {"start": 1828.99, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大散播幸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1967.38, "pos": 3, "before": "然後跟", "from": "雅德克", "to": "亞德客", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅德克→亞德客"}
 {"start": 2005.48, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "我子宮，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2031.6, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我知道", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2037.78, "pos": 5, "before": "是去準備", "from": "演藝獸", "to": "研究所", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "演藝獸→研究所 (term)"}
 {"start": 2098.38, "pos": 6, "before": "要去準備", "from": "演藝獸", "to": "研究所", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "演藝獸→研究所 (term)"}
 {"start": 2308.62, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大可以幫", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -21,3 +26,4 @@
 {"start": 2853.06, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大用金牌", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2857.36, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2867.69, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安不知", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2876.55, "pos": 11, "before": "的朋友借", "from": "掛", "to": "括", "after": "號騙了一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

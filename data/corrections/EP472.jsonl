@@ -1,5 +1,6 @@
 {"start": 11.52, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat"}
 {"start": 15.2, "pos": 23, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 57.54, "pos": 35, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 289.78, "pos": 10, "before": "買的這個", "from": "鱷鼻", "to": "2B", "after": "，它是已", "source": "git:bc19257"}
 {"start": 344.1, "pos": 21, "before": "，我遊戲", "from": "網", "to": "王", "after": "卡都是在", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 349.1, "pos": 3, "before": "就一個", "from": "BYEE", "to": "Buyee", "after": "，這個網", "source": "git:bc19257"}
@@ -27,18 +28,23 @@
 {"start": 1229.31, "pos": 0, "before": "", "from": "COWAS", "to": "CoWoS", "after": "可能到明", "source": "git:bc19257"}
 {"start": 1229.31, "pos": 9, "before": "可能到明", "from": "天", "to": "年", "after": "底，", "source": "git:bc19257"}
 {"start": 1240.77, "pos": 4, "before": "然後除了", "from": "COWAS", "to": "CoWoS", "after": "之外，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 1313.9, "pos": 4, "before": "我其實是", "from": "隻", "to": "只", "after": "給你一部", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1317.34, "pos": 4, "before": "人家會有", "from": "Candide", "to": "砍單", "after": "的狀況出", "source": "git:bc19257"}
 {"start": 1319.6, "pos": 3, "before": "也就算", "from": "COWAS", "to": "CoWoS", "after": "明年，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1325.3, "pos": 0, "before": "", "from": "Mavale", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Mavale→Marvell"}
 {"start": 1331.32, "pos": 3, "before": "所以在", "from": "COWAS", "to": "CoWoS", "after": "的下一波", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 在COWAS→在CoWoS"}
 {"start": 1379.5, "pos": 10, "before": "Base", "from": "大一下", "to": " die", "after": "，", "source": "git:bc19257"}
 {"start": 1389.26, "pos": 9, "before": "tel的", "from": "Luna", "to": "Lunar", "after": " Lak", "source": "git:bc19257"}
+{"start": 1429.2, "pos": 5, "before": "等於在踹", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1481.98, "pos": 6, "before": "按照它的", "from": "4PE", "to": "Forward PE", "after": " Rat", "source": "git:bc19257"}
 {"start": 1606.06, "pos": 8, "before": "注意財富", "from": "消贏", "to": "效應", "after": "的問題，", "source": "git:bc19257"}
 {"start": 1806.4, "pos": 12, "before": "ing ", "from": "New", "to": "Gnu", "after": "的歌嗎", "source": "git:bc19257"}
 {"start": 1822.04, "pos": 0, "before": "", "from": "金口裡", "to": "井口理", "after": "的聲音", "source": "git:bc19257"}
 {"start": 1942.36, "pos": 2, "before": "然後", "from": "Panty", "to": "Palantir", "after": "也是上漲", "source": "qwen:qwen/qwen3.8-27b", "note": "Panty→Palantir"}
 {"start": 2296.34, "pos": 0, "before": "", "from": "Max", "to": "Mads", "after": " Mik", "source": "git:bc19257"}
+{"start": 2724.77, "pos": 7, "before": "以賣到網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2788.77, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2791.57, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2971.39, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大是小師", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2973.49, "pos": 0, "before": "", "from": "玩火俠", "to": "活俠傳", "after": "一週目", "source": "git:bc19257"}
 {"start": 2976.71, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大比較喜", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -1,7 +1,19 @@
+{"start": 0.0, "pos": 20, "before": "目由犀牛", "from": "頓", "to": "盾", "after": "贊助。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3.26, "pos": 2, "before": "犀牛", "from": "頓", "to": "盾", "after": "全新Cl", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 12.74, "pos": 46, "before": "d，犀牛", "from": "頓", "to": "盾", "after": "為了守護", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 71.26, "pos": 28, "before": "都已經在", "from": "新牛頓", "to": "犀牛盾", "after": "台灣官方", "source": "review", "note": "tier1a: RhinoShield"}
+{"start": 77.24, "pos": 23, "before": "ield", "from": "新牛頓", "to": "犀牛盾", "after": "的Fac", "source": "review", "note": "tier1a: RhinoShield"}
+{"start": 83.54, "pos": 0, "before": "", "from": "在這邊我就把影片介紹到這裡，謝謝觀看，下次再見。", "to": "", "after": "", "source": "review", "note": "tier1a: audio-verified whisper hallucination deletion"}
+{"start": 88.12, "pos": 8, "before": "折扣碼是", "from": "谷I", "to": "股癌", "after": "兩個字，", "source": "review", "note": "tier1a: discount code GOOAYE/股癌"}
+{"start": 88.12, "pos": 17, "before": "，然後就", "from": "谷I", "to": "股癌", "after": "，那你可", "source": "review", "note": "tier1a: discount code GOOAYE/股癌"}
+{"start": 88.12, "pos": 33, "before": "上直接去", "from": "全", "to": "選", "after": "購你需要", "source": "review", "note": "tier1a: audio-verified"}
+{"start": 96.04, "pos": 34, "before": "也學聰明", "from": "瞭", "to": "了", "after": "。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 367.88, "pos": 42, "before": "我的這個", "from": "古埃", "to": "股癌", "after": "的粉專上", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 441.03, "pos": 10, "before": "瘋狂，那", "from": "多拉", "to": "哆啦", "after": "王就是屬", "source": "qwen:qwen/qwen3.8-27b", "note": "多拉王→哆啦王"}
+{"start": 554.93, "pos": 0, "before": "", "from": "那我也懶得去追究，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1162.32, "pos": 13, "before": "較單純的", "from": "四子", "to": "市值", "after": "型的ET", "source": "qwen:qwen/qwen3.8-27b", "note": "四子型→市值型"}
 {"start": 1456.47, "pos": 2, "before": "就是", "from": "每", "to": "美", "after": "股一個我", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 1588.53, "pos": 0, "before": "", "from": "就是我跟你講說我看好的一些東西，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1622.21, "pos": 7, "before": "oom跟", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
 {"start": 1743.43, "pos": 6, "before": "ric ", "from": "Pachunas", "to": "Balchunas", "after": "在幾季前", "source": "llm:qwen/qwen3.8-27b", "note": "Pachunas→Balchunas (proper_noun)"}
 {"start": 1777.59, "pos": 5, "before": "為我覺得", "from": "Pentier", "to": "Palantir", "after": "的相關資", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
@@ -13,7 +25,9 @@
 {"start": 1897.03, "pos": 12, "before": "候買那個", "from": "耀", "to": "燿", "after": "華嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 2114.21, "pos": 11, "before": "別是因為", "from": "挨", "to": "癌", "after": "大金錢買", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2259.33, "pos": 6, "before": "跑來問你", "from": "骨牌", "to": "股癌", "after": "說怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 2514.36, "pos": 13, "before": "出自己的", "from": "回接", "to": "二階", "after": "思考，", "source": "review", "note": "tier1b: second-level thinking"}
 {"start": 2516.56, "pos": 1, "before": "那", "from": "一", "to": "癌", "after": "大你好，", "source": "llm:qwen/qwen3.8-27b", "note": "一大→癌大 (proper_noun)"}
+{"start": 2519.64, "pos": 12, "before": "0集關於", "from": "回接", "to": "二階", "after": "思考的讀", "source": "review", "note": "tier1b: second-level thinking"}
 {"start": 2523.86, "pos": 15, "before": "人都在請", "from": "AIDA", "to": "癌大", "after": "推薦Po", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2533.88, "pos": 13, "before": "鐘來闡述", "from": "AIDA", "to": "癌大", "after": "對於某個", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2538.44, "pos": 2, "before": "畢竟", "from": "AIDA", "to": "癌大", "after": "已經算前", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

@@ -1,5 +1,6 @@
 {"start": 45.23, "pos": 17, "before": "的連結 ", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 45.23, "pos": 48, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，購買獨", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 388.17, "pos": 5, "before": "們太聰明", "from": "瞭", "to": "了", "after": "，就像有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 684.18, "pos": 0, "before": "", "from": "吃", "to": "癡", "after": "漢在蹲點", "source": "git:a4277a0"}
 {"start": 744.18, "pos": 0, "before": "", "from": "90", "to": "9、10", "after": "月要到了", "source": "git:a4277a0"}
 {"start": 840.69, "pos": 0, "before": "", "from": "精力", "to": "晶粒", "after": "的生產商", "source": "git:a4277a0"}
@@ -10,7 +11,9 @@
 {"start": 1236.11, "pos": 3, "before": "下一代", "from": "Ruby", "to": "Rubin", "after": "，然後或", "source": "qwen:qwen/qwen3.8-27b", "note": "Ruby→Rubin"}
 {"start": 1280.53, "pos": 17, "before": "反正他叫", "from": "Boltra", "to": "Baltra", "after": "", "source": "git:a4277a0"}
 {"start": 1480.98, "pos": 57, "before": "ngs ", "from": "Code", "to": "Call", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1552.34, "pos": 5, "before": "正我就是", "from": "隻", "to": "只", "after": "為AI,", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1591.0, "pos": 12, "before": "與者，以", "from": "泰國", "to": "台股", "after": "來講，一", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
+{"start": 1622.28, "pos": 5, "before": "論是事業", "from": "掛", "to": "括", "after": "號，離職", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1939.59, "pos": 30, "before": "能拿到的", "from": "DL", "to": "Deal", "after": "都會是一", "source": "git:a4277a0"}
 {"start": 2486.95, "pos": 6, "before": "天那個林", "from": "志聖", "to": "智勝", "after": "的女兒，", "source": "llm:qwen/qwen3.8-27b", "note": "林志聖→林智勝 (proper_noun)"}
 {"start": 2495.13, "pos": 8, "before": "果他媽林", "from": "志聖", "to": "智勝", "after": "看到這個", "source": "llm:qwen/qwen3.8-27b", "note": "林志聖→林智勝 (proper_noun)"}

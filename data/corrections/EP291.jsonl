@@ -9,6 +9,7 @@
 {"start": 494.52, "pos": 0, "before": "", "from": "非但維基", "to": "飛彈危機", "after": "是一個，", "source": "git:bc19257"}
 {"start": 690.12, "pos": 5, "before": "後或者是", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "git:bc19257"}
 {"start": 730.42, "pos": 8, "before": "是所謂的", "from": "席架", "to": "習家", "after": "軍，", "source": "git:bc19257"}
+{"start": 738.86, "pos": 0, "before": "", "from": "那李克強被裸退，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 745.08, "pos": 3, "before": "有機會", "from": "席", "to": "習", "after": "下李尚，", "source": "git:bc19257"}
 {"start": 745.08, "pos": 6, "before": "會習下李", "from": "尚", "to": "上", "after": "，", "source": "git:bc19257"}
 {"start": 758.26, "pos": 9, "before": "只有看到", "from": "GPM", "to": "JPM", "after": "有說中國", "source": "llm:qwen/qwen3.8-27b", "note": "GPM→JPM (company)"}
@@ -17,7 +18,11 @@
 {"start": 1076.4, "pos": 11, "before": "是台幣變", "from": "幣值", "to": "壁紙", "after": "之類的，", "source": "git:bc19257"}
 {"start": 1148.32, "pos": 17, "before": "一個全球", "from": "數", "to": "速", "after": "匯這樣，", "source": "git:bc19257"}
 {"start": 1432.38, "pos": 13, "before": "國政府在", "from": "烏鴉", "to": "俄烏", "after": "戰爭那一", "source": "git:bc19257"}
+{"start": 1524.82, "pos": 9, "before": "力的證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1615.8, "pos": 5, "before": "那時候裴", "from": "若熙", "to": "洛西", "after": "來台灣的", "source": "git:bc19257"}
+{"start": 1795.96, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大概5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1808.94, "pos": 9, "before": "身的投資", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1817.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號出國念", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1824.26, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2020.93, "pos": 2, "before": "大好", "from": "秋口", "to": "Choco", "after": "已念我媽", "source": "git:bc19257"}
 {"start": 2037.11, "pos": 8, "before": "志玲還是", "from": "心願", "to": "新垣", "after": "結衣，", "source": "git:bc19257"}

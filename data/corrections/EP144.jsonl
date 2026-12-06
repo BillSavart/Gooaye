@@ -1,9 +1,12 @@
 {"start": 5.28, "pos": 79, "before": "書閱讀器", "from": "Cobo Ellipsa", "to": "Kobo Elipsa", "after": ",10.", "source": "git:bc19257"}
 {"start": 5.28, "pos": 171, "before": "有在樂天", "from": "Cobo", "to": "Kobo", "after": "購買的E", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 5.28, "pos": 84, "before": "obo ", "from": "Elipsa", "to": "Ellipsa", "after": ",10.", "source": "review", "note": "tier1c: Kobo Ellipsa"}
 {"start": 42.9, "pos": 28, "before": "跳，那天", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 42.9, "pos": 57, "before": "面還含了", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 42.9, "pos": 77, "before": "保護殼、", "from": "Cobo", "to": "Kobo", "after": " Sty", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 56.0, "pos": 24, "before": "都更好，", "from": "Cobo", "to": "Kobo", "after": " Ell", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 123.28, "pos": 19, "before": "章節在講", "from": "LIPCO", "to": "LEAPS Call", "after": ",", "source": "review", "note": "tier1b: LEAPS Call"}
+{"start": 139.22, "pos": 9, "before": "買了這個", "from": "LIPCO", "to": "LEAPS Call", "after": ",", "source": "review", "note": "tier1b: LEAPS Call"}
 {"start": 181.44, "pos": 16, "before": "候去使用", "from": "code", "to": " Call", "after": "呢，", "source": "git:bc19257"}
 {"start": 769.64, "pos": 15, "before": "分持股是", "from": "平", "to": "蘋", "after": "概股，", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 772.32, "pos": 0, "before": "", "from": "平", "to": "蘋", "after": "概股今年", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
@@ -38,9 +41,12 @@
 {"start": 1992.9, "pos": 3, "before": "那不過", "from": "Neo", "to": "NIO", "after": "買進到現", "source": "git:bc19257"}
 {"start": 2005.06, "pos": 5, "before": "為我F跟", "from": "M", "to": "NIO", "after": "我都有配", "source": "git:bc19257"}
 {"start": 2130.08, "pos": 2, "before": "原來", "from": "挨", "to": "癌", "after": "大也是雙", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2137.26, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號被疫情", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2144.48, "pos": 4, "before": "他說想跟", "from": "挨", "to": "癌", "after": "大討個祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2151.54, "pos": 3, "before": "也希望", "from": "挨", "to": "癌", "after": "大生活順", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2154.78, "pos": 2, "before": "然後", "from": "秋口", "to": "Choco", "after": "持續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2303.1, "pos": 2, "before": "掛號", "from": "難", "to": "南", "after": "電，", "source": "git:bc19257"}
+{"start": 2303.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號南電，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2489.26, "pos": 3, "before": "就超級", "from": "肥累", "to": "匪類", "after": "的操作，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
 {"start": 2509.26, "pos": 0, "before": "", "from": "1P142", "to": "EP142", "after": ",", "source": "git:bc19257"}
+{"start": 2556.01, "pos": 6, "before": "丟一個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

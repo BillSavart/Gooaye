@@ -1,6 +1,8 @@
 {"start": 21.6, "pos": 12, "before": "直送長野", "from": "色", "to": "麝", "after": "香葡萄，", "source": "git:bc19257"}
 {"start": 60.1, "pos": 8, "before": "幫你做到", "from": "剋制", "to": "客製", "after": "化的選項", "source": "git:bc19257"}
 {"start": 571.95, "pos": 34, "before": "堆都要拜", "from": "市", "to": "四", "after": "面佛。", "source": "git:bc19257"}
+{"start": 644.85, "pos": 11, "before": "我的這個", "from": "商人肉", "to": "son-in-law", "after": "，就是在", "source": "review", "note": "tier1b: son-in-law"}
+{"start": 647.79, "pos": 0, "before": "", "from": "商人肉", "to": "son-in-law", "after": "會不會在", "source": "review", "note": "tier1b: son-in-law"}
 {"start": 653.87, "pos": 4, "before": "你知道他", "from": "抱", "to": "搏", "after": "下去的瞬", "source": "git:bc19257"}
 {"start": 839.61, "pos": 7, "before": "我覺得中", "from": "壘", "to": "磊", "after": "的法說會", "source": "git:bc19257"}
 {"start": 886.25, "pos": 2, "before": "那中", "from": "壘", "to": "磊", "after": "會是我自", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
@@ -35,6 +37,7 @@
 {"start": 2186.06, "pos": 8, "before": "好險聽過", "from": "挨", "to": "癌", "after": "大的各種", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2199.54, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大怎麼不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2205.86, "pos": 6, "before": "另外想問", "from": "挨", "to": "癌", "after": "大會因為", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2205.86, "pos": 15, "before": "研究股票", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2239.54, "pos": 10, "before": "每個過客", "from": "挨", "to": "癌", "after": "大會如何", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2243.7, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大解惑。", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2297.36, "pos": 0, "before": "", "from": "Florissant", "to": "Fluorescent", "after": " Ado", "source": "git:bc19257"}
@@ -43,6 +46,7 @@
 {"start": 2389.88, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "自己一支", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2393.56, "pos": 9, "before": "這種消費", "from": "AIDA", "to": "癌大", "after": "的行為，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2468.24, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2479.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號至少9", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2495.28, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2495.98, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大積極變", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2534.82, "pos": 4, "before": "我都是買", "from": "QQM", "to": "QQQM", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
@@ -53,6 +57,7 @@
 {"start": 2639.78, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "提點，", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2645.8, "pos": 4, "before": "祝福好人", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2647.44, "pos": 9, "before": "考慮來個", "from": "AIDA", "to": "癌大", "after": "午餐競標", "source": "qwen:qwen/qwen3.8-27b", "note": "個AIDA→個癌大"}
+{"start": 2710.62, "pos": 5, "before": "根本就是", "from": "隻", "to": "只", "after": "放emo", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2881.42, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2898.82, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "罵醒我，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2915.22, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "無私的回", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}

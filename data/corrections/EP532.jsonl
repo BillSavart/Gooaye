@@ -3,6 +3,7 @@
 {"start": 212.88, "pos": 20, "before": "的像什麼", "from": "Parentier", "to": "Palantir", "after": "啊，Co", "source": "git:a4277a0"}
 {"start": 212.88, "pos": 51, "before": "的，像是", "from": "Cellforce", "to": "Salesforce", "after": "等等，就", "source": "llm:qwen/qwen3.8-27b", "note": "Cellforce→Salesforce (company)"}
 {"start": 680.16, "pos": 27, "before": "得那時候", "from": "Parentier", "to": "Palantir", "after": "也是有買", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
+{"start": 837.82, "pos": 4, "before": "End ", "from": "Walkness", "to": "Wokeness", "after": "，然後再", "source": "review", "note": "tier1c: End Wokeness"}
 {"start": 938.48, "pos": 6, "before": "來就是有", "from": "Raiders", "to": "Reuters", "after": ",", "source": "git:a4277a0"}
 {"start": 1083.65, "pos": 3, "before": "有一個", "from": "Wi-Fi Tech", "to": "WaferTech", "after": ",", "source": "git:a4277a0"}
 {"start": 1354.28, "pos": 5, "before": "像當時的", "from": "WeatherTech", "to": "WaferTech", "after": "一樣，", "source": "git:a4277a0"}

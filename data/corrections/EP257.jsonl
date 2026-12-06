@@ -16,6 +16,14 @@
 {"start": 2068.24, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2106.96, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2116.0, "pos": 3, "before": "我們用", "from": "付", "to": "複", "after": "委託買的", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2193.7, "pos": 4, "before": "他看他們", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2200.8, "pos": 8, "before": "最賺錢的", "from": "賬", "to": "帳", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2228.22, "pos": 7, "before": "把你的對", "from": "賬", "to": "帳", "after": "單全部打", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2274.38, "pos": 3, "before": "這個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2275.63, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單是非常", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2279.31, "pos": 10, "before": "看別人對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2286.49, "pos": 6, "before": "自己的對", "from": "賬", "to": "帳", "after": "單是收穫", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2292.49, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託會變", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2351.49, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託這個", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2356.29, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號地方孕", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2503.46, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

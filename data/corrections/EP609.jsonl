@@ -14,6 +14,7 @@
 {"start": 1380.87, "pos": 3, "before": "那其實", "from": "PCNB", "to": "PC、NB", "after": "", "source": "git:d43172a"}
 {"start": 1809.71, "pos": 4, "before": "那也謝謝", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 1919.61, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大風格變", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1932.55, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號收益", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1987.07, "pos": 9, "before": "不會遇到", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2103.0, "pos": 4, "before": "就是看到", "from": "火象", "to": "偶像", "after": "在谷底繼", "source": "llm:qwen/qwen3.8-27b", "note": "火象→偶像 (term)"}
 {"start": 2124.0, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

@@ -4,6 +4,7 @@
 {"start": 226.0, "pos": 11, "before": "個VIP", "from": "參許", "to": "餐敘", "after": "，", "source": "git:bc19257"}
 {"start": 228.82, "pos": 5, "before": "後面辦在", "from": "前", "to": "錢", "after": "櫃的一個", "source": "git:bc19257"}
 {"start": 228.82, "pos": 13, "before": "個很大的", "from": "寶箱", "to": "包廂", "after": "，", "source": "git:bc19257"}
+{"start": 469.55, "pos": 0, "before": "", "from": "你會犧牲掉很多東西，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1044.75, "pos": 5, "before": "然說像是", "from": "Age", "to": "Edge", "after": ",", "source": "git:bc19257"}
 {"start": 1052.57, "pos": 2, "before": "就是", "from": "Intel", "to": "Internet", "after": " Exp", "source": "git:bc19257"}
 {"start": 1313.24, "pos": 9, "before": "在目前的", "from": "CheckGPT", "to": "ChatGPT", "after": "上面沒有", "source": "git:bc19257"}
@@ -44,3 +45,4 @@
 {"start": 2600.41, "pos": 8, "before": "可能是有", "from": "未", "to": "胃", "after": "納量的限", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2733.19, "pos": 4, "before": "那個跟蒙", "from": "哥", "to": "格", "after": "一樣，", "source": "git:bc19257"}
 {"start": 2833.64, "pos": 2, "before": "請教", "from": "來", "to": "癌", "after": "大家有何", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2974.08, "pos": 2, "before": "他為", "from": "瞭", "to": "了", "after": "解這個成", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

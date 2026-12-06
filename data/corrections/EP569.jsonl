@@ -1,4 +1,5 @@
 {"start": 70.56, "pos": 11, "before": "開了卡米", "from": "蒂", "to": "地", "after": "的股東會", "source": "git:a4277a0"}
+{"start": 106.74, "pos": 30, "before": "點像是雙", "from": "麵", "to": "面", "after": "人。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 203.78, "pos": 47, "before": "藝人像是", "from": "Belle", "to": "Bill", "after": " Bur", "source": "git:a4277a0"}
 {"start": 961.5, "pos": 3, "before": "應該是", "from": "Bisite", "to": "Buy-side", "after": "或是一些", "source": "git:a4277a0"}
 {"start": 976.22, "pos": 10, "before": "伺服器的", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,; 的RAC,→的Rack,; 的RAC→的Rack"}
@@ -12,7 +13,10 @@
 {"start": 1895.21, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
 {"start": 1895.81, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2266.39, "pos": 4, "before": "健康平安", "from": "秋口", "to": "Choco", "after": "繼續幹您", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2397.56, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "買他媽右", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2526.52, "pos": 10, "before": "了供應商", "from": "俊", "to": "竣", "after": "邦KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "俊邦→竣邦"}
+{"start": 2544.44, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號老闆娘", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2556.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號年報寫", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2616.6, "pos": 7, "before": "一個什麼", "from": "俊", "to": "竣", "after": "邦KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "俊邦→竣邦"}
 {"start": 2702.14, "pos": 7, "before": "體的整個", "from": "Kager", "to": "CAGR", "after": "五年的一", "source": "git:a4277a0"}
 {"start": 2727.02, "pos": 4, "before": "就是反正", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}

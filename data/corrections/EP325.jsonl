@@ -2,6 +2,7 @@
 {"start": 0.0, "pos": 26, "before": "氏雙認證", "from": "基金", "to": "雞精", "after": "贊助。", "source": "git:bc19257"}
 {"start": 20.9, "pos": 29, "before": "證，萃取", "from": "積脂", "to": "雞隻", "after": "的蛋白質", "source": "git:bc19257"}
 {"start": 20.9, "pos": 35, "before": "的蛋白質", "from": "生態", "to": "胜肽", "after": "精華做成", "source": "git:bc19257"}
+{"start": 56.06, "pos": 66, "before": "區，輸入", "from": "國外", "to": "股癌", "after": "聽眾獨家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 88.7, "pos": 13, "before": "大家聊星", "from": "雲", "to": "宇", "after": "航空，那", "source": "git:bc19257"}
 {"start": 88.7, "pos": 114, "before": "拜六是補", "from": "價", "to": "假", "after": "，所以在", "source": "git:bc19257"}
 {"start": 110.66, "pos": 29, "before": "戶在推星", "from": "雲", "to": "宇", "after": "航空，並", "source": "git:bc19257"}
@@ -9,6 +10,7 @@
 {"start": 170.66, "pos": 18, "before": "是什麼K", "from": "哥", "to": "割", "after": "之王，哥", "source": "git:bc19257"}
 {"start": 194.9, "pos": 13, "before": "覺得這個", "from": "新北", "to": "星宇", "after": "航空好酷", "source": "git:bc19257"}
 {"start": 211.1, "pos": 4, "before": "他已經是", "from": "新貴", "to": "興櫃", "after": "的傳奇了", "source": "git:bc19257"}
+{"start": 260.46, "pos": 0, "before": "", "from": "就是你有沒有辦法去辨別，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 287.88, "pos": 2, "before": "那星", "from": "雲", "to": "宇", "after": "航空最後", "source": "qwen:qwen/qwen3.8-27b", "note": "星雲→星宇"}
 {"start": 305.36, "pos": 5, "before": "個時候發", "from": "現真", "to": "出現增", "after": "，", "source": "git:bc19257"}
 {"start": 351.52, "pos": 1, "before": "那", "from": "新", "to": "星", "after": "宇這個算", "source": "git:bc19257"}
@@ -18,6 +20,7 @@
 {"start": 698.22, "pos": 7, "before": "就拉一根", "from": "掌", "to": "漲", "after": "停，", "source": "git:bc19257"}
 {"start": 736.02, "pos": 2, "before": "這個", "from": "護身", "to": "滬深", "after": "相關的權", "source": "git:bc19257"}
 {"start": 749.6, "pos": 5, "before": "能是有人", "from": "飛", "to": "肥", "after": "手指，", "source": "git:bc19257"}
+{"start": 801.04, "pos": 14, "before": "找去說明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 821.64, "pos": 4, "before": "可能是避", "from": "震雨", "to": "贈與", "after": "，", "source": "git:bc19257"}
 {"start": 853.26, "pos": 13, "before": "期貨的對", "from": "橋", "to": "敲", "after": "，", "source": "git:bc19257"}
 {"start": 1000.22, "pos": 11, "before": "在笑郭明", "from": "錫", "to": "錤", "after": "，", "source": "git:bc19257"}
@@ -47,6 +50,7 @@
 {"start": 1970.12, "pos": 1, "before": "像", "from": "全", "to": "權", "after": "證的部分", "source": "qwen:qwen/qwen3.8-27b", "note": "全證→權證"}
 {"start": 2055.08, "pos": 4, "before": "這個就是", "from": "未", "to": "胃", "after": "納量爆掉", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2064.82, "pos": 11, "before": "uber", "from": "青柳", "to": "清流", "after": "君，", "source": "git:bc19257"}
+{"start": 2110.12, "pos": 0, "before": "", "from": "所以有時候不能夠講得太絕對，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2185.3, "pos": 6, "before": "新手去做", "from": "備用", "to": "被動", "after": "投資，", "source": "git:bc19257"}
 {"start": 2290.0, "pos": 8, "before": "打不贏大", "from": "阪", "to": "盤", "after": "，", "source": "git:d43172a"}
 {"start": 2342.46, "pos": 4, "before": "小弟身為", "from": "領主建", "to": "零組件", "after": "業的業務", "source": "git:bc19257"}

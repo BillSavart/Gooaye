@@ -22,4 +22,8 @@
 {"start": 2354.58, "pos": 4, "before": "如果他是", "from": "架頭", "to": "價投", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 2355.7, "pos": 2, "before": "因為", "from": "架頭", "to": "價投", "after": "的蠻多都", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 2434.52, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股部位是", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2464.52, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號或大盤", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2472.08, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號有試過", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2487.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前試", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2515.56, "pos": 2, "before": "以及", "from": "秋口", "to": "Choco", "after": "身體健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2878.08, "pos": 10, "before": "選擇權的", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

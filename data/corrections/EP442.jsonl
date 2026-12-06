@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 21, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "llm:qwen/qwen3.8-27b", "note": "喬治庸→喬致庸 (company)"}
+{"start": 4.16, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "立價式磁", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 88.68, "pos": 4, "before": "還有遊戲", "from": "網", "to": "王", "after": "卡都是有", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 184.14, "pos": 8, "before": "個就是把", "from": "秋口", "to": "Choco", "after": "咬傷了狗", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 623.86, "pos": 3, "before": "跟那個", "from": "宇文傑", "to": "愚人節", "after": "玩笑一樣", "source": "llm:qwen/qwen3.8-27b", "note": "宇文傑→愚人節 (term)"}

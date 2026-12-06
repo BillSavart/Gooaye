@@ -4,11 +4,25 @@
 {"start": 105.74, "pos": 30, "before": "我的數位", "from": "洋味", "to": "陽痿", "after": "。", "source": "review", "note": "玩家用語「數位陽痿」"}
 {"start": 111.64, "pos": 57, "before": "們左邊的", "from": "高文", "to": "睪丸", "after": "，", "source": "review", "note": "玩家用語「左邊的睪丸」"}
 {"start": 119.34, "pos": 8, "before": "一次玩到", "from": "火", "to": "活", "after": "俠傳的那", "source": "review", "note": "台灣獨立遊戲《活俠傳》"}
+{"start": 150.32, "pos": 0, "before": "", "from": "然後跟自己身邊的人玩，我還記得我第一次把火俠打開的時候，我是直接玩到廢寢忘食。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 203.18, "pos": 22, "before": "友跑去大", "from": "甲", "to": "佳", "after": "河濱公園", "source": "review", "note": "tier1a: Taipei Dajia Riverside Park"}
+{"start": 209.8, "pos": 0, "before": "", "from": "上禮拜六的時候跟著自己身邊的快樂好朋友跑去大甲河濱公園去做跑步的練習。", "to": "", "after": "", "source": "review", "note": "tier1a: duplicate 0.4s segment deletion"}
+{"start": 211.2, "pos": 0, "before": "", "from": "就非常", "to": "那我不想", "after": "當理由簣", "source": "review", "note": "tier1a: audio-verified bilingual meltdown fix"}
+{"start": 211.2, "pos": 7, "before": "想當理由", "from": "簣啦。 situation, on the day,", "to": "伯啦，", "after": "", "source": "review", "note": "tier1a: audio-verified bilingual meltdown fix"}
+{"start": 212.16, "pos": 1, "before": "反", "from": "而", "to": "正", "after": "就是那一", "source": "review", "note": "tier1a: audio-verified duplicate fix"}
+{"start": 212.16, "pos": 13, "before": "有點曬。", "from": "反而就是那一天太陽有點曬。", "to": "", "after": "", "source": "review", "note": "tier1a: audio-verified duplicate fix"}
+{"start": 213.94, "pos": 17, "before": "多左右。", "from": " plus you are about to reach 7K km of você followed to 7K km,", "to": "", "after": "", "source": "review", "note": "tier1a: audio-verified bilingual hallucination deletion"}
+{"start": 216.5, "pos": 10, "before": "到我整個", "from": "嗎， my Μ is full of squib.", "to": "，", "after": "", "source": "review", "note": "tier1a: audio-verified bilingual hallucination deletion"}
+{"start": 218.52, "pos": 7, "before": "是昏的。", "from": " so I feel dizzy my whole head,", "to": "", "after": "", "source": "review", "note": "tier1a: audio-verified bilingual hallucination deletion"}
+{"start": 219.62, "pos": 32, "before": "跑下去。", "from": " so I told my friend that I couldn't use a full level on that trick to support me keep going.", "to": "因為我往前看那個河濱公園是，可能接下來的兩三公里是完全沒有任何掩體的，那所以是有機會就是不知道中暑倒在路邊之類，因為最近就是第一個秋老虎嘛，然後第二個就是因為颱風要壓近了嘛。", "after": "", "source": "review", "note": "tier1a: audio-verified bilingual hallucination replacement + 13s speech recovery"}
+{"start": 240.92, "pos": 9, "before": "想當理由", "from": "補", "to": "伯", "after": "", "source": "review", "note": "tier1a: audio-verified"}
+{"start": 245.56, "pos": 1, "before": "大", "from": "家和平", "to": "佳河濱", "after": "公園的一", "source": "review", "note": "tier1a: Taipei Dajia Riverside Park"}
 {"start": 944.13, "pos": 5, "before": "別是走到", "from": "Agenti", "to": "Agentic", "after": " AI時", "source": "qwen:qwen/qwen3.8-27b", "note": "Agenti AI→Agentic"}
 {"start": 1108.83, "pos": 15, "before": "一些可能", "from": "CCR", "to": "CCL", "after": "", "source": "git:d43172a"}
 {"start": 1169.21, "pos": 4, "before": "就跟那種", "from": "藏物", "to": "廠務", "after": "類股一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "藏物→廠務"}
 {"start": 1170.43, "pos": 2, "before": "因為", "from": "藏物", "to": "廠務", "after": "也是大家", "source": "qwen:qwen/qwen3.8-27b", "note": "藏物→廠務"}
 {"start": 1349.72, "pos": 2, "before": "然後", "from": "新", "to": "欣", "after": "興是大概", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興"}
 {"start": 1527.0, "pos": 7, "before": "能遇到像", "from": "契約", "to": "七月", "after": "這樣子", "source": "git:d43172a"}
+{"start": 1751.9, "pos": 0, "before": "", "from": "我就是直接跟我的家人就明確的表態", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2112.89, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大蛋蛋怎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2131.91, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

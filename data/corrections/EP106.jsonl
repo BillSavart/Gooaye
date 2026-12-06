@@ -11,6 +11,7 @@
 {"start": 799.22, "pos": 8, "before": "IDM ", "from": "Fabulous", "to": "Fabless", "after": "", "source": "git:bc19257"}
 {"start": 804.66, "pos": 1, "before": "那", "from": "Fabulous", "to": "Fabless", "after": "呢就是他", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1020.1, "pos": 4, "before": "預估的年", "from": "負額", "to": "複合", "after": "成長率之", "source": "git:bc19257"}
+{"start": 1043.92, "pos": 0, "before": "", "from": "在2020年的時候是172.4億", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1074.78, "pos": 0, "before": "", "from": "無", "to": "5", "after": "奈米的廠", "source": "git:bc19257"}
 {"start": 1081.4, "pos": 9, "before": "會去投資", "from": "平蓋", "to": "蘋概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "平蓋股→蘋概股"}
 {"start": 1083.28, "pos": 11, "before": "很好就買", "from": "平蓋", "to": "蘋概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "平蓋股→蘋概股"}
@@ -26,8 +27,12 @@
 {"start": 1756.24, "pos": 2, "before": "都是", "from": "來", "to": "癌", "after": "大節目上", "source": "git:bc19257"}
 {"start": 1761.2, "pos": 3, "before": "想請教", "from": "來", "to": "癌", "after": "大買這類", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1770.95, "pos": 3, "before": "想請教", "from": "來", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1815.25, "pos": 0, "before": "", "from": "一個是統一的FANG PLUS", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1830.63, "pos": 6, "before": "來就是裡", "from": "麵", "to": "面", "after": "包的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1926.33, "pos": 15, "before": "不要變得", "from": "現先", "to": "線仙", "after": "", "source": "git:bc19257"}
 {"start": 2053.51, "pos": 4, "before": "他說請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2054.61, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2151.33, "pos": 7, "before": "兩集入門", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2154.93, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號除非有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2193.77, "pos": 5, "before": "別是這種", "from": "40", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}
 {"start": 2197.19, "pos": 10, "before": "額給它扣", "from": "006、2008", "to": "006208", "after": "", "source": "git:bc19257"}

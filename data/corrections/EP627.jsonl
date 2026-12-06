@@ -28,6 +28,7 @@
 {"start": 1168.79, "pos": 10, "before": "在看那個", "from": "coop", "to": "CoWoP", "after": "本身，", "source": "qwen:qwen/qwen3.8-27b", "note": "coop→CoWoP"}
 {"start": 1357.77, "pos": 10, "before": "一些新藥", "from": "骨", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "新藥骨→新藥股"}
 {"start": 1359.35, "pos": 10, "before": "喜歡新藥", "from": "骨", "to": "股", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "新藥骨→新藥股"}
+{"start": 1517.65, "pos": 5, "before": "一個就是", "from": "臺", "to": "台", "after": "積的法，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1722.49, "pos": 8, "before": "候還會用", "from": "挨", "to": "癌", "after": "大的話互", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1722.49, "pos": 14, "before": "的話互相", "from": "風水", "to": "諷刺", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "風水→諷刺 (term)"}
 {"start": 1731.83, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大祝男友", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -35,3 +36,4 @@
 {"start": 1803.15, "pos": 5, "before": "請教您對", "from": "銀劍", "to": "營建", "after": "股的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "銀劍股→營建股"}
 {"start": 1810.65, "pos": 0, "before": "", "from": "銀劍", "to": "營建", "after": "股低迷已", "source": "qwen:qwen/qwen3.8-27b", "note": "銀劍股→營建股"}
 {"start": 1824.79, "pos": 0, "before": "", "from": "銀劍", "to": "營建", "after": "股本身不", "source": "qwen:qwen/qwen3.8-27b", "note": "銀劍股→營建股"}
+{"start": 2695.58, "pos": 23, "before": "的愛都是", "from": "隻", "to": "只", "after": "會理論，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

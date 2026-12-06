@@ -3,6 +3,7 @@
 {"start": 4.22, "pos": 1, "before": "吳", "from": "康", "to": "慷", "after": "仁代言的", "source": "git:bc19257"}
 {"start": 4.22, "pos": 13, "before": "0頂級超", "from": "靈", "to": "臨", "after": "界魚油是", "source": "git:bc19257"}
 {"start": 16.24, "pos": 6, "before": "創辦人江", "from": "心華", "to": "欣樺", "after": "營養師堅", "source": "git:bc19257"}
+{"start": 365.08, "pos": 4, "before": "而且不是", "from": "隻", "to": "只", "after": "吃什麼外", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 680.62, "pos": 6, "before": "什麼新日", "from": "新", "to": "興", "after": "，", "source": "git:bc19257"}
 {"start": 681.7, "pos": 0, "before": "", "from": "趙力", "to": "兆利", "after": "，", "source": "git:bc19257"}
 {"start": 962.72, "pos": 17, "before": "早期那個", "from": "Wall", "to": "Word", "after": "的一個彈", "source": "git:bc19257"}
@@ -30,6 +31,7 @@
 {"start": 1793.1, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1878.66, "pos": 3, "before": "怎麼電", "from": "子", "to": "輔", "after": "車都還是", "source": "git:bc19257"}
 {"start": 2014.48, "pos": 7, "before": "業知識的", "from": "AIDA", "to": "癌大", "after": "幫忙解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2016.9, "pos": 17, "before": "全職走向", "from": "掛", "to": "括", "after": "號累積的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2072.37, "pos": 2, "before": "去把", "from": "VUA", "to": "VUAA", "after": "的線圖摳", "source": "git:bc19257"}
 {"start": 2153.75, "pos": 2, "before": "他是", "from": "VUA.L", "to": "VUAA.L", "after": ",", "source": "git:bc19257"}
 {"start": 2230.01, "pos": 13, "before": "說跑進去", "from": "禁止", "to": "淨值", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}

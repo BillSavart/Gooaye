@@ -30,6 +30,8 @@
 {"start": 2330.83, "pos": 5, "before": "說我只當", "from": "挨", "to": "癌", "after": "大的狗，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2334.63, "pos": 6, "before": "和超帥的", "from": "挨", "to": "癌", "after": "大很登對", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2542.75, "pos": 2, "before": "愛你", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2554.01, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號只有我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2576.2, "pos": 2, "before": "出來", "from": "瞭", "to": "了", "after": "解一下，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2633.2, "pos": 0, "before": "", "from": "620月", "to": "6220 岳", "after": "豐不熟，", "source": "git:bc19257"}
 {"start": 2673.16, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2699.74, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大幫我說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -40,3 +42,4 @@
 {"start": 2853.97, "pos": 8, "before": "今天去空", "from": "胎子騎", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子騎→台指期"}
 {"start": 2999.66, "pos": 3, "before": "男友是", "from": "挨", "to": "癌", "after": "大粉，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 3000.5, "pos": 6, "before": "跟我分享", "from": "挨", "to": "癌", "after": "大血的回", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 3065.1, "pos": 6, "before": "確實就是", "from": "隻", "to": "只", "after": "看書名就", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

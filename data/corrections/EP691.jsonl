@@ -1,5 +1,8 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "菲利普電弧", "to": "飛利浦電鬍", "after": "刀贊助。", "source": "git:d43172a"}
 {"start": 3.86, "pos": 2, "before": "我是", "from": "菲利普電弧", "to": "飛利浦電鬍", "after": "刀用戶。", "source": "git:d43172a"}
+{"start": 12.3, "pos": 2, "before": "選擇", "from": "菲利普", "to": "飛利浦", "after": "很大的原", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 23.78, "pos": 13, "before": "可以升級", "from": "菲利普", "to": "飛利浦", "after": "旗艦9系", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 63.1, "pos": 23, "before": "9系，送", "from": "菲利普", "to": "飛利浦", "after": "智能音波", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 163.2, "pos": 11, "before": "是在定山", "from": "西", "to": "溪", "after": "啊，小村", "source": "git:d43172a"}
 {"start": 163.2, "pos": 15, "before": "溪啊，小", "from": "村", "to": "樽", "after": "，還是雜", "source": "git:d43172a"}
 {"start": 163.2, "pos": 19, "before": "樽，還是", "from": "雜黃", "to": "札幌", "after": "，就是直", "source": "git:d43172a"}
@@ -21,8 +24,12 @@
 {"start": 2126.28, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "Chik", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2130.06, "pos": 4, "before": "十分感謝", "from": "夢工", "to": "孟恭", "after": "Chik", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 2135.56, "pos": 4, "before": "想要請教", "from": "夢工", "to": "孟恭", "after": "Chik", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2143.26, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號熬夜要", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2158.76, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號一週兩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2169.9, "pos": 8, "before": "偷偷請教", "from": "夢工", "to": "孟恭", "after": "Chik", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2173.04, "pos": 2, "before": "那祝", "from": "夢工", "to": "孟恭", "after": "一家人身", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2176.24, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號另外，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2314.21, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號邊佑錫", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2386.62, "pos": 7, "before": "蠻多那種", "from": "陀", "to": "駝", "after": "獸，", "source": "git:d43172a"}
 {"start": 2430.76, "pos": 8, "before": "0年跟著", "from": "古埃", "to": "股癌", "after": "進入股市", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2447.46, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

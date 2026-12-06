@@ -1,3 +1,5 @@
+{"start": 518.11, "pos": 14, "before": "有人貼對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 530.53, "pos": 3, "before": "所以裡", "from": "麵", "to": "面", "after": "人很多啦", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 569.27, "pos": 3, "before": "欸那個", "from": "矮", "to": "癌", "after": "大男子我", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 697.26, "pos": 9, "before": "了一檔叫", "from": "萊", "to": "錸", "after": "德的，", "source": "qwen:qwen/qwen3.8-27b", "note": "萊德→錸德"}
 {"start": 703.0, "pos": 1, "before": "那", "from": "萊", "to": "錸", "after": "德這檔呢", "source": "qwen:qwen/qwen3.8-27b", "note": "萊德→錸德"}
@@ -15,6 +17,7 @@
 {"start": 2165.86, "pos": 0, "before": "", "from": "臺樹", "to": "台塑", "after": "四寶他們", "source": "qwen:qwen/qwen3.8-27b", "note": "臺樹→台塑"}
 {"start": 2188.62, "pos": 5, "before": "是像原油", "from": "鎮", "to": "正", "after": "惡你買溢", "source": "qwen:qwen/qwen3.8-27b", "note": "原油鎮→原油正"}
 {"start": 2188.62, "pos": 6, "before": "像原油正", "from": "惡", "to": "二", "after": "你買溢價", "source": "qwen:qwen/qwen3.8-27b", "note": "原油鎮→原油正; 正惡→正二"}
+{"start": 2188.62, "pos": 15, "before": "就是擺明", "from": "瞭", "to": "了", "after": "你買貴了", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2197.22, "pos": 5, "before": "這種原油", "from": "鎮", "to": "正", "after": "惡，", "source": "qwen:qwen/qwen3.8-27b", "note": "原油鎮→原油正"}
 {"start": 2197.22, "pos": 6, "before": "種原油正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "原油鎮→原油正; 正惡→正二"}
 {"start": 2199.1, "pos": 2, "before": "但是", "from": "臺樹", "to": "台塑", "after": "四寶其實", "source": "qwen:qwen/qwen3.8-27b", "note": "臺樹→台塑"}

@@ -10,10 +10,16 @@
 {"start": 807.59, "pos": 12, "before": "CP或是", "from": "Ager", "to": "Azure", "after": ",", "source": "git:a4277a0"}
 {"start": 825.47, "pos": 8, "before": "跟像什麼", "from": "Panty", "to": "Palantir", "after": "啊，", "source": "git:a4277a0"}
 {"start": 828.51, "pos": 2, "before": "或者", "from": "CrossTrack", "to": "CrowdStrike", "after": ",", "source": "git:a4277a0"}
+{"start": 847.57, "pos": 5, "before": "個就是網", "from": "絡", "to": "路", "after": "安全的服", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 854.25, "pos": 9, "before": "呢就是網", "from": "絡", "to": "路", "after": "的新規則", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 856.45, "pos": 4, "before": "我們叫網", "from": "絡", "to": "路", "after": "的新規則", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 857.63, "pos": 9, "before": "們在看網", "from": "絡", "to": "路", "after": "的時候，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 992.41, "pos": 5, "before": "當然這個", "from": "Coffee人", "to": "Cloudflare", "after": "呢，", "source": "git:a4277a0"}
 {"start": 1175.09, "pos": 16, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面有一", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1212.59, "pos": 20, "before": "地把這個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1242.35, "pos": 7, "before": "設的一些", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:a4277a0"}
+{"start": 1589.32, "pos": 14, "before": "到大量的", "from": "賬", "to": "帳", "after": "號出來跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1603.08, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上講出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2390.31, "pos": 1, "before": "長", "from": "龍航臺", "to": "榮航太", "after": "，", "source": "git:a4277a0"}
 {"start": 2419.81, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大棒我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2428.55, "pos": 3, "before": "老公是", "from": "古來", "to": "股癌", "after": "的忠實粉", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
@@ -29,9 +35,12 @@
 {"start": 2850.55, "pos": 6, "before": "注意的網", "from": "童", "to": "通", "after": "不包含這", "source": "qwen:qwen/qwen3.8-27b", "note": "網童→網通"}
 {"start": 2852.51, "pos": 2, "before": "那精", "from": "彩", "to": "材", "after": "的話就台", "source": "qwen:qwen/qwen3.8-27b", "note": "精彩→精材"}
 {"start": 2866.45, "pos": 9, "before": "能跟那個", "from": "彩玉", "to": "采鈺", "after": "有點像，", "source": "qwen:qwen/qwen3.8-27b", "note": "彩玉→采鈺"}
+{"start": 2868.75, "pos": 7, "before": "兩家都是", "from": "臺", "to": "台", "after": "積的狗兒", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2870.61, "pos": 4, "before": "那其實精", "from": "彩", "to": "材", "after": "在幾年前", "source": "qwen:qwen/qwen3.8-27b", "note": "精彩→精材"}
+{"start": 2874.75, "pos": 4, "before": "有點像說", "from": "臺", "to": "台", "after": "積就是要", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2877.37, "pos": 13, "before": "意像什麼", "from": "彩玉", "to": "采鈺", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "彩玉→采鈺"}
 {"start": 2880.37, "pos": 1, "before": "精", "from": "彩", "to": "材", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "精彩→精材"}
+{"start": 2880.97, "pos": 2, "before": "這些", "from": "臺", "to": "台", "after": "積狗兒子", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2893.19, "pos": 10, "before": "看到那個", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "git:a4277a0"}
 {"start": 2895.53, "pos": 11, "before": "跟大家聊", "from": "Inpinch", "to": "Impinj", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch→Impinj"}
 {"start": 2903.69, "pos": 5, "before": "為我看到", "from": "Unicor", "to": "Uniqlo", "after": "的自動結", "source": "git:a4277a0"}

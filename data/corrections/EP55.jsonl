@@ -39,6 +39,7 @@
 {"start": 1145.66, "pos": 0, "before": "", "from": "新", "to": "興", "after": "櫃他的水", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 1203.3, "pos": 3, "before": "密室界", "from": "難", "to": "南", "after": "霸天的神", "source": "git:bc19257"}
 {"start": 1205.96, "pos": 7, "before": "中的帽子", "from": "考", "to": "烤", "after": "工作室所", "source": "git:bc19257"}
+{"start": 1245.26, "pos": 8, "before": "優惠代碼", "from": "GOOAY1", "to": "GOOAYE", "after": ",", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1274.32, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1287.22, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大再次呼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1320.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大aka", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -49,6 +50,7 @@
 {"start": 1457.53, "pos": 1, "before": "金", "from": "項鍊", "to": "像電", "after": "應該做的", "source": "git:bc19257"}
 {"start": 1457.53, "pos": 10, "before": "的就是金", "from": "項墊", "to": "像電", "after": "，", "source": "git:bc19257"}
 {"start": 1474.31, "pos": 3, "before": "因為金", "from": "項墊", "to": "像電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "金項墊→金像電"}
+{"start": 1527.51, "pos": 6, "before": "也變聰明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1716.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1732.87, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大解惑，", "source": "git:bc19257"}
 {"start": 1898.88, "pos": 3, "before": "超愛聽", "from": "AIDA", "to": "癌大", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

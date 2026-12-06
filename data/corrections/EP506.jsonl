@@ -15,6 +15,7 @@
 {"start": 838.98, "pos": 21, "before": "乾脆就放", "from": "個牙", "to": "給它", "after": "套，因為", "source": "llm:qwen/qwen3.8-27b", "note": "放個牙套→放給它套 (term)"}
 {"start": 1084.1, "pos": 4, "before": "好，所以", "from": "回答", "to": "輝達", "after": "財報基本", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1290.37, "pos": 12, "before": "我自己的", "from": "刺激", "to": "次級", "after": "市場的一", "source": "git:a4277a0"}
+{"start": 1364.37, "pos": 10, "before": "他的這個", "from": "賬", "to": "帳", "after": "目上的問", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1451.17, "pos": 10, "before": "些所謂的", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1783.73, "pos": 6, "before": "確定你的", "from": "高額玩", "to": "睪丸", "after": "的尺寸是", "source": "git:a4277a0"}
 {"start": 1791.35, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}

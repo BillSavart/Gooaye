@@ -31,7 +31,10 @@
 {"start": 2386.73, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "早期是會", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2448.62, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "吉霸魂，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2518.63, "pos": 3, "before": "每週聽", "from": "古來", "to": "股癌", "after": "已經變成", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2678.46, "pos": 5, "before": "四年的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2785.29, "pos": 1, "before": "前", "from": "來", "to": "癌", "after": "大幫我保", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2809.45, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號應該還", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2824.89, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號好結局", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2848.09, "pos": 2, "before": "那個", "from": "古來", "to": "股癌", "after": "新聞公司", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2913.77, "pos": 15, "before": "ACN,", "from": "MRBL", "to": "MRVL", "after": "和NVT", "source": "git:a4277a0"}
 {"start": 2919.11, "pos": 3, "before": "那想請", "from": "來", "to": "癌", "after": "大家祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

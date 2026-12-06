@@ -3,6 +3,8 @@
 {"start": 797.49, "pos": 7, "before": "該有看到", "from": "Marvel", "to": "Marvell", "after": "的新聞出", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 892.67, "pos": 13, "before": "最該去買", "from": "Marvel", "to": "Marvell", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 895.43, "pos": 3, "before": "去投資", "from": "Marvel", "to": "Marvell", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 983.49, "pos": 0, "before": "", "from": "Cohiron", "to": "Coherent", "after": ",", "source": "review", "note": "tier1c: Coherent"}
+{"start": 984.25, "pos": 0, "before": "", "from": "Lumintone", "to": "Lumentum", "after": ",", "source": "review", "note": "tier1c: Lumentum"}
 {"start": 986.35, "pos": 0, "before": "", "from": "Navius", "to": "Nebius", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius,→Nebius,; Navius→Nebius"}
 {"start": 986.77, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "全包，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 997.85, "pos": 11, "before": "ave跟", "from": "Navius", "to": "Nebius", "after": "的話，", "source": "git:d43172a"}
@@ -12,6 +14,7 @@
 {"start": 1095.45, "pos": 5, "before": "或者是像", "from": "ConnexX", "to": "ConnectX", "after": "的NIC", "source": "git:d43172a"}
 {"start": 1103.59, "pos": 5, "before": "通的解方", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1110.75, "pos": 5, "before": "們要去選", "from": "MARVIA", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "MARVIA→Marvell"}
+{"start": 1113.23, "pos": 0, "before": "", "from": "LCHIP", "to": "Alchip", "after": ",", "source": "review", "note": "tier1c: Alchip 3661"}
 {"start": 1113.75, "pos": 3, "before": "你要選", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON,→Broadcom,; BRAKON→Broadcom"}
 {"start": 1124.45, "pos": 3, "before": "可能像", "from": "BRAKON", "to": "Broadcom", "after": "它也是有", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 1127.05, "pos": 6, "before": "就是在跟", "from": "BRAKON", "to": "Broadcom", "after": "搶這個生", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
@@ -21,6 +24,7 @@
 {"start": 1184.01, "pos": 0, "before": "", "from": "BRAKON", "to": "Broadcom", "after": "本來可能", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 1195.83, "pos": 5, "before": "即便可能", "from": "BRAKON", "to": "Broadcom", "after": "它，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 1242.99, "pos": 0, "before": "", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1250.89, "pos": 16, "before": "議可以看", "from": "HUG", "to": "Hock Tan", "after": "會嘴什麼", "source": "review", "note": "tier1b: Broadcom CEO Hock Tan"}
 {"start": 1315.63, "pos": 10, "before": "天回頭看", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
 {"start": 1484.13, "pos": 3, "before": "其實烏", "from": "鴉", "to": "俄", "after": "到現在都", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1485.63, "pos": 12, "before": "你討論烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
@@ -31,6 +35,8 @@
 {"start": 1728.28, "pos": 8, "before": "是不是對", "from": "SDR", "to": "Astera", "after": " Lab", "source": "git:d43172a"}
 {"start": 1732.32, "pos": 5, "before": "會跑去打", "from": "SDR", "to": "Astera", "after": " Lab", "source": "git:d43172a"}
 {"start": 1732.32, "pos": 17, "before": "abs跟", "from": "Cradle", "to": "Credo", "after": ",", "source": "git:d43172a"}
+{"start": 1756.38, "pos": 0, "before": "", "from": "KB", "to": "KV", "after": " Cac", "source": "review", "note": "tier1b: KV Cache"}
+{"start": 1757.58, "pos": 5, "before": "後需要去", "from": "C-Cradle", "to": "CXL", "after": ",", "source": "review", "note": "tier1b: CXL memory expansion"}
 {"start": 1765.24, "pos": 3, "before": "一個是", "from": "Marvel", "to": "Marvell", "after": "的Str", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1766.9, "pos": 7, "before": "外一個是", "from": "SDR", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "SDR→Astera"}
 {"start": 1776.18, "pos": 7, "before": "ory ", "from": "Pulling", "to": "Pooling", "after": " Acr", "source": "git:d43172a"}
@@ -42,5 +48,7 @@
 {"start": 1831.6, "pos": 2, "before": "反正", "from": "SR", "to": "Astera", "after": " Lab", "source": "git:d43172a"}
 {"start": 2169.77, "pos": 1, "before": "愛", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2755.56, "pos": 0, "before": "", "from": "Neck跟Neck", "to": "Knack 與 Knack", "after": " 2,", "source": "git:d43172a"}
+{"start": 2825.55, "pos": 4, "before": "家和萬事", "from": "心", "to": "興", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2926.38, "pos": 4, "before": "就是那個", "from": "移密", "to": "異質", "after": "封裝的，", "source": "llm:qwen/qwen3.8-27b", "note": "移密封裝→異質封裝 (term)"}
 {"start": 2972.5, "pos": 2, "before": "可能", "from": "TVA", "to": "TV ", "after": "表現也不", "source": "git:d43172a"}
+{"start": 2999.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號也愛夢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

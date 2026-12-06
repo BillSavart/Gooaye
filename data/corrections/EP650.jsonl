@@ -36,10 +36,13 @@
 {"start": 1577.25, "pos": 22, "before": "看到這個", "from": "旅店", "to": "鋁電", "after": "的價格", "source": "qwen:qwen/qwen3.8-27b", "note": "旅店→鋁電"}
 {"start": 1621.43, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有被取過", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1627.18, "pos": 27, "before": "笑那請問", "from": "AIDA", "to": "癌大", "after": "如果是你", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1745.42, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號用周杰", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2203.35, "pos": 6, "before": "節目就是", "from": "古來", "to": "股癌", "after": "認證的邊", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2232.31, "pos": 12, "before": "只想聽聽", "from": "AIDA", "to": "癌大", "after": "提點這種", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2240.77, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號以下M", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2290.21, "pos": 26, "before": "注意到像", "from": "Inpinch", "to": "Impinj", "after": "表現好", "source": "git:d43172a"}
 {"start": 2546.71, "pos": 3, "before": "那想聽", "from": "來", "to": "癌", "after": "大家用當", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2546.71, "pos": 23, "before": "故事舉例", "from": "掛", "to": "括", "after": "號單純選", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2565.49, "pos": 3, "before": "那想聽", "from": "來", "to": "癌", "after": "大家完整", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2628.26, "pos": 6, "before": "知道你的", "from": "Dongo", "to": "Dongle", "after": "可能是用", "source": "git:d43172a"}
 {"start": 2720.38, "pos": 0, "before": "", "from": "瓶蓋", "to": "蘋概", "after": "鼓的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}

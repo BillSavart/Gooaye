@@ -17,6 +17,7 @@
 {"start": 585.72, "pos": 6, "before": "的大型的", "from": "全職", "to": "權值", "after": "股", "source": "git:bc19257"}
 {"start": 675.98, "pos": 0, "before": "", "from": "歇股來", "to": "寫股癌", "after": "的一個多", "source": "git:bc19257"}
 {"start": 716.46, "pos": 10, "before": "來聽我們", "from": "古來", "to": "股癌", "after": "的人", "source": "git:bc19257"}
+{"start": 784.84, "pos": 12, "before": "本不可能", "from": "幹", "to": "乾", "after": "淨川普", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 920.58, "pos": 9, "before": "始買垃圾", "from": "災", "to": "債", "after": "", "source": "git:bc19257"}
 {"start": 949.19, "pos": 9, "before": "是文人相", "from": "親", "to": "輕", "after": "", "source": "git:bc19257"}
 {"start": 950.75, "pos": 7, "before": "來文人相", "from": "親", "to": "輕", "after": "", "source": "git:bc19257"}
@@ -24,4 +25,7 @@
 {"start": 1096.2, "pos": 12, "before": "lay跟", "from": "哈豪", "to": "Hahow", "after": "都有來說", "source": "git:bc19257"}
 {"start": 1158.34, "pos": 7, "before": "是像那個", "from": "Kent", "to": "Ken", "after": "跟Kyl", "source": "llm:qwen/qwen3.8-27b", "note": "Kent→Ken (proper_noun)"}
 {"start": 1229.76, "pos": 10, "before": "謂的技術", "from": "現行", "to": "線型", "after": "的", "source": "git:bc19257"}
+{"start": 1398.38, "pos": 5, "before": "像在社會", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1453.18, "pos": 5, "before": "單就是對", "from": "賬", "to": "帳", "after": "單拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1464.08, "pos": 5, "before": "那種谷月", "from": "寒", "to": "涵", "after": "", "source": "git:bc19257"}
+{"start": 1485.22, "pos": 8, "before": "貼你的對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

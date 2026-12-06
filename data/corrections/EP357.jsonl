@@ -1,7 +1,10 @@
+{"start": 520.08, "pos": 0, "before": "", "from": "你要把某件事情做到很極端。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 522.28, "pos": 0, "before": "", "from": "你絕對是會犧牲非常多的東西。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 764.14, "pos": 2, "before": "什麼", "from": "捲的話", "to": "Genoa", "after": "，", "source": "git:bc19257"}
 {"start": 765.28, "pos": 2, "before": "什麼", "from": "Bragamo", "to": "Bergamo", "after": ",", "source": "git:bc19257"}
 {"start": 863.83, "pos": 5, "before": "也是採用", "from": "Cowas", "to": "CoWoS", "after": "的封裝，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 865.61, "pos": 0, "before": "", "from": "Cowas", "to": "CoWoS", "after": "封裝目前", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 865.61, "pos": 10, "before": "裝目前在", "from": "臺", "to": "台", "after": "積這邊最", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 881.85, "pos": 10, "before": "包含了賽", "from": "林斯", "to": "靈思", "after": "在裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思; 賽林斯→賽靈思"}
 {"start": 935.37, "pos": 8, "before": "然不會比", "from": "揮打", "to": "輝達", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 943.29, "pos": 3, "before": "就是在", "from": "揮打", "to": "輝達", "after": "之外的一", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -40,6 +43,7 @@
 {"start": 1866.16, "pos": 8, "before": "EHY跟", "from": "TCTCF", "to": "TCTZF", "after": ",", "source": "git:bc19257"}
 {"start": 1869.7, "pos": 0, "before": "", "from": "LVMUI", "to": "LVMUY", "after": "和LVM", "source": "git:bc19257"}
 {"start": 1961.52, "pos": 9, "before": "你類似用", "from": "付", "to": "複", "after": "委託的方", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2028.22, "pos": 4, "before": "像台灣的", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2065.77, "pos": 7, "before": "近想把正", "from": "額", "to": "二", "after": "當成長期", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2070.95, "pos": 7, "before": "分進入正", "from": "額", "to": "二", "after": "就好，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2108.67, "pos": 5, "before": "多一點正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}

@@ -2,6 +2,7 @@
 {"start": 10.92, "pos": 30, "before": "交給森歐", "from": "里昂", "to": "黎漾", "after": "咖啡因系", "source": "git:a4277a0"}
 {"start": 29.46, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "咖啡因系", "source": "git:a4277a0"}
 {"start": 68.2, "pos": 0, "before": "", "from": "桑歐裡養泉", "to": "森歐黎漾全", "after": "系列洗目", "source": "git:a4277a0"}
+{"start": 74.96, "pos": 11, "before": "網購買，", "from": "國外", "to": "股癌", "after": "粉絲限定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 163.44, "pos": 0, "before": "", "from": "乾隆", "to": "潛龍", "after": "諜影系列", "source": "git:a4277a0"}
 {"start": 200.36, "pos": 16, "before": "作品就是", "from": "乾隆", "to": "潛龍", "after": "諜影幻痛", "source": "llm:qwen/qwen3.8-27b", "note": "乾隆→潛龍 (proper_noun)"}
 {"start": 207.02, "pos": 8, "before": "面有一個", "from": "小徑", "to": "靜靜", "after": "的設定是", "source": "llm:qwen/qwen3.8-27b", "note": "小徑→靜靜 (proper_noun)"}
@@ -48,6 +49,7 @@
 {"start": 2693.84, "pos": 10, "before": "拉yo，", "from": "挨", "to": "癌", "after": "大現在會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2730.04, "pos": 2, "before": "這個", "from": "414期中玉", "to": "4147 中裕", "after": "新藥", "source": "git:a4277a0"}
 {"start": 2863.28, "pos": 1, "before": "中", "from": "益星耀", "to": "裕新藥", "after": "，然後去", "source": "git:a4277a0"}
+{"start": 2892.12, "pos": 27, "before": "繃的那個", "from": "賬", "to": "帳", "after": "戶呢，他", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2927.66, "pos": 8, "before": "多來幾根", "from": "蝶蹄", "to": "跌停", "after": "怎麼辦", "source": "git:a4277a0"}
 {"start": 2968.34, "pos": 32, "before": "本就沒有", "from": "刀", "to": "動", "after": "到那個錢", "source": "git:a4277a0"}
 {"start": 2974.84, "pos": 0, "before": "", "from": "扒根疊挺", "to": "八根跌停", "after": "，我都不", "source": "git:a4277a0"}

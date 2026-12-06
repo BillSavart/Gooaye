@@ -25,6 +25,7 @@
 {"start": 1769.33, "pos": 21, "before": "完朋友的", "from": "FREDZ", "to": "Threads", "after": "貼文，影", "source": "git:d43172a"}
 {"start": 1836.13, "pos": 15, "before": "啊，就在", "from": "FREZ", "to": "Threads", "after": "上面有一", "source": "git:d43172a"}
 {"start": 2012.17, "pos": 8, "before": "的話，正", "from": "值", "to": "職", "after": "收入影響", "source": "llm:qwen/qwen3.8-27b", "note": "正值→正職 (term)"}
+{"start": 2012.17, "pos": 17, "before": "約三成，", "from": "白了位", "to": "by the way", "after": "其實你也", "source": "review", "note": "tier1b: by the way"}
 {"start": 2126.73, "pos": 2, "before": "嗨，", "from": "猛公", "to": "孟恭", "after": "企鵝你好", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2186.71, "pos": 0, "before": "", "from": "Bangalash", "to": "Bangladesh", "after": "的影片，", "source": "git:d43172a"}
 {"start": 2229.75, "pos": 26, "before": "50，奇", "from": "鴻", "to": "鋐", "after": "等，散熱", "source": "qwen:qwen/qwen3.8-27b", "note": "奇鴻→奇鋐; 茂聯→貿聯"}

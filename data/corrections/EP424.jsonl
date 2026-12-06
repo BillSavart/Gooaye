@@ -1,6 +1,7 @@
 {"start": 28.34, "pos": 7, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "git:bc19257"}
 {"start": 41.6, "pos": 41, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 41.6, "pos": 65, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 41.6, "pos": 57, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 640.67, "pos": 28, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1374.3, "pos": 7, "before": "是他發了", "from": "0.5M", "to": "0.5", "after": "", "source": "git:bc19257"}
 {"start": 1453.16, "pos": 18, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面有提", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
@@ -9,6 +10,7 @@
 {"start": 1590.1, "pos": 29, "before": "知道類似", "from": "Fresh", "to": "Threads", "after": "這樣的一", "source": "git:bc19257"}
 {"start": 1746.81, "pos": 4, "before": "或是一些", "from": "創造", "to": "傳統", "after": "伺服器的", "source": "git:bc19257"}
 {"start": 1799.35, "pos": 4, "before": "最近加入", "from": "臺子旗", "to": "台指期", "after": "無限轉艙", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 1808.63, "pos": 13, "before": "，沒想到", "from": "臺", "to": "台", "after": "積營收公", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1908.11, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大愛您，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1910.39, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大平常會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1986.94, "pos": 26, "before": "你知道我", "from": "每", "to": "美", "after": "股收集超", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
@@ -22,6 +24,7 @@
 {"start": 2734.2, "pos": 31, "before": "我很喜歡", "from": "AIDA", "to": "癌大", "after": "每個禮拜", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2902.68, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，小", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2907.84, "pos": 4, "before": "一直聽到", "from": "AIDA", "to": "癌大", "after": "說林口好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2910.52, "pos": 17, "before": "慮林口，", "from": "掛", "to": "括", "after": "號本來想", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2914.84, "pos": 3, "before": "但聽完", "from": "AIDA", "to": "癌大", "after": "分享覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2916.9, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有推薦哪", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2916.9, "pos": 27, "before": "可以服務", "from": "AIDA", "to": "癌大", "after": "一家", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA有→癌大有"}

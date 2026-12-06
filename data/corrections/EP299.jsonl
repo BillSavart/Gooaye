@@ -31,6 +31,7 @@
 {"start": 1333.98, "pos": 17, "before": "Long", "from": " Show", "to": "/Short", "after": "的部位給", "source": "git:bc19257"}
 {"start": 1603.33, "pos": 11, "before": "發不出股", "from": "例", "to": "利", "after": "的風險，", "source": "git:bc19257"}
 {"start": 1612.37, "pos": 13, "before": "了相關費", "from": "慮", "to": "率", "after": "高之外，", "source": "git:bc19257"}
+{"start": 1616.91, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號暫不考", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1617.99, "pos": 0, "before": "", "from": "埃", "to": "癌", "after": "大在財經", "source": "git:bc19257"}
 {"start": 1617.99, "pos": 9, "before": "知識方面", "from": "剝削多文", "to": "博學多聞", "after": "，", "source": "git:bc19257"}
 {"start": 1799.13, "pos": 2, "before": "就是", "from": "Inpinch", "to": "Impinj", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch→Impinj"}
@@ -44,9 +45,11 @@
 {"start": 2125.4, "pos": 3, "before": "最近他", "from": "臺狙局", "to": "台積電", "after": "預計", "source": "git:bc19257"}
 {"start": 2129.6, "pos": 0, "before": "", "from": "三代", "to": "3 奈", "after": "米制程會", "source": "git:bc19257"}
 {"start": 2154.88, "pos": 9, "before": "經在什麼", "from": "一代", "to": "1 奈", "after": "米", "source": "git:bc19257"}
+{"start": 2608.99, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2609.39, "pos": 4, "before": "沒有要請", "from": "愛", "to": "癌", "after": "大報名牌", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2612.13, "pos": 6, "before": "想要請教", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2621.67, "pos": 3, "before": "那對於", "from": "愛", "to": "癌", "after": "大來說", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2632.33, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號5%中", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2633.47, "pos": 2, "before": "還請", "from": "愛", "to": "癌", "after": "大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2763.85, "pos": 7, "before": "始會考慮", "from": "未", "to": "胃", "after": "納量", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2851.74, "pos": 6, "before": "得它跟權", "from": "振", "to": "證", "after": "一樣", "source": "git:bc19257"}

@@ -1,9 +1,17 @@
 {"start": 0.0, "pos": 31, "before": "實粉絲的", "from": "菲利普電壺", "to": "飛利浦電鬍", "after": "刀贊助。", "source": "git:a4277a0"}
 {"start": 15.24, "pos": 13, "before": "體貼老婆", "from": "做", "to": "坐", "after": "尿派的孟", "source": "git:a4277a0"}
+{"start": 15.24, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "提供電壺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 37.6, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "電壺刀特", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 47.78, "pos": 4, "before": "雙11與", "from": "古來", "to": "股癌", "after": "優惠價1", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 94.18, "pos": 65, "before": "是我們在", "from": "GFK", "to": "JFK", "after": "落地的時", "source": "git:a4277a0"}
 {"start": 195.7, "pos": 21, "before": "放的歌是", "from": "Coplay", "to": "Coldplay", "after": "的Spe", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 792.46, "pos": 8, "before": "家都聚焦", "from": "臺", "to": "台", "after": "積。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 794.18, "pos": 8, "before": "覺得聚焦", "from": "臺", "to": "台", "after": "積。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 797.8, "pos": 2, "before": "反而", "from": "臺", "to": "台", "after": "積我認為", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 820.14, "pos": 2, "before": "然後", "from": "臺", "to": "台", "after": "積開出一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 822.46, "pos": 0, "before": "", "from": "垃圾", "to": "拉積", "after": "盤就是靠", "source": "git:a4277a0"}
+{"start": 822.46, "pos": 6, "before": "盤就是靠", "from": "臺", "to": "台", "after": "積把加權", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1003.45, "pos": 4, "before": "我覺得以", "from": "臺", "to": "台", "after": "積開出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1177.64, "pos": 0, "before": "", "from": "紅", "to": "鴻", "after": "準.", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
 {"start": 1179.22, "pos": 0, "before": "", "from": "加幣齊", "to": "佳必琪", "after": ".", "source": "git:a4277a0"}
 {"start": 1194.1, "pos": 2, "before": "然後", "from": "加幣齊", "to": "佳必琪", "after": "就是他的", "source": "qwen:qwen/qwen3.8-27b", "note": "加幣齊→佳必琪"}

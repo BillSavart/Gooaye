@@ -1,3 +1,4 @@
+{"start": 141.16, "pos": 0, "before": "", "from": "那再來就是說他那個，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 225.6, "pos": 16, "before": "說什麼松", "from": "岡", "to": "崗", "after": "代理的電", "source": "qwen:qwen/qwen3.8-27b", "note": "松岡→松崗"}
 {"start": 677.62, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 712.2, "pos": 2, "before": "這種", "from": "四字", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
@@ -10,11 +11,14 @@
 {"start": 1349.08, "pos": 20, "before": "差不多是", "from": "811", "to": "81", "after": ",000", "source": "git:bc19257"}
 {"start": 1353.06, "pos": 1, "before": "那", "from": "811", "to": "81", "after": ",000", "source": "git:bc19257"}
 {"start": 1442.3, "pos": 13, "before": "價格乘以", "from": "200期", "to": "270", "after": "，", "source": "git:bc19257"}
+{"start": 1442.3, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "放標的股", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1491.1, "pos": 2, "before": "股票", "from": "起", "to": "期", "after": "貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起貨→股票期貨"}
 {"start": 1883.32, "pos": 3, "before": "像之前", "from": "GMV", "to": "GME", "after": " AMC", "source": "git:bc19257"}
 {"start": 2051.24, "pos": 11, "before": "跟GG對", "from": "坐", "to": "做", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "對坐→對做 (term)"}
 {"start": 2096.2, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家平平", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2098.36, "pos": 5, "before": "另外想聽", "from": "AIDA", "to": "癌大", "after": "用破臺語", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2256.34, "pos": 14, "before": "ETF裡", "from": "麵", "to": "面", "after": "包什麼，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2294.6, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號部位3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2412.78, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2418.66, "pos": 3, "before": "拜讀完", "from": "愛", "to": "癌", "after": "大的會計", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2431.42, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大在讀這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

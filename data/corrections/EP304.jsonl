@@ -1,5 +1,9 @@
+{"start": 65.66, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "聽眾期間", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 69.82, "pos": 0, "before": "", "from": "請不吝點讚，訂閱，分享，打開小鈴鐺，並且打開小鈴鐺，才能收到最新消息", "to": "這邊提供給所有需要的朋友們，你可以在連結欄找到相關的資訊跟說明", "after": "。", "source": "review", "note": "tier1a: Breeze-ASR-25 audio recovery replacing YouTube bell hallucination"}
 {"start": 91.44, "pos": 7, "before": "雨可能就", "from": "秋口", "to": "Choco", "after": "幹你娘", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 99.56, "pos": 10, "before": "他也進來", "from": "秋口", "to": "Choco", "after": "幹你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 444.28, "pos": 1, "before": "好", "from": "，那", "to": "的，", "after": "我們下次", "source": "review", "note": "tier1a: audio-verified hallucination fix"}
+{"start": 444.28, "pos": 5, "before": "的，我們", "from": "下次再見", "to": "", "after": "", "source": "review", "note": "tier1a: audio-verified hallucination fix"}
 {"start": 1249.7, "pos": 15, "before": "為現在的", "from": "ChatGBT", "to": "ChatGPT", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "ChatGBT→ChatGPT"}
 {"start": 1579.14, "pos": 2, "before": "因為", "from": "ChatGBT", "to": "ChatGPT", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "ChatGBT→ChatGPT"}
 {"start": 1674.45, "pos": 30, "before": "東西就是", "from": "揮打", "to": "輝達", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -13,6 +17,7 @@
 {"start": 2304.09, "pos": 2, "before": "好像", "from": "受", "to": "壽", "after": "險一大堆", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2360.53, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大說要快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2364.87, "pos": 23, "before": "作，感恩", "from": "挨", "to": "癌", "after": "大我愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2395.37, "pos": 18, "before": "去面，海", "from": "妮跟", "to": "尼根", "after": "我跟大家", "source": "review", "note": "tier1b: Heineken"}
 {"start": 2419.81, "pos": 2, "before": "這個", "from": "原", "to": "二元", "after": "思考", "source": "git:bc19257"}
 {"start": 2566.66, "pos": 0, "before": "", "from": "果凍", "to": "國動", "after": "的醋啊", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}
 {"start": 2567.92, "pos": 10, "before": "比較少看", "from": "果凍", "to": "國動", "after": "了", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}

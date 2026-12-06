@@ -14,6 +14,7 @@
 {"start": 701.42, "pos": 0, "before": "", "from": "奇蹟", "to": "啟碁", "after": "就是股票", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
 {"start": 751.1, "pos": 8, "before": "國的那個", "from": "幣的", "to": "BEAD ", "after": "法案來說", "source": "git:bc19257"}
 {"start": 938.78, "pos": 11, "before": "意到在中", "from": "矽", "to": "系", "after": "這邊也是", "source": "git:bc19257"}
+{"start": 1061.8, "pos": 4, "before": "那一些網", "from": "絡", "to": "路", "after": "設備可能", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1136.42, "pos": 6, "before": "己在工具", "from": "季", "to": "機", "after": "跟MCU", "source": "git:bc19257"}
 {"start": 1225.94, "pos": 8, "before": "台積電的", "from": "4P", "to": "Forward P/E", "after": "一點都不", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 1434.82, "pos": 0, "before": "", "from": "Terni", "to": "Terme", "after": " di ", "source": "git:bc19257"}
@@ -28,6 +29,8 @@
 {"start": 1877.54, "pos": 5, "before": "以他是跟", "from": "Cedial", "to": "Citadel", "after": "合作，", "source": "git:bc19257"}
 {"start": 1935.33, "pos": 10, "before": "黃仁勳做", "from": "金援", "to": "晶圓", "after": "的，", "source": "git:bc19257"}
 {"start": 2057.59, "pos": 13, "before": "受祝福的", "from": "秋口", "to": "Choco", "after": "掛號揮舞", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2057.59, "pos": 18, "before": "hoco", "from": "掛", "to": "括", "after": "號揮舞，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2069.39, "pos": 2, "before": "然後", "from": "掛", "to": "括", "after": "號爆頭，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2106.05, "pos": 0, "before": "", "from": "新明兒", "to": "辛美爾", "after": "的描寫", "source": "llm:qwen/qwen3.8-27b", "note": "新明兒→辛美爾 (proper_noun)"}
 {"start": 2113.73, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2124.71, "pos": 5, "before": "望可以借", "from": "挨", "to": "癌", "after": "大之意", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -50,5 +53,9 @@
 {"start": 2356.62, "pos": 1, "before": "聯", "from": "勇", "to": "詠", "after": "我一直都", "source": "qwen:qwen/qwen3.8-27b", "note": "聯勇→聯詠"}
 {"start": 2362.38, "pos": 5, "before": "聯勇 瑞", "from": "玉", "to": "昱", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 2362.38, "pos": 2, "before": "就聯", "from": "勇", "to": "詠", "after": " 瑞昱", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱; 聯勇→聯詠"}
+{"start": 2363.82, "pos": 6, "before": "麼群聯 ", "from": "臺", "to": "台", "after": "積 發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2379.0, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "我23歲", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2401.76, "pos": 2, "before": "想被", "from": "夢工", "to": "孟恭", "after": "開導或是", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2422.3, "pos": 0, "before": "", "from": "賬", "to": "帳", "after": "戶裡面都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2492.72, "pos": 5, "before": "是要到網", "from": "絡", "to": "路", "after": "上發一堆", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2837.31, "pos": 6, "before": "在一些網", "from": "絡", "to": "路", "after": "論壇", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

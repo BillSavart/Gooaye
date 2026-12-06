@@ -1,11 +1,15 @@
+{"start": 66.07, "pos": 9, "before": "官網輸入", "from": "國外", "to": "股癌", "after": "專屬優惠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 185.25, "pos": 4, "before": "就像財報", "from": "局的", "to": "狗的 ", "after": "Jeff", "source": "git:bc19257"}
 {"start": 185.25, "pos": 12, "before": "eff ", "from": "Dada", "to": "大大", "after": "", "source": "git:bc19257"}
 {"start": 272.71, "pos": 12, "before": "我們自己", "from": "古來", "to": "股癌", "after": "的人在講", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 322.05, "pos": 0, "before": "", "from": "Upstar", "to": "Upstart", "after": "事件", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
 {"start": 324.95, "pos": 1, "before": "那", "from": "Upstar", "to": "Upstart", "after": "那時候的", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
 {"start": 343.13, "pos": 4, "before": "然後後來", "from": "Upstar", "to": "Upstart", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
+{"start": 794.78, "pos": 6, "before": "汽三星轉", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 800.34, "pos": 2, "before": "轉到", "from": "臺", "to": "台", "after": "積這邊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 830.34, "pos": 0, "before": "", "from": "頭", "to": "投", "after": "片交給台", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1142.1, "pos": 0, "before": "", "from": "Dex Freeman", "to": "Lex Fridman", "after": "的一個說", "source": "git:bc19257"}
+{"start": 1297.52, "pos": 7, "before": "始看到報", "from": "道", "to": "導", "after": "跟你講這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1420.8, "pos": 3, "before": "然後在", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1429.68, "pos": 4, "before": "就是除了", "from": "打抗", "to": "達康", "after": "泡沫", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1636.0, "pos": 0, "before": "", "from": "有", "to": "記憶", "after": "體有減產", "source": "git:bc19257"}
@@ -32,3 +36,4 @@
 {"start": 2722.16, "pos": 1, "before": "藥", "from": "滑", "to": "華", "after": "藥旁邊的", "source": "qwen:qwen/qwen3.8-27b", "note": "藥滑藥→藥華藥"}
 {"start": 2730.46, "pos": 1, "before": "反", "from": "盛一", "to": "聖嬰", "after": "年會很冷", "source": "git:bc19257"}
 {"start": 2832.21, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2852.93, "pos": 6, "before": "人他就是", "from": "隻", "to": "只", "after": "看一個短", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

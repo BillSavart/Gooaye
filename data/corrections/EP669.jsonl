@@ -15,5 +15,6 @@
 {"start": 1197.08, "pos": 0, "before": "", "from": "反", "to": "泛", "after": "光類的", "source": "llm:qwen/qwen3.8-27b", "note": "反光→泛光 (term)"}
 {"start": 1607.56, "pos": 2, "before": "因為", "from": "Agenting", "to": "Agentic", "after": " AI", "source": "qwen:qwen/qwen3.8-27b", "note": "Agenting AI→Agentic; Agenting→Agentic"}
 {"start": 1821.52, "pos": 0, "before": "", "from": "英雅", "to": "瘖啞", "after": "人士", "source": "git:d43172a"}
+{"start": 2395.59, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號諾亞的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2461.59, "pos": 6, "before": "相信魏哲", "from": "嘉", "to": "家", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 2931.02, "pos": 6, "before": "有我抽中", "from": "Vondi", "to": "Vaundy", "after": "的票啦", "source": "llm:qwen/qwen3.8-27b", "note": "Vondi→Vaundy (proper_noun)"}

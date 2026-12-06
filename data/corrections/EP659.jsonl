@@ -1,5 +1,8 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "Sally", "to": "Saily", "after": "贊助。", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 56.16, "pos": 1, "before": "像", "from": "Sally", "to": "Saily", "after": "這種工具", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 106.44, "pos": 23, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的優惠代", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 106.44, "pos": 6, "before": "只要下載", "from": "SallyAPP", "to": "Saily APP", "after": "，在結帳", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 106.44, "pos": 31, "before": "優惠代碼", "from": "GOOF", "to": "GOOAYE", "after": "。", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 170.98, "pos": 12, "before": "到現在的", "from": "Monjaro", "to": "Mounjaro", "after": "，狀態都", "source": "git:d43172a"}
 {"start": 173.04, "pos": 0, "before": "", "from": "Monjaro", "to": "Mounjaro", "after": "的一開始", "source": "git:d43172a"}
 {"start": 183.3, "pos": 2, "before": "所以", "from": "Monjaro", "to": "Mounjaro", "after": "一開始是", "source": "git:d43172a"}
@@ -35,7 +38,11 @@
 {"start": 2027.95, "pos": 0, "before": "", "from": "訓薪", "to": "訊芯", "after": "KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "訓薪→訊芯"}
 {"start": 2047.05, "pos": 4, "before": "今年開始", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2202.93, "pos": 4, "before": "臺積在本", "from": "意", "to": "益", "after": "比，", "source": "qwen:qwen/qwen3.8-27b", "note": "本意比→本益比"}
+{"start": 2202.93, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積在本益", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2209.31, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號股東，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2210.09, "pos": 5, "before": "我們滿手", "from": "臺", "to": "台", "after": "積的，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2214.39, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "跟臺積跟", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 2214.39, "pos": 3, "before": "輝達跟", "from": "臺", "to": "台", "after": "積跟上費", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2328.39, "pos": 0, "before": "", "from": "SoothBrain的雞汗腱", "to": "Smooth Brain的極罕見", "after": "，", "source": "git:d43172a"}
 {"start": 2522.2, "pos": 2, "before": "請問", "from": "夢工", "to": "孟恭", "after": "會常常跟", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2537.26, "pos": 3, "before": "那想起", "from": "夢工", "to": "孟恭", "after": "開始怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

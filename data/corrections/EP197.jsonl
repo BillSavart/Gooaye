@@ -1,4 +1,5 @@
 {"start": 78.06, "pos": 34, "before": "中文數位", "from": "相機", "to": "版", "after": "，", "source": "git:bc19257"}
+{"start": 487.38, "pos": 2, "before": "就是", "from": "乾", "to": "幹", "after": "媽的早知", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 490.0, "pos": 4, "before": "早知道我", "from": "金財", "to": "今彩", "after": "539就", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
 {"start": 567.96, "pos": 10, "before": "一些衍生", "from": "健康片", "to": "性金融商品", "after": "的，", "source": "git:bc19257"}
 {"start": 622.52, "pos": 7, "before": "是可能全", "from": "市", "to": "職", "after": "交易人跟", "source": "git:bc19257"}
@@ -19,6 +20,7 @@
 {"start": 1883.61, "pos": 7, "before": "沒有考慮", "from": "太陽", "to": "台揚", "after": "？", "source": "qwen:qwen/qwen3.8-27b", "note": "太陽→台揚"}
 {"start": 1885.71, "pos": 1, "before": "那", "from": "太陽", "to": "台揚", "after": "我在之前", "source": "qwen:qwen/qwen3.8-27b", "note": "太陽→台揚"}
 {"start": 1973.13, "pos": 9, "before": "些所謂的", "from": "架頭", "to": "價投", "after": "大師可能", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 2004.07, "pos": 6, "before": "會直接就", "from": "乾", "to": "幹", "after": "你啊直接", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2120.19, "pos": 6, "before": "熱身原油", "from": "鎮餓", "to": "正二", "after": "自救會的", "source": "git:bc19257"}
 {"start": 2120.19, "pos": 2, "before": "身為", "from": "熱身", "to": "瑞幸", "after": "原油正二", "source": "llm:qwen/qwen3.8-27b", "note": "熱身→瑞幸 (company)"}
 {"start": 2127.69, "pos": 4, "before": "那想請教", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

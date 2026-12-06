@@ -2,6 +2,7 @@
 {"start": 20.7, "pos": 0, "before": "", "from": "Alox亞歷斯", "to": "ALUXE 亞立詩", "after": "週年慶最", "source": "git:d43172a"}
 {"start": 26.02, "pos": 0, "before": "", "from": "Alox亞歷斯", "to": "ALUXE 亞立詩", "after": "讓我覺得", "source": "git:d43172a"}
 {"start": 35.84, "pos": 29, "before": "婚鑽戒外", "from": "界", "to": "借", "after": "服務，可", "source": "git:d43172a"}
+{"start": 86.2, "pos": 0, "before": "", "from": "鏈接", "to": "連結", "after": "放在資訊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 112.12, "pos": 66, "before": "抄了幾單", "from": "臺子棋", "to": "台指期", "after": "，然後現", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
 {"start": 112.12, "pos": 128, "before": "，無槓有", "from": "陷阱", "to": "現金", "after": "，所以對", "source": "llm:qwen/qwen3.8-27b", "note": "無槓有陷阱→無槓有現金 (term)"}
 {"start": 255.38, "pos": 95, "before": "是好像是", "from": "打抗", "to": "達康", "after": "泡沫以來", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
@@ -15,7 +16,12 @@
 {"start": 2059.57, "pos": 8, "before": "說我那個", "from": "臺子旗", "to": "台指期", "after": "真的買的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2273.49, "pos": 2, "before": "那請", "from": "挨", "to": "癌", "after": "大給我信", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2403.04, "pos": 2, "before": "其實", "from": "令尹", "to": "0050", "after": "在過去繳", "source": "git:d43172a"}
+{"start": 2503.74, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號超中二", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2768.68, "pos": 7, "before": "月潭有被", "from": "吹腳", "to": "追繳", "after": "嗎", "source": "git:d43172a"}
 {"start": 2775.46, "pos": 3, "before": "我覺得", "from": "吹腳", "to": "追繳", "after": "信一定有", "source": "git:d43172a"}
+{"start": 2780.88, "pos": 8, "before": "類似那個", "from": "賬", "to": "帳", "after": "戶裡面的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2843.64, "pos": 6, "before": "確實單一", "from": "賬", "to": "帳", "after": "戶收到要", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2970.59, "pos": 2, "before": "那孟", "from": "宮", "to": "恭", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 3025.87, "pos": 5, "before": "那時候天", "from": "傳", "to": "賺", "after": "法師他最", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3065.63, "pos": 4, "before": "但後來天", "from": "傳", "to": "賺", "after": "法師的發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3070.45, "pos": 3, "before": "他跑去", "from": "FREZ", "to": "Threads", "after": "上面開導", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面"}

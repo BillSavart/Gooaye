@@ -15,6 +15,7 @@
 {"start": 853.75, "pos": 5, "before": "讓我下的", "from": "Cloudfare", "to": "Cloudflare", "after": "盤中，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare→Cloudflare"}
 {"start": 872.04, "pos": 1, "before": "跟", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "git:bc19257"}
 {"start": 900.18, "pos": 2, "before": "換去", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare,→Cloudflare,; Cloudfare→Cloudflare"}
+{"start": 901.28, "pos": 5, "before": "以那個對", "from": "賬", "to": "帳", "after": "單上面，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 904.48, "pos": 4, "before": "然後換去", "from": "Cloudfare", "to": "Cloudflare", "after": "上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare→Cloudflare"}
 {"start": 906.84, "pos": 3, "before": "最後面", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare,→Cloudflare,; Cloudfare→Cloudflare"}
 {"start": 916.92, "pos": 3, "before": "會不會", "from": "Cloudfare", "to": "Cloudflare", "after": "也開完財", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudfare→Cloudflare"}
@@ -29,6 +30,9 @@
 {"start": 1905.57, "pos": 9, "before": "五星吹爆", "from": "挨", "to": "癌", "after": "大的，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1907.45, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大所有都", "source": "git:bc19257"}
 {"start": 1926.15, "pos": 3, "before": "才認識", "from": "古來", "to": "股癌", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1988.53, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號本身讀", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1990.79, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號未來如", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1994.17, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我沒有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2004.51, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大讓我在", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2075.67, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2089.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大一歲，", "source": "git:bc19257"}

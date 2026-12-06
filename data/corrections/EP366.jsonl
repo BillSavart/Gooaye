@@ -6,6 +6,7 @@
 {"start": 33.22, "pos": 17, "before": "洋參與人", "from": "聲", "to": "參", "after": "，一包就", "source": "git:bc19257"}
 {"start": 79.04, "pos": 2, "before": "那米", "from": "紅", "to": "鴻", "after": "這次改版", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 83.72, "pos": 11, "before": "給長期米", "from": "紅", "to": "鴻", "after": "的粉絲。", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
+{"start": 326.06, "pos": 0, "before": "", "from": "那只是最後面。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 376.31, "pos": 11, "before": "說，這個", "from": "揮打", "to": "輝達", "after": "一下碰到", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 853.36, "pos": 2, "before": "就是", "from": "OEM", "to": "OAM", "after": ",", "source": "git:bc19257"}
 {"start": 859.76, "pos": 4, "before": "應該也是", "from": "微", "to": "緯", "after": "創做的啦", "source": "git:bc19257"}
@@ -29,6 +30,7 @@
 {"start": 1811.15, "pos": 7, "before": "這個海倫", "from": "先弄師", "to": "仙度絲", "after": "，", "source": "git:bc19257"}
 {"start": 1814.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1842.7, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1920.52, "pos": 12, "before": "去精神科", "from": "掛", "to": "括", "after": "號的，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1943.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1949.62, "pos": 4, "before": "想要透過", "from": "愛", "to": "癌", "after": "大金口，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2042.46, "pos": 0, "before": "", "from": "姓竹緯", "to": "新竹瑋", "after": "，", "source": "git:bc19257"}
@@ -52,6 +54,7 @@
 {"start": 2370.07, "pos": 5, "before": "不讓我解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
 {"start": 2429.9, "pos": 6, "before": "就是那種", "from": "瘤皮物質", "to": "流痞無恥", "after": "，", "source": "git:bc19257"}
 {"start": 2431.16, "pos": 6, "before": "話我們講", "from": "瘤皮物質", "to": "流痞無恥", "after": "，", "source": "git:bc19257"}
+{"start": 2627.54, "pos": 6, "before": "本來就是", "from": "隻", "to": "只", "after": "會保護懂", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2716.5, "pos": 4, "before": "下面這個", "from": "古埃", "to": "股癌", "after": "EPE7", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2864.85, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2869.83, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託VT", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}

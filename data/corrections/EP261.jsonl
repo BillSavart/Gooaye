@@ -1,3 +1,7 @@
+{"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 9.8, "pos": 17, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 17.28, "pos": 17, "before": "交給森歐", "from": "里昂", "to": "黎漾", "after": "淨平衡茶", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 84.6, "pos": 6, "before": "請到森歐", "from": "里昂", "to": "黎漾", "after": "的官網購", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 397.82, "pos": 6, "before": "如果你的", "from": "OPR", "to": "OP", "after": "很大就是", "source": "git:bc19257"}
 {"start": 412.64, "pos": 5, "before": "之前去空", "from": "Helion", "to": "Hyliion", "after": "就是那個", "source": "git:bc19257"}
 {"start": 491.28, "pos": 18, "before": "2會有烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
@@ -15,6 +19,7 @@
 {"start": 1495.92, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股有兩三", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1692.52, "pos": 8, "before": "20%的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 2173.16, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "吃飽睡飽", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2180.8, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號留好幾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2209.16, "pos": 10, "before": "ack ", "from": "Age", "to": "Edge", "after": ",", "source": "git:bc19257"}
 {"start": 2213.3, "pos": 10, "before": "ack ", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 2306.2, "pos": 11, "before": "健康平安", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -33,6 +38,7 @@
 {"start": 2863.59, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "無私的分", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2873.49, "pos": 12, "before": "長線的大", "from": "全職", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2880.35, "pos": 18, "before": "就是隻做", "from": "臺子旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 2880.35, "pos": 16, "before": "歐洲就是", "from": "隻", "to": "只", "after": "做台指期", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2884.47, "pos": 2, "before": "因為", "from": "臺子旗", "to": "台指期", "after": "有夜盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2924.71, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2925.15, "pos": 4, "before": "小弟我跟", "from": "愛", "to": "癌", "after": "大年齡相", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

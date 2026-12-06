@@ -10,6 +10,7 @@
 {"start": 318.87, "pos": 5, "before": "是這個有", "from": "褲", "to": "庫", "after": "沒財嘛，", "source": "git:a4277a0"}
 {"start": 321.41, "pos": 5, "before": "是有財沒", "from": "褲", "to": "庫", "after": "嘛，", "source": "git:a4277a0"}
 {"start": 459.21, "pos": 7, "before": "時間在滑", "from": "fretz", "to": "Threads", "after": ",", "source": "git:a4277a0"}
+{"start": 651.61, "pos": 3, "before": "就像是", "from": "Jerry", "to": "Jordan", "after": " Pet", "source": "review", "note": "tier1b: Jordan Peterson"}
 {"start": 709.64, "pos": 9, "before": "想要去做", "from": "臺子", "to": "台指", "after": "期，", "source": "git:a4277a0"}
 {"start": 712.42, "pos": 7, "before": "想要去做", "from": "臺子", "to": "台指", "after": "期，", "source": "git:a4277a0"}
 {"start": 715.46, "pos": 6, "before": "什麼要做", "from": "臺子", "to": "台指", "after": "期呢？", "source": "git:a4277a0"}
@@ -27,6 +28,7 @@
 {"start": 2233.18, "pos": 2, "before": "請問", "from": "矮", "to": "癌", "after": "大我該怎", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2289.58, "pos": 11, "before": "我早日在", "from": "風", "to": "楓", "after": "之谷懷舊", "source": "git:a4277a0"}
 {"start": 2565.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2567.24, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號私立商", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2574.3, "pos": 3, "before": "那請問", "from": "挨", "to": "癌", "after": "大如何建", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2578.98, "pos": 2, "before": "以及", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2605.2, "pos": 7, "before": "二個就是", "from": "未", "to": "維", "after": "納測試，", "source": "git:a4277a0"}

@@ -15,11 +15,14 @@
 {"start": 1461.2, "pos": 11, "before": "惠的什麼", "from": "陽", "to": "揚", "after": "明光，", "source": "qwen:qwen/qwen3.8-27b", "note": "陽明光→揚明光"}
 {"start": 1462.92, "pos": 0, "before": "", "from": "預警", "to": "玉晶", "after": "光，", "source": "qwen:qwen/qwen3.8-27b", "note": "預警光→玉晶光"}
 {"start": 1580.84, "pos": 8, "before": "微軟安卓", "from": "載", "to": "仔", "after": "來測試留", "source": "git:bc19257"}
+{"start": 1605.08, "pos": 2, "before": "投資", "from": "賬", "to": "帳", "after": "戶價值創", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1613.0, "pos": 6, "before": "老婆生日", "from": "掛", "to": "括", "after": "號6月1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1656.18, "pos": 3, "before": "那請問", "from": "挨", "to": "癌", "after": "大想要當", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1663.66, "pos": 3, "before": "他就說", "from": "挨", "to": "癌", "after": "大可以辦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1665.78, "pos": 2, "before": "想當", "from": "挨", "to": "癌", "after": "大營業員", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1667.4, "pos": 3, "before": "可以把", "from": "挨", "to": "癌", "after": "大弄到高", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1669.86, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1689.52, "pos": 7, "before": "新開期貨", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1783.3, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "唸叨，", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1784.16, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家大小", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1935.96, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
@@ -37,6 +40,7 @@
 {"start": 2507.62, "pos": 1, "before": "聽", "from": "Ida", "to": "癌大", "after": "講話常有", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2513.72, "pos": 2, "before": "預祝", "from": "Ida", "to": "癌大", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2516.22, "pos": 2, "before": "也請", "from": "Ida", "to": "癌大", "after": "跟我兒開", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2517.96, "pos": 2, "before": "小三", "from": "掛", "to": "括", "after": "號小學三", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2840.28, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大大諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2843.1, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2855.78, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

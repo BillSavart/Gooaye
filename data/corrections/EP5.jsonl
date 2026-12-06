@@ -7,5 +7,8 @@
 {"start": 870.09, "pos": 19, "before": "灣設廠的", "from": "脖子", "to": "博智", "after": "，你看它", "source": "llm:qwen/qwen3.8-27b", "note": "脖子→博智 (company)"}
 {"start": 905.76, "pos": 12, "before": "就來分享", "from": "喬", "to": "橋", "after": "水基金的", "source": "qwen:qwen/qwen3.8-27b", "note": "喬水→橋水"}
 {"start": 913.02, "pos": 1, "before": "那", "from": "喬", "to": "橋", "after": "水基金呢", "source": "qwen:qwen/qwen3.8-27b", "note": "喬水→橋水"}
+{"start": 1069.22, "pos": 0, "before": "", "from": "在那種民主自由的國家，你根本無法相信這種超級極權的國家。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1077.32, "pos": 0, "before": "", "from": "那當然目前在疫情持續的發展呢，像比方說義大利，他也封了幾個鎮嘛。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1191.76, "pos": 2, "before": "所以", "from": "Darryl", "to": "Dalio", "after": "給大家的", "source": "git:bc19257"}
 {"start": 1611.52, "pos": 4, "before": "被多空雙", "from": "八", "to": "巴", "after": "", "source": "git:bc19257"}
+{"start": 1638.03, "pos": 6, "before": "讚我們的", "from": "谷愛", "to": "股癌", "after": "粉絲專頁", "source": "review", "note": "tier1a: show name"}

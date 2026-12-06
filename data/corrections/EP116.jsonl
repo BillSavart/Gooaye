@@ -9,6 +9,7 @@
 {"start": 888.53, "pos": 1, "before": "講", "from": "找蟹", "to": "早洩", "after": "，", "source": "git:bc19257"}
 {"start": 891.67, "pos": 14, "before": "他是一個", "from": "找蟹", "to": "早洩", "after": "仔，", "source": "git:bc19257"}
 {"start": 937.93, "pos": 13, "before": "證明瞭他", "from": "找蟹", "to": "早洩", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
+{"start": 937.93, "pos": 11, "before": "來也證明", "from": "瞭", "to": "了", "after": "他早洩，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 940.25, "pos": 13, "before": "有可能會", "from": "找蟹", "to": "早洩", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
 {"start": 941.87, "pos": 4, "before": "那後來就", "from": "找蟹", "to": "早洩", "after": "了，", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
 {"start": 960.24, "pos": 3, "before": "幹他又", "from": "找蟹", "to": "早洩", "after": "了，", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
@@ -30,6 +31,8 @@
 {"start": 1582.3, "pos": 0, "before": "", "from": "骨骸", "to": "股癌", "after": "沉淺短短", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1594.64, "pos": 8, "before": "固定會聽", "from": "骨骸", "to": "股癌", "after": "M觀點投", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1632.52, "pos": 2, "before": "PS", "from": "挨", "to": "癌", "after": "大的語速", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1844.55, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有要", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1872.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號百差果", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2096.99, "pos": 3, "before": "想請問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2141.19, "pos": 7, "before": "煮飯邊聽", "from": "古埃", "to": "股癌", "after": "的人妻，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2144.71, "pos": 4, "before": "他說推推", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -37,6 +40,7 @@
 {"start": 2155.37, "pos": 3, "before": "想詢問", "from": "古埃", "to": "股癌", "after": "會推薦買", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2204.67, "pos": 3, "before": "常常聽", "from": "古埃", "to": "股癌", "after": "大說不要", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2214.35, "pos": 2, "before": "美德", "from": "一", "to": "醫", "after": "4.35", "source": "qwen:qwen/qwen3.8-27b", "note": "美德一→美德醫"}
+{"start": 2224.45, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號開盤第", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2227.31, "pos": 3, "before": "你美德", "from": "一", "to": "醫", "after": "買4.3", "source": "qwen:qwen/qwen3.8-27b", "note": "美德一→美德醫"}
 {"start": 2275.47, "pos": 7, "before": "覺得美德", "from": "一", "to": "醫", "after": "要怎麼講", "source": "qwen:qwen/qwen3.8-27b", "note": "美德一→美德醫"}
 {"start": 2281.27, "pos": 7, "before": "得到美德", "from": "一", "to": "醫", "after": "的英文l", "source": "qwen:qwen/qwen3.8-27b", "note": "美德一→美德醫"}

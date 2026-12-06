@@ -1,5 +1,8 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂Sahoria", "to": "黎漾 SAHOLEA", "after": "贊助。", "source": "git:bc19257"}
+{"start": 4.12, "pos": 8, "before": "選擇森歐", "from": "里昂", "to": "黎漾", "after": "天氣開始", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 4.12, "pos": 57, "before": "快讓森歐", "from": "里昂", "to": "黎漾", "after": "淨平衡幫", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 14.56, "pos": 55, "before": "方溫和無", "from": "細菱", "to": "矽靈", "after": "，無人工", "source": "git:bc19257"}
+{"start": 14.56, "pos": 9, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "橫掃各項", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 72.56, "pos": 11, "before": "網去輸入", "from": "古來", "to": "股癌", "after": "專屬的折", "source": "git:bc19257"}
 {"start": 333.64, "pos": 4, "before": "身為一個", "from": "junko", "to": "Jungle", "after": ",", "source": "git:bc19257"}
 {"start": 366.0, "pos": 2, "before": "什麼", "from": "補丁中", "to": "普丁丟", "after": "核彈之類", "source": "git:bc19257"}
@@ -13,6 +16,7 @@
 {"start": 904.06, "pos": 3, "before": "擼一點", "from": "破", "to": "波", "after": "動率，", "source": "git:bc19257"}
 {"start": 916.08, "pos": 4, "before": "然後債券", "from": "持續", "to": "殖利", "after": "率往上升", "source": "git:bc19257"}
 {"start": 995.95, "pos": 3, "before": "就是把", "from": "妙孽", "to": "妖鎳", "after": "的流動性", "source": "git:bc19257"}
+{"start": 1022.91, "pos": 3, "before": "就是蓄", "from": "宏", "to": "洪", "after": "池的機制", "source": "review", "note": "tier1b: flood retention basin"}
 {"start": 1060.97, "pos": 3, "before": "是我在", "from": "蓬勃", "to": "彭博  ", "after": "分析師的", "source": "git:bc19257"}
 {"start": 1095.01, "pos": 13, "before": "到那個妖", "from": "孽", "to": "鎳", "after": "事件，", "source": "git:bc19257"}
 {"start": 1163.65, "pos": 6, "before": "這個金屬", "from": "價格", "to": "交易", "after": "所協調好", "source": "git:bc19257"}
@@ -23,7 +27,9 @@
 {"start": 1816.84, "pos": 3, "before": "也謝謝", "from": "愛", "to": "癌", "after": "大分享書", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1822.68, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1824.88, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "乾你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1824.88, "pos": 5, "before": "hoco", "from": "乾", "to": "幹", "after": "你娘，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1836.26, "pos": 3, "before": "那感謝", "from": "愛", "to": "癌", "after": "大一直替", "source": "git:bc19257"}
+{"start": 1854.68, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號想法比", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1898.62, "pos": 4, "before": "那我知道", "from": "Aida", "to": "癌大", "after": "推崇新勇", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1905.64, "pos": 5, "before": "問如果是", "from": "Aida", "to": "癌大", "after": "會怎麼解", "source": "git:bc19257"}
 {"start": 1907.94, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "git:bc19257"}
@@ -31,6 +37,7 @@
 {"start": 1908.8, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "git:bc19257"}
 {"start": 2233.3, "pos": 13, "before": "隊總教練", "from": "PO PO", "to": "Popovich", "after": "的一個小", "source": "git:bc19257"}
 {"start": 2285.96, "pos": 7, "before": "你今天是", "from": "彪晃", "to": "Bill Hwang", "after": "這一種，", "source": "git:bc19257"}
+{"start": 2373.72, "pos": 14, "before": "通事業群", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2382.14, "pos": 6, "before": "是要請問", "from": "AIDA", "to": "癌大", "after": "的看法，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2393.44, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2394.74, "pos": 4, "before": "最後祝福", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}

@@ -1,11 +1,13 @@
 {"start": 26.28, "pos": 14, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:bc19257"}
 {"start": 37.26, "pos": 20, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 37.26, "pos": 44, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，購買兩", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 37.26, "pos": 36, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 243.84, "pos": 4, "before": "我放小鬼", "from": "谷", "to": "股", "after": "，那我也", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 243.84, "pos": 39, "before": "期，我放", "from": "臺子", "to": "台指", "after": "期。", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 臺子期→台指期; 鬼谷→鬼股"}
 {"start": 250.02, "pos": 19, "before": "導體期跟", "from": "臺子", "to": "台指", "after": "期還是帶", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 383.46, "pos": 1, "before": "玩", "from": "星", "to": "鈊", "after": "象玩上一", "source": "qwen:qwen/qwen3.8-27b", "note": "星象→鈊象"}
 {"start": 443.72, "pos": 10, "before": "分享什麼", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 494.16, "pos": 3, "before": "它就是", "from": "隻", "to": "只", "after": "會一路往", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 524.1, "pos": 0, "before": "", "from": "紅", "to": "鴻", "after": "海搶下九", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 528.0, "pos": 13, "before": "100佔", "from": "紅", "to": "鴻", "after": "海約六成", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 532.86, "pos": 5, "before": "100是", "from": "偽", "to": "緯", "after": "創為主，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -44,9 +46,11 @@
 {"start": 1805.92, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好久不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1818.68, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1848.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大平常會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2277.97, "pos": 3, "before": "在低點", "from": "掛", "to": "括", "after": "號130", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2282.57, "pos": 6, "before": "心壓到華", "from": "服", "to": "孚", "after": "就一路3", "source": "qwen:qwen/qwen3.8-27b", "note": "華服→華孚"}
 {"start": 2290.65, "pos": 3, "before": "也希望", "from": "秋口", "to": "Choco", "after": "不要亂叫", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2292.49, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大事事順", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2296.19, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號蔬食永", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2298.63, "pos": 5, "before": "個壓到華", "from": "服", "to": "孚", "after": "的蠻爽的", "source": "qwen:qwen/qwen3.8-27b", "note": "華服→華孚"}
 {"start": 2300.39, "pos": 1, "before": "華", "from": "服", "to": "孚", "after": "就是等那", "source": "qwen:qwen/qwen3.8-27b", "note": "華服→華孚"}
 {"start": 2383.58, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": " Cor", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

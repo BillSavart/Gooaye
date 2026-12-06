@@ -1,5 +1,7 @@
 {"start": 65.7, "pos": 6, "before": "也提供給", "from": "骨牌", "to": "股癌", "after": "聽眾專屬", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 65.7, "pos": 19, "before": "優惠碼，", "from": "GOOAY190", "to": "GOOAYE90", "after": "給粉絲。", "source": "llm:qwen/qwen3.8-27b", "note": "GOOAY190→GOOAYE90 (term)"}
+{"start": 411.22, "pos": 14, "before": "的董事會", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 517.48, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "媽的我們", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 836.54, "pos": 0, "before": "", "from": "Longshore", "to": "Long-Short", "after": "的一個配", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore的→Long-Short的"}
 {"start": 857.7, "pos": 7, "before": "去做一個", "from": "Longshore", "to": "Long-Short", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore的→Long-Short的"}
 {"start": 877.06, "pos": 6, "before": "知道這個", "from": "Longshore", "to": "Long/Short", "after": "部位", "source": "git:bc19257"}
@@ -12,6 +14,7 @@
 {"start": 1537.59, "pos": 11, "before": "些所謂的", "from": "基歐", "to": "績優", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "基歐→績優; 基歐股→績優股"}
 {"start": 1543.03, "pos": 2, "before": "有些", "from": "基歐", "to": "績優", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "基歐→績優; 基歐股→績優股"}
 {"start": 1545.25, "pos": 3, "before": "那個深", "from": "股", "to": "V", "after": "在那邊", "source": "git:bc19257"}
+{"start": 1651.77, "pos": 5, "before": "都是把對", "from": "賬", "to": "帳", "after": "單丟出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1678.61, "pos": 0, "before": "", "from": "易於三次", "to": "一魚三吃", "after": "", "source": "git:bc19257"}
 {"start": 1963.45, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "行賠銷購", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1970.57, "pos": 3, "before": "三重謝", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
@@ -27,6 +30,7 @@
 {"start": 2257.59, "pos": 0, "before": "", "from": "翔", "to": "祥", "after": "碩", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 2318.45, "pos": 2, "before": "想請", "from": "來", "to": "癌", "after": "大家祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2331.21, "pos": 4, "before": "那也祝福", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2399.27, "pos": 4, "before": "開一個小", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2567.01, "pos": 7, "before": "人裝在中", "from": "部縱", "to": "空柱", "after": "裡面", "source": "git:bc19257"}
 {"start": 2701.29, "pos": 4, "before": "另外想問", "from": "海", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2769.83, "pos": 3, "before": "小朋友", "from": "打上", "to": "大概是", "after": "0.02", "source": "git:bc19257"}
@@ -37,3 +41,6 @@
 {"start": 2870.65, "pos": 2, "before": "想起", "from": "艾", "to": "癌", "after": "大幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2878.01, "pos": 2, "before": "祝福", "from": "艾", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2957.99, "pos": 5, "before": "LTR ", "from": "VYN1", "to": "VYNE", "after": " IZE", "source": "git:bc19257"}
+{"start": 2961.21, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號現在的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3052.99, "pos": 9, "before": "的持股一", "from": "箭", "to": "鍵", "after": "清倉", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 3057.01, "pos": 2, "before": "那這", "from": "裡是明鏡", "to": "集節目就到這邊", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery (MingJing hallucination)"}

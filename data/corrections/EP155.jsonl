@@ -37,6 +37,7 @@
 {"start": 2100.93, "pos": 7, "before": "好因為聽", "from": "古埃", "to": "股癌", "after": "相對的不", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2120.66, "pos": 2, "before": "感謝", "from": "古埃", "to": "股癌", "after": "祝何家安", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2174.86, "pos": 7, "before": "完全的否", "from": "決，", "to": "", "after": "", "source": "git:bc19257"}
+{"start": 2290.62, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "會講，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2324.3, "pos": 6, "before": "股癌要賣", "from": "出", "to": "書", "after": "賺錢啊，", "source": "git:bc19257"}
 {"start": 2325.9, "pos": 3, "before": "幹他賣", "from": "出", "to": "書", "after": "賺的錢他", "source": "git:bc19257"}
 {"start": 2382.6, "pos": 1, "before": "二", "from": "級", "to": "極", "after": "體的東西", "source": "git:bc19257"}

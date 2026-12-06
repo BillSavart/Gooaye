@@ -11,6 +11,7 @@
 {"start": 884.4, "pos": 7, "before": "很多人去", "from": "許", "to": "噓", "after": "他", "source": "git:bc19257"}
 {"start": 902.24, "pos": 3, "before": "我有在", "from": "古來", "to": "股癌", "after": "發文講到", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 949.46, "pos": 3, "before": "或是那", "from": "Hallmarks", "to": "Howard Marks", "after": "", "source": "git:bc19257"}
+{"start": 1062.58, "pos": 13, "before": "義的社會", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1099.82, "pos": 2, "before": "相信", "from": "Hallmark", "to": "Howard Marks", "after": "這樣的說", "source": "git:bc19257"}
 {"start": 1103.44, "pos": 2, "before": "無節", "from": "超市", "to": "操式", "after": "的做法", "source": "git:bc19257"}
 {"start": 1235.35, "pos": 9, "before": "TI就是", "from": "吸的", "to": "西德州", "after": "原油又大", "source": "git:bc19257"}

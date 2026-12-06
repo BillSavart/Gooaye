@@ -11,6 +11,7 @@
 {"start": 1375.52, "pos": 8, "before": "以前聽到", "from": "Dracomere", "to": "Stanley Druckenmiller", "after": "這個說法", "source": "git:bc19257"}
 {"start": 1583.22, "pos": 2, "before": "然後", "from": "Marvel", "to": "Marvell", "after": "嘛，", "source": "git:bc19257"}
 {"start": 1597.42, "pos": 1, "before": "那", "from": "Marvel", "to": "Marvell", "after": "可能就是", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1805.86, "pos": 10, "before": "看我的對", "from": "賬", "to": "帳", "after": "單去做檢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1969.69, "pos": 5, "before": "覺得那個", "from": "Jack Miller", "to": "Druckenmiller", "after": "講的，", "source": "git:bc19257"}
 {"start": 1994.15, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2001.37, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -30,8 +31,10 @@
 {"start": 2346.38, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2529.97, "pos": 6, "before": "蘇媽還是", "from": "Jostinger", "to": "Gelsinger", "after": "？", "source": "git:bc19257"}
 {"start": 2605.52, "pos": 9, "before": "PU是用", "from": "EcoStream", "to": "Eagle Stream", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EcoStream→Eagle Stream (term)"}
+{"start": 2609.5, "pos": 3, "before": "他們的", "from": "CPUEcoStream", "to": "CPU Eagle Stream", "after": ",", "source": "review", "note": "tier1b: Intel Eagle Stream"}
 {"start": 2611.43, "pos": 13, "before": "些也是用", "from": "EcoStream", "to": "Eagle Stream", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EcoStream→Eagle Stream (term)"}
 {"start": 2621.11, "pos": 15, "before": "tel的", "from": "EcoStream", "to": "Eagle Stream", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EcoStream→Eagle Stream (term)"}
 {"start": 2691.95, "pos": 6, "before": "次講他的", "from": "PCNP", "to": "PC", "after": "不好，", "source": "git:bc19257"}
+{"start": 2745.73, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號自有錯", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2921.59, "pos": 11, "before": "在買遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2961.37, "pos": 4, "before": "現在你去", "from": "道格", "to": "大魯閣", "after": "，", "source": "git:bc19257"}

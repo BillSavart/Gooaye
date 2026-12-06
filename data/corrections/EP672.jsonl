@@ -1,4 +1,11 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 28.08, "pos": 23, "before": "的提升網", "from": "絡", "to": "路", "after": "安全保障", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 31.92, "pos": 23, "before": "用各種網", "from": "絡", "to": "路", "after": "環境去查", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 36.58, "pos": 4, "before": "但公共網", "from": "絡", "to": "路", "after": "在安全性", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 39.3, "pos": 20, "before": "助加密網", "from": "絡", "to": "路", "after": "連線，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 42.2, "pos": 23, "before": "或是登錄", "from": "賬", "to": "帳", "after": "號去處理", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 67.08, "pos": 2, "before": "一個", "from": "賬", "to": "帳", "after": "號最多可", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 72.06, "pos": 13, "before": "欄的專屬", "from": "鏈接", "to": "連結", "after": "Nord", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 196.22, "pos": 18, "before": "個喜劇劇", "from": "", "to": "團", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "喜劇劇→喜劇劇團 (term)"}
 {"start": 207.54, "pos": 5, "before": "就可能就", "from": "寫專業", "to": "先賺一", "after": "筆，", "source": "llm:qwen/qwen3.8-27b", "note": "寫專業筆→先賺一筆 (term)"}
 {"start": 313.0, "pos": 0, "before": "", "from": "蠶", "to": "蟬", "after": "算是蟲嗎", "source": "git:d43172a"}
@@ -18,8 +25,10 @@
 {"start": 991.96, "pos": 14, "before": "r或者說", "from": "MostFed", "to": "MOSFET", "after": "這邊的一", "source": "qwen:qwen/qwen3.8-27b", "note": "MostFed→MOSFET"}
 {"start": 1060.36, "pos": 11, "before": "意到說在", "from": "Pimic", "to": "PMIC", "after": "或者說M", "source": "qwen:qwen/qwen3.8-27b", "note": "Pimic→PMIC"}
 {"start": 1120.99, "pos": 9, "before": "較偏向是", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
+{"start": 1141.25, "pos": 7, "before": "論被動軟", "from": "件", "to": "體", "after": "的時候都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1147.83, "pos": 12, "before": "觀察它的", "from": "駕", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1149.45, "pos": 5, "before": "般就是說", "from": "駕", "to": "稼", "after": "動率只要", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1180.01, "pos": 11, "before": "有時候是", "from": "隻", "to": "只", "after": "會落在，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1214.35, "pos": 10, "before": "的像什麼", "from": "世南圍", "to": "士蘭微", "after": "、華倫圍", "source": "llm:qwen/qwen3.8-27b", "note": "世南圍→士蘭微 (company); 華倫圍→華潤微 (company)"}
 {"start": 1214.35, "pos": 15, "before": "蘭微、華", "from": "倫圍", "to": "潤微", "after": "之類的，", "source": "llm:qwen/qwen3.8-27b", "note": "世南圍→士蘭微 (company); 華倫圍→華潤微 (company)"}
 {"start": 1260.41, "pos": 8, "before": "自己在追", "from": "Vichay", "to": "Vishay", "after": "的話，", "source": "git:d43172a"}
@@ -35,12 +44,14 @@
 {"start": 1856.18, "pos": 11, "before": "門在做生", "from": "計", "to": "技", "after": "股的朋友", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
 {"start": 1872.58, "pos": 10, "before": "說每個生", "from": "計", "to": "技", "after": "股都是這", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
 {"start": 1910.14, "pos": 1, "before": "生", "from": "計", "to": "技", "after": "就是沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
+{"start": 1969.97, "pos": 12, "before": "仁勳的報", "from": "道", "to": "導", "after": "才知道，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2334.02, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2376.1, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大端午佳", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2377.58, "pos": 7, "before": "數有聽到", "from": "挨", "to": "癌", "after": "大表示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2387.82, "pos": 3, "before": "想詢問", "from": "挨", "to": "癌", "after": "大對這類", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2390.48, "pos": 5, "before": "謝祝週末", "from": "挨", "to": "癌", "after": "大全家順", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2408.06, "pos": 13, "before": "日股在做", "from": "脅迫", "to": "諧波", "after": "減速器的", "source": "git:d43172a"}
+{"start": 2658.16, "pos": 10, "before": "能會在網", "from": "絡", "to": "路", "after": "上去炒說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2835.1, "pos": 5, "before": "覺得就是", "from": "Marvel", "to": "Marvell", "after": "吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2836.16, "pos": 4, "before": "因為本來", "from": "Marvel", "to": "Marvell", "after": "我回去我", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2840.42, "pos": 3, "before": "其實在", "from": "Marvel", "to": "Marvell", "after": "我掌握的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}

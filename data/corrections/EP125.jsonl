@@ -11,6 +11,7 @@
 {"start": 1482.54, "pos": 2, "before": "好像", "from": "地", "to": "帝", "after": "寶跟TV", "source": "git:bc19257"}
 {"start": 1482.54, "pos": 5, "before": "像帝寶跟", "from": "TVC", "to": "堤維西", "after": ",", "source": "git:bc19257"}
 {"start": 1487.24, "pos": 1, "before": "像", "from": "宏", "to": "鴻", "after": "準，", "source": "git:bc19257"}
+{"start": 1496.12, "pos": 3, "before": "他不是", "from": "隻", "to": "只", "after": "會做一個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1739.38, "pos": 1, "before": "劉", "from": "洋", "to": "揚", "after": "偉是想說", "source": "git:bc19257"}
 {"start": 1838.07, "pos": 3, "before": "講他是", "from": "勞保", "to": "老鴇", "after": "好像不太", "source": "git:bc19257"}
 {"start": 1839.53, "pos": 7, "before": "就只想到", "from": "勞保", "to": "老鴇", "after": "這個詞，", "source": "git:bc19257"}
@@ -18,6 +19,7 @@
 {"start": 1870.63, "pos": 3, "before": "若使用", "from": "Intel ", "to": "", "after": "Inte", "source": "git:bc19257"}
 {"start": 2027.47, "pos": 3, "before": "不管是", "from": "新", "to": "興", "after": "櫃價格，", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 2096.74, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "怎麼看台", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2130.74, "pos": 12, "before": "粉前來報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2205.82, "pos": 2, "before": "還請", "from": "挨", "to": "癌", "after": "大賜教，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2318.04, "pos": 7, "before": "開價都開", "from": "10", "to": "實", "after": "價登錄最", "source": "git:bc19257"}
 {"start": 2380.36, "pos": 5, "before": "要讓我買", "from": "私家燈籠", "to": "實價登錄", "after": "最高點，", "source": "git:bc19257"}

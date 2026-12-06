@@ -1,6 +1,10 @@
 {"start": 12.26, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat"}
 {"start": 15.94, "pos": 22, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 60.8, "pos": 10, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 537.35, "pos": 18, "before": "ons ", "from": "Jimbar", "to": "Jimbaran", "after": "，或者說", "source": "review", "note": "tier1c: Four Seasons Jimbaran"}
+{"start": 537.35, "pos": 60, "before": "ons ", "from": "Jimbar", "to": "Jimbaran", "after": "，他是一", "source": "review", "note": "tier1c: Four Seasons Jimbaran"}
 {"start": 770.73, "pos": 10, "before": "是有網站", "from": "PCOM.NET", "to": "PConline", "after": "，他是有", "source": "llm:qwen/qwen3.8-27b", "note": "PCOM.NET→PConline (company)"}
+{"start": 872.55, "pos": 13, "before": "來越聰明", "from": "瞭", "to": "了", "after": "，發現說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 939.15, "pos": 0, "before": "", "from": "Extra", "to": "Astro", "after": " Bot", "source": "git:bc19257"}
 {"start": 975.71, "pos": 8, "before": "戲他是由", "from": "Fireworks", "to": "Firewalk", "after": " Stu", "source": "git:bc19257"}
 {"start": 1496.79, "pos": 6, "before": "rry,", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
@@ -30,6 +34,7 @@
 {"start": 1980.54, "pos": 12, "before": "生日，請", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1980.54, "pos": 32, "before": "樂，也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1991.46, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大唸我，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1991.46, "pos": 5, "before": "大唸我，", "from": "掛", "to": "括", "after": "號淋浴展", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1993.46, "pos": 24, "before": "，還想請", "from": "愛", "to": "癌", "after": "大幫我用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2012.36, "pos": 4, "before": "謝謝讚嘆", "from": "愛", "to": "癌", "after": "大，不是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2281.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -41,7 +46,9 @@
 {"start": 2471.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大個性跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2482.1, "pos": 2, "before": "吹吹", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2499.48, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2690.66, "pos": 3, "before": "癌寶報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2691.5, "pos": 2, "before": "推薦", "from": "MADC", "to": "癌大", "after": "", "source": "git:bc19257"}
 {"start": 2692.32, "pos": 2, "before": "一個", "from": "", "to": " ", "after": "YT頻道", "source": "git:bc19257"}
 {"start": 2692.32, "pos": 5, "before": "個 YT", "from": "", "to": " ", "after": "頻道", "source": "git:bc19257"}
 {"start": 2721.64, "pos": 4, "before": "他有在聽", "from": "古", "to": "股", "after": "癌", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2753.5, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號中心法", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

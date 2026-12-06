@@ -31,6 +31,10 @@
 {"start": 2264.81, "pos": 3, "before": "各種生", "from": "計", "to": "技", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
 {"start": 2280.65, "pos": 5, "before": "眾問我生", "from": "計", "to": "技", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
 {"start": 2476.29, "pos": 2, "before": "知道", "from": "谷愛", "to": "股癌", "after": "頻道", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
+{"start": 2649.68, "pos": 3, "before": "就是他", "from": "掛", "to": "括", "after": "號叫我不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2664.6, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大指點", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2665.62, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2688.84, "pos": 0, "before": "", "from": "社評", "to": "射頻", "after": "相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
+{"start": 2819.84, "pos": 1, "before": "天", "from": "傳", "to": "賺", "after": "法師是怎", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2850.86, "pos": 11, "before": "能賣掉天", "from": "傳", "to": "賺", "after": "法師", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2855.54, "pos": 2, "before": "那天", "from": "傳", "to": "賺", "after": "法師不知", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

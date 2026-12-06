@@ -25,6 +25,8 @@
 {"start": 1930.26, "pos": 5, "before": "在旁邊當", "from": "知", "to": "汁", "after": "男多聽，", "source": "review", "note": "股癌經典用語「汁男」"}
 {"start": 1958.34, "pos": 4, "before": "恐怕只有", "from": "AIDA", "to": "癌大", "after": "能辦得到", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1963.6, "pos": 2, "before": "推薦", "from": "AIDA", "to": "癌大", "after": "可以聽看", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
+{"start": 1966.9, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號聽得懂", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1972.38, "pos": 0, "before": "", "from": "然後這個臺語的部分，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1989.82, "pos": 3, "before": "卻忘了", "from": "付", "to": "複", "after": "委託的最", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2000.1, "pos": 7, "before": "確實這個", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2003.56, "pos": 2, "before": "然後", "from": "付", "to": "複", "after": "委託的折", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
@@ -36,3 +38,4 @@
 {"start": 2245.5, "pos": 5, "before": "說五星吹", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2338.38, "pos": 5, "before": "主委提供", "from": "復國", "to": "富果", "after": "折扣碼，", "source": "qwen:qwen/qwen3.8-27b", "note": "復國→富果"}
 {"start": 2344.84, "pos": 2, "before": "看到", "from": "復國", "to": "富果", "after": "賬戶有錢", "source": "qwen:qwen/qwen3.8-27b", "note": "復國→富果"}
+{"start": 2344.84, "pos": 4, "before": "看到富果", "from": "賬", "to": "帳", "after": "戶有錢就", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

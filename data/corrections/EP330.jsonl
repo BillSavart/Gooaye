@@ -1,8 +1,12 @@
 {"start": 405.5, "pos": 9, "before": "銀行叫做", "from": "Sitcom", "to": "Silicon", "after": " Val", "source": "git:bc19257"}
+{"start": 514.51, "pos": 20, "before": "tal的", "from": "Patty Habity", "to": "Palihapitiya", "after": ",", "source": "review", "note": "tier1b: Chamath Palihapitiya"}
 {"start": 585.01, "pos": 10, "before": "AFS跟", "from": "HTML", "to": "HTM", "after": ",", "source": "git:bc19257"}
 {"start": 595.25, "pos": 8, "before": "就是它要", "from": "Hotel Maturity", "to": "HTM", "after": ",", "source": "git:bc19257"}
 {"start": 732.61, "pos": 2, "before": "他是", "from": "Pepa", "to": "PayPal", "after": " Maf", "source": "git:bc19257"}
 {"start": 905.36, "pos": 9, "before": "的銀行跟", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 912.22, "pos": 11, "before": "很多都是", "from": "賬", "to": "帳", "after": "面上虧損", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 917.92, "pos": 9, "before": "之下都是", "from": "賬", "to": "帳", "after": "面上的一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 920.2, "pos": 2, "before": "這些", "from": "賬", "to": "帳", "after": "面上的虧", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1059.58, "pos": 2, "before": "叫做", "from": "Charlie", "to": "Charles Schwab", "after": ",", "source": "git:bc19257"}
 {"start": 1076.28, "pos": 3, "before": "就是說", "from": "FTCSIB", "to": "FT、CS、IB", "after": ",", "source": "git:bc19257"}
 {"start": 1474.9, "pos": 14, "before": "一個類似", "from": "吃飯", "to": "遲緩", "after": "兒的同事", "source": "git:bc19257"}
@@ -15,6 +19,8 @@
 {"start": 1655.66, "pos": 1, "before": "謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1701.64, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1705.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大臨時起", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1724.3, "pos": 10, "before": "盤就跟著", "from": "臺", "to": "台", "after": "積繼續破", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1727.52, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號202", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1729.98, "pos": 11, "before": "用蠟筆小", "from": "鮮", "to": "新", "after": "的語氣祝", "source": "git:bc19257"}
 {"start": 1729.98, "pos": 5, "before": "S能不能", "from": "愛", "to": "癌", "after": "大用蠟筆", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1742.68, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}

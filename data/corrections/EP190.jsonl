@@ -4,9 +4,11 @@
 {"start": 1360.25, "pos": 2, "before": "因為", "from": "臺紙", "to": "台指", "after": "期其實就", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1377.51, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "期其實在", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1473.43, "pos": 5, "before": "是你是買", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1529.94, "pos": 12, "before": "期貨的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1618.56, "pos": 0, "before": "", "from": "揚名", "to": "陽明", "after": "萬海行情", "source": "qwen:qwen/qwen3.8-27b", "note": "揚名→陽明"}
 {"start": 1928.55, "pos": 0, "before": "", "from": "可思磨", "to": "Coxmo", "after": "", "source": "git:bc19257"}
 {"start": 1986.31, "pos": 0, "before": "", "from": "通廷", "to": "Tontine", "after": "這個", "source": "git:bc19257"}
+{"start": 2040.27, "pos": 0, "before": "", "from": "YASOBI", "to": "YOASOBI", "after": "", "source": "review", "note": "tier1c: YOASOBI"}
 {"start": 2044.97, "pos": 8, "before": "愛溫柔的", "from": "惠心", "to": "彗星", "after": "", "source": "git:bc19257"}
 {"start": 2072.01, "pos": 2, "before": "環球", "from": "金", "to": "晶", "after": "也是很不", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 2083.49, "pos": 10, "before": "在QA問", "from": "心堂", "to": "新唐", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "心堂→新唐"}
@@ -29,3 +31,6 @@
 {"start": 2255.43, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2270.71, "pos": 3, "before": "也祝福", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2300.87, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2363.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號針對台", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2391.65, "pos": 9, "before": "丟一個對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2564.29, "pos": 0, "before": "", "from": "我相信這也是很多", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}

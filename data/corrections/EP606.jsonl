@@ -1,4 +1,5 @@
 {"start": 5.44, "pos": 16, "before": "一路噴，", "from": "全職", "to": "權值", "after": "股又創高", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 172.34, "pos": 9, "before": "那種在網", "from": "絡", "to": "路", "after": "上討論區", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 282.0, "pos": 28, "before": "拿來就是", "from": "紅", "to": "鴻", "after": "準跟力旺", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
 {"start": 685.97, "pos": 14, "before": "意到像是", "from": "Tripoli", "to": "Chipotle", "after": ",", "source": "git:d43172a"}
 {"start": 871.94, "pos": 51, "before": "啊，打擊", "from": "Astralabs", "to": "Astera Labs", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Astralabs→Astera Labs"}
@@ -21,6 +22,8 @@
 {"start": 1347.24, "pos": 3, "before": "還是是", "from": "Marvel", "to": "Marvell", "after": "拿到？", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1351.58, "pos": 4, "before": "應該是在", "from": "Lchip", "to": "Alchip", "after": "這一邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 1496.91, "pos": 7, "before": "擴出來的", "from": "COAS", "to": "CoWoS", "after": "的產能，", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS; 的COAS→的CoWoS"}
+{"start": 1574.85, "pos": 3, "before": "光頭硬", "from": "件", "to": "體", "after": "跟晶圓代", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1788.93, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號台灣餐", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1830.09, "pos": 7, "before": "tus ", "from": "Coyote", "to": "Kaiyote", "after": "。", "source": "git:d43172a"}
 {"start": 2492.59, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大你是怎", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2506.03, "pos": 2, "before": "印象", "from": "海", "to": "癌", "after": "大有經驗", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

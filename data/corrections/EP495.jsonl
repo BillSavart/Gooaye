@@ -3,11 +3,16 @@
 {"start": 208.9, "pos": 213, "before": "DR5 ", "from": "PIMIC", "to": "PMIC", "after": "的一個發", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 237.12, "pos": 8, "before": "道可能在", "from": "Aerolake", "to": "Arrow Lake", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Aerolake→Arrow Lake (term)"}
 {"start": 267.3, "pos": 3, "before": "那外加", "from": "回答", "to": "輝達", "after": "的是，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 274.66, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "會有這個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 509.32, "pos": 0, "before": "", "from": "臺子旗", "to": "台指期", "after": "還有一些", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 525.02, "pos": 15, "before": "維持一個", "from": "垃圾", "to": "拉積", "after": "盤的狀態", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 577.58, "pos": 3, "before": "然後跟", "from": "Streets", "to": "Strix", "after": " Poi", "source": "llm:qwen/qwen3.8-27b", "note": "Streets Point→Strix Point (term)"}
+{"start": 599.08, "pos": 0, "before": "", "from": "然後在CPU這邊是由發哥去代操，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1166.63, "pos": 9, "before": "家講說這", "from": "ROBOX", "to": "Roblox", "after": "是超有問", "source": "qwen:qwen/qwen3.8-27b", "note": "ROBOX→Roblox"}
 {"start": 1233.79, "pos": 6, "before": "是希望說", "from": "ROBOX", "to": "Roblox", "after": "的股票跌", "source": "qwen:qwen/qwen3.8-27b", "note": "ROBOX→Roblox"}
+{"start": 1254.01, "pos": 5, "before": "能會在網", "from": "絡", "to": "路", "after": "上遇到一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1813.12, "pos": 8, "before": "上還有黃", "from": "圓圈", "to": "仁勳", "after": "的簽名，", "source": "review", "note": "tier1b: Jensen Huang"}
+{"start": 1815.06, "pos": 5, "before": "是當然黃", "from": "圓圈", "to": "仁勳", "after": "的簽名它", "source": "review", "note": "tier1b: Jensen Huang"}
 {"start": 1898.7, "pos": 10, "before": "說一些中", "from": "細", "to": "系", "after": "的ETF", "source": "llm:qwen/qwen3.8-27b", "note": "中細→中系 (term)"}
 {"start": 2349.46, "pos": 16, "before": "個地方的", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 2355.68, "pos": 21, "before": "賣出這個", "from": "Code", "to": "Call", "after": "給你嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}

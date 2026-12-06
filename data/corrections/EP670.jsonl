@@ -14,7 +14,9 @@
 {"start": 1516.66, "pos": 19, "before": "rio ", "from": "Amodi", "to": "Amodei", "after": ",", "source": "git:d43172a"}
 {"start": 1563.58, "pos": 17, "before": "裡面那個", "from": "Polyhabity", "to": "Chamath Palihapitiya", "after": ",", "source": "git:d43172a"}
 {"start": 1693.26, "pos": 18, "before": "開始跑去", "from": "AGE", "to": "Edge", "after": "那邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
+{"start": 1952.09, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號諾亞音", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2001.9, "pos": 9, "before": "哥會喜歡", "from": "Queens Town", "to": "Queenstown", "after": "的Sky", "source": "llm:qwen/qwen3.8-27b", "note": "Queens Town→Queenstown (proper_noun)"}
+{"start": 2162.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號莫名被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2394.67, "pos": 7, "before": "開一個法", "from": "輪", "to": "人", "after": "部的戶頭", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2396.97, "pos": 5, "before": "這樣子法", "from": "輪", "to": "人", "after": "部的戶頭", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2434.23, "pos": 7, "before": "後面那個", "from": "編輯", "to": "邊際", "after": "效益會遞", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}

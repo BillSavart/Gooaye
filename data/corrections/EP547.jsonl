@@ -7,8 +7,11 @@
 {"start": 1501.65, "pos": 7, "before": "我們是會", "from": "封", "to": "風", "after": "控的傻多", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1721.25, "pos": 28, "before": "奮鬥了有", "from": "來", "to": "癌", "after": "大聲音跟", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1735.39, "pos": 3, "before": "他們把", "from": "秋口", "to": "Choco", "after": "帶去非常", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1774.99, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號就是懂", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1801.76, "pos": 10, "before": "家四口家", "from": "秋口", "to": "Choco", "after": "健康喜樂", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1808.32, "pos": 2, "before": "掛號", "from": "白衛", "to": "By the way ", "after": "書桌右上", "source": "git:a4277a0"}
+{"start": 1808.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號By ", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1979.7, "pos": 36, "before": "真正解脫", "from": "瞭", "to": "了", "after": "如果說真", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2017.61, "pos": 7, "before": "斷供美國", "from": "塑IC", "to": "ASIC", "after": "伺服器消", "source": "llm:qwen/qwen3.8-27b", "note": "塑IC→ASIC (term)"}
 {"start": 2103.07, "pos": 1, "before": "老", "from": "爾好打", "to": "二好大 ", "after": "晚上九點", "source": "git:a4277a0"}
 {"start": 2103.07, "pos": 11, "before": "九點半謝", "from": "夢", "to": "孟恭", "after": "公園集合", "source": "git:a4277a0"}
@@ -24,6 +27,7 @@
 {"start": 2697.65, "pos": 6, "before": "義大師為", "from": "做", "to": "坐", "after": "尿派發聲", "source": "git:a4277a0"}
 {"start": 2697.65, "pos": 23, "before": "已經加入", "from": "做", "to": "坐", "after": "尿派我很", "source": "git:a4277a0"}
 {"start": 2705.71, "pos": 12, "before": "過前列腺", "from": "會", "to": "", "after": "", "source": "git:a4277a0"}
+{"start": 2793.28, "pos": 9, "before": "個人認為", "from": "臺", "to": "台", "after": "積之所以", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2855.22, "pos": 21, "before": "會不會在", "from": "秋口", "to": "Choco", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2859.66, "pos": 11, "before": "錢包很大", "from": "秋口", "to": "Choco", "after": "應該吃不", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2866.96, "pos": 34, "before": "再買個龍", "from": "眼", "to": "巖", "after": "", "source": "git:a4277a0"}

@@ -11,8 +11,10 @@
 {"start": 1843.47, "pos": 3, "before": "那想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1847.43, "pos": 2, "before": "你看", "from": "AIDA", "to": "癌大", "after": "不買奢侈", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1870.35, "pos": 3, "before": "那想問", "from": "AIDA", "to": "癌大", "after": "怎麼看，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1884.47, "pos": 0, "before": "", "from": "還是要擔心生老病死，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2018.92, "pos": 6, "before": "這個遊戲", "from": "玩", "to": "王", "after": "卡之外，", "source": "git:bc19257"}
 {"start": 2265.49, "pos": 12, "before": "他說北屯", "from": "經成五", "to": "金城武", "after": "，", "source": "git:bc19257"}
+{"start": 2383.98, "pos": 0, "before": "", "from": "然後你發現大家都有遇到，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2411.6, "pos": 2, "before": "他說", "from": "挨大挨", "to": "癌大癌", "after": "大但但大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2413.79, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2453.01, "pos": 7, "before": "是說這個", "from": "揮打", "to": "輝達", "after": "的庫存太", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
@@ -29,6 +31,8 @@
 {"start": 2536.11, "pos": 10, "before": "年前介紹", "from": "骨牌", "to": "股癌", "after": "這個節目", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2550.89, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股VT3", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2555.43, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託共三", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2575.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號631", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2592.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號歐洲有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2771.96, "pos": 1, "before": "得", "from": "骨骸", "to": "股癌", "after": "的患者會", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2846.62, "pos": 9, "before": "超超上上", "from": "千", "to": "籤", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "超超上上千→超超上上籤 (term)"}
 {"start": 2955.69, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -14,6 +14,7 @@
 {"start": 1502.61, "pos": 12, "before": "們看到的", "from": "微影，微影", "to": "緯穎，緯穎", "after": "因為接了", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1636.75, "pos": 25, "before": "孟恭，聽", "from": "古埃", "to": "股癌", "after": "德孟恭，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1689.52, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好小", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1694.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號1小弟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1712.82, "pos": 20, "before": "報酬，請", "from": "愛", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1712.82, "pos": 27, "before": "示，謝謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1756.9, "pos": 34, "before": "個什麼正", "from": "惡", "to": "二", "after": "，你看我", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
@@ -23,6 +24,7 @@
 {"start": 2125.84, "pos": 12, "before": "，那請問", "from": "AIDA", "to": "癌大", "after": "有沒有這", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2125.84, "pos": 36, "before": "議嗎，祝", "from": "AIDA", "to": "癌大", "after": "一家出國", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA有→癌大有"}
 {"start": 2244.43, "pos": 19, "before": "，真的像", "from": "挨", "to": "癌", "after": "大說的，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2252.25, "pos": 5, "before": "說去年，", "from": "invidia,tesla,tsnc", "to": "NVIDIA、Tesla、TSMC", "after": "等群組熱", "source": "review", "note": "tier1c: NVIDIA/Tesla/TSMC"}
 {"start": 2311.61, "pos": 12, "before": "個基金，", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "qwen:qwen/qwen3.8-27b", "note": "Majoran→Magellan"}
 {"start": 2315.19, "pos": 0, "before": "", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "qwen:qwen/qwen3.8-27b", "note": "Majoran→Magellan"}
 {"start": 2447.4, "pos": 21, "before": "，諾亞，", "from": "秋口", "to": "Choco", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

@@ -1,4 +1,9 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂、撒歐裡亞", "to": "黎漾 Saholea", "after": "贊助。", "source": "git:bc19257"}
+{"start": 3.96, "pos": 29, "before": "交給森歐", "from": "里昂", "to": "黎漾", "after": "淨平衡茶", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 40.96, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "的茶樹洗", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 56.74, "pos": 47, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 67.46, "pos": 44, "before": "9，除了", "from": "國外", "to": "股癌", "after": "專屬優惠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 67.46, "pos": 5, "before": "齊至森歐", "from": "里昂", "to": "黎漾", "after": "的官網購", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 563.88, "pos": 12, "before": "跑去那個", "from": "Central Place", "to": "Saint-Tropez", "after": ",", "source": "git:bc19257"}
 {"start": 571.04, "pos": 32, "before": "西班牙到", "from": "馬爾貝亞", "to": "Marbella", "after": "一樣，", "source": "git:bc19257"}
 {"start": 777.46, "pos": 8, "before": "些東西在", "from": "儲", "to": "處", "after": "置股裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
@@ -35,6 +40,8 @@
 {"start": 2189.68, "pos": 3, "before": "也希望", "from": "愛", "to": "癌", "after": "大多分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2191.4, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2578.32, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2602.42, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號怕沒有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2609.06, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號留言測", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2652.13, "pos": 8, "before": "真的是如", "from": "挨", "to": "癌", "after": "大所說，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2903.89, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大貢丸人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2905.73, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -30,6 +30,7 @@
 {"start": 1886.48, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1887.02, "pos": 13, "before": "我的偶像", "from": "AIDA", "to": "癌大", "after": "拍照，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1889.58, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2205.36, "pos": 0, "before": "", "from": "Invidia", "to": "NVIDIA", "after": ",", "source": "review", "note": "tier1c: NVIDIA"}
 {"start": 2229.74, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "修羅場，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2231.88, "pos": 8, "before": "開始進入", "from": "臺子企", "to": "台指期", "after": "業修羅場", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 2239.86, "pos": 7, "before": "以吃一根", "from": "臺子", "to": "台指", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
@@ -40,5 +41,7 @@
 {"start": 2271.28, "pos": 10, "before": "部位都在", "from": "臺子企", "to": "台指期", "after": "業裡面開", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 2489.96, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2690.8, "pos": 10, "before": "for ", "from": "BraCom", "to": "Broadcom", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "BraCom→Broadcom"}
+{"start": 2841.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號X級，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2850.06, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號連4月", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2947.78, "pos": 5, "before": "要放個正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 2984.74, "pos": 9, "before": "定額在買", "from": "賤6208", "to": "進 006208", "after": "下買00", "source": "git:d43172a"}

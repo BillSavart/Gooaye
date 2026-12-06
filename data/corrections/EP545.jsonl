@@ -1,3 +1,4 @@
+{"start": 52.27, "pos": 39, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 288.25, "pos": 5, "before": "後有一個", "from": "SYST", "to": "cyst", "after": "，有一個", "source": "git:a4277a0"}
 {"start": 607.98, "pos": 2, "before": "就是", "from": "歐巴馬", "to": "OpenAI", "after": "，", "source": "git:a4277a0"}
 {"start": 608.36, "pos": 7, "before": "nAI的", "from": "GPT 4.0", "to": "GPT-4o", "after": "的一個生", "source": "git:a4277a0"}
@@ -26,11 +27,13 @@
 {"start": 2163.95, "pos": 0, "before": "", "from": "姓易", "to": "信義", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "姓易→信義"}
 {"start": 2310.61, "pos": 5, "before": "最後想請", "from": "來", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2462.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2477.28, "pos": 2, "before": "現在", "from": "臺", "to": "台", "after": "積選人都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2535.14, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2545.3, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以多說", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
 {"start": 2590.5, "pos": 6, "before": "sla ", "from": "TSL", "to": "TSLA", "after": "要付60", "source": "llm:qwen/qwen3.8-27b", "note": "TSL→TSLA (ticker)"}
 {"start": 2814.82, "pos": 2, "before": "是美", "from": "麗", "to": "利", "after": "達跟維新", "source": "qwen:qwen/qwen3.8-27b", "note": "美麗達→美利達"}
 {"start": 2814.82, "pos": 5, "before": "美利達跟", "from": "維新", "to": "微星", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "維新→微星; 美麗達→美利達"}
+{"start": 2825.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不看臉", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2864.18, "pos": 3, "before": "想請問", "from": "古來", "to": "股癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2879.6, "pos": 0, "before": "", "from": "儲", "to": "處", "after": "置股跟跌", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 2886.98, "pos": 5, "before": "邊有一些", "from": "儲", "to": "處", "after": "置股魔人", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}

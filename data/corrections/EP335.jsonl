@@ -1,4 +1,5 @@
 {"start": 1651.95, "pos": 5, "before": "群聯的潘", "from": "建", "to": "健", "after": "成，", "source": "git:bc19257"}
+{"start": 2010.8, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我們小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2098.58, "pos": 10, "before": "一代就是", "from": "Epic", "to": "EPYC", "after": " Gen", "source": "git:bc19257"}
 {"start": 2259.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "直白的分", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2266.52, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "怎麼看長", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -9,6 +10,7 @@
 {"start": 2647.68, "pos": 4, "before": "出現很多", "from": "受", "to": "壽", "after": "險保單解", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2866.8, "pos": 3, "before": "可以請", "from": "海", "to": "癌", "after": "大學一下", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2874.8, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2909.94, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號本金1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2911.04, "pos": 6, "before": "貨同時打", "from": "夾折跟建設", "to": "嘉澤跟健策", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夾折→嘉澤; 建設→健策"}
 {"start": 2968.88, "pos": 3, "before": "建設跟", "from": "佳", "to": "嘉", "after": "澤，", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 佳澤，→嘉澤，"}
 {"start": 2968.88, "pos": 0, "before": "", "from": "建設", "to": "健策", "after": "跟嘉澤，", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤; 佳澤，→嘉澤，; 建設→健策"}

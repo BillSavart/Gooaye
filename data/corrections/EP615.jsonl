@@ -21,6 +21,7 @@
 {"start": 1407.72, "pos": 5, "before": "一般來說", "from": "臺子旗", "to": "台指期", "after": "的槓桿", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1521.32, "pos": 0, "before": "", "from": "廚師", "to": "除濕", "after": "機", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
 {"start": 1595.12, "pos": 11, "before": "又要去做", "from": "emip", "to": "EMIB", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "emip→EMIB"}
+{"start": 1664.64, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號推", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1924.64, "pos": 1, "before": "家", "from": "燈", "to": "登", "after": "漲停預備", "source": "qwen:qwen/qwen3.8-27b", "note": "家燈→家登"}
 {"start": 1949.59, "pos": 5, "before": "先會講家", "from": "燈", "to": "登", "after": "漲停預備", "source": "qwen:qwen/qwen3.8-27b", "note": "家燈→家登"}
 {"start": 1951.93, "pos": 3, "before": "因為家", "from": "燈", "to": "登", "after": "不是那種", "source": "qwen:qwen/qwen3.8-27b", "note": "家燈→家登"}
@@ -31,8 +32,10 @@
 {"start": 2484.23, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大小粉絲", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2484.87, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2506.87, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2514.01, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2514.33, "pos": 5, "before": "然說是正", "from": "額", "to": "二", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2526.35, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2527.05, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2541.11, "pos": 9, "before": "說這個正", "from": "額", "to": "二", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2543.09, "pos": 5, "before": "樣就是正", "from": "額", "to": "二", "after": "像過去的", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2565.19, "pos": 7, "before": "有在買正", "from": "額", "to": "二", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}

@@ -10,6 +10,7 @@
 {"start": 865.71, "pos": 8, "before": " CFE", "from": "", "to": " ", "after": "電子數，", "source": "git:d43172a"}
 {"start": 865.71, "pos": 11, "before": "E 電子", "from": "數", "to": "束", "after": "，", "source": "git:d43172a"}
 {"start": 867.35, "pos": 4, "before": "這也算是", "from": "硬", "to": "應", "after": "材的在檢", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
+{"start": 875.27, "pos": 8, "before": "ass ", "from": "Subtrates", "to": "Substrates", "after": ",", "source": "review", "note": "tier1c: Glass Substrates"}
 {"start": 909.11, "pos": 7, "before": "設備跟廠", "from": "物", "to": "務", "after": "要直接噴", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 932.27, "pos": 11, "before": "設備跟廠", "from": "物", "to": "務", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1054.17, "pos": 3, "before": "台積電", "from": "加", "to": "價", "after": "1900", "source": "llm:qwen/qwen3.8-27b", "note": "加→價 (term)"}
@@ -25,5 +26,9 @@
 {"start": 2003.86, "pos": 15, "before": "r或是說", "from": "Calfeer", "to": "Cloudflare", "after": "這樣的公", "source": "llm:qwen/qwen3.8-27b", "note": "Calfeer→Cloudflare (company)"}
 {"start": 2007.78, "pos": 1, "before": "像", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "git:d43172a"}
 {"start": 2061.86, "pos": 6, "before": "可能知道", "from": "Pantheon", "to": "Palantir", "after": "的放空報", "source": "git:d43172a"}
+{"start": 2311.2, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有要", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2315.38, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號犧牲了", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2621.94, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號女友很", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2903.19, "pos": 9, "before": "都有一些", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2939.59, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2959.13, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大讓我收", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -7,6 +7,8 @@
 {"start": 253.05, "pos": 9, "before": "使用的是", "from": "Soundown", "to": "SoundOn", "after": "，它是一", "source": "git:bc19257"}
 {"start": 256.79, "pos": 5, "before": "我上傳到", "from": "Soundown", "to": "SoundOn", "after": "之後呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Soundown→SoundOn"}
 {"start": 262.53, "pos": 63, "before": "，或是像", "from": "Soundown", "to": "SoundOn", "after": "它有自己", "source": "qwen:qwen/qwen3.8-27b", "note": "Soundown→SoundOn"}
+{"start": 588.04, "pos": 0, "before": "", "from": "所以每次出來就知道說有些人要爆掉。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 618.33, "pos": 0, "before": "", "from": "所以呢，其實那幾集就代表說我不會有任何的廣告收入，那好在其實我根本就不會有任何的廣告收入。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 865.35, "pos": 12, "before": "del ", "from": "X-Plug", "to": "X Plaid", "after": "", "source": "git:bc19257"}
 {"start": 901.23, "pos": 1, "before": "從", "from": "AD", "to": " A 地", "after": "開到BD", "source": "git:bc19257"}
 {"start": 901.23, "pos": 7, "before": " 地開到", "from": "BD", "to": " B 地", "after": "", "source": "git:bc19257"}
@@ -16,6 +18,7 @@
 {"start": 1356.21, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "git:bc19257"}
 {"start": 1360.21, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1371.79, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1380.65, "pos": 3, "before": "電話會", "from": "里", "to": "裡", "after": "面的說法", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1389.09, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1439.19, "pos": 3, "before": "他可能", "from": "Rampage", "to": "Ramp up", "after": "上去的速", "source": "git:bc19257"}
 {"start": 1514.39, "pos": 5, "before": "為他那個", "from": "roaster", "to": "Roadster", "after": "", "source": "git:bc19257"}

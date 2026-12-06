@@ -7,12 +7,15 @@
 {"start": 1414.0, "pos": 2, "before": "盈餘", "from": "值", "to": "殖", "after": "利率，這", "source": "qwen:qwen/qwen3.8-27b", "note": "值利率→殖利率"}
 {"start": 1581.76, "pos": 0, "before": "", "from": "AIDA", "to": "Ada", "after": " Lov", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1595.46, "pos": 29, "before": "目，想問", "from": "AIDA", "to": "癌大", "after": "當時離開", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1830.66, "pos": 26, "before": "年度的對", "from": "賬", "to": "帳", "after": "單拉出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2166.35, "pos": 16, "before": "車子裡面", "from": "乾", "to": "幹", "after": "你娘直接", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2194.4, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大雞一大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2196.7, "pos": 5, "before": "然印象中", "from": "挨", "to": "癌", "after": "大好像回", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2207.58, "pos": 0, "before": "", "from": "卡山著", "to": "Cassandra", "after": "說的狀況", "source": "git:bc19257"}
 {"start": 2221.02, "pos": 6, "before": "個問題是", "from": "挨", "to": "癌", "after": "大認為下", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2353.09, "pos": 12, "before": "的東西是", "from": "刺激", "to": "次級", "after": "市場的股", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 2378.39, "pos": 0, "before": "", "from": "沒", "to": "美", "after": "債的殖利", "source": "qwen:qwen/qwen3.8-27b", "note": "沒債→美債"}
+{"start": 2439.37, "pos": 11, "before": "的公司像", "from": "VOI VVSPY", "to": "VOO、IVV、SPY", "after": "", "source": "review", "note": "tier1c: S&P 500 ETFs"}
 {"start": 2537.21, "pos": 4, "before": "現有一張", "from": "臺行", "to": "台航", "after": "60元買", "source": "llm:qwen/qwen3.8-27b", "note": "臺行→台航 (company)"}
 {"start": 2572.29, "pos": 2, "before": "乃黑", "from": "秋口", "to": "Choco", "after": "的弟弟", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2738.55, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大懶叫超", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

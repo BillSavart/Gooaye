@@ -1,3 +1,4 @@
+{"start": 32.16, "pos": 7, "before": "又有提供", "from": "國外", "to": "股癌", "after": "專屬的9", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 193.08, "pos": 5, "before": "之前住在", "from": "中澳", "to": "忠孝", "after": "新生那邊", "source": "git:bc19257"}
 {"start": 200.56, "pos": 8, "before": "就是那個", "from": "山", "to": "三", "after": "創嘛，", "source": "git:bc19257"}
 {"start": 497.15, "pos": 10, "before": "一些IP", "from": "細製材", "to": "矽智財", "after": "的股票，", "source": "qwen:qwen/qwen3.8-27b", "note": "細製材→矽智財"}
@@ -40,11 +41,14 @@
 {"start": 1747.27, "pos": 5, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": "幫俊宇祝", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 1849.85, "pos": 4, "before": "那先恭喜", "from": "艾", "to": "癌", "after": "大麗莎小", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1863.87, "pos": 5, "before": "先前因為", "from": "DTA", "to": "DCA", "after": "蓋牌總會", "source": "llm:qwen/qwen3.8-27b", "note": "DTA→DCA (term)"}
+{"start": 1971.7, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我是0", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1984.7, "pos": 4, "before": "後來跑去", "from": "古崖", "to": "國外", "after": "念書，", "source": "git:bc19257"}
 {"start": 2018.83, "pos": 0, "before": "", "from": "找卸載空肝嗎", "to": "早洩仔空乾媽", "after": "？", "source": "git:bc19257"}
 {"start": 2022.83, "pos": 15, "before": "ry做空", "from": "肝嗎", "to": "乾媽", "after": "？", "source": "git:bc19257"}
+{"start": 2043.49, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號好啦，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2101.68, "pos": 4, "before": "像是可能", "from": "CrossTrack", "to": "CrowdStrike", "after": "就算是啊", "source": "git:bc19257"}
 {"start": 2154.68, "pos": 5, "before": "是你講的", "from": "找蟹", "to": "早洩", "after": "仔嘛，", "source": "git:bc19257"}
 {"start": 2157.48, "pos": 0, "before": "", "from": "找蟹", "to": "早洩", "after": "仔就是M", "source": "git:bc19257"}
 {"start": 2220.21, "pos": 1, "before": "買", "from": "88", "to": "BABA", "after": "套牢套到", "source": "git:bc19257"}
+{"start": 2312.99, "pos": 6, "before": "小菜雞報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2328.95, "pos": 4, "before": "直到聽了", "from": "挨", "to": "癌", "after": "大的節目", "source": "git:bc19257"}

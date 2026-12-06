@@ -1,4 +1,5 @@
 {"start": 39.16, "pos": 14, "before": "立即享有", "from": "包", "to": "8", "after": "折獨家優", "source": "git:bc19257"}
+{"start": 109.72, "pos": 0, "before": "", "from": "那其實真的是非常感謝大家有注意到小弟的生日啊，那也有一些快樂好朋友們，就是有要邀我吃飯啊，或是說要送我東西什麼的。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 387.24, "pos": 5, "before": "後做出了", "from": "RAC", "to": "RAG", "after": "", "source": "git:bc19257"}
 {"start": 388.84, "pos": 2, "before": "其實", "from": "RAC", "to": "RAG", "after": "就是有點", "source": "git:bc19257"}
 {"start": 417.96, "pos": 5, "before": "而不管是", "from": "RAC", "to": "RAG", "after": "或是em", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
@@ -21,6 +22,7 @@
 {"start": 2645.01, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2646.65, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2741.83, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2747.85, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號個股期", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2759.35, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大買個貨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2869.36, "pos": 7, "before": "以在完美", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2874.22, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

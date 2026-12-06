@@ -1,4 +1,6 @@
 {"start": 123.55, "pos": 39, "before": "種說法叫", "from": "勁", "to": "禁", "after": "棒。", "source": "git:bc19257"}
+{"start": 300.29, "pos": 0, "before": "", "from": "因為就希望說，好不容易。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 526.77, "pos": 22, "before": "呢，擺明", "from": "瞭", "to": "了", "after": "幹老子也", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 973.61, "pos": 21, "before": "l in", "from": "建亞", "to": "尖牙", "after": "股，", "source": "git:bc19257"}
 {"start": 976.99, "pos": 18, "before": "的時候把", "from": "建亞", "to": "尖牙", "after": "股賣掉，", "source": "git:bc19257"}
 {"start": 1023.48, "pos": 3, "before": "沒有烏", "from": "鴉", "to": "俄", "after": "戰爭的話", "source": "git:bc19257"}
@@ -15,7 +17,9 @@
 {"start": 2320.44, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以繼續", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2322.56, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "全家，", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2366.78, "pos": 5, "before": "前在某很", "from": "愛", "to": "癌", "after": "大外宣，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2369.48, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號假外商", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2378.7, "pos": 12, "before": "SML ", "from": "TL", "to": "TEL", "after": ",", "source": "git:bc19257"}
+{"start": 2388.36, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號加班依", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2433.68, "pos": 2, "before": "就是", "from": "TL", "to": "TEL", "after": ",", "source": "git:d43172a"}
 {"start": 2477.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2481.46, "pos": 4, "before": "然後最近", "from": "愛", "to": "癌", "after": "大的結尾", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

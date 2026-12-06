@@ -1,5 +1,7 @@
 {"start": 91.32, "pos": 21, "before": "只要輸入", "from": "GOOAY1-90", "to": "GOOAYE-90", "after": "就可以享", "source": "llm:qwen/qwen3.8-27b", "note": "GOOAY1-90→GOOAYE-90 (term)"}
+{"start": 91.32, "pos": 6, "before": "也提供了", "from": "國外", "to": "股癌", "after": "專屬的聽", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 339.8, "pos": 13, "before": "什麼火箭", "from": "牙杯在墓寺", "to": "阿伯在募資", "after": "一樣，然", "source": "git:bc19257"}
+{"start": 533.96, "pos": 5, "before": "退是個人", "from": "賬", "to": "帳", "after": "戶沒錯，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 868.16, "pos": 11, "before": "000年", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1454.44, "pos": 6, "before": "如果你看", "from": "臺子", "to": "台指", "after": "夜盤就知", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1757.58, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -16,6 +18,7 @@
 {"start": 1863.12, "pos": 1, "before": "元", "from": "泰", "to": "太", "after": "我知道現", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
 {"start": 1937.18, "pos": 7, "before": "唱身材從", "from": "XO", "to": "Axl", "after": " Ros", "source": "git:bc19257"}
 {"start": 1987.44, "pos": 0, "before": "", "from": "Gonzen", "to": "Guns N'", "after": " Ros", "source": "git:bc19257"}
+{"start": 2084.08, "pos": 2, "before": "那對", "from": "賬", "to": "帳", "after": "單看起來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2235.97, "pos": 1, "before": "法", "from": "輪", "to": "人", "after": "現在買什", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2283.01, "pos": 6, "before": "我們的大", "from": "全資", "to": "權值", "after": "股聯發科", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2297.25, "pos": 8, "before": "什麼財經", "from": "王", "to": "網", "after": "美，", "source": "git:bc19257"}

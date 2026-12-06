@@ -1,20 +1,29 @@
 {"start": 0.0, "pos": 18, "before": "期節目由", "from": "嘉義", "to": "佳銥", "after": "國際20", "source": "llm:qwen/qwen3.8-27b", "note": "嘉義國際→佳銥國際 (company)"}
 {"start": 10.14, "pos": 2, "before": "今年", "from": "嘉義", "to": "佳銥", "after": "國際全明", "source": "llm:qwen/qwen3.8-27b", "note": "嘉義國際→佳銥國際 (company)"}
 {"start": 14.38, "pos": 33, "before": "名廚阿基", "from": "斯", "to": "師", "after": "、黃景隆", "source": "llm:qwen/qwen3.8-27b", "note": "阿基斯→阿基師 (proper_noun)"}
+{"start": 421.08, "pos": 7, "before": "就是在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 444.12, "pos": 2, "before": "看網", "from": "絡", "to": "路", "after": "上大家在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 654.46, "pos": 6, "before": "是一些網", "from": "絡", "to": "路", "after": "媒體都寫", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 695.98, "pos": 9, "before": "的那些法", "from": "輪", "to": "人", "after": "主流股", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 765.62, "pos": 7, "before": "些大型的", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 839.56, "pos": 10, "before": "sk有報", "from": "道", "to": "導", "after": "去提到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 915.96, "pos": 6, "before": "那個直押", "from": "賬", "to": "帳", "after": "戶裡面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1190.33, "pos": 6, "before": "的一些廠", "from": "物", "to": "務", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1217.45, "pos": 3, "before": "或者說", "from": "Spiel", "to": "SPIL", "after": " Ank", "source": "qwen:qwen/qwen3.8-27b", "note": "Spiel→SPIL"}
 {"start": 1239.83, "pos": 8, "before": "說一些廠", "from": "物", "to": "務", "after": "相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1323.75, "pos": 9, "before": "車子用壓", "from": "柱", "to": "鑄", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
+{"start": 1512.99, "pos": 0, "before": "", "from": "BlaKon", "to": "Broadcom", "after": " Goo", "source": "review", "note": "tier1c: Broadcom"}
 {"start": 1546.97, "pos": 4, "before": "在這些廠", "from": "物", "to": "務", "after": "方面的", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
+{"start": 1643.57, "pos": 11, "before": "窄的東西", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1824.79, "pos": 2, "before": "都聽", "from": "古埃", "to": "股癌", "after": "才設的出", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1826.63, "pos": 2, "before": "有聽", "from": "挨", "to": "癌", "after": "大說過", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1831.69, "pos": 5, "before": "是有聽懂", "from": "挨", "to": "癌", "after": "大所謂的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1831.69, "pos": 10, "before": "大所謂的", "from": "掛", "to": "括", "after": "號重點", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1835.63, "pos": 2, "before": "要是", "from": "挨", "to": "癌", "after": "大有天沒", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1839.57, "pos": 3, "before": "那另外", "from": "挨", "to": "癌", "after": "大之前有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1847.93, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1858.85, "pos": 2, "before": "就是", "from": "Lumintown跟Cohen", "to": "Lumentum 跟 Coherent", "after": "", "source": "git:d43172a"}
+{"start": 1873.81, "pos": 8, "before": "這些東西", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1876.23, "pos": 13, "before": "多跟那種", "from": "CPU", "to": "CPO", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1896.11, "pos": 2, "before": "你看", "from": "文茂", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文茂→穩懋"}
 {"start": 1896.73, "pos": 0, "before": "", "from": "文茂", "to": "穩懋", "after": "也是直接", "source": "qwen:qwen/qwen3.8-27b", "note": "文茂→穩懋"}
@@ -26,9 +35,13 @@
 {"start": 2095.34, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2096.2, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2198.35, "pos": 7, "before": "沒有去過", "from": "惠", "to": "慧", "after": "榮", "source": "qwen:qwen/qwen3.8-27b", "note": "惠榮→慧榮"}
+{"start": 2224.53, "pos": 4, "before": "我就喜歡", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2225.65, "pos": 3, "before": "我就講", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2228.97, "pos": 0, "before": "", "from": "機認", "to": "晶圓", "after": "代工廠", "source": "review", "note": "tier1b: wafer foundry"}
 {"start": 2291.11, "pos": 4, "before": "跟前陣子", "from": "Enthropic", "to": "Anthropic", "after": "推出的S", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 2297.59, "pos": 4, "before": "如果模型", "from": "幀6", "to": "蒸餾", "after": "到夠小夠", "source": "git:d43172a"}
 {"start": 2314.47, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2359.01, "pos": 9, "before": "哈利波特", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2691.03, "pos": 8, "before": "最近那個", "from": "油", "to": "由", "after": "田就是嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}
 {"start": 2693.21, "pos": 0, "before": "", "from": "油", "to": "由", "after": "田不是那", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}
 {"start": 2695.67, "pos": 7, "before": "是股票叫", "from": "油", "to": "由", "after": "田", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}

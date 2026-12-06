@@ -11,6 +11,7 @@
 {"start": 1446.93, "pos": 2, "before": "其實", "from": "臺子", "to": "台指", "after": "期大多時", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1469.61, "pos": 8, "before": "因為儲權", "from": "期", "to": "息", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "權期→權息"}
 {"start": 1518.31, "pos": 3, "before": "所以在", "from": "臺子", "to": "台指", "after": "期這邊放", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1641.81, "pos": 0, "before": "", "from": "就是假設我們以大盤整體來說", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1847.09, "pos": 3, "before": "但想想", "from": "愛", "to": "癌", "after": "大說的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1853.09, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大我是想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2249.67, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -24,6 +25,7 @@
 {"start": 2391.2, "pos": 4, "before": "非常感謝", "from": "挨", "to": "癌", "after": "大的重要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2398.88, "pos": 6, "before": "五星吹捧", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2408.64, "pos": 10, "before": "積聯發跟", "from": "臺尼", "to": "台泥", "after": "的後市", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
+{"start": 2408.64, "pos": 5, "before": "因為看好", "from": "臺", "to": "台", "after": "積聯發跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2419.52, "pos": 1, "before": "那", "from": "臺尼", "to": "台泥", "after": "8萬", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
 {"start": 2602.97, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大我老大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2622.13, "pos": 3, "before": "想請教", "from": "挨", "to": "癌", "after": "大看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

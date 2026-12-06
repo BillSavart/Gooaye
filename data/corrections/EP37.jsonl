@@ -4,17 +4,26 @@
 {"start": 284.03, "pos": 78, "before": "去說明在", "from": "PTD", "to": "PTT", "after": "上面發生", "source": "llm:qwen/qwen3.8-27b", "note": "PTD→PTT (term)"}
 {"start": 437.61, "pos": 9, "before": "那種開訂", "from": "員", "to": "閱", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "開訂員→開訂閱 (term)"}
 {"start": 439.27, "pos": 4, "before": "很多開訂", "from": "員", "to": "閱", "after": "那種妖魔", "source": "llm:qwen/qwen3.8-27b", "note": "開訂員→開訂閱 (term)"}
+{"start": 522.07, "pos": 3, "before": "那幾個", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 875.71, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "我們到底", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1187.67, "pos": 10, "before": "般的社會", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1293.88, "pos": 9, "before": "經的頻道", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1299.96, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "就是把很", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1424.81, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單還要公", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1432.75, "pos": 9, "before": "的那個對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1603.69, "pos": 9, "before": "英文的報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1648.49, "pos": 2, "before": "他說", "from": "古埃", "to": "股癌", "after": "您好", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2053.45, "pos": 3, "before": "想請問", "from": "古埃", "to": "股癌", "after": "大大", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2087.95, "pos": 2, "before": "就是", "from": "給供", "to": "假空", "after": "的", "source": "llm:qwen/qwen3.8-27b", "note": "給供的→假空的 (term)"}
 {"start": 2126.9, "pos": 2, "before": "中原", "from": "大壽", "to": "教授", "after": "", "source": "git:bc19257"}
 {"start": 2192.8, "pos": 3, "before": "不知道", "from": "古來", "to": "股癌", "after": "大大", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2294.31, "pos": 10, "before": "看就是假", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2340.24, "pos": 2, "before": "什麼", "from": "HyperCloud", "to": "HyperX Cloud", "after": "", "source": "git:bc19257"}
 {"start": 2349.44, "pos": 2, "before": "感謝", "from": "古", "to": "股", "after": "癌的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2357.6, "pos": 2, "before": "希望", "from": "古", "to": "股", "after": "癌大大幫", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2371.57, "pos": 3, "before": "跟各位", "from": "古", "to": "股", "after": "癌粉真油", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2435.07, "pos": 4, "before": "就是道窮", "from": "里", "to": "裡", "after": "面這個道", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2449.33, "pos": 9, "before": "就是我們", "from": "谷愛", "to": "股癌", "after": "的頻道都", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 2451.45, "pos": 2, "before": "你看", "from": "谷愛", "to": "股癌", "after": "的就可以", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
+{"start": 2464.61, "pos": 0, "before": "", "from": "好下面這個福利熊變成", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2619.54, "pos": 4, "before": "我覺得生", "from": "計", "to": "技", "after": "股是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}

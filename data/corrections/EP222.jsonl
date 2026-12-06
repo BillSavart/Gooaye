@@ -16,6 +16,7 @@
 {"start": 2019.21, "pos": 7, "before": "就是那個", "from": "認成文", "to": "妊娠紋", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "認成文→妊娠紋 (term)"}
 {"start": 2020.37, "pos": 5, "before": "家喜歡念", "from": "認成文", "to": "妊娠紋", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "認成文→妊娠紋 (term)"}
 {"start": 2021.43, "pos": 6, "before": "股癌耳朵", "from": "認成", "to": "妊娠", "after": "的這樣，", "source": "llm:qwen/qwen3.8-27b", "note": "認成→妊娠 (term)"}
+{"start": 2087.01, "pos": 3, "before": "那救救", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2087.93, "pos": 2, "before": "救救", "from": "", "to": "環", "after": "球晶，", "source": "git:bc19257"}
 {"start": 2200.22, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2206.84, "pos": 5, "before": "亞就是光", "from": "雷", "to": "磊", "after": "2340", "source": "git:bc19257"}

@@ -39,6 +39,7 @@
 {"start": 2545.14, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "解惑愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2606.46, "pos": 7, "before": "留言安安", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2648.88, "pos": 3, "before": "相信有", "from": "來", "to": "癌", "after": "大的祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2776.21, "pos": 6, "before": "聽眾來報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2798.93, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2836.57, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2841.81, "pos": 6, "before": "有興見到", "from": "Aida", "to": "癌大", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}

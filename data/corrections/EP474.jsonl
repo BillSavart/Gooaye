@@ -3,6 +3,7 @@
 {"start": 278.3, "pos": 1, "before": "那", "from": "Yusef Daze", "to": "Yussef Dayes", "after": "的鼓呢", "source": "git:bc19257"}
 {"start": 353.29, "pos": 7, "before": "是台灣的", "from": "USFDAX", "to": "Yussef Dayes", "after": "", "source": "git:bc19257"}
 {"start": 406.17, "pos": 2, "before": "我觀", "from": "錄音", "to": "落陰", "after": "的一個成", "source": "git:bc19257"}
+{"start": 483.47, "pos": 0, "before": "", "from": "賬", "to": "帳", "after": "面上的數", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 553.73, "pos": 5, "before": "開始是很", "from": "formal", "to": " FOMO", "after": "", "source": "git:bc19257"}
 {"start": 601.43, "pos": 3, "before": "我觀落", "from": "營", "to": "陰", "after": "的狀況之", "source": "git:bc19257"}
 {"start": 615.79, "pos": 8, "before": "或是各種", "from": "LM", "to": "LLM", "after": "", "source": "git:bc19257"}
@@ -30,9 +31,12 @@
 {"start": 1996.39, "pos": 6, "before": "曾留言請", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2007.63, "pos": 2, "before": "打擾", "from": "挨", "to": "癌", "after": "大跟你打", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2027.37, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2100.78, "pos": 4, "before": "IG小魔", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2108.44, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的聲音", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2118.24, "pos": 2, "before": "IG", "from": "賬", "to": "帳", "after": "號就消失", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2189.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2217.17, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2307.65, "pos": 2, "before": "開槓", "from": "杆", "to": "桿", "after": "是不是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2414.69, "pos": 0, "before": "", "from": "P2LINCH", "to": "Peter Lynch", "after": "講的那個", "source": "git:bc19257"}
 {"start": 2588.43, "pos": 4, "before": "至少比起", "from": "羅波鐵錫", "to": "RoboTaxi", "after": "的部分", "source": "git:bc19257"}
 {"start": 2741.2, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大大一律", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}

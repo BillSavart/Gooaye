@@ -1,3 +1,4 @@
+{"start": 85.54, "pos": 5, "before": "可以再抽", "from": "菲利普", "to": "飛利浦", "after": "的全自動", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 231.52, "pos": 11, "before": "，不管是", "from": "Kimbo", "to": "Kimbal Musk", "after": "、Elo", "source": "git:bc19257"}
 {"start": 619.99, "pos": 7, "before": "ric ", "from": "Bolchanos", "to": "Balchunas", "after": ",", "source": "git:bc19257"}
 {"start": 694.99, "pos": 5, "before": "要買儲蓄", "from": "銜", "to": "險", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲蓄銜→儲蓄險"}
@@ -11,6 +12,7 @@
 {"start": 1624.33, "pos": 6, "before": "五星吹爛", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1626.09, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1626.65, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大是否有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1637.07, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大學的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1651.85, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1655.27, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2007.89, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大隊菜雞", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -24,4 +26,6 @@
 {"start": 2506.12, "pos": 2, "before": "宏達", "from": "店", "to": "電", "after": "又跌了，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}
 {"start": 2513.04, "pos": 8, "before": "隔天宏達", "from": "店", "to": "電", "after": "又漲了，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}
 {"start": 2536.96, "pos": 10, "before": "以開一個", "from": "connect", "to": "Connector", "after": "公司，", "source": "git:bc19257"}
+{"start": 2549.52, "pos": 11, "before": "頂什麼對", "from": "賬", "to": "帳", "after": "單或什麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2556.06, "pos": 8, "before": "能抄你的", "from": "賬", "to": "帳", "after": "戶賠錢，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2570.52, "pos": 4, "before": "下面一位", "from": "Unity3Dteam", "to": "Unity3DTeam", "after": ",", "source": "git:bc19257"}

@@ -4,6 +4,7 @@
 {"start": 618.08, "pos": 37, "before": "邊有蠻多", "from": "架頭", "to": "價投", "after": "人", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 1043.72, "pos": 4, "before": "還有這個", "from": "Karin", "to": "Kering", "after": "", "source": "git:bc19257"}
 {"start": 1044.34, "pos": 1, "before": "那", "from": "Karin", "to": "Kering", "after": "也是這個", "source": "git:bc19257"}
+{"start": 1050.5, "pos": 10, "before": "黎世家、", "from": "Blenziaga", "to": "Balenciaga", "after": "，一大堆", "source": "review", "note": "tier1c: Balenciaga"}
 {"start": 1053.2, "pos": 34, "before": "特別啊，", "from": "利豐", "to": "歷峰", "after": "集團，R", "source": "git:bc19257"}
 {"start": 1053.2, "pos": 39, "before": "峰集團，", "from": "Richmond", "to": "Richemont", "after": "，這是瑞", "source": "git:bc19257"}
 {"start": 1063.82, "pos": 4, "before": "伯爵錶、", "from": "薑絲", "to": "江詩", "after": "丹頓、朗", "source": "git:bc19257"}
@@ -23,6 +24,7 @@
 {"start": 1738.77, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1751.79, "pos": 16, "before": "諸位，祝", "from": "挨", "to": "癌", "after": "大、理財", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1982.15, "pos": 1, "before": "那", "from": "來", "to": "癌", "after": "大念這個", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1986.75, "pos": 12, "before": "較晚入，", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1996.03, "pos": 17, "before": "了，希望", "from": "AIDA", "to": "癌大", "after": "助我學測", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2002.23, "pos": 4, "before": "那想起來", "from": "AIDA", "to": "癌大", "after": "說過最好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2004.77, "pos": 12, "before": "，想請問", "from": "AIDA", "to": "癌大", "after": "是怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -38,3 +40,6 @@
 {"start": 2435.1, "pos": 7, "before": "康長大，", "from": "秋口", "to": "Choco", "after": "吃不完的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2512.16, "pos": 12, "before": "CB啊、", "from": "瓶蓋", "to": "蘋概", "after": "股啊，就", "source": "git:bc19257"}
 {"start": 2553.72, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達，就", "source": "git:bc19257"}
+{"start": 2647.63, "pos": 2, "before": "凍結", "from": "賬", "to": "帳", "after": "號收走股", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2649.73, "pos": 11, "before": "享過被凍", "from": "賬", "to": "帳", "after": "號的經驗", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2667.83, "pos": 5, "before": "這個凍結", "from": "賬", "to": "帳", "after": "號的部分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

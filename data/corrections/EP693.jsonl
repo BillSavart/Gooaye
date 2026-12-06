@@ -14,8 +14,10 @@
 {"start": 1327.89, "pos": 5, "before": "為前面有", "from": "RTX", "to": "DGX", "after": " Spa", "source": "llm:qwen/qwen3.8-27b", "note": "RTX Spark→DGX Spark (term)"}
 {"start": 1363.47, "pos": 6, "before": "像是什麼", "from": "四星", "to": "世芯", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1425.51, "pos": 12, "before": "剛提到說", "from": "HotPanel", "to": "Hock Tan", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "HotPanel→Hock Tan (company)"}
+{"start": 1429.69, "pos": 5, "before": "以就證明", "from": "瞭", "to": "了", "after": "博通他的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1596.91, "pos": 3, "before": "就是跟", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1607.25, "pos": 2, "before": "想從", "from": "揮打", "to": "輝達", "after": "身上搶一", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1727.76, "pos": 0, "before": "", "from": "想藉由節目跟您分享遇到盪生", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1787.66, "pos": 4, "before": "是不是在", "from": "FRED", "to": "Threads", "after": "上面什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}
 {"start": 1796.8, "pos": 10, "before": "那種看到", "from": "FRED", "to": "Threads", "after": "上面說什", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}
 {"start": 1800.4, "pos": 0, "before": "", "from": "谷愛", "to": "股癌", "after": "要招會員", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}

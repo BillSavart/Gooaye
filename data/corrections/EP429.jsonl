@@ -10,6 +10,7 @@
 {"start": 1773.62, "pos": 2, "before": "創意", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1779.92, "pos": 9, "before": "能最新的", "from": "NOVATEC", "to": "Novatek", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "NOVATEC→Novatek (company)"}
 {"start": 1814.04, "pos": 11, "before": "聊過那種", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
+{"start": 1819.44, "pos": 0, "before": "", "from": "然後以及可能更早跟大家聊到RISKFIDER,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1819.6, "pos": 0, "before": "", "from": "金星", "to": "晶心", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "金星科→晶心科"}
 {"start": 1850.2, "pos": 10, "before": "有很多的", "from": "INSIDE", "to": "Insight", "after": ",", "source": "git:bc19257"}
 {"start": 1862.84, "pos": 4, "before": "好像之前", "from": "金星", "to": "晶心", "after": "科那時候", "source": "qwen:qwen/qwen3.8-27b", "note": "金星科→晶心科"}

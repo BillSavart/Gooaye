@@ -3,6 +3,8 @@
 {"start": 259.8, "pos": 8, "before": "像那時候", "from": "泛起肥", "to": "范琪斐", "after": "找我去的", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
 {"start": 278.42, "pos": 5, "before": "以那時候", "from": "泛起肥", "to": "范琪斐", "after": "是被當狗", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
 {"start": 483.35, "pos": 5, "before": "為現在幣", "from": "權", "to": "圈", "after": "已經進入", "source": "qwen:qwen/qwen3.8-27b", "note": "幣權→幣圈"}
+{"start": 856.8, "pos": 0, "before": "", "from": "當然也不是只有這些CSP會用到資料中心跟雲端晶片，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 886.84, "pos": 0, "before": "", "from": "像是Amazon這邊就有去開發了Graviton晶片跟Inferentia的一個AI晶片，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1059.64, "pos": 2, "before": "像是", "from": "A7100 Harper", "to": "H100 Hopper ", "after": "架構是下", "source": "git:bc19257"}
 {"start": 1101.2, "pos": 8, "before": "的項目是", "from": "GA的EDA2", "to": "GAA 的 EDA Tool", "after": ",", "source": "git:bc19257"}
 {"start": 1172.97, "pos": 6, "before": "100跟", "from": "HE100", "to": "H100", "after": ",", "source": "git:bc19257"}

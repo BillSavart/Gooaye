@@ -48,6 +48,7 @@
 {"start": 2337.42, "pos": 39, "before": "概念還有", "from": "愛", "to": "癌", "after": "大前面提", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2344.02, "pos": 0, "before": "", "from": "色評", "to": "射頻", "after": "相關期都", "source": "qwen:qwen/qwen3.8-27b", "note": "色評→射頻"}
 {"start": 2349.06, "pos": 21, "before": "尤其RF", "from": "色評", "to": "射頻", "after": "更是二選", "source": "qwen:qwen/qwen3.8-27b", "note": "色評→射頻"}
+{"start": 2354.78, "pos": 27, "before": "自作聰明", "from": "瞭", "to": "了", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2359.2, "pos": 2, "before": "RF", "from": "色評", "to": "射頻", "after": "就講那個", "source": "qwen:qwen/qwen3.8-27b", "note": "色評→射頻"}
 {"start": 2511.83, "pos": 13, "before": "安健康、", "from": "秋口", "to": "Choco", "after": "繼續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2514.21, "pos": 5, "before": "望可以和", "from": "挨", "to": "癌", "after": "大當鄰居", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -57,6 +58,8 @@
 {"start": 2705.04, "pos": 13, "before": "衷心感謝", "from": "AIDA", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2705.04, "pos": 26, "before": "可以透過", "from": "AIDA", "to": "癌大", "after": "幫我祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2891.5, "pos": 9, "before": "請問看完", "from": "Neville", "to": "Naval", "after": "上Joe", "source": "git:bc19257"}
+{"start": 2978.89, "pos": 22, "before": "兼公益，", "from": "掛", "to": "括", "after": "號送狗狗", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2978.89, "pos": 28, "before": "送狗狗，", "from": "掛", "to": "括", "after": "號真的是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2984.79, "pos": 10, "before": "盤，一聽", "from": "骨牌", "to": "股癌", "after": "就秒睡到", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2988.77, "pos": 6, "before": "跟男友聊", "from": "骨牌", "to": "股癌", "after": "，今年報", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2997.89, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大跟北屯", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

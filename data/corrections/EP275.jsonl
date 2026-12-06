@@ -14,6 +14,7 @@
 {"start": 642.44, "pos": 2, "before": "就是", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 643.06, "pos": 8, "before": "加了一點", "from": "臺子旗", "to": "台指期", "after": "進去", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 689.74, "pos": 10, "before": "050跟", "from": "臺子騎", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
+{"start": 706.56, "pos": 11, "before": "50指數", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 712.72, "pos": 0, "before": "", "from": "臺子齊", "to": "台指期", "after": "加權指數", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子齊→台指期"}
 {"start": 732.54, "pos": 5, "before": "以第一個", "from": "臺子齊", "to": "台指期", "after": "比", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子齊→台指期"}
 {"start": 734.68, "pos": 0, "before": "", "from": "6608", "to": "006208", "after": "或者00", "source": "git:bc19257"}
@@ -21,15 +22,22 @@
 {"start": 757.76, "pos": 0, "before": "", "from": "臺子騎", "to": "台指期", "after": "可能是比", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 763.58, "pos": 7, "before": "些人會買", "from": "VO", "to": "VOO", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 817.14, "pos": 11, "before": "來配一點", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 845.46, "pos": 9, "before": "要我的對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 957.23, "pos": 3, "before": "就是在", "from": "臺子騎", "to": "台指期", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 959.25, "pos": 6, "before": "說你要用", "from": "臺子騎", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 962.25, "pos": 2, "before": "你的", "from": "臺子騎", "to": "台指期", "after": "一口是多", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 997.41, "pos": 2, "before": "因為", "from": "臺子騎", "to": "台指期", "after": "倉其實是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 1255.05, "pos": 12, "before": "F的出權", "from": "期", "to": "息", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "權期→權息"}
+{"start": 1275.15, "pos": 9, "before": "匯到你的", "from": "賬", "to": "帳", "after": "戶裡面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1328.88, "pos": 3, "before": "然後就", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1329.8, "pos": 7, "before": "權指數的", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1355.38, "pos": 11, "before": "貨的點數", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1404.7, "pos": 7, "before": "如果是在", "from": "胎子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子期→台指期"}
 {"start": 1433.48, "pos": 0, "before": "", "from": "臺子企", "to": "台指期", "after": "一年的逆", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
+{"start": 1557.84, "pos": 10, "before": "天是上槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1563.46, "pos": 6, "before": "個股上槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1568.82, "pos": 6, "before": "部分上槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1592.68, "pos": 7, "before": "果要上槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1642.02, "pos": 9, "before": "票期貨跟", "from": "胎子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子期→台指期"}
 {"start": 1672.64, "pos": 2, "before": "靠到", "from": "未", "to": "胃", "after": "納量全滿", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1810.22, "pos": 4, "before": "地位三重", "from": "蟹夢工", "to": "謝孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "蟹夢工→謝孟恭"}
@@ -38,11 +46,20 @@
 {"start": 2176.63, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好最近", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2179.35, "pos": 1, "before": "從", "from": "愛", "to": "癌", "after": "大上股爆", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2185.41, "pos": 0, "before": "", "from": "往", "to": "網", "after": "飛往地上", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}
+{"start": 2201.85, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2202.19, "pos": 3, "before": "之前問", "from": "秋口", "to": "Choco", "after": "幹你孃是", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2208.05, "pos": 7, "before": "開通美股", "from": "賬", "to": "帳", "after": "號了", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2216.43, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2298.39, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大名字謝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2301.29, "pos": 4, "before": "後來你上", "from": "白", "to": "百", "after": "靈果節目", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2336.65, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2464.09, "pos": 1, "before": "由", "from": "古來", "to": "股癌", "after": "GOAY", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2482.73, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2489.03, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2492.49, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號160", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2526.01, "pos": 7, "before": "種延伸報", "from": "道", "to": "導", "after": "就不要看", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2528.21, "pos": 14, "before": "的延伸報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2570.57, "pos": 0, "before": "", "from": "請不吝點贊 訂閱 轉發 打賞支持明鏡與點點欄目", "to": "Ancora Semi測試留言密碼Part 6，孟恭主委您好，五星節目老少皆宜，內容簡明扼要，聽完讓人一直還想要，小弟單純聽身體健康，沒有參與股市廝殺，本身是理工直男三角洲社畜，硬要說跟股海有什麼關係，應該就是原本待的部門因為產業不錯，括號大家看好第三代半導體，定位豬屎屋被迫踢出去登大人，給10%認股機會，認到的數量有喝湯的滋味，括號一股", "after": "", "source": "review", "note": "tier1a: Breeze-ASR-25 audio recovery replacing MingJing hallucination"}
 {"start": 2680.18, "pos": 3, "before": "是那個", "from": "臺達店", "to": "台達電", "after": "是不是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 2682.88, "pos": 0, "before": "", "from": "臺達店", "to": "台達電", "after": "的三代半", "source": "git:bc19257"}
 {"start": 2684.94, "pos": 0, "before": "", "from": "豬食屋", "to": "子公司", "after": "", "source": "git:bc19257"}
@@ -54,3 +71,5 @@
 {"start": 2719.74, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大真誠分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2721.02, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2722.64, "pos": 1, "before": "聽", "from": "挨", "to": "癌", "after": "大推薦書", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2747.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號VXU", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2858.56, "pos": 5, "before": "PD等網", "from": "絡", "to": "路", "after": "論壇", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

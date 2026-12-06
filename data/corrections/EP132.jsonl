@@ -1,9 +1,12 @@
 {"start": 94.58, "pos": 40, "before": "年前在做", "from": "國", "to": "股", "after": "票那個很", "source": "llm:qwen/qwen3.8-27b", "note": "國票→股票 (term)"}
 {"start": 231.34, "pos": 4, "before": "然後魏哲", "from": "嘉", "to": "家", "after": "有提到這", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
+{"start": 364.32, "pos": 14, "before": "大家證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 388.08, "pos": 5, "before": "國電動車", "from": "山長", "to": "三傻", "after": "，", "source": "git:bc19257"}
+{"start": 856.76, "pos": 4, "before": "那使用者", "from": "賬", "to": "帳", "after": "戶也有1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1498.28, "pos": 4, "before": "到聽完股", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1499.24, "pos": 3, "before": "到現在", "from": "每", "to": "美", "after": "股有15", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1559.98, "pos": 6, "before": "突然發現", "from": "海", "to": "癌", "after": "大節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1572.36, "pos": 4, "before": "曾經看過", "from": "臺", "to": "台", "after": "積六十幾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1580.12, "pos": 8, "before": "聽了幾集", "from": "海", "to": "癌", "after": "大的po", "source": "git:bc19257"}
 {"start": 1582.04, "pos": 11, "before": "報狗訪問", "from": "海", "to": "癌", "after": "大，", "source": "git:bc19257"}
 {"start": 1589.59, "pos": 2, "before": "然後", "from": "海", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
@@ -23,3 +26,5 @@
 {"start": 2301.69, "pos": 0, "before": "", "from": "四星", "to": "世芯", "after": "讓我見證", "source": "git:bc19257"}
 {"start": 2303.41, "pos": 6, "before": "G說要買", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 2319.92, "pos": 0, "before": "", "from": "原大原有正額", "to": "元大S&P原油正2", "after": "，", "source": "git:bc19257"}
+{"start": 2328.98, "pos": 9, "before": "了一個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2347.34, "pos": 6, "before": "把這個對", "from": "賬", "to": "帳", "after": "單丟出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "Taisaku", "to": "TAIZAKU", "after": "火星生技", "source": "llm:qwen/qwen3.8-27b", "note": "Taisaku→TAIZAKU (company)"}
+{"start": 47.72, "pos": 29, "before": "易量證明", "from": "瞭", "to": "了", "after": "一切。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 129.62, "pos": 27, "before": "本身是像", "from": "Frez", "to": "Threads", "after": "的話，", "source": "git:d43172a"}
 {"start": 171.34, "pos": 16, "before": "能有點秋", "from": "後紮小", "to": "條", "after": "，", "source": "git:d43172a"}
 {"start": 315.3, "pos": 4, "before": "就類似蒙", "from": "哥", "to": "格", "after": "講的，", "source": "git:d43172a"}
@@ -21,6 +22,7 @@
 {"start": 1442.72, "pos": 7, "before": "是日本三", "from": "控", "to": " con", "after": "，", "source": "git:d43172a"}
 {"start": 1516.12, "pos": 12, "before": "er端或", "from": "在", "to": "載", "after": "板端這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "在板→載板"}
 {"start": 1633.87, "pos": 3, "before": "然後在", "from": "SP", "to": "ASP", "after": "也是有機", "source": "git:d43172a"}
+{"start": 1742.61, "pos": 15, "before": "級便宜的", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2187.63, "pos": 9, "before": "那個什麼", "from": "Montalina", "to": "Montelena", "after": "的Cha", "source": "llm:qwen/qwen3.8-27b", "note": "Montalina→Montelena (proper_noun)"}
 {"start": 2373.04, "pos": 2, "before": "先祝", "from": "秋口", "to": "Choco", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2384.28, "pos": 6, "before": "孟恭覺得", "from": "食音", "to": "石英", "after": "元件，", "source": "git:d43172a"}

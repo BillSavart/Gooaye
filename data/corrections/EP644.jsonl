@@ -3,6 +3,7 @@
 {"start": 10.82, "pos": 14, "before": "美品牌，", "from": "軍企", "to": "君綺", "after": "醫美一口", "source": "git:d43172a"}
 {"start": 10.82, "pos": 29, "before": "電波、海", "from": "福", "to": "芙", "after": "音波第四", "source": "git:d43172a"}
 {"start": 10.82, "pos": 35, "before": "波第四代", "from": "魅避體", "to": "媚必提", "after": "跟皮秒雷", "source": "git:d43172a"}
+{"start": 18.52, "pos": 6, "before": "電波就是", "from": "成本風格聯繫錄", "to": "陳美鳳跟林心如", "after": "代言，連", "source": "review", "note": "tier1b: Thermage FLX spokespersons"}
 {"start": 60.36, "pos": 0, "before": "", "from": "軍企", "to": "君綺", "after": "醫美其實", "source": "git:d43172a"}
 {"start": 60.36, "pos": 45, "before": "就直接去", "from": "軍企", "to": "君綺", "after": "，因為夠", "source": "git:d43172a"}
 {"start": 307.74, "pos": 4, "before": "就像說像", "from": "Astrobar", "to": "Astro Bot", "after": "他很棒的", "source": "git:d43172a"}
@@ -16,8 +17,11 @@
 {"start": 1505.18, "pos": 0, "before": "", "from": "吃過", "to": "持股", "after": "的輪動，", "source": "git:d43172a"}
 {"start": 1570.54, "pos": 3, "before": "然後跟", "from": "Adventest", "to": "Advantest", "after": ",", "source": "git:d43172a"}
 {"start": 1681.96, "pos": 0, "before": "", "from": "倡委", "to": "長尾", "after": "的，", "source": "git:d43172a"}
+{"start": 1734.12, "pos": 13, "before": "Wood", "from": "臺", "to": "台", "after": "積上30", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1754.72, "pos": 6, "before": "l in", "from": "臺", "to": "台", "after": "積交往5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1896.04, "pos": 23, "before": "候去買穩", "from": "帽", "to": "懋", "after": "，", "source": "git:d43172a"}
 {"start": 1900.98, "pos": 7, "before": "的故事是", "from": "春", "to": "村", "after": "田的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 1984.74, "pos": 8, "before": "可能都是", "from": "隻", "to": "只", "after": "放孩子的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2223.97, "pos": 6, "before": "直接放給", "from": "Proplexity", "to": "Perplexity", "after": " Com", "source": "git:d43172a"}
 {"start": 2248.85, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2259.87, "pos": 2, "before": "近期", "from": "Ida", "to": "癌大", "after": "有玩RE", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -26,7 +30,9 @@
 {"start": 2537.71, "pos": 8, "before": "能夠得到", "from": "挨", "to": "癌", "after": "大祝賀他", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2548.25, "pos": 12, "before": "X的影集", "from": "Hit It", "to": "Heated", "after": " Riv", "source": "git:d43172a"}
 {"start": 2559.25, "pos": 4, "before": "掛號川普", "from": "餘英", "to": "語音", "after": "包，", "source": "git:d43172a"}
+{"start": 2559.25, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號川普語", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2560.79, "pos": 11, "before": "能用川普", "from": "餘英", "to": "語音", "after": "包講，", "source": "git:d43172a"}
+{"start": 2603.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號兩個女", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2710.88, "pos": 3, "before": "那聽到", "from": "AIDA", "to": "癌大", "after": "拆風扇，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2746.26, "pos": 1, "before": "是", "from": "五", "to": "鼯", "after": "鼠，", "source": "git:d43172a"}
 {"start": 2934.46, "pos": 0, "before": "", "from": "職", "to": "殖", "after": "利率不錯", "source": "qwen:qwen/qwen3.8-27b", "note": "職利率→殖利率"}

@@ -14,6 +14,7 @@
 {"start": 1450.24, "pos": 2, "before": "對於", "from": "偽", "to": "緯", "after": "創可能也", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1451.6, "pos": 2, "before": "因為", "from": "偽", "to": "緯", "after": "創只有收", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1655.32, "pos": 3, "before": "鴻海的", "from": "MIT", "to": "MIH", "after": "", "source": "git:bc19257"}
+{"start": 1705.72, "pos": 5, "before": "往我就是", "from": "隻", "to": "只", "after": "會看顯卡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1744.88, "pos": 5, "before": "像是要在", "from": "4800TB", "to": "4800 TOPS", "after": "以下", "source": "llm:qwen/qwen3.8-27b", "note": "4800TB→4800 TOPS (term)"}
 {"start": 1783.54, "pos": 7, "before": "不需要走", "from": "COWAS", "to": "CoWoS", "after": "", "source": "git:bc19257"}
 {"start": 1818.68, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "不只是在", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -26,6 +27,8 @@
 {"start": 2100.1, "pos": 1, "before": "嗨", "from": "挨", "to": "癌", "after": "大渣男渣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2103.36, "pos": 0, "before": "", "from": "陶劍", "to": "桃檢", "after": "", "source": "git:bc19257"}
 {"start": 2104.22, "pos": 10, "before": "交友軟體", "from": "CNB", "to": "CMB", "after": "", "source": "git:bc19257"}
+{"start": 2107.52, "pos": 3, "before": "週刊報", "from": "道", "to": "導", "after": "他對女友", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2144.42, "pos": 5, "before": "後還被報", "from": "道", "to": "導", "after": "家暴", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2276.78, "pos": 2, "before": "想請", "from": "挨", "to": "癌", "after": "大幫即將", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2295.42, "pos": 3, "before": "不曉得", "from": "挨", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2297.72, "pos": 5, "before": "另外想請", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -43,7 +46,9 @@
 {"start": 2638.92, "pos": 14, "before": "ver的", "from": "Kager", "to": "CAGR", "after": "", "source": "git:bc19257"}
 {"start": 2641.94, "pos": 0, "before": "", "from": "IMD", "to": "AMD", "after": "也給你一", "source": "git:bc19257"}
 {"start": 2641.94, "pos": 12, "before": "50%的", "from": "Kager", "to": "CAGR", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
+{"start": 2659.76, "pos": 0, "before": "", "from": "所以你會走在更後面", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2671.88, "pos": 9, "before": "界的一個", "from": "Kager", "to": "CAGR", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 一個Kager→一個CAGR; 個Kager→個CAGR"}
+{"start": 2708.84, "pos": 5, "before": "是法說會", "from": "里", "to": "裡", "after": "面的Gu", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2750.18, "pos": 0, "before": "", "from": "難", "to": "南", "after": "投大地主", "source": "git:bc19257"}
 {"start": 2927.11, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2968.99, "pos": 0, "before": "", "from": "蛤蟆", "to": "Jamón", "after": "一定要吃", "source": "git:bc19257"}

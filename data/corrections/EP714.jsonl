@@ -1,8 +1,14 @@
 {"start": 3.64, "pos": 27, "before": "知道要做", "from": "封", "to": "風", "after": "控、研究", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 9.08, "pos": 32, "before": "也亂點，", "from": "封", "to": "風", "after": "控突然就", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 9.08, "pos": 6, "before": "輪到網路", "from": "賬", "to": "帳", "after": "號很多人", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 14.78, "pos": 25, "before": "用卡各種", "from": "賬", "to": "帳", "after": "號，市場", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 20.78, "pos": 1, "before": "但", "from": "賬", "to": "帳", "after": "號資料莫", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 72.1, "pos": 29, "before": "dVPN", "from": "國外", "to": "股癌", "after": "專屬優惠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 72.1, "pos": 12, "before": "入優惠碼", "from": "gooay", "to": "gooaye", "after": "就可以查", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 611.04, "pos": 28, "before": "些旁徵博", "from": "弈", "to": "引", "after": "的東西，", "source": "llm:qwen/qwen3.8-27b", "note": "旁徵博弈→旁徵博引 (term)"}
 {"start": 694.86, "pos": 37, "before": "一點就是", "from": "Age", "to": "Edge", "after": "吧，就我", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 694.86, "pos": 53, "before": "裡面講的", "from": "Age", "to": "Edge", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
+{"start": 727.88, "pos": 3, "before": "臉書的", "from": "賬", "to": "帳", "after": "號上面現", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 898.4, "pos": 6, "before": "那個銅箔", "from": "機", "to": "基", "after": "板那種規", "source": "qwen:qwen/qwen3.8-27b", "note": "銅箔機板→銅箔基板"}
 {"start": 905.94, "pos": 46, "before": "ing在", "from": "VRubin", "to": "Vera Rubin", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 980.58, "pos": 1, "before": "以", "from": "4P", "to": "Forward P/E", "after": "來講那個", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
@@ -13,6 +19,7 @@
 {"start": 1671.4, "pos": 5, "before": "些什麼大", "from": "歪姿", "to": "外資", "after": "啊", "source": "git:d43172a"}
 {"start": 1903.23, "pos": 5, "before": "恭有去過", "from": "禮堂", "to": "里斯本", "after": "嗎", "source": "git:d43172a"}
 {"start": 1908.89, "pos": 26, "before": "個葡萄牙", "from": "禮", "to": "里", "after": "斯本之類", "source": "git:d43172a"}
+{"start": 2182.44, "pos": 12, "before": "在其實網", "from": "絡", "to": "路", "after": "生態就長", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2322.32, "pos": 17, "before": "不會被發", "from": "生", "to": "現", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "發生→發現 (term)"}
 {"start": 2467.4, "pos": 6, "before": "家講的那", "from": "13", "to": "屎山", "after": "代碼啦我", "source": "git:d43172a"}
 {"start": 2500.24, "pos": 20, "before": "面就那種", "from": "13", "to": "屎山", "after": "代碼上面", "source": "git:d43172a"}

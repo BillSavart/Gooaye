@@ -1,5 +1,7 @@
 {"start": 71.26, "pos": 5, "before": "只要使用", "from": "古來", "to": "股癌", "after": "的專屬折", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 255.16, "pos": 5, "before": "然可以在", "from": "白因", "to": "百靈", "after": "果的官網", "source": "git:bc19257"}
+{"start": 586.42, "pos": 0, "before": "", "from": "這些東西的外溢效應，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 616.56, "pos": 0, "before": "", "from": "你知道川普其實剛上的時候真的很多人覺得說幹台灣會被賣掉，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 830.86, "pos": 13, "before": "有人在酸", "from": "艾歇", "to": "愛榭", "after": "克嗎，", "source": "git:bc19257"}
 {"start": 1092.04, "pos": 9, "before": "在次世代", "from": "佳績", "to": "主機", "after": "，", "source": "git:bc19257"}
 {"start": 1700.98, "pos": 8, "before": "放棄加入", "from": "備用", "to": "被動", "after": "投資的行", "source": "git:bc19257"}
@@ -13,6 +15,7 @@
 {"start": 1962.83, "pos": 0, "before": "", "from": "打理由", "to": "達里歐", "after": "今年被笑", "source": "git:bc19257"}
 {"start": 1966.33, "pos": 1, "before": "那", "from": "打理由", "to": "達里歐", "after": "被笑得要", "source": "git:bc19257"}
 {"start": 1968.35, "pos": 2, "before": "你看", "from": "喬", "to": "橋", "after": "水貴為最", "source": "git:bc19257"}
+{"start": 1999.57, "pos": 6, "before": "了無數通", "from": "行", "to": "勤", "after": "人的殺時", "source": "review", "note": "tier1b: commuters"}
 {"start": 2223.33, "pos": 4, "before": "五星吹捧", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2224.13, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2242.55, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

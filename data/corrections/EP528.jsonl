@@ -3,6 +3,8 @@
 {"start": 11.44, "pos": 59, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "git:a4277a0"}
 {"start": 55.9, "pos": 6, "before": "只要搜尋", "from": "nordvpn.com.gooay1", "to": "nordvpn.comgooaye", "after": "或是在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye"}
 {"start": 55.9, "pos": 37, "before": "的優惠碼", "from": "gooay1", "to": "gooaye", "after": "就可以享", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; gooay1→gooaye"}
+{"start": 55.9, "pos": 31, "before": "帳時輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 559.69, "pos": 9, "before": "比較高槓", "from": "杆", "to": "桿", "after": "的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 885.14, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創集團", "source": "git:a4277a0"}
 {"start": 885.92, "pos": 0, "before": "", "from": "維影", "to": "、緯穎", "after": "這樣子", "source": "git:a4277a0"}
 {"start": 889.98, "pos": 0, "before": "", "from": "Flectronic", "to": "Flextronics", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Flectronic→Flextronics"}
@@ -19,14 +21,18 @@
 {"start": 1865.27, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1871.19, "pos": 3, "before": "那想起", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1890.56, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2025.12, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號建議戴", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2035.24, "pos": 1, "before": "是", "from": "正於", "to": "振宇", "after": "五金嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "正於五金→振宇五金"}
 {"start": 2043.3, "pos": 3, "before": "A君在", "from": "愛", "to": "癌", "after": "大指導之", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2051.48, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大曾說", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2053.98, "pos": 2, "before": "沒有", "from": "愛", "to": "癌", "after": "大帥", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2054.68, "pos": 2, "before": "當時", "from": "愛", "to": "癌", "after": "大與麗莎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2068.12, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大喜歡哪", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2257.66, "pos": 6, "before": "有看到網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2620.62, "pos": 8, "before": "晚的軟體", "from": "骨", "to": "股", "after": "一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "軟體骨→軟體股"}
 {"start": 2666.39, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "股價這幾", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 2703.75, "pos": 1, "before": "那", "from": "臺", "to": "台", "after": "積倒是例", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2705.09, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積不在我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2783.5, "pos": 2, "before": "小骨", "from": "貪貧", "to": "攤平", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 2790.04, "pos": 1, "before": "請", "from": "海", "to": "癌", "after": "大推薦一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2822.86, "pos": 0, "before": "", "from": "來", "to": "萊", "after": "尼爾很感", "source": "git:a4277a0"}

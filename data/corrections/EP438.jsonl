@@ -7,6 +7,8 @@
 {"start": 837.4, "pos": 8, "before": "講說三個", "from": "RAC", "to": "Rack", "after": "之類的吧", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 910.62, "pos": 0, "before": "", "from": "林", "to": "凌", "after": "華他拿林", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}
 {"start": 910.62, "pos": 4, "before": "凌華他拿", "from": "林", "to": "凌", "after": "華的", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}
+{"start": 999.78, "pos": 5, "before": "像說像是", "from": "臺", "to": "台", "after": "積像是發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1002.5, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積我不知", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1511.44, "pos": 1, "before": "高", "from": "谷希", "to": "股息", "after": "ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
 {"start": 1540.58, "pos": 6, "before": "熱門的高", "from": "谷希", "to": "股息", "after": "的ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
 {"start": 1542.42, "pos": 4, "before": "那這些高", "from": "谷希", "to": "股息", "after": "ETF的", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
@@ -16,7 +18,9 @@
 {"start": 1623.32, "pos": 41, "before": "是這些高", "from": "谷希", "to": "股息", "after": "的表地在", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
 {"start": 1826.76, "pos": 11, "before": "是經濟的", "from": "儲存", "to": "櫥窗", "after": "啊", "source": "git:bc19257"}
 {"start": 1830.22, "pos": 26, "before": "供應鏈狂", "from": "瘸", "to": "缺", "after": "啊", "source": "llm:qwen/qwen3.8-27b", "note": "狂瘸→狂缺 (term)"}
+{"start": 1945.4, "pos": 13, "before": "生去夜唱", "from": "掛", "to": "括", "after": "號男生是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1961.14, "pos": 5, "before": "茫交易宅", "from": "愛", "to": "癌", "after": "大您好想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1969.0, "pos": 2, "before": "方式", "from": "掛", "to": "括", "after": "號動能問", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2088.82, "pos": 26, "before": "個可能是", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2296.41, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安希望", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2479.8, "pos": 9, "before": "留言想問", "from": "AIDA", "to": "癌大", "after": "尿尿完的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

@@ -1,3 +1,4 @@
+{"start": 53.16, "pos": 14, "before": "市場還是", "from": "隻", "to": "只", "after": "會漲。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 449.46, "pos": 0, "before": "", "from": "Kager", "to": "CAGR", "after": "多屌，", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}
 {"start": 612.56, "pos": 5, "before": "我們先從", "from": "伯", "to": "波", "after": "克夏海瑟", "source": "qwen:qwen/qwen3.8-27b", "note": "伯克夏→波克夏"}
 {"start": 624.1, "pos": 7, "before": "於說投資", "from": "伯", "to": "波", "after": "克夏海瑟", "source": "qwen:qwen/qwen3.8-27b", "note": "伯克夏→波克夏"}
@@ -10,14 +11,26 @@
 {"start": 954.3, "pos": 0, "before": "", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 968.52, "pos": 0, "before": "", "from": "Carvena", "to": "Carvana", "after": "就是二手", "source": "qwen:qwen/qwen3.8-27b", "note": "Carvena→Carvana"}
 {"start": 1280.39, "pos": 7, "before": "廣播傳播", "from": "Nextar", "to": "Nexstar", "after": "賣掉，", "source": "qwen:qwen/qwen3.8-27b", "note": "Nextar→Nexstar"}
+{"start": 1545.77, "pos": 2, "before": "然後", "from": "寫", "to": "血", "after": "拼3天後", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 1551.09, "pos": 7, "before": "3樓負責", "from": "用", "to": "", "after": "假裝公安", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery (Spanish hallucination)"}
+{"start": 1551.09, "pos": 11, "before": "假裝公安", "from": " nosotros nos案", "to": "", "after": "，", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery (Spanish hallucination)"}
+{"start": 1562.89, "pos": 0, "before": "", "from": "期間還有2、3段 waiting list的，", "to": "", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery (delete fabricated waiting list)"}
+{"start": 1575.19, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號業績不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1687.72, "pos": 3, "before": "很喜歡", "from": "愛", "to": "癌", "after": "大節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1698.8, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號小姨子", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1703.48, "pos": 3, "before": "最後做", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1770.44, "pos": 2, "before": "他說", "from": "古埃", "to": "股癌", "after": "你會騙女", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1805.5, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大姐或呂", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1876.69, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1881.11, "pos": 9, "before": "問我誰是", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1933.79, "pos": 3, "before": "是不是", "from": "隻", "to": "只", "after": "會回女粉", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1974.49, "pos": 4, "before": "上TG搜", "from": "愛", "to": "癌", "after": "大的發言", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2524.31, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號去年8", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2526.45, "pos": 5, "before": "把小資金", "from": "掛", "to": "括", "after": "號大約3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2533.67, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大概1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2534.65, "pos": 7, "before": "車用電子", "from": "掛", "to": "括", "after": "號530", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2587.91, "pos": 7, "before": "今天壓到", "from": "要滑要", "to": "藥華藥", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "要滑要→藥華藥"}
+{"start": 2631.05, "pos": 0, "before": "", "from": "不是說什麼你回土就回超生", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2721.03, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大鬍渣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2723.33, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2745.97, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

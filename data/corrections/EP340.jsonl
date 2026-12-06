@@ -2,6 +2,7 @@
 {"start": 13.1, "pos": 12, "before": "馬卡由米", "from": "洪", "to": "鴻", "after": "生醫專業", "source": "qwen:qwen/qwen3.8-27b", "note": "洪生醫→鴻生醫; 米洪→米鴻"}
 {"start": 50.9, "pos": 1, "before": "米", "from": "洪", "to": "鴻", "after": "不僅通過", "source": "qwen:qwen/qwen3.8-27b", "note": "米洪→米鴻"}
 {"start": 74.78, "pos": 2, "before": "那米", "from": "洪生意", "to": "鴻生醫", "after": "在上次的", "source": "git:bc19257"}
+{"start": 944.68, "pos": 1, "before": "後", "from": "麵", "to": "面", "after": "人家翻倍", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 980.08, "pos": 2, "before": "假設", "from": "JODON", "to": "drawdown", "after": "是50%", "source": "git:bc19257"}
 {"start": 1043.88, "pos": 2, "before": "它的", "from": "joltdown", "to": "drawdown", "after": "可能會升", "source": "git:bc19257"}
 {"start": 1292.77, "pos": 2, "before": "像是", "from": "Uptem的", "to": "Optane ", "after": "Memo", "source": "git:bc19257"}
@@ -12,6 +13,7 @@
 {"start": 1457.42, "pos": 0, "before": "", "from": "殷", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "殷業達→英業達"}
 {"start": 1458.32, "pos": 9, "before": "在提到的", "from": "昇", "to": "神", "after": "達，", "source": "git:bc19257"}
 {"start": 1460.16, "pos": 7, "before": "他旗下的", "from": "昇", "to": "神", "after": "雲，", "source": "git:bc19257"}
+{"start": 1530.3, "pos": 0, "before": "", "from": "會不會有很大的受惠，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1548.58, "pos": 7, "before": "高的就是", "from": "微影", "to": "緯穎", "after": "跟鴻海，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1569.84, "pos": 13, "before": "由雲達跟", "from": "微影", "to": "緯穎", "after": "在做，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1573.12, "pos": 4, "before": "就我理解", "from": "微影", "to": "緯穎", "after": "好像有一", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
@@ -30,6 +32,7 @@
 {"start": 1786.94, "pos": 10, "before": "能就會是", "from": "微影", "to": "緯穎", "after": "的2.0", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1790.26, "pos": 5, "before": "是當然跟", "from": "微影", "to": "緯穎", "after": "比，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1791.78, "pos": 0, "before": "", "from": "微影", "to": "緯穎", "after": "目前可能", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1812.16, "pos": 8, "before": "它集團裡", "from": "麵", "to": "面", "after": "包其他東", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1852.7, "pos": 5, "before": "位甘孃的", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1856.62, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 1888.84, "pos": 3, "before": "那請問", "from": "Aida", "to": "癌大", "after": "有認識什", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
@@ -39,6 +42,7 @@
 {"start": 2088.14, "pos": 0, "before": "", "from": "谷愛", "to": "股癌", "after": "不愛我，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 2201.44, "pos": 7, "before": "一次聽到", "from": "AIDA", "to": "癌大", "after": "無法控制", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2207.2, "pos": 2, "before": "但是", "from": "AIDA", "to": "癌大", "after": "笑成這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2253.84, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號想聽並", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2294.6, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2298.56, "pos": 5, "before": "些是使用", "from": "臺子", "to": "台指", "after": "期去做無", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2301.08, "pos": 3, "before": "那其實", "from": "臺子", "to": "台指", "after": "期你就可", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}

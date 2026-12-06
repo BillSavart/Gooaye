@@ -6,6 +6,7 @@
 {"start": 403.86, "pos": 8, "before": "A 還是", "from": "INDA", "to": " INDY", "after": "", "source": "git:bc19257"}
 {"start": 486.55, "pos": 2, "before": "就是", "from": "域名星星", "to": "裕民、新興", "after": "這一種", "source": "git:bc19257"}
 {"start": 572.49, "pos": 18, "before": "摸上了萬", "from": "物", "to": "五", "after": "", "source": "git:bc19257"}
+{"start": 616.63, "pos": 0, "before": "", "from": "那我目前當然身邊也有一些在做", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 956.0, "pos": 7, "before": "是選擇用", "from": "漢", "to": "撼", "after": "訊的卡", "source": "git:bc19257"}
 {"start": 959.72, "pos": 0, "before": "", "from": "漢", "to": "撼", "after": "訊的卡在", "source": "git:bc19257"}
 {"start": 961.44, "pos": 5, "before": "以那時候", "from": "漢", "to": "撼", "after": "訊就大飆", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訊→撼訊"}
@@ -44,6 +45,7 @@
 {"start": 1817.46, "pos": 8, "before": "你看到的", "from": "金財", "to": "精材", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
 {"start": 1820.02, "pos": 5, "before": "端封測的", "from": "金財", "to": "精材", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
 {"start": 1822.56, "pos": 1, "before": "那", "from": "金財", "to": "精材", "after": "我之前買", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
+{"start": 1826.56, "pos": 3, "before": "那個對", "from": "賬", "to": "帳", "after": "單我一直", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1835.54, "pos": 0, "before": "", "from": "金財", "to": "精材", "after": "就是", "source": "git:bc19257"}
 {"start": 1869.62, "pos": 4, "before": "所以你說", "from": "金財", "to": "精材", "after": "或是創意", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
 {"start": 1903.64, "pos": 5, "before": "方說中美", "from": "金", "to": "晶", "after": "集團的中", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}

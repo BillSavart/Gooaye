@@ -11,6 +11,7 @@
 {"start": 959.48, "pos": 6, "before": "22的烏", "from": "鴉", "to": "俄", "after": "戰爭之後", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 973.94, "pos": 8, "before": "22的烏", "from": "鴉", "to": "俄", "after": "戰爭，那", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 983.14, "pos": 13, "before": "是因為烏", "from": "鴉", "to": "俄", "after": "戰爭還是", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 1060.55, "pos": 15, "before": "是會在報", "from": "道", "to": "導", "after": "雜誌上面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1372.84, "pos": 10, "before": "反正就是", "from": "Cloud", "to": "Claude", "after": " Cod", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1439.68, "pos": 59, "before": "有的一個", "from": "表弟", "to": "標的", "after": "，已經持", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 1640.94, "pos": 0, "before": "", "from": "Crowstrike", "to": "CrowdStrike", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
@@ -33,11 +34,14 @@
 {"start": 2501.86, "pos": 14, "before": "到我開著", "from": "蒙宮", "to": "孟恭", "after": "齒卡德X", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙宮→孟恭"}
 {"start": 2509.77, "pos": 31, "before": "長，叫我", "from": "連", "to": "聯", "after": "電不要壓", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 2509.77, "pos": 18, "before": "心，最後", "from": "蒙宮", "to": "孟恭", "after": "看了我的", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙宮→孟恭; 連電→聯電"}
+{"start": 2509.77, "pos": 40, "before": "這麼重，", "from": "掛", "to": "括", "after": "號7成", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2515.83, "pos": 13, "before": "該聽夢裡", "from": "蒙宮", "to": "孟恭", "after": "的建議嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙宮→孟恭"}
 {"start": 2540.95, "pos": 2, "before": "那以", "from": "連", "to": "聯", "after": "電來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 2570.81, "pos": 3, "before": "說不定", "from": "連", "to": "聯", "after": "電後面就", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 2601.37, "pos": 14, "before": "跟大家講", "from": "連", "to": "聯", "after": "電也被笑", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 2601.37, "pos": 33, "before": "年報酬，", "from": "連", "to": "聯", "after": "電是跑硬", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
+{"start": 2601.37, "pos": 6, "before": "就是要買", "from": "臺", "to": "台", "after": "積，你跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2601.37, "pos": 38, "before": "電是跑硬", "from": "臺", "to": "台", "after": "積，這都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2612.04, "pos": 0, "before": "", "from": "蒙公", "to": "孟恭", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 2629.94, "pos": 9, "before": "但還是請", "from": "蒙公", "to": "孟恭", "after": "用肌肉猛", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 2760.9, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大單單大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -1,4 +1,5 @@
 {"start": 32.63, "pos": 5, "before": "意思的是", "from": "eatgather", "to": "Eatgether", "after": "是個報名", "source": "git:bc19257"}
+{"start": 243.88, "pos": 7, "before": "去參加了", "from": "白", "to": "百", "after": "靈果的1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 319.92, "pos": 15, "before": "一個就是", "from": "Face", "to": "Race", "after": "嘛。", "source": "llm:qwen/qwen3.8-27b", "note": "Face→Race (term)"}
 {"start": 372.6, "pos": 7, "before": "其實我在", "from": "骨牌", "to": "股癌", "after": "上面已經", "source": "git:bc19257"}
 {"start": 591.94, "pos": 3, "before": "我看到", "from": "市井", "to": "私訊", "after": "說。", "source": "llm:qwen/qwen3.8-27b", "note": "市井說→私訊說 (term)"}
@@ -7,6 +8,10 @@
 {"start": 656.2, "pos": 0, "before": "", "from": "太聚恆", "to": "泰聚亨", "after": "啊。", "source": "git:bc19257"}
 {"start": 656.96, "pos": 0, "before": "", "from": "程", "to": "晨", "after": "訊科啊。", "source": "git:bc19257"}
 {"start": 736.2, "pos": 1, "before": "叫", "from": "基歐", "to": "績優", "after": "古夢想家", "source": "qwen:qwen/qwen3.8-27b", "note": "基歐→績優"}
+{"start": 1134.49, "pos": 8, "before": "始看到網", "from": "絡", "to": "路", "after": "上有些人", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1916.89, "pos": 5, "before": "方說有些", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1921.35, "pos": 3, "before": "那有些", "from": "賬", "to": "帳", "after": "號呢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1939.15, "pos": 9, "before": "佈那種對", "from": "賬", "to": "帳", "after": "單的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2145.78, "pos": 0, "before": "", "from": "如", "to": "露", "after": "", "source": "git:bc19257"}
 {"start": 2146.1, "pos": 0, "before": "", "from": "入", "to": "亦", "after": "", "source": "git:bc19257"}
 {"start": 2146.72, "pos": 0, "before": "", "from": "易", "to": "", "after": "如電", "source": "git:bc19257"}
@@ -15,4 +20,5 @@
 {"start": 2169.94, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2177.62, "pos": 5, "before": "050跟", "from": "00608", "to": "006208", "after": "是很好的", "source": "llm:qwen/qwen3.8-27b", "note": "00608→006208 (ticker)"}
 {"start": 2190.78, "pos": 2, "before": "然後", "from": "00608", "to": "006208", "after": "就跌得比", "source": "llm:qwen/qwen3.8-27b", "note": "00608→006208 (ticker)"}
+{"start": 2292.44, "pos": 0, "before": "", "from": "你為什麼要這樣子騙人", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2348.64, "pos": 4, "before": "國家的政", "from": "要去", "to": "委", "after": "", "source": "git:bc19257"}

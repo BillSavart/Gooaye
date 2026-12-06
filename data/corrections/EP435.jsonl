@@ -3,9 +3,11 @@
 {"start": 386.13, "pos": 11, "before": "oss的", "from": "鄉親", "to": "廂型", "after": "車過來，", "source": "git:bc19257"}
 {"start": 510.88, "pos": 11, "before": "way ", "from": "and Nashville", "to": "in a nutshell", "after": "裡面，", "source": "git:bc19257"}
 {"start": 512.64, "pos": 9, "before": "是你去搭", "from": "Fuel", "to": "Fjord", "after": "的渡輪，", "source": "git:bc19257"}
+{"start": 537.36, "pos": 6, "before": "果你是為", "from": "瞭", "to": "了", "after": "解成就的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 840.06, "pos": 4, "before": "孟恭或是", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 858.04, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "下一代產", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 886.72, "pos": 14, "before": "FIA跟", "from": "紅白", "to": "鴻海", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "紅白→鴻海 (company)"}
+{"start": 1111.64, "pos": 6, "before": "之前去發", "from": "哥", "to": "", "after": "哥參訪的", "source": "review", "note": "tier1b: MediaTek"}
 {"start": 1296.88, "pos": 5, "before": "接去採用", "from": "靜默", "to": "浸沒", "after": "式，", "source": "git:bc19257"}
 {"start": 1312.2, "pos": 1, "before": "那", "from": "Single Face跟Two Face", "to": "Single-phase跟Two-phase", "after": "都有人使", "source": "git:bc19257"}
 {"start": 1360.7, "pos": 16, "before": "名詞就是", "from": "Coplate", "to": "Cold Plate", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplate→Cold Plate"}
@@ -36,6 +38,7 @@
 {"start": 2062.68, "pos": 14, "before": "50%買", "from": "VO", "to": "VOO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 2090.79, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2108.11, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2150.93, "pos": 7, "before": "萬不要為", "from": "瞭", "to": "了", "after": "解決孤單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2199.18, "pos": 3, "before": "男友是", "from": "古", "to": "股", "after": "癌的，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2203.7, "pos": 3, "before": "男友是", "from": "古", "to": "股", "after": "癌的忠實", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2207.38, "pos": 7, "before": "以聽一下", "from": "古", "to": "股", "after": "癌，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
@@ -43,6 +46,7 @@
 {"start": 2214.78, "pos": 3, "before": "QQ謝", "from": "古", "to": "股", "after": "癌，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2224.06, "pos": 5, "before": "我大孟恭", "from": "古", "to": "股", "after": "癌大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2237.8, "pos": 0, "before": "", "from": "古", "to": "股", "after": "癌大大也", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
+{"start": 2284.74, "pos": 0, "before": "", "from": "Invidia", "to": "NVIDIA", "after": " Tes", "source": "review", "note": "tier1c: NVIDIA"}
 {"start": 2450.66, "pos": 1, "before": "天", "from": "海", "to": "癌", "after": "大有一種", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2452.2, "pos": 2, "before": "想問", "from": "海", "to": "癌", "after": "大畢業後", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2455.76, "pos": 3, "before": "然後祝", "from": "海", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

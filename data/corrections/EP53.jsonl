@@ -1,9 +1,16 @@
+{"start": 476.55, "pos": 0, "before": "", "from": "然後每次都講說鮪魚是最不穩的，一直當機。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 483.29, "pos": 0, "before": "", "from": "只要有人聊到鮪魚我就會吐槽一下，就說他不穩。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 504.49, "pos": 0, "before": "", "from": "所以代表我沒有冤枉他，就是他真的是一個不穩的平台。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 559.01, "pos": 0, "before": "", "from": "可是他其實還是有一些我個人覺得未解的問題。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 694.86, "pos": 2, "before": "然後", "from": "IBE", "to": "IB", "after": " 嘉興", "source": "qwen:qwen/qwen3.8-27b", "note": "IBE→IB"}
 {"start": 734.5, "pos": 1, "before": "就", "from": "付", "to": "複", "after": "委託", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 735.1, "pos": 2, "before": "可是", "from": "付", "to": "複", "after": "委託", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 736.82, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託很貴", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 795.6, "pos": 10, "before": "們開這個", "from": "復國", "to": "富果", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "復國→富果"}
 {"start": 922.71, "pos": 9, "before": "用超貴的", "from": "付", "to": "複", "after": "委託", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 1067.57, "pos": 11, "before": "開的這個", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1070.55, "pos": 11, "before": "開的這個", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1077.85, "pos": 9, "before": "開的這個", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1333.09, "pos": 0, "before": "", "from": "編輯", "to": "邊緣", "after": "運算這個", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 1341.65, "pos": 6, "before": "訂閱這個", "from": "Strategy", "to": "Stratechery", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Strategy→Stratechery (proper_noun)"}
 {"start": 1343.31, "pos": 2, "before": "訂閱", "from": "Mula", "to": "Miula", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}

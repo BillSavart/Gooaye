@@ -1,3 +1,6 @@
+{"start": 37.76, "pos": 7, "before": "們資訊欄", "from": "國外", "to": "股癌", "after": "專屬的連", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 37.76, "pos": 21, "before": "輸入我們", "from": "國外", "to": "股癌", "after": "的專屬代", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 84.86, "pos": 0, "before": "", "from": "所以你講話的習慣就是這樣行，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 297.78, "pos": 71, "before": "然後看到", "from": "秋冠", "to": "Choco", "after": "就說fu", "source": "git:bc19257"}
 {"start": 598.44, "pos": 81, "before": "不是什麼", "from": "90", "to": "九、十", "after": "位數，是", "source": "git:bc19257"}
 {"start": 743.44, "pos": 61, "before": "一點，那", "from": "安芝普", "to": "恩智浦", "after": "跟英菲林", "source": "git:bc19257"}
@@ -9,6 +12,8 @@
 {"start": 1181.54, "pos": 11, "before": "人在討論", "from": "CPU", "to": "CPO", "after": "", "source": "git:bc19257"}
 {"start": 1183.48, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "在過去幾", "source": "git:bc19257"}
 {"start": 1243.14, "pos": 6, "before": "是在一些", "from": "OSET", "to": "OSAT", "after": "跟接人代", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
+{"start": 1288.74, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上到處的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1414.96, "pos": 5, "before": "我看到網", "from": "絡", "to": "路", "after": "上人家分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1637.28, "pos": 9, "before": "7的那種", "from": "CPU", "to": "CPO", "after": "", "source": "git:bc19257"}
 {"start": 1800.45, "pos": 3, "before": "就像是", "from": "Panetti的", "to": "Palantir 的 ", "after": "Onto", "source": "git:bc19257"}
 {"start": 1908.37, "pos": 4, "before": "原來你買", "from": "回答", "to": "輝達", "after": "的原因是", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -17,6 +22,9 @@
 {"start": 2211.12, "pos": 5, "before": "說別再叫", "from": "挨", "to": "癌", "after": "大了", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2213.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有看過", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2442.48, "pos": 7, "before": "叫做皮諾", "from": "球", "to": "丘", "after": "", "source": "git:bc19257"}
+{"start": 2496.86, "pos": 3, "before": "收到的", "from": "臺", "to": "台", "after": "積120", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2507.88, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積120", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2509.76, "pos": 2, "before": "而且", "from": "臺", "to": "台", "after": "積120", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2576.66, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大我跟朋", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2588.84, "pos": 4, "before": "但他想聽", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2590.08, "pos": 5, "before": "的答案請", "from": "挨", "to": "癌", "after": "大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

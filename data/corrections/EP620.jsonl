@@ -25,11 +25,14 @@
 {"start": 1849.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1876.72, "pos": 11, "before": "臭臭的，", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1885.18, "pos": 6, "before": "可以聽到", "from": "愛", "to": "癌", "after": "大看到哪", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1936.04, "pos": 19, "before": "拉盤，拉", "from": "臺", "to": "台", "after": "積基本方", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1936.04, "pos": 27, "before": "方便，拉", "from": "臺", "to": "台", "after": "積點數影", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1952.2, "pos": 0, "before": "", "from": "新井碩", "to": "欣興、景碩、", "after": "南電", "source": "git:d43172a"}
 {"start": 2107.02, "pos": 8, "before": "女，希望", "from": "Aida", "to": "癌大", "after": "祝我聖誕", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 希望Aida→希望癌大; 望Aida→望癌大"}
 {"start": 2107.02, "pos": 25, "before": "時候會想", "from": "Aida", "to": "癌大", "after": "跟我同年", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 希望Aida→希望癌大; 望Aida→望癌大"}
 {"start": 2115.58, "pos": 14, "before": "很想請教", "from": "Aida", "to": "癌大", "after": "有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2135.34, "pos": 2, "before": "也祝", "from": "Aida", "to": "癌大", "after": "全家聖誕", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 祝Aida→祝癌大"}
+{"start": 2205.58, "pos": 20, "before": "己變聰明", "from": "瞭", "to": "了", "after": "，可是那", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2345.54, "pos": 19, "before": "票，想問", "from": "愛", "to": "癌", "after": "大想法，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2397.98, "pos": 18, "before": "你要一個", "from": "架頭", "to": "價投", "after": "的跑去做", "source": "qwen:qwen/qwen3.8-27b", "note": "個架頭→個價投; 架頭→價投; 架頭的→價投的"}
 {"start": 2492.7, "pos": 24, "before": "的暴走版", "from": "AIDA", "to": "癌大", "after": "，大哥今", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

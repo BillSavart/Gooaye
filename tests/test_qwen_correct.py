@@ -14,6 +14,7 @@ from src.qwen_correct import (
     apply_corrections,
     build_chunks,
     build_prompt,
+    build_sweep_chunks,
     is_listener_id_note,
     parse_timestamps,
     phonetic_similarity,
@@ -353,3 +354,44 @@ def test_apply_corrections_with_overrides_and_idempotency(tmp_path: Path):
     )
     apply_corrections(out_path, review_path, tdir, cdir, write=True, only_agreed=True)
     assert len(load_edits("EP200", cdir)) == 2
+
+
+def test_build_sweep_chunks_low_conf_and_full(tmp_path: Path):
+    segs = [
+        {"start": i * 3.0, "end": (i + 1) * 3.0, "text": f"段落文字第{i}句", "min_word_prob": 0.8, "avg_logprob": -0.1}
+        for i in range(25)
+    ]
+    segs[10]["min_word_prob"] = 0.01
+    segs[10]["low_confidence_words"] = [{"word": "臺亞電", "prob": 0.01}]
+    segs[2]["min_word_prob"] = 0.01
+    segs[2]["low_confidence_words"] = [{"word": "個", "prob": 0.01}]  # trivial function word ignored
+    tdir, rdir, _ = _write_episode(tmp_path, "EP301", segs, tickers=["台達電"])
+    _write_episode(tmp_path, "EP305", segs[:6], tickers=["TSM"])
+
+    low_chunks = build_sweep_chunks(
+        "low-conf",
+        transcripts_dir=tdir,
+        reports_dir=rdir,
+        glossary_path=tmp_path / "missing.json",
+        manifest_path=tmp_path / "missing_m.json",
+        max_word_prob=0.05,
+    )
+    assert len(low_chunks) == 1
+    assert low_chunks[0].ep == "EP301"
+    assert low_chunks[0].id.startswith("EP301:lowconf@")
+    assert any(s["start"] == 30.0 for s in low_chunks[0].editable)
+    assert any("臺亞電" in n["raw_term"] for n in low_chunks[0].review_notes)
+
+    full_chunks = build_sweep_chunks(
+        "full",
+        transcripts_dir=tdir,
+        reports_dir=rdir,
+        glossary_path=tmp_path / "missing.json",
+        manifest_path=tmp_path / "missing_m.json",
+        ep_range=(300, 310),
+        newest_first=True,
+        window_segs=10,
+    )
+    assert [c.ep for c in full_chunks] == ["EP305", "EP301", "EP301", "EP301"]
+    assert sum(len(c.editable) for c in full_chunks if c.ep == "EP301") == 25
+

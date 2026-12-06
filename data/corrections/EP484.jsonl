@@ -1,4 +1,5 @@
 {"start": 3.92, "pos": 31, "before": "er紅機", "from": "木耳", "to": "墨爾", "after": "本質感對", "source": "llm:qwen/qwen3.8-27b", "note": "木耳本→墨爾本 (term)"}
+{"start": 3.92, "pos": 29, "before": "Acer", "from": "紅機", "to": "宏碁", "after": "墨爾本質", "source": "review", "note": "tier1b: Acer"}
 {"start": 714.34, "pos": 14, "before": "接看到艾", "from": "斯", "to": "司", "after": "摩爾的工", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}
 {"start": 726.14, "pos": 3, "before": "就是艾", "from": "斯", "to": "司", "after": "摩爾那邊", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}
 {"start": 1242.04, "pos": 15, "before": "能有被像", "from": "DAO", "to": "Dell", "after": "搶走，", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
@@ -19,6 +20,7 @@
 {"start": 1602.72, "pos": 3, "before": "他知道", "from": "Mcore", "to": "Amkor", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Mcore→Amkor"}
 {"start": 1715.04, "pos": 2, "before": "怎麼", "from": "回答", "to": "輝達", "after": "Rubi", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2150.02, "pos": 2, "before": "謝謝", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
+{"start": 2201.55, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號太平小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2222.13, "pos": 7, "before": "可能像陳", "from": "靜才", "to": "進財", "after": "他們也是", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2331.03, "pos": 2, "before": "感謝", "from": "夢工", "to": "孟恭", "after": "大每星期", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 2673.28, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大說bl", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

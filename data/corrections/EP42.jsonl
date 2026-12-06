@@ -11,6 +11,7 @@
 {"start": 950.71, "pos": 0, "before": "", "from": "證券", "to": "政權", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "證券→政權 (term)"}
 {"start": 1193.54, "pos": 2, "before": "就是", "from": "柱", "to": "駐", "after": "龍啊。", "source": "git:bc19257"}
 {"start": 1194.7, "pos": 2, "before": "豐達", "from": "克", "to": "科", "after": "啊。", "source": "git:bc19257"}
+{"start": 1235.03, "pos": 8, "before": "特又不是", "from": "隻", "to": "只", "after": "玩航空股", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1311.27, "pos": 8, "before": "推薦玉山", "from": "復國", "to": "富果", "after": "。", "source": "git:bc19257"}
 {"start": 1322.87, "pos": 2, "before": "本來", "from": "復國", "to": "富果", "after": "開的條件", "source": "qwen:qwen/qwen3.8-27b", "note": "復國→富果"}
 {"start": 1334.49, "pos": 9, "before": "利其實是", "from": "彈", "to": "談", "after": "出來的。", "source": "git:bc19257"}

@@ -35,4 +35,5 @@
 {"start": 1876.65, "pos": 6, "before": "在講這個", "from": "CE Project", "to": "CD Projekt", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CE Project→Projekt"}
 {"start": 1904.65, "pos": 3, "before": "再來是", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2301.97, "pos": 5, "before": "女萬事主", "from": "愛", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2331.03, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號約40", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2334.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大太年輕", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -1,4 +1,5 @@
 {"start": 40.24, "pos": 57, "before": "200，", "from": "骨骸", "to": "股癌", "after": "聽眾點擊", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 202.41, "pos": 14, "before": "，他是在", "from": "臺", "to": "台", "after": "積上班，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 998.95, "pos": 7, "before": "那時候的", "from": "臺子", "to": "台指", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1424.22, "pos": 3, "before": "你不要", "from": "", "to": "，", "after": "別人的股", "source": "git:bc19257"}
 {"start": 1424.22, "pos": 6, "before": "要，別人", "from": "的股票", "to": "", "after": "", "source": "git:bc19257"}
@@ -16,8 +17,13 @@
 {"start": 2308.68, "pos": 2, "before": "我的", "from": "GI", "to": "職涯", "after": "發展保險", "source": "git:bc19257"}
 {"start": 2482.15, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是怎麼養", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2487.97, "pos": 5, "before": "另外近期", "from": "AIDA", "to": "癌大", "after": "一直在爆", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2734.66, "pos": 6, "before": "樣開歐洲", "from": "賬", "to": "帳", "after": "戶比較合", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2754.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號EP1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2765.8, "pos": 0, "before": "", "from": "Celantis", "to": "Stellantis", "after": "或是Vo", "source": "git:bc19257"}
+{"start": 2770.5, "pos": 5, "before": "以在美股", "from": "賬", "to": "帳", "after": "戶是買得", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2786.07, "pos": 7, "before": "教如果是", "from": "愛", "to": "癌", "after": "大的話", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2791.53, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號比如三", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2807.25, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號假定兩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2809.77, "pos": 4, "before": "那再麻煩", "from": "愛", "to": "癌", "after": "大替小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2812.35, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大也祝愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2812.35, "pos": 6, "before": "癌大也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

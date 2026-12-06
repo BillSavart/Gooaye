@@ -16,6 +16,7 @@
 {"start": 991.93, "pos": 4, "before": "那可是在", "from": "Pentier", "to": "Palantir", "after": "這次的採", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
 {"start": 993.47, "pos": 4, "before": "你要知道", "from": "Pentier", "to": "Palantir", "after": "是一個走", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
 {"start": 1074.85, "pos": 5, "before": "為我看了", "from": "Pantheon", "to": "Palantir", "after": "這個說法", "source": "git:d43172a"}
+{"start": 1208.47, "pos": 13, "before": "蝦就他媽", "from": "氣癢", "to": "棄養", "after": "了，", "source": "review", "note": "tier1b: abandoned OpenClaw lobster"}
 {"start": 1292.01, "pos": 7, "before": "I業者在", "from": "Pantheon", "to": "Palantir", "after": "這一次的", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 1350.35, "pos": 12, "before": "變成是像", "from": "parenteer", "to": "Palantir", "after": "他的一個", "source": "git:d43172a"}
 {"start": 1356.51, "pos": 2, "before": "你用", "from": "cosmodel", "to": "closed model", "after": ",", "source": "git:d43172a"}
@@ -40,9 +41,16 @@
 {"start": 1639.16, "pos": 0, "before": "", "from": "EPIC", "to": "EPYC", "after": "也創下了", "source": "git:d43172a"}
 {"start": 1709.68, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1714.42, "pos": 13, "before": "三寶爸的", "from": "古埃", "to": "股癌", "after": "筆記，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1806.21, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號物理治", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1941.11, "pos": 0, "before": "", "from": "懵公", "to": "孟恭", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "懵公→孟恭"}
+{"start": 2015.55, "pos": 1, "before": "但", "from": "臺", "to": "台", "after": "積沒什麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2016.49, "pos": 1, "before": "用", "from": "臺", "to": "台", "after": "積明年的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2019.65, "pos": 7, "before": "得現在買", "from": "臺", "to": "台", "after": "積會掉入", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2095.05, "pos": 0, "before": "", "from": "然後接著它變成了440塊，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 2422.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號網球夥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2590.79, "pos": 7, "before": "點像那種", "from": "孤", "to": "辜", "after": "家的長相", "source": "git:d43172a"}
 {"start": 2593.33, "pos": 5, "before": "實我覺得", "from": "孤", "to": "辜", "after": "家長相就", "source": "git:d43172a"}
+{"start": 2660.41, "pos": 6, "before": "會幹一些", "from": "賬", "to": "帳", "after": "號什麼，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2694.07, "pos": 5, "before": "面一位林", "from": "孔", "to": "口", "after": "捏軟新手", "source": "git:d43172a"}
 {"start": 2735.63, "pos": 4, "before": "七月我是", "from": "jodan", "to": "Drawdown", "after": "到30幾", "source": "git:d43172a"}
 {"start": 2794.97, "pos": 7, "before": "是她跟張", "from": "嘉", "to": "家", "after": "倫以前有", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}

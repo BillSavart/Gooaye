@@ -1,4 +1,9 @@
+{"start": 148.05, "pos": 0, "before": "", "from": "啊不就還好我老婆可能不會聽到那一段。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 417.19, "pos": 0, "before": "", "from": "然後再來他在Central Place，然後在其他地方都有一些那種什麼度假屋。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 417.27, "pos": 0, "before": "", "from": "然後再來他在Central Place，然後在其他地方都有一些那種什麼度假屋。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 481.94, "pos": 3, "before": "像那個", "from": "Catie", "to": "Kelly", "after": " Cla", "source": "review", "note": "tier1b: Kelly Clarkson"}
 {"start": 552.21, "pos": 8, "before": "後來那種", "from": "Prenap", "to": "Prenup", "after": "為什麼會", "source": "git:bc19257"}
+{"start": 671.71, "pos": 4, "before": "家和萬事", "from": "心", "to": "興", "after": "是真的啦", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1451.32, "pos": 3, "before": "或者說", "from": "揮打", "to": "輝達", "after": "跟狗屎一", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1960.02, "pos": 2, "before": "他說", "from": "四季", "to": "市值", "after": "型大盤E", "source": "git:bc19257"}
 {"start": 1963.3, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "分享優質", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
@@ -14,7 +19,10 @@
 {"start": 2522.84, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2537.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2580.74, "pos": 0, "before": "", "from": "竹尾", "to": "主委", "after": "績效長紅", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2581.92, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號卜個人", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2622.84, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2640.6, "pos": 16, "before": "體工程師", "from": "掛", "to": "括", "after": "號效，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2697.3, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2748.17, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2772.58, "pos": 1, "before": "最", "from": "愛", "to": "癌", "after": "大家及一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3017.27, "pos": 10, "before": "名其妙的", "from": "乾", "to": "幹", "after": "媽的變熟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

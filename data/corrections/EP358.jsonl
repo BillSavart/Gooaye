@@ -9,6 +9,7 @@
 {"start": 948.14, "pos": 33, "before": "過，就是", "from": "紅白", "to": "鴻佰", "after": "跟", "source": "git:bc19257"}
 {"start": 954.3, "pos": 0, "before": "", "from": "謠傳", "to": "緯創", "after": "嘛", "source": "git:bc19257"}
 {"start": 1008.4, "pos": 18, "before": "能會交給", "from": "SROCK", "to": "ASRock", "after": "，華擎", "source": "git:bc19257"}
+{"start": 1037.6, "pos": 12, "before": "是日商的", "from": "EBITDA", "to": "Ibiden", "after": "", "source": "review", "note": "tier1b: Ibiden ABF substrate"}
 {"start": 1040.24, "pos": 7, "before": "像是可能", "from": "KOWAS", "to": "CoWoS", "after": "的封裝機", "source": "git:bc19257"}
 {"start": 1046.66, "pos": 0, "before": "", "from": "施市", "to": "濕", "after": "製程裡面", "source": "git:bc19257"}
 {"start": 1092.16, "pos": 15, "before": "酷玩那個", "from": "cold plate", "to": " Coldplay", "after": "，是co", "source": "git:bc19257"}
@@ -39,6 +40,7 @@
 {"start": 2151.96, "pos": 28, "before": "險嗎，做", "from": "來", "to": "癌", "after": "大每天都", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2326.85, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好想請", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2329.61, "pos": 14, "before": "考邏輯，", "from": "AIDA", "to": "癌大", "after": "會怎麼選", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
+{"start": 2329.61, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號而趴數", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2337.36, "pos": 0, "before": "", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2358.92, "pos": 9, "before": "要去設定", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 2365.3, "pos": 2, "before": "一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}

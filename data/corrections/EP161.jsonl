@@ -21,6 +21,7 @@
 {"start": 2497.63, "pos": 2, "before": "然後", "from": "續復", "to": "旭富", "after": "工廠大火", "source": "git:bc19257"}
 {"start": 2504.09, "pos": 8, "before": "好是投資", "from": "四星", "to": "世芯", "after": "KY的時", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 2600.27, "pos": 12, "before": "050,", "from": "608", "to": "006208", "after": ",", "source": "git:bc19257"}
+{"start": 2600.27, "pos": 0, "before": "", "from": "IVVSPY", "to": "IVV、SPY", "after": ",005", "source": "review", "note": "tier1c: ETF tickers"}
 {"start": 2636.64, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "為什麼季", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2644.52, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "自己會這", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2685.26, "pos": 2, "before": "他說", "from": "秋口", "to": "Choco", "after": "大便之我", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

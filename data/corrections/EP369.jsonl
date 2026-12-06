@@ -20,7 +20,9 @@
 {"start": 1933.47, "pos": 7, "before": "都要用雙", "from": "向式的靜默", "to": "相式浸沒", "after": "，", "source": "git:bc19257"}
 {"start": 2335.44, "pos": 7, "before": "要從這個", "from": "壽星", "to": "受薪", "after": "階級變成", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 2354.04, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2364.42, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號小弟，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2665.09, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2665.71, "pos": 7, "before": "開了期貨", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2671.69, "pos": 5, "before": "我想聽著", "from": "挨", "to": "癌", "after": "大的聲音", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2678.51, "pos": 4, "before": "最後祝福", "from": "挨", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2702.07, "pos": 5, "before": "以直接買", "from": "臺子旗", "to": "台指期", "after": "就好，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}

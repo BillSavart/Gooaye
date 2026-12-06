@@ -1,16 +1,22 @@
 {"start": 39.8, "pos": 11, "before": "天必玩的", "from": "Astrobar", "to": "Astro Bot", "after": "宇宙機器", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar→Astro Bot"}
 {"start": 705.32, "pos": 7, "before": "SMC的", "from": "F-SPA", "to": "Fab 18", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "F-SPA→Fab 18 (company)"}
+{"start": 1304.47, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "講我們的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1439.01, "pos": 5, "before": "一些什麼", "from": "兵", "to": "丙", "after": "種的資金", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
 {"start": 1678.34, "pos": 6, "before": "的為這個", "from": "confluence", "to": "Confluent", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "confluence→Confluent"}
+{"start": 1708.92, "pos": 7, "before": "人他就是", "from": "隻", "to": "只", "after": "會看場所", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1725.42, "pos": 5, "before": "直播看到", "from": "古來", "to": "股癌", "after": "來鬥內", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1802.11, "pos": 1, "before": "來", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1802.45, "pos": 6, "before": "我本名的", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1820.11, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1921.59, "pos": 2, "before": "一些", "from": "CPU", "to": "CPO", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2091.24, "pos": 8, "before": "會一起聽", "from": "古來", "to": "股癌", "after": "的老公R", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2261.36, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2383.1, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2391.92, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2503.9, "pos": 3, "before": "他就是", "from": "隻", "to": "只", "after": "想要跟他", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2619.04, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2930.77, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": " 您好", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2937.47, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "還多多指", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2943.01, "pos": 2, "before": "感謝", "from": "Ida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2949.19, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "派來的", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2951.15, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "安安", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

@@ -1,4 +1,6 @@
+{"start": 74.44, "pos": 28, "before": "網，輸入", "from": "國外", "to": "股癌", "after": "專屬的優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 467.84, "pos": 0, "before": "", "from": "咒識", "to": "宙斯", "after": "法則", "source": "llm:qwen/qwen3.8-27b", "note": "咒識→宙斯 (term)"}
+{"start": 605.91, "pos": 5, "before": "就講我多", "from": "賬", "to": "帳", "after": "號轉給你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 659.59, "pos": 3, "before": "不會上", "from": "Fres", "to": "Threads", "after": "公神", "source": "qwen:qwen/qwen3.8-27b", "note": "Fres→Threads"}
 {"start": 879.95, "pos": 2, "before": "那個", "from": "尼基", "to": "妮姬", "after": "跟中二", "source": "llm:qwen/qwen3.8-27b", "note": "尼基→妮姬 (proper_noun)"}
 {"start": 1144.94, "pos": 2, "before": "新日", "from": "行", "to": "興", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "新日行→新日興"}
@@ -8,22 +10,29 @@
 {"start": 1232.94, "pos": 0, "before": "", "from": "社評", "to": "射頻", "after": "原件設計", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
 {"start": 1232.94, "pos": 2, "before": "射頻", "from": "原", "to": "元", "after": "件設計上", "source": "qwen:qwen/qwen3.8-27b", "note": "射頻原件→射頻元件; 社評→射頻"}
 {"start": 1296.78, "pos": 0, "before": "", "from": "惡工", "to": "二供", "after": "對付你", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
+{"start": 1357.58, "pos": 10, "before": "這個東西", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1570.74, "pos": 7, "before": "越多的報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1739.72, "pos": 7, "before": "gle在", "from": "Government Sites", "to": "Goldman Sachs", "after": "", "source": "git:d43172a"}
 {"start": 1768.84, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "和Ope", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1792.08, "pos": 3, "before": "它就是", "from": "隻", "to": "只", "after": "用某一種", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2066.45, "pos": 2, "before": "夢夢", "from": "", "to": "孟恭", "after": "猛公猛公", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2066.45, "pos": 6, "before": "孟恭猛公", "from": "猛公", "to": "", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2066.45, "pos": 4, "before": "夢夢孟恭", "from": "猛公", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2179.69, "pos": 2, "before": "安安", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2184.01, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "知道", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2193.22, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號臺語", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2194.86, "pos": 0, "before": "", "from": "WordGain", "to": "窩金", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "WordGain→窩金 (proper_noun)"}
 {"start": 2202.2, "pos": 3, "before": "AI ", "from": "Adaptive", "to": "aiDAPTIV+", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 2203.5, "pos": 0, "before": "", "from": "Adaptive", "to": "aiDAPTIV+", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 2224.02, "pos": 0, "before": "", "from": "Adaptive", "to": "aiDAPTIV+", "after": "剛出的時", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 2230.28, "pos": 1, "before": "林", "from": "偉", "to": "緯", "after": "博士", "source": "llm:qwen/qwen3.8-27b", "note": "林偉→林緯 (proper_noun)"}
+{"start": 2330.24, "pos": 2, "before": "那個", "from": "賬", "to": "帳", "after": "單直接爆", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2355.62, "pos": 0, "before": "", "from": "Adventech", "to": "Advantech", "after": "", "source": "review", "note": "tier1c: Advantech"}
 {"start": 2356.32, "pos": 1, "before": "就", "from": "煙花", "to": "研華", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 2409.84, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "去搞的節", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2418.78, "pos": 2, "before": "高號", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2425.44, "pos": 3, "before": "到私訊", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2426.98, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2433.82, "pos": 2, "before": "麻煩", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2439.94, "pos": 4, "before": "第二名是", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2455.25, "pos": 3, "before": "希望聽", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

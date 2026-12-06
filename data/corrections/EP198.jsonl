@@ -15,6 +15,7 @@
 {"start": 1074.51, "pos": 9, "before": "are跟", "from": "Crowstrike", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
 {"start": 1106.02, "pos": 7, "before": "先掛一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1118.34, "pos": 4, "before": "在年初的", "from": "Trader Dock", "to": "Teladoc", "after": "我把它停", "source": "llm:qwen/qwen3.8-27b", "note": "Trader Dock→Teladoc (company)"}
+{"start": 1118.34, "pos": 15, "before": "我把它停", "from": "準", "to": "損", "after": "掉的時候", "source": "review", "note": "tier1b: stop loss"}
 {"start": 1132.96, "pos": 9, "before": "are跟", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1184.78, "pos": 7, "before": "其他我大", "from": "全職", "to": "權值", "after": "的表現，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1298.24, "pos": 3, "before": "這個P", "from": "", "to": "/E", "after": " rat", "source": "llm:qwen/qwen3.8-27b", "note": "P ratio→P/E ratio (term)"}

@@ -1,6 +1,7 @@
 {"start": 90.96, "pos": 18, "before": "能買一個", "from": "表弟", "to": "標的", "after": "隨便買然", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 136.18, "pos": 6, "before": "或是你開", "from": "臺子", "to": "台指", "after": "期，不是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 136.18, "pos": 12, "before": "期，不是", "from": "臺子", "to": "台指", "after": "期，加權", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 840.55, "pos": 2, "before": "那裡", "from": "麵", "to": "面", "after": "包一堆廢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1192.06, "pos": 1, "before": "我", "from": "沒抄尾", "to": "美超微", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "抄尾→超微; 沒抄尾→美超微"}
 {"start": 1449.66, "pos": 6, "before": "說目前的", "from": "COWAS", "to": "CoWoS", "after": "的騙數是", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 的COWAS→的CoWoS"}
 {"start": 1469.92, "pos": 14, "before": "種AI的", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
@@ -9,13 +10,21 @@
 {"start": 1504.72, "pos": 6, "before": "去推測在", "from": "M-Core", "to": "Amkor", "after": "跟Int", "source": "git:bc19257"}
 {"start": 1507.04, "pos": 7, "before": "第三方的", "from": "OSET", "to": "OSAT", "after": ",", "source": "git:bc19257"}
 {"start": 1543.09, "pos": 13, "before": "sis跟", "from": "Widstrong", "to": "Wistron", "after": "在做，", "source": "llm:qwen/qwen3.8-27b", "note": "Widstrong→Wistron (company)"}
+{"start": 1543.09, "pos": 4, "before": "就是兩家", "from": "Ingresis", "to": "Ingrasys", "after": "跟Wis", "source": "review", "note": "tier1b: Foxconn Ingrasys"}
+{"start": 1765.75, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號劉成的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1796.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號為什麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1824.01, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大愛寧", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1826.27, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1829.31, "pos": 2, "before": "我愛", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1837.33, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1839.73, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1890.65, "pos": 5, "before": "能親友的", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2012.17, "pos": 9, "before": "你的嘴巴", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2029.69, "pos": 12, "before": "你的嘴巴", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2104.9, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大懶叫巨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2108.37, "pos": 4, "before": "一一想問", "from": "挨", "to": "癌", "after": "大打C帝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2126.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號自己接", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2136.6, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號雖然相", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2138.28, "pos": 1, "before": "想", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2279.5, "pos": 7, "before": "望我遊戲", "from": "網", "to": "王", "after": "卡一張買", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2344.68, "pos": 12, "before": "y有一個", "from": "古埃", "to": "股癌", "after": "爾任城", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -26,6 +35,15 @@
 {"start": 2464.7, "pos": 0, "before": "", "from": "擊", "to": "極", "after": "推楊梅", "source": "git:bc19257"}
 {"start": 2465.6, "pos": 1, "before": "首", "from": "屋", "to": "烏", "after": "客家海鮮", "source": "git:bc19257"}
 {"start": 2472.66, "pos": 2, "before": "推薦", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2558.86, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "上很討厭", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2577.26, "pos": 3, "before": "包裝成", "from": "高game", "to": "Galgame", "after": "的恐怖遊", "source": "git:bc19257"}
 {"start": 2609.79, "pos": 5, "before": "以想問問", "from": "愛", "to": "癌", "after": "大除了M", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2656.91, "pos": 6, "before": "拿名人的", "from": "賬", "to": "帳", "after": "號去仿冒", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2675.11, "pos": 8, "before": "這些詐騙", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2680.87, "pos": 5, "before": "後開一堆", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2741.38, "pos": 1, "before": "我", "from": "賬", "to": "帳", "after": "號直接被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2762.1, "pos": 3, "before": "台灣的", "from": "Mela", "to": "Meta", "after": "員工", "source": "qwen:qwen/qwen3.8-27b", "note": "Mela→Meta"}
+{"start": 2841.44, "pos": 3, "before": "45%", "from": "SMP500", "to": " S&P 500", "after": "", "source": "review", "note": "tier1c: S&P 500"}
+{"start": 2935.48, "pos": 6, "before": "你不開槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2938.5, "pos": 6, "before": "要不開槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2940.48, "pos": 9, "before": "方要開槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

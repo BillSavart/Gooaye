@@ -24,5 +24,6 @@
 {"start": 2536.84, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2549.44, "pos": 1, "before": "做", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2583.48, "pos": 3, "before": "把你當", "from": "跳蛋", "to": "踏墊", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "跳蛋→踏墊 (term)"}
+{"start": 2633.29, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號記著下", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2902.62, "pos": 5, "before": "前有提到", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch,→Impinj,; Inpinch→Impinj"}
 {"start": 2917.44, "pos": 6, "before": "其實像是", "from": "Inpinch", "to": "Impinj", "after": "的RFI", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch→Impinj"}

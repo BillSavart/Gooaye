@@ -1,6 +1,7 @@
 {"start": 276.68, "pos": 7, "before": "使用這個", "from": "四", "to": "市", "after": "值型指數", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
 {"start": 300.6, "pos": 7, "before": "這個大盤", "from": "四", "to": "市", "after": "值型ET", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
 {"start": 666.29, "pos": 4, "before": "你把你的", "from": "吉", "to": "集", "after": "保庫存我", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
+{"start": 668.07, "pos": 1, "before": "那", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1224.44, "pos": 1, "before": "借", "from": "兵", "to": "丙", "after": "種或什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
 {"start": 1276.62, "pos": 6, "before": "詠做這個", "from": "TTDI", "to": "TDDI", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "TTDI→TDDI"}
 {"start": 1286.3, "pos": 6, "before": "說像是世", "from": "新", "to": "芯", "after": "KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}

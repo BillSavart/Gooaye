@@ -26,6 +26,7 @@
 {"start": 2326.58, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2327.2, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2427.52, "pos": 7, "before": "就是一個", "from": "D-SPAC", "to": "DE-SPAC", "after": "的公司，", "source": "git:bc19257"}
+{"start": 2450.18, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "媽的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2492.12, "pos": 4, "before": "很喜歡聽", "from": "AIDA", "to": "癌大", "after": "分享一些", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2495.46, "pos": 12, "before": "股也是在", "from": "AIDA", "to": "癌大", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2505.2, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

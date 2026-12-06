@@ -6,10 +6,14 @@
 {"start": 1171.54, "pos": 61, "before": "或者說在", "from": "BRAKON", "to": "Broadcom", "after": "這裡，大", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; BRAKON這→Broadcom這"}
 {"start": 1241.84, "pos": 30, "before": "邊掌握了", "from": "零化銀", "to": "磷化銦", "after": "基板，算", "source": "qwen:qwen/qwen3.8-27b", "note": "零化銀→磷化銦"}
 {"start": 1261.5, "pos": 19, "before": "就卡你的", "from": "零化銀", "to": "磷化銦", "after": "或是有的", "source": "qwen:qwen/qwen3.8-27b", "note": "零化銀→磷化銦"}
+{"start": 1410.6, "pos": 0, "before": "", "from": "所以可能等到他們自己的廠商，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1438.8, "pos": 5, "before": "再來最近", "from": "Parentier", "to": "Palantir", "after": "也開了一", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
 {"start": 1510.76, "pos": 7, "before": "最近看到", "from": "Paymentier", "to": "Palantir", "after": "直接整個", "source": "qwen:qwen/qwen3.8-27b", "note": "Paymentier→Palantir"}
 {"start": 1647.72, "pos": 6, "before": "可能像是", "from": "Parentier", "to": "Palantir", "after": "或是像C", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; 是Parentier→是Palantir"}
 {"start": 1672.64, "pos": 4, "before": "那所以像", "from": "Parentier", "to": "Palantir", "after": "這個財報", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; 像Parentier→像Palantir"}
 {"start": 1737.62, "pos": 5, "before": "我覺得像", "from": "Parentier", "to": "Palantir", "after": "就是扮演", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; 像Parentier→像Palantir"}
 {"start": 1767.26, "pos": 7, "before": "會覺得像", "from": "Parentier", "to": "Palantir", "after": "這份財報", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; 像Parentier→像Palantir"}
+{"start": 2397.32, "pos": 4, "before": "就是說在", "from": "臺", "to": "台", "after": "積開了一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2441.24, "pos": 3, "before": "所以當", "from": "臺", "to": "台", "after": "積一開始", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2627.77, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號10分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2807.93, "pos": 12, "before": "了我一則", "from": "FRED", "to": "Threads", "after": "文，", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}

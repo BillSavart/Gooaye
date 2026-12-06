@@ -1,3 +1,5 @@
+{"start": 61.68, "pos": 1, "before": "為", "from": "瞭", "to": "了", "after": "解決台灣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 68.88, "pos": 26, "before": "，以5%", "from": "錫氮", "to": "希代", "after": "胺的成分", "source": "review", "note": "tier1b: Stemoxydine 5%"}
 {"start": 79.53, "pos": 1, "before": "白", "from": "麗", "to": "藜", "after": "蘆醇多酚", "source": "llm:qwen/qwen3.8-27b", "note": "白麗蘆醇→白藜蘆醇 (term)"}
 {"start": 198.87, "pos": 7, "before": "一位就是", "from": "Mula", "to": "Miula", "after": ",M觀點", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula; 的Mula→的Miula; 點的Mula→點的Miula"}
 {"start": 198.87, "pos": 17, "before": "M觀點的", "from": "Mula", "to": "Miula", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula; 的Mula→的Miula; 點的Mula→點的Miula"}
@@ -41,3 +43,4 @@
 {"start": 2213.67, "pos": 9, "before": "女想請教", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2233.71, "pos": 4, "before": "超過部分", "from": "壽星", "to": "受薪", "after": "階級的月", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 2260.83, "pos": 3, "before": "想請教", "from": "挨", "to": "癌", "after": "大對於收", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2525.44, "pos": 14, "before": "待你的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

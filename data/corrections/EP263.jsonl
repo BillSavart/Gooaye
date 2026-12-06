@@ -1,5 +1,6 @@
 {"start": 187.12, "pos": 8, "before": "類似一個", "from": "self", "to": "sell", "after": " put", "source": "git:bc19257"}
 {"start": 264.2, "pos": 4, "before": "就這種在", "from": "Fabulous", "to": "Fabless", "after": "上班的，", "source": "git:bc19257"}
+{"start": 475.62, "pos": 0, "before": "", "from": "你未必會把自己，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 709.09, "pos": 0, "before": "", "from": "ONRP", "to": "ON RRP", "after": "裡面是停", "source": "git:bc19257"}
 {"start": 857.53, "pos": 0, "before": "", "from": "虛固醇", "to": "需求端", "after": "非常的強", "source": "llm:qwen/qwen3.8-27b", "note": "虛固醇→需求端 (term)"}
 {"start": 879.93, "pos": 0, "before": "", "from": "Found", "to": "Fund", "after": " Man", "source": "git:bc19257"}

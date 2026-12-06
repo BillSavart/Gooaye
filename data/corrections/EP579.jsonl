@@ -1,6 +1,9 @@
+{"start": 55.04, "pos": 25, "before": "武器五倍", "from": "餘值", "to": "魚油", "after": "。", "source": "review", "note": "tier1b: fish oil ad"}
 {"start": 58.98, "pos": 0, "before": "", "from": "1PA", "to": "EPA", "after": "加DHA", "source": "llm:qwen/qwen3.8-27b", "note": "1PA→EPA (term)"}
+{"start": 58.98, "pos": 30, "before": "要吃五倍", "from": "餘", "to": "魚", "after": "油。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 65.38, "pos": 18, "before": "吉尚感謝", "from": "技", "to": "祭", "after": "，不但下", "source": "git:a4277a0"}
 {"start": 73.0, "pos": 3, "before": "還有給", "from": "骨牌", "to": "股癌", "after": "聽眾全年", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 171.24, "pos": 53, "before": "在打那個", "from": "Mongjaro,Mongjianle", "to": "Mounjaro", "after": "，以前是", "source": "review", "note": "tier1c: Mounjaro GLP-1"}
 {"start": 360.78, "pos": 3, "before": "跟幾個", "from": "音樂", "to": "營業", "after": "員稍微的", "source": "git:a4277a0"}
 {"start": 500.96, "pos": 14, "before": "這個兩個", "from": "音樂", "to": "營業", "after": "員，", "source": "git:a4277a0"}
 {"start": 678.42, "pos": 5, "before": "在三星的", "from": "巴", "to": "八", "after": "奈，", "source": "llm:qwen/qwen3.8-27b", "note": "巴奈→八奈 (term)"}
@@ -26,6 +29,7 @@
 {"start": 1448.72, "pos": 11, "before": "的有一個", "from": "Leadless", "to": "Lidless", "after": "的版本，", "source": "git:a4277a0"}
 {"start": 1502.14, "pos": 7, "before": "公司三井", "from": "", "to": "金屬", "after": "礦業，", "source": "llm:qwen/qwen3.8-27b", "note": "三井礦業→三井金屬礦業 (company)"}
 {"start": 1515.96, "pos": 11, "before": "它當成是", "from": "瓶蓋", "to": "蘋概", "after": "股來看，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1526.18, "pos": 10, "before": "這個三井", "from": "礦業", "to": "金屬", "after": "，", "source": "review", "note": "tier1b: Mitsui Kinzoku"}
 {"start": 1528.82, "pos": 11, "before": "的超薄銅", "from": "薄", "to": "箔", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "銅薄→銅箔 (term)"}
 {"start": 1592.4, "pos": 9, "before": "台積電跟", "from": "Spiel", "to": "SPIL", "after": "去做處理", "source": "git:a4277a0"}
 {"start": 1599.6, "pos": 7, "before": "部的什麼", "from": "Encore", "to": "Amkor", "after": "封裝廠直", "source": "git:a4277a0"}

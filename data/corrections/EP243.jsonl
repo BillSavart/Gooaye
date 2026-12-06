@@ -10,6 +10,8 @@
 {"start": 1666.04, "pos": 11, "before": "做基礎的", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1774.32, "pos": 3, "before": "找到了", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1775.14, "pos": 3, "before": "沒想到", "from": "挨", "to": "癌", "after": "大竟然說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1788.12, "pos": 6, "before": "業零組件", "from": "掛", "to": "括", "after": "號自動化", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1871.91, "pos": 0, "before": "", "from": "是不是已經包含未來幾年的成長估值，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2104.28, "pos": 7, "before": "融海嘯的", "from": "4P", "to": "Forward P/E", "after": "很誇張，", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 2138.52, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2139.38, "pos": 4, "before": "那之前聽", "from": "愛", "to": "癌", "after": "大說出社", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

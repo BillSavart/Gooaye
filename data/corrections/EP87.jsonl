@@ -20,6 +20,8 @@
 {"start": 1311.5, "pos": 3, "before": "那《反", "from": "制", "to": "智", "after": "》這本我", "source": "llm:qwen/qwen3.8-27b", "note": "反制→反智 (term)"}
 {"start": 1326.28, "pos": 11, "before": "看看《反", "from": "制", "to": "智", "after": "》這本書", "source": "llm:qwen/qwen3.8-27b", "note": "反制→反智 (term)"}
 {"start": 1534.16, "pos": 6, "before": "ETF ", "from": "Power", "to": "Bubble", "after": ",", "source": "git:bc19257"}
+{"start": 1802.42, "pos": 6, "before": "下有很多", "from": "賬", "to": "帳", "after": "戶啦，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1869.14, "pos": 19, "before": "rgin", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2082.8, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2083.92, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有交過台", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2095.44, "pos": 0, "before": "", "from": "竹尾", "to": "主委", "after": "有在練家", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}

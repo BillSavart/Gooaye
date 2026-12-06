@@ -5,6 +5,7 @@
 {"start": 354.1, "pos": 0, "before": "", "from": "KPAC", "to": "Capex", "after": "上修或什", "source": "git:a4277a0"}
 {"start": 364.14, "pos": 11, "before": "始會看到", "from": "GP", "to": "GB", "after": "的Ram", "source": "llm:qwen/qwen3.8-27b", "note": "GP→GB (term)"}
 {"start": 830.96, "pos": 7, "before": "甚至像是", "from": "臺博", "to": "台玻", "after": "之類的，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺博→台玻"}
+{"start": 1229.5, "pos": 10, "before": "是之前在", "from": "兩六", "to": "II-VI", "after": "啦，", "source": "review", "note": "tier1b: Coherent former name II-VI"}
 {"start": 1233.08, "pos": 21, "before": "ngs ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1254.2, "pos": 19, "before": "ngs ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1326.68, "pos": 8, "before": "那個6吋", "from": "零化銀", "to": "磷化銦", "after": "的生產線", "source": "git:a4277a0"}
@@ -22,16 +23,19 @@
 {"start": 1701.88, "pos": 10, "before": "要買這個", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 1704.58, "pos": 2, "before": "這個", "from": "表弟", "to": "標的", "after": "是很熱鬧", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 1733.58, "pos": 12, "before": "較小型的", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 1847.16, "pos": 0, "before": "", "from": "然後你掛201,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1958.92, "pos": 3, "before": "謝謝果", "from": "愛", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2156.88, "pos": 4, "before": "世界偉人", "from": "鍾子", "to": "中指", "after": "通，", "source": "git:a4277a0"}
 {"start": 2165.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大未來，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2174.64, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2198.26, "pos": 4, "before": "他真的是", "from": "寶獨師叔", "to": "飽讀詩書", "after": "啊，", "source": "git:a4277a0"}
+{"start": 2453.76, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積長青長", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2760.99, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大願意出", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2764.73, "pos": 4, "before": "首先感謝", "from": "愛", "to": "癌", "after": "大願意出", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2767.53, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大用最愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2782.01, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2794.59, "pos": 4, "before": "最後祝福", "from": "愛", "to": "癌", "after": "大全家大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2847.15, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號公生球", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2904.11, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "出版初始", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2908.27, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "祝被我一", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 2925.07, "pos": 2, "before": "就是", "from": "火", "to": "活", "after": "俠傳，", "source": "git:a4277a0"}

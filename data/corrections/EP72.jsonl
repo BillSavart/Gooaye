@@ -1,4 +1,5 @@
 {"start": 52.86, "pos": 4, "before": "一直都是", "from": "Your Cosme", "to": "UrCosme", "after": "的隔離防", "source": "git:bc19257"}
+{"start": 103.69, "pos": 18, "before": "買，輸入", "from": "GOOAY17", "to": "GOOAYE7", "after": "數字的那", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 435.49, "pos": 8, "before": "呢，就是", "from": "範", "to": "汎", "after": "德永業。", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 437.37, "pos": 1, "before": "那", "from": "範", "to": "汎", "after": "德永業我", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 450.95, "pos": 6, "before": "來就是，", "from": "範", "to": "汎", "after": "德永業本", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
@@ -12,6 +13,7 @@
 {"start": 549.21, "pos": 20, "before": "現在就看", "from": "網", "to": "王", "after": "品他剩下", "source": "qwen:qwen/qwen3.8-27b", "note": "網品→王品"}
 {"start": 643.89, "pos": 12, "before": "果你是在", "from": "新", "to": "興", "after": "櫃的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 715.57, "pos": 1, "before": "在", "from": "打抗", "to": "達康", "after": "泡沫之前", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 812.93, "pos": 3, "before": "那就是", "from": "隻", "to": "只", "after": "怕你是在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 968.19, "pos": 1, "before": "哎", "from": "愛", "to": "癌", "after": "大你有沒", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1016.61, "pos": 3, "before": "像這個", "from": "Cloudstrike", "to": "CrowdStrike", "after": "他有41", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudstrike→CrowdStrike"}
 {"start": 1019.37, "pos": 1, "before": "那", "from": "Octa34.6", "to": "Okta 34.6", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Octa34.6→Okta"}

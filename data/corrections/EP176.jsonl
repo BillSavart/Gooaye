@@ -14,6 +14,7 @@
 {"start": 886.18, "pos": 8, "before": "看起來是", "from": "Spec", "to": "SPAC", "after": "之亂已經", "source": "qwen:qwen/qwen3.8-27b", "note": "Spec→SPAC"}
 {"start": 928.16, "pos": 6, "before": "我們會買", "from": "Spec", "to": "SPAC", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Spec→SPAC"}
 {"start": 1179.12, "pos": 9, "before": "的帶來的", "from": "元首", "to": "營收", "after": "，", "source": "git:bc19257"}
+{"start": 1308.96, "pos": 7, "before": "突然發明", "from": "瞭", "to": "了", "after": "什麼黑科", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1378.56, "pos": 5, "before": "像是有王", "from": "學鴻", "to": "雪紅", "after": "，", "source": "git:bc19257"}
 {"start": 1379.8, "pos": 1, "before": "尹", "from": "彥良", "to": "衍樑", "after": "，", "source": "git:bc19257"}
 {"start": 1380.42, "pos": 1, "before": "尹", "from": "彥良", "to": "衍樑", "after": "應該算是", "source": "git:bc19257"}

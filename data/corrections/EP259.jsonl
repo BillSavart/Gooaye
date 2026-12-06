@@ -9,6 +9,7 @@
 {"start": 1436.4, "pos": 0, "before": "", "from": "IPC制裁", "to": "IP矽智財", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "IPC制裁→IP矽智財 (term)"}
 {"start": 1873.77, "pos": 8, "before": "電旗下的", "from": "彩域", "to": "采鈺", "after": "有在做，", "source": "qwen:qwen/qwen3.8-27b", "note": "彩域→采鈺"}
 {"start": 1941.09, "pos": 8, "before": "30%的", "from": "Invidia", "to": "NVIDIA", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Invidia→NVIDIA (company)"}
+{"start": 2175.43, "pos": 12, "before": "家公司叫", "from": "NITRON", "to": "錼創", "after": ",", "source": "review", "note": "tier1b: PlayNitride 6854"}
 {"start": 2187.75, "pos": 17, "before": "下金利的", "from": "負財", "to": "富采", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "負財→富采"}
 {"start": 2313.93, "pos": 5, "before": "近在回聽", "from": "愛", "to": "癌", "after": "大以前的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2315.23, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -19,4 +20,7 @@
 {"start": 2695.67, "pos": 13, "before": "年可以像", "from": "愛", "to": "癌", "after": "大一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2717.79, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大解惑。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2855.79, "pos": 1, "before": "那", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
+{"start": 2939.25, "pos": 0, "before": "", "from": "所以重點還是資金控管，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 3034.91, "pos": 12, "before": "看你的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3039.21, "pos": 10, "before": "有一年對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3101.31, "pos": 17, "before": "買了宏達", "from": "店", "to": "電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}

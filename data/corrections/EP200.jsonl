@@ -31,6 +31,7 @@
 {"start": 1943.74, "pos": 9, "before": "這個前端", "from": "色評", "to": "射頻", "after": "的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "色評→射頻"}
 {"start": 1953.24, "pos": 4, "before": "因為這個", "from": "色評", "to": "射頻", "after": "的市場", "source": "qwen:qwen/qwen3.8-27b", "note": "色評→射頻"}
 {"start": 2009.2, "pos": 1, "before": "聽", "from": "AIDA", "to": "癌大", "after": "的節目會", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2017.0, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號跑錯棚", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2042.86, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "是要分批", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2045.56, "pos": 2, "before": "還是", "from": "AIDA", "to": "癌大", "after": "對於車輪", "source": "git:bc19257"}
 {"start": 2048.44, "pos": 5, "before": "最後主委", "from": "AIDA", "to": "癌大", "after": "", "source": "git:bc19257"}

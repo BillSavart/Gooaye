@@ -35,6 +35,10 @@
 {"start": 1732.36, "pos": 0, "before": "", "from": "P1", "to": "P/E", "after": "倍數都是", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 1742.0, "pos": 0, "before": "", "from": "4P", "to": "Forward P/E", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 1742.48, "pos": 0, "before": "", "from": "P1", "to": "P/E", "after": " 孟恭你", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
+{"start": 1870.64, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號都是兄", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1991.32, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "去嘎安", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2016.28, "pos": 4, "before": "祝推我聽", "from": "古來", "to": "股癌", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2074.9, "pos": 10, "before": "次遇到網", "from": "絡", "to": "路", "after": "交友詐騙", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2334.28, "pos": 0, "before": "", "from": "諸位隊", "to": "主委對", "after": "2327", "source": "git:d43172a"}
+{"start": 2783.9, "pos": 5, "before": "煩幫我跟", "from": "掛", "to": "括", "after": "號世蘭的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2793.24, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號SVE", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

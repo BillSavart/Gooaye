@@ -6,6 +6,12 @@
 {"start": 513.42, "pos": 118, "before": "嘛，所以", "from": "DNC", "to": "低延遲", "after": "交易，我", "source": "git:bc19257"}
 {"start": 667.4, "pos": 25, "before": "一些什麼", "from": "勞斯", "to": "老師", "after": "的嘛，啊", "source": "git:bc19257"}
 {"start": 667.4, "pos": 56, "before": "今天一個", "from": "表弟", "to": "標的", "after": "，你同時", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 667.4, "pos": 34, "before": "啊，那對", "from": "賬", "to": "帳", "after": "單都賺錢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 667.4, "pos": 46, "before": "你有AB", "from": "賬", "to": "帳", "after": "號，就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 667.4, "pos": 66, "before": "會有兩個", "from": "賬", "to": "帳", "after": "號去做，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 667.4, "pos": 73, "before": "做，一個", "from": "賬", "to": "帳", "after": "號做多，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 667.4, "pos": 80, "before": "多，一個", "from": "賬", "to": "帳", "after": "號做空，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 667.4, "pos": 123, "before": "要迷信對", "from": "賬", "to": "帳", "after": "單，因為", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 697.48, "pos": 91, "before": "二種就是", "from": "未", "to": "胃", "after": "納量，單", "source": "git:bc19257"}
 {"start": 697.48, "pos": 102, "before": "該是因為", "from": "未", "to": "胃", "after": "納量，因", "source": "git:bc19257"}
 {"start": 727.4, "pos": 8, "before": "策略是有", "from": "未", "to": "胃", "after": "納量的上", "source": "git:bc19257"}
@@ -19,6 +25,10 @@
 {"start": 1871.3, "pos": 4, "before": "五星噴噴", "from": "AIDA", "to": "癌大", "after": "念我，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1913.78, "pos": 2, "before": "就跟", "from": "秋口", "to": "Choco", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1914.62, "pos": 2, "before": "所以", "from": "秋口", "to": "Choco", "after": "跟愛寶其", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1929.36, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號第一次", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1951.52, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號國考驛", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2048.32, "pos": 2, "before": "實習", "from": "掛", "to": "括", "after": "號上班，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2054.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號抱歉，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2174.37, "pos": 4, "before": "那時候幣", "from": "券", "to": "圈", "after": "很紅的時", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}
 {"start": 2504.38, "pos": 19, "before": "人最愛的", "from": "財", "to": "柴", "after": "犬，", "source": "git:bc19257"}
 {"start": 2507.14, "pos": 10, "before": "本上就是", "from": "財", "to": "柴", "after": "犬公園，", "source": "git:bc19257"}

@@ -28,6 +28,7 @@
 {"start": 2507.09, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2514.21, "pos": 7, "before": "生日希望", "from": "愛", "to": "癌", "after": "大可以有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2520.93, "pos": 2, "before": "祝愛", "from": "愛", "to": "癌", "after": "大一家，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2543.44, "pos": 3, "before": "三寶爸", "from": "掛", "to": "括", "after": "號敲口好", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2601.4, "pos": 7, "before": "們去什麼", "from": "Taskenia", "to": "Tuscany", "after": ",", "source": "git:a4277a0"}
 {"start": 2602.64, "pos": 6, "before": "他去什麼", "from": "Central Pass", "to": "Saint-Tropez", "after": "之類，", "source": "git:a4277a0"}
 {"start": 2914.24, "pos": 2, "before": "做大", "from": "衣滅心", "to": "義滅親", "after": "這種事情", "source": "git:a4277a0"}

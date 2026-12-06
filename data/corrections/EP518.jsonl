@@ -2,10 +2,12 @@
 {"start": 140.32, "pos": 14, "before": "講的這種", "from": "DND", "to": "DEI", "after": "。", "source": "git:a4277a0"}
 {"start": 142.42, "pos": 0, "before": "", "from": "DI", "to": "DEI", "after": "的破壞，", "source": "git:a4277a0"}
 {"start": 142.42, "pos": 27, "before": "不太喜歡", "from": "DI", "to": "DEI", "after": "，可是同", "source": "git:a4277a0"}
+{"start": 633.48, "pos": 19, "before": "老實講，", "from": "RQ", "to": "Quest", "after": "是可以做", "source": "review", "note": "tier1b: Meta Quest"}
 {"start": 680.5, "pos": 6, "before": "以拿我們", "from": "GT4", "to": "GPT-4", "after": "丟出來的", "source": "git:a4277a0"}
 {"start": 776.4, "pos": 8, "before": "要去對標", "from": "Gurk", "to": "Grok", "after": "做出一個", "source": "git:a4277a0"}
 {"start": 817.68, "pos": 3, "before": "也就是", "from": "Lama", "to": "Llama", "after": " 3.1", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 823.06, "pos": 7, "before": "old跟", "from": "Cloud", "to": "Claude", "after": " 3.5", "source": "git:a4277a0"}
+{"start": 823.06, "pos": 2, "before": "那像", "from": "Fold", "to": "4o", "after": "跟Cla", "source": "review", "note": "tier1b: GPT-4o"}
 {"start": 826.32, "pos": 1, "before": "那", "from": "Lama", "to": "Llama", "after": " 3.1", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 842.4, "pos": 8, "before": "是比這個", "from": "Lama", "to": "Llama", "after": "好", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 847.66, "pos": 19, "before": "I的這個", "from": "O1", "to": "o1", "after": " Pro", "source": "git:a4277a0"}
@@ -20,8 +22,10 @@
 {"start": 1199.4, "pos": 0, "before": "", "from": "GP300", "to": "GB300", "after": "", "source": "git:a4277a0"}
 {"start": 1426.74, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股115", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1427.9, "pos": 6, "before": "去年也是", "from": "每", "to": "美", "after": "股比台股", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 1427.9, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號去年也", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1438.44, "pos": 9, "before": "作上覺得", "from": "每", "to": "美", "after": "股比較知", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1443.4, "pos": 4, "before": "掛號加上", "from": "每", "to": "美", "after": "股開槓桿", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 1443.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號加上美", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1446.46, "pos": 7, "before": "偷問一下", "from": "PIMIC", "to": "PMIC", "after": "最近有什", "source": "git:a4277a0"}
 {"start": 1599.78, "pos": 9, "before": "女子投資", "from": "臺紙", "to": "台指", "after": "大盤小臺", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 1608.48, "pos": 8, "before": "提到使用", "from": "臺紙起", "to": "台指期", "after": "筆005", "source": "git:a4277a0"}
@@ -32,8 +36,10 @@
 {"start": 1719.52, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大一家身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1750.4, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會長嘗", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1894.94, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "孩子少一", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 1902.2, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號熊文安", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1915.6, "pos": 2, "before": "歡迎", "from": "猛公", "to": "孟恭", "after": "一起加入", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2001.44, "pos": 8, "before": "去針對烏", "from": "鴉", "to": "俄", "after": "戰爭", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 2142.52, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號拱欄", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2161.46, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大幼稚小", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2214.94, "pos": 11, "before": "Now跟", "from": "Confluence", "to": "Confluent", "after": "", "source": "git:a4277a0"}
 {"start": 2217.16, "pos": 0, "before": "", "from": "Confluence", "to": "Confluent", "after": "我是跟P", "source": "git:a4277a0"}
@@ -57,6 +63,7 @@
 {"start": 2905.09, "pos": 13, "before": "女友知道", "from": "古埃", "to": "股癌", "after": "這檔優質", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2910.35, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大也算是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2919.33, "pos": 3, "before": "也謝謝", "from": "挨", "to": "癌", "after": "大這些年", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2926.61, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號咬錢的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2931.63, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大家庭和", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2956.45, "pos": 3, "before": "想知道", "from": "挨", "to": "癌", "after": "大備孕多", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2959.59, "pos": 11, "before": "l X ", "from": "Play", "to": "Plaid", "after": "的", "source": "git:a4277a0"}

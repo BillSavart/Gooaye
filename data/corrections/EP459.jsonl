@@ -1,4 +1,7 @@
 {"start": 23.76, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat"}
+{"start": 40.54, "pos": 42, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 111.58, "pos": 45, "before": "他們在漢", "from": "南", "to": "來大", "after": "飯店是有", "source": "review", "note": "tier1b: Grand Hilai Taipei"}
+{"start": 377.09, "pos": 141, "before": "注意到網", "from": "絡", "to": "路", "after": "上有很多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 437.1, "pos": 116, "before": "s，他的", "from": "NIMH", "to": "NVIDIA NIM", "after": "，然後以", "source": "git:bc19257"}
 {"start": 467.1, "pos": 125, "before": "RTX ", "from": "Insight", "to": "Inside", "after": "，也就是", "source": "git:bc19257"}
 {"start": 574.81, "pos": 15, "before": "e，像是", "from": "Ana Perna", "to": "Annapurna Labs", "after": "，然後可", "source": "git:bc19257"}
@@ -18,6 +21,7 @@
 {"start": 1299.34, "pos": 4, "before": "就像是老", "from": "紅", "to": "黃", "after": "，", "source": "git:bc19257"}
 {"start": 1513.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大萬福金", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1533.08, "pos": 3, "before": "很好奇", "from": "愛", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1706.89, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號誤，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1863.83, "pos": 1, "before": "啟", "from": "機", "to": "碁", "after": "這種已經", "source": "git:bc19257"}
 {"start": 1865.69, "pos": 5, "before": "是去選中", "from": "壘", "to": "磊", "after": "也不錯，", "source": "git:bc19257"}
 {"start": 1951.66, "pos": 5, "before": "奇蹟跟中", "from": "壘", "to": "磊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
@@ -26,6 +30,8 @@
 {"start": 1958.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大知道八", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1982.12, "pos": 3, "before": "老公愛", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2090.93, "pos": 4, "before": "特來感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2100.37, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號6月2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2106.67, "pos": 4, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 希望AIDA→希望癌大; 望AIDA→望癌大"}
+{"start": 2119.06, "pos": 2, "before": "右山", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2389.93, "pos": 0, "before": "", "from": "差", "to": "成", "after": "長性是怎", "source": "git:bc19257"}
 {"start": 2617.76, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

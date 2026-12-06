@@ -6,6 +6,8 @@
 {"start": 637.17, "pos": 4, "before": "就是晚上", "from": "MCU", "to": "MU", "after": "的盤不好", "source": "llm:qwen/qwen3.8-27b", "note": "MCU→MU (company)"}
 {"start": 1976.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1976.74, "pos": 4, "before": "想請問像", "from": "愛", "to": "癌", "after": "大這樣海", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2291.04, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號例如2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2438.88, "pos": 11, "before": "城市交易", "from": "臺紙", "to": "台指", "after": "期貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 2449.82, "pos": 2, "before": "聽完", "from": "AIDA", "to": "癌大", "after": "的投資理", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2460.1, "pos": 2, "before": "請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2662.34, "pos": 5, "before": "到今天我", "from": "賬", "to": "帳", "after": "戶目前已", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

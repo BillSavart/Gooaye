@@ -1,5 +1,6 @@
 {"start": 365.34, "pos": 1, "before": "在", "from": "Ready", "to": "Reddit", "after": "上面的一", "source": "git:bc19257"}
 {"start": 367.46, "pos": 5, "before": "針對像是", "from": "GMEMC、BVBY", "to": "GME、AMC、BBBY", "after": "等股票的", "source": "git:bc19257"}
+{"start": 440.0, "pos": 0, "before": "", "from": "那一般最慘的就是去相信這種故事的。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 697.18, "pos": 9, "before": "現在在錄", "from": "OM", "to": "All-In", "after": " Pod", "source": "git:bc19257"}
 {"start": 697.18, "pos": 24, "before": "ast的", "from": "Chemex", "to": "Chamath", "after": " Pal", "source": "git:bc19257"}
 {"start": 739.56, "pos": 28, "before": "在做這種", "from": "Spec", "to": "SPAC ", "after": "公司的嘛", "source": "git:bc19257"}
@@ -26,6 +27,7 @@
 {"start": 1840.86, "pos": 4, "before": "想聽聽看", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1906.24, "pos": 4, "before": "就所謂的", "from": "未", "to": "胃", "after": "納量之下", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1927.38, "pos": 8, "before": "他都是有", "from": "未", "to": "胃", "after": "納量的，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 1933.96, "pos": 4, "before": "我們就是", "from": "隻", "to": "只", "after": "放50萬", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1944.24, "pos": 7, "before": "快就會把", "from": "未", "to": "胃", "after": "納量塞滿", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2090.06, "pos": 4, "before": "有些人是", "from": "架頭", "to": "價投", "after": "宅嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2139.96, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對於美國", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
@@ -40,3 +42,4 @@
 {"start": 2451.08, "pos": 1, "before": "嗨", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2532.05, "pos": 5, "before": "也想聽聽", "from": "愛大力", "to": "癌大理性", "after": "，", "source": "git:bc19257"}
 {"start": 2533.23, "pos": 0, "before": "", "from": "性", "to": "", "after": "清晰，", "source": "git:bc19257"}
+{"start": 2722.73, "pos": 3, "before": "你就是", "from": "隻", "to": "只", "after": "把這個人", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

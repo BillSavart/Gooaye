@@ -20,6 +20,8 @@
 {"start": 1076.01, "pos": 6, "before": "如果出現", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 1264.27, "pos": 7, "before": "給我一個", "from": "Agenti", "to": "Agentic", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Agenti AI→Agentic"}
 {"start": 1746.79, "pos": 12, "before": "東京吃入", "from": "路", "to": "鹿", "after": "的那個男", "source": "llm:qwen/qwen3.8-27b", "note": "吃入路→吃入鹿 (proper_noun)"}
+{"start": 1792.6, "pos": 10, "before": "早就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1807.46, "pos": 10, "before": "自己報警", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1890.31, "pos": 11, "before": "050跟", "from": "00608", "to": "006208", "after": "跟VOO", "source": "git:d43172a"}
 {"start": 2023.55, "pos": 9, "before": "下最新的", "from": "Ken", "to": "Kanye", "after": " Wes", "source": "git:d43172a"}
 {"start": 2476.81, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

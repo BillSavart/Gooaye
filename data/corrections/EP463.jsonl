@@ -1,6 +1,9 @@
 {"start": 41.88, "pos": 22, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 41.88, "pos": 46, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，購買獨", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 41.88, "pos": 38, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 82.92, "pos": 23, "before": "值股像是", "from": "臺", "to": "台", "after": "積、發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 90.26, "pos": 62, "before": "概20倍", "from": "P1", "to": "P/E", "after": "左右，", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
+{"start": 90.26, "pos": 5, "before": "像以現在", "from": "臺", "to": "台", "after": "積的價格", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 253.23, "pos": 29, "before": "個地方讓", "from": "秋口", "to": "Choco", "after": "可以去跑", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 556.16, "pos": 1, "before": "上", "from": "Fresh", "to": "Threads", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
 {"start": 787.95, "pos": 10, "before": "l這邊的", "from": "Focus", "to": "Forecast", "after": "的數字其", "source": "git:bc19257"}
@@ -10,6 +13,7 @@
 {"start": 835.35, "pos": 9, "before": "是博通跟", "from": "Marvel", "to": "Marvell", "after": "是一起買", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 840.65, "pos": 2, "before": "其實", "from": "Marvel", "to": "Marvell", "after": "的表現是", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 862.49, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面就有", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 870.47, "pos": 6, "before": "提到說在", "from": "G", "to": "局", "after": "端這邊，", "source": "review", "note": "tier1b: central office"}
 {"start": 872.65, "pos": 2, "before": "就是", "from": "電器商", "to": "局端", "after": "這裡的狀", "source": "git:bc19257"}
 {"start": 875.15, "pos": 6, "before": "他其實跟", "from": "Marvel", "to": "Marvell", "after": "的特性有", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 877.19, "pos": 2, "before": "就是", "from": "Marvel", "to": "Marvell", "after": "這邊在公", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -48,6 +52,7 @@
 {"start": 2564.26, "pos": 6, "before": "一些小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2707.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋比", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2710.44, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2724.05, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號學長，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2727.29, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大一家四", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2840.63, "pos": 0, "before": "", "from": "訓練", "to": "訊連", "after": "，", "source": "git:bc19257"}
 {"start": 2863.01, "pos": 2, "before": "或是", "from": "Apple的Premier", "to": "Adobe Premiere", "after": "嗎？", "source": "git:bc19257"}

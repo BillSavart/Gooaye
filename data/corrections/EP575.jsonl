@@ -3,6 +3,7 @@
 {"start": 18.84, "pos": 4, "before": "只要下載", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 49.16, "pos": 11, "before": "連結下載", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 143.76, "pos": 9, "before": "真的去吃", "from": "Stating", "to": "Statin", "after": "。", "source": "git:a4277a0"}
+{"start": 165.22, "pos": 43, "before": "劑，就是", "from": "Lacryl", "to": "Leqvio", "after": "。", "source": "review", "note": "tier1b: Novartis Leqvio"}
 {"start": 798.58, "pos": 3, "before": "跟他的", "from": "Trade", "to": "Track", "after": " rec", "source": "git:a4277a0"}
 {"start": 887.66, "pos": 10, "before": "RTX ", "from": "Pro6前", "to": "Pro 6000", "after": "，其實是", "source": "git:a4277a0"}
 {"start": 898.64, "pos": 8, "before": "可能像是", "from": "音", "to": "英", "after": "業達或是", "source": "git:a4277a0"}
@@ -18,8 +19,11 @@
 {"start": 1849.8, "pos": 0, "before": "", "from": "連", "to": "鎌", "after": "倉幕府滅", "source": "git:a4277a0"}
 {"start": 1849.8, "pos": 11, "before": "後，北條", "from": "實", "to": "時", "after": "行如何利", "source": "git:a4277a0"}
 {"start": 2011.36, "pos": 12, "before": "3708", "from": "上尾", "to": " 上緯投控", "after": "", "source": "git:a4277a0"}
+{"start": 2066.88, "pos": 24, "before": "事情之中", "from": "掛", "to": "括", "after": "號屁如泰", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2209.6, "pos": 0, "before": "", "from": "Grak", "to": "Grok", "after": "的這個A", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
 {"start": 2316.68, "pos": 14, "before": "能唸叨，", "from": "國愛", "to": "股癌", "after": "您好，我", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
+{"start": 2322.88, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號寬寬的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2460.08, "pos": 5, "before": "攻大大好", "from": "掛", "to": "括", "after": "號，假設", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2522.12, "pos": 52, "before": "品，像是", "from": "避", "to": "碧", "after": "血狂殺也", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
 {"start": 2793.79, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大，讚嘆", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2793.79, "pos": 7, "before": "大，讚嘆", "from": "愛", "to": "癌", "after": "大，我是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

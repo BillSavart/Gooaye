@@ -1,5 +1,6 @@
 {"start": 202.2, "pos": 7, "before": "去找這些", "from": "栽", "to": "載", "after": "板廠商", "source": "qwen:qwen/qwen3.8-27b", "note": "栽板→載板"}
 {"start": 579.77, "pos": 4, "before": "或是一個", "from": "VO", "to": "VOO", "after": "就解決了", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
+{"start": 725.15, "pos": 12, "before": "享他的對", "from": "賬", "to": "帳", "after": "單的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 878.36, "pos": 6, "before": "因為大成", "from": "剛", "to": "鋼", "after": "開出一個", "source": "qwen:qwen/qwen3.8-27b", "note": "大成剛→大成鋼"}
 {"start": 995.54, "pos": 2, "before": "像是", "from": "真", "to": "臻", "after": "鼎像是臺", "source": "qwen:qwen/qwen3.8-27b", "note": "真鼎→臻鼎"}
 {"start": 1001.78, "pos": 2, "before": "可是", "from": "真", "to": "臻", "after": "鼎跟臺駿", "source": "qwen:qwen/qwen3.8-27b", "note": "真鼎→臻鼎"}
@@ -7,6 +8,7 @@
 {"start": 1080.46, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 1081.3, "pos": 0, "before": "", "from": "志義", "to": "智易", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "志義→智易"}
 {"start": 1084.68, "pos": 0, "before": "", "from": "蓮芽", "to": "聯亞", "after": "也是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "蓮芽→聯亞"}
+{"start": 1577.18, "pos": 0, "before": "", "from": "那輝達跌了24%", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1596.1, "pos": 7, "before": "真的是像", "from": "Buckley", "to": "Barclays", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Buckley→Barclays (company)"}
 {"start": 1612.04, "pos": 1, "before": "就", "from": "連永", "to": "聯詠", "after": "泰也跌了", "source": "qwen:qwen/qwen3.8-27b", "note": "連永→聯詠"}
 {"start": 1613.92, "pos": 2, "before": "那瑞", "from": "玉", "to": "昱", "after": "也跌了2", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
@@ -25,6 +27,7 @@
 {"start": 1864.98, "pos": 2, "before": "上次", "from": "挨", "to": "癌", "after": "大的回答", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1876.32, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大不要誤", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1878.38, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1889.54, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號之前都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1902.2, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大變成首", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1996.42, "pos": 6, "before": "會有一點", "from": "無", "to": "五", "after": "碼的空間", "source": "llm:qwen/qwen3.8-27b", "note": "無碼→五碼 (term)"}
 {"start": 2053.0, "pos": 6, "before": "ve g", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -36,14 +39,19 @@
 {"start": 2128.84, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "我可能", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2189.82, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "總統候選", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2205.0, "pos": 2, "before": "謝謝", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2274.9, "pos": 6, "before": "人去共用", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2338.35, "pos": 3, "before": "服務辦", "from": "賬", "to": "帳", "after": "號12.", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2344.85, "pos": 8, "before": "宣佈要跟", "from": "WRL", "to": "WLL", "after": "搞合併", "source": "git:bc19257"}
 {"start": 2384.54, "pos": 9, "before": "tax給", "from": "RS plus", "to": "IRS", "after": "繳稅", "source": "git:bc19257"}
 {"start": 2457.21, "pos": 2, "before": "其實", "from": "秋口", "to": "Choco", "after": "很可愛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2459.69, "pos": 2, "before": "蘇卡", "from": "Bliat秋口", "to": "BliatChoco", "after": "好不", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2599.87, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "拯救我的", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2609.25, "pos": 6, "before": "有亂開槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2655.57, "pos": 3, "before": "能否請", "from": "來", "to": "癌", "after": "大聊聊早", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2671.95, "pos": 3, "before": "那謝謝", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2713.24, "pos": 3, "before": "指數的", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2714.5, "pos": 4, "before": "然後配上", "from": "Cellcode", "to": "Sell Call", "after": "", "source": "git:bc19257"}
 {"start": 2745.79, "pos": 6, "before": "剛才講的", "from": "臺子旗", "to": "台指期", "after": "配一個C", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 2789.35, "pos": 4, "before": "沒有開槓", "from": "杆", "to": "桿", "after": "的角度", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2810.05, "pos": 4, "before": "使用高槓", "from": "杆", "to": "桿", "after": "的策略跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2982.42, "pos": 9, "before": "有台股的", "from": "胎質", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "胎質期→台指期"}

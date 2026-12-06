@@ -14,6 +14,7 @@
 {"start": 1764.81, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大LP超", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1767.03, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大在節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1772.71, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大績效比", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1795.99, "pos": 4, "before": "家和萬事", "from": "心", "to": "興", "after": "非常重要", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1828.12, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1835.76, "pos": 6, "before": "自己有學", "from": "仗", "to": "障", "after": "邊緣的個", "source": "llm:qwen/qwen3.8-27b", "note": "學仗→學障 (term)"}
 {"start": 1848.6, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大如何剋", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

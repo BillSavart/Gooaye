@@ -9,8 +9,14 @@
 {"start": 1531.0, "pos": 3, "before": "那請問", "from": "來", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1558.14, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大的觀念", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1695.24, "pos": 9, "before": "00人在", "from": "骨骸", "to": "股癌", "after": "台股群打", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 1735.66, "pos": 13, "before": "石油期貨", "from": "牽", "to": "欠", "after": "一屁股債", "source": "review", "note": "tier1b: owe debt"}
+{"start": 1740.16, "pos": 17, "before": "望的態度", "from": "掛", "to": "括", "after": "號也錯過", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1775.24, "pos": 12, "before": "除了配置", "from": "臺", "to": "台", "after": "積47%", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1920.61, "pos": 2, "before": "就是", "from": "VO大於", "to": "VOO 與 ", "after": "VTI,", "source": "git:bc19257"}
 {"start": 1925.15, "pos": 2, "before": "只是", "from": "VO", "to": "VOO", "after": "在之前像", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 2219.95, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大每週精", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2256.21, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "回覆，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA回→癌大回; AIDA回覆→癌大回覆; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大; 謝AIDA回→謝癌大回; 謝AIDA回覆→謝癌大回覆"}
+{"start": 2383.08, "pos": 6, "before": "依然抱著", "from": "掛", "to": "括", "after": "號大概賺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2654.09, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號雖然不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2660.57, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號例如直", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2664.55, "pos": 6, "before": "個佩偶藍", "from": "蟹", "to": "謝", "after": "孟恭", "source": "qwen:qwen/qwen3.8-27b", "note": "蟹孟恭→謝孟恭"}

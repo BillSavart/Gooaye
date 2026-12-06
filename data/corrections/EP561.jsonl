@@ -1,3 +1,4 @@
+{"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier1b: sponsor legal name"}
 {"start": 44.38, "pos": 6, "before": "早上收到", "from": "TZBag", "to": "Tizzy Bac", "after": "的包裹，", "source": "git:a4277a0"}
 {"start": 44.38, "pos": 24, "before": "常感謝前", "from": "面", "to": "源", "after": "老師除了", "source": "git:a4277a0"}
 {"start": 365.51, "pos": 31, "before": "就讓他打", "from": "Astrobar", "to": "Astro Bot", "after": ",", "source": "git:a4277a0"}
@@ -21,3 +22,4 @@
 {"start": 2739.87, "pos": 0, "before": "", "from": "ANES", "to": "AGNES", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "ANES→AGNES (proper_noun)"}
 {"start": 2742.83, "pos": 7, "before": "住應該是", "from": "ANES", "to": "AGNES", "after": "吧，", "source": "llm:qwen/qwen3.8-27b", "note": "ANES→AGNES (proper_noun)"}
 {"start": 2949.72, "pos": 6, "before": "了快去玩", "from": "三三遠徵", "to": "33號遠征", "after": "隊，", "source": "git:a4277a0"}
+{"start": 2958.82, "pos": 6, "before": "來三三遠", "from": "徵", "to": "征", "after": "隊真的是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

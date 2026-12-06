@@ -67,7 +67,9 @@
 {"start": 2621.15, "pos": 1, "before": "像", "from": "AIDA", "to": "癌大", "after": "常提到的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2625.35, "pos": 19, "before": "就選擇聽", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2629.51, "pos": 8, "before": "鐘可以聽", "from": "AIDA", "to": "癌大", "after": "的思想，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2631.37, "pos": 3, "before": "四針火", "from": "掛", "to": "括", "after": "號筆記，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2640.45, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "讓我知道", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2645.77, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會不會特", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 2749.98, "pos": 18, "before": "想要請教", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2767.31, "pos": 3, "before": "如果是", "from": "愛", "to": "癌", "after": "大會選擇", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2875.63, "pos": 4, "before": "現金就是", "from": "隻", "to": "只", "after": "會貶損，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

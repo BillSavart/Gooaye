@@ -8,6 +8,7 @@
 {"start": 1166.13, "pos": 0, "before": "", "from": "Soka", "to": "塑膠", "after": "的那種溜", "source": "git:bc19257"}
 {"start": 1255.95, "pos": 10, "before": "流股就變", "from": "垃圾", "to": "拉積", "after": "盤", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 1257.69, "pos": 2, "before": "所以", "from": "垃圾", "to": "拉積", "after": "盤就是", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
+{"start": 1268.25, "pos": 16, "before": "會是要拉", "from": "臺", "to": "台", "after": "積，還是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1378.94, "pos": 0, "before": "", "from": "地", "to": "第一", "after": "位翻", "source": "git:bc19257"}
 {"start": 1601.82, "pos": 15, "before": "該空嗎？", "from": "挨", "to": "癌", "after": "大鳥上禮", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1613.04, "pos": 34, "before": "麼訊號轉", "from": "Longshore", "to": "Long-Short", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}

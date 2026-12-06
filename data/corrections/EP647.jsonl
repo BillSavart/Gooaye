@@ -1,6 +1,9 @@
+{"start": 468.27, "pos": 0, "before": "", "from": "他可能至少可以去摸到一點邊的", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 910.25, "pos": 8, "before": "直接對齊", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 911.71, "pos": 4, "before": "你看一下", "from": "Cloud", "to": "Claude", "after": "就知道", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 918.75, "pos": 9, "before": "前我們在", "from": "Enthropic", "to": "Anthropic", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 996.53, "pos": 5, "before": "現在看網", "from": "絡", "to": "路", "after": "上的一些", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1006.71, "pos": 8, "before": "可能去網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1428.62, "pos": 4, "before": "傳統的廠", "from": "物", "to": "務", "after": "跟設備啦", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1595.0, "pos": 7, "before": "連什麼光", "from": "照", "to": "罩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1851.18, "pos": 5, "before": "是在光跟", "from": "CPU", "to": "CPO", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -13,6 +16,7 @@
 {"start": 2328.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2371.66, "pos": 3, "before": "那請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2374.54, "pos": 3, "before": "那祝福", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2406.18, "pos": 7, "before": "他的臉書", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2475.17, "pos": 3, "before": "我相信", "from": "挨", "to": "癌", "after": "大幫看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2494.21, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2601.91, "pos": 3, "before": "買那個", "from": "萬", "to": "旺", "after": "宏嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}

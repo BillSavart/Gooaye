@@ -7,6 +7,7 @@
 {"start": 944.64, "pos": 4, "before": "可是那個", "from": "PV", "to": "P/E", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
 {"start": 954.94, "pos": 2, "before": "他的", "from": "PV", "to": "P/E", "after": " RAT", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
 {"start": 959.62, "pos": 5, "before": "後去推他", "from": "PV", "to": "P/E", "after": " RAT", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
+{"start": 1039.54, "pos": 0, "before": "", "from": "CATHYWOOD", "to": "Cathie Wood", "after": ",", "source": "review", "note": "tier1c: Cathie Wood"}
 {"start": 1064.34, "pos": 1, "before": "從", "from": "偽", "to": "緯", "after": "創這邊給", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1197.84, "pos": 9, "before": "大立光跟", "from": "鬱金", "to": "玉晶", "after": "光去廝殺", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 1468.37, "pos": 3, "before": "宏碩跟", "from": "星雲", "to": "辛耘", "after": "的法說，", "source": "git:bc19257"}
@@ -19,6 +20,8 @@
 {"start": 1900.26, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好今", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 音業→英業; 音業達→英業達"}
 {"start": 1910.96, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大隔日蟲", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1918.52, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您會搶", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2021.26, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號原本能", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2048.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號三年左", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2049.4, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2049.86, "pos": 2, "before": "讚嘆", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2087.6, "pos": 0, "before": "", "from": "頭", "to": "投", "after": "片規劃，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
@@ -34,6 +37,7 @@
 {"start": 2193.65, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2216.52, "pos": 6, "before": "如果他是", "from": "大力怕", "to": "Dua Lipa", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "大力怕→Dua Lipa (proper_noun)"}
 {"start": 2218.24, "pos": 0, "before": "", "from": "大力怕", "to": "Dua Lipa", "after": "來跟你講", "source": "llm:qwen/qwen3.8-27b", "note": "大力怕→Dua Lipa (proper_noun)"}
+{"start": 2231.78, "pos": 0, "before": "", "from": "那如果說你沒有這麼想要去那個語言學校，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2313.41, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大產出的", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2578.76, "pos": 1, "before": "連", "from": "榮辱", "to": "隆乳", "after": "的錢都要", "source": "git:bc19257"}
 {"start": 2674.48, "pos": 5, "before": "個問題問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

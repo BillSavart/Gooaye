@@ -1,5 +1,6 @@
 {"start": 0.0, "pos": 26, "before": "有感品牌", "from": "沁", "to": "慶", "after": "，全年最", "source": "git:bc19257"}
 {"start": 40.36, "pos": 16, "before": "倍漁遊，", "from": "流", "to": "火星生技有", "after": "感品牌慶", "source": "git:bc19257"}
+{"start": 40.36, "pos": 13, "before": "策，五倍", "from": "漁遊", "to": "魚油", "after": "，火星生", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 170.68, "pos": 9, "before": "表說你的", "from": "封", "to": "風", "after": "控能力極", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 170.68, "pos": 26, "before": "上沒有在", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 330.05, "pos": 5, "before": "訊指數跟", "from": "臺子", "to": "台指", "after": "期是已經", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
@@ -13,6 +14,7 @@
 {"start": 1479.22, "pos": 2, "before": "在光", "from": "照", "to": "罩", "after": "這裡有產", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1514.63, "pos": 5, "before": "為他走到", "from": "COWASL", "to": "CoWoS-L", "after": "的封裝的", "source": "qwen:qwen/qwen3.8-27b", "note": "COWASL→CoWoS"}
 {"start": 1561.29, "pos": 10, "before": "的在一些", "from": "MLC", "to": "MLCC", "after": "上面有一", "source": "llm:qwen/qwen3.8-27b", "note": "MLC→MLCC (term)"}
+{"start": 1575.05, "pos": 12, "before": "組裝不是", "from": "隻", "to": "只", "after": "把它拼起", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1845.29, "pos": 9, "before": "種只投資", "from": "四", "to": "市", "after": "值型的E", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
 {"start": 1878.67, "pos": 0, "before": "", "from": "四", "to": "市", "after": "值型大盤", "source": "git:bc19257"}
 {"start": 1878.67, "pos": 5, "before": "值型大盤", "from": "006080050", "to": " 006208", "after": ",", "source": "git:bc19257"}
@@ -27,6 +29,7 @@
 {"start": 2496.69, "pos": 4, "before": "明年9萬", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 2499.79, "pos": 9, "before": "媽媽9萬", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 2501.35, "pos": 8, "before": "會有9萬", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
+{"start": 2709.23, "pos": 8, "before": "績效大爆", "from": "社", "to": "射", "after": "，", "source": "review", "note": "tier1b: Gooaye slang"}
 {"start": 2719.43, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "金安想推", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2822.49, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2828.99, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大祝我的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

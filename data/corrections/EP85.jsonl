@@ -11,6 +11,7 @@
 {"start": 558.2, "pos": 4, "before": "因為其實", "from": "泛起肥", "to": "范琪斐", "after": "是偏民主", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
 {"start": 571.82, "pos": 2, "before": "當然", "from": "泛起肥", "to": "范琪斐", "after": "在網路上", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
 {"start": 591.6, "pos": 5, "before": "這節目在", "from": "泛起肥", "to": "范琪斐", "after": "的這個粉", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐; 泛起肥的→范琪斐的"}
+{"start": 1062.3, "pos": 11, "before": "然就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1289.88, "pos": 5, "before": "打算跟隨", "from": "AIDA", "to": "癌大", "after": "進入美股", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1302.2, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "提供這麼", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1304.16, "pos": 2, "before": "因為", "from": "AIDA", "to": "癌大", "after": "我們決定", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -19,7 +20,11 @@
 {"start": 1327.9, "pos": 0, "before": "", "from": "古", "to": "股", "after": "癌大的優", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 古癌→股癌"}
 {"start": 1350.94, "pos": 10, "before": "長期收聽", "from": "AIDA", "to": "癌大", "after": "吸取很多", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1355.52, "pos": 5, "before": "還是希望", "from": "AIDA", "to": "癌大", "after": "能給我太", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
+{"start": 1357.8, "pos": 15, "before": "本事貼對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1368.52, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "的開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 1370.68, "pos": 4, "before": "呃有貼對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1373.3, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單也是可", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1377.2, "pos": 3, "before": "這個對", "from": "賬", "to": "帳", "after": "單就是真", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1485.44, "pos": 6, "before": "決定先把", "from": "挨", "to": "癌", "after": "大開的書", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1490.04, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大世事順", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1507.66, "pos": 22, "before": "cast", "from": "挨", "to": "癌", "after": "大頻道，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -64,3 +69,4 @@
 {"start": 2423.44, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "輕快的語", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2427.54, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "之前有提", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2436.66, "pos": 5, "before": "市菜機械", "from": "AIDA", "to": "癌大", "after": "分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2501.56, "pos": 12, "before": "的什麼對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

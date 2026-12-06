@@ -26,6 +26,7 @@
 {"start": 1256.04, "pos": 5, "before": "會到這個", "from": "微影", "to": "緯穎", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1266.86, "pos": 16, "before": "FII跟", "from": "偽", "to": "緯", "after": "創這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1345.1, "pos": 3, "before": "所以說", "from": "Wayne", "to": "緯穎", "after": "的營收可", "source": "git:bc19257"}
+{"start": 1404.68, "pos": 8, "before": "台灣供應", "from": "鏈接", "to": "連結", "after": "觸的呢，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1406.62, "pos": 4, "before": "除了這個", "from": "微影", "to": "緯穎", "after": "他們是直", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1648.8, "pos": 3, "before": "所以像", "from": "維", "to": "緯", "after": "穎遊國的", "source": "qwen:qwen/qwen3.8-27b", "note": "維穎→緯穎"}
 {"start": 1791.63, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安上次", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -34,6 +35,8 @@
 {"start": 1817.69, "pos": 3, "before": "又或者", "from": "愛", "to": "癌", "after": "大是數碼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1824.01, "pos": 3, "before": "祝諾亞", "from": "秋口", "to": "Choco", "after": "能夠像小", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1828.23, "pos": 2, "before": "再祝", "from": "愛", "to": "癌", "after": "大找到初", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1873.51, "pos": 6, "before": "如果你說", "from": "臺", "to": "台", "after": "積，臺達", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1923.99, "pos": 1, "before": "那", "from": "臺", "to": "台", "after": "積的部分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2137.49, "pos": 1, "before": "陳", "from": "靜才", "to": "進財", "after": "還我錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2138.49, "pos": 4, "before": "艾大安陳", "from": "靜才", "to": "進財", "after": "年底要來", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2138.49, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安陳進", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大; 陳靜才→陳進財; 靜才→進財"}

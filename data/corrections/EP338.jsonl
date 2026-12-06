@@ -6,10 +6,17 @@
 {"start": 1293.39, "pos": 1, "before": "像", "from": "文貌", "to": "穩懋", "after": "它的營運", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1296.37, "pos": 4, "before": "他說它的", "from": "駕", "to": "稼", "after": "動率在Q", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1315.96, "pos": 5, "before": "邊有辦法", "from": "C", "to": "Channel", "after": " Che", "source": "git:bc19257"}
+{"start": 1324.81, "pos": 13, "before": "像是面板", "from": "的", "to": "，", "after": "面板泛 ", "source": "review", "note": "tier1a: audio-verified cyrillic meltdown fix"}
+{"start": 1324.81, "pos": 16, "before": "板，面板", "from": "泛 син", "to": "是率先", "after": "打底了。", "source": "review", "note": "tier1a: audio-verified cyrillic meltdown fix"}
+{"start": 1328.13, "pos": 10, "before": "記憶體啊", "from": "機", "to": "記憶", "after": "體要打底", "source": "review", "note": "tier1a: audio-verified"}
 {"start": 1330.37, "pos": 15, "before": "能要跟著", "from": "導體", "to": "打底", "after": "。", "source": "git:bc19257"}
 {"start": 1333.47, "pos": 7, "before": "當這些的", "from": "攝", "to": "射", "after": "頻原件廠", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1333.47, "pos": 9, "before": "些的射頻", "from": "原", "to": "元", "after": "件廠呢他", "source": "qwen:qwen/qwen3.8-27b", "note": "射頻原件→射頻元件; 攝頻→射頻"}
 {"start": 1333.47, "pos": 15, "before": "廠呢他們", "from": "加", "to": "稼", "after": "動力開始", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動; 射頻原件→射頻元件; 攝頻→射頻"}
+{"start": 1333.47, "pos": 17, "before": "他們稼動", "from": "力", "to": "率", "after": "開始回升", "source": "review", "note": "tier1a: audio-verified"}
+{"start": 1339.21, "pos": 6, "before": "們跟手機", "from": "都買。", "to": "", "after": "", "source": "review", "note": "tier1a: audio-verified"}
+{"start": 1341.01, "pos": 0, "before": "", "from": "ám transition", "to": "其實都有蠻深", "after": "的一個關", "source": "review", "note": "tier1a: audio-verified"}
+{"start": 1342.41, "pos": 8, "before": "可能是隱", "from": "瞞的", "to": "含著", "after": "。", "source": "review", "note": "tier1a: audio-verified"}
 {"start": 1356.35, "pos": 2, "before": "就是", "from": "駕", "to": "稼", "after": "動率是有", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1357.59, "pos": 4, "before": "只是這個", "from": "駕", "to": "稼", "after": "動率回來", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1363.48, "pos": 5, "before": "是說因為", "from": "駕", "to": "稼", "after": "動率前面", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
@@ -29,8 +36,10 @@
 {"start": 1767.63, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1777.15, "pos": 2, "before": "好奇", "from": "挨", "to": "癌", "after": "大對於家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1782.57, "pos": 5, "before": "外想麻煩", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1907.21, "pos": 0, "before": "", "from": "你要付多少錢", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1944.38, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1949.84, "pos": 3, "before": "有種和", "from": "愛", "to": "癌", "after": "大一起成", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1967.98, "pos": 0, "before": "", "from": "這才是讓人覺得幸福的時刻", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1968.3, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大告訴小", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1971.98, "pos": 2, "before": "記得", "from": "愛", "to": "癌", "after": "大說過", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1977.68, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大無私的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -14,6 +14,7 @@
 {"start": 170.88, "pos": 34, "before": "的那種解", "from": "放", "to": "法", "after": "。", "source": "git:a4277a0"}
 {"start": 182.24, "pos": 32, "before": "ket跟", "from": "Socam", "to": "SOCAMM", "after": "的一個解", "source": "qwen:qwen/qwen3.8-27b", "note": "Socam→SOCAMM"}
 {"start": 188.36, "pos": 11, "before": "在應該是", "from": "Postbomb", "to": "postponed", "after": "。", "source": "git:a4277a0"}
+{"start": 352.72, "pos": 8, "before": "幾乎就是", "from": "隻", "to": "只", "after": "會越來越", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 479.72, "pos": 8, "before": "看到一個", "from": "REC", "to": "Rack", "after": "伺服器長", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 484.42, "pos": 0, "before": "", "from": "PowerWeb", "to": "Power Whip", "after": "是長什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "PowerWeb→Power Whip"}
 {"start": 501.82, "pos": 3, "before": "你是用", "from": "SPAY", "to": "背", "after": "的，", "source": "git:a4277a0"}
@@ -46,6 +47,7 @@
 {"start": 1666.2, "pos": 1, "before": "生", "from": "忌骨", "to": "技股", "after": "其實怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "忌骨→技股; 生忌→生技; 生忌骨→生技股"}
 {"start": 1669.12, "pos": 10, "before": "他們買生", "from": "忌骨", "to": "技股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "忌骨→技股; 生忌→生技; 生忌骨→生技股"}
 {"start": 1679.98, "pos": 3, "before": "所以生", "from": "忌骨", "to": "技股", "after": "還是可以", "source": "qwen:qwen/qwen3.8-27b", "note": "忌骨→技股; 生忌→生技; 生忌骨→生技股"}
+{"start": 1693.14, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號鑽戒是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1948.78, "pos": 8, "before": "時候在島", "from": "獨", "to": "讀", "after": "那裡知道", "source": "git:a4277a0"}
 {"start": 1960.54, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大家不用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1973.5, "pos": 4, "before": "也希望島", "from": "獨", "to": "讀", "after": "的周清華", "source": "git:a4277a0"}
@@ -59,6 +61,9 @@
 {"start": 2065.22, "pos": 4, "before": "剛剛度過", "from": "低運", "to": "第一孕", "after": "期的各種", "source": "git:a4277a0"}
 {"start": 2075.24, "pos": 3, "before": "那希望", "from": "挨", "to": "癌", "after": "大也可以", "source": "git:a4277a0"}
 {"start": 2079.16, "pos": 3, "before": "也祝福", "from": "挨", "to": "癌", "after": "大一家平", "source": "git:a4277a0"}
+{"start": 2142.02, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積陳奕涵", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2144.88, "pos": 3, "before": "幫我祝", "from": "臺", "to": "台", "after": "積陳奕涵", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2154.82, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積陳奕涵", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2161.04, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大讚嘆挨", "source": "git:a4277a0"}
 {"start": 2161.04, "pos": 6, "before": "癌大讚嘆", "from": "挨", "to": "癌", "after": "大，", "source": "git:a4277a0"}
 {"start": 2276.23, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "帥爸爸，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
@@ -69,3 +74,4 @@
 {"start": 2750.04, "pos": 4, "before": "那最後最", "from": "來", "to": "癌", "after": "大每集都", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2900.52, "pos": 0, "before": "", "from": "Alta", "to": "癌大", "after": "我大哥，", "source": "git:a4277a0"}
 {"start": 2937.62, "pos": 0, "before": "", "from": "Alta", "to": "癌大", "after": "你好，", "source": "git:a4277a0"}
+{"start": 2945.04, "pos": 14, "before": "每次因為", "from": "孽", "to": "備", "after": "孕失敗哭", "source": "review", "note": "tier1b: trying to conceive"}

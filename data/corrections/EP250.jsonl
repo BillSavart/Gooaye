@@ -1,7 +1,11 @@
 {"start": 214.21, "pos": 102, "before": "點就是在", "from": "Cuphead", "to": "cockpit", "after": "裡面這個", "source": "git:bc19257"}
 {"start": 214.21, "pos": 116, "before": "個人，在", "from": "Box", "to": "cockpit", "after": "裡面這個", "source": "git:bc19257"}
+{"start": 911.1, "pos": 14, "before": "你真的是", "from": "隻", "to": "只", "after": "看得到壞", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1296.15, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1778.59, "pos": 12, "before": "di推薦", "from": "挨", "to": "癌", "after": "大漲知識", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1819.51, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你老木好", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1918.93, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號從正6", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1922.73, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號月薪4", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1937.75, "pos": 4, "before": "有在推四", "from": "失", "to": "師", "after": "信貸，", "source": "git:bc19257"}
 {"start": 1941.49, "pos": 3, "before": "如果是", "from": "AIDA", "to": "癌大", "after": "會貸出來", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1947.27, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "建議，", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
@@ -13,6 +17,7 @@
 {"start": 2515.78, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大大幫忙", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2518.56, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大紅棒棒", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2665.76, "pos": 3, "before": "短線是", "from": "臺子", "to": "台指", "after": "期當沖為", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2667.46, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號多空均", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2742.79, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可"}
 {"start": 2744.97, "pos": 4, "before": "最後謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2745.75, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

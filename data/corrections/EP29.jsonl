@@ -4,6 +4,7 @@
 {"start": 219.78, "pos": 78, "before": "跑出一個", "from": "盤石間", "to": "磐石艦", "after": "這樣，然", "source": "git:bc19257"}
 {"start": 309.78, "pos": 91, "before": "在旁邊當", "from": "職", "to": "汁", "after": "男，就站", "source": "llm:qwen/qwen3.8-27b", "note": "當職男→當汁男 (term)"}
 {"start": 389.74, "pos": 32, "before": "台灣一些", "from": "產", "to": "散", "after": "戶們呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "產戶→散戶"}
+{"start": 412.82, "pos": 14, "before": "有些人對", "from": "賬", "to": "帳", "after": "單什麼3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 433.44, "pos": 22, "before": "人在玩權", "from": "振", "to": "證", "after": "，權振還", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
 {"start": 433.44, "pos": 25, "before": "權證，權", "from": "振", "to": "證", "after": "還有時間", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
 {"start": 444.78, "pos": 15, "before": "麼我的權", "from": "振", "to": "證", "after": "styl", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
@@ -13,6 +14,7 @@
 {"start": 465.2, "pos": 27, "before": "，什麼權", "from": "振", "to": "證", "after": "擊掰哥啦", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
 {"start": 465.2, "pos": 36, "before": "，什麼權", "from": "振", "to": "證", "after": "王三小的", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
 {"start": 473.54, "pos": 11, "before": "你說，權", "from": "振", "to": "證", "after": "可以以小", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
+{"start": 576.15, "pos": 9, "before": "已經擺明", "from": "瞭", "to": "了", "after": "你就是穩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 606.15, "pos": 5, "before": "非定律在", "from": "骨牌", "to": "股癌", "after": "上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1172.71, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大大常說", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 1364.73, "pos": 20, "before": "比方說信", "from": "化", "to": "驊", "after": "，比方說", "source": "git:bc19257"}

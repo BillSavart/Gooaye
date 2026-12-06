@@ -2,6 +2,7 @@
 {"start": 264.98, "pos": 7, "before": "分享那種", "from": "獨樹國", "to": "毒樹果實", "after": "理論啦。", "source": "llm:qwen/qwen3.8-27b", "note": "獨樹國→毒樹果實 (term)"}
 {"start": 491.76, "pos": 9, "before": "陣子那個", "from": "同", "to": "銅", "after": "退光景，", "source": "llm:qwen/qwen3.8-27b", "note": "同退光景→銅退光進 (term)"}
 {"start": 491.76, "pos": 12, "before": "個銅退光", "from": "景", "to": "進", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "同退光景→銅退光進 (term)"}
+{"start": 529.28, "pos": 7, "before": "終就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 684.93, "pos": 6, "before": "至還跑去", "from": "電餅", "to": "墊丙", "after": "或什麼的", "source": "git:d43172a"}
 {"start": 691.31, "pos": 4, "before": "所以我在", "from": "黃菊", "to": "皇居", "after": "游泳俠是", "source": "git:d43172a"}
 {"start": 813.45, "pos": 10, "before": "說要喊停", "from": "Diacenter", "to": "data center", "after": ",", "source": "git:d43172a"}
@@ -23,6 +24,7 @@
 {"start": 2043.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大單大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2156.3, "pos": 2, "before": "安安", "from": "夢工", "to": "孟恭", "after": "可以藉由", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2322.54, "pos": 8, "before": "這樣子有", "from": "阻礙", "to": "做愛", "after": "嗎，", "source": "git:d43172a"}
+{"start": 2622.28, "pos": 2, "before": "但是", "from": "隻", "to": "只", "after": "想跟你說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2927.4, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "git:d43172a"}
 {"start": 2937.44, "pos": 5, "before": "謝謝祝福", "from": "AIDA", "to": "癌大", "after": "一家健康", "source": "git:d43172a"}
 {"start": 3054.2, "pos": 5, "before": "聽了那個", "from": "Plantier", "to": "Palantir", "after": "的電話會", "source": "git:d43172a"}

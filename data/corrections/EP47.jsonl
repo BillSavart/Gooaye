@@ -4,23 +4,36 @@
 {"start": 682.74, "pos": 18, "before": "6166", "from": "零", "to": "凌", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌; 零華→凌華"}
 {"start": 687.45, "pos": 1, "before": "那", "from": "零", "to": "凌", "after": "華其實也", "source": "qwen:qwen/qwen3.8-27b", "note": "零華→凌華"}
 {"start": 687.45, "pos": 8, "before": "實也是做", "from": "編輯", "to": "邊緣", "after": "運算的工", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際; 零華→凌華"}
+{"start": 1030.74, "pos": 0, "before": "", "from": "白", "to": "百", "after": "靈果有在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1034.68, "pos": 2, "before": "因為", "from": "白", "to": "百", "after": "靈果凱裡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1452.69, "pos": 0, "before": "", "from": "那這個卡戴珊未來會在Spotify上面推出關於冤獄平反的節目，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1603.63, "pos": 16, "before": "用去看報", "from": "道", "to": "導", "after": "了", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1640.01, "pos": 11, "before": "AOA和", "from": "GROG", "to": "DGRO", "after": "這兩隻標", "source": "llm:qwen/qwen3.8-27b", "note": "GROG→DGRO (ticker)"}
 {"start": 1644.51, "pos": 5, "before": "後面那個", "from": "GROG", "to": "DGRO", "after": "我就沒有", "source": "llm:qwen/qwen3.8-27b", "note": "GROG→DGRO (ticker)"}
 {"start": 1731.07, "pos": 4, "before": "自從聽了", "from": "挨", "to": "癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1738.03, "pos": 3, "before": "上次聽", "from": "挨", "to": "癌", "after": "大說白靈", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1738.03, "pos": 6, "before": "聽癌大說", "from": "白", "to": "百", "after": "靈果不錯", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1742.73, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大快點錄", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1747.55, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大豐富的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1749.93, "pos": 2, "before": "其實", "from": "白", "to": "百", "after": "靈果也不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1788.91, "pos": 0, "before": "", "from": "白", "to": "百", "after": "靈果他不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1827.75, "pos": 8, "before": "很多在網", "from": "絡", "to": "路", "after": "上發洩的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1856.11, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大aka", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1872.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號有認真", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1878.99, "pos": 3, "before": "所以我", "from": "古埃", "to": "股癌", "after": "大有考慮", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1968.29, "pos": 5, "before": "星吹捧股", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1971.39, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2004.61, "pos": 8, "before": "用外資的", "from": "賬", "to": "帳", "after": "號去買", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2033.41, "pos": 7, "before": "說想請問", "from": "挨", "to": "癌", "after": "大對於s", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2037.21, "pos": 11, "before": "始知道股", "from": "挨", "to": "癌", "after": "後", "source": "qwen:qwen/qwen3.8-27b", "note": "股挨→股癌"}
 {"start": 2046.28, "pos": 4, "before": "想詢問股", "from": "挨", "to": "癌", "after": "對sho", "source": "qwen:qwen/qwen3.8-27b", "note": "股挨→股癌"}
 {"start": 2108.99, "pos": 2, "before": "謝謝", "from": "國愛", "to": "股癌", "after": "的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
+{"start": 2126.25, "pos": 8, "before": "不要去聽", "from": "白", "to": "百", "after": "靈果", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2178.81, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "古埃得第", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2178.81, "pos": 2, "before": "股癌", "from": "古埃", "to": "股癌", "after": "得第一", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2179.91, "pos": 4, "before": "自從聽了", "from": "古埃", "to": "股癌", "after": "的pod", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2190.59, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大今天在", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2190.59, "pos": 16, "before": "m分享的", "from": "林", "to": "凌", "after": "華", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 林華→凌華"}
+{"start": 2200.81, "pos": 5, "before": "也貼過對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2204.19, "pos": 7, "before": "的那個對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2209.83, "pos": 4, "before": "那但是像", "from": "林", "to": "凌", "after": "華這個案", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}

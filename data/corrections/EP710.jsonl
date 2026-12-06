@@ -18,6 +18,7 @@
 {"start": 1395.22, "pos": 2, "before": "那在", "from": "新", "to": "欣", "after": "興可能又", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興"}
 {"start": 1492.12, "pos": 5, "before": "是那時候", "from": "烏鴉", "to": "俄烏", "after": "戰爭又再", "source": "git:d43172a"}
 {"start": 1807.02, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股就很多", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 1840.34, "pos": 5, "before": "是你就是", "from": "隻", "to": "只", "after": "想看 S", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1920.82, "pos": 17, "before": "Long", "from": " Show ", "to": "/Short（多空部位）", "after": "調整，", "source": "git:d43172a"}
 {"start": 2078.52, "pos": 8, "before": "才有這個", "from": "骨牌", "to": "股癌", "after": "的誕生，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
 {"start": 2080.98, "pos": 3, "before": "那這個", "from": "骨牌", "to": "股癌", "after": "誕生就是", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

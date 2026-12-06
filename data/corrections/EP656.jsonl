@@ -7,6 +7,7 @@
 {"start": 636.95, "pos": 28, "before": "，就像是", "from": "Marvel", "to": "Marvell", "after": "可能上去", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 717.25, "pos": 4, "before": "在什麼英", "from": "國", "to": "", "after": "", "source": "git:d43172a"}
 {"start": 717.93, "pos": 0, "before": "", "from": "你跳樓", "to": "特爾", "after": "噴個幾十", "source": "git:d43172a"}
+{"start": 742.87, "pos": 19, "before": "已經聊到", "from": "Humufix", "to": "Humufish", "after": "去了，那", "source": "review", "note": "tier1b: Google TPU v9 Humufish"}
 {"start": 1037.46, "pos": 25, "before": "實你放在", "from": "AIP", "to": "AI peer", "after": "裡面", "source": "git:d43172a"}
 {"start": 1143.16, "pos": 28, "before": "很多新的", "from": "硬木的", "to": "新募的 ", "after": "ETF嘛", "source": "git:d43172a"}
 {"start": 1149.32, "pos": 4, "before": "超愛這種", "from": "著", "to": "主", "after": "動型ET", "source": "git:d43172a"}
@@ -17,6 +18,7 @@
 {"start": 1302.72, "pos": 1, "before": "跟", "from": "AIP", "to": "AI peer", "after": "而比的話", "source": "git:d43172a"}
 {"start": 1308.76, "pos": 20, "before": "你用它的", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:d43172a"}
 {"start": 1457.68, "pos": 9, "before": "模的一個", "from": "垃圾", "to": "拉積", "after": "盤，就我", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
+{"start": 1508.24, "pos": 33, "before": "易太聰明", "from": "瞭", "to": "了", "after": "，他第一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1515.52, "pos": 14, "before": "他就空台", "from": "資", "to": "指", "after": "期", "source": "git:d43172a"}
 {"start": 1518.2, "pos": 24, "before": "那種什麼", "from": "Longshore", "to": "Long-Short", "after": "，大家應", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 1524.52, "pos": 14, "before": "你去空台", "from": "資", "to": "指", "after": "期，等於", "source": "git:d43172a"}
@@ -24,3 +26,4 @@
 {"start": 2089.76, "pos": 11, "before": "才開始聽", "from": "古來", "to": "股癌", "after": "的，老是", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2448.05, "pos": 8, "before": "分享自己", "from": "骨骸", "to": "股癌", "after": "的觀察，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2457.81, "pos": 24, "before": "，他說祝", "from": "夢公", "to": "孟恭", "after": "家全家跟", "source": "qwen:qwen/qwen3.8-27b", "note": "夢公→孟恭"}
+{"start": 2619.17, "pos": 31, "before": "ePay", "from": "賬", "to": "帳", "after": "號就被停", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

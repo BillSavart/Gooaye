@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "llm:qwen/qwen3.8-27b", "note": "喬治庸→喬致庸 (company)"}
+{"start": 354.2, "pos": 89, "before": "反正最後", "from": "麵", "to": "面", "after": "人家建議", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 570.8, "pos": 16, "before": "定嘛，像", "from": "Celestical", "to": "Celestica", "after": "那時候去", "source": "git:bc19257"}
 {"start": 698.12, "pos": 25, "before": "差在他的", "from": "Rocket", "to": "ROCm", "after": "，然後跟", "source": "git:bc19257"}
 {"start": 799.24, "pos": 17, "before": "面打不贏", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -45,8 +46,10 @@
 {"start": 2393.28, "pos": 0, "before": "", "from": "風元", "to": "豐原", "after": "史瑞克，", "source": "git:bc19257"}
 {"start": 2395.32, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋小", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2396.32, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2400.06, "pos": 5, "before": "靠消息面", "from": "掛", "to": "括", "after": "號內褲線", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2403.66, "pos": 1, "before": "二", "from": "挨", "to": "癌", "after": "大佈局股", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2410.4, "pos": 3, "before": "最後祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2507.43, "pos": 4, "before": "我覺得內", "from": "枯", "to": "褲", "after": "線會比較", "source": "git:bc19257"}
 {"start": 2848.17, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大吃什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2897.26, "pos": 5, "before": "後可能裡", "from": "麵", "to": "面", "after": "包的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2964.62, "pos": 2, "before": "鄉親", "from": "海", "to": "癌", "after": "大祝我兒", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

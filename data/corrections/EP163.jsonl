@@ -48,6 +48,7 @@
 {"start": 1774.1, "pos": 5, "before": "如果你說", "from": "臺達店", "to": "台達電", "after": "是不是好", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 2037.15, "pos": 3, "before": "他說被", "from": "蓬城", "to": "朋程", "after": "拯救的女", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 2060.71, "pos": 5, "before": "我們這群", "from": "古來", "to": "股癌", "after": "蔡吉，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2083.19, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號HYU", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2242.91, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2244.71, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "目前工作", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2257.89, "pos": 3, "before": "想請教", "from": "AIDA", "to": "癌大", "after": "要停損，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

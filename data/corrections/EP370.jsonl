@@ -1,3 +1,4 @@
+{"start": 0.02, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier1b: sponsor legal name"}
 {"start": 4.8, "pos": 5, "before": "家敲碗的", "from": "莫", "to": "墨", "after": "子行動電", "source": "git:bc19257"}
 {"start": 151.84, "pos": 20, "before": "去跟那個", "from": "C-Money", "to": "CMoney", "after": "的老闆聊", "source": "git:bc19257"}
 {"start": 626.62, "pos": 9, "before": "問什麼超", "from": "倒", "to": "導", "after": "體，", "source": "qwen:qwen/qwen3.8-27b", "note": "倒體→導體"}
@@ -46,6 +47,7 @@
 {"start": 2884.33, "pos": 2, "before": "這個", "from": "錠毛", "to": "定錨", "after": "跟財報狗", "source": "git:bc19257"}
 {"start": 2953.85, "pos": 19, "before": "能夠理解", "from": "挨", "to": "癌", "after": "大刺青的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2968.81, "pos": 9, "before": "暗西田溝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2973.93, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號王建民", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3007.13, "pos": 3, "before": "那之後", "from": "挨", "to": "癌", "after": "大手想像", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 3041.43, "pos": 25, "before": "大家講說", "from": "KID AI", "to": "Kid A", "after": "有一首歌", "source": "git:bc19257"}
 {"start": 3150.85, "pos": 7, "before": "前你去上", "from": "Roxy9", "to": "Roxy 99", "after": ",", "source": "git:bc19257"}

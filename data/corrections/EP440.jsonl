@@ -1,4 +1,6 @@
+{"start": 194.46, "pos": 14, "before": "東西叫做", "from": "Turniti", "to": "Terme di", "after": " Sat", "source": "review", "note": "tier1c: Terme di Saturnia Italy"}
 {"start": 668.21, "pos": 16, "before": "近在那個", "from": "FREZ", "to": "Threads", "after": "上面就看", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面"}
+{"start": 672.29, "pos": 28, "before": "了一個對", "from": "賬", "to": "帳", "after": "單，就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 923.35, "pos": 1, "before": "就", "from": "新", "to": "欣", "after": "興景碩跟", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興"}
 {"start": 951.73, "pos": 7, "before": "場健康的", "from": "K格", "to": "CAGR", "after": "又可以被", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 1002.25, "pos": 43, "before": "可能在法", "from": "術", "to": "說", "after": "會裡面看", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
@@ -20,6 +22,7 @@
 {"start": 2091.69, "pos": 24, "before": "內容，藉", "from": "AIDA", "to": "癌大", "after": "金口祝3", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2108.95, "pos": 14, "before": "書之外，", "from": "AIDA", "to": "癌大", "after": "有後悔的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2115.51, "pos": 3, "before": "那二，", "from": "AIDA", "to": "癌大", "after": "有什麼人", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2122.23, "pos": 40, "before": "像幹他的", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2482.68, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大有用付", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2482.68, "pos": 28, "before": "？那請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2492.38, "pos": 8, "before": "Lisa", "from": "挨", "to": "癌", "after": "大諾亞全", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

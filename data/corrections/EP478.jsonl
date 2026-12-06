@@ -2,7 +2,9 @@
 {"start": 12.52, "pos": 7, "before": "初有跟如", "from": "意", "to": "邑", "after": "堂合作太", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
 {"start": 22.22, "pos": 3, "before": "而且如", "from": "意", "to": "邑", "after": "堂不只好", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
 {"start": 27.1, "pos": 5, "before": "是推薦如", "from": "意", "to": "邑", "after": "堂的現金", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
+{"start": 27.1, "pos": 8, "before": "如邑堂的", "from": "現", "to": "餡", "after": "金流蛋黃", "source": "review", "note": "tier1b: Ruyi Sunny Cake"}
 {"start": 46.22, "pos": 10, "before": "黃酥，如", "from": "意", "to": "邑", "after": "堂的明星", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
+{"start": 46.22, "pos": 2, "before": "除了", "from": "現", "to": "餡", "after": "金流蛋黃", "source": "review", "note": "tier1b: Ruyi Sunny Cake"}
 {"start": 52.0, "pos": 1, "before": "如", "from": "意", "to": "邑", "after": "堂秉持傳", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
 {"start": 60.92, "pos": 1, "before": "如", "from": "意", "to": "邑", "after": "堂堅持不", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
 {"start": 69.64, "pos": 24, "before": "？選擇如", "from": "意", "to": "邑", "after": "堂當伴手", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
@@ -36,6 +38,9 @@
 {"start": 1459.31, "pos": 6, "before": "覺得這些", "from": "SIA", "to": "SI", "after": "或是說代", "source": "git:bc19257"}
 {"start": 1492.27, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "有沒有在", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1556.87, "pos": 6, "before": "是用台股", "from": "行", "to": "期", "after": "，", "source": "git:bc19257"}
+{"start": 1915.51, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積後面的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1923.53, "pos": 5, "before": "不是除了", "from": "臺", "to": "台", "after": "積之外，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1973.69, "pos": 4, "before": "我們都是", "from": "隻", "to": "只", "after": "看最強的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2011.31, "pos": 5, "before": "種各種電", "from": "鈴", "to": "零", "after": "組件都狂", "source": "qwen:qwen/qwen3.8-27b", "note": "鈴組件→零組件"}
 {"start": 2105.26, "pos": 1, "before": "在", "from": "古", "to": "股", "after": "海大怒神", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：股海大怒神"}
 {"start": 2384.4, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大大人大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -47,6 +52,7 @@
 {"start": 2407.84, "pos": 5, "before": "山家又中", "from": "壘", "to": "磊", "after": "企機質疑", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 2443.9, "pos": 7, "before": "是像是智", "from": "翼", "to": "易", "after": "或是華碩", "source": "qwen:qwen/qwen3.8-27b", "note": "智翼→智易"}
 {"start": 2490.6, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "無限轉倉", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 2500.98, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2568.94, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大提供客", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2577.88, "pos": 1, "before": "都", "from": "古來說古來", "to": "股癌說股癌", "after": "說的重度", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2577.88, "pos": 10, "before": "說的重度", "from": "古來", "to": "股癌", "after": "患者，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}

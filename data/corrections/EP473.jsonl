@@ -1,3 +1,4 @@
+{"start": 54.58, "pos": 10, "before": "們資訊欄", "from": "國外", "to": "股癌", "after": "專屬的連", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 336.35, "pos": 0, "before": "", "from": "You Save Days", "to": "Yussef Dayes", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "You Save Days→Yussef Dayes (proper_noun)"}
 {"start": 683.96, "pos": 7, "before": "很多的正", "from": "額", "to": "二", "after": "商品", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 697.24, "pos": 6, "before": "一些什麼", "from": "豐", "to": "風", "after": "電股", "source": "llm:qwen/qwen3.8-27b", "note": "豐電股→風電股 (term)"}
@@ -24,6 +25,8 @@
 {"start": 2285.45, "pos": 2, "before": "今年", "from": "全職", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2287.15, "pos": 4, "before": "下半年孟", "from": "宮", "to": "恭", "after": "若要拼績", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2292.25, "pos": 4, "before": "想請教孟", "from": "宮", "to": "恭", "after": "的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2362.47, "pos": 2, "before": "你說", "from": "臺", "to": "台", "after": "積沒有u", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2364.77, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積只要去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2380.23, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "就創新高", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2391.13, "pos": 14, "before": "線轉倉的", "from": "臺子騎", "to": "台指期", "after": "部位", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 2405.79, "pos": 7, "before": "大量的小", "from": "硅谷", "to": "鬼股", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "小硅谷→小鬼股"}
@@ -36,6 +39,7 @@
 {"start": 2567.14, "pos": 2, "before": "品牌", "from": "Pascal", "to": "Pascari", "after": "", "source": "git:bc19257"}
 {"start": 2585.32, "pos": 2, "before": "叫做", "from": "Poskary", "to": "Pascari", "after": "", "source": "git:bc19257"}
 {"start": 2700.52, "pos": 2, "before": "進行", "from": "臺子", "to": "台指", "after": "期無限轉", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2706.98, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號限動", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2776.59, "pos": 2, "before": "我用", "from": "臺子", "to": "台指", "after": "鞋的效率", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2795.4, "pos": 10, "before": "能源狂漲", "from": "亭", "to": "停", "after": "怎麼看", "source": "llm:qwen/qwen3.8-27b", "note": "狂漲亭→狂漲停 (term)"}
 {"start": 2801.12, "pos": 4, "before": "我也叫他", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

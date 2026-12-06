@@ -1,17 +1,32 @@
 {"start": 0.12, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 10.14, "pos": 35, "before": "的資料、", "from": "賬", "to": "帳", "after": "號密碼甚", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 63.66, "pos": 15, "before": "昨天晚上", "from": "沒鼓", "to": "美股", "after": "撈賽嘛。", "source": "qwen:qwen/qwen3.8-27b", "note": "沒鼓→美股"}
 {"start": 137.68, "pos": 19, "before": "闆，像是", "from": "澤澤", "to": "嘖嘖", "after": "的徐震，", "source": "git:d43172a"}
 {"start": 590.02, "pos": 14, "before": "我們可是", "from": "始終的", "to": "使盡", "after": "渾身結束", "source": "llm:qwen/qwen3.8-27b", "note": "始終的渾身結束→使盡渾身解數 (term)"}
 {"start": 590.02, "pos": 18, "before": "使盡渾身", "from": "結束", "to": "解數", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "始終的渾身結束→使盡渾身解數 (term)"}
+{"start": 756.1, "pos": 13, "before": "在一些網", "from": "絡", "to": "路", "after": "論壇有人", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 835.48, "pos": 26, "before": "以去看說", "from": "臺紙", "to": "台指", "after": "液盤的位", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 923.78, "pos": 17, "before": "電或者說", "from": "臺子", "to": "台指", "after": "的位置，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 958.54, "pos": 4, "before": "或者說是", "from": "臺子旗", "to": "台指期", "after": "的這個開", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1222.02, "pos": 13, "before": "那時候的", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1307.12, "pos": 7, "before": "回到指數", "from": "里", "to": "裡", "after": "面去。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1325.3, "pos": 4, "before": "然後像是", "from": "Estella", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Estella→Astera"}
 {"start": 1332.74, "pos": 2, "before": "像是", "from": "Estella", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Estella→Astera"}
 {"start": 1335.48, "pos": 4, "before": "就是他的", "from": "Scopio", "to": "Scorpio", "after": "的交換機", "source": "qwen:qwen/qwen3.8-27b", "note": "Scopio→Scorpio"}
 {"start": 1449.98, "pos": 0, "before": "", "from": "extralabs", "to": "Astera Labs", "after": "的一個交", "source": "qwen:qwen/qwen3.8-27b", "note": "extralabs→Astera Labs"}
 {"start": 1572.82, "pos": 4, "before": "然後那個", "from": "Raw14", "to": "Rule of 40", "after": ",", "source": "git:d43172a"}
+{"start": 1691.62, "pos": 11, "before": "低一些網", "from": "絡", "to": "路", "after": "極端言論", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1696.38, "pos": 3, "before": "還好網", "from": "絡", "to": "路", "after": "上是一個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1743.46, "pos": 4, "before": "你敢在網", "from": "絡", "to": "路", "after": "上去嗆這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1764.76, "pos": 5, "before": "只是在網", "from": "絡", "to": "路", "after": "上也還好", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1769.3, "pos": 6, "before": "像這種網", "from": "絡", "to": "路", "after": "的一些霸", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1773.34, "pos": 9, "before": "存在在網", "from": "絡", "to": "路", "after": "上啊，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1775.44, "pos": 7, "before": "候你把網", "from": "絡", "to": "路", "after": "關掉，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1776.92, "pos": 6, "before": "世界跟網", "from": "絡", "to": "路", "after": "是差很多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1778.22, "pos": 6, "before": "要活在網", "from": "絡", "to": "路", "after": "世界裡面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1907.92, "pos": 5, "before": "是他在網", "from": "絡", "to": "路", "after": "上可以撈", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1910.88, "pos": 8, "before": "不是說網", "from": "絡", "to": "路", "after": "上只有垃", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2058.16, "pos": 6, "before": "三位公主", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2161.26, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2163.96, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2174.28, "pos": 4, "before": "輿論上有", "from": "挨", "to": "癌", "after": "大的陪伴", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -25,6 +40,7 @@
 {"start": 2445.37, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大對於記", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2454.59, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大太弱流", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2462.31, "pos": 5, "before": "最後祝福", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2512.61, "pos": 11, "before": "媒體所報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2532.97, "pos": 6, "before": "都在找尋", "from": "惡工", "to": "二供", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供; 惡工，→二供，"}
 {"start": 2751.69, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "感謝記，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2752.89, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "午安，", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}

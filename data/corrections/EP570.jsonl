@@ -1,6 +1,7 @@
 {"start": 54.68, "pos": 9, "before": "、廣達、", "from": "音", "to": "英", "after": "業達、微", "source": "git:a4277a0"}
 {"start": 54.68, "pos": 13, "before": "英業達、", "from": "微影", "to": "緯穎", "after": "、智邦、", "source": "git:a4277a0"}
 {"start": 54.68, "pos": 19, "before": "、智邦、", "from": "加斯", "to": "佳世", "after": "達等高層", "source": "git:a4277a0"}
+{"start": 54.68, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積、高通", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 111.6, "pos": 7, "before": "現在透過", "from": "職", "to": "直", "after": "男小五專", "source": "llm:qwen/qwen3.8-27b", "note": "職男小五→直男小五 (proper_noun)"}
 {"start": 144.82, "pos": 0, "before": "", "from": "Anapurna", "to": "Annapurna", "after": "設計出來", "source": "git:a4277a0"}
 {"start": 146.08, "pos": 6, "before": "後來走到", "from": "TSN", "to": "TSMC", "after": "這邊去做", "source": "git:a4277a0"}
@@ -9,6 +10,7 @@
 {"start": 211.5, "pos": 2, "before": "就是", "from": "辟邪", "to": "碧血", "after": "狂殺2的", "source": "git:a4277a0"}
 {"start": 443.46, "pos": 9, "before": "玩的什麼", "from": "三三原生", "to": "33號遠征", "after": "隊啊，", "source": "git:a4277a0"}
 {"start": 470.8, "pos": 4, "before": "他把生成", "from": "是", "to": "式", "after": "AI的東", "source": "qwen:qwen/qwen3.8-27b", "note": "生成是→生成式"}
+{"start": 490.26, "pos": 14, "before": "是真的是", "from": "隻", "to": "只", "after": "差一個裝", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 566.26, "pos": 1, "before": "在", "from": "新", "to": "興", "after": "櫃這邊呢", "source": "git:a4277a0"}
 {"start": 567.26, "pos": 7, "before": "各式的鬼", "from": "谷", "to": "股", "after": "跑出來喔", "source": "git:a4277a0"}
 {"start": 571.64, "pos": 5, "before": "有注意到", "from": "新", "to": "興", "after": "櫃有些蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
@@ -31,6 +33,7 @@
 {"start": 1754.75, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1755.15, "pos": 16, "before": "直聽您提", "from": "回答", "to": "輝達", "after": "，", "source": "git:a4277a0"}
 {"start": 1766.15, "pos": 8, "before": "對於後續", "from": "回答", "to": "輝達", "after": "操作有什", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1830.27, "pos": 3, "before": "他就是", "from": "隻", "to": "只", "after": "會是一個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2146.4, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2163.66, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我來懺", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2177.42, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得呢", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -21,9 +21,12 @@
 {"start": 1907.63, "pos": 2, "before": "他說", "from": "Ida", "to": "癌大", "after": "我是你的", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1909.29, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1910.03, "pos": 15, "before": "的大一菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
+{"start": 1912.35, "pos": 5, "before": "在今年初", "from": "OintQ", "to": "All-in TQQQ", "after": "虧到，", "source": "review", "note": "tier1b: All-in TQQQ"}
 {"start": 1927.71, "pos": 6, "before": "還想問問", "from": "Ida", "to": "癌大", "after": "有沒有推", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1940.03, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你娘媽才", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2111.91, "pos": 12, "before": "050跟", "from": "6508", "to": "006208", "after": "都不用廣", "source": "git:bc19257"}
 {"start": 2195.17, "pos": 6, "before": "定期定額", "from": "00678", "to": "006208", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "00678→006208 (ticker)"}
+{"start": 2217.69, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號利率1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2220.13, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股區間抓", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2502.99, "pos": 8, "before": "這個挨挨", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2505.07, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

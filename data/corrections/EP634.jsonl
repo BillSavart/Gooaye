@@ -30,8 +30,12 @@
 {"start": 2363.8, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2393.1, "pos": 2, "before": "也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2531.24, "pos": 2, "before": "那孟", "from": "宮", "to": "恭", "after": "大大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2543.66, "pos": 0, "before": "", "from": "匆匆", "to": "從從", "after": "容容遊刃", "source": "review", "note": "tier1b: meme"}
 {"start": 2547.62, "pos": 4, "before": "那也祝孟", "from": "宮", "to": "恭", "after": "營收爆發", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2561.01, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2698.61, "pos": 7, "before": "人家在網", "from": "絡", "to": "路", "after": "上比贊，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2702.17, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "媽的講母", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2746.57, "pos": 3, "before": "因為假", "from": "賬", "to": "帳", "after": "號嘛，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2843.44, "pos": 4, "before": "只好買張", "from": "芝麻", "to": "眠", "after": "豆腐作為", "source": "git:d43172a"}
 {"start": 2846.18, "pos": 8, "before": "感謝支持", "from": "綿", "to": "眠", "after": "豆腐，", "source": "git:d43172a"}
 {"start": 2848.12, "pos": 0, "before": "", "from": "綿", "to": "眠", "after": "豆腐的老", "source": "git:d43172a"}

@@ -1,3 +1,4 @@
+{"start": 118.14, "pos": 41, "before": "3，輸入", "from": "國外", "to": "股癌", "after": "專屬折扣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 164.16, "pos": 39, "before": "，美國的", "from": "CKAlpha", "to": "Seeking Alpha", "after": "翻譯過來", "source": "git:bc19257"}
 {"start": 184.06, "pos": 50, "before": "那些什麼", "from": "兵", "to": "丙", "after": "種金主，", "source": "git:bc19257"}
 {"start": 184.06, "pos": 58, "before": "，或者說", "from": "竹立", "to": "主力", "after": "作手，而", "source": "git:bc19257"}
@@ -8,6 +9,7 @@
 {"start": 223.58, "pos": 42, "before": "要用這個", "from": "兵", "to": "丙", "after": "種金主的", "source": "git:bc19257"}
 {"start": 238.88, "pos": 1, "before": "那", "from": "竹立", "to": "主力", "after": "作手就大", "source": "git:bc19257"}
 {"start": 238.88, "pos": 34, "before": "麼的，那", "from": "竹立", "to": "主力", "after": "作手也看", "source": "git:bc19257"}
+{"start": 298.06, "pos": 43, "before": "自己的對", "from": "賬", "to": "帳", "after": "單之後才", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 430.6, "pos": 20, "before": "在吵那個", "from": "汗", "to": "撼", "after": "訊的時候", "source": "git:bc19257"}
 {"start": 578.84, "pos": 2, "before": "其實", "from": "Pocket", "to": "Podcast", "after": "上面，", "source": "git:bc19257"}
 {"start": 615.84, "pos": 14, "before": "看到那個", "from": "Raven", "to": "Ray-Ban", "after": "跟Fac", "source": "git:bc19257"}
@@ -38,6 +40,9 @@
 {"start": 1769.46, "pos": 8, "before": "就說什麼", "from": "煙", "to": "研", "after": "華跟南亞", "source": "git:bc19257"}
 {"start": 1772.26, "pos": 0, "before": "", "from": "煙", "to": "研", "after": "華是真的", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}
 {"start": 1773.5, "pos": 0, "before": "", "from": "煙", "to": "研", "after": "華就是在", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}
+{"start": 1915.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號自知只", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1919.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號記取經", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1925.72, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號資金大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1942.9, "pos": 0, "before": "", "from": "全身", "to": "恒生", "after": "科技值嘛", "source": "git:bc19257"}
 {"start": 1942.9, "pos": 4, "before": "恒生科技", "from": "值", "to": "指", "after": "嘛，", "source": "git:bc19257"}
 {"start": 2016.18, "pos": 2, "before": "祝福", "from": "秋口", "to": "Choco", "after": "健康陪伴", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

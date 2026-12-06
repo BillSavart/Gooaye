@@ -1,4 +1,5 @@
 {"start": 591.26, "pos": 19, "before": "，美股的", "from": "CPU", "to": "CPO", "after": "噴到爛掉", "source": "llm:qwen/qwen3.8-27b", "note": "CPU→CPO (term)"}
+{"start": 596.3, "pos": 5, "before": "當然不是", "from": "隻", "to": "只", "after": "講好的啦", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 659.8, "pos": 21, "before": "一下他的", "from": "TEAM", "to": "TIM", "after": "，就是他", "source": "git:d43172a"}
 {"start": 714.96, "pos": 6, "before": "候有發生", "from": "COWAS", "to": "CoWoS", "after": "停線的一", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 761.76, "pos": 8, "before": "時候看到", "from": "CPU", "to": "CPO", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -26,4 +27,5 @@
 {"start": 2251.4, "pos": 10, "before": "的，謝謝", "from": "AIDA", "to": "癌大", "after": "祝您全家", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2258.72, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好想問資", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2361.54, "pos": 48, "before": "買什麼正", "from": "額", "to": "二", "after": "你要不要", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2849.49, "pos": 4, "before": "陪伴小孩", "from": "瞭", "to": "了", "after": "如果能夠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2956.75, "pos": 10, "before": "也只是在", "from": "那沒逛", "to": "拿美光", "after": "了那台股", "source": "llm:qwen/qwen3.8-27b", "note": "在那沒逛了→在拿美光了 (company)"}

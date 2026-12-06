@@ -18,6 +18,7 @@
 {"start": 1269.14, "pos": 30, "before": "邊有去做", "from": "Koas", "to": "CoWoS", "after": "一個上修", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom; Koas→CoWoS"}
 {"start": 1275.26, "pos": 4, "before": "那如果是", "from": "BRACOM", "to": "Broadcom", "after": "相關的客", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1293.98, "pos": 4, "before": "那以這個", "from": "BRACOM", "to": "Broadcom", "after": "的客戶來", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
+{"start": 1306.48, "pos": 16, "before": "是軟銀的", "from": "ENR期", "to": "Izanagi", "after": "喔。", "source": "review", "note": "tier1b: SoftBank Project Izanagi"}
 {"start": 1335.4, "pos": 8, "before": "強調如果", "from": "BRACOM", "to": "Broadcom", "after": "沒有全面", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1359.72, "pos": 10, "before": "會遞演喔", "from": "BRACOM", "to": "Broadcom", "after": "客戶會遞", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1363.78, "pos": 4, "before": "那當然在", "from": "BRACOM", "to": "Broadcom", "after": "這邊他們", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
@@ -68,3 +69,4 @@
 {"start": 2950.87, "pos": 4, "before": "我今天用", "from": "Grak", "to": "Grok", "after": "計算一些", "source": "git:a4277a0"}
 {"start": 2964.27, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2969.97, "pos": 13, "before": "去數那個", "from": "Sorberry", "to": "Strawberry", "after": "裡面有幾", "source": "git:a4277a0"}
+{"start": 2988.69, "pos": 18, "before": "都還聰明", "from": "瞭", "to": "了", "after": "。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

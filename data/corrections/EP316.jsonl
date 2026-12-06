@@ -1,3 +1,4 @@
+{"start": 311.14, "pos": 24, "before": "果你還是", "from": "隻", "to": "只", "after": "會拿槍跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 345.86, "pos": 67, "before": "也是同儕", "from": "牙利", "to": "壓力", "after": "，就他的", "source": "git:bc19257"}
 {"start": 697.35, "pos": 3, "before": "它是由", "from": "Benergy加Duffalo", "to": "Banerjee 與 Duflo", "after": "兩位一起", "source": "git:bc19257"}
 {"start": 1168.72, "pos": 5, "before": "是有一個", "from": "谷愛", "to": "股癌", "after": "傳送門裡", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
@@ -5,6 +6,8 @@
 {"start": 1560.43, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1561.03, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創下來好", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1562.41, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達，", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
+{"start": 1692.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號三類竹", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1711.38, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號82年", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1875.84, "pos": 2, "before": "常聽", "from": "來", "to": "癌", "after": "大家說，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2064.46, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2070.42, "pos": 4, "before": "我只有聽", "from": "Aida", "to": "癌大", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
@@ -21,6 +24,7 @@
 {"start": 2175.45, "pos": 2, "before": "他說", "from": "艾大艾", "to": "癌大癌", "after": "大你幾歲", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2181.13, "pos": 2, "before": "他說", "from": "艾", "to": "癌", "after": "大有個問", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2221.24, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大我先吹", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2249.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有對", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2263.8, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2304.72, "pos": 8, "before": "說台灣的", "from": "臺子旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2306.98, "pos": 2, "before": "其實", "from": "臺子旗", "to": "台指期", "after": "就是某種", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}

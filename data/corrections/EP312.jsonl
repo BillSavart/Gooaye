@@ -35,6 +35,8 @@
 {"start": 2550.98, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "早期有提", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2569.3, "pos": 3, "before": "想請教", "from": "AIDA", "to": "癌大", "after": "基本分析", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2801.83, "pos": 9, "before": "西像是法", "from": "術", "to": "說", "after": "或者是展", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 2888.87, "pos": 7, "before": "單純就是", "from": "隻", "to": "只", "after": "看財報，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2893.37, "pos": 5, "before": "全部都是", "from": "隻", "to": "只", "after": "看過去的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2915.63, "pos": 6, "before": "看一下法", "from": "輪", "to": "人", "after": "有沒有關", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2929.45, "pos": 13, "before": "gin ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 3042.88, "pos": 13, "before": "我的遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}

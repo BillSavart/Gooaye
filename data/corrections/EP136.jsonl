@@ -4,6 +4,7 @@
 {"start": 39.45, "pos": 2, "before": "樂天", "from": "Cobo", "to": "Kobo", "after": "電子書閱", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 47.77, "pos": 3, "before": "我覺得", "from": "Cobo", "to": "Kobo", "after": "這段寫的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 53.79, "pos": 7, "before": "覺得樂天", "from": "Cobo", "to": "Kobo", "after": "的閱讀器", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 372.43, "pos": 0, "before": "", "from": "是有一點異曲同歸的，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 589.51, "pos": 12, "before": "中國的中", "from": "興", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
 {"start": 957.7, "pos": 8, "before": "一個叫做", "from": "SENHANS", "to": "Senhance", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
 {"start": 960.8, "pos": 5, "before": "們中文叫", "from": "SENHANS", "to": "Senhance", "after": "的一個醫", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
@@ -23,6 +24,7 @@
 {"start": 1264.98, "pos": 0, "before": "", "from": "佳", "to": "嘉", "after": "澤也是要", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 1268.14, "pos": 1, "before": "那", "from": "微影", "to": "緯穎", "after": "也是很貴", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1495.12, "pos": 2, "before": "乾媽", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
+{"start": 1548.96, "pos": 18, "before": "unes", "from": "賬", "to": "帳", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1580.86, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大不吝分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1619.74, "pos": 5, "before": "問如果是", "from": "AIDA", "to": "癌大", "after": "會建議把", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1634.78, "pos": 3, "before": "如果是", "from": "AIDA", "to": "癌大", "after": "會建議怎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}

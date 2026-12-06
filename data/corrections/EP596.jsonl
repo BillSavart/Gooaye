@@ -1,3 +1,6 @@
+{"start": 0.24, "pos": 18, "before": "集節目由", "from": "菲利普", "to": "飛利浦", "after": "贊助。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 7.58, "pos": 15, "before": "裝進口的", "from": "菲利普", "to": "飛利浦", "after": "Late", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 27.16, "pos": 2, "before": "而且", "from": "菲利普", "to": "飛利浦", "after": "已經有超", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 632.23, "pos": 1, "before": "那", "from": "儲值", "to": "處置", "after": "股呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 644.61, "pos": 4, "before": "那後來進", "from": "儲值", "to": "處置", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值→處置"}
 {"start": 802.74, "pos": 3, "before": "像那個", "from": "微", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
@@ -46,5 +49,6 @@
 {"start": 2576.55, "pos": 6, "before": "你去持有", "from": "TBAL", "to": "TBIL", "after": "嘛，", "source": "llm:qwen/qwen3.8-27b", "note": "TBAL→TBIL (ticker)"}
 {"start": 2630.69, "pos": 4, "before": "我的床是", "from": "綿", "to": "眠", "after": "豆腐啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
 {"start": 2916.03, "pos": 1, "before": "那", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2966.49, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號到底什", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2986.81, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大建議怎", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2989.97, "pos": 2, "before": "祝福", "from": "海", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

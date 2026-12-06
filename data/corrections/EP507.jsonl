@@ -1,6 +1,8 @@
 {"start": 58.48, "pos": 11, "before": "時候輸入", "from": "骨牌", "to": "股癌", "after": "的優惠碼", "source": "qwen:qwen/qwen3.8-27b", "note": "入骨牌→入股癌; 入骨牌的→入股癌的; 輸入骨牌→輸入股癌; 輸入骨牌的→輸入股癌的; 骨牌的→股癌的; 骨牌的優→股癌的優"}
+{"start": 104.02, "pos": 19, "before": "權值股，", "from": "臺", "to": "台", "after": "積啊，發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 116.04, "pos": 9, "before": "都已經是", "from": "地獄五城", "to": "低於五成", "after": "了，這蠻", "source": "git:a4277a0"}
 {"start": 156.36, "pos": 34, "before": "錢趴進去", "from": "圈支", "to": "權值", "after": "股臺積這", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
+{"start": 156.36, "pos": 37, "before": "去權值股", "from": "臺", "to": "台", "after": "積這樣，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 229.56, "pos": 10, "before": "看的那個", "from": "Manskin", "to": "Måneskin", "after": "也是，就", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 237.94, "pos": 18, "before": "你去看完", "from": "福利聯", "to": "芙莉蓮", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 344.6, "pos": 22, "before": "幹什麼在", "from": "講油", "to": "神遊", "after": "啊，", "source": "llm:qwen/qwen3.8-27b", "note": "講油→神遊 (term)"}
@@ -13,9 +15,12 @@
 {"start": 1480.6, "pos": 2, "before": "或是", "from": "Proplexity", "to": "Perplexity", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Proplexity→Perplexity"}
 {"start": 1659.82, "pos": 0, "before": "", "from": "孤嗨小高揚", "to": "股海小羔羊", "after": "，", "source": "git:a4277a0"}
 {"start": 1661.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大堅持抽", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1664.54, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號歐美3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1678.0, "pos": 7, "before": "集有提到", "from": "O-IN", "to": "All-in", "after": "的友人，", "source": "git:a4277a0"}
+{"start": 1678.0, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號上集有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1880.81, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1898.05, "pos": 3, "before": "那謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2097.76, "pos": 3, "before": "新粉報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2108.22, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2117.46, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大聲音怎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2118.74, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -1,4 +1,7 @@
+{"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂", "to": "黎漾", "after": "、撒歐裡", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 19.82, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "淨平衡茶", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 274.74, "pos": 44, "before": "那種策略", "from": "未", "to": "胃", "after": "納量的感", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 320.0, "pos": 28, "before": "以我想說", "from": "臺", "to": "台", "after": "積裡面應", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 430.81, "pos": 22, "before": "說有一個", "from": "Fabulous", "to": "Fabless", "after": "，所以F", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 430.81, "pos": 32, "before": "s，所以", "from": "Fabulous", "to": "Fabless", "after": "就是說他", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 435.81, "pos": 21, "before": "k，像是", "from": "Marvel", "to": "Marvell", "after": "，然後像", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -6,8 +9,10 @@
 {"start": 453.53, "pos": 54, "before": "像是什麼", "from": "細", "to": "矽", "after": "品，什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT; 細品→矽品"}
 {"start": 490.69, "pos": 68, "before": "我們講的", "from": "Coas", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Coas→CoWoS"}
 {"start": 566.55, "pos": 33, "before": "下面就是", "from": "Anapurna", "to": "Annapurna", "after": "在設計自", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
+{"start": 596.55, "pos": 32, "before": "能覺得報", "from": "道", "to": "導", "after": "真的是真", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 637.13, "pos": 28, "before": "邊，那個", "from": "WeWin", "to": "緯穎", "after": "就有跟他", "source": "llm:qwen/qwen3.8-27b", "note": "WeWin→緯穎 (company)"}
 {"start": 849.63, "pos": 15, "before": "ber是", "from": "Color", "to": "Cooler", "after": "", "source": "git:bc19257"}
+{"start": 1050.91, "pos": 5, "before": "個很大的", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1105.19, "pos": 0, "before": "", "from": "NVC", "to": "MEC", "after": "會不會大", "source": "git:bc19257"}
 {"start": 1106.69, "pos": 3, "before": "所謂的", "from": "NVC", "to": "MEC", "after": "就是", "source": "git:bc19257"}
 {"start": 1383.11, "pos": 8, "before": "部署一些", "from": "MVC", "to": "MEC", "after": "", "source": "git:bc19257"}
@@ -28,7 +33,10 @@
 {"start": 1879.73, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2046.05, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "疫情前有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2069.73, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "可以分享", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
+{"start": 2189.98, "pos": 4, "before": "家和萬事", "from": "心", "to": "興", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2209.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號Noa", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2251.38, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2413.72, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號坐搖滾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2549.8, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大在工作", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2690.2, "pos": 7, "before": "一次聽到", "from": "古埃", "to": "股癌", "after": "的頻道", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2694.0, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有看過", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -39,6 +47,7 @@
 {"start": 2799.72, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2801.64, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2808.52, "pos": 2, "before": "請教", "from": "挨", "to": "癌", "after": "大幾個問", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2815.92, "pos": 6, "before": "台積電旗", "from": "掛", "to": "括", "after": "號禁越", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2836.98, "pos": 2, "before": "跪求", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2840.26, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "長命百歲", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2951.9, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

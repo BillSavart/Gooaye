@@ -1,3 +1,4 @@
+{"start": 179.26, "pos": 32, "before": "大家都是", "from": "隻", "to": "只", "after": "想要把工", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 665.52, "pos": 35, "before": "H&M,", "from": "Picturely", "to": "Pictory", "after": "", "source": "git:a4277a0"}
 {"start": 669.94, "pos": 13, "before": "men,", "from": "Flicky", "to": "Fliki", "after": "，一堆東", "source": "git:a4277a0"}
 {"start": 1411.28, "pos": 16, "before": "早，今天", "from": "Cloud", "to": "Claude", "after": "做什麼東", "source": "git:a4277a0"}
@@ -14,6 +15,7 @@
 {"start": 2072.97, "pos": 3, "before": "那預祝", "from": "矮", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2087.07, "pos": 38, "before": "到，就叫", "from": "Vanchi", "to": "Venchi", "after": "", "source": "git:a4277a0"}
 {"start": 2093.11, "pos": 0, "before": "", "from": "Vanchi", "to": "Venchi", "after": "就吃得到", "source": "git:a4277a0"}
+{"start": 2385.59, "pos": 6, "before": "的擺脫泥", "from": "鬧", "to": "淖", "after": "，繼續媽", "source": "review", "note": "tier1b: quagmire"}
 {"start": 2392.91, "pos": 0, "before": "", "from": "蕭明慧", "to": "小迷妹", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "蕭明慧→小迷妹 (term)"}
 {"start": 2395.99, "pos": 5, "before": "我選我，", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2607.57, "pos": 12, "before": "本面研究", "from": "架頭", "to": "價投", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}

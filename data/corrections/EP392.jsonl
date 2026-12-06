@@ -1,10 +1,15 @@
+{"start": 85.0, "pos": 5, "before": "在就透過", "from": "國外", "to": "股癌", "after": "專屬的報", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 85.0, "pos": 12, "before": "屬的報名", "from": "鏈接", "to": "連結", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 405.38, "pos": 10, "before": "從那個五", "from": "穀", "to": "股", "after": "收容所撿", "source": "git:bc19257"}
 {"start": 408.42, "pos": 5, "before": "是他去五", "from": "穀", "to": "股", "after": "收容所打", "source": "git:bc19257"}
 {"start": 513.7, "pos": 3, "before": "相較於", "from": "丘狗", "to": "Choco", "after": "", "source": "git:bc19257"}
 {"start": 650.65, "pos": 0, "before": "", "from": "SAP", "to": "SUP", "after": "的前面", "source": "git:bc19257"}
+{"start": 728.63, "pos": 12, "before": "進去加薩", "from": "里", "to": "裡", "after": "面了", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 738.61, "pos": 7, "before": "黎巴嫩的", "from": "政治", "to": "真主", "after": "黨", "source": "git:bc19257"}
 {"start": 794.33, "pos": 6, "before": "說甚至是", "from": "付", "to": "複", "after": "委託", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1032.16, "pos": 5, "before": "部換成大", "from": "全職", "to": "權值", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 1034.74, "pos": 6, "before": "去發哥跟", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1043.22, "pos": 7, "before": "一部分是", "from": "臺", "to": "台", "after": "積跟發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1058.94, "pos": 1, "before": "像", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1070.5, "pos": 1, "before": "但", "from": "臺子企", "to": "台指期", "after": "呢", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 1104.0, "pos": 12, "before": "會擠進去", "from": "臺子", "to": "台指", "after": "期裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
@@ -12,6 +17,7 @@
 {"start": 1126.88, "pos": 3, "before": "我覺得", "from": "臺子旗", "to": "台指期", "after": "來講", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1270.32, "pos": 1, "before": "但", "from": "臺子", "to": "台指", "after": "型你可以", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1390.42, "pos": 8, "before": "超商面交", "from": "偽", "to": "緯", "after": "創嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1476.3, "pos": 8, "before": "是可能發", "from": "個額", "to": "哥的", "after": "經驗", "source": "review", "note": "tier1b: MediaTek"}
 {"start": 1579.06, "pos": 6, "before": "對真的有", "from": "放的", "to": " Fund ", "after": "在調整", "source": "git:bc19257"}
 {"start": 1807.86, "pos": 5, "before": "能會變成", "from": "T21", "to": "Tier 1", "after": "供應鏈的", "source": "llm:qwen/qwen3.8-27b", "note": "T21→Tier 1 (term)"}
 {"start": 1881.42, "pos": 5, "before": "心吹爛愛", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -27,7 +33,9 @@
 {"start": 2312.24, "pos": 3, "before": "你分泌", "from": "內線", "to": "腺體", "after": "的地方有", "source": "git:bc19257"}
 {"start": 2533.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2539.71, "pos": 2, "before": "接著", "from": "架頭", "to": "價投", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 2551.37, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2558.37, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2692.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號醫療糾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2859.09, "pos": 7, "before": "會講說會", "from": "自制", "to": "支持", "after": "開放", "source": "git:bc19257"}
 {"start": 2898.97, "pos": 7, "before": "那什麼蒼", "from": "蘭哥", "to": "藍鴿", "after": "還是誰好", "source": "git:bc19257"}
 {"start": 2941.63, "pos": 7, "before": "二天國一", "from": "揮", "to": "輝", "after": "DR", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}

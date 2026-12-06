@@ -5,9 +5,13 @@
 {"start": 538.06, "pos": 0, "before": "", "from": "建", "to": "健", "after": "安喜其實", "source": "qwen:qwen/qwen3.8-27b", "note": "建安喜→健安喜"}
 {"start": 590.44, "pos": 1, "before": "那", "from": "建", "to": "健", "after": "安喜這檔", "source": "qwen:qwen/qwen3.8-27b", "note": "建安喜→健安喜"}
 {"start": 605.45, "pos": 4, "before": "因為其實", "from": "建", "to": "健", "after": "安喜的商", "source": "qwen:qwen/qwen3.8-27b", "note": "建安喜→健安喜"}
+{"start": 644.55, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "留四個店", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1133.59, "pos": 1, "before": "像", "from": "建", "to": "健", "after": "安喜這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "建安喜→健安喜"}
 {"start": 1408.69, "pos": 6, "before": "萊跑去聽", "from": "M大", "to": "Miula", "after": "", "source": "git:bc19257"}
 {"start": 1441.97, "pos": 7, "before": "為我知道", "from": "Mura", "to": "Miula", "after": "後來", "source": "git:bc19257"}
+{"start": 1461.83, "pos": 0, "before": "", "from": "其實你要去買ETF的人", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1462.09, "pos": 0, "before": "", "from": "其實你要去買ETF的人", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1492.23, "pos": 0, "before": "", "from": "那你當然還是可以去買這種主題型的ETF", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1503.89, "pos": 3, "before": "反請股", "from": "挨", "to": "癌", "after": "大解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1505.65, "pos": 5, "before": "說先感謝", "from": "挨", "to": "癌", "after": "大在這裡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1510.79, "pos": 7, "before": "近才發現", "from": "挨", "to": "癌", "after": "大慢慢消", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -19,6 +23,7 @@
 {"start": 1841.62, "pos": 3, "before": "想請問", "from": "古來", "to": "股癌", "after": "當機師的", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1849.26, "pos": 9, "before": "就想請問", "from": "古來", "to": "股癌", "after": "當機師的", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2026.94, "pos": 2, "before": "請問", "from": "古埃", "to": "股癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2056.08, "pos": 4, "before": "可是它裡", "from": "麵", "to": "面", "after": "包垃圾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2361.38, "pos": 8, "before": "家喜歡買", "from": "瓶蓋", "to": "蘋概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 2364.1, "pos": 7, "before": "時候在買", "from": "瓶蓋", "to": "蘋概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 2418.32, "pos": 7, "before": "可能就是", "from": "紅", "to": "鴻", "after": "海合作紅", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海; 紅準→鴻準"}

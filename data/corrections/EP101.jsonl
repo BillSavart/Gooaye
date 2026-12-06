@@ -1,6 +1,7 @@
 {"start": 193.05, "pos": 2, "before": "就是", "from": "茉莉", "to": "魔力", "after": "紅的那個", "source": "git:bc19257"}
 {"start": 194.89, "pos": 6, "before": "家都知道", "from": "茉莉", "to": "魔力", "after": "紅是一個", "source": "git:bc19257"}
 {"start": 200.89, "pos": 0, "before": "", "from": "Edan", "to": "Adam", "after": " Lev", "source": "git:bc19257"}
+{"start": 283.21, "pos": 4, "before": "你看那個", "from": "乾", "to": "幹", "after": "媽的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 394.59, "pos": 0, "before": "", "from": "005、006、008", "to": "0050、006208", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "005、006、008→0050、006208 (ticker)"}
 {"start": 412.95, "pos": 6, "before": "很多人稱", "from": "Kathleen", "to": "Cathie", "after": " Woo", "source": "git:bc19257"}
 {"start": 440.33, "pos": 7, "before": "ric ", "from": "Bolton", "to": "Balchunas", "after": "的", "source": "git:bc19257"}
@@ -45,6 +46,7 @@
 {"start": 2168.97, "pos": 6, "before": "網路資安", "from": "", "to": " ", "after": "ETF的", "source": "git:bc19257"}
 {"start": 2184.24, "pos": 3, "before": "想知道", "from": "愛", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2185.3, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2219.48, "pos": 7, "before": "有去看裡", "from": "麵", "to": "面", "after": "包什麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2329.97, "pos": 4, "before": "最近在寫", "from": "Blood", "to": "Bullet", "after": " Jou", "source": "llm:qwen/qwen3.8-27b", "note": "Blood Journal→Bullet Journal (term)"}
 {"start": 2349.93, "pos": 4, "before": "不得不說", "from": "愛", "to": "癌", "after": "大雖然才", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2442.81, "pos": 4, "before": "買一個百", "from": "搭飛利", "to": "達翡麗", "after": "", "source": "git:bc19257"}

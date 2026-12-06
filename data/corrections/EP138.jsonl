@@ -8,6 +8,8 @@
 {"start": 1651.8, "pos": 4, "before": "所以想問", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1698.28, "pos": 2, "before": "因為", "from": "立即點", "to": "力積電", "after": "之前也不", "source": "qwen:qwen/qwen3.8-27b", "note": "立即點→力積電"}
 {"start": 1763.02, "pos": 8, "before": "在買這個", "from": "立基店", "to": "力積電", "after": "老闆，", "source": "qwen:qwen/qwen3.8-27b", "note": "立基→立積; 立基店→力積電"}
+{"start": 1791.72, "pos": 10, "before": "那些三五", "from": "化工", "to": "族", "after": "啊，", "source": "review", "note": "tier1b: III-V compound"}
+{"start": 1793.94, "pos": 6, "before": "方說什麼", "from": "七年", "to": "晶圓", "after": "代工啊，", "source": "review", "note": "tier1b: foundry"}
 {"start": 1801.72, "pos": 3, "before": "然後那", "from": "SARS", "to": "SaaS", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 1835.22, "pos": 2, "before": "因為", "from": "利基", "to": "力積", "after": "電又不是", "source": "qwen:qwen/qwen3.8-27b", "note": "利基電→力積電"}
 {"start": 1890.7, "pos": 8, "before": "不是因為", "from": "矮", "to": "癌", "after": "大太會介", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}

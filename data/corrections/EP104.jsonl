@@ -6,6 +6,8 @@
 {"start": 875.6, "pos": 3, "before": "然後簽", "from": "King", "to": "Kim", "after": " Kar", "source": "git:bc19257"}
 {"start": 877.9, "pos": 2, "before": "就是", "from": "Ken and Wes", "to": "Kanye West", "after": "的老婆，", "source": "git:bc19257"}
 {"start": 1036.05, "pos": 2, "before": "叫做", "from": "Walk it", "to": "Woke", "after": ",", "source": "git:bc19257"}
+{"start": 1294.43, "pos": 0, "before": "", "from": "朱惠", "to": "主委", "after": "怎麼看中", "source": "review", "note": "tier1b: 5871 Chailease"}
+{"start": 1294.43, "pos": 7, "before": "麼看中租", "from": "KY587", "to": "KY5871", "after": "出40寸", "source": "review", "note": "tier1b: 5871 Chailease"}
 {"start": 1378.37, "pos": 7, "before": "一位這個", "from": "梅谷", "to": "美股", "after": "小菜雞，", "source": "qwen:qwen/qwen3.8-27b", "note": "梅谷→美股"}
 {"start": 1389.55, "pos": 0, "before": "", "from": "誤設", "to": "物色", "after": "了一陣子", "source": "llm:qwen/qwen3.8-27b", "note": "誤設→物色 (term)"}
 {"start": 1473.73, "pos": 8, "before": "不讀書聽", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -19,6 +21,7 @@
 {"start": 2124.51, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "選我，", "source": "qwen:qwen/qwen3.8-27b", "note": "他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 2126.07, "pos": 2, "before": "然後", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2131.35, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "對於FI", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 2151.75, "pos": 0, "before": "", "from": "OK全名是Defiance 5G Next Generation Connectivity,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2186.33, "pos": 6, "before": "下來是塞", "from": "林斯", "to": "靈思", "after": " ,", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思"}
 {"start": 2190.51, "pos": 7, "before": "下一個是", "from": "AcaMai", "to": "Akamai", "after": " ,", "source": "qwen:qwen/qwen3.8-27b", "note": "AcaMai→Akamai"}
 {"start": 2232.93, "pos": 1, "before": "塞", "from": "林斯", "to": "靈思", "after": "也是很小", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思"}
@@ -26,3 +29,4 @@
 {"start": 2239.51, "pos": 0, "before": "", "from": "AcaMai", "to": "Akamai", "after": "也是一點", "source": "qwen:qwen/qwen3.8-27b", "note": "AcaMai→Akamai"}
 {"start": 2240.49, "pos": 0, "before": "", "from": "AcaMai", "to": "Akamai", "after": "我甚至有", "source": "qwen:qwen/qwen3.8-27b", "note": "AcaMai→Akamai"}
 {"start": 2273.41, "pos": 4, "before": "首先覺得", "from": "I大賞", "to": "癌大聲", "after": "音跟我8", "source": "git:bc19257"}
+{"start": 2314.85, "pos": 1, "before": "裡", "from": "麵", "to": "面", "after": "包什麼那", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

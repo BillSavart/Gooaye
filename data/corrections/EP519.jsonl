@@ -1,4 +1,5 @@
 {"start": 14.84, "pos": 23, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 53.1, "pos": 27, "before": "帳時輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 522.44, "pos": 6, "before": "去買一些", "from": "四字", "to": "市值", "after": "型大盤E", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 643.52, "pos": 9, "before": "了像小鬼", "from": "谷", "to": "股", "after": "大概每一", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 660.76, "pos": 13, "before": "一隻小鬼", "from": "谷", "to": "股", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
@@ -19,10 +20,13 @@
 {"start": 1783.66, "pos": 8, "before": "去做他的", "from": "逢空", "to": "風控", "after": "，", "source": "git:a4277a0"}
 {"start": 1847.02, "pos": 0, "before": "", "from": "Agentive", "to": "Agentic", "after": " AI,", "source": "qwen:qwen/qwen3.8-27b", "note": "Agentive→Agentic"}
 {"start": 1866.44, "pos": 3, "before": "首先是", "from": "Agentive", "to": "Agentic", "after": " AI,", "source": "qwen:qwen/qwen3.8-27b", "note": "Agentive→Agentic"}
+{"start": 2201.09, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號民生服", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2204.49, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號需要談", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2368.39, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2374.09, "pos": 1, "before": "託", "from": "愛", "to": "癌", "after": "大的福感", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2378.03, "pos": 2, "before": "但請", "from": "愛", "to": "癌", "after": "大祝祝備", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2384.05, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大生意健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2479.99, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積飛高高", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2739.64, "pos": 10, "before": "小商人陳", "from": "靜才", "to": "進財", "after": "還錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2760.34, "pos": 14, "before": "回家會幫", "from": "秋口", "to": "Choco", "after": "擦腳嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2778.36, "pos": 5, "before": "會不會幫", "from": "秋口", "to": "Choco", "after": "擦腳？", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

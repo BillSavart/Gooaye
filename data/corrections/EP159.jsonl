@@ -5,6 +5,7 @@
 {"start": 439.7, "pos": 5, "before": "023的", "from": "P1", "to": "P/E", "after": "現金流，", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 763.34, "pos": 15, "before": "ver ", "from": "Damon", "to": "Daemen", "after": ",", "source": "git:bc19257"}
 {"start": 765.08, "pos": 7, "before": "ver ", "from": "Damon", "to": "Daemen", "after": "他是一個", "source": "git:bc19257"}
+{"start": 1223.52, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單什麼，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1332.46, "pos": 8, "before": "年回調了", "from": "2", "to": "20", "after": "%,", "source": "llm:qwen/qwen3.8-27b", "note": "2%→20% (number)"}
 {"start": 1338.68, "pos": 11, "before": "0年就是", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1669.72, "pos": 4, "before": "或是中美", "from": "晉", "to": "晶", "after": "集團，", "source": "qwen:qwen/qwen3.8-27b", "note": "中美晉→中美晶"}
@@ -19,9 +20,15 @@
 {"start": 1839.35, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "對碳中和", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 1964.03, "pos": 9, "before": "目可以把", "from": "愛", "to": "癌", "after": "大擠下兵", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1967.89, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1972.15, "pos": 4, "before": "我的股票", "from": "賬", "to": "帳", "after": "戶一直都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1977.77, "pos": 4, "before": "我的股票", "from": "賬", "to": "帳", "after": "戶卻跌成", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1989.53, "pos": 2, "before": "恭喜", "from": "愛", "to": "癌", "after": "大即將當", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1997.77, "pos": 4, "before": "也想聽看", "from": "愛", "to": "癌", "after": "大對於這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1999.65, "pos": 6, "before": "也藉此跟", "from": "愛", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2019.33, "pos": 4, "before": "最後也祝", "from": "愛", "to": "癌", "after": "大小組委", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2073.71, "pos": 4, "before": "那個什麼", "from": "瘋", "to": "風", "after": "傳媒那個", "source": "llm:qwen/qwen3.8-27b", "note": "瘋傳媒→風傳媒 (company)"}
 {"start": 2471.37, "pos": 4, "before": "隨便舉例", "from": "星", "to": "鈊", "after": "象，", "source": "qwen:qwen/qwen3.8-27b", "note": "星象→鈊象"}
+{"start": 2495.59, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號台股一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2502.63, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號飛海，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2732.17, "pos": 3, "before": "自己對", "from": "賬", "to": "帳", "after": "單都是一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2749.49, "pos": 5, "before": "以你看對", "from": "賬", "to": "帳", "after": "單才能知", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

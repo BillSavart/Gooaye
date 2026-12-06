@@ -10,7 +10,9 @@
 {"start": 777.6, "pos": 4, "before": "南亞科跟", "from": "萬", "to": "旺", "after": "宏還有華", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
 {"start": 1039.34, "pos": 0, "before": "", "from": "Lucy Mortar", "to": "Lucid Motors", "after": "上漲，", "source": "git:bc19257"}
 {"start": 1132.62, "pos": 14, "before": "ath ", "from": "Palihapiti", "to": "Palihapitiya", "after": ",", "source": "git:bc19257"}
+{"start": 1258.3, "pos": 0, "before": "", "from": "他已經沒有在空特斯拉，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1259.92, "pos": 7, "before": "進了這個", "from": "Lucky", "to": "Lockheed", "after": " Mar", "source": "git:bc19257"}
+{"start": 1306.37, "pos": 7, "before": "面講那個", "from": "Chumash Palihapiti", "to": "Chamath Palihapitiya", "after": ",", "source": "review", "note": "tier1c: Chamath Palihapitiya"}
 {"start": 1384.48, "pos": 8, "before": "egos", "from": "的寶藏", "to": " 的爆倉", "after": "，", "source": "git:bc19257"}
 {"start": 1396.06, "pos": 9, "before": "提高了動", "from": "詩報學", "to": "視暴雪", "after": "，", "source": "git:bc19257"}
 {"start": 1399.72, "pos": 5, "before": "後解碼了", "from": "硬", "to": "應", "after": "材，", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
@@ -40,4 +42,5 @@
 {"start": 2240.57, "pos": 4, "before": "請問為何", "from": "挨", "to": "癌", "after": "大選富邦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2445.29, "pos": 7, "before": "其實在錄", "from": "骨牌", "to": "股癌", "after": "跟寫骨牌", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2445.29, "pos": 11, "before": "股癌跟寫", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 2546.57, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號幹，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2621.89, "pos": 13, "before": " of ", "from": "Fund", "to": "Thumb", "after": ",", "source": "git:bc19257"}

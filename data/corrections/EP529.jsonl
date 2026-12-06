@@ -1,4 +1,11 @@
 {"start": 47.48, "pos": 3, "before": "火星生", "from": "計", "to": "技", "after": "讓你買得", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
+{"start": 63.72, "pos": 8, "before": "該吃五倍", "from": "餘", "to": "魚", "after": "油", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 621.86, "pos": 0, "before": "", "from": "比英特爾大，他們在亞利桑那裡投資了3個亞利桑那裡的3個亞利桑", "to": "I said how big? So big, bigger than Intel. They're investing three fabs in Arizona, so big.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery (English Trump impression)"}
+{"start": 627.1, "pos": 1, "before": "3", "from": "個亞利桑，2個亞利桑，我不知道是什麼，但是它們是這麼小的小芯片", "to": " nanometer or 2 nanometer, I don't know what it is, but just so tiny, tiny chips.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 631.2, "pos": 0, "before": "", "from": "巨大的，非常巨大的公司，大型廠，但是在世界上建造最小的小芯片", "to": "Huge, tremendously big company, big factories, but building smallest chips in the world.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 636.72, "pos": 0, "before": "", "from": "我們在伊朗，星巴克，特斯拉，甚至在我兒子的廁所裡", "to": "We use in Elon, SpaceX, Tesla, even in my son's fridge.", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 642.58, "pos": 0, "before": "", "from": "無論如何，他們是這麼的美好的人，他們保證他們可以投資美國幾百億多元", "to": "Anyway, they are such wonderful people, they promise they gonna invest in America a few billion dollars more,", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 648.02, "pos": 0, "before": "", "from": "oh", "to": "all", "after": " bec", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
 {"start": 785.68, "pos": 13, "before": "說可以看", "from": "Acenture", "to": "Accenture", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Acenture→Accenture"}
 {"start": 894.67, "pos": 11, "before": "當然就是", "from": "Pantier", "to": "Palantir", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantier→Palantir"}
 {"start": 896.05, "pos": 0, "before": "", "from": "Pantier", "to": "Palantir", "after": "已經噴到", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantier→Palantir"}
@@ -19,11 +26,15 @@
 {"start": 1571.0, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1579.7, "pos": 8, "before": "是我在聽", "from": "古來", "to": "股癌", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1859.17, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1864.29, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號都是在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1948.25, "pos": 2, "before": "高槓", "from": "杆", "to": "桿", "after": "的銜", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2052.71, "pos": 5, "before": "為太聰明", "from": "瞭", "to": "了", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2154.31, "pos": 6, "before": "猛力推爆", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2155.83, "pos": 8, "before": "上都會聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2163.67, "pos": 2, "before": "希望", "from": "艾", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2172.37, "pos": 3, "before": "那也祝", "from": "艾", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2179.43, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安當年", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2192.57, "pos": 3, "before": "需要硬", "from": "件", "to": "體", "after": "委託書", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2203.75, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家用苗", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2278.24, "pos": 2, "before": "去年", "from": "每", "to": "美", "after": "股績效也", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2321.76, "pos": 9, "before": "諾亞麗薩", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -33,8 +44,10 @@
 {"start": 2591.54, "pos": 1, "before": "祝", "from": "古來", "to": "股癌", "after": "蛇年績效", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2664.61, "pos": 1, "before": "安", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2745.15, "pos": 0, "before": "", "from": "Manskin", "to": "Måneskin", "after": "的主唱", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
+{"start": 2746.59, "pos": 0, "before": "", "from": "Dabiano", "to": "Damiano", "after": " Dav", "source": "review", "note": "tier1a: Maneskin lead singer Damiano David"}
 {"start": 2754.57, "pos": 0, "before": "", "from": "Manskin", "to": "Måneskin", "after": "的演唱會", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 2764.11, "pos": 2, "before": "那個", "from": "Manskin", "to": "Måneskin", "after": "的團員", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 2790.57, "pos": 3, "before": "帥哥 ", "from": "古來", "to": "股癌", "after": "安安", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2798.17, "pos": 0, "before": "", "from": "餅酥", "to": "炳叔", "after": "烤玉米", "source": "git:a4277a0"}
+{"start": 2835.93, "pos": 5, "before": "且他在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2870.38, "pos": 4, "before": "所在感謝", "from": "愛", "to": "癌", "after": "大人生啟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

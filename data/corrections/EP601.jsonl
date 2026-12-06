@@ -1,5 +1,7 @@
+{"start": 12.52, "pos": 18, "before": "不好你的", "from": "賬", "to": "帳", "after": "號密碼就", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 45.1, "pos": 13, "before": "軟件連結", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或是在", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 45.1, "pos": 45, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 45.1, "pos": 10, "before": "們資訊軟", "from": "件", "to": "體", "after": "連結no", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 197.32, "pos": 15, "before": "辰老闆張", "from": "嘉", "to": "家", "after": "倫，", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 226.06, "pos": 3, "before": "然後張", "from": "嘉", "to": "家", "after": "倫或是何", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 374.67, "pos": 20, "before": "定程度的", "from": "封", "to": "風", "after": "控的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
@@ -50,6 +52,7 @@
 {"start": 2360.91, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2379.57, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大可以給", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2385.85, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大一家一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2773.85, "pos": 9, "before": "的語音報", "from": "道", "to": "導", "after": "說，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2791.21, "pos": 3, "before": "知道用", "from": "臺子旗", "to": "台指期", "after": "轉倉的做", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2907.82, "pos": 7, "before": "考為什麼", "from": "愛", "to": "癌", "after": "大可以在", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2911.3, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大分享很", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

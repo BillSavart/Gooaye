@@ -9,6 +9,7 @@
 {"start": 1617.95, "pos": 2, "before": "還請", "from": "艾", "to": "癌", "after": "大開示該", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1623.65, "pos": 2, "before": "另外", "from": "艾", "to": "癌", "after": "大對於諾", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2029.55, "pos": 3, "before": "附近的", "from": "正", "to": "鎮", "after": "西堡風景", "source": "git:bc19257"}
+{"start": 2275.9, "pos": 5, "before": "是他擺明", "from": "瞭", "to": "了", "after": "要收割大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2680.12, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2691.46, "pos": 9, "before": "的時間聽", "from": "古來", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2697.72, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以跟他", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}

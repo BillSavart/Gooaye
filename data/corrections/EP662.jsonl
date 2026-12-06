@@ -1,5 +1,6 @@
 {"start": 69.36, "pos": 28, "before": "com/", "from": ".gooay1", "to": "gooaye", "after": "，或是在", "source": "git:d43172a"}
 {"start": 69.36, "pos": 48, "before": "入優惠碼", "from": "gooay1", "to": " gooaye", "after": "。", "source": "git:d43172a"}
+{"start": 117.12, "pos": 0, "before": "", "from": "但實際上都是冒出一堆團隊的話，那有可能推薦的速度就會變快。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 133.96, "pos": 9, "before": "以在我的", "from": "FREDs", "to": "Threads", "after": "，就平常", "source": "git:d43172a"}
 {"start": 133.96, "pos": 24, "before": "我不會在", "from": "FREDs", "to": "Threads", "after": "發文。", "source": "git:d43172a"}
 {"start": 136.72, "pos": 20, "before": "我就會去", "from": "FREDs", "to": "Threads", "after": "上面稍微", "source": "git:d43172a"}
@@ -15,6 +16,7 @@
 {"start": 666.46, "pos": 16, "before": "去找臺大", "from": "而", "to": "兒", "after": "醫的施警", "source": "git:d43172a"}
 {"start": 666.46, "pos": 20, "before": "兒醫的施", "from": "警鐘", "to": "景中", "after": "的時候。", "source": "git:d43172a"}
 {"start": 676.24, "pos": 7, "before": "家來找施", "from": "警鐘", "to": "景中", "after": "的可能都", "source": "git:d43172a"}
+{"start": 869.49, "pos": 6, "before": "說看那個", "from": "腰瓷", "to": "瑤池", "after": "金母。", "source": "review", "note": "tier1b: 00981A manager nickname"}
 {"start": 898.79, "pos": 5, "before": "後現在回", "from": "答", "to": "檔", "after": "一下什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 959.67, "pos": 4, "before": "那首先在", "from": "泰國", "to": "台股", "after": "這邊可以", "source": "git:d43172a"}
 {"start": 1000.77, "pos": 18, "before": "下那個漢", "from": "堂", "to": "唐", "after": "。", "source": "git:d43172a"}
@@ -48,4 +50,5 @@
 {"start": 2402.06, "pos": 3, "before": "比起聽", "from": "愛", "to": "癌", "after": "大講投資", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2410.84, "pos": 2, "before": "只要", "from": "愛", "to": "癌", "after": "大需要進", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2418.36, "pos": 6, "before": "SA萬歲", "from": "愛", "to": "癌", "after": "大球翻牌", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2692.1, "pos": 6, "before": "一般就是", "from": "隻", "to": "只", "after": "會再更慘", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2979.1, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

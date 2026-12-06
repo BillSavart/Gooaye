@@ -1,3 +1,4 @@
+{"start": 530.62, "pos": 0, "before": "", "from": "他覺得一些components,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 655.64, "pos": 4, "before": "我們是在", "from": "Metrics", "to": "Matrix", "after": "裡面，", "source": "git:bc19257"}
 {"start": 912.94, "pos": 8, "before": "對黃仁勳", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1358.38, "pos": 4, "before": "對於一些", "from": "架頭", "to": "價投", "after": "者最喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
@@ -5,10 +6,17 @@
 {"start": 1657.06, "pos": 8, "before": "到的這個", "from": "PV", "to": "P/E", "after": "是10倍", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
 {"start": 1784.5, "pos": 21, "before": "去討論合", "from": "幣", "to": "併", "after": "，", "source": "git:bc19257"}
 {"start": 1928.34, "pos": 4, "before": "他的那個", "from": "variation", "to": "valuation", "after": "掉下去，", "source": "git:bc19257"}
+{"start": 2492.42, "pos": 0, "before": "", "from": "登記", "to": "括號", "after": "以下不一", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
 {"start": 2497.32, "pos": 9, "before": "是不是在", "from": "銀座6", "to": "GINZA SIX", "after": "的一個店", "source": "git:bc19257"}
 {"start": 2500.54, "pos": 0, "before": "", "from": "金扎西", "to": "GINZA SIX", "after": "庭聖 B", "source": "git:bc19257"}
+{"start": 2500.54, "pos": 0, "before": "", "from": "", "to": "那個 ", "after": "GINZ", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2500.54, "pos": 12, "before": " SIX", "from": "庭聖 Benson,", "to": " 那家店，", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
 {"start": 2504.64, "pos": 2, "before": "因為", "from": "金扎西", "to": "GINZA SIX", "after": "庭聖曰 ", "source": "git:bc19257"}
+{"start": 2504.64, "pos": 11, "before": " SIX", "from": "庭聖曰 wherever under house is 기본 Tôi lớ wet 是為了看這家店", "to": "", "after": "，", "source": "review", "note": "tier1a: audio-verified multilingual meltdown fix"}
 {"start": 2505.66, "pos": 10, "before": "下有一個", "from": "Innoteca", "to": "ENOTECA", "after": ",", "source": "git:bc19257"}
+{"start": 2514.02, "pos": 4, "before": "那種大的", "from": "Gerobon比Gerobon", "to": "Jeroboam比Jeroboam", "after": "更大的都", "source": "dual_asr:breeze25+audio", "note": "Wine bottle size Jeroboam"}
+{"start": 2523.76, "pos": 4, "before": "我不是在", "from": "Ginza 6", "to": "GINZA SIX", "after": "買到", "source": "dual_asr:breeze25+audio", "note": "Consistent naming"}
+{"start": 2800.53, "pos": 0, "before": "", "from": "賬", "to": "帳", "after": "面上的只", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2874.75, "pos": 3, "before": "那這些", "from": "執行", "to": "質性", "after": "的市場觀", "source": "git:bc19257"}
 {"start": 2886.03, "pos": 5, "before": "些市場的", "from": "執行", "to": "質性", "after": "觀點呢", "source": "git:bc19257"}
 {"start": 2887.77, "pos": 6, "before": "多的這種", "from": "執行", "to": "質性", "after": "觀點", "source": "git:bc19257"}

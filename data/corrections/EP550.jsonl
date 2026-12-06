@@ -1,3 +1,4 @@
+{"start": 0.02, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 4.08, "pos": 28, "before": "澳洲進口", "from": "冰的", "to": "賓得", "after": "寶水果氣", "source": "llm:qwen/qwen3.8-27b", "note": "冰的寶→賓得寶 (company)"}
 {"start": 25.34, "pos": 8, "before": "一瓶澳洲", "from": "冰的", "to": "賓得", "after": "寶水果氣", "source": "llm:qwen/qwen3.8-27b", "note": "冰的寶→賓得寶 (company)"}
 {"start": 489.65, "pos": 137, "before": "來改成是", "from": "Cotelia", "to": "Cordelia", "after": "，就是有", "source": "git:a4277a0"}
@@ -28,6 +29,7 @@
 {"start": 2105.93, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2120.05, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2136.21, "pos": 2, "before": "因為", "from": "愛", "to": "癌", "after": "大之前有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2139.47, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號因虧自", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2140.61, "pos": 4, "before": "那最後祝", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2287.55, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2293.73, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "第一次留", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -45,6 +47,8 @@
 {"start": 2536.13, "pos": 4, "before": "你還是比", "from": "三下自九", "to": "山下智久", "after": "帥", "source": "git:a4277a0"}
 {"start": 2594.12, "pos": 5, "before": "近在她的", "from": "FRED", "to": "Threads", "after": "上面", "source": "git:a4277a0"}
 {"start": 2625.24, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "會選擇", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2630.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號隱形之", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2635.54, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號景", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2759.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2759.99, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2774.32, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -1,7 +1,13 @@
+{"start": 0.0, "pos": 18, "before": "集節目由", "from": "第三Rossi", "to": "decent rossi", "after": "藥師羅希", "source": "review", "note": "tier1b: decent rossi brand"}
 {"start": 266.2, "pos": 37, "before": "司，像是", "from": "SARS", "to": "SaaS", "after": "、像是P", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 729.58, "pos": 5, "before": "覺得其實", "from": "平蓋", "to": "蘋概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "平蓋股→蘋概股"}
+{"start": 1142.32, "pos": 0, "before": "", "from": "然後組裝廠在網上反映到各個原件廠", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1145.62, "pos": 0, "before": "", "from": "就是如同我們一直跟大家提到的", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1155.78, "pos": 0, "before": "", "from": "你不要覺得說每次講都是好像很居中", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1162.84, "pos": 0, "before": "", "from": "因為我還是一個死多頭你知道嗎", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1303.94, "pos": 4, "before": "就是我在", "from": "臺子", "to": "台指", "after": "期有", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1324.12, "pos": 6, "before": "我很常當", "from": "寄屏", "to": "祭品", "after": "這樣", "source": "git:bc19257"}
+{"start": 1369.92, "pos": 3, "before": "他不是", "from": "隻", "to": "只", "after": "賣手機", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1420.32, "pos": 2, "before": "然後", "from": "瓶蓋", "to": "蘋概", "after": "股可能炒", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1426.32, "pos": 6, "before": "本不知道", "from": "瓶蓋", "to": "蘋概", "after": "股是啥小", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1428.28, "pos": 5, "before": "是誰會炒", "from": "瓶蓋", "to": "蘋概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
@@ -11,9 +17,12 @@
 {"start": 1754.58, "pos": 6, "before": "不能突破", "from": "古來", "to": "股癌", "after": "的耳朵", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1832.56, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1846.76, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1860.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前配", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1861.78, "pos": 7, "before": "誠心祝福", "from": "愛", "to": "癌", "after": "大跟愛大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1861.78, "pos": 10, "before": "福癌大跟", "from": "愛", "to": "癌", "after": "大家人們", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1866.52, "pos": 5, "before": "一定要讓", "from": "愛", "to": "癌", "after": "大唸到留", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1888.06, "pos": 6, "before": "有時候裡", "from": "麵", "to": "面", "after": "包的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1892.72, "pos": 6, "before": "實際上裡", "from": "麵", "to": "面", "after": "包的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2151.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安持續", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2178.93, "pos": 5, "before": "想叫他把", "from": "愛", "to": "癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2184.93, "pos": 3, "before": "那感謝", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
@@ -21,7 +30,11 @@
 {"start": 2191.23, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "持續吊牙", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2308.43, "pos": 6, "before": "偉孟恭古", "from": "愛", "to": "癌", "after": "大大利赫", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2338.21, "pos": 7, "before": "講那個佳", "from": "麟", "to": "凌", "after": "吧", "source": "git:bc19257"}
+{"start": 2346.99, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號五百萬", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2350.39, "pos": 2, "before": "那跟", "from": "愛", "to": "癌", "after": "大講的一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2371.53, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大部分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2378.52, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號救救之", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2389.94, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號諸葦正", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2542.4, "pos": 11, "before": "斯的空中", "from": "羅格", "to": "樓閣", "after": "理論", "source": "git:bc19257"}
 {"start": 2544.22, "pos": 0, "before": "", "from": "學", "to": "、選", "after": "美理論", "source": "git:bc19257"}
 {"start": 2635.38, "pos": 6, "before": "是做那個", "from": "瓶蓋", "to": "蘋概", "after": "股的", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}

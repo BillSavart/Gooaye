@@ -20,6 +20,7 @@
 {"start": 1478.87, "pos": 8, "before": "是其他的", "from": "AXIE", "to": "ASIC", "after": "玩家，", "source": "git:d43172a"}
 {"start": 1515.53, "pos": 1, "before": "在", "from": "AXIE", "to": "ASIC", "after": "陣營最近", "source": "git:d43172a"}
 {"start": 1519.01, "pos": 6, "before": "eta的", "from": "AXIE", "to": "ASIC", "after": "上面，", "source": "git:d43172a"}
+{"start": 1527.63, "pos": 11, "before": "型可能要", "from": "DN", "to": "delay", "after": "推出，", "source": "review", "note": "tier1b: delayed launch"}
 {"start": 1575.79, "pos": 4, "before": "因為他的", "from": "Maya", "to": "Maia", "after": "的下一代", "source": "qwen:qwen/qwen3.8-27b", "note": "Maya→Maia"}
 {"start": 1593.39, "pos": 6, "before": "可能就是", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:d43172a"}
 {"start": 1595.15, "pos": 2, "before": "只是", "from": "BRAKON", "to": "Broadcom", "after": "這邊的有", "source": "git:d43172a"}
@@ -33,16 +34,20 @@
 {"start": 2128.76, "pos": 4, "before": "那想透過", "from": "愛", "to": "癌", "after": "大的金口", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2178.52, "pos": 3, "before": "訂那個", "from": "艾", "to": "愛", "after": "爾達啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾爾達→愛爾達"}
 {"start": 2179.68, "pos": 1, "before": "那", "from": "艾", "to": "愛", "after": "爾達那個", "source": "qwen:qwen/qwen3.8-27b", "note": "艾爾達→愛爾達"}
+{"start": 2243.42, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號法律系", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2263.76, "pos": 0, "before": "", "from": "NP", "to": "MP", "after": "等等的知", "source": "git:d43172a"}
 {"start": 2284.46, "pos": 1, "before": "那", "from": "NP", "to": "MP", "after": "就是說，", "source": "git:d43172a"}
 {"start": 2295.92, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2306.58, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "是否也覺", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2313.54, "pos": 2, "before": "謝謝", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2472.34, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號300", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2473.48, "pos": 5, "before": "以就是旺", "from": "紅", "to": "宏", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "旺紅→旺宏"}
 {"start": 2495.54, "pos": 2, "before": "那祝", "from": "夢公", "to": "孟恭", "after": "家身體順", "source": "qwen:qwen/qwen3.8-27b", "note": "夢公→孟恭"}
 {"start": 2591.78, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2601.9, "pos": 2, "before": "感恩", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2602.94, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大尿尿不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2650.8, "pos": 0, "before": "", "from": "事事", "to": "濕", "after": "製程的機", "source": "review", "note": "tier1b: wet process"}
+{"start": 2725.54, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號笑點即", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2734.52, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2740.54, "pos": 16, "before": "路上遇到", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2769.66, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大大一個", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

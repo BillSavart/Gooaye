@@ -1,4 +1,6 @@
 {"start": 1.05, "pos": 2, "before": "我是", "from": "沈", "to": "謝", "after": "孟恭，本", "source": "git:bc19257"}
+{"start": 63.49, "pos": 39, "before": "要每個月", "from": "賬", "to": "帳", "after": "戶平均餘", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 86.17, "pos": 27, "before": "綜合貨幣", "from": "賬", "to": "帳", "after": "戶來啟動", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 507.27, "pos": 2, "before": "賀寶", "from": "福", "to": "芙", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 524.55, "pos": 2, "before": "賀寶", "from": "福", "to": "芙", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 530.83, "pos": 16, "before": "做空賀寶", "from": "福", "to": "芙", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
@@ -54,6 +56,7 @@
 {"start": 1902.54, "pos": 1, "before": "做", "from": "AIDA", "to": "癌大", "after": "的GG不", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1933.32, "pos": 8, "before": "自己今年", "from": "每", "to": "美", "after": "股是翻倍", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1939.9, "pos": 8, "before": "了很多在", "from": "SARS", "to": "SaaS", "after": "跟特斯拉", "source": "git:bc19257"}
+{"start": 1996.64, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你就買氣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2010.6, "pos": 3, "before": "就是小", "from": "棚逆友", "to": "鵬、蔚來", "after": "這樣，", "source": "git:bc19257"}
 {"start": 2059.12, "pos": 13, "before": "按時收聽", "from": "AIDA", "to": "癌大", "after": "的pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2063.28, "pos": 4, "before": "之前看了", "from": "AIDA", "to": "癌大", "after": " FBE", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

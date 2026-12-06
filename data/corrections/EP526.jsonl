@@ -1,11 +1,14 @@
 {"start": 0.02, "pos": 20, "before": "集節目由", "from": "Sally", "to": "Saily", "after": "贊助。", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 3.42, "pos": 9, "before": "出差，網", "from": "絡", "to": "路", "after": "一直都是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 9.82, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": " eSI", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 9.82, "pos": 30, "before": "開始有網", "from": "絡", "to": "路", "after": "，不需要", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 15.44, "pos": 9, "before": "只要下載", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 23.54, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": "的服務覆", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 41.86, "pos": 30, "before": "的問題，", "from": "Sally", "to": "Saily", "after": "讓我再也", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 52.66, "pos": 6, "before": "只要下載", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 52.66, "pos": 49, "before": "專屬鏈接", "from": "Sally.com", "to": "Saily.com", "after": " sla", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 52.66, "pos": 89, "before": "優惠，讓", "from": "Sally", "to": "Saily", "after": "幫你解決", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 52.66, "pos": 47, "before": "欄的專屬", "from": "鏈接", "to": "連結", "after": "Sail", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 340.92, "pos": 4, "before": "就是宏達", "from": "店", "to": "電", "after": "跟Goo", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}
 {"start": 653.17, "pos": 4, "before": "就是王雪", "from": "龍", "to": "紅", "after": "或是他的", "source": "git:a4277a0"}
 {"start": 668.11, "pos": 5, "before": "現在可能", "from": "十步泥雨", "to": "時不我予", "after": "啊，", "source": "git:a4277a0"}
@@ -19,8 +22,10 @@
 {"start": 1179.16, "pos": 11, "before": "可能像是", "from": "Metalama", "to": "Meta Llama", "after": " 70B", "source": "git:a4277a0"}
 {"start": 1225.32, "pos": 0, "before": "", "from": "AIG", "to": "AI股", "after": ",", "source": "git:a4277a0"}
 {"start": 1258.02, "pos": 6, "before": "獨有偶在", "from": "Mela", "to": "Meta", "after": "這邊，", "source": "git:a4277a0"}
+{"start": 1275.52, "pos": 7, "before": "直接在網", "from": "絡", "to": "路", "after": "上，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1366.06, "pos": 6, "before": "於那時候", "from": "Dacom", "to": "Dot-com", "after": " Bub", "source": "git:a4277a0"}
 {"start": 1412.18, "pos": 7, "before": "去綁一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:a4277a0"}
+{"start": 1435.12, "pos": 14, "before": "人把那個", "from": "賬", "to": "帳", "after": "號密碼忘", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1488.22, "pos": 8, "before": "去設一個", "from": "Train", "to": "Trailing", "after": " Sto", "source": "git:a4277a0"}
 {"start": 1489.64, "pos": 2, "before": "這個", "from": "Train", "to": "Trailing", "after": " Sto", "source": "git:a4277a0"}
 {"start": 1552.6, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家新年", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -30,10 +35,13 @@
 {"start": 1675.76, "pos": 8, "before": "必用這個", "from": "臺子騎", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 1686.7, "pos": 4, "before": "我會覺得", "from": "植樹騎或", "to": "指數期貨", "after": "去做短線", "source": "qwen:qwen/qwen3.8-27b", "note": "植樹騎或→指數期貨"}
 {"start": 1752.74, "pos": 0, "before": "", "from": "Wild", "to": "White", "after": " Des", "source": "git:a4277a0"}
+{"start": 1948.92, "pos": 8, "before": "三輪機車", "from": "掛", "to": "括", "after": "號有冷氣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1952.46, "pos": 0, "before": "", "from": "氣泉", "to": "全加", "after": "蓋式，", "source": "llm:qwen/qwen3.8-27b", "note": "氣泉蓋式→全加蓋式 (term)"}
 {"start": 2062.76, "pos": 6, "before": "就要推薦", "from": "領", "to": "林", "after": "口的孫祺", "source": "llm:qwen/qwen3.8-27b", "note": "領口→林口 (general)"}
 {"start": 2092.92, "pos": 1, "before": "聽", "from": "古來", "to": "股癌", "after": "的人很多", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2155.5, "pos": 2, "before": "也祝", "from": "國愛", "to": "股癌", "after": "家新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
+{"start": 2173.88, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號真的有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2181.7, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2263.5, "pos": 5, "before": "覺得像家", "from": "福", "to": "扶", "after": "照顧小朋", "source": "git:a4277a0"}
 {"start": 2266.48, "pos": 1, "before": "家", "from": "福", "to": "扶", "after": "你可以考", "source": "git:a4277a0"}
 {"start": 2321.84, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

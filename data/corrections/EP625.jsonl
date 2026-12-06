@@ -16,6 +16,7 @@
 {"start": 727.14, "pos": 28, "before": "個整合的", "from": "RAC", "to": "Rack", "after": "之間的連", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 754.92, "pos": 1, "before": "是", "from": "Pfison", "to": "Phison", "after": ",", "source": "git:d43172a"}
 {"start": 755.86, "pos": 1, "before": "那", "from": "Pfison", "to": "Phison", "after": "是誰？", "source": "git:d43172a"}
+{"start": 954.29, "pos": 12, "before": "CPX ", "from": "Prefail", "to": "Prefill", "after": ",", "source": "review", "note": "tier1c: NVIDIA CPX Prefill"}
 {"start": 956.35, "pos": 10, "before": "他去買下", "from": "Grok", "to": "Groq", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
 {"start": 1238.99, "pos": 6, "before": "你像這個", "from": "TPU的", "to": "DPU 的 ", "after": "Stor", "source": "git:d43172a"}
 {"start": 1238.99, "pos": 20, "before": "age ", "from": "server", "to": "Server", "after": ",", "source": "git:d43172a"}
@@ -46,6 +47,7 @@
 {"start": 2752.1, "pos": 2, "before": "希望", "from": "艾", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2762.58, "pos": 1, "before": "推", "from": "艾", "to": "癌", "after": "大玩一個", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2772.02, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2773.54, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號A,", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2776.0, "pos": 12, "before": "部門的大", "from": "男", "to": "奶", "after": "女業務搞", "source": "llm:qwen/qwen3.8-27b", "note": "大男女業務→大奶女業務 (term)"}
 {"start": 2791.94, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2898.58, "pos": 2, "before": "以及", "from": "CPU", "to": "CPO", "after": "的問題獲", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}

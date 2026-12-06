@@ -1,5 +1,8 @@
+{"start": 29.36, "pos": 3, "before": "才發現", "from": "賬", "to": "帳", "after": "戶合約發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 58.72, "pos": 2, "before": "薪資", "from": "賬", "to": "帳", "after": "戶怎麼去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 434.25, "pos": 3, "before": "他覺得", "from": "Patroos", "to": "Pétrus", "after": "很好喝", "source": "git:d43172a"}
 {"start": 687.97, "pos": 1, "before": "是", "from": "AmpliPick", "to": "Anthropic", "after": "", "source": "git:d43172a"}
+{"start": 695.53, "pos": 4, "before": "這個在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 740.75, "pos": 5, "before": "以我覺得", "from": "Enthropic", "to": "Anthropic", "after": "這個獲利", "source": "git:d43172a"}
 {"start": 767.31, "pos": 5, "before": "以這個跟", "from": "Enthropic", "to": "Anthropic", "after": "本身獲利", "source": "git:d43172a"}
 {"start": 878.25, "pos": 7, "before": "外銷給了", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
@@ -12,8 +15,12 @@
 {"start": 1271.46, "pos": 2, "before": "它的", "from": "Strada", "to": "Switch Tray", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Strada→Switch Tray (term)"}
 {"start": 1291.2, "pos": 8, "before": "一些被動", "from": "眼鏡", "to": "元件", "after": "", "source": "git:d43172a"}
 {"start": 1633.51, "pos": 9, "before": "跟可能像", "from": "GP300", "to": "GB300", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "GP300→GB300"}
+{"start": 1718.24, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號酸民的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1758.1, "pos": 6, "before": "科跟那個", "from": "建", "to": "健", "after": "策", "source": "qwen:qwen/qwen3.8-27b", "note": "建策→健策"}
 {"start": 2001.66, "pos": 6, "before": "至連這種", "from": "Pastic", "to": "Passive", "after": " Com", "source": "git:d43172a"}
+{"start": 2198.36, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "上很多這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2320.3, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上看人家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2330.14, "pos": 5, "before": "被大家網", "from": "絡", "to": "路", "after": "上的討論", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2377.88, "pos": 7, "before": "是那個漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 2379.68, "pos": 3, "before": "因為漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 2400.5, "pos": 3, "before": "什麼廠", "from": "屋", "to": "務", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "廠屋→廠務"}

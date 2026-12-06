@@ -23,8 +23,12 @@
 {"start": 1529.45, "pos": 11, "before": "前面舉的", "from": "Marvel", "to": "Marvell", "after": "的例子，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1613.94, "pos": 7, "before": "得後面要", "from": "玩到", "to": "完蛋", "after": "，", "source": "git:a4277a0"}
 {"start": 2059.24, "pos": 0, "before": "", "from": "地", "to": "低", "after": "位散戶衝", "source": "llm:qwen/qwen3.8-27b", "note": "地位→低位 (term)"}
+{"start": 2381.95, "pos": 7, "before": "林口蟹姓", "from": "臺", "to": "台", "after": "積主力，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2390.05, "pos": 13, "before": "劃到一點", "from": "臺", "to": "台", "after": "積跟加權", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2409.27, "pos": 9, "before": "錢的股票", "from": "臺", "to": "台", "after": "積發哥，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2411.37, "pos": 19, "before": "票球晶晶", "from": "星", "to": "心", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "晶星科→晶心科"}
 {"start": 2728.49, "pos": 10, "before": "ne它的", "from": "Bone", "to": "BOM", "after": " Cos", "source": "git:a4277a0"}
+{"start": 2741.51, "pos": 7, "before": "多人就是", "from": "隻", "to": "只", "after": "看那種幾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2769.31, "pos": 7, "before": "去上什麼", "from": "FREDs", "to": "Threads", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDs→Threads"}
 {"start": 2788.31, "pos": 3, "before": "安打王", "from": "普隆", "to": "朴龍", "after": "澤，", "source": "git:a4277a0"}
 {"start": 2872.78, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -27,6 +27,7 @@
 {"start": 2430.32, "pos": 25, "before": "享，請問", "from": "AIDA", "to": "癌大", "after": "會讓諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2436.42, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2494.59, "pos": 21, "before": "ghn跟", "from": "芭比莉", "to": "Bobby Lee", "after": "在講很白", "source": "llm:qwen/qwen3.8-27b", "note": "芭比莉→Bobby Lee (proper_noun)"}
+{"start": 2494.59, "pos": 10, "before": "東西就是", "from": "C.L.Vaughn", "to": "Theo Von", "after": "跟Bob", "source": "review", "note": "tier1b: Theo Von"}
 {"start": 2623.3, "pos": 20, "before": "聽後感，", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2645.48, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
 {"start": 2653.14, "pos": 7, "before": "較近就是", "from": "紅", "to": "鴻", "after": "海啊，郭", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}

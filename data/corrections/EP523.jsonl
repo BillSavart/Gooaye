@@ -1,4 +1,6 @@
 {"start": 14.96, "pos": 22, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 58.12, "pos": 15, "before": "屬優惠碼", "from": "goo.aie", "to": "gooaye", "after": "，就可以", "source": "review", "note": "tier1c: promo code"}
+{"start": 58.12, "pos": 7, "before": "帳時輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 232.48, "pos": 3, "before": "所以櫃", "from": "馬", "to": "買", "after": "還是直接", "source": "git:a4277a0"}
 {"start": 260.9, "pos": 12, "before": "那種PE", "from": "時", "to": " 10", "after": "啊，", "source": "git:a4277a0"}
 {"start": 490.61, "pos": 2, "before": "當個", "from": "baby的異", "to": "卑鄙的外", "after": "鄉人嘛，", "source": "git:a4277a0"}
@@ -27,6 +29,7 @@
 {"start": 722.5, "pos": 10, "before": "去緩解到", "from": "Quartz L", "to": "CoWoS-L", "after": "壓力的一", "source": "git:a4277a0"}
 {"start": 725.88, "pos": 17, "before": "變成是像", "from": "Quartz L", "to": "CoWoS-L", "after": "那樣的一", "source": "git:a4277a0"}
 {"start": 747.02, "pos": 3, "before": "可能在", "from": "M-Core", "to": "Amkor", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "M-Core→Amkor"}
+{"start": 800.26, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "看股價，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 851.12, "pos": 10, "before": "公司叫算", "from": "人", "to": "能", "after": "，", "source": "git:a4277a0"}
 {"start": 852.98, "pos": 4, "before": "那這個算", "from": "人", "to": "能", "after": "就在過去", "source": "git:a4277a0"}
 {"start": 855.32, "pos": 8, "before": "有幫華為", "from": "升騰", "to": "昇騰 ", "after": "910去", "source": "git:a4277a0"}
@@ -35,6 +38,7 @@
 {"start": 913.09, "pos": 13, "before": "做生產跟", "from": "頭", "to": "投", "after": "片啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 929.81, "pos": 11, "before": "佔TSM", "from": "零售優格", "to": "營收一個", "after": "個位數的", "source": "git:a4277a0"}
 {"start": 1081.21, "pos": 7, "before": "們不知道", "from": "回答", "to": "輝達", "after": "他們到底", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1335.34, "pos": 14, "before": "就是證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1455.74, "pos": 12, "before": "一個新的", "from": "沉默", "to": "空頭", "after": "循環要下", "source": "git:a4277a0"}
 {"start": 1501.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大相信有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1506.42, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大的無私", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

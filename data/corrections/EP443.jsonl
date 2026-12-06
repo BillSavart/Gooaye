@@ -15,9 +15,12 @@
 {"start": 1141.84, "pos": 5, "before": "們的主角", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1145.78, "pos": 1, "before": "那", "from": "揮打", "to": "輝達", "after": "目前看起", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1161.72, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "接下來可", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1222.26, "pos": 7, "before": "一半會在", "from": "臺", "to": "台", "after": "積這，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1224.9, "pos": 8, "before": "tel跟", "from": "M-Core Spiel", "to": "Amkor、SPIL", "after": "這邊去，", "source": "git:bc19257"}
+{"start": 1322.12, "pos": 27, "before": "uid的", "from": "EU", "to": "1U", "after": "的架構，", "source": "review", "note": "tier1b: 1U Liquid-to-Liquid"}
 {"start": 1638.74, "pos": 3, "before": "然後像", "from": "林", "to": "凌", "after": "華跟鴻海", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}
 {"start": 1644.02, "pos": 0, "before": "", "from": "有", "to": "友", "after": "通就是有", "source": "qwen:qwen/qwen3.8-27b", "note": "有通→友通"}
+{"start": 1753.66, "pos": 2, "before": "然後", "from": "麵", "to": "面", "after": "包都是那", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1990.78, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大早，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2008.56, "pos": 2, "before": "懇請", "from": "挨", "to": "癌", "after": "大姐或跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2009.56, "pos": 3, "before": "二，請", "from": "挨", "to": "癌", "after": "大可以分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

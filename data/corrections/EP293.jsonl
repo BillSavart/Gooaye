@@ -20,6 +20,7 @@
 {"start": 913.95, "pos": 6, "before": "是要看潤", "from": "太泉", "to": "泰全", "after": "，", "source": "git:bc19257"}
 {"start": 915.99, "pos": 1, "before": "潤", "from": "太泉", "to": "泰全", "after": "應該是假", "source": "qwen:qwen/qwen3.8-27b", "note": "太泉→泰全; 潤太泉→潤泰全"}
 {"start": 943.27, "pos": 0, "before": "", "from": "禁止", "to": "淨值", "after": "被打到谷", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
+{"start": 997.15, "pos": 11, "before": "有注意到", "from": "Y&F", "to": "YM", "after": "的表現是", "source": "review", "note": "tier1b: Dow E-mini futures YM"}
 {"start": 1311.28, "pos": 2, "before": "這些", "from": "受", "to": "壽", "after": "險公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 1469.88, "pos": 3, "before": "簽一堆", "from": "場", "to": "長", "after": "約，", "source": "git:bc19257"}
 {"start": 1471.46, "pos": 0, "before": "", "from": "場", "to": "長", "after": "約絕對不", "source": "git:bc19257"}
@@ -38,7 +39,9 @@
 {"start": 2384.23, "pos": 1, "before": "求", "from": "愛", "to": "癌", "after": "大幫我止", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2385.97, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2593.74, "pos": 6, "before": "中間聽到", "from": "愛", "to": "癌", "after": "大美股存", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2593.74, "pos": 12, "before": "美股存多", "from": "賬", "to": "帳", "after": "戶的績效", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2598.56, "pos": 4, "before": "掛號抱歉", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2598.56, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號抱歉癌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2608.86, "pos": 3, "before": "也祝福", "from": "愛", "to": "癌", "after": "大與家人", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2617.08, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大美股的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2672.64, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大感謝優", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

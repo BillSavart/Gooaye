@@ -2,9 +2,12 @@
 {"start": 325.81, "pos": 32, "before": "現在可能", "from": "頭", "to": "投", "after": "片數字的", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 349.25, "pos": 11, "before": "可能是走", "from": "COWAS", "to": "CoWoS", "after": "，後面可", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 349.25, "pos": 41, "before": "是你知道", "from": "COWAS", "to": "CoWoS", "after": ",OK,", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 349.25, "pos": 22, "before": "面可能走", "from": "COPOS", "to": "CoPoS", "after": "嘛，那這", "source": "review", "note": "tier1c: TSMC CoPoS"}
+{"start": 349.25, "pos": 50, "before": ",OK,", "from": "COPOS", "to": "CoPoS", "after": "，那會往", "source": "review", "note": "tier1c: TSMC CoPoS"}
 {"start": 363.43, "pos": 44, "before": "去追這些", "from": "頭", "to": "投", "after": "片數字什", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 534.4, "pos": 4, "before": "就連二零", "from": "", "to": "二", "after": "二我應該", "source": "llm:qwen/qwen3.8-27b", "note": "二零二→二零二二 (number)"}
 {"start": 927.53, "pos": 2, "before": "接著", "from": "Enthropic", "to": "Anthropic", "after": "又再推一", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1112.54, "pos": 12, "before": "右是賣給", "from": "AmpliPick", "to": "Anthropic", "after": ",", "source": "review", "note": "tier1b: Anthropic 1M TPU"}
 {"start": 1494.88, "pos": 2, "before": "那在", "from": "凱霞", "to": "鎧俠", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "凱霞→鎧俠"}
 {"start": 1520.16, "pos": 3, "before": "然後在", "from": "加", "to": "稼", "after": "動率方面", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1787.46, "pos": 4, "before": "像現在的", "from": "Solar", "to": "Sora", "after": "已經很多", "source": "git:d43172a"}

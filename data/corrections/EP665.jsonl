@@ -1,6 +1,7 @@
 {"start": 72.94, "pos": 24, "before": "投資不在", "from": "骨骸", "to": "股海", "after": "茫茫。", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 110.92, "pos": 15, "before": "在屏東大", "from": "五", "to": "武", "after": "營做閃訊", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 118.52, "pos": 10, "before": "開始去大", "from": "五", "to": "武", "after": "營閃訊的", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
+{"start": 489.3, "pos": 34, "before": "就是證明", "from": "瞭", "to": "了", "after": "他的耳朵", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 691.8, "pos": 1, "before": "國", "from": "劇", "to": "巨", "after": "的一個對", "source": "qwen:qwen/qwen3.8-27b", "note": "國劇→國巨"}
 {"start": 707.64, "pos": 3, "before": "看一下", "from": "Vshake", "to": "Vishay", "after": "，你看一", "source": "qwen:qwen/qwen3.8-27b", "note": "Vshake→Vishay"}
 {"start": 737.48, "pos": 7, "before": "以看一下", "from": "春", "to": "村", "after": "田看一下", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
@@ -18,6 +19,10 @@
 {"start": 1669.65, "pos": 14, "before": "謝謝被動", "from": "員間", "to": "元件", "after": "，讓我更", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 1885.61, "pos": 0, "before": "", "from": "拍豬婆", "to": "排族譜", "after": "，不曉得", "source": "git:d43172a"}
 {"start": 2228.17, "pos": 27, "before": "右，匯入", "from": "FirstTrade", "to": "Firstrade", "after": "，開始我", "source": "qwen:qwen/qwen3.8-27b", "note": "FirstTrade→Firstrade"}
+{"start": 2228.17, "pos": 48, "before": "手的融資", "from": "賬", "to": "帳", "after": "戶，本機", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2245.25, "pos": 43, "before": "跌，這個", "from": "賬", "to": "帳", "after": "戶就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2262.36, "pos": 18, "before": "，到昨天", "from": "賬", "to": "帳", "after": "戶又回到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2262.36, "pos": 34, "before": "又把這個", "from": "賬", "to": "帳", "after": "戶的融資", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2267.09, "pos": 3, "before": "這幾年", "from": "FirstTrade", "to": "Firstrade", "after": "收到的融", "source": "qwen:qwen/qwen3.8-27b", "note": "FirstTrade→Firstrade"}
 {"start": 2372.11, "pos": 26, "before": "循環，烏", "from": "鴉", "to": "俄", "after": "戰爭，關", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 2391.02, "pos": 31, "before": "享，你說", "from": "泥雞", "to": "妮姬", "after": "我還可以", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}

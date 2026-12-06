@@ -1,10 +1,15 @@
 {"start": 84.22, "pos": 11, "before": "種一些龍", "from": "蝦", "to": "舌蘭", "after": "跟仙人掌", "source": "git:d43172a"}
 {"start": 364.71, "pos": 1, "before": "是", "from": "達值", "to": "鉭質", "after": "電容", "source": "git:d43172a"}
 {"start": 391.91, "pos": 2, "before": "什麼", "from": "春", "to": "村", "after": "田 佑電", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 391.91, "pos": 8, "before": " 佑電 ", "from": "TTK", "to": "TDK", "after": "", "source": "review", "note": "tier1c: TDK MLCC"}
 {"start": 397.89, "pos": 6, "before": "身也是有", "from": "達值", "to": "鉭質", "after": "電容", "source": "git:d43172a"}
 {"start": 533.61, "pos": 3, "before": "也就是", "from": "Cube", "to": "Q布", "after": "開始", "source": "git:d43172a"}
+{"start": 588.37, "pos": 0, "before": "", "from": "Ansemi", "to": "onsemi", "after": "", "source": "review", "note": "tier1c: onsemi"}
+{"start": 589.11, "pos": 0, "before": "", "from": "Vichey", "to": "Vishay", "after": "", "source": "review", "note": "tier1c: Vishay"}
 {"start": 591.69, "pos": 4, "before": "強茂 德", "from": "維", "to": "微", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "德維→德微"}
 {"start": 592.69, "pos": 3, "before": "臺瓣 ", "from": "鵬城", "to": "朋程", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
+{"start": 619.07, "pos": 3, "before": "以前是", "from": "菲利普", "to": "飛利浦", "after": "半導體", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 809.55, "pos": 4, "before": "然後或是", "from": "Anselme Vichet", "to": "onsemi、Vishay", "after": "", "source": "review", "note": "tier1c: onsemi & Vishay"}
 {"start": 813.73, "pos": 2, "before": "像德", "from": "維", "to": "微", "after": "就是Di", "source": "qwen:qwen/qwen3.8-27b", "note": "德維→德微"}
 {"start": 817.31, "pos": 3, "before": "或是說", "from": "鵬城", "to": "朋程", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
 {"start": 868.77, "pos": 8, "before": "來就有在", "from": "Bone", "to": "BOM", "after": "表裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Bone→BOM"}
@@ -24,4 +29,6 @@
 {"start": 1811.04, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1817.64, "pos": 5, "before": "年初改為", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2634.5, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2663.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號要我爸", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2908.04, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號要預約", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2922.38, "pos": 5, "before": "需要考慮", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}

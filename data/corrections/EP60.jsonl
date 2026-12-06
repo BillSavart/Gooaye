@@ -1,4 +1,5 @@
 {"start": 98.12, "pos": 18, "before": "屬優惠碼", "from": "Lagooay", "to": "Lagooaye", "after": "，首次下", "source": "git:bc19257"}
+{"start": 540.88, "pos": 5, "before": "且也不是", "from": "隻", "to": "只", "after": "買美國業", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 544.46, "pos": 7, "before": "件事情對", "from": "智捷", "to": "字節", "after": "跳動來說", "source": "qwen:qwen/qwen3.8-27b", "note": "智捷跳動→字節跳動"}
 {"start": 588.76, "pos": 11, "before": "Tok跟", "from": "智捷", "to": "字節", "after": "跳動的案", "source": "qwen:qwen/qwen3.8-27b", "note": "智捷跳動→字節跳動"}
 {"start": 601.52, "pos": 2, "before": "現在", "from": "智捷", "to": "字節", "after": "跳動的創", "source": "qwen:qwen/qwen3.8-27b", "note": "智捷跳動→字節跳動"}
@@ -44,5 +45,6 @@
 {"start": 1829.8, "pos": 4, "before": "每集都被", "from": "挨", "to": "癌", "after": "大教育一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1831.48, "pos": 4, "before": "尤其聽完", "from": "挨", "to": "癌", "after": "大EP5", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1834.42, "pos": 6, "before": "沒有以為", "from": "挨", "to": "癌", "after": "大研究科", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1841.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1850.34, "pos": 9, "before": "研究要像", "from": "挨", "to": "癌", "after": "大這麼瞭", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1934.88, "pos": 6, "before": "決定先聽", "from": "挨", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

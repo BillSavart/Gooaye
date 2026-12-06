@@ -12,9 +12,11 @@
 {"start": 1355.43, "pos": 8, "before": "前你買進", "from": "Google", "to": "Gogoro", "after": ",", "source": "git:bc19257"}
 {"start": 1369.23, "pos": 9, "before": "面價值的", "from": "spec", "to": "SPAC", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "spec→SPAC"}
 {"start": 1491.65, "pos": 0, "before": "", "from": "DWS", "to": "DWAC", "after": "另外一個", "source": "git:bc19257"}
+{"start": 1526.09, "pos": 0, "before": "", "from": "他可以把一些比較極端左派的人，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1539.07, "pos": 8, "before": "你是持有", "from": "DWSE", "to": "DWAC", "after": "的，", "source": "git:bc19257"}
 {"start": 1559.11, "pos": 5, "before": "們節目在", "from": "charable", "to": "Chartable", "after": "上面，", "source": "git:bc19257"}
 {"start": 1767.77, "pos": 0, "before": "", "from": "未", "to": "胃", "after": "納量很快", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 1822.27, "pos": 3, "before": "這個報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1854.32, "pos": 5, "before": "為那早就", "from": "未", "to": "胃", "after": "納量早就", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1907.8, "pos": 5, "before": "星吹捧聽", "from": "來", "to": "癌", "after": "大集幕成", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1911.04, "pos": 2, "before": "想問", "from": "你發顆", "to": "聯發科", "after": "鼓勵73", "source": "git:bc19257"}
@@ -22,6 +24,7 @@
 {"start": 2127.22, "pos": 3, "before": "那希望", "from": "來", "to": "癌", "after": "大家可以", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2167.18, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大家罵幹", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2168.64, "pos": 3, "before": "那聽了", "from": "來", "to": "癌", "after": "大家一年", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2173.14, "pos": 2, "before": "捏著", "from": "掛", "to": "括", "after": "號不存在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2188.76, "pos": 6, "before": "前印象中", "from": "來", "to": "癌", "after": "大家有提", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2194.28, "pos": 3, "before": "想請教", "from": "來", "to": "癌", "after": "大家，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2205.42, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大家，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -43,6 +46,13 @@
 {"start": 2411.21, "pos": 5, "before": "問一下小", "from": "竹尾", "to": "主委", "after": "長大，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2422.45, "pos": 6, "before": "哥希望小", "from": "竹尾", "to": "主委", "after": "長大後，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2474.13, "pos": 2, "before": "她說", "from": "古埃", "to": "股癌", "after": "五星吹，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2475.61, "pos": 1, "before": "那", "from": "他最後一後", "to": "主委您好", "after": "，", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2483.19, "pos": 12, "before": "標的都是", "from": "清漆", "to": "親戚", "after": "做什麼。", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2485.15, "pos": 4, "before": "我就無腦", "from": "根", "to": "跟", "after": "幾乎沒有", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2488.77, "pos": 8, "before": "面技術面", "from": "充", "to": "籌", "after": "碼面也都", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2491.37, "pos": 10, "before": "還是不如", "from": "更", "to": "跟", "after": "單，", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2610.07, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "上嘴羅自", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2616.29, "pos": 3, "before": "最後祝", "from": "挨", "to": "癌", "after": "大一家大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2680.7, "pos": 2, "before": "那個", "from": "導戰", "to": "倒讚", "after": "", "source": "git:bc19257"}
 {"start": 2680.82, "pos": 0, "before": "", "from": "導戰", "to": "倒讚", "after": "", "source": "git:bc19257"}
+{"start": 2725.39, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號當然還", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

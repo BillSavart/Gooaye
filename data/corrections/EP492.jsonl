@@ -2,8 +2,10 @@
 {"start": 9.42, "pos": 22, "before": "先問世，", "from": "棉", "to": "眠", "after": "豆腐的內", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 25.7, "pos": 0, "before": "", "from": "棉", "to": "眠", "after": "豆腐產品", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 148.78, "pos": 16, "before": "一樣是法", "from": "輪", "to": "人", "after": "圈的朋友", "source": "git:bc19257"}
+{"start": 204.24, "pos": 0, "before": "", "from": "好但第二天的這個法說memo聽完之後，然後我再丟給他。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 221.68, "pos": 53, "before": "一些可能", "from": "消賽", "to": "Sell-side", "after": "的報告丟", "source": "git:bc19257"}
 {"start": 221.68, "pos": 80, "before": "其實這些", "from": "消賽", "to": "Sell-side", "after": "報告他並", "source": "git:bc19257"}
+{"start": 221.68, "pos": 37, "before": "跟他說明", "from": "瞭", "to": "了", "after": "10分鐘", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 292.96, "pos": 18, "before": "能就是法", "from": "術", "to": "說", "after": "會早就講", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 327.02, "pos": 14, "before": "有去聽法", "from": "術", "to": "說", "after": "會，他自", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 332.1, "pos": 21, "before": "西就是法", "from": "術", "to": "說", "after": "會講過的", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
@@ -24,6 +26,7 @@
 {"start": 1043.95, "pos": 22, "before": " of ", "from": "Material", "to": "Materials", "after": "才比較重", "source": "git:bc19257"}
 {"start": 1245.92, "pos": 12, "before": "PT或是", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1247.96, "pos": 2, "before": "或是", "from": "Proplexity", "to": "Perplexity", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Proplexity→Perplexity"}
+{"start": 1319.2, "pos": 7, "before": "之後就是", "from": "隻", "to": "只", "after": "買得到5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1486.52, "pos": 1, "before": "那", "from": "43", "to": "DDR4 跟 DDR3", "after": "或是說N", "source": "llm:qwen/qwen3.8-27b", "note": "43→DDR4 跟 DDR3 (term)"}
 {"start": 1569.02, "pos": 10, "before": "會多一個", "from": "PIMIC", "to": "PMIC", "after": ",", "source": "git:bc19257"}
 {"start": 1570.4, "pos": 2, "before": "所以", "from": "PIMIC", "to": "PMIC", "after": "可能就是", "source": "git:bc19257"}
@@ -33,5 +36,7 @@
 {"start": 1879.6, "pos": 1, "before": "陳", "from": "靜才", "to": "進財", "after": "快還錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 1972.0, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2263.98, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大用肌肉", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2356.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號9月2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2381.6, "pos": 5, "before": "想問每次", "from": "挨", "to": "癌", "after": "大Q&A", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2507.44, "pos": 0, "before": "", "from": "或是說有很多的變動，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2787.51, "pos": 13, "before": "在隔壁的", "from": "頂颱風", "to": "鼎泰豐", "after": "外帶的袋", "source": "qwen:qwen/qwen3.8-27b", "note": "頂颱風→鼎泰豐"}

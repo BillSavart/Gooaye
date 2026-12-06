@@ -1,4 +1,5 @@
 {"start": 185.06, "pos": 6, "before": "是一個小", "from": "PSI", "to": "屁孩", "after": "，然後卻", "source": "llm:qwen/qwen3.8-27b", "note": "小PSI→小屁孩 (term)"}
+{"start": 255.42, "pos": 7, "before": "健身房裡", "from": "麵", "to": "面", "after": "人一樣多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 280.24, "pos": 7, "before": "3歲的小", "from": "扁山", "to": "癟三", "after": "，", "source": "git:bc19257"}
 {"start": 320.54, "pos": 2, "before": "他的", "from": "soul city", "to": "SolarCity", "after": ",", "source": "git:bc19257"}
 {"start": 841.24, "pos": 0, "before": "", "from": "星星錦", "to": "欣興景", "after": "碩南電，", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 錦碩→景碩"}

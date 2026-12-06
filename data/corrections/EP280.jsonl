@@ -24,6 +24,7 @@
 {"start": 1695.12, "pos": 3, "before": "想請教", "from": "挨", "to": "癌", "after": "大這樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1730.7, "pos": 1, "before": "說", "from": "胎子騎", "to": "台指期", "after": "錯了嗎？", "source": "git:bc19257"}
 {"start": 1740.34, "pos": 1, "before": "用", "from": "胎子騎", "to": "台指期", "after": "代替00", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子騎→台指期"}
+{"start": 1748.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號應該有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1749.52, "pos": 3, "before": "想知道", "from": "矮", "to": "癌", "after": "大對於保", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1854.99, "pos": 3, "before": "他說用", "from": "胎子騎", "to": "台指期", "after": "代替00", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子騎→台指期"}
 {"start": 1858.29, "pos": 0, "before": "", "from": "胎子騎", "to": "台指期", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子騎→台指期"}
@@ -31,6 +32,7 @@
 {"start": 1881.51, "pos": 0, "before": "", "from": "胎子騎", "to": "台指期", "after": "只有兩成", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子騎→台指期"}
 {"start": 1890.49, "pos": 1, "before": "那", "from": "胎子騎", "to": "台指期", "after": "是上市的", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子騎→台指期"}
 {"start": 2145.49, "pos": 2, "before": "目前", "from": "每", "to": "美", "after": "股配置1", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2213.76, "pos": 0, "before": "", "from": "但是6208的費用比0050顯著的低，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2286.06, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2286.76, "pos": 4, "before": "我老公是", "from": "愛", "to": "癌", "after": "大忠實粉", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2299.0, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大可以幫", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

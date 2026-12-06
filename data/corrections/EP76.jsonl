@@ -24,3 +24,4 @@
 {"start": 1599.39, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "，祝福生", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1881.92, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1907.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2186.54, "pos": 0, "before": "", "from": "臥底的特色是什麼，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}

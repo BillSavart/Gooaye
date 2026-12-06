@@ -33,6 +33,7 @@
 {"start": 1650.19, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "怎麼看？", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1661.01, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "怎麼解讀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1703.51, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "出來講", "source": "qwen:qwen/qwen3.8-27b", "note": "他說AIDA→他說癌大; 說AIDA→說癌大"}
+{"start": 1750.31, "pos": 6, "before": "些變革裡", "from": "麵", "to": "面", "after": "包含說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1785.45, "pos": 8, "before": "面的銅箔", "from": "機", "to": "基", "after": "板", "source": "qwen:qwen/qwen3.8-27b", "note": "銅箔機板→銅箔基板"}
 {"start": 1835.62, "pos": 3, "before": "我看好", "from": "編輯", "to": "邊緣", "after": "運算", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 1849.0, "pos": 5, "before": "比方說像", "from": "翔", "to": "祥", "after": "碩", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
@@ -54,6 +55,7 @@
 {"start": 2363.9, "pos": 4, "before": "去領這個", "from": "秋口", "to": "狗狗", "after": "的地方", "source": "git:bc19257"}
 {"start": 2383.12, "pos": 5, "before": "問癌大隊", "from": "合作", "to": "和碩", "after": "併購案的", "source": "git:bc19257"}
 {"start": 2388.16, "pos": 11, "before": "迷惑買了", "from": "利利", "to": "力麗", "after": "", "source": "git:bc19257"}
+{"start": 2388.16, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號上週被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2393.02, "pos": 12, "before": "股票就是", "from": "利利", "to": "力麗", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "利利→力麗"}
 {"start": 2395.0, "pos": 5, "before": "果你有爬", "from": "古埃", "to": "股癌", "after": "德文", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2397.92, "pos": 7, "before": "道我聊過", "from": "利利", "to": "力麗", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "利利→力麗"}

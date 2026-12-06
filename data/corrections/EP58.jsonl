@@ -1,4 +1,6 @@
 {"start": 64.58, "pos": 9, "before": "侶天國一", "from": "揮", "to": "輝", "after": "包。", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
+{"start": 81.32, "pos": 24, "before": "優惠碼，", "from": "GOOAY1000,GOOAY1000", "to": "GOOAYE1000,GOOAYE1000", "after": "，滿10", "source": "review", "note": "tier1c: promo code"}
+{"start": 81.32, "pos": 61, "before": "有一個是", "from": "GOOAY4000", "to": "GOOAYE4000", "after": "，滿40", "source": "review", "note": "tier1c: promo code"}
 {"start": 339.02, "pos": 129, "before": "是北歐的", "from": "O-Path", "to": "Opeth", "after": "，這種重", "source": "llm:qwen/qwen3.8-27b", "note": "O-Path→Opeth (proper_noun)"}
 {"start": 399.02, "pos": 86, "before": "的這個張", "from": "嘉", "to": "家", "after": "倫還有李", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 429.02, "pos": 81, "before": "然這個張", "from": "嘉", "to": "家", "after": "倫就說他", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
@@ -36,3 +38,4 @@
 {"start": 2197.08, "pos": 5, "before": "說然後在", "from": "鼓", "to": "股", "after": "癌大這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 鼓癌→股癌"}
 {"start": 2202.7, "pos": 3, "before": "也超愛", "from": "挨", "to": "癌", "after": "大的思考", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2295.29, "pos": 4, "before": "五星推爆", "from": "挨", "to": "癌", "after": "大你好我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2388.45, "pos": 7, "before": "man上", "from": "白", "to": "百", "after": "靈果的秀", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

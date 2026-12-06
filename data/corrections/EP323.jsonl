@@ -14,6 +14,8 @@
 {"start": 2050.96, "pos": 2, "before": "他的", "from": "4P", "to": "Forward P/E", "after": "是接近快", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 2125.24, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "有沒有聽", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2137.64, "pos": 5, "before": "然只能夠", "from": "AIDA", "to": "癌大", "after": "線上陪我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2140.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號從頭開", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2159.04, "pos": 4, "before": "留言測試", "from": "掛", "to": "括", "after": "號5,", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2160.5, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2161.24, "pos": 11, "before": "開集嘴臭", "from": "必宣載", "to": "幣圈仔", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "必宣載→幣圈仔 (term)"}
 {"start": 2165.36, "pos": 2, "before": "還是", "from": "AIDA", "to": "癌大", "after": "現在是善", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -34,5 +36,6 @@
 {"start": 2562.26, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2606.12, "pos": 6, "before": "找個什麼", "from": "40", "to": "市值", "after": "型的ET", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}
 {"start": 2651.24, "pos": 9, "before": "分幾筆打", "from": "0608", "to": "006208", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "0608→006208"}
+{"start": 2655.54, "pos": 2, "before": "負力", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2671.72, "pos": 2, "before": "那做", "from": "來", "to": "癌", "after": "大家在投", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2693.78, "pos": 16, "before": "灣的債券", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}

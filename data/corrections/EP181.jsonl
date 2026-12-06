@@ -2,6 +2,7 @@
 {"start": 1297.05, "pos": 8, "before": "人可能也", "from": "贏", "to": "暈", "after": "了。", "source": "llm:qwen/qwen3.8-27b", "note": "贏了→暈了 (term)"}
 {"start": 1407.88, "pos": 13, "before": "什麼臺肥", "from": "新", "to": "興", "after": "農這種。", "source": "qwen:qwen/qwen3.8-27b", "note": "新農→興農"}
 {"start": 1487.54, "pos": 3, "before": "那今晚", "from": "眉骨", "to": "美股", "after": "又崩了快", "source": "qwen:qwen/qwen3.8-27b", "note": "眉骨→美股"}
+{"start": 1604.24, "pos": 4, "before": "就是你買", "from": "瞭", "to": "了", "after": "然後明天", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1624.56, "pos": 0, "before": "", "from": "谷愛", "to": "股癌", "after": "谷愛我愛", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 1624.56, "pos": 2, "before": "股癌", "from": "谷愛", "to": "股癌", "after": "我愛你。", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 1626.3, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大美金匯", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

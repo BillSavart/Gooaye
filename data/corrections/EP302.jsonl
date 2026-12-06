@@ -22,6 +22,7 @@
 {"start": 1604.27, "pos": 14, "before": "捧，知道", "from": "AIDA", "to": "癌大", "after": "愛狗也對", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA的→癌大的"}
 {"start": 1613.35, "pos": 18, "before": "堆狗主人", "from": "6", "to": "遛", "after": "狗不食狗", "source": "git:bc19257"}
 {"start": 1613.35, "pos": 21, "before": "人遛狗不", "from": "食", "to": "拾", "after": "狗便，實", "source": "git:bc19257"}
+{"start": 1660.26, "pos": 10, "before": "皇家版，", "from": "掛", "to": "括", "after": "號簡稱P", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1697.7, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1705.4, "pos": 1, "before": "舊", "from": "海", "to": "癌", "after": "大說的什", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1864.32, "pos": 12, "before": "er嗎？", "from": "AIDA", "to": "癌大", "after": "你好，菜", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
@@ -30,9 +31,11 @@
 {"start": 2016.42, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大除了大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2016.42, "pos": 35, "before": "另外想問", "from": "艾", "to": "癌", "after": "大跟Li", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2316.98, "pos": 2, "before": "想買", "from": "士北", "to": "北士", "after": "科總價3", "source": "git:bc19257"}
+{"start": 2336.0, "pos": 21, "before": "的房貸，", "from": "掛", "to": "括", "after": "號最大槓", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2712.64, "pos": 7, "before": "姐留言，", "from": "愛", "to": "癌", "after": "大安五星", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2725.84, "pos": 7, "before": "快樂，祝", "from": "愛", "to": "癌", "after": "大跟聽眾", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2742.98, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大近期大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2746.54, "pos": 11, "before": "想問一下", "from": "愛", "to": "癌", "after": "大對於黃", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2765.4, "pos": 5, "before": "外以黃牛", "from": "掛", "to": "括", "after": "號個人賣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2781.66, "pos": 5, "before": "以想知道", "from": "愛", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2928.78, "pos": 20, "before": "一個阿堂", "from": "賢州", "to": "鹹粥", "after": "", "source": "git:bc19257"}

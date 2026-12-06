@@ -4,6 +4,7 @@
 {"start": 435.29, "pos": 50, "before": "以及像是", "from": "古海金", "to": "股海肌", "after": "肉人，", "source": "git:bc19257"}
 {"start": 843.43, "pos": 2, "before": "那像", "from": "元柏", "to": "遠百", "after": "呢，", "source": "git:bc19257"}
 {"start": 844.73, "pos": 0, "before": "", "from": "元柏", "to": "遠百", "after": "可能在台", "source": "git:bc19257"}
+{"start": 895.55, "pos": 0, "before": "", "from": "Tech2", "to": "Take-Two", "after": " Int", "source": "review", "note": "tier1c: Take-Two Interactive"}
 {"start": 921.43, "pos": 0, "before": "", "from": "Tech2", "to": "Take-Two", "after": " Int", "source": "git:bc19257"}
 {"start": 926.61, "pos": 1, "before": "動", "from": "勢", "to": "視", "after": "暴雪，", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
 {"start": 1202.13, "pos": 6, "before": "可以買地", "from": "寶", "to": "堡", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "地寶→帝寶"}
@@ -17,6 +18,7 @@
 {"start": 1605.51, "pos": 2, "before": "想問", "from": "AIDA", "to": "艾大", "after": "一個困擾", "source": "git:bc19257"}
 {"start": 1605.51, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大一個困", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1639.15, "pos": 2, "before": "啃起", "from": "來", "to": "癌", "after": "大截貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1824.62, "pos": 2, "before": "像是", "from": "Monish Pablai", "to": "Mohnish Pabrai", "after": ",", "source": "review", "note": "tier1c: Mohnish Pabrai"}
 {"start": 1897.24, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "的投資觀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1904.1, "pos": 2, "before": "那問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1915.4, "pos": 2, "before": "也祝", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

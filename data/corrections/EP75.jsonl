@@ -2,10 +2,12 @@
 {"start": 333.04, "pos": 4, "before": "我那時候", "from": "說", "to": "縮", "after": "表的那一", "source": "git:bc19257"}
 {"start": 812.24, "pos": 62, "before": "ion，", "from": "避邪", "to": "碧血", "after": "狂殺2，", "source": "git:bc19257"}
 {"start": 812.24, "pos": 69, "before": "殺2，那", "from": "避邪", "to": "碧血", "after": "狂殺2這", "source": "git:bc19257"}
+{"start": 853.82, "pos": 74, "before": "Two ", "from": "Interaction", "to": "Interactive", "after": ",TTW", "source": "review", "note": "tier1c: Take-Two Interactive"}
 {"start": 994.48, "pos": 29, "before": "ter，", "from": "白世", "to": "百視", "after": "達，那白", "source": "git:bc19257"}
 {"start": 994.48, "pos": 34, "before": "視達，那", "from": "白世", "to": "百視", "after": "達後來不", "source": "git:bc19257"}
 {"start": 994.48, "pos": 50, "before": "相信其實", "from": "白世", "to": "百視", "after": "達在每個", "source": "git:bc19257"}
 {"start": 1209.76, "pos": 59, "before": "，我們在", "from": "谷歌", "to": "股癌", "after": "上面寫過", "source": "git:bc19257"}
+{"start": 1225.32, "pos": 0, "before": "", "from": "那這ZeniMax Media下面有一個公司叫做Bethesda，這個應該是大家最常聽到的，就是貝斯賽達，我不知道怎麼翻譯，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1315.2, "pos": 17, "before": "在搶下了", "from": "Xenimax", "to": "ZeniMax", "after": " Med", "source": "llm:qwen/qwen3.8-27b", "note": "Xenimax→ZeniMax (company)"}
 {"start": 1732.5, "pos": 3, "before": "我關心", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1733.34, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大現在沒", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -15,7 +17,9 @@
 {"start": 1985.01, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2003.09, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "遇到這樣", "source": "git:bc19257"}
 {"start": 2041.39, "pos": 6, "before": "比較像是", "from": "垃圾", "to": "拉積", "after": "盤", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
+{"start": 2045.17, "pos": 6, "before": "可以說拉", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2110.73, "pos": 1, "before": "聽", "from": "挨", "to": "癌", "after": "大幹屌", "source": "git:bc19257"}
+{"start": 2124.83, "pos": 4, "before": "不要再出", "from": "徵", "to": "征", "after": "別人的內", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2129.17, "pos": 2, "before": "支持", "from": "挨", "to": "癌", "after": "大有做自", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2131.09, "pos": 3, "before": "這就是", "from": "挨", "to": "癌", "after": "大的魅力", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2296.01, "pos": 0, "before": "", "from": "Archive", "to": "Arcade", "after": " Fir", "source": "git:bc19257"}

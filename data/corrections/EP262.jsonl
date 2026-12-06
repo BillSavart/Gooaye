@@ -1,3 +1,5 @@
+{"start": 86.8, "pos": 2, "before": "好，", "from": "到岳母和梁哥。", "to": "那因為我們和兩個", "after": "", "source": "review", "note": "tier1a: audio-verified whisper hallucination fix"}
+{"start": 87.68, "pos": 0, "before": "", "from": "小明星大跟班下次再見。", "to": "", "after": "", "source": "review", "note": "tier1a: audio-verified whisper hallucination deletion"}
 {"start": 402.9, "pos": 3, "before": "他是在", "from": "莫德", "to": "摩爾多", "after": "瓦出生", "source": "git:bc19257"}
 {"start": 404.72, "pos": 2, "before": "然後", "from": "莫德", "to": "摩爾多", "after": "瓦就是一", "source": "git:bc19257"}
 {"start": 412.22, "pos": 3, "before": "他們是", "from": "莫德", "to": "摩爾多", "after": "瓦人", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
@@ -28,6 +30,7 @@
 {"start": 1966.52, "pos": 11, "before": "說我要聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1983.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大無安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1990.42, "pos": 4, "before": "原本以為", "from": "全資", "to": "權值", "after": "股不會跌", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 2001.66, "pos": 10, "before": "再買回來", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2004.68, "pos": 9, "before": "要問關於", "from": "細制裁", "to": "矽智財", "after": "的部分", "source": "qwen:qwen/qwen3.8-27b", "note": "細制裁→矽智財"}
 {"start": 2007.82, "pos": 9, "before": "麼樣看智", "from": "源", "to": "原", "after": "呢", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
 {"start": 2009.58, "pos": 1, "before": "智", "from": "源", "to": "原", "after": "的成熟製", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原"}
@@ -59,3 +62,5 @@
 {"start": 2708.76, "pos": 3, "before": "最後請", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2827.86, "pos": 4, "before": "想問一下", "from": "挨", "to": "癌", "after": "大心目中", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2831.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大選擇營", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2963.64, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號框當數", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3142.18, "pos": 5, "before": "應該就是", "from": "隻", "to": "只", "after": "放50萬", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

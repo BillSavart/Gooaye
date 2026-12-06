@@ -23,6 +23,7 @@
 {"start": 1386.85, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "回覆，", "source": "git:bc19257"}
 {"start": 1511.91, "pos": 12, "before": "算是投資", "from": "文", "to": "聞", "after": "人，", "source": "git:bc19257"}
 {"start": 1577.91, "pos": 3, "before": "感謝您", "from": "揮打", "to": "輝達", "after": "中有回到", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1725.05, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號王好處", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1869.79, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的懶覺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1871.61, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2247.18, "pos": 8, "before": "們講的最", "from": "獨副", "to": "毒婦", "after": "人心，", "source": "llm:qwen/qwen3.8-27b", "note": "最獨副人心→最毒婦人心 (term)"}

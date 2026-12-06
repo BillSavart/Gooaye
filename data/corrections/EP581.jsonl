@@ -2,6 +2,8 @@
 {"start": 52.16, "pos": 13, "before": "聽眾獨享", "from": "無", "to": "五", "after": "二折優惠", "source": "llm:qwen/qwen3.8-27b", "note": "無二折→五二折 (term)"}
 {"start": 73.3, "pos": 32, "before": "頻道之友", "from": "Many", "to": "Manny", "after": "呢，他的", "source": "git:a4277a0"}
 {"start": 73.3, "pos": 49, "before": "了，稱為", "from": "慢報", "to": "曼報 ", "after": "Pro，", "source": "git:a4277a0"}
+{"start": 73.3, "pos": 10, "before": "台灣的網", "from": "絡", "to": "路", "after": "圈出了一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 172.48, "pos": 47, "before": "不要在網", "from": "絡", "to": "路", "after": "上去搜尋", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 269.52, "pos": 218, "before": "k或者說", "from": "Fresh", "to": "Threads", "after": "的話，應", "source": "git:a4277a0"}
 {"start": 388.82, "pos": 69, "before": "透過什麼", "from": "nobook.com", "to": "NotebookLM", "after": "或是各種", "source": "git:a4277a0"}
 {"start": 486.78, "pos": 0, "before": "", "from": "Palm Lockie", "to": "Palmer Luckey", "after": "在台灣發", "source": "git:a4277a0"}
@@ -14,12 +16,16 @@
 {"start": 1062.78, "pos": 6, "before": "一項就是", "from": "Andrew", "to": "Anduril", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Andrew→Anduril"}
 {"start": 1079.14, "pos": 8, "before": "大家解釋", "from": "Andrew", "to": "Anduril", "after": "是怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "Andrew→Anduril"}
 {"start": 1439.85, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家都健", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1444.45, "pos": 2, "before": "愛您", "from": "掛", "to": "括", "after": "號要讀書", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1477.37, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "期的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1477.37, "pos": 11, "before": "會分不同", "from": "賬", "to": "帳", "after": "戶來打嗎", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1482.99, "pos": 8, "before": "就用哪個", "from": "賬", "to": "帳", "after": "號去打。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1484.27, "pos": 4, "before": "下面一位", "from": "紅", "to": "鴻", "after": "海上37", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 1779.46, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大你肚臍", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1798.94, "pos": 1, "before": "二", "from": "挨", "to": "癌", "after": "大會被身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1999.35, "pos": 2, "before": "拜託", "from": "海", "to": "癌", "after": "大一世，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2009.73, "pos": 2, "before": "希望", "from": "海", "to": "癌", "after": "大能夠用", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2065.89, "pos": 18, "before": "2檔上下", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2091.76, "pos": 3, "before": "然後有", "from": "Robotex", "to": "Robotaxi", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 2181.62, "pos": 2, "before": "就是", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 2184.7, "pos": 0, "before": "", "from": "Crossstrike", "to": "CrowdStrike", "after": ",", "source": "git:a4277a0"}
@@ -27,6 +33,7 @@
 {"start": 2204.34, "pos": 5, "before": "後跟這個", "from": "Astra", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 2360.41, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2366.29, "pos": 3, "before": "尤其是", "from": "挨", "to": "癌", "after": "大唸完奇", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2371.15, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號像是上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2374.41, "pos": 5, "before": "最後想請", "from": "挨", "to": "癌", "after": "大用美國", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2852.19, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大從遠古", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2885.04, "pos": 2, "before": "安安", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -34,8 +41,12 @@
 {"start": 2899.44, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大一家生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2902.78, "pos": 3, "before": "那就祝", "from": "紅", "to": "鴻", "after": "海上三百", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 2904.52, "pos": 0, "before": "", "from": "紅", "to": "鴻", "after": "海如果上", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
+{"start": 2908.92, "pos": 2, "before": "雖然", "from": "臺", "to": "台", "after": "積今天在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2910.88, "pos": 3, "before": "可是像", "from": "雕塔", "to": "Delta", "after": "，", "source": "git:a4277a0"}
 {"start": 2911.6, "pos": 0, "before": "", "from": "臺大", "to": "台達", "after": "已經蠻適", "source": "git:a4277a0"}
 {"start": 2912.7, "pos": 2, "before": "如果", "from": "紅", "to": "鴻", "after": "海又接力", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
+{"start": 2914.22, "pos": 5, "before": "後最後面", "from": "臺", "to": "台", "after": "積跟發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2922.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大直男巧", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2925.66, "pos": 2, "before": "孟恭", "from": "挨", "to": "癌", "after": "大直男巧", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2943.44, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號講完就", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2948.14, "pos": 2, "before": "魔力", "from": "掛", "to": "括", "after": "號他聽我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

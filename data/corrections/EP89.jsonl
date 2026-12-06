@@ -23,8 +23,10 @@
 {"start": 1401.72, "pos": 7, "before": "週六聽到", "from": "AIDA", "to": "癌大", "after": "妹妹喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1405.2, "pos": 8, "before": "雙襪子給", "from": "AIDA", "to": "癌大", "after": "妹妹，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1416.8, "pos": 7, "before": "不用去買", "from": "古埃", "to": "股癌", "after": "的廣告啦", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1419.0, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你就直接", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1429.28, "pos": 2, "before": "他說", "from": "古埃", "to": "股癌", "after": "大家你好", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1439.0, "pos": 7, "before": "很喜歡聽", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1440.62, "pos": 5, "before": "得喜滋滋", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1445.24, "pos": 2, "before": "聽聽", "from": "古埃", "to": "股癌", "after": "的想法，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1667.16, "pos": 6, "before": "有脖子的", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1671.78, "pos": 1, "before": "聽", "from": "Ida", "to": "癌大", "after": "節目半年", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -33,3 +35,4 @@
 {"start": 1792.44, "pos": 1, "before": "讓", "from": "挨", "to": "癌", "after": "大多講點", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1811.86, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1815.92, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大對於N", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1879.75, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號好像是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

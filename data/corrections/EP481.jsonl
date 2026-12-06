@@ -1,5 +1,9 @@
 {"start": 3.66, "pos": 32, "before": "凱基銀行", "from": "Carry", "to": "Karry ", "after": "數位賬戶", "source": "git:bc19257"}
 {"start": 3.66, "pos": 40, "before": "y 數位", "from": "賬", "to": "帳", "after": "戶和雙幣", "source": "git:bc19257"}
+{"start": 9.5, "pos": 11, "before": "行的數位", "from": "賬", "to": "帳", "after": "戶吧，這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 9.5, "pos": 17, "before": "吧，這個", "from": "賬", "to": "帳", "after": "戶真的是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 24.68, "pos": 11, "before": "這個數位", "from": "賬", "to": "帳", "after": "戶，感覺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 42.08, "pos": 9, "before": "這個數位", "from": "賬", "to": "帳", "after": "戶還有更", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 175.91, "pos": 48, "before": "峇裡島的", "from": "IANA", "to": " AYANA", "after": "，然後之", "source": "git:bc19257"}
 {"start": 247.85, "pos": 43, "before": "戲科學的", "from": "充滿了馮記", "to": "創辦人馮驥", "after": "呢，以前", "source": "git:bc19257"}
 {"start": 411.54, "pos": 4, "before": "畫的超像", "from": "秋口", "to": "Choco", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -14,6 +18,7 @@
 {"start": 935.9, "pos": 6, "before": "到現在的", "from": "ORV3", "to": "ORv3", "after": "獲得了蠻", "source": "llm:qwen/qwen3.8-27b", "note": "ORV3→ORv3 (term)"}
 {"start": 955.72, "pos": 11, "before": "可能像是", "from": "REC", "to": "Rack", "after": " lev", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 1136.25, "pos": 5, "before": "是說可能", "from": "惠", "to": "輝", "after": "達這邊要", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
+{"start": 1166.53, "pos": 5, "before": "後其實是", "from": "隻", "to": "只", "after": "拿他們的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1178.47, "pos": 7, "before": "目前去追", "from": "惠", "to": "輝", "after": "達除了這", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
 {"start": 1188.03, "pos": 4, "before": "其實就連", "from": "惠", "to": "輝", "after": "達有這麼", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
 {"start": 1240.95, "pos": 29, "before": "tem跟", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}

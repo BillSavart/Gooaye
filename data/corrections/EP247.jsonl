@@ -1,5 +1,7 @@
 {"start": 91.04, "pos": 13, "before": "社寄來的", "from": "汙名球", "to": "吳敏求", "after": "傳，先跟", "source": "llm:qwen/qwen3.8-27b", "note": "汙名球→吳敏求 (company)"}
 {"start": 317.22, "pos": 10, "before": "ash,", "from": "NandFlash", "to": "NAND Flash", "after": "，或是R", "source": "llm:qwen/qwen3.8-27b", "note": "NandFlash→NAND Flash (term)"}
+{"start": 317.22, "pos": 0, "before": "", "from": "NordFlash", "to": "NOR Flash", "after": ",NAN", "source": "review", "note": "tier1c: NOR Flash"}
+{"start": 317.22, "pos": 23, "before": "h，或是", "from": "Re-only", "to": "Read-only", "after": " Mem", "source": "review", "note": "tier1c: ROM"}
 {"start": 363.92, "pos": 2, "before": "像是", "from": "NandFlash", "to": "NOR Flash", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "NandFlash→NOR Flash (term)"}
 {"start": 376.24, "pos": 5, "before": "在於它的", "from": "NandFlash", "to": "NOR Flash", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "NandFlash→NOR Flash (term)"}
 {"start": 377.16, "pos": 0, "before": "", "from": "NandFlash", "to": "NOR Flash", "after": "它有打進", "source": "llm:qwen/qwen3.8-27b", "note": "NandFlash→NOR Flash (term)"}
@@ -17,10 +19,12 @@
 {"start": 1286.55, "pos": 1, "before": "潤", "from": "太泉", "to": "泰全", "after": "的老闆跟", "source": "qwen:qwen/qwen3.8-27b", "note": "太泉→泰全; 潤太泉→潤泰全"}
 {"start": 1621.02, "pos": 4, "before": "像納斯達", "from": "剋", "to": "克", "after": "期貨拉開", "source": "qwen:qwen/qwen3.8-27b", "note": "納斯達剋→納斯達克; 納斯達剋→那斯達克"}
 {"start": 1692.0, "pos": 2, "before": "現在", "from": "show", "to": "short", "after": " int", "source": "git:bc19257"}
+{"start": 1838.7, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "放一兩層", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1978.78, "pos": 3, "before": "然後壓", "from": "全職", "to": "權值", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2087.31, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2168.15, "pos": 11, "before": "開始加入", "from": "古埃", "to": "股癌", "after": "列車，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2185.51, "pos": 5, "before": "左邊領養", "from": "秋口", "to": "Choco", "after": "諾亞出生", "source": "qwen:qwen/qwen3.8-27b", "note": "養秋口→養Choco"}
+{"start": 2201.77, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號第一副", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2234.85, "pos": 4, "before": "五星露露", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2241.61, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大有在玩", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2252.95, "pos": 2, "before": "那住", "from": "愛", "to": "癌", "after": "大跟愛大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -29,5 +33,7 @@
 {"start": 2673.5, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大台北有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2776.6, "pos": 4, "before": "那之前聽", "from": "來", "to": "癌", "after": "大家講", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2869.71, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大舅舅我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2878.41, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2880.95, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大在操作", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2896.47, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積前進南", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2953.97, "pos": 0, "before": "", "from": "凱霞", "to": "鎧俠", "after": "事件的後", "source": "qwen:qwen/qwen3.8-27b", "note": "凱霞→鎧俠"}

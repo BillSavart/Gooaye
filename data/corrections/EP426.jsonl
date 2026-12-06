@@ -12,6 +12,9 @@
 {"start": 964.76, "pos": 6, "before": "覺得可能", "from": "Polo Auto Network", "to": "Palo Alto Networks", "after": "跟Cro", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike; Polo Auto Network→Palo Alto Networks; Polo Auto→Palo Alto; Polo→Palo"}
 {"start": 967.96, "pos": 2, "before": "還有", "from": "Zscaller", "to": "Zscaler", "after": "他們可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Zscaller→Zscaler"}
 {"start": 1106.8, "pos": 5, "before": "我認為說", "from": "DAO", "to": "Dell", "after": "在後面應", "source": "git:bc19257"}
+{"start": 1288.69, "pos": 0, "before": "", "from": "就是他們的邊緣運算可能是，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1323.63, "pos": 3, "before": "或是報", "from": "道", "to": "導", "after": "會拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1357.61, "pos": 20, "before": "看一些報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1540.81, "pos": 2, "before": "你從", "from": "BLFA", "to": "BofA", "after": "的資料就", "source": "git:bc19257"}
 {"start": 1781.67, "pos": 3, "before": "每次聽", "from": "挨", "to": "癌", "after": "大分享爸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1840.85, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -39,3 +42,5 @@
 {"start": 2893.16, "pos": 15, "before": "什麼冠軍", "from": "潮", "to": "茶", "after": "什麼的啊", "source": "llm:qwen/qwen3.8-27b", "note": "冠軍潮→冠軍茶 (term)"}
 {"start": 2913.62, "pos": 6, "before": "多年老菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2915.34, "pos": 7, "before": "0年受到", "from": "古埃", "to": "股癌", "after": "&財女j", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2915.34, "pos": 24, "before": "了美股的", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2921.64, "pos": 4, "before": "目前整體", "from": "賬", "to": "帳", "after": "面價值4", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

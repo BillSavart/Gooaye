@@ -1,4 +1,7 @@
 {"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "llm:qwen/qwen3.8-27b", "note": "喬治庸→喬致庸 (company)"}
+{"start": 6.84, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "行動電源", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 13.6, "pos": 2, "before": "這款", "from": "菲利普", "to": "飛利浦", "after": "行動電源", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 46.4, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "優惠價1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 394.45, "pos": 2, "before": "什麼", "from": "遊", "to": "油", "after": "國的王儲", "source": "llm:qwen/qwen3.8-27b", "note": "遊國→油國 (term)"}
 {"start": 544.63, "pos": 10, "before": "怎麼樣，", "from": "COWAS", "to": "CoWoS", "after": "的狀況怎", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 623.6, "pos": 19, "before": "友，那個", "from": "4P", "to": "Forward P/E", "after": "可能都已", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
@@ -14,6 +17,7 @@
 {"start": 926.48, "pos": 5, "before": "目前看到", "from": "Marvel", "to": "Marvell", "after": "這邊，當", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 932.16, "pos": 3, "before": "那他的", "from": "Coloss", "to": "CoWoS", "after": "的投片大", "source": "qwen:qwen/qwen3.8-27b", "note": "Coloss→CoWoS"}
 {"start": 946.54, "pos": 10, "before": "或是可能", "from": "M-Core", "to": "Amkor", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "M-Core→Amkor"}
+{"start": 946.54, "pos": 4, "before": "不管是對", "from": "臺", "to": "台", "after": "積或是可", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 949.2, "pos": 0, "before": "", "from": "Spiel", "to": "SPIL", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Spiel→SPIL"}
 {"start": 978.76, "pos": 9, "before": "是因為被", "from": "揮打", "to": "輝達", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 984.12, "pos": 12, "before": "。那如果", "from": "揮打", "to": "輝達", "after": "之後再轉", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -21,6 +25,8 @@
 {"start": 1030.16, "pos": 42, "before": "我們就從", "from": "Marvel", "to": "Marvell", "after": "的財報去", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1063.76, "pos": 8, "before": "來就是等", "from": "Marvel", "to": "Marvell", "after": "財報出來", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1066.58, "pos": 32, "before": "況，還有", "from": "惠", "to": "輝", "after": "達的", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
+{"start": 1277.24, "pos": 40, "before": "？你就看", "from": "臺", "to": "台", "after": "積嘛。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1282.14, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積過新高", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1490.11, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "指定的。", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1610.87, "pos": 10, "before": "設遇到像", "from": "打抗", "to": "達康", "after": "泡沫那樣", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1757.78, "pos": 3, "before": "耳裡有", "from": "夢工", "to": "孟恭", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
@@ -36,3 +42,4 @@
 {"start": 2691.06, "pos": 37, "before": "馬來西亞", "from": "童", "to": "捅", "after": "死的，那", "source": "llm:qwen/qwen3.8-27b", "note": "童死→捅死 (term)"}
 {"start": 2744.4, "pos": 10, "before": "跟他說，", "from": "挨", "to": "癌", "after": "大也是一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2748.62, "pos": 3, "before": "那感謝", "from": "挨", "to": "癌", "after": "大為我們", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2845.54, "pos": 16, "before": "型，說明", "from": "瞭", "to": "了", "after": "他們的模", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
