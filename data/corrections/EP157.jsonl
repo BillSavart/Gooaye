@@ -1,8 +1,12 @@
+{"start": 138.62, "pos": 22, "before": "ix是最", "from": "好的", "to": "後一名", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論year to date排名，前句說蘋果墊底、倒數第二，若Netflix是「最好的」則邏輯矛盾；對照聽寫明確為「最後一名」。"}
+{"start": 298.04, "pos": 32, "before": "那個加減", "from": "嘛", "to": "碼", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "碼改字無須多加嘛"}
 {"start": 344.48, "pos": 23, "before": "輸給那些", "from": "扒眼後", "to": "Buy and Hold", "after": "的，", "source": "git:bc19257"}
 {"start": 777.73, "pos": 7, "before": "可能稍微", "from": "肥累", "to": "匪類", "after": "一點，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
 {"start": 924.95, "pos": 4, "before": "那該設定", "from": "Train stop", "to": "Trailing Stop", "after": ",", "source": "git:bc19257"}
 {"start": 926.67, "pos": 0, "before": "", "from": "引", "to": "移", "after": "動停力的", "source": "git:bc19257"}
 {"start": 926.67, "pos": 3, "before": "移動停", "from": "力", "to": "利", "after": "的，", "source": "git:bc19257"}
+{"start": 1362.4, "pos": 5, "before": "就是不爽", "from": "的時候", "to": "說", "after": "好像自己", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確有「說」和句尾「了」，現行逐字稿漏字。"}
+{"start": 1362.4, "pos": 14, "before": "被割韭菜", "from": "", "to": "了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確有「說」和句尾「了」，現行逐字稿漏字。"}
 {"start": 1429.6, "pos": 0, "before": "", "from": "懸", "to": "詢", "after": "價圈的人", "source": "git:bc19257"}
 {"start": 1447.22, "pos": 10, "before": "股或是說", "from": "科", "to": "可", "after": "轉債，", "source": "qwen:qwen/qwen3.8-27b", "note": "科轉債→可轉債"}
 {"start": 1549.2, "pos": 3, "before": "強情叫", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -26,9 +30,15 @@
 {"start": 1945.64, "pos": 6, "before": "我是不太", "from": "貪貧", "to": "攤平", "after": "啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 1969.87, "pos": 10, "before": "不要硬去", "from": "貪貧", "to": "攤平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
 {"start": 1983.29, "pos": 6, "before": "整天去做", "from": "貪貧", "to": "攤平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "貪貧→攤平"}
+{"start": 2036.95, "pos": 5, "before": "很少去做", "from": "貪品", "to": "攤平", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「貪品」為誤聽，上下文討論分批加碼與攤平策略，應為「攤平」。"}
+{"start": 2135.97, "pos": 7, "before": "他買這個", "from": "40行", "to": "市值型", "after": "大盤ET", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為市值型非4字型"}
+{"start": 2135.97, "pos": 15, "before": "盤ETF", "from": ",", "to": "，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為市值型非4字型"}
 {"start": 2322.57, "pos": 1, "before": "股", "from": "外", "to": "癌", "after": "即將來到", "source": "llm:qwen/qwen3.8-27b", "note": "股外→股癌 (proper_noun); 市上→世上 (term)"}
 {"start": 2322.57, "pos": 6, "before": "即將來到", "from": "市", "to": "世", "after": "上，", "source": "llm:qwen/qwen3.8-27b", "note": "股外→股癌 (proper_noun); 市上→世上 (term)"}
 {"start": 2323.85, "pos": 1, "before": "股", "from": "外", "to": "癌", "after": "結尾的掰", "source": "llm:qwen/qwen3.8-27b", "note": "股外→股癌 (proper_noun)"}
+{"start": 2346.35, "pos": 3, "before": "還額外", "from": "在", "to": "再", "after": "大爆神，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「大爆神」為聽錯，對照聽寫與語意皆為「大爆升」（績效大幅上升）。"}
+{"start": 2346.35, "pos": 6, "before": "外再大爆", "from": "神", "to": "升", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「大爆神」為聽錯，對照聽寫與語意皆為「大爆升」（績效大幅上升）。"}
+{"start": 2347.49, "pos": 21, "before": "ook的", "from": "扣", "to": "Call", "after": "啦，", "source": "dual_asr:breeze25+qwen4+audit", "note": "選擇權Call非code"}
 {"start": 2404.85, "pos": 5, "before": "其中一個", "from": "臺", "to": "台", "after": "積工作的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2527.07, "pos": 4, "before": "那也希望", "from": "AIDA", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2529.07, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

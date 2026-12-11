@@ -1,14 +1,20 @@
 {"start": 405.5, "pos": 9, "before": "銀行叫做", "from": "Sitcom", "to": "Silicon", "after": " Val", "source": "git:bc19257"}
 {"start": 514.51, "pos": 20, "before": "tal的", "from": "Patty Habity", "to": "Palihapitiya", "after": ",", "source": "review", "note": "tier1b: Chamath Palihapitiya"}
 {"start": 585.01, "pos": 10, "before": "AFS跟", "from": "HTML", "to": "HTM", "after": ",", "source": "git:bc19257"}
+{"start": 590.31, "pos": 10, "before": "程中去做", "from": "儲", "to": "處", "after": "分的一些", "source": "dual_asr:breeze25+qwen4+audit", "note": "AFS（Available For Sale）語意即「可在過程中處分的資產」，對照聽寫明確為「處分」。"}
 {"start": 595.25, "pos": 8, "before": "就是它要", "from": "Hotel Maturity", "to": "HTM", "after": ",", "source": "git:bc19257"}
 {"start": 732.61, "pos": 2, "before": "他是", "from": "Pepa", "to": "PayPal", "after": " Maf", "source": "git:bc19257"}
 {"start": 905.36, "pos": 9, "before": "的銀行跟", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 912.22, "pos": 11, "before": "很多都是", "from": "賬", "to": "帳", "after": "面上虧損", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 917.92, "pos": 9, "before": "之下都是", "from": "賬", "to": "帳", "after": "面上的一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 920.2, "pos": 2, "before": "這些", "from": "賬", "to": "帳", "after": "面上的虧", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1010.96, "pos": 0, "before": "", "from": "我覺得", "to": "就是", "after": "放貸給這", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為新創仔非新創宅"}
+{"start": 1010.96, "pos": 9, "before": "這些新創", "from": "載", "to": "仔", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為新創仔非新創宅"}
+{"start": 1012.88, "pos": 0, "before": "", "from": "", "to": "那", "after": "其實本來", "source": "dual_asr:breeze25+qwen4+audit", "note": "「比較做」語意相反，SVB放貸新創是高風險業務，大銀行傾向「不要做」才合理；對照聽寫明確為「不要做」。"}
+{"start": 1012.88, "pos": 15, "before": "行它傾向", "from": "比較", "to": "不要", "after": "做的東西", "source": "dual_asr:breeze25+qwen4+audit", "note": "「比較做」語意相反，SVB放貸新創是高風險業務，大銀行傾向「不要做」才合理；對照聽寫明確為「不要做」。"}
 {"start": 1059.58, "pos": 2, "before": "叫做", "from": "Charlie", "to": "Charles Schwab", "after": ",", "source": "git:bc19257"}
 {"start": 1076.28, "pos": 3, "before": "就是說", "from": "FTCSIB", "to": "FT、CS、IB", "after": ",", "source": "git:bc19257"}
+{"start": 1267.08, "pos": 0, "before": "", "from": "本來飽", "to": "如果說你今天是在保", "after": "額以下的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「本來飽額」明顯誤聽，對照聽寫為「如果說你今天是在保額以下」，語意與上下文一致。"}
 {"start": 1474.9, "pos": 14, "before": "一個類似", "from": "吃飯", "to": "遲緩", "after": "兒的同事", "source": "git:bc19257"}
 {"start": 1485.7, "pos": 8, "before": "講應該是", "from": "吃飯", "to": "遲緩", "after": "兒，", "source": "git:bc19257"}
 {"start": 1511.08, "pos": 9, "before": "單的加減", "from": "懲處", "to": "乘除", "after": "，", "source": "git:bc19257"}
@@ -24,7 +30,10 @@
 {"start": 1729.98, "pos": 11, "before": "用蠟筆小", "from": "鮮", "to": "新", "after": "的語氣祝", "source": "git:bc19257"}
 {"start": 1729.98, "pos": 5, "before": "S能不能", "from": "愛", "to": "癌", "after": "大用蠟筆", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1742.68, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 1748.99, "pos": 7, "before": "是他媽的", "from": "代", "to": "帶", "after": "財嗎，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「代財」為聽錯，原音應為「帶財」（招財之意）"}
 {"start": 1792.94, "pos": 7, "before": "聽就想到", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 1806.32, "pos": 1, "before": "這", "from": "", "to": "個", "after": "節目好像", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這個節目好像有」，與後文「但就是沒有點進去看」形成轉折語意；現行稿「很好」語意不通。"}
+{"start": 1806.32, "pos": 6, "before": "節目好像", "from": "很好", "to": "有", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這個節目好像有」，與後文「但就是沒有點進去看」形成轉折語意；現行稿「很好」語意不通。"}
 {"start": 1813.92, "pos": 4, "before": "五星吹吹", "from": "海", "to": "癌", "after": "大安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1816.34, "pos": 2, "before": "希望", "from": "海", "to": "癌", "after": "大用酸民", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1822.8, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
@@ -37,6 +46,9 @@
 {"start": 1841.48, "pos": 3, "before": "很少聽", "from": "海", "to": "癌", "after": "大講過法", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1843.98, "pos": 3, "before": "想請問", "from": "海", "to": "癌", "after": "大當初有", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1852.64, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2041.78, "pos": 0, "before": "", "from": "大家", "to": "範可欽", "after": "誰什麼的", "source": "dual_asr:breeze25+qwen4+audit", "note": "姓氏應為范可欽"}
+{"start": 2057.62, "pos": 8, "before": "法律系要", "from": "表", "to": "不要", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「要表」是「要不要」的語音誤聽，Breeze 清楚辨識為「要不要」。"}
+{"start": 2518.95, "pos": 12, "before": "機會拼到", "from": "一", "to": "醫", "after": "科什麼的", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論三類組（生物組）想拼醫學系，「一科」為「醫科」的同音誤聽。對照聽寫雖未直接写出'医科'，但語意明確指向醫科。"}
 {"start": 2660.77, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2670.73, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大出國H", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2700.2, "pos": 6, "before": "要進交易", "from": "是", "to": "室", "after": "學習，", "source": "llm:qwen/qwen3.8-27b", "note": "交易是→交易室 (term)"}

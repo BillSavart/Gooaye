@@ -6,5 +6,6 @@
 {"start": 566.04, "pos": 16, "before": "，又突然", "from": "進擊", "to": "緊急", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "進擊→緊急 (term)"}
 {"start": 724.64, "pos": 20, "before": "臺直接催", "from": "淚", "to": "落", "after": "。", "source": "git:bc19257"}
 {"start": 912.88, "pos": 6, "before": "是危機入", "from": "世", "to": "市", "after": "，目前狀", "source": "llm:qwen/qwen3.8-27b", "note": "危機入世→危機入市 (term)"}
+{"start": 916.54, "pos": 3, "before": "那要嘛", "from": "用IP的", "to": "另外一批", "after": "人就是他", "source": "dual_asr:breeze25+qwen4+audit", "note": "「用IP」與上下文語意不符；對照聽寫為「另外一批人」，符合前後文「要嘛…要嘛…」的對比句式。"}
 {"start": 1058.52, "pos": 5, "before": "就跟慕容", "from": "負", "to": "復", "after": "一樣啊，", "source": "git:bc19257"}
 {"start": 1128.56, "pos": 8, "before": "閃電降息", "from": "4嘛", "to": "四碼", "after": "，", "source": "git:bc19257"}

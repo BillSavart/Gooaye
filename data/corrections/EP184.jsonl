@@ -8,11 +8,17 @@
 {"start": 502.23, "pos": 27, "before": " of ", "from": "the Young", "to": "Leon", "after": "，這個李", "source": "git:bc19257"}
 {"start": 502.23, "pos": 34, "before": "n，這個", "from": "李", "to": "里", "after": "昂王族這", "source": "git:bc19257"}
 {"start": 506.71, "pos": 9, "before": "四兄弟，", "from": "Furwell", "to": "Followill ", "after": "兄弟喔，", "source": "git:bc19257"}
+{"start": 510.49, "pos": 5, "before": "還有那個", "from": "Billy", "to": "Billie", "after": " Eil", "source": "dual_asr:breeze25+qwen4+audit", "note": "歌手名 Billie Eilish，現行拼成 Billy 有誤"}
+{"start": 513.37, "pos": 1, "before": "那", "from": "Billy", "to": "Billie", "after": " Eil", "source": "dual_asr:breeze25+qwen4+audit", "note": "Billie→Billy 拼錯；less name→last name 聽錯；Billie Eilish 為女性用「她」"}
+{"start": 513.37, "pos": 14, "before": "lish", "from": "他", "to": "她", "after": "的本名並", "source": "dual_asr:breeze25+qwen4+audit", "note": "Billie→Billy 拼錯；less name→last name 聽錯；Billie Eilish 為女性用「她」"}
+{"start": 513.37, "pos": 30, "before": "h，就是", "from": "less", "to": "last", "after": " nam", "source": "dual_asr:breeze25+qwen4+audit", "note": "Billie→Billy 拼錯；less name→last name 聽錯；Billie Eilish 為女性用「她」"}
 {"start": 520.23, "pos": 8, "before": "像是這個", "from": "Biggies", "to": "Bee Gees", "after": "喔，比基", "source": "git:bc19257"}
 {"start": 520.23, "pos": 19, "before": "s喔，比", "from": "基", "to": "吉", "after": "斯", "source": "git:bc19257"}
 {"start": 523.51, "pos": 0, "before": "", "from": "Gabe", "to": "Gibb ", "after": "兄弟喔，", "source": "git:bc19257"}
 {"start": 526.71, "pos": 17, "before": "後跟那個", "from": "橫樹", "to": "恆述", "after": "法師喔", "source": "git:bc19257"}
 {"start": 529.85, "pos": 0, "before": "", "from": "橫樹", "to": "恆述", "after": "法師以前", "source": "git:bc19257"}
+{"start": 642.27, "pos": 7, "before": "買債券的", "from": "意義", "to": "ETF", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「意義」是「ETF」的誤聽，上下文在討論槓鈴策略中九成放保守資產（債券ETF），對照聽寫亦為「債券的 ETF」。"}
+{"start": 730.61, "pos": 5, "before": "打棒球打", "from": "球", "to": "一打", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「打棒球打一打」，與前句「踢足球踢一踢」及後句「唱歌唱一唱」平行句式一致。"}
 {"start": 731.77, "pos": 2, "before": "變大", "from": "鼓香瓶", "to": "谷翔平", "after": "嘛", "source": "git:bc19257"}
 {"start": 803.68, "pos": 8, "before": "提到什麼", "from": "新任編輯", "to": "信任邊際", "after": "", "source": "git:bc19257"}
 {"start": 805.42, "pos": 2, "before": "或是", "from": "薩斯克勒", "to": "賽斯·克拉爾", "after": "曼提到的", "source": "git:bc19257"}
@@ -22,15 +28,19 @@
 {"start": 1075.68, "pos": 3, "before": "以前的", "from": "漢訓", "to": "撼訊", "after": "、國巨什", "source": "git:bc19257"}
 {"start": 1092.1, "pos": 6, "before": "不停的吃", "from": "桂林糕", "to": "歸零膏", "after": "", "source": "git:bc19257"}
 {"start": 1124.58, "pos": 5, "before": "擇權根據", "from": "Black Shoes", "to": "Black-Scholes", "after": "", "source": "git:bc19257"}
+{"start": 1262.04, "pos": 4, "before": "突然需求", "from": "很大", "to": "驟升", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「驟升」，與上下文語意一致"}
 {"start": 1322.14, "pos": 3, "before": "比方說", "from": "進入", "to": "金融", "after": "海嘯之後", "source": "git:bc19257"}
 {"start": 1364.58, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好 ", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1366.66, "pos": 3, "before": "想詢問", "from": "挨", "to": "癌", "after": "大關於價", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1393.5, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大 祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1393.5, "pos": 7, "before": "大 祝福", "from": "挨", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1395.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "持續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1403.58, "pos": 3, "before": "然後比", "from": "方機械要", "to": "看看績效", "after": "怎麼樣再", "source": "dual_asr:breeze25+qwen4+audit", "note": "「機械」明顯是語音辨識錯誤，對照聽寫為「比看看績效」，前後文在討論交易策略比較，語意完全吻合。"}
 {"start": 1406.74, "pos": 2, "before": "所以", "from": "組織", "to": "左側", "after": "交易就是", "source": "git:bc19257"}
+{"start": 1493.35, "pos": 3, "before": "一大堆", "from": "升", "to": "競爭", "after": "者加入", "source": "dual_asr:breeze25+qwen4+audit", "note": "「升者」為語音辨識錯誤，對照聽寫明確顯示原音為「競爭者」。"}
 {"start": 1517.37, "pos": 2, "before": "四星", "from": "三", "to": "山", "after": "下智久說", "source": "llm:qwen/qwen3.8-27b", "note": "四星三下智久→四星山下智久 (proper_noun)"}
 {"start": 1582.07, "pos": 0, "before": "", "from": "比特幣", "to": "交易", "after": "所去交易", "source": "git:bc19257"}
+{"start": 1697.95, "pos": 1, "before": "不", "from": "然怎", "to": "知道為什", "after": "麼就讓我", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處為「不知道為什麼」，現行逐字稿的「不然怎麼就」明顯是誤聽。前後文語意也支持：『很多加密貨幣他們講的那些理想的世界，不知道為什麼就讓我想到有一"}
 {"start": 1773.1, "pos": 2, "before": "車用", "from": "湄谷", "to": "美股", "after": "解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "湄谷→美股"}
 {"start": 1778.0, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大提到車", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1879.7, "pos": 2, "before": "但有", "from": "挨", "to": "癌", "after": "大當生活", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -56,4 +66,7 @@
 {"start": 2379.52, "pos": 1, "before": "在", "from": "進入", "to": "金融", "after": "海嘯之前", "source": "git:bc19257"}
 {"start": 2380.76, "pos": 1, "before": "在", "from": "打抗", "to": "達康", "after": "泡沫之前", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 2497.88, "pos": 0, "before": "", "from": "瓜哥何依", "to": "括號合一", "after": "", "source": "git:bc19257"}
+{"start": 2529.02, "pos": 8, "before": "偏很短的", "from": "長線", "to": "操作", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「偏很短的操作」，且後文[2530.56]「因為這個操作」呼應；「長線」與上下文矛盾。"}
+{"start": 2557.59, "pos": 12, "before": "借到列入", "from": "金", "to": "警示股", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「列入金」為明顯誤聽，對照聽寫及後文語境確認原音為「列入警示股」。"}
 {"start": 2561.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號是合一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2675.48, "pos": 5, "before": "就看到新", "from": "", "to": "興", "after": "市場的國", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：「新興市場」缺「興」，對照聽寫與詞彙提示均可確認。"}

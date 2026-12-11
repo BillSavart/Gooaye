@@ -1,6 +1,12 @@
 {"start": 0.02, "pos": 18, "before": "節目由拜", "from": "爾", "to": "耳", "after": "力度生贊", "source": "git:bc19257"}
 {"start": 0.02, "pos": 21, "before": "拜耳力度", "from": "生", "to": "伸", "after": "贊助。", "source": "git:bc19257"}
+{"start": 3.68, "pos": 15, "before": "的營養素", "from": "質", "to": "之一", "after": "，但身體", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「營養素之一」，現行逐字稿漏了「之一」。"}
 {"start": 10.52, "pos": 21, "before": "生維他命", "from": "C加低價辛", "to": "C+D+鋅", "after": "發泡錠，", "source": "git:bc19257"}
+{"start": 10.52, "pos": 6, "before": "時候力度", "from": "生", "to": "伸", "after": "的重要性", "source": "dual_asr:breeze25+qwen4+audit", "note": "併正發泡錠一錠誤字"}
+{"start": 10.52, "pos": 17, "before": "了，力度", "from": "生", "to": "伸", "after": "維他命C", "source": "dual_asr:breeze25+qwen4+audit", "note": "併正發泡錠一錠誤字"}
+{"start": 10.52, "pos": 31, "before": "泡錠，一", "from": "定", "to": "錠", "after": "富含約2", "source": "dual_asr:breeze25+qwen4+audit", "note": "併正發泡錠一錠誤字"}
+{"start": 10.52, "pos": 55, "before": "他命D和", "from": "辛", "to": "鋅", "after": "，三重保", "source": "dual_asr:breeze25+qwen4+audit", "note": "併正發泡錠一錠誤字"}
+{"start": 10.52, "pos": 64, "before": "護直接一", "from": "定", "to": "錠", "after": "到位。", "source": "dual_asr:breeze25+qwen4+audit", "note": "併正發泡錠一錠誤字"}
 {"start": 25.54, "pos": 51, "before": "生維他命", "from": "C加低價辛", "to": "C+D+鋅", "after": "，柳橙和", "source": "git:bc19257"}
 {"start": 25.54, "pos": 61, "before": "柳橙和黑", "from": "粗粒", "to": "醋栗", "after": "兩種口味", "source": "git:bc19257"}
 {"start": 50.52, "pos": 30, "before": "30錠三", "from": "合", "to": "盒", "after": "組。", "source": "git:bc19257"}
@@ -12,9 +18,17 @@
 {"start": 524.5, "pos": 2, "before": "就是", "from": "飛老鯉", "to": "肥佬黎", "after": "那時候被", "source": "git:bc19257"}
 {"start": 524.5, "pos": 24, "before": "人跑去炒", "from": "e", "to": "壹", "after": "電視嗎，", "source": "git:bc19257"}
 {"start": 524.5, "pos": 38, "before": "痴才去炒", "from": "e", "to": "壹", "after": "電視嗎", "source": "git:bc19257"}
+{"start": 529.72, "pos": 7, "before": "想要幫助", "from": "e", "to": "壹", "after": "電視，拜", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文[535.32]同樣出現「e電視」，對照聽寫明確為「壹電視」（Next TV），前文也提到炒壹電視。"}
+{"start": 532.38, "pos": 0, "before": "", "from": "市集", "to": "你去次級", "after": "市場炒他", "source": "dual_asr:breeze25+qwen4+audit", "note": "金融術語次級市場"}
+{"start": 564.76, "pos": 13, "before": "，用比較", "from": "細虐", "to": "戲謔", "after": "的方式說", "source": "dual_asr:breeze25+qwen4+audit", "note": "正戲謔保留謝囉普丁"}
 {"start": 1079.31, "pos": 31, "before": "個是豐達", "from": "克", "to": "科", "after": "，這兩家", "source": "qwen:qwen/qwen3.8-27b", "note": "豐達克→豐達科"}
+{"start": 1109.55, "pos": 31, "before": " MAX", "from": "挺肥", "to": "停飛", "after": "，因為他", "source": "dual_asr:breeze25+qwen4+audit", "note": "737 MAX停飛為航太新聞常見用語，語音與「挺肥」相近但原意明確"}
+{"start": 1109.55, "pos": 45, "before": "在做這個", "from": "Lip", "to": "LEAP", "after": " Eng", "source": "dual_asr:breeze25+qwen4+audit", "note": "CFM LEAP是波音737 MAX所用引擎型號，現行逐字稿誤聽"}
+{"start": 1191.79, "pos": 5, "before": "你說中國", "from": "在", "to": "這台", "after": "飛機是不", "source": "dual_asr:breeze25+qwen4+audit", "note": "「在」應為「這臺」，對照聽寫一致且語意才合理（指涉特定那架飛機）"}
 {"start": 1329.48, "pos": 12, "before": "什麼新興", "from": "錦", "to": "景", "after": "碩難點，", "source": "qwen:qwen/qwen3.8-27b", "note": "錦碩→景碩"}
 {"start": 1329.48, "pos": 10, "before": "家拉什麼", "from": "新", "to": "欣", "after": "興景碩難", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興; 錦碩→景碩"}
+{"start": 1334.96, "pos": 0, "before": "", "from": "藥", "to": "燿", "after": "華，他一", "source": "dual_asr:breeze25+qwen4+audit", "note": "正燿華並避跨段重複"}
+{"start": 1334.96, "pos": 29, "before": "發現說幹", "from": "", "to": "，你可能", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "正燿華並避跨段重複"}
 {"start": 1351.54, "pos": 11, "before": "三隻新興", "from": "錦", "to": "景", "after": "碩難點", "source": "qwen:qwen/qwen3.8-27b", "note": "錦碩→景碩"}
 {"start": 1351.54, "pos": 9, "before": "到這三隻", "from": "新", "to": "欣", "after": "興景碩難", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興; 錦碩→景碩"}
 {"start": 1449.96, "pos": 4, "before": "那一片是", "from": "星星", "to": "欣興", "after": "做的，是", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
@@ -26,11 +40,15 @@
 {"start": 1602.48, "pos": 52, "before": "華通聊到", "from": "奇蹟", "to": "啟碁", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
 {"start": 1614.86, "pos": 13, "before": "佔比，像", "from": "奇蹟", "to": "啟碁", "after": "可能就是", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
 {"start": 1712.88, "pos": 28, "before": "些人會看", "from": "劍頂，劍頂", "to": "健鼎，健鼎", "after": "就是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "劍頂→健鼎"}
+{"start": 1729.1, "pos": 28, "before": "會把他當", "from": "純", "to": "存", "after": "股看待，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「純股」語意不通，上下文與對照聽寫均為「存股」（被動持有、長期投資之意）"}
 {"start": 1735.36, "pos": 27, "before": "聊到的，", "from": "真", "to": "臻", "after": "鼎跟", "source": "qwen:qwen/qwen3.8-27b", "note": "真鼎→臻鼎"}
 {"start": 1744.82, "pos": 8, "before": "他列為是", "from": "瓶蓋", "to": "蘋概", "after": "股，就是", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1751.08, "pos": 0, "before": "", "from": "真", "to": "臻", "after": "鼎近期的", "source": "qwen:qwen/qwen3.8-27b", "note": "真鼎→臻鼎"}
 {"start": 1759.1, "pos": 18, "before": "ABF跟", "from": "新", "to": "欣", "after": "興景碩南", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興"}
+{"start": 1867.64, "pos": 0, "before": "", "from": "中", "to": "終", "after": "端的消費", "source": "dual_asr:breeze25+qwen4+audit", "note": "「中端」應為「終端」（end-use），且「高」與下段「高階的」重複，屬幻覺多餘文字。"}
+{"start": 1867.64, "pos": 8, "before": "費商品是", "from": "高", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「中端」應為「終端」（end-use），且「高」與下段「高階的」重複，屬幻覺多餘文字。"}
 {"start": 1925.0, "pos": 41, "before": "蛋寶寶，", "from": "秋口", "to": "Choco", "after": "每餐都有", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1978.32, "pos": 1, "before": "我", "from": "現", "to": "之前", "after": "在大學的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「之前在大學的時候」，且上下文語意（回憶過去）也支持此修正。"}
 {"start": 2163.16, "pos": 2, "before": "像是", "from": "SPYT", "to": "SPY、VT", "after": " QQQ", "source": "llm:qwen/qwen3.8-27b", "note": "SPYT→SPY、VT (ticker)"}
 {"start": 2456.31, "pos": 4, "before": "想知道像", "from": "艾", "to": "癌", "after": "大這樣子", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2461.13, "pos": 20, "before": "，最後祝", "from": "艾", "to": "癌", "after": "大立fl", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -39,4 +57,5 @@
 {"start": 2839.74, "pos": 15, "before": "五星吹吹", "from": "愛", "to": "癌", "after": "大你好盤", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2847.82, "pos": 16, "before": "操作請問", "from": "愛", "to": "癌", "after": "大通常做", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2858.24, "pos": 28, "before": "那不知道", "from": "愛", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2870.2, "pos": 20, "before": "給各位股", "from": "還有", "to": "癌友", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「股愛友」即「股癌友」（本節目聽眾暱稱），現行逐字稿漏了「癌」字。"}
 {"start": 2907.78, "pos": 15, "before": "成自己是", "from": "肇事", "to": "造市", "after": "商", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}

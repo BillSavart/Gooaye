@@ -21,6 +21,7 @@
 {"start": 1259.97, "pos": 12, "before": "大概12", "from": "萬", "to": " 塊", "after": "，", "source": "git:bc19257"}
 {"start": 1320.31, "pos": 0, "before": "", "from": "Macon", "to": "Ackman", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Macon→Ackman (company)"}
 {"start": 1331.19, "pos": 0, "before": "", "from": "Hylian", "to": "Hyliion", "after": "是有被成", "source": "qwen:qwen/qwen3.8-27b", "note": "Hylian→Hyliion"}
+{"start": 1350.79, "pos": 0, "before": "", "from": "但是", "to": "反正總之", "after": "我一直要", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「反正總之」而非「但是」，且語意更通順銜接上下文。"}
 {"start": 1361.97, "pos": 0, "before": "", "from": "Hylian", "to": "Hyliion", "after": "的關鍵技", "source": "qwen:qwen/qwen3.8-27b", "note": "Hylian→Hyliion"}
 {"start": 1413.87, "pos": 7, "before": "na還幫", "from": "Hylian", "to": "Hyliion", "after": "的全動力", "source": "qwen:qwen/qwen3.8-27b", "note": "Hylian→Hyliion"}
 {"start": 1425.73, "pos": 11, "before": "非常瞭解", "from": "Hylian", "to": "Hyliion", "after": "的混合動", "source": "qwen:qwen/qwen3.8-27b", "note": "Hylian→Hyliion"}
@@ -35,6 +36,7 @@
 {"start": 1620.21, "pos": 1, "before": "是", "from": "古籍", "to": "車庫搖滾", "after": "樂團，", "source": "git:bc19257"}
 {"start": 1921.68, "pos": 2, "before": "他說", "from": "古埃", "to": "股癌", "after": "大人你好", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1940.5, "pos": 22, "before": "業的年資", "from": "掛", "to": "括", "after": "號僅兩年", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2117.6, "pos": 0, "before": "", "from": "好像是comprador,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "幻覺句，對照聽寫無此段且與前後文語意重複"}
 {"start": 2169.66, "pos": 2, "before": "聽到", "from": "古來", "to": "股癌", "after": "在QA回", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2197.98, "pos": 3, "before": "想不到", "from": "挨", "to": "癌", "after": "大也愛p", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2381.76, "pos": 2, "before": "就是", "from": "FTCSTD", "to": "FT 、CS 、TD", "after": ",", "source": "git:bc19257"}

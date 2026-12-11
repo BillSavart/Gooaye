@@ -1,3 +1,4 @@
+{"start": 85.78, "pos": 7, "before": "根本就沒", "from": "辦法", "to": "有準備好，就莫名其妙變成爸媽", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處為「根本就沒有準備好就莫名其妙變成爸媽」，現行逐字稿漏掉了「有準備好」與「就莫名其妙變成爸媽」，造成語意不完整且與前後文銜接斷裂。"}
 {"start": 544.67, "pos": 5, "before": "知道在網", "from": "絡", "to": "路", "after": "上你一定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 737.41, "pos": 0, "before": "", "from": "所以其實在這個時代，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1344.88, "pos": 5, "before": "覺得那個", "from": "古板有一個TES520", "to": "股板 test520", "after": ",", "source": "git:bc19257"}
@@ -25,6 +26,7 @@
 {"start": 2738.61, "pos": 23, "before": "你的股票", "from": "值壓", "to": "質押", "after": "的一個利", "source": "git:bc19257"}
 {"start": 2755.46, "pos": 9, "before": "一點可能", "from": "00675、00685", "to": "00675L、00685L", "after": "之類的，", "source": "git:bc19257"}
 {"start": 2783.36, "pos": 4, "before": "他說高雄", "from": "名城", "to": "明誠", "after": "中學教數", "source": "git:bc19257"}
+{"start": 2803.24, "pos": 2, "before": "謝謝", "from": "阿一", "to": "癌", "after": "大，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為謝謝癌大"}
 {"start": 2803.84, "pos": 6, "before": "這位高雄", "from": "名城", "to": "明誠", "after": "中學教數", "source": "git:bc19257"}
 {"start": 2872.24, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號小妹我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2898.06, "pos": 5, "before": "一下那個", "from": "conor o'brien", "to": "Conan O'Brien", "after": "他跟他的", "source": "git:bc19257"}

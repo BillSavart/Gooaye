@@ -3,6 +3,8 @@
 {"start": 390.23, "pos": 119, "before": "就是聲望", "from": "Agra", "to": "Agora", "after": "，因為很", "source": "qwen:qwen/qwen3.8-27b", "note": "Agra→Agora"}
 {"start": 457.93, "pos": 20, "before": "要買聲網", "from": "Agra", "to": "Agora", "after": " API", "source": "qwen:qwen/qwen3.8-27b", "note": "Agra→Agora"}
 {"start": 480.19, "pos": 28, "before": "新創或說", "from": "Spec", "to": "SPAC", "after": ",IPO", "source": "qwen:qwen/qwen3.8-27b", "note": "Spec→SPAC"}
+{"start": 942.28, "pos": 52, "before": "大家說是", "from": "時尚", "to": "史上", "after": "最成功的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「時尚」為「歷史」之誤聽，語意與上下文完全吻合。"}
+{"start": 1061.76, "pos": 24, "before": ".5億元", "from": "賣", "to": "買", "after": "了You", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為Google花16.5億「買」YouTube，非「賣」。"}
 {"start": 1338.42, "pos": 2, "before": "他的", "from": "Code", "to": "Call", "after": "是賣在2", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1348.22, "pos": 7, "before": "賣了一個", "from": "Code", "to": "Call", "after": "在205", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1384.26, "pos": 18, "before": "賣出去的", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
@@ -14,8 +16,10 @@
 {"start": 1657.52, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以持", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1670.1, "pos": 5, "before": "星推恭喜", "from": "愛", "to": "癌", "after": "大成為老", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1673.36, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大對於博", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1685.98, "pos": 4, "before": "我也是有", "from": "疊", "to": "跌", "after": "了就分批", "source": "dual_asr:breeze25+qwen4+audit", "note": "疊了應為跌了非第二"}
 {"start": 1700.0, "pos": 2, "before": "請示", "from": "愛", "to": "癌", "after": "大如果遇", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1803.65, "pos": 5, "before": "去看一下", "from": "和聲", "to": "禾伸", "after": "堂", "source": "qwen:qwen/qwen3.8-27b", "note": "和聲堂→禾伸堂"}
+{"start": 1820.73, "pos": 0, "before": "", "from": "比貝爾艾克曼", "to": "Bill Ackman", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為 Bill Ekman，實指对冲基金經理人 Bill Ackman（比爾·阿克曼），現行逐字稿「比貝爾艾克曼」為明顯誤聽。"}
 {"start": 1878.01, "pos": 3, "before": "吹一吹", "from": "掛", "to": "括", "after": "號恭喜準", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1901.69, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號養天大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2064.24, "pos": 3, "before": "最後請", "from": "來", "to": "癌", "after": "大幫我跟", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

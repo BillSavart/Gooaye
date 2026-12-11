@@ -15,8 +15,10 @@
 {"start": 1637.07, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大學的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1651.85, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1655.27, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1993.11, "pos": 2, "before": "所以", "from": "現在", "to": "其實那個", "after": "時間調配", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「所以其實那個時間調配」，現行逐字稿漏了「其實那個」且「現在」與原音不符。"}
 {"start": 2007.89, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大隊菜雞", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2011.57, "pos": 2, "before": "請問", "from": "來", "to": "癌", "after": "大會不會", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2054.47, "pos": 0, "before": "", "from": "她", "to": "有人", "after": "問她問題", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就有人問他問題說」，上下文是限動留言提問，非她自己問自己。"}
 {"start": 2161.45, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2309.73, "pos": 3, "before": "或是買", "from": "Rorstown", "to": "Lordstown Motors", "after": ",", "source": "git:bc19257"}
 {"start": 2350.93, "pos": 13, "before": "cid ", "from": "Motor", "to": "Motors", "after": ",", "source": "git:bc19257"}

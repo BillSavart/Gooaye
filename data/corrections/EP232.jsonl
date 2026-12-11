@@ -1,5 +1,9 @@
+{"start": 50.66, "pos": 201, "before": "入我們的", "from": "資訊欄，就能買到這款飛機杯。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "[80.66]段首已有「折扣碼大寫的GOOAYE」，[50.66]段末的「資訊欄，就能買到這款飛機杯」為幻覺；對照聽寫此處語音直接銜接到下一段的折扣碼說明。"}
+{"start": 327.49, "pos": 8, "before": "就是可能", "from": "覺得", "to": "舉例來", "after": "說你走在", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「舉例來說」，現行逐字稿漏譯。"}
 {"start": 773.53, "pos": 0, "before": "", "from": "汗汛", "to": "撼訊", "after": "，", "source": "git:bc19257"}
+{"start": 981.19, "pos": 5, "before": "為他們要", "from": "給", "to": "跟", "after": "你收錢，", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為「跟（向）你收錢」，非「給」你收錢。"}
 {"start": 1019.11, "pos": 7, "before": "這些人去", "from": "報測試", "to": "抱特斯拉", "after": "應該受不", "source": "git:bc19257"}
+{"start": 1079.43, "pos": 4, "before": "可能會賣", "from": "掉", "to": "不好", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意上『賣掉』不通，對照聽寫為『賣不好』且與上下文一致"}
 {"start": 1172.61, "pos": 2, "before": "就是", "from": "飛瓶", "to": "非蘋", "after": "跟蘋果都", "source": "git:bc19257"}
 {"start": 1172.61, "pos": 11, "before": "都有一個", "from": "Meetings", "to": " miss", "after": ",", "source": "git:bc19257"}
 {"start": 1182.49, "pos": 8, "before": "一些在做", "from": "攝", "to": "射", "after": "頻元件做", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
@@ -17,6 +21,7 @@
 {"start": 2046.75, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號固定利", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2053.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號等於以", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2116.83, "pos": 8, "before": "AOR、", "from": "AOMLK", "to": "AOM、AOK", "after": ",", "source": "review", "note": "tier1c: iShares allocation ETFs"}
+{"start": 2133.38, "pos": 4, "before": "因為現金", "from": "有點", "to": "流也很", "after": "強，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「現金有點強」語意不通，對照聽寫為「現金流也很強」，符合上下文討論本金大、現金流強的投資人。"}
 {"start": 2205.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號IRR", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2221.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2348.78, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大安安小", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

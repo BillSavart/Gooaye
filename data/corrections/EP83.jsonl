@@ -1,9 +1,11 @@
 {"start": 124.77, "pos": 1, "before": "那", "from": "骨骸", "to": "股癌", "after": "專屬的2", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 154.45, "pos": 1, "before": "那", "from": "骨骸", "to": "股癌", "after": "專屬又會", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 167.21, "pos": 1, "before": "那", "from": "骨骸", "to": "股癌", "after": "的專屬賣", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 286.59, "pos": 7, "before": "80那個", "from": "40茶盒", "to": "事實查核", "after": "其實有引", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「事實查核」，語音一致；後文提及 Just Kidding 錄了一集回應 fact-checking 相關話題，上下文吻合。Whisper 將「事實查"}
 {"start": 316.79, "pos": 4, "before": "那他也是", "from": "Cofax", "to": "Cofacts", "after": "真的假的", "source": "git:bc19257"}
 {"start": 316.79, "pos": 15, "before": "真的假的", "from": "40茶盒", "to": "事實查核", "after": "平台的一", "source": "git:bc19257"}
 {"start": 470.05, "pos": 0, "before": "", "from": "Pointer", "to": "Poynter", "after": "底下的I", "source": "git:bc19257"}
+{"start": 755.53, "pos": 6, "before": "然就懶叫", "from": "你", "to": "捏", "after": "下去買啦", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為懶叫捏下去"}
 {"start": 1155.77, "pos": 1, "before": "像", "from": "連結", "to": "李連杰", "after": "裡面，", "source": "git:bc19257"}
 {"start": 1156.75, "pos": 0, "before": "", "from": "連結", "to": "李連杰", "after": "這樣的無", "source": "git:bc19257"}
 {"start": 1312.27, "pos": 1, "before": "裡", "from": "麵", "to": "面", "after": "包含的第", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -33,6 +35,7 @@
 {"start": 1939.36, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好; 他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 1952.28, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是否有推", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2019.66, "pos": 2, "before": "信仰", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2091.58, "pos": 0, "before": "", "from": "會嚇", "to": "就可以釣", "after": "到很多人", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為釣到非笑到"}
 {"start": 2111.72, "pos": 3, "before": "老師對", "from": "賬", "to": "帳", "after": "單先借我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2205.34, "pos": 5, "before": "沒有玩過", "from": "辟邪", "to": "碧血狂殺", "after": "2,", "source": "llm:qwen/qwen3.8-27b", "note": "辟邪2→碧血狂殺2 (proper_noun)"}
 {"start": 2283.96, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大剛出社", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

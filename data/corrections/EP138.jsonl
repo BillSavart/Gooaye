@@ -1,9 +1,12 @@
 {"start": 77.63, "pos": 7, "before": "別提供給", "from": "國外", "to": "股癌", "after": "聽眾一個", "source": "git:bc19257"}
 {"start": 175.57, "pos": 13, "before": "大家推薦", "from": "瘦", "to": "Soul", "after": "這一部嘛", "source": "llm:qwen/qwen3.8-27b", "note": "瘦→Soul (proper_noun)"}
+{"start": 262.76, "pos": 16, "before": "下說你有", "from": "", "to": "沒有", "after": "什麼蛀牙", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫「沙小」即「三小」（髒話），現行逐字稿誤聽為「傷」；且漏掉「有沒有」的問句結構。依規則不刪改髒話，還原為正確語句。"}
+{"start": 262.76, "pos": 22, "before": "什麼蛀牙", "from": "傷", "to": "三小的", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫「沙小」即「三小」（髒話），現行逐字稿誤聽為「傷」；且漏掉「有沒有」的問句結構。依規則不刪改髒話，還原為正確語句。"}
 {"start": 316.98, "pos": 15, "before": "長股嘛，", "from": "SARS", "to": "SaaS", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 800.29, "pos": 5, "before": "方說像康", "from": "有", "to": "友", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 801.27, "pos": 5, "before": "方說像世", "from": "新", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 1034.41, "pos": 3, "before": "你去買", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
+{"start": 1553.48, "pos": 0, "before": "", "from": "或者", "to": "是", "after": "什麼，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「是什麼」，語音相近且文意更合理"}
 {"start": 1639.08, "pos": 2, "before": "選的", "from": "立即點", "to": "力積電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "立即點→力積電"}
 {"start": 1651.8, "pos": 4, "before": "所以想問", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1698.28, "pos": 2, "before": "因為", "from": "立即點", "to": "力積電", "after": "之前也不", "source": "qwen:qwen/qwen3.8-27b", "note": "立即點→力積電"}

@@ -1,3 +1,6 @@
+{"start": 78.17, "pos": 0, "before": "", "from": "GOAYE", "to": "你只要輸入我們的折扣碼GOOAYE", "after": "小寫L.", "source": "dual_asr:breeze25+qwen4+audit", "note": "修GOOAYE與品牌拼法"}
+{"start": 78.17, "pos": 19, "before": "YE小寫", "from": "L.Erikson", "to": "，L.Erickson", "after": "官網全管", "source": "dual_asr:breeze25+qwen4+audit", "note": "修GOOAYE與品牌拼法"}
+{"start": 78.17, "pos": 33, "before": "n官網全", "from": "管", "to": "館", "after": "的正價商", "source": "dual_asr:breeze25+qwen4+audit", "note": "修GOOAYE與品牌拼法"}
 {"start": 446.76, "pos": 2, "before": "這個", "from": "蓬勃的", "to": "彭博", "after": "分析師E", "source": "git:bc19257"}
 {"start": 446.76, "pos": 7, "before": "博分析師", "from": "", "to": " ", "after": "Eric", "source": "git:bc19257"}
 {"start": 446.76, "pos": 13, "before": "ric ", "from": "Bolchens", "to": "Balchunas", "after": "講說，", "source": "git:bc19257"}
@@ -14,15 +17,19 @@
 {"start": 751.32, "pos": 4, "before": "還記得聯", "from": "永", "to": "詠", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "聯永→聯詠"}
 {"start": 757.08, "pos": 5, "before": "我身邊法", "from": "輪", "to": "人", "after": "圈的朋友", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 759.16, "pos": 2, "before": "幹聯", "from": "永", "to": "詠", "after": "三百塊是", "source": "git:bc19257"}
+{"start": 921.67, "pos": 2, "before": "那我", "from": "再往前", "to": "知道有些人會", "after": "講說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與前後文一致：此處語意為「有些人會講說買了之後假設要繼續下去就倒掉怎麼辦」，現行逐字稿「再往前講說」明顯聽錯。"}
 {"start": 1035.11, "pos": 2, "before": "這個", "from": "Bauer", "to": "Powell", "after": "他們沒有", "source": "git:bc19257"}
 {"start": 1046.71, "pos": 6, "before": "最喜歡講", "from": "事務日事務", "to": "四巫日四巫", "after": "日，", "source": "qwen:qwen/qwen3.8-27b", "note": "事務日→四巫日"}
 {"start": 1049.57, "pos": 5, "before": "多人講說", "from": "事務", "to": "四巫", "after": "日就一定", "source": "qwen:qwen/qwen3.8-27b", "note": "事務日→四巫日"}
 {"start": 1052.19, "pos": 7, "before": "什麼不在", "from": "事務", "to": "四巫", "after": "日前，", "source": "git:bc19257"}
 {"start": 1053.37, "pos": 3, "before": "你覺得", "from": "事務", "to": "四巫", "after": "日一定會", "source": "git:bc19257"}
 {"start": 1054.73, "pos": 6, "before": "幹嘛不在", "from": "事務", "to": "四巫", "after": "日前嘛，", "source": "git:bc19257"}
+{"start": 1516.27, "pos": 5, "before": "常跟你講", "from": "這個", "to": "的就是", "after": "他媽的仙", "source": "dual_asr:breeze25+qwen4+audit", "note": "「仙靈雞湯」應為「心靈雞湯」（常見成語）；「這個」對照聽寫為「就是」。"}
+{"start": 1516.27, "pos": 11, "before": "是他媽的", "from": "仙", "to": "心", "after": "靈雞湯嘛", "source": "dual_asr:breeze25+qwen4+audit", "note": "「仙靈雞湯」應為「心靈雞湯」（常見成語）；「這個」對照聽寫為「就是」。"}
 {"start": 1523.51, "pos": 5, "before": "以像是黃", "from": "禎", "to": "崢", "after": "這樣子的", "source": "git:bc19257"}
 {"start": 1527.11, "pos": 2, "before": "然後", "from": "肌瘤勇推", "to": "急流勇退", "after": "我覺得是", "source": "git:bc19257"}
 {"start": 1671.03, "pos": 4, "before": "VTI、", "from": "VO", "to": "VOO", "after": "、SPY", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
+{"start": 1925.25, "pos": 1, "before": "我", "from": "在", "to": "是還", "after": "蠻期待的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我是還蠻期待的啦」，現行逐字稿「我在」明顯聽錯。"}
 {"start": 1994.04, "pos": 4, "before": "然後就是", "from": "肇事", "to": "造市", "after": "商也不一", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 2145.11, "pos": 2, "before": "覺得", "from": "來", "to": "癌", "after": "大改名鮭", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2149.41, "pos": 2, "before": "請問", "from": "來", "to": "癌", "after": "大上一集", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -1,6 +1,11 @@
 {"start": 79.08, "pos": 18, "before": "會去宏達", "from": "店", "to": "電", "after": "體驗一下", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}
 {"start": 87.76, "pos": 0, "before": "", "from": "B-Day相關的內容可以在bday.com找到", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 211.7, "pos": 10, "before": "多塊跌到", "from": "現在", "to": "他媽的", "after": "30幾塊", "source": "dual_asr:breeze25+qwen4+audit", "note": "下媽的為他媽的誤聽"}
 {"start": 266.91, "pos": 3, "before": "有一點", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:bc19257"}
+{"start": 480.45, "pos": 2, "before": "然後", "from": "聚合", "to": "俱樂", "after": "部裡面都", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為俱樂部非聚龍盤"}
+{"start": 480.45, "pos": 11, "before": "都是很屌", "from": "", "to": "的", "after": "人", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為俱樂部非聚龍盤"}
+{"start": 654.85, "pos": 16, "before": "然後獲得", "from": "AlphaDig", "to": "Alpha Leak", "after": "這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "同集術語Alpha Leak"}
+{"start": 680.45, "pos": 0, "before": "", "from": "GISO", "to": "舉例來說", "after": "他們說", "source": "dual_asr:breeze25+qwen4+audit", "note": "「GISO」為語音辨識錯誤，對照聽寫明確顯示原音為「舉例來說」。"}
 {"start": 749.63, "pos": 8, "before": "界的被動", "from": "原", "to": "元", "after": "件股", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 752.01, "pos": 0, "before": "", "from": "Pastic", "to": "Passive", "after": " Com", "source": "review", "note": "tier1c: Passive Components"}
 {"start": 757.25, "pos": 3, "before": "美國的", "from": "Vishoy", "to": "Vishay", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Vishoy→Vishay"}
@@ -15,6 +20,7 @@
 {"start": 800.51, "pos": 0, "before": "", "from": "搬", "to": "板", "after": "卡廠就稍", "source": "qwen:qwen/qwen3.8-27b", "note": "搬卡→板卡; 搬卡廠→板卡廠"}
 {"start": 805.83, "pos": 7, "before": "能台灣的", "from": "搬", "to": "板", "after": "卡廠", "source": "qwen:qwen/qwen3.8-27b", "note": "搬卡→板卡; 搬卡廠→板卡廠"}
 {"start": 814.13, "pos": 3, "before": "那被動", "from": "原", "to": "元", "after": "件廠也是", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
+{"start": 834.07, "pos": 6, "before": "當大家在", "from": "Walk", "to": "Work", "after": " Fro", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為居家辦公換機潮，原音應為 work from home，Whisper 誤聽為 Walk From Home。"}
 {"start": 898.16, "pos": 4, "before": "因為根據", "from": "Tranforce", "to": "TrendForce", "after": "的調查", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranforce→TrendForce; Tranforce的→TrendForce的"}
 {"start": 910.04, "pos": 0, "before": "", "from": "春", "to": "村", "after": "田減產一", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 980.68, "pos": 9, "before": "邊是毫米", "from": "坡", "to": "波", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "毫米坡→毫米波 (term)"}
@@ -22,10 +28,12 @@
 {"start": 985.38, "pos": 10, "before": "去壓毫米", "from": "坡", "to": "波", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "毫米坡→毫米波 (term)"}
 {"start": 1025.2, "pos": 9, "before": "4G變成", "from": "WGHZ", "to": "Sub-6GHz", "after": "的5G的", "source": "llm:qwen/qwen3.8-27b", "note": "WGHZ→Sub-6GHz (term)"}
 {"start": 1038.84, "pos": 0, "before": "", "from": "電動原", "to": "被動元", "after": "件的東西", "source": "llm:qwen/qwen3.8-27b", "note": "電動原件→被動元件 (term)"}
+{"start": 1115.91, "pos": 0, "before": "", "from": "千年", "to": "錢也", "after": "越來越多", "source": "dual_asr:breeze25+qwen4+audit", "note": "「千年」為「錢也」之誤聽，上下文談績效與資金增長。"}
 {"start": 1267.35, "pos": 5, "before": "像是恩智", "from": "普", "to": "浦", "after": " 硬飛靈", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1267.35, "pos": 7, "before": "恩智浦 ", "from": "硬飛靈", "to": "英飛凌", "after": " 瑞薩", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦; 硬飛靈→英飛凌"}
 {"start": 1281.01, "pos": 7, "before": "0幾%的", "from": "一人一人", "to": "year-on-year", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "一人一人→year-on-year"}
 {"start": 1515.51, "pos": 0, "before": "", "from": "大概是這樣子", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1521.27, "pos": 6, "before": "在修正庫", "from": "車", "to": "存", "after": "嘛", "source": "dual_asr:breeze25+qwen4+audit", "note": "「庫車」為「庫存」的誤聽，上下文談的是被動元件去庫存循環。"}
 {"start": 1601.23, "pos": 7, "before": "小弟說要", "from": "挨", "to": "癌", "after": "大的影響", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1613.85, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大助挨大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1613.85, "pos": 5, "before": "謝癌大助", "from": "挨", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -33,11 +41,15 @@
 {"start": 1629.37, "pos": 13, "before": "你那個對", "from": "賬", "to": "帳", "after": "單匯出", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2123.46, "pos": 1, "before": "那", "from": "Aida", "to": "癌大", "after": "你好聽了", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2135.52, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2340.88, "pos": 4, "before": "因為你是", "from": "歐陰", "to": "all in", "after": "嘛", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"歐陰\"為 \"all in\" 誤聽"}
 {"start": 2593.67, "pos": 1, "before": "中", "from": "壘", "to": "磊", "after": "臺陽的狀", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 2593.67, "pos": 2, "before": "中磊", "from": "臺陽", "to": "台揚", "after": "的狀況都", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊; 臺陽→台揚"}
+{"start": 2598.65, "pos": 11, "before": "分享一下", "from": "OPENRAND", "to": "Open RAN", "after": "的一些看", "source": "dual_asr:breeze25+qwen4+audit", "note": "Open RAN 為網通領域標準術語（開放式無線接取網路），Whisper 誤連為 OPENRAND，對照聽寫 openRAM 亦為近似音讀。"}
 {"start": 2615.93, "pos": 12, "before": "自己在跟", "from": "肇事", "to": "造市", "after": "商對幹", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
+{"start": 2628.73, "pos": 11, "before": "丟在我們", "from": "這些", "to": "自己的", "after": "群組裡面", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「自己的群組」，語意更合理（與前面Telegram群組呼應）"}
 {"start": 2643.45, "pos": 1, "before": "中", "from": "壘", "to": "磊", "after": "然後臺陽", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 2643.45, "pos": 4, "before": "中磊然後", "from": "臺陽", "to": "台揚", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊; 臺陽→台揚"}
 {"start": 2667.93, "pos": 2, "before": "因為", "from": "臺陽", "to": "台揚", "after": "我知道是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺陽→台揚"}
 {"start": 2675.13, "pos": 0, "before": "", "from": "臺陽", "to": "台揚", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "臺陽→台揚"}
 {"start": 2696.75, "pos": 5, "before": "我知道是", "from": "臺陽", "to": "台揚", "after": "是很多人", "source": "qwen:qwen/qwen3.8-27b", "note": "臺陽→台揚"}
+{"start": 2728.85, "pos": 3, "before": "好那這", "from": "期影片", "to": "集我們先聊", "after": "到這邊就", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這集我們先聊到這邊」，現行逐字稿「這期影片到這邊」明顯聽錯。"}

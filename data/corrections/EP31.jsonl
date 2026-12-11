@@ -4,6 +4,7 @@
 {"start": 61.78, "pos": 18, "before": "歡迎去找", "from": "棉", "to": "眠", "after": "豆腐，使", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 66.48, "pos": 3, "before": "我覺得", "from": "棉", "to": "眠", "after": "豆腐有趣", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 510.54, "pos": 14, "before": "是台灣的", "from": "0067和00642", "to": "00672L和00642U", "after": "一樣，", "source": "llm:qwen/qwen3.8-27b", "note": "0067→00672L (ticker); 00642→00642U (ticker)"}
+{"start": 809.58, "pos": 4, "before": "不然那種", "from": "", "to": "他媽", "after": "要上班不", "source": "dual_asr:breeze25+qwen4+audit", "note": "補他媽並保留要上班"}
 {"start": 820.2, "pos": 0, "before": "", "from": "他本來兩萬五，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 938.84, "pos": 4, "before": "那時候藍", "from": "營", "to": "洞", "after": "，", "source": "git:bc19257"}
 {"start": 1290.27, "pos": 3, "before": "華碩、", "from": "人", "to": "仁", "after": "寶、明基", "source": "qwen:qwen/qwen3.8-27b", "note": "人寶→仁寶"}
@@ -11,6 +12,7 @@
 {"start": 1311.55, "pos": 2, "before": "廣達", "from": "合作、鴻基", "to": "和碩、宏碁", "after": "、緯創、", "source": "git:bc19257"}
 {"start": 1311.55, "pos": 11, "before": "、緯創、", "from": "音樂", "to": "英業", "after": "達，", "source": "git:bc19257"}
 {"start": 1314.93, "pos": 10, "before": "、鴻海、", "from": "人", "to": "仁", "after": "寶、緯創", "source": "qwen:qwen/qwen3.8-27b", "note": "人寶→仁寶"}
+{"start": 1417.11, "pos": 7, "before": "多人讀商", "from": "館", "to": "管", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「商館」為「商管」（商業管理）之誤聽，前後文皆在討論商管相關話題。"}
 {"start": 1528.57, "pos": 5, "before": "請問今年", "from": "男子店", "to": "楠梓電", "after": "有一位純", "source": "git:bc19257"}
 {"start": 1550.33, "pos": 4, "before": "如果你有", "from": "男子店", "to": "楠梓電", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "男子店→楠梓電"}
 {"start": 1594.47, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "粉五星必", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -33,3 +35,4 @@
 {"start": 2146.25, "pos": 6, "before": "買那個潤", "from": "太泉", "to": "泰全", "after": "，", "source": "git:bc19257"}
 {"start": 2147.35, "pos": 1, "before": "潤", "from": "太鑫", "to": "泰新", "after": "，", "source": "git:bc19257"}
 {"start": 2229.37, "pos": 3, "before": "不投資", "from": "一年良", "to": "尹衍樑", "after": "的東西，", "source": "git:bc19257"}
+{"start": 2235.87, "pos": 14, "before": "gram", "from": "", "to": "社團", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確有「社團」二字，現行逐字稿漏掉"}

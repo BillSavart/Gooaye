@@ -1,3 +1,4 @@
+{"start": 149.96, "pos": 0, "before": "", "from": "對", "to": "就是屬", "after": "於那一種", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示原文為「就是屬於那一種就通殺啦」，現行逐字稿漏掉「就是屬於」且誤將「就是」聽為「對於」。"}
 {"start": 304.52, "pos": 9, "before": "一下中美", "from": "金", "to": "晶", "after": "跟環球金", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶; 環球金→環球晶"}
 {"start": 304.52, "pos": 13, "before": "晶跟環球", "from": "金", "to": "晶", "after": "的老闆徐", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶; 環球金→環球晶"}
 {"start": 313.68, "pos": 4, "before": "她說環球", "from": "金", "to": "晶", "after": "的訂單會", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
@@ -10,6 +11,7 @@
 {"start": 776.02, "pos": 0, "before": "", "from": "立", "to": "麗", "after": "臺什麼都", "source": "git:bc19257"}
 {"start": 819.08, "pos": 6, "before": "之前的海", "from": "韻", "to": "運", "after": "就是形成", "source": "git:bc19257"}
 {"start": 874.58, "pos": 5, "before": "例來說像", "from": "東", "to": "冬", "after": "海集團S", "source": "qwen:qwen/qwen3.8-27b", "note": "東海集團→冬海集團"}
+{"start": 893.72, "pos": 0, "before": "", "from": "然後你沒", "to": "你不一定", "after": "有使用槓", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「你不一定有使用槓桿」，現行逐字稿漏聽「不一定有」且多了「然後」。"}
 {"start": 955.06, "pos": 9, "before": "斯達克巨", "from": "星", "to": "鯨", "after": "事件，", "source": "git:bc19257"}
 {"start": 1101.3, "pos": 7, "before": "are跟", "from": "CrossTry", "to": "CrowdStrike", "after": "我自己在", "source": "git:bc19257"}
 {"start": 1118.5, "pos": 0, "before": "", "from": "SARS", "to": "SaaS", "after": "的話就是", "source": "git:bc19257"}
@@ -21,6 +23,8 @@
 {"start": 1658.33, "pos": 2, "before": "想聽", "from": "愛", "to": "癌", "after": "大的理性", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1662.85, "pos": 3, "before": "另外祝", "from": "愛", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1798.2, "pos": 16, "before": "像那什麼", "from": "祖父", "to": "主婦", "after": "聯盟跟你", "source": "llm:qwen/qwen3.8-27b", "note": "祖父聯盟→主婦聯盟 (proper_noun)"}
+{"start": 1816.52, "pos": 4, "before": "我們都試", "from": "試看", "to": "著往那個方向去走", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原完整語句「我們都試著往那個方向去走」，現行逐字稿明顯漏句。"}
+{"start": 1873.24, "pos": 9, "before": "麼蔡政府", "from": "那邊", "to": "的能源", "after": "政策是怎", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「蔡政府的能源政策」，現行逐字稿漏掉「能源」且「那边」有誤。"}
 {"start": 1908.48, "pos": 1, "before": "那", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1916.02, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號虧損6", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1951.4, "pos": 22, "before": "讓我聽到", "from": "艾", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

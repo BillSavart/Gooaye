@@ -4,11 +4,14 @@
 {"start": 108.99, "pos": 11, "before": "大家的是", "from": "竹尾", "to": "主委", "after": "菜雞組合", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 114.81, "pos": 10, "before": "的還送你", "from": "古來", "to": "股癌", "after": "的細棗土", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 489.95, "pos": 3, "before": "他就是", "from": "隻", "to": "只", "after": "會漲不會", "source": "git:bc19257"}
+{"start": 544.39, "pos": 2, "before": "沒有", "from": "走過", "to": "著墨", "after": "很多，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為著墨非折磨"}
+{"start": 545.21, "pos": 3, "before": "就專心", "from": "帶著", "to": "當一個", "after": "果粉，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「當一個」被誤聽為「帶著」。"}
 {"start": 603.15, "pos": 3, "before": "應該是", "from": "宏", "to": "鴻", "after": "準做的吧", "source": "qwen:qwen/qwen3.8-27b", "note": "宏準→鴻準"}
 {"start": 618.87, "pos": 2, "before": "其實", "from": "憑", "to": "蘋", "after": "概股你都", "source": "qwen:qwen/qwen3.8-27b", "note": "憑概股→蘋概股"}
 {"start": 632.83, "pos": 9, "before": "hone", "from": "的租源", "to": " 的諸元", "after": "，", "source": "git:bc19257"}
 {"start": 680.17, "pos": 5, "before": "像之前在", "from": "古來", "to": "股癌", "after": "就有跟大", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 904.13, "pos": 6, "before": "一次的跟", "from": "CRA", "to": "希拉蕊  ", "after": "的選舉呢", "source": "git:bc19257"}
+{"start": 1213.33, "pos": 5, "before": "是我覺得", "from": "這", "to": "幹那個真的", "after": "是很好笑", "source": "dual_asr:breeze25+qwen4+audit", "note": "乾應為幹"}
 {"start": 1316.23, "pos": 29, "before": "goda", "from": "跟Bukit", "to": " 跟 Booking", "after": ",", "source": "git:bc19257"}
 {"start": 1349.39, "pos": 6, "before": "看中國會", "from": "議", "to": "", "after": "，", "source": "git:bc19257"}
 {"start": 1529.89, "pos": 0, "before": "", "from": "可能未來就會變成有兩套系統，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -28,15 +31,22 @@
 {"start": 1931.24, "pos": 11, "before": "一直都是", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 1952.04, "pos": 2, "before": "那下", "from": "有理所", "to": "好離手", "after": "，", "source": "review", "note": "成語「下好離手」"}
 {"start": 1985.5, "pos": 21, "before": "說是那個", "from": "Archive", "to": "Arcade", "after": " Fir", "source": "git:bc19257"}
+{"start": 1995.5, "pos": 0, "before": "", "from": "Archive", "to": "Arcade", "after": " Fir", "source": "dual_asr:breeze25+qwen4+audit", "note": "樂隊名應為 Arcade Fire"}
 {"start": 2001.84, "pos": 4, "before": "反正那個", "from": "Water Meaty", "to": "Walter Mitty", "after": "突然決定", "source": "git:bc19257"}
 {"start": 2004.22, "pos": 28, "before": "Wake", "from": "", "to": " Up", "after": "嗎，", "source": "git:bc19257"}
+{"start": 2004.22, "pos": 11, "before": "不就放了", "from": "Archive", "to": "Arcade", "after": " Fir", "source": "dual_asr:breeze25+qwen4+audit", "note": "樂隊名應為 Arcade Fire"}
+{"start": 2012.04, "pos": 10, "before": "相信他的", "from": "難", "to": "能", "after": "見度應該", "source": "dual_asr:breeze25+qwen4+audit", "note": "「難見度」應為「能見度」（名氣/曝光度）"}
+{"start": 2015.74, "pos": 2, "before": "而且", "from": "Archive", "to": "Arcade", "after": " Fir", "source": "dual_asr:breeze25+qwen4+audit", "note": "樂隊名應為 Arcade Fire"}
+{"start": 2028.62, "pos": 0, "before": "", "from": "Archive", "to": "Arcade", "after": " Fir", "source": "dual_asr:breeze25+qwen4+audit", "note": "樂團名應為 Arcade Fire（加拿大獨立搖滾樂團），非 Archive Fire。前文 [2015.74] 的「Archive Fire」同樣有誤，但不在"}
 {"start": 2048.32, "pos": 5, "before": "於等於說", "from": "艾", "to": "癌", "after": "大真的講", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2064.42, "pos": 9, "before": "說聽你講", "from": "說", "to": "的時候", "after": "反而很想", "source": "dual_asr:breeze25+qwen4+audit", "note": "去跨段重複僅修語句"}
 {"start": 2172.33, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大對於蔡", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2182.37, "pos": 8, "before": "會錄製康", "from": "有", "to": "友", "after": "的後續解", "source": "git:bc19257"}
 {"start": 2182.37, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大可能會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2187.07, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大對於會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2193.89, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大讚嘆愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2193.89, "pos": 6, "before": "癌大讚嘆", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2206.19, "pos": 0, "before": "", "from": "那美元指數也稍微碰底了，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "與[2208.41]完全重複，對照聽寫僅出現一次「美元指數也稍微碰底了」，此筆為幻覺重複句。"}
 {"start": 2289.95, "pos": 3, "before": "只會說", "from": "古來", "to": "股癌", "after": "的節目就", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2297.75, "pos": 20, "before": "在問一隻", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 2306.08, "pos": 6, "before": "問了這個", "from": "表弟", "to": "標的", "after": "之後，", "source": "git:bc19257"}

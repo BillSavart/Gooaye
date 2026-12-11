@@ -3,6 +3,9 @@
 {"start": 145.88, "pos": 166, "before": "，可是權", "from": "政", "to": "證", "after": "做得好，", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 235.7, "pos": 44, "before": "一，就是", "from": "00642跟00672", "to": "00642U 與 00672L", "after": "，好像他", "source": "git:bc19257"}
 {"start": 295.3, "pos": 13, "before": "叫什麼，", "from": "Moddy", "to": "Muddy", "after": " Wat", "source": "git:bc19257"}
+{"start": 295.3, "pos": 158, "before": "是上下交", "from": "鄉", "to": "相", "after": "賊，反正", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「上下交相賊」，兩份聽寫一致確認原音為「相」非「鄉」。"}
+{"start": 325.3, "pos": 68, "before": "是上下交", "from": "鄉", "to": "相", "after": "賊，比方", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，同一成語第二次出現。"}
+{"start": 325.3, "pos": 136, "before": "or或是", "from": "Moodies", "to": "Moody's", "after": "，他們願", "source": "dual_asr:breeze25+qwen4+audit", "note": "信評機構 Moody's（穆迪），現行稿「Moodies」為聽錯。"}
 {"start": 355.98, "pos": 102, "before": "吧，就是", "from": "ENY", "to": "EY", "after": "，那人家", "source": "git:bc19257"}
 {"start": 478.69, "pos": 24, "before": "們抓到瑞", "from": "幸", "to": "信", "after": "做這種違", "source": "git:bc19257"}
 {"start": 478.69, "pos": 143, "before": "，因為要", "from": "福", "to": "虛", "after": "報，然後", "source": "git:bc19257"}
@@ -16,3 +19,4 @@
 {"start": 904.74, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大提到，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1017.7, "pos": 0, "before": "", "from": "鹿谷", "to": "入股", "after": "，嘉年華", "source": "git:bc19257"}
 {"start": 1210.69, "pos": 43, "before": "知道常聽", "from": "古愛", "to": "股癌", "after": "的節目就", "source": "qwen:qwen/qwen3.8-27b", "note": "古愛→股癌"}
+{"start": 1263.02, "pos": 37, "before": "為千千是", "from": "一家", "to": "現在", "after": "最紅的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為\"千千是現在最紅的\"，語意上\"現在最紅\"合理，\"一家\"明顯誤聽。"}

@@ -1,11 +1,14 @@
 {"start": 40.24, "pos": 57, "before": "200，", "from": "骨骸", "to": "股癌", "after": "聽眾點擊", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 202.41, "pos": 14, "before": "，他是在", "from": "臺", "to": "台", "after": "積上班，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 998.95, "pos": 7, "before": "那時候的", "from": "臺子", "to": "台指", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 1186.84, "pos": 5, "before": "數有一個", "from": "min", "to": "mean", "after": " rev", "source": "dual_asr:breeze25+qwen4+audit", "note": "金融術語 mean reversion（均值回歸）被誤聽為 min reversion"}
 {"start": 1424.22, "pos": 3, "before": "你不要", "from": "", "to": "，", "after": "別人的股", "source": "git:bc19257"}
 {"start": 1424.22, "pos": 6, "before": "要，別人", "from": "的股票", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 1425.04, "pos": 0, "before": "", "from": "你們", "to": "", "after": "都要", "source": "git:bc19257"}
 {"start": 1470.94, "pos": 0, "before": "", "from": "歐元", "to": "O-RAN ", "after": "白牌的這", "source": "git:bc19257"}
 {"start": 1478.78, "pos": 7, "before": "以去注意", "from": "歐元相關的題材", "to": "O-RAN 白牌", "after": "", "source": "git:bc19257"}
+{"start": 1478.78, "pos": 13, "before": "RAN ", "from": "白牌", "to": "相關的題材", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「Oran 相關的題材」，語音與「白牌」明顯不同；前文已提過 O-RAN 白牌機子，此處應為另一種說法。"}
+{"start": 1563.98, "pos": 5, "before": "不是霸凌", "from": "機", "to": "自己", "after": "的老婆", "source": "dual_asr:breeze25+qwen4+audit", "note": "「機的老婆」為誤聽，對照聽寫與上下文語意均為「自己的老婆」。"}
 {"start": 1599.76, "pos": 5, "before": "實有一些", "from": "瓶蓋", "to": "蘋概", "after": "股有在動", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1665.73, "pos": 0, "before": "", "from": "CX", "to": "CIS ", "after": "晶片什麼", "source": "git:bc19257"}
 {"start": 1842.66, "pos": 3, "before": "讓他們", "from": "可以", "to": "沒辦法", "after": "質疑我", "source": "git:bc19257"}
@@ -17,16 +20,22 @@
 {"start": 2308.68, "pos": 2, "before": "我的", "from": "GI", "to": "職涯", "after": "發展保險", "source": "git:bc19257"}
 {"start": 2482.15, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是怎麼養", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2487.97, "pos": 5, "before": "另外近期", "from": "AIDA", "to": "癌大", "after": "一直在爆", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2614.0, "pos": 6, "before": "不要再去", "from": "台北", "to": "攤平", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示確認「攤平」為正確用語，語音相同。"}
+{"start": 2614.62, "pos": 0, "before": "", "from": "去攀平", "to": "", "after": "那個東西", "source": "dual_asr:breeze25+qwen4+audit", "note": "全刪會漏後半句"}
 {"start": 2734.66, "pos": 6, "before": "樣開歐洲", "from": "賬", "to": "帳", "after": "戶比較合", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2754.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號EP1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2765.8, "pos": 0, "before": "", "from": "Celantis", "to": "Stellantis", "after": "或是Vo", "source": "git:bc19257"}
 {"start": 2770.5, "pos": 5, "before": "以在美股", "from": "賬", "to": "帳", "after": "戶是買得", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2786.07, "pos": 7, "before": "教如果是", "from": "愛", "to": "癌", "after": "大的話", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2791.53, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號比如三", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2796.41, "pos": 6, "before": "加班隨時", "from": "安扣", "to": "on call", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「安扣」為 on call 的誤聽，上下文為工作要求語境，對照聽寫明確標註 on call。"}
 {"start": 2807.25, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號假定兩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2809.77, "pos": 4, "before": "那再麻煩", "from": "愛", "to": "癌", "after": "大替小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2812.35, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大也祝愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2812.35, "pos": 6, "before": "癌大也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2853.55, "pos": 6, "before": "美國都在", "from": "walk", "to": "work", "after": " fro", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音明顯為 work from home，Whisper 誤聽為 walk from home。"}
+{"start": 2974.19, "pos": 0, "before": "", "from": "", "to": "直接狂幹他 幹你娘", "after": "說你到底", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示在「說你到底在打三小」之前有「直接狂幹他 幹你娘」，現行逐字稿漏掉此段。"}
+{"start": 3002.17, "pos": 9, "before": "我多一點", "from": "電話", "to": "錢", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論是否接受更多工作/更差的條件，「錢」比「電話」語意合理；對照聽寫亦為「錢」。"}
 {"start": 3018.89, "pos": 4, "before": "條哥請教", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3030.95, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會講他", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3030.95, "pos": 7, "before": "講他列入", "from": "4P", "to": "Forward P/E", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E; 愛大→癌大"}

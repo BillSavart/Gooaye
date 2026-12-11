@@ -14,6 +14,7 @@
 {"start": 380.56, "pos": 12, "before": "易系統，", "from": "掛", "to": "括", "after": "號，資金", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 502.01, "pos": 20, "before": "說像以康", "from": "有", "to": "友", "after": "的例子，", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 552.11, "pos": 9, "before": "時候是雙", "from": "麵", "to": "面", "after": "人，有時", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 623.02, "pos": 10, "before": "是事與願", "from": "為", "to": "違", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「事與願違」被誤聽為「事與願為」，對照聽寫亦為「事與願違」。"}
 {"start": 829.38, "pos": 5, "before": "以他們出", "from": "報", "to": "包", "after": "的機會也", "source": "git:bc19257"}
 {"start": 1124.01, "pos": 8, "before": "數是採購", "from": "淨利", "to": "經理人", "after": "指數，", "source": "git:bc19257"}
 {"start": 1236.93, "pos": 15, "before": "度很高的", "from": "態度", "to": "台灣", "after": "，", "source": "git:bc19257"}

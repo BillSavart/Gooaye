@@ -1,9 +1,16 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌，我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 55.28, "pos": 15, "before": "險的網站", "from": "找你的", "to": "早鳥", "after": "投保、強", "source": "dual_asr:breeze25+qwen4+audit", "note": "「找你的」語意不通，對照聽寫為「早鳥投保」（早鳥優惠方案），屬明顯聽錯。"}
+{"start": 128.8, "pos": 8, "before": "是可能開", "from": "", "to": "在", "after": "路上阿姨", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「在」，對照聽寫與語意均為「開在路上」。"}
+{"start": 128.8, "pos": 37, "before": "候才緊急", "from": "下", "to": "煞", "after": "車，他也", "source": "dual_asr:breeze25+qwen4+audit", "note": "語境為開車接近時踩煞車，「下車」明顯聽錯。"}
+{"start": 247.5, "pos": 7, "before": "你說現在", "from": "公", "to": "供", "after": "不應求殺", "source": "dual_asr:breeze25+qwen4+audit", "note": "「公不應求」漏了「供」字；「殺小的」為「三小」的誤聽，前後文語意及對照聽寫均可確認。"}
+{"start": 247.5, "pos": 11, "before": "供不應求", "from": "殺", "to": "三", "after": "小的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「公不應求」漏了「供」字；「殺小的」為「三小」的誤聽，前後文語意及對照聽寫均可確認。"}
+{"start": 292.84, "pos": 0, "before": "", "from": "好不然", "to": "包含", "after": "說他停工", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「包含說他停工」，現行逐字稿「好不然說他」明顯誤聽。"}
 {"start": 506.69, "pos": 7, "before": "樣是中美", "from": "晉", "to": "晶", "after": "集團", "source": "qwen:qwen/qwen3.8-27b", "note": "中美晉→中美晶"}
 {"start": 507.83, "pos": 3, "before": "下面的", "from": "鵬城", "to": "朋程", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
 {"start": 508.49, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "他本來是", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
 {"start": 588.99, "pos": 3, "before": "像那個", "from": "鵬成", "to": "朋程", "after": "他就是從", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬成→朋程"}
 {"start": 613.53, "pos": 5, "before": "果沒想到", "from": "鵬成", "to": "朋程", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬成→朋程"}
+{"start": 714.33, "pos": 0, "before": "", "from": "中國", "to": "本來", "after": "企業就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「本來企業」，語意上承接前文「不會去做政治立場上的鬥爭」，表達「本來企業就是要出來賺錢的」，Whisper誤將「本來」聽為「中國」。"}
 {"start": 733.83, "pos": 6, "before": "方說像世", "from": "新", "to": "芯", "after": "KY36", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 737.67, "pos": 7, "before": "次買賣世", "from": "新", "to": "芯", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 741.79, "pos": 3, "before": "而且在", "from": "古來", "to": "股癌", "after": "的網站上", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
@@ -13,20 +20,32 @@
 {"start": 935.63, "pos": 6, "before": "對美國的", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 970.83, "pos": 6, "before": "個什麼胡", "from": "聲", "to": "升", "after": "鴻", "source": "llm:qwen/qwen3.8-27b", "note": "胡聲鴻→胡升鴻 (proper_noun)"}
 {"start": 987.19, "pos": 1, "before": "借", "from": "兵", "to": "丙", "after": "種資金", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
+{"start": 1009.17, "pos": 5, "before": "後最後面", "from": "臨", "to": "你", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音應為最後面你"}
+{"start": 1098.7, "pos": 0, "before": "", "from": "沒", "to": "我們也", "after": "有在講這", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文語意為「跟大家講我知道的東西」，此處應為肯定句「我們也有在講這件事」，非否定。對照聽寫可確認原音。"}
+{"start": 1192.46, "pos": 9, "before": "也不要講", "from": "人", "to": "得", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「講人」語意不通，對照聽寫為「講得」，且後文「你知道有些人價值投資是…」正是接續說明，語法上「不要講得」才合理。"}
+{"start": 1219.32, "pos": 1, "before": "我", "from": "也", "to": "都不會", "after": "買", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在說那公仔沒價值，應為「我都不會買」而非「我也買」"}
 {"start": 1256.64, "pos": 3, "before": "他發明", "from": "瞭", "to": "了", "after": "K棒這種", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1522.26, "pos": 0, "before": "", "from": "KDRS ", "to": "KD、RSI、", "after": "MACD", "source": "review", "note": "tier1c: technical indicators"}
 {"start": 1658.08, "pos": 5, "before": "得什麼報", "from": "道", "to": "導", "after": "或是報告", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1720.53, "pos": 4, "before": "這樣的風", "from": "險", "to": "潮", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修風潮勿重複前句"}
 {"start": 1763.47, "pos": 0, "before": "", "from": "WASHBETS的商", "to": "WallStreetBets 的散", "after": "戶們", "source": "git:bc19257"}
 {"start": 1768.09, "pos": 2, "before": "然後", "from": "PATIHAVTIA", "to": "Chamath Palihapitiya", "after": "就出來講", "source": "llm:qwen/qwen3.8-27b", "note": "PATIHAVTIA→Chamath Palihapitiya (proper_noun)"}
 {"start": 1844.13, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "手錶最近", "source": "qwen:qwen/qwen3.8-27b", "note": "他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 1846.45, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "最近萬物", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1853.87, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有什麼建", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 1996.56, "pos": 7, "before": "名設計師", "from": "西當布利斯", "to": " sit down please", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為 'sit down please'，現行逐字稿的'西當布利斯'是幻覺拼湊。"}
 {"start": 2019.4, "pos": 0, "before": "", "from": "鼓哀", "to": "股癌", "after": "帥帥粉絲", "source": "qwen:qwen/qwen3.8-27b", "note": "鼓哀→股癌"}
+{"start": 2038.84, "pos": 0, "before": "", "from": "都要", "to": "出來會", "after": "貼文", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「出來會貼文」，語意更通順合理：每次新的單集出來會貼文。現行「都要貼文」可能是辨識錯誤。"}
 {"start": 2039.36, "pos": 4, "before": "下面有個", "from": "鼓哀", "to": "股癌", "after": "傳送門", "source": "qwen:qwen/qwen3.8-27b", "note": "鼓哀→股癌"}
 {"start": 2104.92, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2128.86, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大對於生", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2146.9, "pos": 3, "before": "這個紙", "from": "帳", "to": "上", "after": "富貴", "source": "dual_asr:breeze25+qwen4+audit", "note": "「紙上富貴」為成語，指未實現損益；前後文均在討論此概念。"}
+{"start": 2161.54, "pos": 0, "before": "", "from": "", "to": "比方說", "after": "你現在要", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「比方說」，且與後文「搞不好兩個月會變成賠兩年的薪水」語意銜接自然。"}
 {"start": 2231.56, "pos": 9, "before": "投資像是", "from": "忠", "to": "中", "after": "裕", "source": "qwen:qwen/qwen3.8-27b", "note": "忠裕→中裕"}
+{"start": 2301.04, "pos": 0, "before": "", "from": "旅業", "to": "履約", "after": "價沒有達", "source": "dual_asr:breeze25+qwen4+audit", "note": "「旅業價」為誤聽，上下文在比喻選擇權到期歸零，正確用語應為「履約價」。對照聽寫「旅夜假」亦為同音誤字，但語音指向明確。"}
 {"start": 2311.52, "pos": 0, "before": "", "from": "link gd14", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2314.0, "pos": 3, "before": "我先祝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2444.42, "pos": 0, "before": "", "from": "讓", "to": "浪", "after": "人玩味劉", "source": "llm:qwen/qwen3.8-27b", "note": "讓人玩味→浪人玩家 (proper_noun)"}
 {"start": 2444.42, "pos": 3, "before": "浪人玩", "from": "味", "to": "家", "after": "劉喬治", "source": "llm:qwen/qwen3.8-27b", "note": "讓人玩味→浪人玩家 (proper_noun)"}
+{"start": 2461.8, "pos": 0, "before": "", "from": "", "to": "未", "after": "來股癌帶", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「歡迎未來古萊帶著小朋友」，現行漏掉「未來」且多出一個「來」字。"}
+{"start": 2491.14, "pos": 4, "before": "所以不會", "from": "提醒大家", "to": "跳過誰", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為「留言我都照順序念」，語意應為「不會跳過誰」而非「不會提醒大家」。對照聽寫亦支持此讀法。"}

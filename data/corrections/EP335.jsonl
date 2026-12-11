@@ -1,4 +1,10 @@
+{"start": 561.58, "pos": 23, "before": "要有大寫", "from": "消息", "to": "小寫", "after": "，有些要", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講密碼規則要求，「大寫小寫」才是正確語意；「大寫消息」為明顯聽錯。對照聽寫亦確認原音為「大寫小寫」。"}
+{"start": 1042.92, "pos": 4, "before": "因為隔日", "from": "充", "to": "沖", "after": "是，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「隔日沖」為固定術語，現行逐字稿漏了「沖」字。"}
+{"start": 1250.24, "pos": 4, "before": "如果你懂", "from": "", "to": "了就會知道說為什麼它會噴成這樣，不懂", "after": "的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處有漏句「就會知道說為什麼它會噴成這樣」，且語意上需要這句才能銜接前後文（懂的人→懂為什麼噴；不懂的人→就不知道就想說...）。"}
+{"start": 1307.02, "pos": 9, "before": "是來自於", "from": "GI", "to": "舉例來", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "句子來說應為舉例來說"}
 {"start": 1651.95, "pos": 5, "before": "群聯的潘", "from": "建", "to": "健", "after": "成，", "source": "git:bc19257"}
+{"start": 1984.24, "pos": 4, "before": "然後誠信", "from": "受可以", "to": "是OK", "after": "的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「受可以的」明顯為「是OK的」誤聽"}
+{"start": 1985.3, "pos": 5, "before": "實你不用", "from": "躲", "to": "多", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「不用多」，語意為不用追蹤太多公司"}
 {"start": 2010.8, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我們小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2098.58, "pos": 10, "before": "一代就是", "from": "Epic", "to": "EPYC", "after": " Gen", "source": "git:bc19257"}
 {"start": 2259.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "直白的分", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
@@ -7,7 +13,11 @@
 {"start": 2277.52, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以用酸", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2315.2, "pos": 5, "before": "FB看到", "from": "古埃", "to": "股癌", "after": "LINE", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2319.94, "pos": 10, "before": "就會看到", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2516.34, "pos": 1, "before": "我", "from": "覺得", "to": "舉例", "after": "來說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為舉例來說"}
+{"start": 2521.5, "pos": 0, "before": "", "from": "我覺得", "to": "舉例", "after": "來說蘋果", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「舉例來說」，上下文是在舉例說明供應鏈與品牌認知。"}
+{"start": 2539.78, "pos": 0, "before": "", "from": "我覺得", "to": "舉例來", "after": "說像這個", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為舉例來說"}
 {"start": 2647.68, "pos": 4, "before": "出現很多", "from": "受", "to": "壽", "after": "險保單解", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 2681.06, "pos": 4, "before": "就是還原", "from": "全", "to": "權", "after": "息搞不好", "source": "dual_asr:breeze25+qwen4+audit", "note": "「全息」為誤聽，原文應為「權息」（除權息），與詞彙提示及上下文一致。"}
 {"start": 2866.8, "pos": 3, "before": "可以請", "from": "海", "to": "癌", "after": "大學一下", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2874.8, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2909.94, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號本金1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -1,7 +1,11 @@
 {"start": 56.96, "pos": 27, "before": "鼠獨家的", "from": "Dark Feel", "to": "Darkfield", "after": "技術，你", "source": "git:bc19257"}
+{"start": 56.96, "pos": 67, "before": "仔褲、丹", "from": "蓮", "to": "寧", "after": "布都可以", "source": "dual_asr:breeze25+qwen4+audit", "note": "Denim 布的常見中譯為「丹寧布」，現行逐字稿「丹蓮布」為明顯聽錯。對照聽寫「單黏布」亦為同音誤讀，但兩者皆指向 denim，取正確專有名詞譯法。"}
 {"start": 137.66, "pos": 28, "before": "你在收聽", "from": "古來", "to": "股癌", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 145.08, "pos": 45, "before": "然後塞在", "from": "穴睡", "to": "雪隧", "after": "裡面一直", "source": "dual_asr:breeze25+qwen4+audit", "note": "「穴睡」為誤聽，前後文討論新年塞車、雪山隧道（雪隧）語境明確，對照聽寫亦為「雪隧」。"}
+{"start": 316.27, "pos": 10, "before": "媽那種賭", "from": "氣", "to": "徒", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「賭徒很強」，且下一段現行逐字稿自身也寫「賭徒性格很強烈」，前後文一致確認原音為「賭徒」。"}
 {"start": 557.69, "pos": 238, "before": "名的就是", "from": "Metallic", "to": "Medallion Fund", "after": "，那Re", "source": "git:bc19257"}
 {"start": 557.69, "pos": 287, "before": "名的就是", "from": "Metallic", "to": "Medallion Fund", "after": "，那Re", "source": "git:bc19257"}
+{"start": 588.23, "pos": 39, "before": "讓大家去", "from": "討", "to": "投", "after": "資他們旗", "source": "dual_asr:breeze25+qwen4+audit", "note": "「討資」為誤聽，對照聽寫與上下文語意均為「投資」"}
 {"start": 616.37, "pos": 15, "before": "可以留在", "from": "Medellin", "to": "Medallion", "after": " Fun", "source": "git:bc19257"}
 {"start": 629.87, "pos": 12, "before": "們最強的", "from": "Medellin", "to": "Medallion", "after": " Fun", "source": "qwen:qwen/qwen3.8-27b", "note": "Medellin→Medallion"}
 {"start": 643.85, "pos": 2, "before": "那麼", "from": "Medellin", "to": "Medallion", "after": " Fun", "source": "qwen:qwen/qwen3.8-27b", "note": "Medellin→Medallion"}
@@ -28,6 +32,7 @@
 {"start": 1558.84, "pos": 0, "before": "", "from": "花花節", "to": "華爾街", "after": "還要養一", "source": "git:bc19257"}
 {"start": 1560.18, "pos": 3, "before": "實際下", "from": "花花節", "to": "華爾街", "after": "可能很多", "source": "git:bc19257"}
 {"start": 1615.66, "pos": 3, "before": "其實單", "from": "級", "to": "集", "after": "排行是比", "source": "llm:qwen/qwen3.8-27b", "note": "單級→單集 (term)"}
+{"start": 1656.98, "pos": 8, "before": "五星長毛", "from": "雞", "to": "吉", "after": "娃娃狗爬", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修長毛吉娃娃"}
 {"start": 1688.14, "pos": 11, "before": "的創辦人", "from": "Devchin", "to": "Max Levchin", "after": "", "source": "git:bc19257"}
 {"start": 1819.3, "pos": 2, "before": "相信", "from": "愛", "to": "癌", "after": "大如果想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1825.66, "pos": 5, "before": "他平台如", "from": "TDCSFT", "to": "TD、CS、FT", "after": "都沒有個", "source": "git:bc19257"}

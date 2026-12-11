@@ -1,8 +1,18 @@
 {"start": 57.0, "pos": 25, "before": "推薦碼，", "from": "gooay60", "to": "gooaye60", "after": ",pch", "source": "review", "note": "tier1c: promo code"}
+{"start": 57.0, "pos": 18, "before": "輸入我們", "from": "谷愛", "to": "股癌", "after": "的推薦碼", "source": "dual_asr:breeze25+qwen4+audit", "note": "折扣碼gooaye60勿拆"}
+{"start": 57.0, "pos": 33, "before": "ye60", "from": ",pchome", "to": "，PChome", "after": "這邊，洗", "source": "dual_asr:breeze25+qwen4+audit", "note": "折扣碼gooaye60勿拆"}
+{"start": 57.0, "pos": 45, "before": "邊，洗護", "from": "主", "to": "組", "after": "下單就額", "source": "dual_asr:breeze25+qwen4+audit", "note": "折扣碼gooaye60勿拆"}
 {"start": 90.04, "pos": 10, "before": "是書界的", "from": "spec", "to": "SPAC", "after": "，你根本", "source": "qwen:qwen/qwen3.8-27b", "note": "spec→SPAC"}
 {"start": 137.84, "pos": 23, "before": "那還有定", "from": "毛", "to": "錨", "after": "，就是台", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨; 定毛，→定錨，"}
 {"start": 143.32, "pos": 1, "before": "定", "from": "毛", "to": "錨", "after": "的pos", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
+{"start": 161.14, "pos": 10, "before": "一個叫做", "from": "FREDIS BUSINESS RESEARCH", "to": "Freddy's Business Research", "after": "，這個也", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 Freddy's Business Research，現行逐字稿拼寫有誤。"}
+{"start": 224.82, "pos": 3, "before": "那也是", "from": "昏倒了", "to": "呼應到", "after": "這本書的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「昏倒了」明顯誤辨，Breeze-ASR 亦聽為「呼應到」，語意為呼應書中主軸。"}
+{"start": 227.64, "pos": 0, "before": "", "from": "回憩", "to": "灰階", "after": "思考就告", "source": "dual_asr:breeze25+qwen4+audit", "note": "「回憩」誤辨；後文[232.04]「回街」亦為「灰階」之誤聽，此處應為「灰階思考」。"}
 {"start": 778.33, "pos": 3, "before": "就是拉", "from": "臺", "to": "台", "after": "積殺中小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1085.87, "pos": 4, "before": "就是我做", "from": "古萊", "to": "股癌", "after": "之後，", "source": "dual_asr:breeze25+qwen4+audit", "note": "主委自述做股癌非看"}
+{"start": 1175.71, "pos": 5, "before": "你是在說", "from": "笑", "to": "什麼", "after": "啦，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「說什麼啦」，語意更通順合理"}
+{"start": 1292.59, "pos": 11, "before": "的有些人", "from": "設", "to": "射", "after": "飛鏢就可", "source": "dual_asr:breeze25+qwen4+audit", "note": "「設飛鏢」為「射飛鏢」之誤聽，射飛鏢是投擲飛鏢的動作。對照聽寫確認原音為「射」。"}
+{"start": 1298.62, "pos": 21, "before": "個企劃用", "from": "設", "to": "射", "after": "飛鏢買股", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「設飛鏢」應為「射飛鏢」。"}
 {"start": 1482.96, "pos": 1, "before": "嗨", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1491.52, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "開示謝謝", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 1662.92, "pos": 4, "before": "他說帥哥", "from": "古來", "to": "股癌", "after": "帥氣夢哥", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
@@ -17,3 +27,4 @@
 {"start": 1967.74, "pos": 8, "before": "把你的對", "from": "賬", "to": "帳", "after": "單打開來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1969.76, "pos": 3, "before": "其實對", "from": "賬", "to": "帳", "after": "單是一個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1972.18, "pos": 6, "before": "都去開對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2109.53, "pos": 8, "before": "己也是很", "from": "清楚", "to": "強調這樣的觀念", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏聽，對照聽寫還原完整語句「也是很強調這樣的觀念」。"}

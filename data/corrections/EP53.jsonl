@@ -6,6 +6,7 @@
 {"start": 734.5, "pos": 1, "before": "就", "from": "付", "to": "複", "after": "委託", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 735.1, "pos": 2, "before": "可是", "from": "付", "to": "複", "after": "委託", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 736.82, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託很貴", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 738.66, "pos": 0, "before": "", "from": "現場", "to": "券商你", "after": "已經發現", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在談國外券商，對照聽寫為「券商你已經發現」，「現場」為誤聽。"}
 {"start": 795.6, "pos": 10, "before": "們開這個", "from": "復國", "to": "富果", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "復國→富果"}
 {"start": 922.71, "pos": 9, "before": "用超貴的", "from": "付", "to": "複", "after": "委託", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1067.57, "pos": 11, "before": "開的這個", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -14,8 +15,13 @@
 {"start": 1333.09, "pos": 0, "before": "", "from": "編輯", "to": "邊緣", "after": "運算這個", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 1341.65, "pos": 6, "before": "訂閱這個", "from": "Strategy", "to": "Stratechery", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Strategy→Stratechery (proper_noun)"}
 {"start": 1343.31, "pos": 2, "before": "訂閱", "from": "Mula", "to": "Miula", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 1383.75, "pos": 0, "before": "", "from": "髒髒髒髒髒", "to": "漲漲漲", "after": "", "source": "dual_asr:manual_err_chunk", "note": "Breeze 漲漲漲"}
+{"start": 1423.1, "pos": 0, "before": "", "from": "", "to": "幹", "after": "都沒有便", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認有「幹」字"}
 {"start": 1424.84, "pos": 2, "before": "拜託", "from": "GGLOVE", "to": "GG大", "after": "", "source": "git:bc19257"}
+{"start": 1424.84, "pos": 2, "before": "拜託", "from": "GG大", "to": "GGLOVE", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文1429.46明確出現GGLOVE，現行稿誤聽為GG大"}
 {"start": 1426.22, "pos": 2, "before": "拜託", "from": "GGLOVE", "to": "GG大", "after": "去把股票", "source": "git:bc19257"}
+{"start": 1426.22, "pos": 2, "before": "拜託", "from": "GG大去", "to": "GGLOVE就", "after": "把股票殺", "source": "dual_asr:breeze25+qwen4+audit", "note": "公司名更正；對照聽寫確認動詞為「就」"}
+{"start": 1536.78, "pos": 12, "before": "要講這段", "from": "槓桿", "to": "幹話", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「槓桿」與上下文語意不通，對照聽寫為「幹話」，符合口語語境（先講段幹話因為App還沒開好）。"}
 {"start": 1554.35, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1561.77, "pos": 2, "before": "喜歡", "from": "挨", "to": "癌", "after": "大敘事觀", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1590.85, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大泰電明", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -25,14 +31,17 @@
 {"start": 1690.58, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1695.4, "pos": 1, "before": "是", "from": "愛", "to": "癌", "after": "大你會不", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1698.02, "pos": 3, "before": "先感謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1763.66, "pos": 5, "before": "不要一次", "from": "歐引", "to": " all in", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「歐引」是「all in」的語音誤辨識，對照聽寫明確顯示為 all in，且為投資常用術語。"}
 {"start": 1775.58, "pos": 6, "before": "000年", "from": "Dacom", "to": "Dot-com", "after": "泡沫的時", "source": "qwen:qwen/qwen3.8-27b", "note": "Dacom→Dot-com"}
 {"start": 1882.04, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "超可愛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1884.89, "pos": 3, "before": "想請問", "from": "Ida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1900.35, "pos": 5, "before": "請主委開", "from": "市", "to": "示", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「開市」語意不通，應為「開示」（請教、指點之意），對照聽寫亦支持此判斷。"}
 {"start": 2025.99, "pos": 3, "before": "想知道", "from": "來", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2040.53, "pos": 5, "before": "方說這個", "from": "上", "to": "尚", "after": "凡做愛情", "source": "qwen:qwen/qwen3.8-27b", "note": "上凡→尚凡"}
 {"start": 2081.21, "pos": 1, "before": "那", "from": "耀", "to": "燿", "after": "華跟臺郡", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 2134.69, "pos": 2, "before": "世界", "from": "民主", "to": "名著", "after": "", "source": "git:bc19257"}
 {"start": 2184.13, "pos": 7, "before": "推玉山的", "from": "復國", "to": "富果", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "復國→富果"}
+{"start": 2195.51, "pos": 2, "before": "現在", "from": "價錢", "to": "加起來", "after": "應該已經", "source": "dual_asr:breeze25+qwen4+audit", "note": "「價錢」與開戶數語境不符，對照聽寫為「加起來」，語意完全吻合。"}
 {"start": 2212.81, "pos": 4, "before": "請問主委", "from": "按", "to": "《闇》", "after": "第三季有", "source": "git:bc19257"}
 {"start": 2220.92, "pos": 2, "before": "常聽", "from": "來", "to": "癌", "after": "大家在節", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2255.82, "pos": 0, "before": "", "from": "Mula", "to": "Miula", "after": "來舉例好", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}

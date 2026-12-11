@@ -8,14 +8,20 @@
 {"start": 1093.28, "pos": 5, "before": "直接放空", "from": "臺紙", "to": "台指", "after": "期就好，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1170.06, "pos": 0, "before": "", "from": "山上獸", "to": "三商壽", "after": "這個案例", "source": "git:bc19257"}
 {"start": 1235.68, "pos": 0, "before": "", "from": "Long Show", "to": "Long-Short", "after": "策略也是", "source": "git:bc19257"}
+{"start": 1271.46, "pos": 0, "before": "", "from": "接下", "to": "那舉例", "after": "來說你現", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那舉例來說」，上下文是在舉例說明情境，現行稿「接下來說」明顯聽錯。"}
+{"start": 1284.92, "pos": 7, "before": "金小胖射", "from": "肥蛋", "to": "飛彈", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「射肥蛋」明顯聽錯，對照聽寫為「射飛彈」，語意完全吻合（金正恩射飛彈）。"}
+{"start": 1286.12, "pos": 10, "before": "統遇到刺", "from": "激", "to": "殺", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「遇到刺激」語意不通，對照聽寫為「遇到刺殺」，符合恐怖攻擊事件語境。"}
+{"start": 1287.64, "pos": 9, "before": "樣狗屁倒", "from": "罩", "to": "灶", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「狗屁倒罩」為錯字，正確成語為「狗屁倒灶」。"}
 {"start": 1298.04, "pos": 7, "before": "馬上去買", "from": "臺子", "to": "台指", "after": "期的空檔", "source": "git:bc19257"}
 {"start": 1314.76, "pos": 6, "before": "用多少的", "from": "臺子", "to": "台指", "after": "期可以去", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1347.64, "pos": 10, "before": "約價值的", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1423.2, "pos": 0, "before": "", "from": "微步", "to": "尾部", "after": "風險就是", "source": "git:bc19257"}
+{"start": 1435.44, "pos": 13, "before": "獲利的幾", "from": "盤", "to": "趴", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「幾盤」→「幾趴」（percent），語意為取出獲利的一定百分比去買 put。"}
 {"start": 1471.34, "pos": 1, "before": "那", "from": "臺博", "to": "塔雷伯", "after": "自己是宣", "source": "qwen:qwen/qwen3.8-27b", "note": "臺博→塔雷伯"}
 {"start": 1506.54, "pos": 0, "before": "", "from": "臺博", "to": "塔雷伯", "after": "剛好在那", "source": "git:bc19257"}
 {"start": 1512.2, "pos": 7, "before": "邊一直做", "from": "terrorist cajun", "to": "Tail Risk Hedging", "after": ",", "source": "git:bc19257"}
 {"start": 1542.67, "pos": 3, "before": "這個跟", "from": "臺博", "to": "塔雷伯", "after": "那一種，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺博→塔雷伯"}
+{"start": 1572.07, "pos": 0, "before": "", "from": "居然", "to": "就像是", "after": "說SPY", "source": "dual_asr:breeze25+qwen4+audit", "note": "「居然說」語意不通，對照聽寫為「就像是說」，符合上下文語法。"}
 {"start": 1603.97, "pos": 4, "before": "就是一個", "from": "Longshore", "to": "Long-Short", "after": "的策略，", "source": "git:bc19257"}
 {"start": 1648.23, "pos": 10, "before": "個一倍的", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1907.63, "pos": 2, "before": "他說", "from": "Ida", "to": "癌大", "after": "我是你的", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -24,11 +30,13 @@
 {"start": 1912.35, "pos": 5, "before": "在今年初", "from": "OintQ", "to": "All-in TQQQ", "after": "虧到，", "source": "review", "note": "tier1b: All-in TQQQ"}
 {"start": 1927.71, "pos": 6, "before": "還想問問", "from": "Ida", "to": "癌大", "after": "有沒有推", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1940.03, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你娘媽才", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2024.33, "pos": 12, "before": "球的股債", "from": "公司", "to": "配置", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「公司」與「配置」語音相近但此處明顯為「配置」（asset allocation），對照聽寫一致且前後文均在討論全球資產配置ETF。"}
 {"start": 2111.91, "pos": 12, "before": "050跟", "from": "6508", "to": "006208", "after": "都不用廣", "source": "git:bc19257"}
 {"start": 2195.17, "pos": 6, "before": "定期定額", "from": "00678", "to": "006208", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "00678→006208 (ticker)"}
 {"start": 2217.69, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號利率1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2220.13, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股區間抓", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2502.99, "pos": 8, "before": "這個挨挨", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2502.99, "pos": 6, "before": "然後這個", "from": "挨挨", "to": "", "after": "癌大你好", "source": "dual_asr:breeze25+qwen4+audit", "note": "「挨挨」為幻覺多餘字，原音即為「癌大你好」。"}
 {"start": 2505.07, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2506.07, "pos": 2, "before": "那聽", "from": "挨", "to": "癌", "after": "大節目已", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2507.69, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大讓我度", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

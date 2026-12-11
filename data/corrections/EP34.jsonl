@@ -14,8 +14,12 @@
 {"start": 581.64, "pos": 1, "before": "那", "from": "H", "to": "Æ", "after": "呢，H就", "source": "git:bc19257"}
 {"start": 581.64, "pos": 4, "before": "那Æ呢，", "from": "H", "to": "Æ", "after": "就是A跟", "source": "git:bc19257"}
 {"start": 581.64, "pos": 46, "before": "的發音叫", "from": "H", "to": "Æ", "after": ",", "source": "git:bc19257"}
+{"start": 605.96, "pos": 26, "before": "個前面的", "from": "XH", "to": "X Æ", "after": "是他老婆", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「x ash」即 X Æ，現行逐字稿的「XH」為幻覺輸出。"}
 {"start": 887.6, "pos": 24, "before": "我講的，", "from": "Hallmark", "to": "Howard Marks", "after": ",Ray", "source": "git:bc19257"}
+{"start": 948.14, "pos": 31, "before": "沒死，那", "from": "Joe", "to": "最後", "after": "又補充說", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處語意為「最後（他）又補充說」，非指 Joe 本人補充；對照聽寫亦為「最後」。但前文多次提及 Joe Rogan，存在歧義，故標記 low confidenc"}
 {"start": 1030.59, "pos": 45, "before": "他會希望", "from": "衝擊", "to": "重啟", "after": "美國，但", "source": "git:bc19257"}
+{"start": 1239.16, "pos": 20, "before": "大家都是", "from": "飄飄", "to": "票票", "after": "等值嘛，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「票票等值」為常見成語，指在網路上每個人的發言權重相同。Whisper 聽成同音錯字「飄飄等值」。"}
+{"start": 1239.16, "pos": 59, "before": "，根本就", "from": "非常", "to": "不想", "after": "屌你這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在描述這些酸民在現實中不受重視、沒人理會。「不想屌你」語意通順；「非常屌你」語意不通，且與前後文矛盾。"}
 {"start": 1459.78, "pos": 25, "before": "眾啊，像", "from": "古埃", "to": "股癌", "after": "間如果突", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1473.78, "pos": 43, "before": "之下呢，", "from": "古埃", "to": "股癌", "after": "是比較極", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1562.02, "pos": 5, "before": "之前在庫", "from": "長谷", "to": "藏股", "after": "那集就曾", "source": "git:bc19257"}
@@ -25,7 +29,10 @@
 {"start": 1938.01, "pos": 3, "before": "想請問", "from": "古來", "to": "股癌", "after": "大對於紓", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 1986.95, "pos": 7, "before": "就是一個", "from": "成熟", "to": "乘數", "after": "效應嘛", "source": "git:bc19257"}
 {"start": 2075.61, "pos": 5, "before": "後要弄成", "from": "苦胖", "to": "酷碰", "after": "", "source": "git:bc19257"}
+{"start": 2093.31, "pos": 6, "before": "人就是玩", "from": "苦胖", "to": " coupon", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「苦胖」為「coupon」的語音誤聽，對照聽寫確認原音為 coupon"}
+{"start": 2094.95, "pos": 0, "before": "", "from": "苦胖", "to": "coupon ", "after": "是最厲害", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「苦胖」應修正為 coupon"}
 {"start": 2318.2, "pos": 2, "before": "唸到", "from": "長", "to": "常", "after": "春藤IV", "source": "git:bc19257"}
 {"start": 2318.2, "pos": 5, "before": "到常春藤", "from": "IV力", "to": " Ivy League", "after": "", "source": "git:bc19257"}
+{"start": 2321.28, "pos": 1, "before": "你", "from": "只", "to": "還是", "after": "要把錢生", "source": "dual_asr:breeze25+qwen4+audit", "note": "修還是要並保留生出來"}
 {"start": 2367.18, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2384.08, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}

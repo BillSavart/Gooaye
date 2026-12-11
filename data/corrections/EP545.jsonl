@@ -1,5 +1,7 @@
 {"start": 52.27, "pos": 39, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 288.25, "pos": 5, "before": "後有一個", "from": "SYST", "to": "cyst", "after": "，有一個", "source": "git:a4277a0"}
+{"start": 314.71, "pos": 4, "before": "反正我就", "from": "知道", "to": "是", "after": "要去吃。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就是要去吃」，語意更貼切上下文（堅持要去吃晚餐），且「知道」與「就是」在口語中易混淆。"}
+{"start": 376.22, "pos": 2, "before": "我都", "from": "在這邊", "to": "還是會", "after": "跟著看，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「在這邊」為幻覺插入，對照聽寫還原為「都還是會」"}
 {"start": 607.98, "pos": 2, "before": "就是", "from": "歐巴馬", "to": "OpenAI", "after": "，", "source": "git:a4277a0"}
 {"start": 608.36, "pos": 7, "before": "nAI的", "from": "GPT 4.0", "to": "GPT-4o", "after": "的一個生", "source": "git:a4277a0"}
 {"start": 608.36, "pos": 17, "before": "的一個生", "from": "徒", "to": "圖", "after": "，", "source": "git:a4277a0"}
@@ -12,20 +14,30 @@
 {"start": 894.97, "pos": 8, "before": "個很高的", "from": "PV", "to": "P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 940.11, "pos": 24, "before": "低的一個", "from": "PV", "to": "P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 984.24, "pos": 6, "before": "可能過去", "from": "delay", "to": "de-rate", "after": "到很低的", "source": "git:a4277a0"}
+{"start": 991.84, "pos": 6, "before": "只用左邊", "from": "高額", "to": "睪丸", "after": "來講應該", "source": "dual_asr:breeze25+qwen4+audit", "note": "高額高玩皆為睪丸"}
 {"start": 1171.09, "pos": 10, "before": "%的一個", "from": "陷阱", "to": "現金", "after": "，", "source": "git:a4277a0"}
 {"start": 1299.59, "pos": 7, "before": "不要買正", "from": "額", "to": "二", "after": "對不對，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 1302.57, "pos": 4, "before": "他要買正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 1307.87, "pos": 8, "before": "上是握正", "from": "額", "to": "二", "after": "的，", "source": "git:a4277a0"}
 {"start": 1314.53, "pos": 0, "before": "", "from": "Vidia", "to": "Nvidia", "after": "或是Te", "source": "git:a4277a0"}
 {"start": 1364.49, "pos": 3, "before": "或是說", "from": "Grack", "to": "Grok", "after": ",", "source": "git:a4277a0"}
+{"start": 1420.39, "pos": 2, "before": "然後", "from": "cangaroo", "to": "kangaroo", "after": "到底，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為kangaroo"}
+{"start": 1702.41, "pos": 1, "before": "他", "from": "們好像", "to": "媽的我", "after": "真的不知", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「他媽的我真的不知道」，語氣與前後文一致；現行逐字稿明顯聽錯。"}
 {"start": 1877.61, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大這種身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1957.77, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1958.87, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1965.87, "pos": 2, "before": "現在", "from": "每", "to": "美", "after": "股負20", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1994.45, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "對股票是", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
+{"start": 2111.21, "pos": 7, "before": "以在3月", "from": "需要", "to": "20號", "after": "用川普的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「3月20號」，現行逐字稿漏掉日期數字；另「需要」應為「要用」。"}
 {"start": 2134.89, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2163.95, "pos": 0, "before": "", "from": "姓易", "to": "信義", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "姓易→信義"}
 {"start": 2310.61, "pos": 5, "before": "最後想請", "from": "來", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2411.48, "pos": 8, "before": "NAG ", "from": "CheckGPT", "to": "ChatGPT", "after": "說的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "ChatGPT被誤聽為CheckGPT，此處為AI工具名稱。"}
+{"start": 2415.7, "pos": 3, "before": "幫你請", "from": "CheckGPT", "to": "ChatGPT", "after": "算你的錢", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，ChatGPT誤聽為CheckGPT。"}
+{"start": 2418.32, "pos": 0, "before": "", "from": "CheckGPT", "to": "ChatGPT", "after": "算出來的", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，ChatGPT誤聽為CheckGPT。"}
+{"start": 2421.06, "pos": 0, "before": "", "from": "", "to": "媽", "after": "這還要A", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫有「媽」字，口語驚嘆詞。"}
+{"start": 2422.08, "pos": 5, "before": "，這個用", "from": "嘗試", "to": "常識", "after": "就知道，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「嘗試」明顯誤聽，語意及對照聽寫均為「常識」。"}
+{"start": 2424.1, "pos": 0, "before": "", "from": "M.Blooming", "to": "Ann Blooming", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "聽眾名稱，對照聽寫為Ann Blooming。"}
 {"start": 2462.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2477.28, "pos": 2, "before": "現在", "from": "臺", "to": "台", "after": "積選人都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2535.14, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
@@ -37,3 +49,4 @@
 {"start": 2864.18, "pos": 3, "before": "想請問", "from": "古來", "to": "股癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2879.6, "pos": 0, "before": "", "from": "儲", "to": "處", "after": "置股跟跌", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 2886.98, "pos": 5, "before": "邊有一些", "from": "儲", "to": "處", "after": "置股魔人", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
+{"start": 2992.64, "pos": 0, "before": "", "from": "一", "to": "每個人階", "after": "段不一樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字＋聽錯：原音為「每個人階段不一樣」，現行稿漏了「每個」且「段」前缺「階」。"}

@@ -1,9 +1,15 @@
+{"start": 36.3, "pos": 51, "before": "能有什麼", "from": "意", "to": "異", "after": "味搔癢的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「意味」為誤聽，對照聽寫明確為「異味」，且上下文指私密清潔的異味與搔癢困扰。"}
 {"start": 57.26, "pos": 9, "before": "菌配方，", "from": "酪", "to": "弱", "after": "敏、酪酸", "source": "llm:qwen/qwen3.8-27b", "note": "酪敏、酪酸→弱敏、弱酸 (term)"}
 {"start": 57.26, "pos": 12, "before": "，弱敏、", "from": "酪", "to": "弱", "after": "酸或是敏", "source": "llm:qwen/qwen3.8-27b", "note": "酪敏、酪酸→弱敏、弱酸 (term)"}
+{"start": 240.86, "pos": 17, "before": "是爆，你", "from": "爆", "to": "抱", "after": "越久，獲", "source": "dual_asr:breeze25+qwen4+audit", "note": "語境為「買進並持有」，應為「抱越久」而非「爆越久」。"}
+{"start": 240.86, "pos": 68, "before": "什麼叫做", "from": "爆", "to": "抱", "after": "越久，獲", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「抱」越久獲利越大。"}
+{"start": 272.6, "pos": 174, "before": "動的幫你", "from": "太", "to": "汰", "after": "弱留強，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「汰弱留強」為正確成語，非「太弱留強」。"}
+{"start": 303.36, "pos": 14, "before": "ram的", "from": "新書", "to": "群組", "after": "裡面呢，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修群組前段已有我覺得"}
 {"start": 393.5, "pos": 129, "before": "的呢，是", "from": "Travis", "to": "Chamath", "after": " Pal", "source": "git:bc19257"}
 {"start": 393.5, "pos": 156, "before": "訪問，那", "from": "Travis", "to": "Chamath", "after": " Pal", "source": "git:bc19257"}
 {"start": 453.68, "pos": 7, "before": "呢，這個", "from": "Travis", "to": "Chamath", "after": " Pal", "source": "git:bc19257"}
 {"start": 509.76, "pos": 4, "before": "然後就是", "from": "Travis", "to": "Chamath", "after": " Pal", "source": "git:bc19257"}
+{"start": 552.5, "pos": 19, "before": "它假設要", "from": "衰弱", "to": "摔落", "after": "，它要下", "source": "dual_asr:breeze25+qwen4+audit", "note": "「衰弱」語意不通，對照聽寫為「摔落」，與上下文「慢慢上去→慢慢摔落下來」一致。"}
 {"start": 567.34, "pos": 4, "before": "那當然像", "from": "Travis", "to": "Chamath", "after": " Pal", "source": "git:bc19257"}
 {"start": 612.12, "pos": 12, "before": "因為很多", "from": "薑汁", "to": "講者", "after": "在上面講", "source": "git:bc19257"}
 {"start": 928.34, "pos": 2, "before": "那像", "from": "卡帕茲", "to": "Clubhouse", "after": "，", "source": "git:bc19257"}
@@ -24,10 +30,12 @@
 {"start": 2018.56, "pos": 3, "before": "那個定", "from": "毛", "to": "錨", "after": "，", "source": "git:bc19257"}
 {"start": 2059.28, "pos": 11, "before": "新聞就是", "from": "儲貨", "to": "廚餘", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "儲貨→廚餘 (term)"}
 {"start": 2064.9, "pos": 5, "before": "些確實是", "from": "儲貨", "to": "廚餘", "after": "報告，", "source": "llm:qwen/qwen3.8-27b", "note": "儲貨→廚餘 (term)"}
+{"start": 2069.84, "pos": 0, "before": "", "from": "在", "to": "比方說新聞或是研究報告裡面", "after": "告訴你說", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏接「比方說新聞或是研究報告裡面」，導致前後文語意不連貫；對照聽寫清楚包含此段。"}
 {"start": 2127.28, "pos": 0, "before": "", "from": "WSC", "to": "WSJ", "after": ",", "source": "git:bc19257"}
 {"start": 2127.78, "pos": 0, "before": "", "from": "JFT", "to": "FT", "after": ",", "source": "git:bc19257"}
 {"start": 2160.04, "pos": 18, "before": "三次買進", "from": "副幫", "to": "富邦", "after": "50,", "source": "qwen:qwen/qwen3.8-27b", "note": "副幫→富邦"}
 {"start": 2209.9, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2241.68, "pos": 11, "before": "ket ", "from": "time", "to": "timing", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 market timing，現行逐字稿漏了 ing。"}
 {"start": 2261.7, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "覺得這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2263.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號也因為", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2267.44, "pos": 3, "before": "最後祝", "from": "AIDA", "to": "癌大", "after": "一家新年", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

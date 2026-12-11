@@ -1,10 +1,17 @@
 {"start": 0.0, "pos": 27, "before": "健康的芳", "from": "姿", "to": "茲", "after": "生技贊助", "source": "git:bc19257"}
+{"start": 101.86, "pos": 51, "before": "0塊，我", "from": "倒下來", "to": "到現在還", "after": "想不起來", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze「我到現在還想不起來」語意完整，現行稿明顯聽錯。"}
+{"start": 101.86, "pos": 82, "before": "有跳通知", "from": "公會長", "to": "跟我講", "after": "說，今年", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze「跟我講說」語意通順，現行稿「公會長說」為幻覺。"}
+{"start": 117.62, "pos": 93, "before": "然就不太", "from": "好", "to": "會買", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze「不太會買」語意完整，現行稿漏了「會買」。"}
+{"start": 675.66, "pos": 31, "before": "是因為我", "from": "Q", "to": "cue", "after": "完之後才", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze-ASR 明確辨識為「cue」，此處指在節目中提到（cue）聯發科後股價才漲，非字母 Q。"}
+{"start": 684.34, "pos": 60, "before": "萬就拉漲", "from": "天", "to": "停", "after": "了，", "source": "dual_asr:breeze25+qwen4+audit", "note": "股市術語為「漲停」（觸及涨停板），Breeze-ASR 亦辨識為「漲停」，「漲天」非正確用語。"}
 {"start": 964.7, "pos": 7, "before": "們不是講", "from": "一人一人", "to": "year-on-year", "after": "啦，", "source": "git:bc19257"}
 {"start": 966.36, "pos": 4, "before": "像今年的", "from": "一人一人", "to": "year-on-year", "after": "很漂亮，", "source": "git:bc19257"}
 {"start": 966.36, "pos": 32, "before": "，今年的", "from": "一人一人", "to": "year-on-year", "after": "很漂亮，", "source": "git:bc19257"}
 {"start": 966.36, "pos": 71, "before": "麼漂亮的", "from": "一人一人", "to": "year-on-year", "after": "，", "source": "git:bc19257"}
 {"start": 1009.1, "pos": 3, "before": "可能它", "from": "Rampart", "to": "ramp up", "after": "，可能它", "source": "git:bc19257"}
+{"start": 1024.0, "pos": 9, "before": "就是VR", "from": "還會被糾正", "to": "的元年", "after": "？", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論拐點/轉折點，後文更提到「非常early stage」，語意上「VR的元年」完全吻合；「還會被糾正」在此處語義不通。對照聽寫亦為「VR 的元年」。"}
 {"start": 1237.34, "pos": 4, "before": "當你今天", "from": "瓶蓋", "to": "蘋概", "after": "股不知道", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1456.16, "pos": 0, "before": "", "from": "我覺得", "to": "比如", "after": "說它本來", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在舉例說明油車也用二極體，「比如說」語意通順；「我覺得說」在此處不合邏輯，且與對照聽寫一致。"}
 {"start": 1591.38, "pos": 2, "before": "恩智", "from": "普", "to": "浦", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1593.38, "pos": 1, "before": "安", "from": "生", "to": "森", "after": "美這些都", "source": "qwen:qwen/qwen3.8-27b", "note": "安生美→安森美"}
 {"start": 2019.04, "pos": 2, "before": "不要", "from": "OE", "to": "All-in", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
@@ -21,6 +28,7 @@
 {"start": 2160.48, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2169.96, "pos": 3, "before": "想聽聽", "from": "挨", "to": "癌", "after": "大的觀點", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2172.62, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大闔家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2322.66, "pos": 9, "before": "什麼看過", "from": "", "to": "或是 read 過稿", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處有「或是 read 過稿」，現行逐字稿漏聽了這段。"}
 {"start": 2352.06, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號以上金", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2397.62, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號完全可", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2470.12, "pos": 5, "before": "後做這個", "from": "付", "to": "複", "after": "委託也是", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
@@ -30,3 +38,4 @@
 {"start": 2498.0, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大對於量", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2505.82, "pos": 5, "before": "謝，那祝", "from": "愛", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2548.9, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2691.22, "pos": 5, "before": "實就是下", "from": "了一", "to": "好離", "after": "手，", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「下好離手」被誤聽為「下了一手」"}

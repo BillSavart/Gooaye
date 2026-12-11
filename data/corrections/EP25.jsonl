@@ -1,8 +1,10 @@
 {"start": 169.1, "pos": 20, "before": "爹，什麼", "from": "綿", "to": "眠", "after": "豆腐，義", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
+{"start": 230.82, "pos": 1, "before": "那", "from": "現在", "to": "下一個", "after": "有一個菜", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那下一個」，語意更合理（接續前面列舉的評價）"}
 {"start": 237.44, "pos": 5, "before": "說，請問", "from": "古埃", "to": "股癌", "after": "大對於Z", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 245.74, "pos": 36, "before": "結果買到", "from": "OTA", "to": "OTC", "after": "上面的Z", "source": "git:bc19257"}
 {"start": 287.24, "pos": 14, "before": "挖這個袁", "from": "真", "to": "征", "after": "，說他是", "source": "git:bc19257"}
 {"start": 469.01, "pos": 8, "before": "今天要買", "from": "0062、0072", "to": "00642U、00672L", "after": ",OK。", "source": "git:bc19257"}
+{"start": 479.15, "pos": 12, "before": "說ETF", "from": "反正", "to": "法人", "after": "可以藉由", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文講 ETF 申購贖回套利，主詞應為「法人」（機構投資人），Breeze 清楚聽出「法人」；「反正」語意不通。"}
 {"start": 601.46, "pos": 22, "before": "部位的臺", "from": "子旗", "to": "指期", "after": "。", "source": "git:bc19257"}
 {"start": 605.02, "pos": 3, "before": "那因為", "from": "臺子旗", "to": "台指期", "after": "跟台積電", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 736.73, "pos": 6, "before": "在等著看", "from": "福利熊", "to": "顧立雄", "after": "調查的結", "source": "llm:qwen/qwen3.8-27b", "note": "福利熊→顧立雄 (proper_noun)"}

@@ -3,10 +3,14 @@
 {"start": 81.32, "pos": 61, "before": "有一個是", "from": "GOOAY4000", "to": "GOOAYE4000", "after": "，滿40", "source": "review", "note": "tier1c: promo code"}
 {"start": 339.02, "pos": 129, "before": "是北歐的", "from": "O-Path", "to": "Opeth", "after": "，這種重", "source": "llm:qwen/qwen3.8-27b", "note": "O-Path→Opeth (proper_noun)"}
 {"start": 399.02, "pos": 86, "before": "的這個張", "from": "嘉", "to": "家", "after": "倫還有李", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
+{"start": 399.02, "pos": 97, "before": "，找去吃", "from": "G95", "to": "居酒屋", "after": "這樣，很", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「居酒屋」，與上下文吃飯語境一致；「G95」為明顯誤識。"}
 {"start": 429.02, "pos": 81, "before": "然這個張", "from": "嘉", "to": "家", "after": "倫就說他", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
 {"start": 455.66, "pos": 3, "before": "但是張", "from": "嘉", "to": "家", "after": "倫這樣先", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
+{"start": 459.02, "pos": 0, "before": "", "from": "不知道", "to": "這哪", "after": "有什麼破", "source": "dual_asr:breeze25+qwen4+audit", "note": "去句尾多餘的嘛"}
+{"start": 459.02, "pos": 8, "before": "麼破不破", "from": "的", "to": "梗", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去句尾多餘的嘛"}
 {"start": 518.09, "pos": 0, "before": "", "from": "Amazon", "to": "at the", "after": " Amp", "source": "git:bc19257"}
 {"start": 525.47, "pos": 2, "before": "跟張", "from": "嘉", "to": "家", "after": "倫推的歌", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
+{"start": 810.46, "pos": 20, "before": "市值估值", "from": "公司", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "刪誤字免重複下段"}
 {"start": 1116.87, "pos": 7, "before": "vil ", "from": "Corps", "to": "Corp", "after": "", "source": "git:bc19257"}
 {"start": 1284.35, "pos": 16, "before": "易代號是", "from": "Tim", "to": "TEAM", "after": "", "source": "git:bc19257"}
 {"start": 1410.29, "pos": 5, "before": "2.9%", "from": "時尚", "to": "史上", "after": "最高", "source": "llm:qwen/qwen3.8-27b", "note": "時尚最高→史上最高 (term)"}
@@ -23,11 +27,17 @@
 {"start": 1698.41, "pos": 12, "before": "要加入龍", "from": "眼", "to": "巖", "after": "了", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 1730.79, "pos": 5, "before": "週前發現", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1747.65, "pos": 12, "before": "and ", "from": "Gophelos", "to": "Goodfellas", "after": "裡面的演", "source": "git:bc19257"}
+{"start": 1794.66, "pos": 9, "before": "手上有持", "from": "鼓", "to": "股", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「持鼓」為「持股」的誤聽，上下文討論持有股票不斷創新高。"}
 {"start": 1803.14, "pos": 4, "before": "就像我的", "from": "navidia", "to": "NVIDIA", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "navidia→NVIDIA"}
 {"start": 1822.45, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大大立光", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1849.79, "pos": 4, "before": "可是你看", "from": "域", "to": "玉", "after": "晶光就漲", "source": "qwen:qwen/qwen3.8-27b", "note": "域晶光→玉晶光"}
+{"start": 1947.01, "pos": 10, "before": "完馬斯克", "from": "轉軸", "to": "傳之後", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "馬斯克傳之後非傳產"}
+{"start": 1983.85, "pos": 8, "before": "去繳這個", "from": "集齊", "to": "即期", "after": "帳單", "source": "dual_asr:breeze25+qwen4+audit", "note": "「集齊」為「即期」之誤聽，語境為帳單到期應繳。前文[1981.49]的「集齊帳單」亦屬同一錯誤但不在可修改範圍。"}
+{"start": 1985.37, "pos": 8, "before": "一個帳單", "from": "算", "to": "雖然", "after": "看起來比", "source": "dual_asr:breeze25+qwen4+audit", "note": "「算」為「雖然」之誤聽，對照聽寫與語意均支持「雖然」。"}
 {"start": 2034.95, "pos": 2, "before": "那像", "from": "夏特", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 2069.91, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好五", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2076.91, "pos": 0, "before": "", "from": "不然", "to": "by the way，", "after": "不就還好", "source": "dual_asr:breeze25+qwen4+audit", "note": "重訓弱雞非洛基"}
+{"start": 2118.86, "pos": 7, "before": "蠻慶幸我", "from": "的", "to": "有這個", "after": "機會", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「個」，對照聽寫確認原音為「我有這個機會」"}
 {"start": 2133.88, "pos": 4, "before": "想請問股", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2165.98, "pos": 6, "before": "最近推薦", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2172.98, "pos": 2, "before": "聽到", "from": "挨", "to": "癌", "after": "大理性分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

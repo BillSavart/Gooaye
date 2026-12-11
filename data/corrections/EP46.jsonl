@@ -3,6 +3,8 @@
 {"start": 41.44, "pos": 16, "before": "送你樂天", "from": "Cobo", "to": "Kobo", "after": "的電子書", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 92.9, "pos": 20, "before": "信、反脆", "from": "RAW", "to": "弱", "after": "、股票作", "source": "git:bc19257"}
 {"start": 173.47, "pos": 24, "before": "就是百萬", "from": "族裔", "to": "主意", "after": "分享給大", "source": "git:bc19257"}
+{"start": 410.19, "pos": 13, "before": "量的一個", "from": "平台", "to": "新媒體", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「一個新媒體」，與前文「成為台灣最新最火辣」銜接更通順，語意一致。"}
+{"start": 500.03, "pos": 12, "before": "風險這一", "from": "關。", "to": "塊的話，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這一塊」且後接「的話」銜接下一句；現行逐字稿「這一關。」語意不完整，漏掉「的話」。"}
 {"start": 635.82, "pos": 10, "before": "董事長梁", "from": "赤正", "to": "次震", "after": "，他們兩", "source": "git:bc19257"}
 {"start": 1070.54, "pos": 15, "before": "千美金在", "from": "賬", "to": "帳", "after": "戶裡面的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1319.73, "pos": 5, "before": "說之前聽", "from": "古埃", "to": "股癌", "after": "大說黃建", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -15,6 +17,7 @@
 {"start": 1383.43, "pos": 3, "before": "謝謝谷", "from": "愛", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1383.43, "pos": 2, "before": "謝謝", "from": "谷", "to": "股", "after": "癌大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 谷癌→股癌"}
 {"start": 1435.12, "pos": 1, "before": "請", "from": "古埃", "to": "股癌", "after": "大大講講", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1543.52, "pos": 0, "before": "", "from": "這", "to": "選股還", "after": "是最關鍵", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「選股還是最關鍵的」，現行逐字稿漏掉「選股還是」且多了「這是」，語意不同。"}
 {"start": 1548.24, "pos": 6, "before": "講說一樣", "from": "經電龍", "to": "晶電隆", "after": "達上面回", "source": "qwen:qwen/qwen3.8-27b", "note": "經電→晶電; 龍達→隆達"}
 {"start": 1577.88, "pos": 2, "before": "包含", "from": "", "to": "京", "after": "東方在競", "source": "git:bc19257"}
 {"start": 1651.84, "pos": 8, "before": "跟著我聽", "from": "古埃", "to": "股癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}

@@ -2,6 +2,7 @@
 {"start": 14.44, "pos": 11, "before": "法國專利", "from": "Central", "to": "Sinetrol", "after": "，融獲1", "source": "llm:qwen/qwen3.8-27b", "note": "Central→Sinetrol (term)"}
 {"start": 149.82, "pos": 158, "before": "點類似說", "from": "標貝爾", "to": "Bill Burr", "after": "他之前在", "source": "git:bc19257"}
 {"start": 149.82, "pos": 64, "before": "就就是比", "from": "秋口", "to": "Choco", "after": "還不如，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 373.48, "pos": 65, "before": "大，人又", "from": "洋", "to": "養", "after": "很多，然", "source": "dual_asr:breeze25+qwen4+audit", "note": "「洋」明顯為誤聽，語意為公司人員眾多（養很多人），對照聽寫一致。"}
 {"start": 451.84, "pos": 1, "before": "做", "from": "VG", "to": "筆記", "after": "啊，然後", "source": "git:bc19257"}
 {"start": 513.42, "pos": 118, "before": "嘛，所以", "from": "DNC", "to": "低延遲", "after": "交易，我", "source": "git:bc19257"}
 {"start": 667.4, "pos": 25, "before": "一些什麼", "from": "勞斯", "to": "老師", "after": "的嘛，啊", "source": "git:bc19257"}
@@ -30,6 +31,7 @@
 {"start": 2048.32, "pos": 2, "before": "實習", "from": "掛", "to": "括", "after": "號上班，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2054.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號抱歉，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2174.37, "pos": 4, "before": "那時候幣", "from": "券", "to": "圈", "after": "很紅的時", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}
+{"start": 2303.83, "pos": 0, "before": "", "from": "你們", "to": "以後可能", "after": "要到海邊", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「以後可能要到海邊找我」，與後文「去海邊習慣被海浪打」的削波塊梗一致；「你們」明顯誤聽。"}
 {"start": 2504.38, "pos": 19, "before": "人最愛的", "from": "財", "to": "柴", "after": "犬，", "source": "git:bc19257"}
 {"start": 2507.14, "pos": 10, "before": "本上就是", "from": "財", "to": "柴", "after": "犬公園，", "source": "git:bc19257"}
 {"start": 2509.1, "pos": 6, "before": "人都在養", "from": "財", "to": "柴", "after": "犬，", "source": "git:bc19257"}
@@ -39,5 +41,6 @@
 {"start": 2567.15, "pos": 4, "before": "巨碩改名", "from": "達邁特meta edge", "to": "邁達特 MetaAge", "after": ",", "source": "git:bc19257"}
 {"start": 2579.95, "pos": 0, "before": "", "from": "加士", "to": "佳世", "after": "達的垂直", "source": "qwen:qwen/qwen3.8-27b", "note": "加士達→佳世達"}
 {"start": 2611.19, "pos": 0, "before": "", "from": "加士", "to": "佳世", "after": "達比較大", "source": "qwen:qwen/qwen3.8-27b", "note": "加士達→佳世達"}
+{"start": 2697.97, "pos": 7, "before": "到140", "from": "幾", "to": "集", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音單音節集非幾集"}
 {"start": 2892.81, "pos": 10, "before": "一個好的", "from": "check", "to": "track", "after": " rec", "source": "git:bc19257"}
 {"start": 3080.31, "pos": 3, "before": "說可以", "from": "減", "to": "撿", "after": "便宜了，", "source": "git:bc19257"}

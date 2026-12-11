@@ -1,4 +1,6 @@
+{"start": 29.3, "pos": 0, "before": "", "from": "然後", "to": "丟一顆洗碗錠，", "after": "就去客廳", "source": "dual_asr:breeze25+qwen4+audit", "note": "洗碗錠非洗碗墊"}
 {"start": 80.66, "pos": 21, "before": "門下面側", "from": "巡", "to": "裙", "after": "，", "source": "git:bc19257"}
+{"start": 119.28, "pos": 0, "before": "", "from": "就", "to": "我又不", "after": "是說沒有", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我又不是說」，語意為反駁（我並非沒開過傳統車），與上下文邏輯一致；現行「就是說」明顯誤聽。"}
 {"start": 173.86, "pos": 3, "before": "要開出", "from": "臺尼達卡", "to": "台泥 DAKA ", "after": "園區的時", "source": "git:bc19257"}
 {"start": 189.18, "pos": 7, "before": "接把整條", "from": "車群", "to": "側裙", "after": "給幹爆，", "source": "git:bc19257"}
 {"start": 516.16, "pos": 13, "before": "打電話去", "from": "撲克下", "to": "波克夏", "after": "，", "source": "git:bc19257"}
@@ -9,6 +11,7 @@
 {"start": 1549.01, "pos": 11, "before": "概是去了", "from": "P1", "to": "P/E", "after": "的16,", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 1551.23, "pos": 11, "before": "nal ", "from": "P1", "to": "P/E", "after": "的9,", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 1679.57, "pos": 17, "before": "s去分享", "from": "彪哥裡", "to": "Bill Gurley", "after": "的一個推", "source": "git:bc19257"}
+{"start": 1692.51, "pos": 0, "before": "", "from": "you", "to": "it", "after": " wil", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「it will be painful」，語意為「這會很痛苦」，Whisper 誤聽為 you will be。"}
 {"start": 1765.15, "pos": 4, "before": "就可能用", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:bc19257"}
 {"start": 1882.55, "pos": 7, "before": "些什麼賣", "from": "場韌力", "to": "廠認列", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "賣場韌力→賣廠認列 (term)"}
 {"start": 2016.59, "pos": 2, "before": "三月", "from": "每", "to": "美", "after": "股熔斷也", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
@@ -28,4 +31,5 @@
 {"start": 2608.03, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號爸媽是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2653.66, "pos": 9, "before": "能夠遇到", "from": "A", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 2785.6, "pos": 3, "before": "就想說", "from": "古來", "to": "股癌", "after": "的在吐N", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2791.22, "pos": 0, "before": "", "from": "會", "to": "一堆", "after": "有的沒有", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一堆有的沒有的」，與上下文語意一致；現行逐字稿「會有的沒有的」語意不通，判斷為辨識錯誤。"}
 {"start": 2927.06, "pos": 7, "before": "得特別是", "from": "避權", "to": "幣圈", "after": "仔蠻多這", "source": "qwen:qwen/qwen3.8-27b", "note": "避權→幣圈"}

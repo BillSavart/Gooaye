@@ -1,9 +1,13 @@
+{"start": 379.72, "pos": 4, "before": "才知道說", "from": "因為", "to": "哇靠原來", "after": "台灣真的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「哇靠」「原來」，現行漏字。"}
+{"start": 426.62, "pos": 18, "before": "覺得有點", "from": "抱歉", "to": "拍謝", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「拍謝」（台語），符合語境與說話者用詞習慣。"}
 {"start": 643.34, "pos": 6, "before": "股票跌掉", "from": "500,", "to": "50%", "after": "", "source": "git:bc19257"}
 {"start": 644.34, "pos": 0, "before": "", "from": "500", "to": "、五", "after": "成了，", "source": "git:bc19257"}
 {"start": 1069.3, "pos": 5, "before": "實有很多", "from": "架頭", "to": "價投", "after": "派有人看", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 1120.24, "pos": 2, "before": "買了", "from": "20億美", "to": "2,000萬美元", "after": "的Riv", "source": "git:bc19257"}
 {"start": 1120.24, "pos": 17, "before": "vian", "from": "跟Palaton", "to": "與Peloton", "after": ",", "source": "git:bc19257"}
 {"start": 1159.58, "pos": 9, "before": "在上一屆", "from": "1300", "to": "13F", "after": "報告顯示", "source": "git:bc19257"}
+{"start": 1165.22, "pos": 0, "before": "", "from": "可怕", "to": "搞不好", "after": "他之後就", "source": "dual_asr:breeze25+qwen4+audit", "note": "「可怕」與「搞不好」語音相近，上下文為索羅斯可能砍倉的推測語氣，對照聽寫明確為「搞不好」。句尾漏了「了」。"}
+{"start": 1165.22, "pos": 11, "before": "把它砍掉", "from": "", "to": "了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「可怕」與「搞不好」語音相近，上下文為索羅斯可能砍倉的推測語氣，對照聽寫明確為「搞不好」。句尾漏了「了」。"}
 {"start": 1225.1, "pos": 5, "before": "這一次的", "from": "13月", "to": "13F", "after": "報告，", "source": "git:bc19257"}
 {"start": 1283.5, "pos": 10, "before": "部位有動", "from": "勢", "to": "視", "after": "暴雪，", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
 {"start": 1290.46, "pos": 2, "before": "以及", "from": "New Kong", "to": "Nu Holdings", "after": ",", "source": "git:bc19257"}
@@ -18,6 +22,7 @@
 {"start": 1406.44, "pos": 6, "before": "vid ", "from": "Ayn Holt", "to": "Einhorn", "after": "其實在之", "source": "git:bc19257"}
 {"start": 1583.14, "pos": 7, "before": "你今天拿", "from": "建亞", "to": "尖牙", "after": "股來看好", "source": "git:bc19257"}
 {"start": 1584.8, "pos": 1, "before": "那", "from": "建亞", "to": "尖牙", "after": "股裡面，", "source": "git:bc19257"}
+{"start": 1756.92, "pos": 2, "before": "結果", "from": "拉鍊卡到機，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去重複並留結果"}
 {"start": 1879.28, "pos": 2, "before": "你好", "from": "夢工", "to": "孟恭", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1890.1, "pos": 2, "before": "謝謝", "from": "夢工", "to": "孟恭", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 1908.5, "pos": 3, "before": "像什麼", "from": "月豐", "to": "越峰", "after": "那一種，", "source": "qwen:qwen/qwen3.8-27b", "note": "月豐→越峰"}

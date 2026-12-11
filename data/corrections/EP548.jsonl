@@ -4,6 +4,7 @@
 {"start": 25.66, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": "的服務覆", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 51.96, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": "讓我再也", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 59.5, "pos": 6, "before": "只要下載", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 63.4, "pos": 11, "before": "專屬連結", "from": "sally.com.gooaye", "to": "saily.com/gooaye", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌為Saily非sally，且URL應以斜線分隔而非點號。對照聽寫亦為seti.com slash GOOAY1（slash=斜線）。"}
 {"start": 70.74, "pos": 1, "before": "讓", "from": "Sally", "to": "Saily", "after": "幫你解決", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 170.56, "pos": 22, "before": "些大型的", "from": "全職", "to": "權值", "after": "股。", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 913.37, "pos": 46, "before": "不是說你", "from": "頭", "to": "投", "after": "片", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
@@ -17,6 +18,7 @@
 {"start": 1374.29, "pos": 0, "before": "", "from": "競選場", "to": "晶圓廠", "after": "所做出來", "source": "git:a4277a0"}
 {"start": 1375.59, "pos": 10, "before": "是在美國", "from": "競選場", "to": "晶圓廠", "after": "做出來的", "source": "git:a4277a0"}
 {"start": 1616.51, "pos": 13, "before": "都很期待", "from": "夢工", "to": "孟恭", "after": "的生活分", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 1832.73, "pos": 0, "before": "", "from": "我先", "to": "有些人", "after": "可能講說", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講「請你跟我講我要持有什麼東西」，接著舉例回應者說法，「有些人可能講說」語意合理；「我先可能講說」語法不通。"}
 {"start": 1928.01, "pos": 9, "before": "是最近在", "from": "FRED", "to": "Threads", "after": "上草的沸", "source": "git:a4277a0"}
 {"start": 1928.01, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1935.67, "pos": 12, "before": "開始收聽", "from": "愛", "to": "癌", "after": "大節目一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -24,8 +26,25 @@
 {"start": 1946.49, "pos": 15, "before": "盤更需要", "from": "愛", "to": "癌", "after": "大的聲音", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1951.99, "pos": 8, "before": "夠活在有", "from": "愛", "to": "癌", "after": "大節目的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1958.49, "pos": 4, "before": "那就麻煩", "from": "愛", "to": "癌", "after": "大幫我對", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2024.41, "pos": 1, "before": "你", "from": "算", "to": "雖然", "after": "懂家屬會", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你雖然懂」，與後文「我可以理解」語意銜接更合理。"}
+{"start": 2062.31, "pos": 5, "before": "堆護理師", "from": "病人", "to": "不想幹", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「一堆護理師不想幹」，現行逐字稿漏聽「不想幹」且多出「病人」。"}
+{"start": 2063.31, "pos": 14, "before": "是醫美了", "from": "嗎", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一堆醫師要跑去診所或是醫美了」，現行逐字稿末尾誤聽為「嗎」。"}
+{"start": 2120.77, "pos": 2, "before": "也祝", "from": "國外", "to": "股癌", "after": "大大績效", "source": "dual_asr:breeze25+qwen4+audit", "note": "國外大大應為股癌大大"}
+{"start": 2120.77, "pos": 6, "before": "股癌大大", "from": "", "to": "的", "after": "績效早日", "source": "dual_asr:breeze25+qwen4+audit", "note": "國外大大應為股癌大大"}
+{"start": 2120.77, "pos": 14, "before": "日再創新", "from": "", "to": "高", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "國外大大應為股癌大大"}
+{"start": 2123.31, "pos": 12, "before": "下來績效", "from": "的", "to": "要再", "after": "創新高", "source": "dual_asr:breeze25+qwen4+audit", "note": "「績效的創新高」語句不通，對照聽寫為「績效要再創新高」。"}
+{"start": 2173.62, "pos": 53, "before": "是被各種", "from": "", "to": "弄", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫有「弄」字，現行漏詞。"}
+{"start": 2213.38, "pos": 9, "before": "望說就是", "from": "他", "to": "", "after": "他不要再", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫僅一個「他」，重複為口吃誤辨。"}
 {"start": 2221.72, "pos": 13, "before": "一起收聽", "from": "古來", "to": "股癌", "after": "的氣氛仔", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2225.04, "pos": 14, "before": "美當那國", "from": "醫", "to": "一", "after": "的女兒說", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文[2232.52]同句亦為「國一的女兒」，此處「國醫」為誤辨。"}
+{"start": 2255.88, "pos": 10, "before": "我覺得最", "from": "極霸", "to": "雞巴", "after": "就是這種", "source": "dual_asr:breeze25+qwen4+audit", "note": "「極霸」為「雞巴」（台語髒話）的誤聽，前後文語境一致。"}
+{"start": 2294.6, "pos": 3, "before": "曾浩平", "from": "最", "to": "主委安", "after": "安地方氣", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為主委安安氣氛仔"}
+{"start": 2294.6, "pos": 11, "before": "地方氣氛", "from": "窄", "to": "仔", "after": "想問主也", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為主委安安氣氛仔"}
+{"start": 2294.6, "pos": 15, "before": "仔想問主", "from": "也", "to": "委", "after": "覺得這個", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為主委安安氣氛仔"}
+{"start": 2294.6, "pos": 32, "before": "h交往多", "from": "", "to": "久", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為主委安安氣氛仔"}
 {"start": 2329.5, "pos": 4, "before": "選我選我", "from": "夢工", "to": "孟恭", "after": "這個神功", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2389.04, "pos": 0, "before": "", "from": "", "to": "這個算了也不算是", "after": "下降頭幫", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「這個算了也不算是」及「望你老公」，現行逐字稿漏句且缺字。"}
+{"start": 2389.04, "pos": 17, "before": "祝福一下", "from": "叫", "to": "希望", "after": "你老公一", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「這個算了也不算是」及「望你老公」，現行逐字稿漏句且缺字。"}
 {"start": 2407.44, "pos": 2, "before": "謝謝", "from": "夢工", "to": "孟恭", "after": "大大無私", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 2416.29, "pos": 12, "before": "聽也恭喜", "from": "來", "to": "癌", "after": "大家洗貨", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2429.63, "pos": 9, "before": "的感覺像", "from": "夢工", "to": "孟恭", "after": "所說的人", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
@@ -35,10 +54,15 @@
 {"start": 2491.06, "pos": 19, "before": "畢業也祝", "from": "猛攻", "to": "孟恭", "after": "大大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2500.32, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "我老公職", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2524.5, "pos": 4, "before": "祝二寶公", "from": "猛攻", "to": "孟恭", "after": "一家人平", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 2540.4, "pos": 16, "before": "道人的感", "from": "情", "to": "知", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講「不會認為業績是靠人」，是知覺/感知的意思；「感情」語意不通。對照聽寫亦為「感知」。"}
+{"start": 2612.28, "pos": 6, "before": "上市上櫃", "from": "", "to": "的", "after": "老闆他們", "source": "dual_asr:breeze25+qwen4+audit", "note": "「蝶蜓」為「跌停」的明顯誤聽，股市用語脈絡明確。另補回「的」（上市上櫃的老闆），與對照聽寫一致。"}
+{"start": 2612.28, "pos": 21, "before": "吃這麼多", "from": "蝶蜓", "to": "跌停", "after": "啊有時候", "source": "dual_asr:breeze25+qwen4+audit", "note": "「蝶蜓」為「跌停」的明顯誤聽，股市用語脈絡明確。另補回「的」（上市上櫃的老闆），與對照聽寫一致。"}
 {"start": 2668.7, "pos": 15, "before": "是說魏哲", "from": "嘉", "to": "家", "after": "也在做類", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 2707.06, "pos": 5, "before": "最後想起", "from": "來", "to": "癌", "after": "大家用金", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2771.2, "pos": 27, "before": "節目謝謝", "from": "海", "to": "癌", "after": "大每週提", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2789.9, "pos": 6, "before": "五星推爆", "from": "海", "to": "癌", "after": "大想問海", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2789.9, "pos": 10, "before": "癌大想問", "from": "海", "to": "癌", "after": "大陳柏的", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2789.9, "pos": 26, "before": "技巧嗎祝", "from": "海", "to": "癌", "after": "大闔家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2844.04, "pos": 9, "before": "界上他媽", "from": "甚至", "to": "真的", "after": "什麼人都", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「世界上他媽真的什麼人都有」，現行逐字稿「甚至…都有了」與原音不符。"}
+{"start": 2844.04, "pos": 16, "before": "麼人都有", "from": "了", "to": "", "after": "所以最後", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「世界上他媽真的什麼人都有」，現行逐字稿「甚至…都有了」與原音不符。"}
 {"start": 2874.35, "pos": 1, "before": "嗨", "from": "猛公", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}

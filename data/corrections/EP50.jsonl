@@ -12,6 +12,7 @@
 {"start": 1106.14, "pos": 5, "before": "出了一個", "from": "Moddy", "to": "Muddy", "after": " Wat", "source": "qwen:qwen/qwen3.8-27b", "note": "Moddy→Muddy"}
 {"start": 1111.86, "pos": 2, "before": "可是", "from": "Moddy", "to": "Muddy", "after": " Wat", "source": "qwen:qwen/qwen3.8-27b", "note": "Moddy→Muddy"}
 {"start": 1268.42, "pos": 4, "before": "那實際上", "from": "護生", "to": "滬深", "after": "300", "source": "qwen:qwen/qwen3.8-27b", "note": "護生→滬深"}
+{"start": 1388.13, "pos": 4, "before": "請問股大", "from": "的建議", "to": "之前", "after": "說", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「股大之前說」，語境為轉述癌大過去發言，現行逐字稿明顯聽錯。"}
 {"start": 1391.75, "pos": 4, "before": "穩健存股", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1394.89, "pos": 2, "before": "請問", "from": "每", "to": "美", "after": "股特別股", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1394.89, "pos": 7, "before": "股特別股", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -35,12 +36,14 @@
 {"start": 1622.75, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大可以透", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1731.95, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "媽的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1759.11, "pos": 7, "before": "股票上面", "from": "赤我磁磚", "to": "賜我吃穿", "after": "", "source": "git:bc19257"}
+{"start": 1789.12, "pos": 0, "before": "", "from": "台", "to": "這種財", "after": "商的訓練", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為財商非拆商"}
 {"start": 1896.98, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大出現", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1905.82, "pos": 2, "before": "之前", "from": "挨", "to": "癌", "after": "大提過", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1940.52, "pos": 1, "before": "愛", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1942.1, "pos": 3, "before": "想請問", "from": "古埃", "to": "股癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2058.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大對於光", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2061.1, "pos": 3, "before": "自從除", "from": "全", "to": "權", "after": "息之後", "source": "git:bc19257"}
+{"start": 2304.01, "pos": 11, "before": "五星吹捧", "from": "鳳", "to": "奉", "after": "上", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為奉上非Phone上"}
 {"start": 2346.95, "pos": 5, "before": "有分享在", "from": "名", "to": "美", "after": "股群裡面", "source": "git:bc19257"}
 {"start": 2351.65, "pos": 3, "before": "這個雲", "from": "關", "to": "端", "after": "相關的概", "source": "git:bc19257"}
 {"start": 2405.13, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "做好事", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}

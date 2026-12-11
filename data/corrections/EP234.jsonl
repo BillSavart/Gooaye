@@ -1,4 +1,7 @@
+{"start": 74.24, "pos": 73, "before": "久幸福又", "from": "在這裡", "to": "再次的離我們遠去", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿「幸福又在這裡」與後文（跌回負值、不可理喻）語意完全相反；對照聽寫明確為「幸福又再次的離我們遠去」，且與上下文邏輯一致。"}
 {"start": 202.2, "pos": 7, "before": "去找這些", "from": "栽", "to": "載", "after": "板廠商", "source": "qwen:qwen/qwen3.8-27b", "note": "栽板→載板"}
+{"start": 401.76, "pos": 7, "before": "行情不好", "from": "說", "to": "的時候", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「行情不好的時候」，現行逐字稿漏了「的時候」且誤將「候」聽成「說」。"}
+{"start": 473.14, "pos": 1, "before": "你", "from": "也在", "to": "還是要", "after": "留在市場", "source": "dual_asr:breeze25+qwen4+audit", "note": "「也在留」語法不通，對照聽寫為「還是要留」，語意更合理。"}
 {"start": 579.77, "pos": 4, "before": "或是一個", "from": "VO", "to": "VOO", "after": "就解決了", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 725.15, "pos": 12, "before": "享他的對", "from": "賬", "to": "帳", "after": "單的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 878.36, "pos": 6, "before": "因為大成", "from": "剛", "to": "鋼", "after": "開出一個", "source": "qwen:qwen/qwen3.8-27b", "note": "大成剛→大成鋼"}
@@ -54,4 +57,6 @@
 {"start": 2745.79, "pos": 6, "before": "剛才講的", "from": "臺子旗", "to": "台指期", "after": "配一個C", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2789.35, "pos": 4, "before": "沒有開槓", "from": "杆", "to": "桿", "after": "的角度", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2810.05, "pos": 4, "before": "使用高槓", "from": "杆", "to": "桿", "after": "的策略跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2959.22, "pos": 0, "before": "", "from": "", "to": "所以這個女朋友是一個非常細心的人而且", "after": "我覺得他", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽整句「所以這個女朋友是一個非常細心的人」，且「他」應為「她」（指女朋友）。"}
+{"start": 2959.22, "pos": 21, "before": "且我覺得", "from": "他", "to": "她", "after": "講的很對", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽整句「所以這個女朋友是一個非常細心的人」，且「他」應為「她」（指女朋友）。"}
 {"start": 2982.42, "pos": 9, "before": "有台股的", "from": "胎質", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "胎質期→台指期"}

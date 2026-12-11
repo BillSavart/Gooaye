@@ -3,12 +3,14 @@
 {"start": 782.06, "pos": 5, "before": "型的鋁壓", "from": "柱", "to": "鑄", "after": "機，", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
 {"start": 788.6, "pos": 14, "before": "去做鋁壓", "from": "柱", "to": "鑄", "after": "機，", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
 {"start": 792.26, "pos": 4, "before": "這個鋁壓", "from": "柱", "to": "鑄", "after": "機它本身", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
+{"start": 987.66, "pos": 4, "before": "那如果是", "from": "bore", "to": "bull", "after": " cas", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論特斯拉目標價的 bear/base/bull case，「bore」為「bull」誤聽。"}
 {"start": 1039.4, "pos": 4, "before": "開什麼車", "from": "商", "to": "行", "after": "，", "source": "git:bc19257"}
 {"start": 1553.54, "pos": 6, "before": "知道五大", "from": "ADM", "to": "IDM", "after": "他們的業", "source": "llm:qwen/qwen3.8-27b", "note": "ADM→IDM (term)"}
 {"start": 1779.98, "pos": 6, "before": "說我就是", "from": "隻", "to": "只", "after": "會做多的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1829.78, "pos": 2, "before": "記得", "from": "AIDA", "to": "癌大", "after": "說過，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1856.04, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "知道20", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1923.32, "pos": 6, "before": "建案就是", "from": "隻", "to": "只", "after": "會賠錢，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1944.18, "pos": 5, "before": "些東西為", "from": "我們", "to": "什麼", "after": "講科技通", "source": "dual_asr:breeze25+qwen4+audit", "note": "「為我們講」是「為什麼講」的語音誤聽，對照聽寫明確顯示原音。"}
 {"start": 2240.64, "pos": 1, "before": "幣", "from": "券", "to": "圈", "after": "的世界裡", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}
 {"start": 2261.82, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2303.16, "pos": 4, "before": "那想請問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -30,6 +32,7 @@
 {"start": 2571.93, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大怎麼決", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2674.05, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大跟各位", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2805.34, "pos": 0, "before": "", "from": "Ashren", "to": "Ed Sheeran", "after": "跟貝克漢", "source": "git:bc19257"}
+{"start": 2865.9, "pos": 15, "before": "同儕壓力", "from": "", "to": "，你不覺得長大之後家長們也都在同儕壓力嗎？這就是一個社會氛圍啦", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並移除換行"}
 {"start": 2895.18, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大超棒", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2896.1, "pos": 4, "before": "超級認同", "from": "挨", "to": "癌", "after": "大謝謝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2898.14, "pos": 6, "before": "頭顧老師", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

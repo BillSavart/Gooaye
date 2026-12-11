@@ -1,13 +1,21 @@
 {"start": 32.63, "pos": 5, "before": "意思的是", "from": "eatgather", "to": "Eatgether", "after": "是個報名", "source": "git:bc19257"}
+{"start": 118.34, "pos": 4, "before": "那後來下", "from": "來是", "to": "一次", "after": "決定，反", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下來是」應為「一次」（Breeze: 下一次）；「沒」應為「面」（Breeze: 最後面），語意才通順——反正最後面一直錄到就算了。"}
+{"start": 118.34, "pos": 31, "before": "反正最後", "from": "沒", "to": "面", "after": "一直錄到", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下來是」應為「一次」（Breeze: 下一次）；「沒」應為「面」（Breeze: 最後面），語意才通順——反正最後面一直錄到就算了。"}
+{"start": 145.58, "pos": 14, "before": "音造成的", "from": "問題", "to": "騷擾", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「騷擾」，語境為噪音對人的干擾，非泛稱問題。"}
+{"start": 148.78, "pos": 0, "before": "", "from": "因為", "to": "任何那種", "after": "你會對不", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「任何那種」，現行逐字稿漏聽此部分。"}
 {"start": 243.88, "pos": 7, "before": "去參加了", "from": "白", "to": "百", "after": "靈果的1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 319.92, "pos": 15, "before": "一個就是", "from": "Face", "to": "Race", "after": "嘛。", "source": "llm:qwen/qwen3.8-27b", "note": "Face→Race (term)"}
 {"start": 372.6, "pos": 7, "before": "其實我在", "from": "骨牌", "to": "股癌", "after": "上面已經", "source": "git:bc19257"}
+{"start": 580.6, "pos": 5, "before": "至破千%", "from": "的", "to": "", "after": "是不等。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「percent 是不等」，現行多出一個「的」字導致語句不通順"}
 {"start": 591.94, "pos": 3, "before": "我看到", "from": "市井", "to": "私訊", "after": "說。", "source": "llm:qwen/qwen3.8-27b", "note": "市井說→私訊說 (term)"}
 {"start": 592.42, "pos": 10, "before": "定會成立", "from": "知久", "to": "自救", "after": "會。", "source": "git:bc19257"}
 {"start": 653.6, "pos": 2, "before": "什麼", "from": "太", "to": "泰", "after": "金寶啊。", "source": "qwen:qwen/qwen3.8-27b", "note": "太金→泰金; 太金寶→泰金寶"}
 {"start": 656.2, "pos": 0, "before": "", "from": "太聚恆", "to": "泰聚亨", "after": "啊。", "source": "git:bc19257"}
 {"start": 656.96, "pos": 0, "before": "", "from": "程", "to": "晨", "after": "訊科啊。", "source": "git:bc19257"}
+{"start": 721.44, "pos": 11, "before": "做這樣的", "from": "措施", "to": "處置", "after": "啊。", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論交易所對DR股的「處置」措施，對照聽寫亦為「處置」，現行逐字稿誤聽為「措施」。"}
 {"start": 736.2, "pos": 1, "before": "叫", "from": "基歐", "to": "績優", "after": "古夢想家", "source": "qwen:qwen/qwen3.8-27b", "note": "基歐→績優"}
+{"start": 969.71, "pos": 0, "before": "", "from": "有一個", "to": "出了", "after": "問題之後", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為保險商一旦出事就要理賠，「出了一個問題」語意更合理"}
+{"start": 1008.09, "pos": 1, "before": "理", "from": "算", "to": "專", "after": "在賣你東", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為銀行理專"}
 {"start": 1134.49, "pos": 8, "before": "始看到網", "from": "絡", "to": "路", "after": "上有些人", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1916.89, "pos": 5, "before": "方說有些", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1921.35, "pos": 3, "before": "那有些", "from": "賬", "to": "帳", "after": "號呢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

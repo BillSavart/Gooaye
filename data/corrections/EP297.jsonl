@@ -1,16 +1,22 @@
 {"start": 564.21, "pos": 9, "before": "果只有賣", "from": "銷扣", "to": "Sell Call", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 592.03, "pos": 4, "before": "論損我的", "from": "銷扣", "to": "Sell Call", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call; 銷扣，→Sell Call，"}
+{"start": 592.03, "pos": 0, "before": "", "from": "論", "to": "認", "after": "損我的S", "source": "dual_asr:breeze25+qwen4+audit", "note": "「論損」為誤聽，正確應為「認損」（承認虧損／認賠），對照聽寫亦為「認損」。"}
 {"start": 623.49, "pos": 7, "before": "賣兩口的", "from": "銷扣", "to": "Sell Call", "after": "就好，", "source": "qwen:qwen/qwen3.8-27b", "note": "銷扣→Sell Call"}
 {"start": 677.57, "pos": 6, "before": "我看你的", "from": "抑震", "to": "印證", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "抑震→印證 (term)"}
 {"start": 697.52, "pos": 1, "before": "像", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
+{"start": 706.32, "pos": 11, "before": "做完全的", "from": "Cell Cover", "to": "Sell Covered", "after": " Cal", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論選擇權操作策略，Breeze 聽寫為 self-cover code（即 Sell Covered Call），現行逐字稿的 Cell Cover "}
 {"start": 796.7, "pos": 3, "before": "然後被", "from": "PTE", "to": "PTT", "after": "酸說是不", "source": "git:bc19257"}
 {"start": 1333.34, "pos": 6, "before": "7奈米的", "from": "駕", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1342.88, "pos": 3, "before": "可能在", "from": "Guyden", "to": "Guidance", "after": "這邊沒有", "source": "git:bc19257"}
 {"start": 1346.88, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率的部", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1368.04, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率是有", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1470.08, "pos": 0, "before": "", "from": "", "to": "maybe even ", "after": "20%的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示講者在此處說的是「maybe even 20%」，現行逐字稿漏掉了英文口語部分。"}
 {"start": 1475.42, "pos": 7, "before": "前大多數", "from": "頭", "to": "投", "after": "片可能是", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1525.6, "pos": 6, "before": "於說晶片", "from": "頭", "to": "投", "after": "片是頭6", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1560.06, "pos": 0, "before": "", "from": "他", "to": "好像", "after": "隨時都可", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確有「好像」二字，現行逐字稿漏聽"}
 {"start": 1649.29, "pos": 10, "before": "長每年的", "from": "K格", "to": "CAGR", "after": "應該有個", "source": "git:bc19257"}
+{"start": 1738.59, "pos": 0, "before": "", "from": "佛謀宰", "to": "FOMO仔也", "after": "是會被懲", "source": "dual_asr:breeze25+qwen4+audit", "note": "「佛謀宰」為 FOMO 仔的語音誤聽，對照聽寫明確標註 FOMO 仔。"}
+{"start": 1908.73, "pos": 5, "before": "是國安法", "from": "就撞", "to": "不是有創", "after": "一個低點", "source": "dual_asr:breeze25+qwen4+audit", "note": "補不是有並修創低點"}
 {"start": 1984.65, "pos": 7, "before": "在台灣是", "from": "PRJOJO", "to": "PR99", "after": "的，", "source": "git:bc19257"}
 {"start": 2038.47, "pos": 6, "before": "五金吹捧", "from": "挨", "to": "癌", "after": "大熊熊，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2044.99, "pos": 4, "before": "到現在把", "from": "骨骸", "to": "股癌", "after": "當作健身", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
@@ -31,6 +37,7 @@
 {"start": 2690.4, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2802.62, "pos": 11, "before": "歡的一個", "from": "架頭", "to": "價投", "after": "，", "source": "git:bc19257"}
 {"start": 2804.4, "pos": 0, "before": "", "from": "Monish Publite", "to": "Mohnish Pabrai", "after": ",", "source": "git:bc19257"}
+{"start": 2840.04, "pos": 19, "before": "吃的下檔", "from": "方法", "to": "風險", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 聽寫「下達風險」語音吻合，上下文談策略風險，且下一句即為「那是一個很大的風險」，「方法」明顯誤聽。"}
 {"start": 2846.82, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大總是說", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2867.16, "pos": 4, "before": "不是短線", "from": "掛", "to": "括", "after": "號不到一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2870.34, "pos": 17, "before": "的心態聽", "from": "骨牌", "to": "股癌", "after": "嗎，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

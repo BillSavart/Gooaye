@@ -1,3 +1,5 @@
+{"start": 286.63, "pos": 0, "before": "", "from": "想", "to": "打", "after": "成一片未", "source": "dual_asr:breeze25+qwen4+audit", "note": "「想成一片」應為「打成一片」（成語）；「會不會」對照聽寫為「會比較」，語意更通順且符合上下文。"}
+{"start": 286.63, "pos": 7, "before": "片未來會", "from": "不會", "to": "比較", "after": "有機會什", "source": "dual_asr:breeze25+qwen4+audit", "note": "「想成一片」應為「打成一片」（成語）；「會不會」對照聽寫為「會比較」，語意更通順且符合上下文。"}
 {"start": 405.57, "pos": 0, "before": "", "from": "廚師", "to": "除濕", "after": "機放進去", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
 {"start": 553.71, "pos": 7, "before": "在進來卡", "from": "威", "to": "位", "after": "，", "source": "git:bc19257"}
 {"start": 633.65, "pos": 4, "before": "或是利率", "from": "起", "to": "期", "after": "貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "利率起貨→利率期貨"}
@@ -6,6 +8,7 @@
 {"start": 788.63, "pos": 0, "before": "", "from": "受", "to": "壽", "after": "險公司去", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 838.59, "pos": 6, "before": "看到這個", "from": "受", "to": "壽", "after": "險受災，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 842.33, "pos": 8, "before": "康下面有", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 868.53, "pos": 3, "before": "就是大", "from": "概", "to": "家一直", "after": "講說很慘", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「大家一直講說」，語音差距大且語意更通順。"}
 {"start": 874.19, "pos": 11, "before": "東就是潤", "from": "城", "to": "成", "after": "投資，", "source": "git:bc19257"}
 {"start": 876.75, "pos": 3, "before": "這個潤", "from": "城", "to": "成", "after": "投資，", "source": "git:bc19257"}
 {"start": 880.39, "pos": 10, "before": "股東是潤", "from": "太泉", "to": "泰全", "after": "，", "source": "git:bc19257"}
@@ -22,6 +25,9 @@
 {"start": 943.27, "pos": 0, "before": "", "from": "禁止", "to": "淨值", "after": "被打到谷", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
 {"start": 997.15, "pos": 11, "before": "有注意到", "from": "Y&F", "to": "YM", "after": "的表現是", "source": "review", "note": "tier1b: Dow E-mini futures YM"}
 {"start": 1311.28, "pos": 2, "before": "這些", "from": "受", "to": "壽", "after": "險公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 1464.36, "pos": 6, "before": "了一大堆", "from": "場", "to": "長", "after": "約，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「場約」應為「長約」（long-term contract），後文亦多次出現「長約」，語音相同但現行稿誤判。"}
+{"start": 1465.78, "pos": 0, "before": "", "from": "然後我", "to": "有沒有", "after": "覺得似曾", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「有沒有覺得似曾相識」，與後句「有沒有覺得跟那些半導體 foundry 很像」形成口語排比，現行稿「然後我覺得」疑為誤聽。"}
+{"start": 1467.64, "pos": 0, "before": "", "from": "然後我", "to": "有沒有", "after": "覺得跟那", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，對照聽寫為「有沒有覺得」，與前句形成口語排比問句結構。"}
 {"start": 1469.88, "pos": 3, "before": "簽一堆", "from": "場", "to": "長", "after": "約，", "source": "git:bc19257"}
 {"start": 1471.46, "pos": 0, "before": "", "from": "場", "to": "長", "after": "約絕對不", "source": "git:bc19257"}
 {"start": 1506.02, "pos": 5, "before": "1月3號", "from": "Chinion", "to": "Cheniere", "after": " Ene", "source": "git:bc19257"}
@@ -32,6 +38,7 @@
 {"start": 1738.07, "pos": 2, "before": "啃起", "from": "來", "to": "癌", "after": "大拿起腹", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1745.47, "pos": 1, "before": "做", "from": "來", "to": "癌", "after": "大股票長", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1814.07, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 1956.68, "pos": 0, "before": "", "from": "在", "to": "但是有", "after": "家庭之後", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「但是有家庭之後」，語意上承接前文搬出去解決問題後轉折，現行逐字稿漏聽了「但是」。"}
 {"start": 1966.28, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2087.74, "pos": 2, "before": "那個", "from": "古來", "to": "股癌", "after": "的亂講，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2254.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼亞五", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -62,3 +69,4 @@
 {"start": 2806.02, "pos": 10, "before": "是美國的", "from": "Dial", "to": "Diodes", "after": ",", "source": "git:bc19257"}
 {"start": 2812.62, "pos": 4, "before": "再來還有", "from": "茂聯", "to": "貿聯-KY", "after": "，", "source": "git:bc19257"}
 {"start": 2815.12, "pos": 7, "before": "下的像是", "from": "光", "to": "廣", "after": "宇，", "source": "git:bc19257"}
+{"start": 3071.28, "pos": 4, "before": "不知道你", "from": "不", "to": "有沒有", "after": "聽懂我的", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：對照聽寫明確為「不知道你有沒有聽懂我的意思」，現行逐字稿漏了「有沒有」。"}

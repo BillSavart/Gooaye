@@ -1,5 +1,9 @@
 {"start": 65.48, "pos": 75, "before": "給大家，", "from": "gooay88", "to": "gooaye88", "after": "，然後說", "source": "review", "note": "tier1c: promo code"}
 {"start": 98.6, "pos": 79, "before": "道了，啊", "from": "古白地", "to": "股癌訂", "after": "假鮑魚。", "source": "git:bc19257"}
+{"start": 98.6, "pos": 52, "before": "後不敢亂", "from": "電", "to": "訂", "after": "東西了，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講訂購物品（吉他、鮑魚），「亂訂」才合理；「亂電」為誤聽。對照聽寫亦為「亂訂」。"}
+{"start": 129.2, "pos": 58, "before": "是比較摳", "from": "我們", "to": "門", "after": "這樣。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「摳門」被誤聽為「摳我們」，前後文談省錢／花錢語意明確指向「摳門」。"}
+{"start": 318.58, "pos": 12, "before": "把你阿嬤", "from": "月穎", "to": "也已經", "after": "掛掉，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「月穎」為幻覺輸出；對照聽寫還原為「也已經掛掉了」，且與後文[321.30]「為什麼要把她放在家裡」語意銜接。"}
+{"start": 318.58, "pos": 17, "before": "已經掛掉", "from": "", "to": "了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「月穎」為幻覺輸出；對照聽寫還原為「也已經掛掉了」，且與後文[321.30]「為什麼要把她放在家裡」語意銜接。"}
 {"start": 630.66, "pos": 4, "before": "主委或是", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 680.64, "pos": 16, "before": "rry的", "from": "App", "to": "Ape", "after": " Clu", "source": "git:bc19257"}
 {"start": 730.8, "pos": 6, "before": "果你是當", "from": "趙孟哲", "to": "造夢者", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "趙孟哲→造夢者 (term)"}
@@ -9,6 +13,9 @@
 {"start": 1401.25, "pos": 3, "before": "因為他", "from": "Arculus", "to": "Oculus", "after": "真的賣超", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
 {"start": 1407.75, "pos": 2, "before": "可能", "from": "Arculus", "to": "Oculus", "after": "變成很多", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
 {"start": 1421.69, "pos": 2, "before": "假設", "from": "Arculus", "to": "Oculus", "after": "的試戰又", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
+{"start": 1452.03, "pos": 6, "before": "的部分是", "from": "一兩一而", "to": "year on year ", "after": "22%到", "source": "dual_asr:breeze25+qwen4+audit", "note": "「一兩一而」為「year on year」誤聽；句號修正數字斷開問題"}
+{"start": 1452.03, "pos": 24, "before": "2%到了", "from": "453,", "to": "453.", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「一兩一而」為「year on year」誤聽；句號修正數字斷開問題"}
+{"start": 1454.91, "pos": 0, "before": "", "from": "3.2", "to": "2", "after": "億美元V", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原正確數字：453.2億美元被錯誤斷開為 453, + 3.2億"}
 {"start": 1501.97, "pos": 7, "before": "分是年增", "from": "一兩一而31", "to": "YoY31", "after": "%到了1", "source": "git:bc19257"}
 {"start": 1540.31, "pos": 3, "before": "營收是", "from": "一兩一而", "to": "YoY", "after": "年增12", "source": "git:bc19257"}
 {"start": 1597.51, "pos": 9, "before": "NOX跟", "from": "RISC-IQ", "to": "RiskIQ", "after": ",", "source": "git:bc19257"}
@@ -23,6 +30,7 @@
 {"start": 1814.87, "pos": 9, "before": "年都會做", "from": "平", "to": "蘋", "after": "概股，", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1816.49, "pos": 7, "before": "年都會做", "from": "平", "to": "蘋", "after": "概股，", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1831.93, "pos": 2, "before": "這個", "from": "平", "to": "蘋", "after": "概股的表", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
+{"start": 1867.57, "pos": 10, "before": "說出貨遞", "from": "眼，", "to": "延，那可能會拉到明年 Q1 或什麼的，就是這可能是一個原因，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「遞眼」為「遞延」之誤聽；對照聽寫顯示漏聽了中間一句補充說明。"}
 {"start": 1963.07, "pos": 5, "before": "例來說像", "from": "蓬城", "to": "朋程", "after": "，", "source": "git:bc19257"}
 {"start": 1964.25, "pos": 0, "before": "", "from": "蓬城", "to": "朋程", "after": "也是我們", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}
 {"start": 1968.79, "pos": 2, "before": "講到", "from": "蓬城", "to": "朋程", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "蓬城→朋程"}

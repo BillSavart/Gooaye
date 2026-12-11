@@ -4,9 +4,13 @@
 {"start": 226.0, "pos": 11, "before": "個VIP", "from": "參許", "to": "餐敘", "after": "，", "source": "git:bc19257"}
 {"start": 228.82, "pos": 5, "before": "後面辦在", "from": "前", "to": "錢", "after": "櫃的一個", "source": "git:bc19257"}
 {"start": 228.82, "pos": 13, "before": "個很大的", "from": "寶箱", "to": "包廂", "after": "，", "source": "git:bc19257"}
+{"start": 291.42, "pos": 0, "before": "", "from": "就", "to": "結果", "after": "我進去裡", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確有「結果」一詞，現行逐字稿漏聽。"}
+{"start": 292.16, "pos": 13, "before": "各樣的不", "from": "是", "to": "適", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文談環境煙味等不適，「不是」為「不適」的同音誤聽。"}
 {"start": 469.55, "pos": 0, "before": "", "from": "你會犧牲掉很多東西，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1044.75, "pos": 5, "before": "然說像是", "from": "Age", "to": "Edge", "after": ",", "source": "git:bc19257"}
 {"start": 1052.57, "pos": 2, "before": "就是", "from": "Intel", "to": "Internet", "after": " Exp", "source": "git:bc19257"}
+{"start": 1267.32, "pos": 0, "before": "", "from": "前", "to": "最後", "after": "面發現說", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「最後面發現說」，語意上承接前文挑毛病、後文企業投入才太慢的邏輯，現行逐字稿漏聽了「後」字。"}
+{"start": 1293.48, "pos": 7, "before": "今天看到", "from": "CheckGPT", "to": "ChatGPT", "after": "的時候，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論 AI 與 Data Center，對照聽寫明確為 chatGPT，現行逐字稿誤聽為 CheckGPT。"}
 {"start": 1313.24, "pos": 9, "before": "在目前的", "from": "CheckGPT", "to": "ChatGPT", "after": "上面沒有", "source": "git:bc19257"}
 {"start": 1359.44, "pos": 3, "before": "其實在", "from": "Age", "to": "Edge", "after": " AI的", "source": "git:bc19257"}
 {"start": 1390.76, "pos": 2, "before": "然後", "from": "Age", "to": "Edge", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
@@ -15,6 +19,7 @@
 {"start": 1563.94, "pos": 0, "before": "", "from": "Paulo Auto", "to": "Palo Alto", "after": " Net", "source": "git:bc19257"}
 {"start": 1640.02, "pos": 1, "before": "在", "from": "PD", "to": "PTT", "after": "上面有人", "source": "git:bc19257"}
 {"start": 1640.02, "pos": 12, "before": "講說什麼", "from": "古IA", "to": "股癌", "after": ",", "source": "git:bc19257"}
+{"start": 1789.19, "pos": 7, "before": "有人想到", "from": "乾爹", "to": "幹你娘", "after": "非農數據", "source": "dual_asr:breeze25+qwen4+audit", "note": "「乾爹」為聽錯，對照聽寫與上下文均為髒話「幹你娘」"}
 {"start": 1831.89, "pos": 6, "before": "那個什麼", "from": "杏華", "to": "信驊", "after": "的一月一", "source": "git:bc19257"}
 {"start": 1831.89, "pos": 11, "before": "驊的一月", "from": "一輪一輪", "to": "營收", "after": "幹他什麼", "source": "git:bc19257"}
 {"start": 1839.79, "pos": 1, "before": "像", "from": "杏華", "to": "信驊", "after": "的BMC", "source": "qwen:qwen/qwen3.8-27b", "note": "杏華→信驊"}
@@ -23,6 +28,7 @@
 {"start": 1990.88, "pos": 4, "before": "另外想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1991.96, "pos": 10, "before": "擇權來做", "from": "trading", "to": "trailing", "after": " sto", "source": "qwen:qwen/qwen3.8-27b", "note": "trading→trailing"}
 {"start": 1997.5, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2086.32, "pos": 0, "before": "", "from": "就是你可能摳個，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "[2084.76]與[2086.32]文字完全相同，為幻覺重複；對照聽寫此處無對應的第二次重複。"}
 {"start": 2132.06, "pos": 8, "before": "意到它的", "from": "銀行", "to": "隱含", "after": "波動率是", "source": "git:bc19257"}
 {"start": 2135.34, "pos": 11, "before": "做一個雙", "from": "敗", "to": "買", "after": "，", "source": "git:bc19257"}
 {"start": 2146.94, "pos": 0, "before": "", "from": "Joy", "to": "Joel", "after": " Gre", "source": "git:bc19257"}
@@ -36,6 +42,8 @@
 {"start": 2212.66, "pos": 2, "before": "想聽", "from": "愛", "to": "癌", "after": "大的因應", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2256.22, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大覺得如", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2259.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大有興趣", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2314.7, "pos": 4, "before": "所以算是", "from": "一", "to": "", "after": "個蠻有趣", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 聽寫為「新穎 idea」，與喪屍末日語境吻合；「心理」明顯是同音誤聽。"}
+{"start": 2314.7, "pos": 9, "before": "蠻有趣的", "from": "心理", "to": "新穎 ", "after": "idea", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 聽寫為「新穎 idea」，與喪屍末日語境吻合；「心理」明顯是同音誤聽。"}
 {"start": 2327.9, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "講話速度", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2344.94, "pos": 4, "before": "希望透過", "from": "AIDA", "to": "癌大", "after": "的聲量，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2352.42, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "是怎麼問", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -44,5 +52,7 @@
 {"start": 2579.31, "pos": 3, "before": "所謂的", "from": "未", "to": "胃", "after": "納量就是", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2600.41, "pos": 8, "before": "可能是有", "from": "未", "to": "胃", "after": "納量的限", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2733.19, "pos": 4, "before": "那個跟蒙", "from": "哥", "to": "格", "after": "一樣，", "source": "git:bc19257"}
+{"start": 2759.67, "pos": 0, "before": "", "from": "", "to": "因為你去網路上看100篇這樣的文章，", "after": "對你也不", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏句還原：Breeze 清楚聽出「因為你去網路上看100篇這樣的文章」，現行逐字稿遺漏此句。"}
 {"start": 2833.64, "pos": 2, "before": "請教", "from": "來", "to": "癌", "after": "大家有何", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2974.08, "pos": 2, "before": "他為", "from": "瞭", "to": "了", "after": "解這個成", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3031.3, "pos": 7, "before": "你可以死", "from": "是要死", "to": "了這條心", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「死是要死」語意不通，對照聽寫為「死了這條心」，符合上下文語意。"}

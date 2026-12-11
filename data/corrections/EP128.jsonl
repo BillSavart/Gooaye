@@ -1,13 +1,17 @@
 {"start": 0.0, "pos": 29, "before": "lus ", "from": "泰", "to": "鈦", "after": "金卡贊助", "source": "git:bc19257"}
 {"start": 90.22, "pos": 7, "before": "財，信用", "from": "智障", "to": "至上", "after": "，循環利", "source": "git:bc19257"}
+{"start": 143.56, "pos": 19, "before": "致火車出", "from": "現", "to": "軌", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「出軌」，且上下文談施工悲劇與火車事故，「出現」語意不通，確認為漏字誤聽。"}
 {"start": 321.42, "pos": 25, "before": "叫做《灰", "from": "街", "to": "階", "after": "思考》啦", "source": "git:bc19257"}
 {"start": 472.28, "pos": 8, "before": "我這本《", "from": "會街", "to": "灰階", "after": "思考》就", "source": "git:bc19257"}
+{"start": 563.72, "pos": 6, "before": "大家知道", "from": "我", "to": "有", "after": "這件事情", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修有這件事勿重複"}
 {"start": 913.2, "pos": 8, "before": "去算那個", "from": "南淵", "to": "能源、", "after": "FSD那", "source": "git:bc19257"}
 {"start": 1132.54, "pos": 2, "before": "去做", "from": "Stop Buy Back", "to": "Stock Buyback", "after": "跟Rep", "source": "git:bc19257"}
 {"start": 1142.12, "pos": 2, "before": "但是", "from": "環部", "to": "緩步", "after": "向上，", "source": "git:bc19257"}
 {"start": 1403.68, "pos": 7, "before": "要換這個", "from": "Peltier Singer", "to": "Pat Gelsinger", "after": "之後呢，", "source": "git:bc19257"}
 {"start": 1497.24, "pos": 12, "before": "電的就是", "from": "B&W", "to": "BMW", "after": "贊助的，", "source": "git:bc19257"}
 {"start": 1581.2, "pos": 6, "before": "搞不好是", "from": "乾", "to": "幹", "after": "媽的智慧", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1742.28, "pos": 0, "before": "", "from": "GH", "to": "然後下面一位這個yufddgh，", "after": "他說劉德", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並依BRZ修ID"}
+{"start": 1742.28, "pos": 22, "before": "劉德華鐵", "from": "爐", "to": "盧", "after": "阿姆斯特", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並依BRZ修ID"}
 {"start": 1767.6, "pos": 6, "before": "想問一下", "from": "挨", "to": "癌", "after": "大對於N", "source": "git:bc19257"}
 {"start": 1887.2, "pos": 1, "before": "聽", "from": "AIDA", "to": "癌大", "after": "的講古也", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1888.72, "pos": 11, "before": "想希望被", "from": "AIDA", "to": "癌大", "after": "看到，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

@@ -33,18 +33,23 @@
 {"start": 402.79, "pos": 0, "before": "", "from": "晏良", "to": "尹衍樑", "after": "跟王雪紅", "source": "git:bc19257"}
 {"start": 447.47, "pos": 2, "before": "陸學", "from": "生", "to": "森", "after": "他有他的", "source": "git:bc19257"}
 {"start": 724.18, "pos": 21, "before": "能，就是", "from": "狗狗羅", "to": "Gogoro", "after": "這邊要去", "source": "git:bc19257"}
+{"start": 817.18, "pos": 25, "before": "小氣鬼，", "from": "挨", "to": "愛", "after": "計較，然", "source": "dual_asr:breeze25+qwen4+audit", "note": "「挨計較」非正確詞彙，上下文語意為「小氣鬼、愛計較」，對照聽寫亦為「愛計較」。"}
 {"start": 838.52, "pos": 21, "before": "啊，就是", "from": "同處", "to": "統促", "after": "黨的，暴", "source": "git:bc19257"}
 {"start": 980.34, "pos": 10, "before": "一個就是", "from": "教堂", "to": "焦糖", "after": "哥哥", "source": "git:bc19257"}
 {"start": 1167.08, "pos": 17, "before": "是那個凱", "from": "裡", "to": "莉", "after": "去糾正他", "source": "git:bc19257"}
+{"start": 1254.36, "pos": 26, "before": "是笑到黑", "from": "菇", "to": "姑", "after": "，就笑到", "source": "dual_asr:breeze25+qwen4+audit", "note": "台語哮喘應作笑到黑姑"}
 {"start": 1397.18, "pos": 0, "before": "", "from": "Harmux", "to": "Howard Marks", "after": ", Ra", "source": "git:bc19257"}
 {"start": 1521.6, "pos": 2, "before": "永和", "from": "電臺頭", "to": "Radiohead", "after": "小粉絲，", "source": "git:bc19257"}
 {"start": 1525.94, "pos": 2, "before": "想聽", "from": "古來", "to": "股癌", "after": "大聊Ra", "source": "git:bc19257"}
 {"start": 1553.88, "pos": 4, "before": "The ", "from": "Band", "to": "Bends", "after": "跟OK ", "source": "git:bc19257"}
 {"start": 1608.1, "pos": 9, "before": "有一個在", "from": "KQEP", "to": "KQED", "after": " Stu", "source": "git:bc19257"}
+{"start": 1727.45, "pos": 29, "before": "多號稱在", "from": "谷", "to": "股", "after": "海中撈了", "source": "dual_asr:breeze25+qwen4+audit", "note": "谷海國外均為股海誤聽"}
 {"start": 1770.28, "pos": 2, "before": "大大", "from": "雅尼", "to": "亞泥", "after": "的例子說", "source": "qwen:qwen/qwen3.8-27b", "note": "雅尼→亞泥"}
 {"start": 1794.02, "pos": 3, "before": "那其實", "from": "雅尼", "to": "亞泥", "after": "我講嘛，", "source": "git:bc19257"}
 {"start": 1794.02, "pos": 16, "before": "不贏徐旭", "from": "中", "to": "東", "after": "，所以就", "source": "git:bc19257"}
 {"start": 1794.02, "pos": 27, "before": "買爆他的", "from": "雅尼", "to": "亞泥", "after": "嘛，因為", "source": "git:bc19257"}
 {"start": 1864.86, "pos": 27, "before": "條狗就是", "from": "隻", "to": "只", "after": "會廢而已", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1892.71, "pos": 0, "before": "", "from": "出去顯", "to": "儲蓄險", "after": "不推薦的", "source": "git:bc19257"}
+{"start": 1910.83, "pos": 2, "before": "得知", "from": "國外", "to": "股癌", "after": "大只有2", "source": "dual_asr:breeze25+qwen4+audit", "note": "「國外大」明顯是「股癌大」（主播謝孟恭）的誤聽，前後文及後文均稱「股癌大」。"}
+{"start": 1912.59, "pos": 1, "before": "但", "from": "沒記住", "to": "每集", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「但每集的內容含金量都很高」，現行逐字稿漏掉「每集」且誤聽為「沒記住」。"}
 {"start": 1918.69, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "大平時是", "source": "git:bc19257"}

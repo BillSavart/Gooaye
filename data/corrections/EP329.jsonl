@@ -1,4 +1,8 @@
 {"start": 56.76, "pos": 8, "before": "輸入我們", "from": "骨牌", "to": "股癌", "after": "的專屬優", "source": "git:bc19257"}
+{"start": 504.07, "pos": 17, "before": "說，我這", "from": "是", "to": "次", "after": "要訂一排", "source": "dual_asr:breeze25+qwen4+audit", "note": "「我這是要」應為「我這次要」（Breeze一致）。"}
+{"start": 507.47, "pos": 2, "before": "結果", "from": "媽", "to": "他", "after": "媽跟我遇", "source": "dual_asr:breeze25+qwen4+audit", "note": "「媽媽」應為「他媽」（Breeze一致，且與全節目髒話口語風格相符）。"}
+{"start": 535.48, "pos": 5, "before": "是實際上", "from": "週邊", "to": "人就會", "after": "發現說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「週邊」明顯誤聽，Breeze 為「人就會」，上下文語意一致。"}
+{"start": 615.96, "pos": 17, "before": "就可以領", "from": "報", "to": "爆", "after": "東西，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「領報」應為「領爆」，與後文[631.10]「一大堆他媽的領到爆掉」呼應。"}
 {"start": 891.06, "pos": 4, "before": "像是導線", "from": "價", "to": "架", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架; 導線價，→導線架，"}
 {"start": 892.1, "pos": 2, "before": "導線", "from": "價", "to": "架", "after": "我們在前", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}
 {"start": 896.82, "pos": 0, "before": "", "from": "介林", "to": "界霖", "after": "，", "source": "git:bc19257"}
@@ -9,6 +13,7 @@
 {"start": 928.22, "pos": 4, "before": "強茂跟德", "from": "維", "to": "微", "after": "，", "source": "git:bc19257"}
 {"start": 950.96, "pos": 0, "before": "", "from": "臺辦", "to": "台半", "after": "為什麼突", "source": "qwen:qwen/qwen3.8-27b", "note": "臺辦→台半"}
 {"start": 1054.89, "pos": 10, "before": "提到導線", "from": "價", "to": "架", "after": "IDM,", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}
+{"start": 1091.75, "pos": 1, "before": "就", "from": "叫做", "to": "應該說", "after": "出貨給馬", "source": "dual_asr:breeze25+qwen4+audit", "note": "去多餘尾逗號"}
 {"start": 1249.32, "pos": 0, "before": "", "from": "奇蹟", "to": "啟碁", "after": "就是一個", "source": "git:bc19257"}
 {"start": 1277.16, "pos": 5, "before": "是中磊跟", "from": "奇蹟", "to": "啟碁", "after": "就是表現", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
 {"start": 1293.28, "pos": 12, "before": "看到這種", "from": "臺辦", "to": "台半", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺辦→台半"}
@@ -18,6 +23,7 @@
 {"start": 1725.4, "pos": 5, "before": "例來說星", "from": "雲", "to": "宇", "after": "航空你算", "source": "git:bc19257"}
 {"start": 1725.4, "pos": 14, "before": "了算它本", "from": "金", "to": "益比或本淨", "after": "比，", "source": "git:bc19257"}
 {"start": 1735.04, "pos": 4, "before": "如果說星", "from": "雲", "to": "宇", "after": "航空是可", "source": "qwen:qwen/qwen3.8-27b", "note": "星雲→星宇"}
+{"start": 1764.46, "pos": 9, "before": "剛好被他", "from": "塞到拆", "to": "賽到猜", "after": "到，", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留最後面，修正賽到猜到"}
 {"start": 1824.17, "pos": 7, "before": "年開始聽", "from": "古I", "to": "股癌", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "古I→股癌"}
 {"start": 1882.14, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號成功，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1894.38, "pos": 6, "before": "為一吹捧", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -29,6 +35,10 @@
 {"start": 2129.36, "pos": 2, "before": "希望", "from": "古埃", "to": "股癌", "after": "大師祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2177.48, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大今天有", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2182.12, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2211.6, "pos": 3, "before": "如果說", "from": "", "to": "我", "after": "有一個任", "source": "dual_asr:breeze25+qwen4+audit", "note": "補回漏掉的主句"}
+{"start": 2211.6, "pos": 13, "before": "門的話，", "from": "", "to": "我願意去，然後可以直接回家，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補回漏掉的主句"}
+{"start": 2299.71, "pos": 8, "before": "經當跟單", "from": "載", "to": "仔", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「載」為誤聽，後文2300.87接freeloader語境，應為「仔」。"}
+{"start": 2319.67, "pos": 6, "before": "一般那種", "from": "GR", "to": "舉例來", "after": "說他自己", "source": "dual_asr:breeze25+qwen4+audit", "note": "「GR」為語音辨識誤聽，對照聽寫明確顯示原音為「舉例來說」，前後文語意亦吻合。"}
 {"start": 2355.72, "pos": 4, "before": "喬本叔叔", "from": "掛", "to": "括", "after": "號大屌喬", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2359.78, "pos": 2, "before": "珍惜", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2360.6, "pos": 2, "before": "別把", "from": "愛", "to": "癌", "after": "大當ch", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -39,5 +49,7 @@
 {"start": 2572.38, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號賽博龐", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2594.42, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2597.44, "pos": 0, "before": "", "from": "身體", "to": "盤底", "after": "突然融券", "source": "git:bc19257"}
+{"start": 2823.33, "pos": 4, "before": "你直接問", "from": "CheckGPT", "to": "ChatGPT", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "前後文及對照聽寫均為 ChatGPT，前文 [2816.65] 的 CheckGPT 同樣有誤但不在可修改範圍。"}
 {"start": 2931.48, "pos": 11, "before": "禮拜就看", "from": "AIDA", "to": "癌大", "after": "的照片敲", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2931.48, "pos": 16, "before": "大的照片", "from": "敲牆", "to": "尻槍", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為尻槍非烤牆"}
 {"start": 2934.58, "pos": 2, "before": "拜託", "from": "AIDA", "to": "癌大", "after": "你也要放", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你"}

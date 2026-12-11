@@ -1,4 +1,7 @@
 {"start": 56.76, "pos": 5, "before": "要輸入 ", "from": "GOAYE", "to": "GOOAYE", "after": " 馬上享", "source": "review", "note": "tier1c: promo code"}
+{"start": 653.28, "pos": 0, "before": "", "from": "因為在私部門根本就不會有鐵飯碗，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此時間點為「因為你今天不行」，但後文 [653.48] 已有該句；[650.64] 與 [653.28] 文字完全相同，屬幻覺重複段，應刪除。"}
+{"start": 721.1, "pos": 7, "before": "來聊一下", "from": "Tag2", "to": "Take-Two", "after": " Int", "source": "dual_asr:breeze25+qwen4+audit", "note": "本集主題公司為 Take-Two Interactive (TTWO)，「Tag2」為誤聽。"}
+{"start": 740.08, "pos": 5, "before": "們看起來", "from": "Tag2", "to": "Take-Two", "after": "的股東一", "source": "dual_asr:breeze25+qwen4+audit", "note": "Tag2 為 Take-Two Interactive (TTWO) 的誤聽，本集主題即 TTWO/Zynga 收購案。"}
 {"start": 761.22, "pos": 8, "before": "喜歡它的", "from": "避", "to": "碧", "after": "血狂殺系", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
 {"start": 955.9, "pos": 1, "before": "那", "from": "GTA", "to": "Zynga", "after": "這家公司", "source": "git:bc19257"}
 {"start": 1314.19, "pos": 6, "before": "是什麼鼎", "from": "源光紅", "to": "元、光鋐", "after": "，", "source": "git:bc19257"}

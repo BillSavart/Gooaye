@@ -1,5 +1,7 @@
 {"start": 1.12, "pos": 11, "before": "期節目由", "from": "Panathon", "to": "Pernaton ", "after": "百通觀贊", "source": "git:bc19257"}
 {"start": 1.12, "pos": 22, "before": "n 百通", "from": "觀", "to": "關", "after": "贊助。", "source": "git:bc19257"}
+{"start": 4.16, "pos": 4, "before": "瑞士第一", "from": "叉", "to": "擦", "after": "的葡萄糖", "source": "dual_asr:breeze25+qwen4+audit", "note": "「叉」應為「擦」（外用塗擦）；「百通觀」與後文 [14.68] 的「百通關」不一致，統一為「百通關」。"}
+{"start": 4.16, "pos": 13, "before": "胺，百通", "from": "觀", "to": "關", "after": "是瑞士家", "source": "dual_asr:breeze25+qwen4+audit", "note": "「叉」應為「擦」（外用塗擦）；「百通觀」與後文 [14.68] 的「百通關」不一致，統一為「百通關」。"}
 {"start": 77.58, "pos": 18, "before": "聞，就是", "from": "蒼龍", "to": "長榮", "after": "的那一艘", "source": "git:bc19257"}
 {"start": 301.52, "pos": 6, "before": "無鋒，大", "from": "小不攻", "to": "巧不工", "after": "。", "source": "git:bc19257"}
 {"start": 473.86, "pos": 10, "before": "從資本公", "from": "司", "to": "積", "after": "裡面拉出", "source": "git:bc19257"}
@@ -7,7 +9,10 @@
 {"start": 950.52, "pos": 9, "before": "要去買有", "from": "直立", "to": "殖利率", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "直立→殖利率"}
 {"start": 1112.34, "pos": 1, "before": "那", "from": "押注", "to": "壓鑄", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "押注→壓鑄 (term)"}
 {"start": 1142.0, "pos": 7, "before": "交接給劉", "from": "安", "to": "揚", "after": "偉，", "source": "git:bc19257"}
+{"start": 1259.26, "pos": 0, "before": "", "from": "", "to": "就是這個是護國神山，這其實是不健康的。", "after": "就是我們", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫在「爬起來之後」與「是我們面對失敗」之間有「就是這個是護國神山這其實是不健康的」，現行逐字稿漏句。"}
 {"start": 1359.38, "pos": 3, "before": "他其實", "from": "服務", "to": "幅", "after": "員非常廣", "source": "git:bc19257"}
+{"start": 1410.46, "pos": 1, "before": "你", "from": "家", "to": "這樣", "after": "就發現，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「你家」明顯聽錯，對照聽寫為「你這樣」，語意更通順。"}
+{"start": 1411.0, "pos": 4, "before": "幹你那個", "from": "服務員", "to": "福斯", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "去與下句重複的這些"}
 {"start": 1482.54, "pos": 2, "before": "好像", "from": "地", "to": "帝", "after": "寶跟TV", "source": "git:bc19257"}
 {"start": 1482.54, "pos": 5, "before": "像帝寶跟", "from": "TVC", "to": "堤維西", "after": ",", "source": "git:bc19257"}
 {"start": 1487.24, "pos": 1, "before": "像", "from": "宏", "to": "鴻", "after": "準，", "source": "git:bc19257"}
@@ -27,5 +32,7 @@
 {"start": 2473.95, "pos": 4, "before": "非常感謝", "from": "A", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 2481.07, "pos": 3, "before": "可以請", "from": "A", "to": "癌", "after": "大為我這", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 2485.05, "pos": 4, "before": "再次感謝", "from": "A", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
+{"start": 2494.71, "pos": 6, "before": "五星無腦", "from": "炊", "to": "吹", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為無腦吹非五腦"}
+{"start": 2496.09, "pos": 7, "before": "委帶著小", "from": "豬尾", "to": "孩，不是，帶著小主委", "after": "一起反社", "source": "dual_asr:breeze25+qwen4+audit", "note": "加標點利於斷句"}
 {"start": 2536.5, "pos": 2, "before": "像世", "from": "信", "to": "芯-", "after": "KY,", "source": "git:bc19257"}
 {"start": 2567.3, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "全家都身", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

@@ -1,5 +1,9 @@
 {"start": 311.14, "pos": 24, "before": "果你還是", "from": "隻", "to": "只", "after": "會拿槍跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 345.86, "pos": 67, "before": "也是同儕", "from": "牙利", "to": "壓力", "after": "，就他的", "source": "git:bc19257"}
+{"start": 365.46, "pos": 27, "before": "為什麼要", "from": "有這個", "to": "一堆", "after": "問題，你", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你為什麼要一堆問題」，語境是被罵不該問問題；現行「有這個問題」語意不通。"}
+{"start": 544.7, "pos": 21, "before": "你就是假", "from": "笑", "to": "肖", "after": "，你媽什", "source": "dual_asr:breeze25+qwen4+audit", "note": "台語假肖與金紙"}
+{"start": 544.7, "pos": 32, "before": "不知道，", "from": "我", "to": "", "after": "要燒金子", "source": "dual_asr:breeze25+qwen4+audit", "note": "台語假肖與金紙"}
+{"start": 544.7, "pos": 35, "before": "，要燒金", "from": "子", "to": "紙", "after": "是嗎，好", "source": "dual_asr:breeze25+qwen4+audit", "note": "台語假肖與金紙"}
 {"start": 697.35, "pos": 3, "before": "它是由", "from": "Benergy加Duffalo", "to": "Banerjee 與 Duflo", "after": "兩位一起", "source": "git:bc19257"}
 {"start": 1168.72, "pos": 5, "before": "是有一個", "from": "谷愛", "to": "股癌", "after": "傳送門裡", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 1245.94, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭發生", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
@@ -9,6 +13,9 @@
 {"start": 1692.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號三類竹", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1711.38, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號82年", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1875.84, "pos": 2, "before": "常聽", "from": "來", "to": "癌", "after": "大家說，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1908.82, "pos": 0, "before": "", "from": "", "to": "我們再來考慮看看，", "after": "然後再來", "source": "dual_asr:breeze25+qwen4+audit", "note": "補句修種電去重複"}
+{"start": 1908.82, "pos": 15, "before": "再來講說", "from": "", "to": "這個", "after": "農地重電", "source": "dual_asr:breeze25+qwen4+audit", "note": "補句修種電去重複"}
+{"start": 1908.82, "pos": 19, "before": "這個農地", "from": "重", "to": "種", "after": "電的議題", "source": "dual_asr:breeze25+qwen4+audit", "note": "補句修種電去重複"}
 {"start": 2064.46, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2070.42, "pos": 4, "before": "我只有聽", "from": "Aida", "to": "癌大", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
 {"start": 2071.46, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "對我們的", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
@@ -34,5 +41,8 @@
 {"start": 2704.6, "pos": 7, "before": "很喜歡聽", "from": "AIDA", "to": "癌大", "after": "的投資觀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2709.2, "pos": 3, "before": "想請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2721.94, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2814.28, "pos": 0, "before": "", "from": "菜", "to": "蔡", "after": "阿嘎寶島", "source": "dual_asr:breeze25+qwen4+audit", "note": "「蔡阿嘎」為台灣人知名YouTuber，現行逐字稿誤聽為「菜阿嘎」。對照聽寫亦作「蔡阿嘎」。"}
 {"start": 2994.91, "pos": 0, "before": "", "from": "Asia Boys,", "to": "Asiaboy", "after": "", "source": "git:bc19257"}
 {"start": 2996.29, "pos": 0, "before": "", "from": "金耀王跟", "to": "禁藥王 & Lizi ", "after": "栗子，", "source": "git:bc19257"}
+{"start": 3014.05, "pos": 0, "before": "", "from": "我覺得", "to": "就是", "after": "他們最重", "source": "dual_asr:breeze25+qwen4+audit", "note": "「重大吉日」為聽錯，對照聽寫與上下文語意均指向「重大節日」（重要 holiday）；同時補回漏聽的「就是」。"}
+{"start": 3014.05, "pos": 7, "before": "們最重大", "from": "吉", "to": "節", "after": "日的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「重大吉日」為聽錯，對照聽寫與上下文語意均指向「重大節日」（重要 holiday）；同時補回漏聽的「就是」。"}

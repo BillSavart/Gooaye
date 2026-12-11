@@ -1,6 +1,7 @@
 {"start": 1.05, "pos": 2, "before": "我是", "from": "沈", "to": "謝", "after": "孟恭，本", "source": "git:bc19257"}
 {"start": 63.49, "pos": 39, "before": "要每個月", "from": "賬", "to": "帳", "after": "戶平均餘", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 86.17, "pos": 27, "before": "綜合貨幣", "from": "賬", "to": "帳", "after": "戶來啟動", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 473.29, "pos": 85, "before": "所以你就", "from": "解", "to": "減", "after": "碼就好，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在談對沖與部位管理，語意為「減碼」而非「解碼」；Breeze-ASR 亦聽為「減碼」。"}
 {"start": 507.27, "pos": 2, "before": "賀寶", "from": "福", "to": "芙", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 524.55, "pos": 2, "before": "賀寶", "from": "福", "to": "芙", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 530.83, "pos": 16, "before": "做空賀寶", "from": "福", "to": "芙", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
@@ -12,6 +13,7 @@
 {"start": 588.59, "pos": 1, "before": "跟", "from": "BLM", "to": "Bill Ackman", "after": "對作，", "source": "git:bc19257"}
 {"start": 593.75, "pos": 8, "before": "是挺賀寶", "from": "福", "to": "芙", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 598.41, "pos": 4, "before": "他買賀寶", "from": "福", "to": "芙", "after": "的股票一", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
+{"start": 603.27, "pos": 1, "before": "有", "from": "1⁴", "to": "四分之一", "after": "的公司是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「1⁴」為語音辨識錯誤，對照聽寫明確顯示原音為「四分之一」。"}
 {"start": 623.33, "pos": 1, "before": "那", "from": "ICON", "to": "Carl Icahn", "after": "就笑Ac", "source": "git:bc19257"}
 {"start": 658.15, "pos": 1, "before": "那", "from": "BOAckman", "to": "Bill Ackman", "after": "他的部署", "source": "git:bc19257"}
 {"start": 720.63, "pos": 15, "before": "式跟賀寶", "from": "福", "to": "芙", "after": "對幹之前", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
@@ -26,12 +28,16 @@
 {"start": 989.16, "pos": 6, "before": "是說賀寶", "from": "福", "to": "芙", "after": "贏了啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 992.12, "pos": 12, "before": "去把賀寶", "from": "福", "to": "芙", "after": "搬倒的，", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 1015.8, "pos": 2, "before": "賀寶", "from": "福", "to": "芙", "after": "目前的收", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
+{"start": 1052.2, "pos": 2, "before": "他就", "from": "如曾", "to": "撐", "after": "到201", "source": "dual_asr:breeze25+qwen4+audit", "note": "如撐不通改撐"}
 {"start": 1102.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大紅到社", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1104.82, "pos": 1, "before": "用", "from": "挨", "to": "癌", "after": "大開話題", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1171.08, "pos": 12, "before": "聊到一隻", "from": "奇蹟", "to": "啟碁", "after": "6285", "source": "git:bc19257"}
 {"start": 1177.02, "pos": 14, "before": "上面就放", "from": "奇蹟", "to": "啟碁", "after": "科技，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
 {"start": 1182.26, "pos": 10, "before": "看一些法", "from": "術", "to": "說", "after": "會的資料", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1189.78, "pos": 0, "before": "", "from": "奇蹟", "to": "啟碁", "after": "這麼大啦", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
+{"start": 1242.52, "pos": 6, "before": "他們最早", "from": "說", "to": "的時候", "after": "在台灣有", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze聽寫為「最早的時候在臺灣」，語意更通順合理。"}
+{"start": 1245.18, "pos": 2, "before": "只是", "from": "周邊", "to": "最後面", "after": "就全部移", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze聽寫為「最後面」，與後文「在中國上海設廠、在周邊拉貨」語脈吻合；「吧→嘛」為語氣詞微調。"}
+{"start": 1245.18, "pos": 12, "before": "移去中國", "from": "吧", "to": "嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze聽寫為「最後面」，與後文「在中國上海設廠、在周邊拉貨」語脈吻合；「吧→嘛」為語氣詞微調。"}
 {"start": 1284.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1297.86, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大會推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1538.45, "pos": 9, "before": "近在做空", "from": "臺子棋", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
@@ -56,13 +62,17 @@
 {"start": 1902.54, "pos": 1, "before": "做", "from": "AIDA", "to": "癌大", "after": "的GG不", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1933.32, "pos": 8, "before": "自己今年", "from": "每", "to": "美", "after": "股是翻倍", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1939.9, "pos": 8, "before": "了很多在", "from": "SARS", "to": "SaaS", "after": "跟特斯拉", "source": "git:bc19257"}
+{"start": 1978.34, "pos": 2, "before": "而是", "from": "收", "to": "說", "after": "你的策略", "source": "dual_asr:breeze25+qwen4+audit", "note": "「收」與「說」語音相近，但上下文為「重點不是收入，而是說你的策略」才合理。"}
 {"start": 1996.64, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你就買氣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2001.66, "pos": 0, "before": "", "from": "出去", "to": "所以", "after": "買一點點", "source": "dual_asr:breeze25+qwen4+audit", "note": "去誤字你改所以"}
+{"start": 2008.64, "pos": 3, "before": "很多人", "from": "家", "to": "現在", "after": "稱他們電", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「很多人現在稱他們」，「家」與「在」音近誤辨。"}
 {"start": 2010.6, "pos": 3, "before": "就是小", "from": "棚逆友", "to": "鵬、蔚來", "after": "這樣，", "source": "git:bc19257"}
 {"start": 2059.12, "pos": 13, "before": "按時收聽", "from": "AIDA", "to": "癌大", "after": "的pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2063.28, "pos": 4, "before": "之前看了", "from": "AIDA", "to": "癌大", "after": " FBE", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2069.12, "pos": 21, "before": "MUY、", "from": "PPRUY", "to": "開雲集團 Kering ADR", "after": "或是EL", "source": "git:bc19257"}
 {"start": 2069.12, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "對於HE", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2087.36, "pos": 3, "before": "那這個", "from": "PPRUY", "to": "開雲集團 Kering ADR", "after": "我不知道", "source": "git:bc19257"}
+{"start": 2090.96, "pos": 8, "before": "CY就是", "from": "LORIO", "to": "L'Oreal", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "LRLCY 為 L'Oréal（萊雅）的 ADR ticker，「LORIO」為明顯誤聽。"}
 {"start": 2163.22, "pos": 2, "before": "吹捧", "from": "AIDA", "to": "癌大", "after": "吹捧起來", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2164.64, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "知不知道", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2168.98, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "希望會抽", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}

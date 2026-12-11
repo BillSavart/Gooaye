@@ -2,6 +2,9 @@
 {"start": 155.98, "pos": 20, "before": "麼《魔戒", "from": "", "to": "》、《", "after": "哈比倫》", "source": "git:bc19257"}
 {"start": 155.98, "pos": 25, "before": "、《哈比", "from": "倫", "to": "人", "after": "》的三部", "source": "git:bc19257"}
 {"start": 219.96, "pos": 107, "before": "玩，玩到", "from": "鐘樓", "to": "中東", "after": "去，那他", "source": "llm:qwen/qwen3.8-27b", "note": "鐘樓→中東 (general)"}
+{"start": 341.18, "pos": 4, "before": "那大部分", "from": "算", "to": "雖然", "after": "都是用這", "source": "dual_asr:breeze25+qwen4+audit", "note": "「算都是」應為「虽然是」，對照聽寫明確為「雖然」。"}
+{"start": 344.2, "pos": 3, "before": "可是再", "from": "去", "to": "來就是", "after": "支持一下", "source": "dual_asr:breeze25+qwen4+audit", "note": "「再去」應為「再來就是」，對照聽寫可確認原音。"}
+{"start": 427.5, "pos": 0, "before": "", "from": "會", "to": "他是", "after": "幫助你創", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「他是幫助你」，語意上「他（Amazon）幫助你創造價值」才通順。"}
 {"start": 553.84, "pos": 5, "before": "不多好像", "from": "擺平", "to": "百坪", "after": "的空間", "source": "git:bc19257"}
 {"start": 670.5, "pos": 11, "before": "好在那邊", "from": "練骨", "to": "煉蠱", "after": "", "source": "git:bc19257"}
 {"start": 716.78, "pos": 1, "before": "黃", "from": "曉", "to": "小", "after": "玉或是銅", "source": "git:bc19257"}
@@ -12,17 +15,25 @@
 {"start": 912.77, "pos": 21, "before": "usk跟", "from": "Pali Habiti", "to": "Chamath Palihapitiya", "after": "", "source": "git:bc19257"}
 {"start": 997.75, "pos": 1, "before": "那", "from": "帕裡哈伯提亞", "to": "Palihapitiya", "after": "就是在", "source": "git:bc19257"}
 {"start": 1064.54, "pos": 7, "before": "跌的時候", "from": "挨", "to": "癌", "after": "大獎的話", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1136.16, "pos": 0, "before": "", "from": "好不然", "to": "包含", "after": "說像是O", "source": "dual_asr:breeze25+qwen4+audit", "note": "「好不然說」為語音辨識誤聽，對照聽寫明確為「包含說」，且上下文語意一致。"}
 {"start": 1173.88, "pos": 0, "before": "", "from": "就五千塊真香直接買回去", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1291.7, "pos": 24, "before": "的一個行", "from": "業", "to": "列", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「行業」為同音誤聽，對照聽寫與語意皆為「行列」（加入NFT的行列）"}
+{"start": 1323.64, "pos": 0, "before": "", "from": "", "to": "藝", "after": "人打哈哈", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「跟很多藝人打哈哈」，現行逐字稿漏掉「藝」字"}
 {"start": 1359.14, "pos": 2, "before": "還有", "from": "CarMic", "to": "Carmike Cinemas", "after": "", "source": "git:bc19257"}
 {"start": 1360.12, "pos": 2, "before": "傳奇", "from": "營", "to": "影", "after": "業", "source": "git:bc19257"}
 {"start": 1442.44, "pos": 2, "before": "現在", "from": "要加", "to": "萬達", "after": "剩下0.", "source": "git:bc19257"}
 {"start": 1442.44, "pos": 6, "before": "萬達剩下", "from": "", "to": " ", "after": "0.00", "source": "git:bc19257"}
+{"start": 1518.03, "pos": 0, "before": "", "from": "在", "to": "再", "after": "賣股票", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意上應為「再賣股票」（在高點再次賣出），非「在賣股票」"}
 {"start": 1524.07, "pos": 2, "before": "就是", "from": "科", "to": "可", "after": "轉債", "source": "qwen:qwen/qwen3.8-27b", "note": "科轉債→可轉債"}
 {"start": 1537.71, "pos": 2, "before": "這些", "from": "科", "to": "可", "after": "轉債就轉", "source": "qwen:qwen/qwen3.8-27b", "note": "科轉債→可轉債"}
+{"start": 1583.03, "pos": 2, "before": "然後", "from": "就突然", "to": "結果中間", "after": "就沒有聊", "source": "dual_asr:breeze25+qwen4+audit", "note": "去尾端重複「但」"}
+{"start": 1583.03, "pos": 10, "before": "就沒有聊", "from": "", "to": "這樣", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去尾端重複「但」"}
 {"start": 1626.25, "pos": 5, "before": "方說像是", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
 {"start": 1635.67, "pos": 7, "before": "eler", "from": " and Monger Company", "to": ", Munger & Co.", "after": "", "source": "git:bc19257"}
 {"start": 1699.35, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大念我念", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1722.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大概是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1738.45, "pos": 0, "before": "", "from": "平準", "to": "跟停損", "after": "停利之間", "source": "dual_asr:breeze25+qwen4+audit", "note": "「平準」為誤聽，對照聽寫明確為「跟停損停利之間」，語意上「抱住股票跟停損停利之間取得平衡」才合理。"}
+{"start": 1956.36, "pos": 3, "before": "然後又", "from": "漏", "to": "露", "after": "奶", "source": "dual_asr:breeze25+qwen4+audit", "note": "「漏奶」為同音誤字，正確應為「露奶」（暴露身體之意），對照聽寫亦確認語意。"}
 {"start": 2007.58, "pos": 4, "before": "看了很多", "from": "AIDA", "to": "癌大", "after": "推薦的書", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2020.24, "pos": 5, "before": "最後想請", "from": "AIDA", "to": "癌大", "after": "祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 2026.42, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "、LIS", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}

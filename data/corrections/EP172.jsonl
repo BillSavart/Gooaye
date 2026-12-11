@@ -1,18 +1,25 @@
 {"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾", "to": "耳", "after": "拜維加贊", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 12.36, "pos": 1, "before": "拜", "from": "爾", "to": "耳", "after": "家含有維", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 32.26, "pos": 1, "before": "拜", "from": "爾", "to": "耳", "after": "家30訂", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
+{"start": 32.26, "pos": 1, "before": "拜", "from": "耳家", "to": "維佳", "after": "30訂兩", "source": "dual_asr:breeze25+qwen4+audit", "note": "拜維佳30錠與主委"}
+{"start": 32.26, "pos": 5, "before": "維佳30", "from": "訂", "to": "錠", "after": "兩盒組諸", "source": "dual_asr:breeze25+qwen4+audit", "note": "拜維佳30錠與主委"}
+{"start": 32.26, "pos": 9, "before": "錠兩盒組", "from": "諸位", "to": "主委", "after": "雙重福利", "source": "dual_asr:breeze25+qwen4+audit", "note": "拜維佳30錠與主委"}
+{"start": 44.64, "pos": 9, "before": "折扣連結", "from": "諸位", "to": "主委", "after": "專屬折扣", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「諸位」應為「主委」。"}
 {"start": 104.8, "pos": 12, "before": "的模範生", "from": "斯達綠", "to": "施打率", "after": "做得最好", "source": "git:bc19257"}
 {"start": 175.42, "pos": 1, "before": "你", "from": "賬", "to": "帳", "after": "戶跟我沒", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 211.72, "pos": 8, "before": "進行低能", "from": "額反制", "to": "兒反智", "after": "什麼的，", "source": "git:bc19257"}
 {"start": 399.28, "pos": 4, "before": "突然發明", "from": "瞭", "to": "了", "after": "一種特效", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 656.48, "pos": 9, "before": "有入金，", "from": "", "to": "有在持續的投入的話都不會有問題，但", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處有漏句，補回後語意完整銜接前後文。"}
 {"start": 704.34, "pos": 12, "before": "一個什麼", "from": "古來", "to": "股癌", "after": "跟你講說", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 806.02, "pos": 4, "before": "那就像是", "from": "005", "to": "0050", "after": ",", "source": "git:bc19257"}
 {"start": 940.8, "pos": 0, "before": "", "from": "Internet broker", "to": "Interactive Brokers", "after": "他是有把", "source": "git:bc19257"}
 {"start": 1181.62, "pos": 6, "before": "候有一個", "from": "SARS", "to": "SaaS ", "after": "之亂，", "source": "git:bc19257"}
 {"start": 1182.78, "pos": 7, "before": "這種軟體", "from": "級", "to": "即", "after": "服務的公", "source": "git:bc19257"}
+{"start": 1445.52, "pos": 8, "before": "Beta", "from": "只是", "to": "值的", "after": "取樣，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「β值的取樣」，現行逐字稿漏了「值」且多餘一個「只」。"}
 {"start": 1673.7, "pos": 8, "before": "當他們的", "from": "Tapper", "to": "Taper", "after": "發生，", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
 {"start": 1823.2, "pos": 17, "before": "C這兩支", "from": "Apps核心", "to": "Apes 迷因", "after": "股呢？", "source": "git:bc19257"}
 {"start": 1829.12, "pos": 3, "before": "或是在", "from": "黑石", "to": "暗池", "after": "交易造成", "source": "git:bc19257"}
+{"start": 1891.92, "pos": 0, "before": "", "from": "", "to": "但是也不是說什麼散戶對抗一個什麼", "after": "神秘大機", "source": "dual_asr:breeze25+qwen4+audit", "note": "補齊但是也不是說什麼"}
 {"start": 1898.8, "pos": 2, "before": "他說", "from": "HelloAIDA", "to": "Hello癌大", "after": ",", "source": "review", "note": "tier1b: host nickname"}
 {"start": 2218.96, "pos": 4, "before": "拜託唸我", "from": "AIDA", "to": "癌大", "after": "最棒，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2225.58, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "會不會準", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}

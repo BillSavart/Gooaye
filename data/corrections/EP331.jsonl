@@ -1,11 +1,19 @@
+{"start": 552.09, "pos": 6, "before": "不然就是", "from": "早上", "to": "找人", "after": "去很奇怪", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「找人去很奇怪的地方」，上下文語意為找別人去危險地方，「早上」明顯誤聽。"}
+{"start": 953.87, "pos": 3, "before": "就像是", "from": "現在", "to": "其他的公有雲業者", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為公有雲業者"}
+{"start": 985.53, "pos": 2, "before": "公有", "from": "營", "to": "雲", "after": "業者來下", "source": "dual_asr:breeze25+qwen4+audit", "note": "「營業者」→「雲業者」，語音相同但語意完全不同；上下文為資料中心與雲端服務，對照聽寫亦確認為「公有雲業者」。"}
 {"start": 1006.39, "pos": 4, "before": "這種生成", "from": "是", "to": "式", "after": "AI的風", "source": "qwen:qwen/qwen3.8-27b", "note": "生成是→生成式"}
+{"start": 1192.75, "pos": 7, "before": "看好它的", "from": "Bud", "to": "Bard", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "Google AI應為Bard"}
 {"start": 1206.25, "pos": 0, "before": "", "from": "技能", "to": "晶圓", "after": "代工，", "source": "review", "note": "tier1b: foundry"}
 {"start": 1207.19, "pos": 4, "before": "然後到邊", "from": "際", "to": "緣", "after": "運算，", "source": "review", "note": "tier1b: edge computing"}
+{"start": 1389.71, "pos": 0, "before": "", "from": "沒", "to": "那我們也", "after": "有注意到", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那我們也有注意到說」，現行逐字稿「沒有注意到說」語意相反且漏詞，前後文（提到亞德客上修展望）也支持「有注意到」。"}
 {"start": 1390.77, "pos": 8, "before": "具機大廠", "from": "雅德克", "to": "亞德客", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅德克→亞德客"}
 {"start": 1794.12, "pos": 2, "before": "請問", "from": "來", "to": "癌", "after": "大除了遊", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1896.44, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2063.24, "pos": 10, "before": "的做法就", "from": "媽", "to": "是把他", "after": "直接扁回", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏聽「是他」且句尾缺「吧」，對照聽寫還原為「就是把他直接扁回去吧」。"}
+{"start": 2063.24, "pos": 18, "before": "接扁回去", "from": "", "to": "吧", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏聽「是他」且句尾缺「吧」，對照聽寫還原為「就是把他直接扁回去吧」。"}
 {"start": 2238.26, "pos": 3, "before": "我覺得", "from": "挨", "to": "癌", "after": "大能夠這", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2251.22, "pos": 3, "before": "上次被", "from": "秋口", "to": "Choco", "after": "按你娘電", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2251.22, "pos": 8, "before": "hoco", "from": "按", "to": "幹", "after": "你娘電到", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為Choco幹你娘"}
 {"start": 2304.27, "pos": 4, "before": "你學什麼", "from": "古來", "to": "股癌", "after": "講話，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2310.87, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大我老大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2410.59, "pos": 8, "before": "社畜勞工", "from": "挨", "to": "癌", "after": "大吹吹，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -17,3 +25,4 @@
 {"start": 2548.83, "pos": 10, "before": "國出身的", "from": "竹尾", "to": "主委", "after": "是否知道", "source": "qwen:qwen/qwen3.8-27b", "note": "的竹尾→的主委; 竹尾→主委"}
 {"start": 2564.72, "pos": 7, "before": "想再請問", "from": "竹尾", "to": "主委", "after": "是講像叉", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2825.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號臺語，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2897.96, "pos": 4, "before": "去玩那個", "from": "ELCURVE", "to": " yield curve ", "after": "之類的吧", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"ELCURVE\"為語音辨識誤聽，原音應為英文金融術語 \"yield curve\"（殖利率曲線），對照聽寫明確標註為 yield curve，且後文[2899."}

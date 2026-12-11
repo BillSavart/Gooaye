@@ -1,10 +1,17 @@
+{"start": 582.24, "pos": 2, "before": "雖然", "from": "他", "to": "它", "after": "也是叫e", "source": "dual_asr:breeze25+qwen4+audit", "note": "正確術語為 exchange traded fund (ETF)，非 exchange trading fund"}
+{"start": 582.24, "pos": 15, "before": "nge ", "from": "trading", "to": "traded", "after": " fun", "source": "dual_asr:breeze25+qwen4+audit", "note": "正確術語為 exchange traded fund (ETF)，非 exchange trading fund"}
 {"start": 701.26, "pos": 4, "before": "因為根據", "from": "JPN", "to": "JPM", "after": "的資料，", "source": "llm:qwen/qwen3.8-27b", "note": "JPN→JPM (company)"}
+{"start": 781.44, "pos": 0, "before": "", "from": "Cathy", "to": "Cathie", "after": "之後一定", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Cathy」依詞彙提示應為「Cathie」（Cathie Wood）；「下來講」明顯聽錯，對照聽寫還原為「下一家這樣」，語意為Cathie之後一定也會有下一家"}
+{"start": 781.44, "pos": 14, "before": "也會有下", "from": "來講", "to": "一家這樣", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Cathy」依詞彙提示應為「Cathie」（Cathie Wood）；「下來講」明顯聽錯，對照聽寫還原為「下一家這樣」，語意為Cathie之後一定也會有下一家"}
 {"start": 809.8, "pos": 4, "before": "他曾經在", "from": "thisCathy", "to": "diss Cathie", "after": " Woo", "source": "git:bc19257"}
 {"start": 905.82, "pos": 0, "before": "", "from": "Nesdaq", "to": "NASDAQ", "after": " 100", "source": "qwen:qwen/qwen3.8-27b", "note": "Nesdaq→NASDAQ"}
 {"start": 918.28, "pos": 1, "before": "那", "from": "Cathy Wynn", "to": "Cathie Wood", "after": "在她自己", "source": "git:bc19257"}
 {"start": 1031.56, "pos": 2, "before": "這些", "from": "肇事", "to": "造市", "after": "商，", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 1052.1, "pos": 11, "before": "成是一個", "from": "刺激", "to": "次級", "after": "市場的交", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 1072.94, "pos": 12, "before": "ael ", "from": "Briggs", "to": "Burry", "after": "所警告的", "source": "git:bc19257"}
+{"start": 1172.6, "pos": 14, "before": "應該是要", "from": "踹", "to": "try", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「踹」為誤聽，對照聽寫與上下文語境（資金小順勢而為、試單進場）均指向英文 try。"}
+{"start": 1406.9, "pos": 3, "before": "然後七", "from": "層", "to": "成", "after": "可能是很", "source": "dual_asr:breeze25+qwen4+audit", "note": "保平庸並修七成"}
+{"start": 1408.78, "pos": 3, "before": "甚至是", "from": "平庸", "to": "賠錢的東西", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "補全賠錢的東西"}
 {"start": 1421.1, "pos": 0, "before": "", "from": "Monish Pabla", "to": "Mohnish Pabrai", "after": "也提過，", "source": "git:bc19257"}
 {"start": 1422.8, "pos": 0, "before": "", "from": "Peer", "to": "Peter", "after": " Lyn", "source": "git:bc19257"}
 {"start": 1677.57, "pos": 12, "before": "的那種小", "from": "心", "to": "型", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "小心股→小型股"}

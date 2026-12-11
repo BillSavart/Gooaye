@@ -1,4 +1,6 @@
 {"start": 395.78, "pos": 0, "before": "", "from": "Cross track", "to": "CrowdStrike", "after": "稍微小一", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 438.58, "pos": 0, "before": "", "from": "居然都", "to": "舉例來說", "after": "從100", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為\"舉例來說從100然後跌到50\"，上下文是舉例說明成長股跌幅，\"居然都\"語意不通且與前後文不符。"}
+{"start": 438.58, "pos": 8, "before": "從100", "from": "", "to": "然後", "after": "跌到50", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為\"舉例來說從100然後跌到50\"，上下文是舉例說明成長股跌幅，\"居然都\"語意不通且與前後文不符。"}
 {"start": 986.04, "pos": 12, "before": "你有買到", "from": "漢", "to": "撼", "after": "訊，", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訊→撼訊"}
 {"start": 987.64, "pos": 0, "before": "", "from": "立", "to": "麗", "after": "臺，", "source": "qwen:qwen/qwen3.8-27b", "note": "立臺→麗臺"}
 {"start": 1048.16, "pos": 5, "before": "台積電法", "from": "術", "to": "說", "after": "會也提到", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
@@ -8,9 +10,12 @@
 {"start": 1267.94, "pos": 0, "before": "", "from": "Paliton", "to": "Peloton", "after": "他也算是", "source": "git:bc19257"}
 {"start": 1311.04, "pos": 2, "before": "所以", "from": "Paliton", "to": "Peloton", "after": "是一個蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
 {"start": 1634.2, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面還直", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1634.2, "pos": 23, "before": "跟你講說", "from": "Chain Raise", "to": "Churn Rate", "after": "下降，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論用戶退訂，churn rate（退訂率/流失率）才是正確財經術語；「Chain Raise」為幻覺。對照聽寫亦標記為 trend rate（同音誤讀）"}
 {"start": 1638.02, "pos": 9, "before": "分也證明", "from": "瞭", "to": "了", "after": "他們是一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1841.39, "pos": 5, "before": "望能聽到", "from": "挨", "to": "癌", "after": "大分享股", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1860.29, "pos": 4, "before": "最近剛解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
+{"start": 1890.73, "pos": 7, "before": "說如果是", "from": "基", "to": "績", "after": "優股的話", "source": "dual_asr:breeze25+qwen4+audit", "note": "「基優股」為明顯聽錯，應為「績優股」（績效優良的股票），對照聽寫亦作「績優股」。"}
+{"start": 1894.97, "pos": 0, "before": "", "from": "然後你可能可以給你押出6成的錢，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "此句與前一句[1892.35]幾乎完全重複（「可能可以給你押出6成的錢」），且後文[1895.09]緊接「你今天可能押一張台積電」，對照聽寫此處無此重複句，研判"}
 {"start": 2264.62, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大是否能", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2269.74, "pos": 4, "before": "那還是說", "from": "挨", "to": "癌", "after": "大根本就", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2283.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

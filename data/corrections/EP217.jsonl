@@ -1,9 +1,18 @@
 {"start": 0.0, "pos": 42, "before": "gle ", "from": "Mold", "to": "Malt", "after": " Whi", "source": "llm:qwen/qwen3.8-27b", "note": "Mold→Malt (term)"}
+{"start": 52.06, "pos": 31, "before": "杜松子泥", "from": "梅", "to": "煤", "after": "煙燻限量", "source": "dual_asr:breeze25+qwen4+audit", "note": "威士忌語境中 peat 應為「泥煤」，非「泥梅」。對照聽寫亦為「泥煤」。"}
+{"start": 102.56, "pos": 0, "before": "", "from": "在影片通告", "to": "產品提供", "after": "給所有需", "source": "dual_asr:breeze25+qwen4+audit", "note": "「在影片通告給」語意不通，對照聽寫為「產品提供給」，上下文為廣告活動結尾的提醒標語，修正合理。"}
 {"start": 151.5, "pos": 7, "before": "期就是在", "from": "第一", "to": "低", "after": "檔那邊震", "source": "review", "note": "tier1b: low range"}
+{"start": 171.93, "pos": 0, "before": "", "from": "我跟老實", "to": "認真", "after": "講，非常", "source": "dual_asr:breeze25+qwen4+audit", "note": "「我跟老實講」語句不通順，對照聽寫為「認真講」，符合口語語意（認真講＝老實說），現行逐字稿明顯誤聽。"}
 {"start": 186.21, "pos": 2, "before": "然後", "from": "金", "to": "京", "after": "站好像有", "source": "git:bc19257"}
 {"start": 484.09, "pos": 15, "before": "ETF ", "from": "IVVVOO ", "to": "IVV、VOO、", "after": "SPY為", "source": "review", "note": "tier1c: ETF tickers"}
+{"start": 673.94, "pos": 0, "before": "", "from": "就是", "to": "可能你去", "after": "把你要用", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「可能你去」，現行逐字稿漏掉，前後文語意一致。"}
+{"start": 820.5, "pos": 12, "before": "的64配", "from": "錢。", "to": "，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "股債64配非64 pay"}
+{"start": 822.08, "pos": 0, "before": "", "from": "如果一輩子", "to": "只", "after": "有2%的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「如果一輩子有」語意不通且與對照聽寫不符，原音應為「只有」。"}
+{"start": 852.4, "pos": 0, "before": "", "from": "", "to": "但是最後面你開始燒本金，", "after": "那你也知", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫在「被動收入」與「那你也知道」之間有「但是最後面你開始燒本金」，現行逐字稿漏掉此句。"}
 {"start": 1044.96, "pos": 13, "before": "還有持續", "from": "的路徑", "to": "入金", "after": "。", "source": "git:bc19257"}
 {"start": 1461.82, "pos": 2, "before": "分批", "from": "抽差", "to": "操作", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "分批抽差→分批操作 (term)"}
+{"start": 1478.78, "pos": 4, "before": "幹你們在", "from": "光他笑", "to": "供啥小", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原台語供啥小"}
+{"start": 1498.48, "pos": 2, "before": "他說", "from": "祝良", "to": "主委安", "after": "安。", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為主委安安"}
 {"start": 1508.32, "pos": 10, "before": "in環球", "from": "金", "to": "晶", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 1571.95, "pos": 2, "before": "可能", "from": "910", "to": "九百、一千", "after": "我覺得都", "source": "llm:qwen/qwen3.8-27b", "note": "910→九百、一千 (number)"}
 {"start": 1573.81, "pos": 1, "before": "但", "from": "病", "to": "併", "after": "失敗你就", "source": "llm:qwen/qwen3.8-27b", "note": "病→併 (term)"}
@@ -20,6 +29,8 @@
 {"start": 1860.97, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1868.43, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大推薦哪", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1872.35, "pos": 6, "before": "後可以請", "from": "愛", "to": "癌", "after": "大唱一下", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2121.76, "pos": 2, "before": "就是", "from": "你", "to": "平常", "after": "一直在吞", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「平常一直在吞」，現行漏掉「平常」。"}
+{"start": 2122.08, "pos": 6, "before": "吞到後來", "from": "", "to": "他媽", "after": "屌不住。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫有「他媽」，屬髒話口語，依規則不刪改，現行漏詞應補回。"}
 {"start": 2298.63, "pos": 6, "before": "吹吹感謝", "from": "AIDA", "to": "癌大", "after": "每週三六", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2303.67, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對於ME", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2306.01, "pos": 4, "before": "另外想問", "from": "AIDA", "to": "癌大", "after": "要如何判", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

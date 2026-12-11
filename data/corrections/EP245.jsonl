@@ -1,12 +1,22 @@
+{"start": 146.22, "pos": 25, "before": "個可能是", "from": "bore", "to": "bull", "after": " mar", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文語意為「確定是 bull market 時再用槓桿」，且對照聽寫明確為 bull market。"}
 {"start": 333.94, "pos": 19, "before": "Q納斯達", "from": "剋", "to": "克", "after": "期貨其實", "source": "qwen:qwen/qwen3.8-27b", "note": "納斯達剋→納斯達克; 納斯達剋→那斯達克"}
 {"start": 339.2, "pos": 10, "before": "跟納斯達", "from": "剋", "to": "克", "after": "期貨聯動", "source": "qwen:qwen/qwen3.8-27b", "note": "納斯達剋→納斯達克; 納斯達剋→那斯達克"}
+{"start": 358.84, "pos": 27, "before": "那這種除", "from": "圈期", "to": "權息", "after": "旺季是例", "source": "dual_asr:breeze25+qwen4+audit", "note": "「除圈期」為誤聽，上下文與後文均指「除權息」（除權息旺季）。"}
 {"start": 417.56, "pos": 35, "before": "能就像是", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 428.88, "pos": 16, "before": "，那難道", "from": "臺子", "to": "台指", "after": "我們對未", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 433.58, "pos": 7, "before": "不是，像", "from": "臺子", "to": "台指", "after": "的逆價差", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 438.7, "pos": 16, "before": "不怎麼配", "from": "席", "to": "息", "after": "，跟台灣", "source": "dual_asr:breeze25+qwen4+audit", "note": "配息非避險或配席"}
+{"start": 438.7, "pos": 25, "before": "人喜歡配", "from": "席", "to": "息", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "配息非避險或配席"}
+{"start": 442.2, "pos": 3, "before": "所以配", "from": "席", "to": "息", "after": "的點數有", "source": "dual_asr:breeze25+qwen4+audit", "note": "修配息與也會"}
+{"start": 442.2, "pos": 7, "before": "息的點數", "from": "有一個", "to": "也會", "after": "pric", "source": "dual_asr:breeze25+qwen4+audit", "note": "修配息與也會"}
+{"start": 442.2, "pos": 16, "before": "cing", "from": ",", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "修配息與也會"}
+{"start": 443.84, "pos": 2, "before": "進去", "from": "", "to": "，", "after": "雖然可能", "source": "dual_asr:breeze25+qwen4+audit", "note": "修配息且保留進去"}
+{"start": 443.84, "pos": 26, "before": "因為有配", "from": "席", "to": "息", "after": "的關係，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修配息且保留進去"}
 {"start": 458.54, "pos": 16, "before": "是我們在", "from": "臺子", "to": "台指", "after": "看到的一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 473.62, "pos": 0, "before": "", "from": "雖然講到這邊，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 484.12, "pos": 2, "before": "但是", "from": "臺子", "to": "台指", "after": "期它是反", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 773.28, "pos": 1, "before": "在", "from": "每", "to": "美", "after": "股的計量", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 1146.5, "pos": 1, "before": "最", "from": "雄", "to": "兇", "after": "的東西，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「買最兇」為口語用法，表示買得最踴躍；對照聽寫亦標記為「兇」。現行逐字稿誤將「兇」聽為「雄」。"}
 {"start": 1266.18, "pos": 0, "before": "", "from": "然後也有一些新創，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1350.6, "pos": 22, "before": "ay就是", "from": "Porsche", "to": "Berkshire", "after": " Hat", "source": "qwen:qwen/qwen3.8-27b", "note": "Porsche Hathaway→Berkshire Hathaway"}
 {"start": 1435.46, "pos": 0, "before": "", "from": "Crowstrike", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
@@ -41,4 +51,5 @@
 {"start": 2833.08, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大認為這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2849.7, "pos": 2, "before": "以及", "from": "愛", "to": "癌", "after": "大自己會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2854.88, "pos": 8, "before": "可以祝請", "from": "愛", "to": "癌", "after": "大祝16", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2907.23, "pos": 15, "before": "一些什麼", "from": "marking", "to": "market", "after": " mak", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音辨識錯誤，原文為 market maker（做市商），對照聽寫與財經上下文均可確認。"}
 {"start": 2981.67, "pos": 10, "before": "這麼多幣", "from": "券", "to": "圈", "after": "的計劃，", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}

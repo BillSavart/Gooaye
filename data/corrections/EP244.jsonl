@@ -1,8 +1,15 @@
 {"start": 4.1, "pos": 28, "before": "生的育兒", "from": "緊", "to": "錦", "after": "囊，針對", "source": "llm:qwen/qwen3.8-27b", "note": "緊囊→錦囊 (term)"}
 {"start": 52.96, "pos": 43, "before": "你同溫層", "from": "素", "to": "訴", "after": "苦聊天，", "source": "review", "note": "tier1b: vent/complain"}
+{"start": 63.4, "pos": 14, "before": "媽的最佳", "from": "輔帶", "to": "福袋", "after": "，不論你", "source": "dual_asr:breeze25+qwen4+audit", "note": "「輔帶」明顯為「福袋」誤聽；「迎接寶寶」對照應為「迎接baby」；漏聽了「就是你的朋友可能剛生小孩你就送這個就對了它是一個大禮包」整句。"}
+{"start": 63.4, "pos": 26, "before": "準備迎接", "from": "寶寶", "to": "baby", "after": "，還是要", "source": "dual_asr:breeze25+qwen4+audit", "note": "「輔帶」明顯為「福袋」誤聽；「迎接寶寶」對照應為「迎接baby」；漏聽了「就是你的朋友可能剛生小孩你就送這個就對了它是一個大禮包」整句。"}
+{"start": 63.4, "pos": 32, "before": "by，還", "from": "", "to": "是說你", "after": "是要送朋", "source": "dual_asr:breeze25+qwen4+audit", "note": "「輔帶」明顯為「福袋」誤聽；「迎接寶寶」對照應為「迎接baby」；漏聽了「就是你的朋友可能剛生小孩你就送這個就對了它是一個大禮包」整句。"}
+{"start": 63.4, "pos": 42, "before": "朋友禮物", "from": "", "to": "，就是你的朋友可能剛生小孩你就送這個就對了，它是一個大禮包", "after": "，一個禮", "source": "dual_asr:breeze25+qwen4+audit", "note": "「輔帶」明顯為「福袋」誤聽；「迎接寶寶」對照應為「迎接baby」；漏聽了「就是你的朋友可能剛生小孩你就送這個就對了它是一個大禮包」整句。"}
 {"start": 74.58, "pos": 29, "before": "x他們跟", "from": "立新", "to": "勵馨", "after": "基金會合", "source": "git:bc19257"}
 {"start": 74.58, "pos": 61, "before": "00塊給", "from": "立新", "to": "勵馨", "after": "基金會的", "source": "git:bc19257"}
+{"start": 98.64, "pos": 0, "before": "", "from": "下面聽話可以說的", "to": "這邊提供給所有", "after": "需要的朋", "source": "dual_asr:breeze25+qwen4+audit", "note": "依聽寫補齊句讀你"}
+{"start": 98.64, "pos": 12, "before": "要的朋友", "from": "", "to": "，你", "after": "可以在連", "source": "dual_asr:breeze25+qwen4+audit", "note": "依聽寫補齊句讀你"}
 {"start": 213.14, "pos": 7, "before": "有些在做", "from": "架頭", "to": "價投", "after": "的，他可", "source": "git:bc19257"}
+{"start": 401.92, "pos": 10, "before": "都可以睡", "from": "完", "to": "滿", "after": "八小時，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「睡滿8小時」，語意更合理。"}
 {"start": 556.89, "pos": 5, "before": "兩天前跟", "from": "艾謝", "to": "愛榭", "after": "克見到面", "source": "git:bc19257"}
 {"start": 558.83, "pos": 3, "before": "不知道", "from": "艾謝", "to": "愛榭", "after": "克是誰，", "source": "git:bc19257"}
 {"start": 583.33, "pos": 3, "before": "所以像", "from": "艾謝", "to": "愛榭", "after": "克這種就", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
@@ -14,19 +21,30 @@
 {"start": 779.43, "pos": 5, "before": "那時候聊", "from": "艾謝", "to": "愛榭", "after": "克的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 887.53, "pos": 13, "before": "個半死的", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 1219.03, "pos": 5, "before": "其實就是", "from": "放死", "to": "龐氏", "after": "的錢，", "source": "review", "note": "tier1b: Ponzi money"}
+{"start": 1431.23, "pos": 0, "before": "", "from": "然後我去買0.9的UST,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "刪0.4秒重複幻覺"}
+{"start": 1447.09, "pos": 25, "before": "nge ", "from": "trading", "to": "traded", "after": " fun", "source": "dual_asr:breeze25+qwen4+audit", "note": "ETF 全名為 exchange traded fund，語音辨識誤聽為 trading。"}
+{"start": 1481.91, "pos": 3, "before": "美元是", "from": "毛底", "to": "錨定", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「毛底」為聽錯，speaker 说的是「錨定」（anchor），與後句「金本位」語意一致。"}
+{"start": 1608.27, "pos": 16, "before": "a旗下的", "from": "，", "to": "Anchor，那為什麼放進Anchor？因為Anchor", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "完整補回Anchor漏句"}
 {"start": 1819.45, "pos": 7, "before": "似當今天", "from": "陳昌國", "to": "成長股", "after": "，", "source": "git:bc19257"}
 {"start": 1863.63, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1878.79, "pos": 1, "before": "但", "from": "愛", "to": "癌", "after": "大的書怎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1884.11, "pos": 8, "before": "買了兩本", "from": "愛", "to": "癌", "after": "大的書，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1892.05, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得經", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1966.07, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "居居可愛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2043.15, "pos": 4, "before": "即便所有", "from": "oh", "to": " all", "after": " hel", "source": "dual_asr:breeze25+qwen4+audit", "note": "英文諺語 'all hell goes loose' 被誤聽為 'oh hell go lose'，對照聽寫與上下文一致"}
+{"start": 2043.15, "pos": 14, "before": "ell ", "from": "go lose", "to": "goes loose", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "英文諺語 'all hell goes loose' 被誤聽為 'oh hell go lose'，對照聽寫與上下文一致"}
+{"start": 2050.81, "pos": 7, "before": "說無腦的", "from": "bind hole", "to": "buy and hold", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「bind hole」為「buy and hold」的語音誤聽，上下文討論加密貨幣投資策略，對照聽寫明確標註為 buy and hold。"}
 {"start": 2055.81, "pos": 6, "before": "是那種幣", "from": "權", "to": "圈", "after": "會比較大", "source": "qwen:qwen/qwen3.8-27b", "note": "幣權→幣圈"}
 {"start": 2074.49, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大今年市", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2102.99, "pos": 4, "before": "謝謝，穩", "from": "套", "to": "懋", "after": "成本35", "source": "review", "note": "tier1b: Win Semi 3105"}
 {"start": 2106.75, "pos": 6, "before": "，穩套跟", "from": "傑", "to": "捷", "after": "哥兩個，", "source": "llm:qwen/qwen3.8-27b", "note": "傑哥→捷哥 (company)"}
 {"start": 2106.75, "pos": 4, "before": "對啦，穩", "from": "套", "to": "懋", "after": "跟捷哥兩", "source": "review", "note": "tier1b: Win Semi 3105"}
 {"start": 2115.81, "pos": 3, "before": "我期待", "from": "文貌", "to": "穩懋", "after": "應該有機", "source": "git:bc19257"}
+{"start": 2202.13, "pos": 7, "before": "對都是降", "from": "穩", "to": "溫", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「降穩」非詞，對照聽寫為「降溫」，且上下文談升息對經濟股市的冷卻效果，語意完全吻合。"}
 {"start": 2298.69, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家幫忙", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2343.87, "pos": 2, "before": "他說", "from": "鼓挨鼓挨", "to": "股癌股癌", "after": "一起發財", "source": "dual_asr:breeze25+qwen4+audit", "note": "股癌非古來或鼓挨"}
+{"start": 2366.51, "pos": 0, "before": "", "from": "住", "to": "祝", "after": "一家平洋", "source": "dual_asr:breeze25+qwen4+audit", "note": "「住一家平洋」語意不通；對照聽寫為「住一家平安」（台語口音「祝」被誤聽），且後文緊接罵人玩笑，上下文吻合。"}
+{"start": 2366.51, "pos": 4, "before": "祝一家平", "from": "洋", "to": "安", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「住一家平洋」語意不通；對照聽寫為「住一家平安」（台語口音「祝」被誤聽），且後文緊接罵人玩笑，上下文吻合。"}
 {"start": 2406.86, "pos": 7, "before": "個台積電", "from": "八股", "to": "爸爸", "after": "股東，", "source": "git:bc19257"}
 {"start": 2440.89, "pos": 4, "before": "然後中了", "from": "古來", "to": "股癌", "after": "穎，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2509.05, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號直接1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -46,6 +64,7 @@
 {"start": 2770.44, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "覺得臺美", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2773.02, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2773.48, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "全家，", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
+{"start": 2802.0, "pos": 12, "before": "能新高的", "from": "2%、1%", "to": "三分之二、三分之一", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 明確聽出「三分之二三分之一」，語意為收復失土的比例；Whisper 誤將中文數字轉為百分比。"}
 {"start": 2857.38, "pos": 4, "before": "我就加入", "from": "全資", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2905.04, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大雞一臭", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2912.74, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -3,10 +3,16 @@
 {"start": 35.0, "pos": 8, "before": "+ 抗菌", "from": "生態", "to": "胜肽", "after": "是美國波", "source": "git:bc19257"}
 {"start": 35.0, "pos": 14, "before": "是美國波", "from": "順", "to": "士頓", "after": "大學教授", "source": "git:bc19257"}
 {"start": 49.94, "pos": 14, "before": "樣，有了", "from": "Oker Wear", "to": "O-Care", "after": "從牙線棒", "source": "git:bc19257"}
+{"start": 161.22, "pos": 0, "before": "", "from": "之前", "to": "這些人", "after": "其實就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講「來找我尋求幫忙的人」，對照聽寫為「這些人」語音更吻合；「之前」語音與語意皆不通。"}
+{"start": 357.82, "pos": 6, "before": "收越開越", "from": "長", "to": "差", "after": "，然後股", "source": "dual_asr:breeze25+qwen4+audit", "note": "「越開越長」語意不通，對照聽寫為「越開越差」，與上下文（營收衰退、股價下跌）一致。"}
 {"start": 578.33, "pos": 5, "before": "們看一下", "from": "卡山卓", "to": "Cassandra", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
 {"start": 585.91, "pos": 0, "before": "", "from": "卡山卓", "to": "Cassandra", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
+{"start": 701.67, "pos": 6, "before": "的貨幣價", "from": "", "to": "值", "after": "狀況怎麼", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：「貨幣價值」缺了「值」字"}
 {"start": 1256.62, "pos": 3, "before": "上面的", "from": "駕", "to": "稼", "after": "動率會全", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1364.48, "pos": 1, "before": "它", "from": "疊", "to": "跌", "after": "的幅度會", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為跌幅，對照聽寫亦為「跌」"}
+{"start": 1554.06, "pos": 3, "before": "但一些", "from": "買賣", "to": " buy side ", "after": "的大資金", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論投信與自營基金的操作風格，'buy side'（买方）才是正確金融術語；'買賣'為同音誤聽。"}
 {"start": 1658.2, "pos": 4, "before": "按照你的", "from": "session", "to": "system", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "session→system (term)"}
+{"start": 1756.32, "pos": 0, "before": "", "from": "", "to": "你只要知道有那種", "after": "超級大棒", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏句還原：對照聽寫明確含「你只要知道有那種」，現行逐字稿遺漏此段。"}
 {"start": 1787.28, "pos": 9, "before": "是打不贏", "from": "四肢", "to": "市值", "after": "型的，", "source": "qwen:qwen/qwen3.8-27b", "note": "四肢型→市值型"}
 {"start": 1955.8, "pos": 0, "before": "", "from": "收納器", "to": "費波那契", "after": "數列，", "source": "git:bc19257"}
 {"start": 2046.72, "pos": 4, "before": "每週收聽", "from": "海", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
@@ -14,16 +20,21 @@
 {"start": 2055.2, "pos": 5, "before": "也不知道", "from": "海", "to": "癌", "after": "大平常有", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2062.58, "pos": 2, "before": "感覺", "from": "海", "to": "癌", "after": "大會喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2068.24, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2075.04, "pos": 1, "before": "我", "from": "在這邊", "to": "還是會", "after": "查看看，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我還是會查看看」，現行漏了「是會」。"}
+{"start": 2075.96, "pos": 3, "before": "反正有", "from": "信", "to": "心", "after": "來廣告又", "source": "dual_asr:breeze25+qwen4+audit", "note": "信來興來皆有心來誤聽"}
 {"start": 2106.96, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2116.0, "pos": 3, "before": "我們用", "from": "付", "to": "複", "after": "委託買的", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2193.7, "pos": 4, "before": "他看他們", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2200.8, "pos": 8, "before": "最賺錢的", "from": "賬", "to": "帳", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2228.22, "pos": 7, "before": "把你的對", "from": "賬", "to": "帳", "after": "單全部打", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2265.92, "pos": 3, "before": "然後買", "from": "的時候", "to": "了之後", "after": "我就不要", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「買了之後」，語音明顯不同，現行逐字稿誤聽。"}
 {"start": 2274.38, "pos": 3, "before": "這個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2275.63, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單是非常", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2279.31, "pos": 10, "before": "看別人對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2286.49, "pos": 6, "before": "自己的對", "from": "賬", "to": "帳", "after": "單是收穫", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2292.49, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託會變", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2303.17, "pos": 0, "before": "", "from": "", "to": "那你透過複委託就是，你透過這個券商，", "after": "然後這個", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫清楚顯示此處有「那你透過複委託就是你透過這個券商」等語句，現行逐字稿漏聽了這一大段，且句尾的「嘛」也被吞掉。"}
+{"start": 2303.17, "pos": 39, "before": "商去買進", "from": "", "to": "嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫清楚顯示此處有「那你透過複委託就是你透過這個券商」等語句，現行逐字稿漏聽了這一大段，且句尾的「嘛」也被吞掉。"}
 {"start": 2351.49, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託這個", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2356.29, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號地方孕", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2503.46, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

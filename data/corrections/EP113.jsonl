@@ -1,19 +1,26 @@
 {"start": 65.82, "pos": 0, "before": "", "from": "GOAYE", "to": "GOOAYE", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "GOAYE→GOOAYE (proper_noun)"}
 {"start": 221.08, "pos": 7, "before": "台灣的大", "from": "全職", "to": "權值", "after": "的營收", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 421.86, "pos": 3, "before": "他要看", "from": "XC", "to": "Etsy", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "幻覺修正：「XC」非有意義詞彙，對照聽寫與上下文（Elon Musk 投資標的）確認原音為 Etsy。"}
+{"start": 514.26, "pos": 3, "before": "基本上", "from": "含", "to": "喊", "after": "水結凍啦", "source": "dual_asr:breeze25+qwen4+audit", "note": "台語慣用語喊水結凍"}
+{"start": 772.1, "pos": 7, "before": "算是樂觀", "from": "啟程", "to": "其成", "after": "看待它的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「樂觀啟程」非正確用法，應為成語「樂觀其成」。"}
 {"start": 806.76, "pos": 0, "before": "", "from": "貝爾", "to": "背後", "after": "的機制是", "source": "git:bc19257"}
 {"start": 846.62, "pos": 50, "before": "red ", "from": "indefinite", "to": "indefinite-lived", "after": "", "source": "git:bc19257"}
 {"start": 850.1, "pos": 0, "before": "", "from": "left ", "to": "", "after": "inta", "source": "git:bc19257"}
+{"start": 1248.5, "pos": 6, "before": "GBTC", "from": "算好", "to": "雖然它有", "after": "溢價", "source": "dual_asr:breeze25+qwen4+audit", "note": "「算好」為「雖然」的誤聽，上下文在討論 GBTC 雖有溢價但大機構仍接受。"}
 {"start": 1251.82, "pos": 5, "before": "至是像是", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
+{"start": 1260.28, "pos": 3, "before": "在這個", "from": "GridScale", "to": "Grayscale", "after": "下面", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿將公司名聽錯，對照聽寫為「great scale」即 Grayscale 的誤聽，上下文 GBTC 發行者即 Grayscale。"}
 {"start": 1315.68, "pos": 8, "before": "何分配在", "from": "每", "to": "美", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1373.58, "pos": 6, "before": "先生迷上", "from": "古埃", "to": "股癌", "after": "的Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1381.82, "pos": 5, "before": "的很喜歡", "from": "古埃", "to": "股癌", "after": "的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1483.09, "pos": 3, "before": "像那個", "from": "VTE", "to": "VTV", "after": "跟VBR", "source": "git:bc19257"}
 {"start": 1619.81, "pos": 12, "before": "去買這些", "from": "SUS生", "to": "SaaS 成", "after": "長股", "source": "git:bc19257"}
+{"start": 1730.67, "pos": 2, "before": "它放", "from": "低", "to": "第一", "after": "的那個持", "source": "dual_asr:breeze25+qwen4+audit", "note": "依對照應為放第一的那個"}
 {"start": 1760.79, "pos": 0, "before": "", "from": "骨哀", "to": "股癌", "after": "而認成", "source": "qwen:qwen/qwen3.8-27b", "note": "骨哀→股癌"}
 {"start": 1768.91, "pos": 2, "before": "如果", "from": "挨", "to": "癌", "after": "大也喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1772.19, "pos": 4, "before": "這個感恩", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1773.25, "pos": 2, "before": "讚他", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1780.85, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大最近有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1842.93, "pos": 5, "before": "現在講話", "from": "比較慢", "to": "越來越快", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文「越講越順」呼應「越來越快」而非「比較慢」，對照聽寫一致。"}
 {"start": 1879.17, "pos": 4, "before": "他說關於", "from": "文貌", "to": "穩懋", "after": "的法說", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌的→穩懋的"}
 {"start": 1881.05, "pos": 6, "before": "艾拉對於", "from": "文貌", "to": "穩懋", "after": "法說", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1893.49, "pos": 6, "before": "講的這個", "from": "文貌", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
@@ -23,6 +30,9 @@
 {"start": 1981.25, "pos": 0, "before": "", "from": "Crovo", "to": "Qorvo", "after": "", "source": "git:bc19257"}
 {"start": 1991.13, "pos": 6, "before": "覺得那我", "from": "文貿", "to": "穩懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
 {"start": 1996.57, "pos": 2, "before": "可是", "from": "文貿", "to": "穩懋", "after": "如果沒接", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
+{"start": 2020.37, "pos": 0, "before": "", "from": "盧", "to": "魯", "after": "姐我年紀", "source": "dual_asr:breeze25+qwen4+audit", "note": "PTT自稱應為魯姐"}
+{"start": 2022.57, "pos": 0, "before": "", "from": "高大", "to": "剛好", "after": "已經37", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「剛好」，語意更通順。"}
 {"start": 2089.79, "pos": 3, "before": "幾百股", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2102.63, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號梁靜茹", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2194.93, "pos": 6, "before": "回測最近", "from": "的事情", "to": "就好", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就好」，語意更自然"}
 {"start": 2290.34, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號甚至超", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

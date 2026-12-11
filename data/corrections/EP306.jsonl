@@ -1,10 +1,15 @@
 {"start": 40.28, "pos": 22, "before": "以及保護", "from": "色", "to": "傘", "after": "，高效益", "source": "git:bc19257"}
 {"start": 83.14, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "聽眾獨家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 170.18, "pos": 16, "before": "分享說，", "from": "受", "to": "壽", "after": "險的部位", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 307.84, "pos": 5, "before": "想東西我", "from": "", "to": "才可以", "after": "在股票市", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我想東西我才可以在股票市場裡面找東西做嘛」，現行漏了「才可以」。"}
+{"start": 552.62, "pos": 5, "before": "跟人家互", "from": "相交易", "to": "動", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文談「很難把事情交給別人」「不用跟人家互動的生活方式」，對照聽寫亦為「互動」，「互相交易」明顯誤聽。"}
+{"start": 613.02, "pos": 0, "before": "", "from": "自己", "to": "兩季", "after": "非常的猛", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「前兩季非常的猛」，配合上下文指特斯拉前兩季股價表現強勁、outperform 其他大科技，語意完全吻合。"}
 {"start": 830.98, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "上有在傳", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1011.4, "pos": 5, "before": "他的兄弟", "from": "Kimbo", "to": "Kimbal", "after": " Mus", "source": "dual_asr:breeze25+qwen4+audit", "note": "馬斯克弟弟為 Kimbal Musk，\"Kimbo\" 為明顯誤聽。"}
 {"start": 1237.78, "pos": 11, "before": "est的", "from": "Kathy", "to": "Cathie", "after": " Woo", "source": "git:bc19257"}
 {"start": 1353.5, "pos": 5, "before": "是一個在", "from": "street", "to": "strip", "after": " clu", "source": "git:bc19257"}
 {"start": 1357.74, "pos": 7, "before": "個單純的", "from": "street", "to": "strip", "after": " clu", "source": "git:bc19257"}
+{"start": 1357.74, "pos": 7, "before": "個單純的", "from": "strip club", "to": "stripper", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一個單純的 stripper」，語意上指單純的脫衣舞孃比 strip club（場所）更合理。"}
 {"start": 1409.18, "pos": 7, "before": "馬斯克跟", "from": "Cathy", "to": "Cathie", "after": " Woo", "source": "git:bc19257"}
 {"start": 1469.5, "pos": 3, "before": "然後去", "from": "show", "to": " short ", "after": "這些", "source": "git:bc19257"}
 {"start": 1500.16, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "上有人在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

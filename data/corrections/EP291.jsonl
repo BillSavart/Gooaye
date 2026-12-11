@@ -1,12 +1,14 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 0.0, "pos": 18, "before": "期節目由", "from": "Zanyam 贊", "to": "Zenyum 綻", "after": "雅贊助。", "source": "llm:qwen/qwen3.8-27b", "note": "Zanyam 贊雅→Zenyum 綻雅 (company)"}
 {"start": 3.86, "pos": 53, "before": "夠做到均", "from": "衣", "to": "一", "after": "價收費的", "source": "llm:qwen/qwen3.8-27b", "note": "均衣價→均一價 (term)"}
+{"start": 53.36, "pos": 13, "before": "p與專業", "from": "貼心的顧客服務。", "to": "團隊溝通，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏聽了「團隊溝通」，誤將下一句的「並記錄提醒療程進度」前的內容吞掉。對照聽寫明確為「與專業團隊溝通並記錄提醒療程進度」。"}
 {"start": 58.18, "pos": 19, "before": "連結獲得", "from": "愛寶", "to": "癌胞", "after": "優惠，上", "source": "git:bc19257"}
 {"start": 166.21, "pos": 19, "before": "西，像是", "from": "秋口", "to": "Choco", "after": "在那邊叫", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 469.26, "pos": 8, "before": "中南部的", "from": "教育是", "to": "交易室", "after": "，", "source": "git:bc19257"}
 {"start": 471.24, "pos": 6, "before": "說是可能", "from": "受", "to": "壽", "after": "險的PM", "source": "git:bc19257"}
 {"start": 471.24, "pos": 9, "before": "能壽險的", "from": "", "to": " ", "after": "PM,", "source": "git:bc19257"}
 {"start": 494.52, "pos": 0, "before": "", "from": "非但維基", "to": "飛彈危機", "after": "是一個，", "source": "git:bc19257"}
+{"start": 564.42, "pos": 2, "before": "然後", "from": "終於", "to": "最後面", "after": "變成因為", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「然後最後面變成」，現行逐字稿「終於」明顯誤聽。"}
 {"start": 690.12, "pos": 5, "before": "後或者是", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "git:bc19257"}
 {"start": 730.42, "pos": 8, "before": "是所謂的", "from": "席架", "to": "習家", "after": "軍，", "source": "git:bc19257"}
 {"start": 738.86, "pos": 0, "before": "", "from": "那李克強被裸退，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -17,15 +19,20 @@
 {"start": 1007.98, "pos": 6, "before": "密集的教", "from": "授", "to": "召", "after": "，", "source": "git:bc19257"}
 {"start": 1076.4, "pos": 11, "before": "是台幣變", "from": "幣值", "to": "壁紙", "after": "之類的，", "source": "git:bc19257"}
 {"start": 1148.32, "pos": 17, "before": "一個全球", "from": "數", "to": "速", "after": "匯這樣，", "source": "git:bc19257"}
+{"start": 1216.34, "pos": 12, "before": "地的通貨", "from": "車", "to": "出來", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「通貨車」為誤聽，對照聽寫與上下文語意均指向「通貨出來」。"}
 {"start": 1432.38, "pos": 13, "before": "國政府在", "from": "烏鴉", "to": "俄烏", "after": "戰爭那一", "source": "git:bc19257"}
 {"start": 1524.82, "pos": 9, "before": "力的證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1615.8, "pos": 5, "before": "那時候裴", "from": "若熙", "to": "洛西", "after": "來台灣的", "source": "git:bc19257"}
+{"start": 1678.36, "pos": 14, "before": "是最後一", "from": "強", "to": "槍", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「最後一強」語意不通，對照聽寫為「最後一槍」，指撤僑是最後的信號。"}
 {"start": 1795.96, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大概5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1808.94, "pos": 9, "before": "身的投資", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1817.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號出國念", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1824.26, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2020.93, "pos": 2, "before": "大好", "from": "秋口", "to": "Choco", "after": "已念我媽", "source": "git:bc19257"}
 {"start": 2037.11, "pos": 8, "before": "志玲還是", "from": "心願", "to": "新垣", "after": "結衣，", "source": "git:bc19257"}
+{"start": 2063.16, "pos": 1, "before": "就", "from": "媽", "to": "讓他", "after": "直接把他", "source": "dual_asr:breeze25+qwen4+audit", "note": "吉到爆掉即告到爆掉"}
+{"start": 2063.16, "pos": 7, "before": "直接把他", "from": "擠", "to": "吉", "after": "到爆掉隊", "source": "dual_asr:breeze25+qwen4+audit", "note": "吉到爆掉即告到爆掉"}
+{"start": 2063.16, "pos": 11, "before": "吉到爆掉", "from": "隊", "to": "就對了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "吉到爆掉即告到爆掉"}
 {"start": 2098.6, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2117.38, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2133.06, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大一家，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

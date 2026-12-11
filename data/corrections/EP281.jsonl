@@ -1,24 +1,43 @@
+{"start": 113.56, "pos": 0, "before": "", "from": "就是做", "to": "所以以前都是坐", "after": "特別做嘛", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為坐特別座"}
+{"start": 113.56, "pos": 9, "before": "是坐特別", "from": "做", "to": "座", "after": "嘛。", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為坐特別座"}
+{"start": 275.74, "pos": 19, "before": "，我盡量", "from": "做", "to": "坐", "after": "的時候就", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修錯字免加贅詞"}
 {"start": 638.78, "pos": 17, "before": "昨天被羅", "from": "記", "to": "技", "after": "找去他們", "source": "qwen:qwen/qwen3.8-27b", "note": "羅記→羅技"}
 {"start": 642.64, "pos": 6, "before": "常感謝羅", "from": "記", "to": "技", "after": "的邀約，", "source": "qwen:qwen/qwen3.8-27b", "note": "羅記→羅技"}
 {"start": 667.5, "pos": 5, "before": "常感謝羅", "from": "記", "to": "技", "after": "有給我這", "source": "qwen:qwen/qwen3.8-27b", "note": "羅記→羅技"}
+{"start": 828.94, "pos": 11, "before": "這個反轉", "from": "作業", "to": "之後", "after": "變成說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「作業」語意不通，對照聽寫為「之後」，上下文在講供需反轉的時間點"}
 {"start": 1008.94, "pos": 17, "before": "是上游，", "from": "Fabulous", "to": "Fabless", "after": "他的庫存", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1241.2, "pos": 7, "before": "陣子就生", "from": "計", "to": "技", "after": "嘛，下生", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
 {"start": 1241.2, "pos": 12, "before": "嘛，下生", "from": "計", "to": "技", "after": "可能很多", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
+{"start": 1394.56, "pos": 0, "before": "", "from": "馬速", "to": "碼數", "after": "宣佈之後", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為碼數與大盤"}
+{"start": 1394.56, "pos": 23, "before": "產生啦，", "from": "我會", "to": "或", "after": "決定目前", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為碼數與大盤"}
+{"start": 1394.56, "pos": 29, "before": "定目前大", "from": "阪", "to": "盤", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為碼數與大盤"}
 {"start": 1414.0, "pos": 2, "before": "盈餘", "from": "值", "to": "殖", "after": "利率，這", "source": "qwen:qwen/qwen3.8-27b", "note": "值利率→殖利率"}
 {"start": 1581.76, "pos": 0, "before": "", "from": "AIDA", "to": "Ada", "after": " Lov", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1595.46, "pos": 29, "before": "目，想問", "from": "AIDA", "to": "癌大", "after": "當時離開", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1830.66, "pos": 26, "before": "年度的對", "from": "賬", "to": "帳", "after": "單拉出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1938.26, "pos": 7, "before": "菜雞在互", "from": "著", "to": "啄", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「互啄」為菜雞互啄的固定用法，對照聽寫一致確認。"}
+{"start": 2097.2, "pos": 32, "before": "不懂我在", "from": "光他笑", "to": "講啥小", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為台語我在講啥小"}
 {"start": 2166.35, "pos": 16, "before": "車子裡面", "from": "乾", "to": "幹", "after": "你娘直接", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2176.22, "pos": 8, "before": "下來然後", "from": "順便", "to": "瞬間", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「順便」與上下文語意不通，對照聽寫為「瞬間」，且後文「超累」搭配「瞬間覺得超累」更合理。"}
 {"start": 2194.4, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大雞一大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2196.7, "pos": 5, "before": "然印象中", "from": "挨", "to": "癌", "after": "大好像回", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2207.58, "pos": 0, "before": "", "from": "卡山著", "to": "Cassandra", "after": "說的狀況", "source": "git:bc19257"}
 {"start": 2221.02, "pos": 6, "before": "個問題是", "from": "挨", "to": "癌", "after": "大認為下", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2353.09, "pos": 12, "before": "的東西是", "from": "刺激", "to": "次級", "after": "市場的股", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
+{"start": 2363.83, "pos": 13, "before": "樣的你在", "from": "事實", "to": "市場", "after": "上交易的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「事實」與「市場」同音致誤，上下文討論在市場上交易的股價不影響公司獲利能力。"}
 {"start": 2378.39, "pos": 0, "before": "", "from": "沒", "to": "美", "after": "債的殖利", "source": "qwen:qwen/qwen3.8-27b", "note": "沒債→美債"}
 {"start": 2439.37, "pos": 11, "before": "的公司像", "from": "VOI VVSPY", "to": "VOO、IVV、SPY", "after": "", "source": "review", "note": "tier1c: S&P 500 ETFs"}
+{"start": 2508.97, "pos": 24, "before": "剛好他在", "from": "癌", "to": "崖", "after": "邊然後跟", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為「荒郊野嶺」「拉我上去」，語境是懸崖邊緣，「癌邊」明顯是同音誤聽，應為「崖邊」。"}
+{"start": 2514.55, "pos": 25, "before": "說媽的有", "from": "時候", "to": "朝一日", "after": "一定要報", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「有朝一日」，語意更貼切（等待時機報復），且與前後文邏輯一致。"}
 {"start": 2537.21, "pos": 4, "before": "現有一張", "from": "臺行", "to": "台航", "after": "60元買", "source": "llm:qwen/qwen3.8-27b", "note": "臺行→台航 (company)"}
 {"start": 2572.29, "pos": 2, "before": "乃黑", "from": "秋口", "to": "Choco", "after": "的弟弟", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2584.61, "pos": 8, "before": "跌的時候", "from": "", "to": "大家", "after": "都不會說", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「大家」，且語意上「下跌的時候大家都不會說已反映」更通順合理。"}
+{"start": 2597.01, "pos": 27, "before": "是股市很", "from": "懸", "to": "玄", "after": "的地方啊", "source": "dual_asr:breeze25+qwen4+audit", "note": "「懸」應為「玄」，股市很玄是常用說法，對照聽寫亦為「玄」。"}
+{"start": 2601.63, "pos": 0, "before": "", "from": "富", "to": "覆", "after": "巢之下無", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「覆巢之下無完卵」被誤聽為「富巢之下無彎彎」。"}
+{"start": 2601.63, "pos": 5, "before": "巢之下無", "from": "彎彎", "to": "完卵", "after": "然後大盤", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「覆巢之下無完卵」被誤聽為「富巢之下無彎彎」。"}
+{"start": 2605.63, "pos": 36, "before": "各種垃圾", "from": "嗎", "to": "", "after": "利多跟垃", "source": "dual_asr:breeze25+qwen4+audit", "note": "「嗎」為幻覺插入，原句應為「各種垃圾，利多跟垃圾一樣」。"}
 {"start": 2738.55, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大懶叫超", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2738.55, "pos": 10, "before": "超大請叫", "from": "挨", "to": "癌", "after": "大009", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2745.47, "pos": 1, "before": "雅", "from": "寶", "to": "保", "after": "以及電池", "source": "git:bc19257"}
 {"start": 2747.51, "pos": 22, "before": "很大還請", "from": "挨", "to": "癌", "after": "大開始", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 3076.16, "pos": 0, "before": "", "from": "有時候", "to": "也就是說", "after": "加碼之後", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處為「也就是說」而非「有時候」，語意上也是承接前句的補充說明。"}

@@ -25,6 +25,8 @@
 {"start": 878.4, "pos": 2, "before": "因為", "from": "Kager", "to": "CAGR", "after": "就是50", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}
 {"start": 1076.02, "pos": 2, "before": "像是", "from": "奇仰", "to": "其陽", "after": "，", "source": "git:bc19257"}
 {"start": 1211.8, "pos": 17, "before": "ndry", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1220.58, "pos": 20, "before": "ash ", "from": "call", "to": "cow", "after": "等級，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文談論穩定配息、現金流強勁的公司，應為 cash cow（現金乳牛），非 cash call。對照聽寫亦確認為 cash cow。"}
+{"start": 1253.46, "pos": 11, "before": "下一季的", "from": "3F", "to": "13F", "after": "報告公佈", "source": "dual_asr:breeze25+qwen4+audit", "note": "美股持倉13F報告"}
 {"start": 1371.67, "pos": 13, "before": "個有效的", "from": "斬貨", "to": "戰果", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "斬貨→戰果 (term)"}
 {"start": 1381.91, "pos": 3, "before": "也證明", "from": "瞭", "to": "了", "after": "其實整體", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1391.59, "pos": 5, "before": "下來就等", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -32,6 +34,7 @@
 {"start": 1409.29, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1505.77, "pos": 9, "before": "F加大型", "from": "圈支", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
 {"start": 1507.65, "pos": 9, "before": "無線轉倉", "from": "臺紙旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}
+{"start": 1516.15, "pos": 3, "before": "想請問", "from": "海達1,", "to": "癌大，一，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為想請問癌大一"}
 {"start": 1530.65, "pos": 9, "before": "無線做多", "from": "臺紙旗", "to": "台指期", "after": "的策略，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}
 {"start": 1547.03, "pos": 3, "before": "在熟悉", "from": "臺紙旗", "to": "台指期", "after": "之後的下", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}
 {"start": 1594.27, "pos": 5, "before": "是在一些", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
@@ -42,6 +45,7 @@
 {"start": 2120.94, "pos": 2, "before": "還請", "from": "來", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2121.8, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家今年", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2200.12, "pos": 2, "before": "直接", "from": "掛", "to": "括", "after": "號說，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2219.12, "pos": 1, "before": "跟", "from": "第一兩個人", "to": "他媽低能兒", "after": "沒有什麼", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"第一個人\"語意不通，對照聽寫為\"他媽低能兒\"，符合上下文罵人語氣且語音相近。"}
 {"start": 2295.16, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2300.8, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大指點迷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2302.76, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大推薦窮", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -56,4 +60,5 @@
 {"start": 2624.05, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大的新年", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2655.53, "pos": 2, "before": "皇家", "from": "戲頓", "to": "矽盾", "after": "國家隊，", "source": "git:bc19257"}
 {"start": 2671.65, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我幫你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2681.09, "pos": 7, "before": "們在講的", "from": "50", "to": "武林", "after": "盟主謝孟", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 聽寫為「武林盟主」，語意上指在財經圈中排名第一的人物，與上下文完全吻合；「50盟主」明顯是同音誤識。"}
 {"start": 2763.22, "pos": 6, "before": "這個改成", "from": "戲", "to": "矽", "after": "盾，", "source": "git:bc19257"}

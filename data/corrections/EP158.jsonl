@@ -1,4 +1,6 @@
 {"start": 766.92, "pos": 2, "before": "這個", "from": "業養業", "to": "YoY", "after": "會到17", "source": "git:bc19257"}
+{"start": 796.92, "pos": 1, "before": "你", "from": "會有", "to": "要投入", "after": "更多的資", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你要投入更多的資本」，語意更通順且符合上下文（先進製程需投入更多資本），現行逐字稿「你會有更多的資本」明顯聽錯。"}
+{"start": 993.62, "pos": 0, "before": "", "from": "人家", "to": "你知道現在", "after": "講話都很", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你知道現在講話都很小心」，語意更通順且與上下文一致。"}
 {"start": 1201.4, "pos": 2, "before": "這個", "from": "瓶蓋", "to": "蘋概", "after": "股的拉貨", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1377.7, "pos": 0, "before": "", "from": "一人一人", "to": "year-on-year", "after": "是加30", "source": "qwen:qwen/qwen3.8-27b", "note": "一人一人→year-on-year"}
 {"start": 1379.44, "pos": 4, "before": "總裁魏哲", "from": "嘉", "to": "家", "after": "他是預估", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}

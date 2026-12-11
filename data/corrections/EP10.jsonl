@@ -3,6 +3,7 @@
 {"start": 191.37, "pos": 49, "before": "的，期貨", "from": "測", "to": "挫", "after": "賽的案例", "source": "git:bc19257"}
 {"start": 200.63, "pos": 46, "before": "的時候，", "from": "測", "to": "挫", "after": "賽的，期", "source": "git:bc19257"}
 {"start": 200.63, "pos": 52, "before": "的，期貨", "from": "測", "to": "挫", "after": "賽的案例", "source": "git:bc19257"}
+{"start": 200.63, "pos": 12, "before": "講說呢，", "from": "他以前也吃過大便啦，他有，他是名人啦，他有分享過以前在319的時候，挫賽的，期貨挫賽的案例。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅刪重複幻覺免跨段"}
 {"start": 242.46, "pos": 11, "before": "你可以用", "from": "記", "to": "季", "after": "線", "source": "git:bc19257"}
 {"start": 416.66, "pos": 3, "before": "什麼網", "from": "絡", "to": "路", "after": "媒體", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 645.55, "pos": 5, "before": "般在社會", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -13,6 +14,7 @@
 {"start": 778.84, "pos": 6, "before": "期貨做反", "from": "鞭", "to": "邊", "after": "的故事嘛", "source": "git:bc19257"}
 {"start": 905.22, "pos": 11, "before": "那種地獄", "from": "島玫瑰", "to": "倒楣鬼", "after": "", "source": "git:bc19257"}
 {"start": 955.78, "pos": 1, "before": "你", "from": "銀虧要致富", "to": "盈虧自負", "after": "", "source": "git:bc19257"}
+{"start": 969.55, "pos": 8, "before": "人會講說", "from": "現在", "to": "有些人", "after": "是配合主", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「有些人是配合主力出貨」，語音上「現在」與「有些人」在口語快速發音時相近，且上下文（後文「他也沒有認識什麼主力啦」）支持「有些人是」的說法。"}
 {"start": 988.51, "pos": 0, "before": "", "from": "我輸贏致富", "to": "盈虧自負", "after": "", "source": "git:bc19257"}
 {"start": 1013.16, "pos": 3, "before": "一直往", "from": "", "to": "上", "after": "推", "source": "git:bc19257"}
 {"start": 1043.55, "pos": 2, "before": "那種", "from": "迎虧致富", "to": "盈虧自負", "after": "那種人", "source": "git:bc19257"}

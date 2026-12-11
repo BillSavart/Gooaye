@@ -13,6 +13,9 @@
 {"start": 454.12, "pos": 11, "before": "那個主角", "from": "Cyan", "to": "Scion", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cyan→Scion"}
 {"start": 455.2, "pos": 0, "before": "", "from": "Cyan", "to": "Scion", "after": "基金的那", "source": "git:bc19257"}
 {"start": 455.2, "pos": 25, "before": "ael ", "from": "Perry", "to": "Burry", "after": "，她有出", "source": "git:bc19257"}
+{"start": 455.2, "pos": 10, "before": "金的那個", "from": "超", "to": "操", "after": "盤人Dr", "source": "dual_asr:breeze25+qwen4+audit", "note": "「超盤人」非詞，應為「操盤人」（trader/money manager），對照聽寫亦為「操盤人」。"}
+{"start": 460.98, "pos": 39, "before": "把經濟給", "from": "塞", "to": "殺", "after": "掉", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「殺掉」，語意更通順：封城行為會把經濟殺掉。"}
+{"start": 468.54, "pos": 6, "before": "把經濟給", "from": "塞", "to": "殺", "after": "掉", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，重複句亦應修正為「殺掉」。"}
 {"start": 541.82, "pos": 7, "before": "嚴重的滑", "from": "架", "to": "價", "after": "現象", "source": "git:bc19257"}
 {"start": 585.72, "pos": 6, "before": "的大型的", "from": "全職", "to": "權值", "after": "股", "source": "git:bc19257"}
 {"start": 675.98, "pos": 0, "before": "", "from": "歇股來", "to": "寫股癌", "after": "的一個多", "source": "git:bc19257"}

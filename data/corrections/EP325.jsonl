@@ -48,6 +48,7 @@
 {"start": 1944.86, "pos": 5, "before": "就是策略", "from": "未", "to": "胃", "after": "納量，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1962.34, "pos": 4, "before": "這個就是", "from": "未", "to": "胃", "after": "納量爆炸", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1970.12, "pos": 1, "before": "像", "from": "全", "to": "權", "after": "證的部分", "source": "qwen:qwen/qwen3.8-27b", "note": "全證→權證"}
+{"start": 2023.8, "pos": 0, "before": "", "from": "", "to": "他在遊覽車上找一個bug，或是說我們之前講的", "after": "什麼建國", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並修正他字"}
 {"start": 2055.08, "pos": 4, "before": "這個就是", "from": "未", "to": "胃", "after": "納量爆掉", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 2064.82, "pos": 11, "before": "uber", "from": "青柳", "to": "清流", "after": "君，", "source": "git:bc19257"}
 {"start": 2110.12, "pos": 0, "before": "", "from": "所以有時候不能夠講得太絕對，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -68,6 +69,8 @@
 {"start": 2712.03, "pos": 1, "before": "幾", "from": "G", "to": "季", "after": "可以賺多", "source": "git:bc19257"}
 {"start": 2723.81, "pos": 10, "before": "乘上未來", "from": "4G", "to": "4 季", "after": ",", "source": "git:bc19257"}
 {"start": 2748.01, "pos": 5, "before": "是未來的", "from": "8G、12G", "to": "8 季、12 季", "after": "可能會非", "source": "git:bc19257"}
+{"start": 2797.73, "pos": 12, "before": "個人都回", "from": "復", "to": "覆", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「回復」應為「回覆」。"}
+{"start": 2800.85, "pos": 0, "before": "", "from": "", "to": "每個都在裡面求幹你娘，", "after": "男的女的", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句，chill應為求"}
 {"start": 2845.27, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2854.07, "pos": 10, "before": "就很喜歡", "from": "愛", "to": "癌", "after": "大的思考", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2862.59, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家一生", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

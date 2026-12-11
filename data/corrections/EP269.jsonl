@@ -1,9 +1,16 @@
 {"start": 21.6, "pos": 12, "before": "直送長野", "from": "色", "to": "麝", "after": "香葡萄，", "source": "git:bc19257"}
 {"start": 60.1, "pos": 8, "before": "幫你做到", "from": "剋制", "to": "客製", "after": "化的選項", "source": "git:bc19257"}
+{"start": 134.44, "pos": 19, "before": "爸爸爸幹", "from": "什麼", "to": "他媽的", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「爸爸爸爸幹他媽的」，語意為罵兒子連爸爸都不會叫；現行「幹什麼」語意不通且與後文「但是兒子最近會走路了」銜接不上。"}
+{"start": 319.65, "pos": 11, "before": "一個洞就", "from": "都要", "to": "有多少", "after": "彩票那一", "source": "dual_asr:breeze25+qwen4+audit", "note": "彩票機機制為「掉進哪個洞就有對應彩票」，「都要」語意不通，對照聽寫「就有多少彩票」合理。"}
+{"start": 333.25, "pos": 7, "before": "一天突然", "from": "姑娘", "to": "跟我講", "after": "說她想要", "source": "dual_asr:breeze25+qwen4+audit", "note": "「姑娘說」為幻覺，對照聽寫與語意均為「跟我講說」；「拜一拜」應為「拜拜」。"}
+{"start": 333.25, "pos": 16, "before": "想要去拜", "from": "一", "to": "", "after": "拜。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「姑娘說」為幻覺，對照聽寫與語意均為「跟我講說」；「拜一拜」應為「拜拜」。"}
+{"start": 384.87, "pos": 0, "before": "", "from": "其實", "to": "那同時", "after": "也有在釀", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那同時也有在釀酒」，現行逐字稿的「其實」與原音不符，且漏掉「同時」。"}
 {"start": 571.95, "pos": 34, "before": "堆都要拜", "from": "市", "to": "四", "after": "面佛。", "source": "git:bc19257"}
 {"start": 644.85, "pos": 11, "before": "我的這個", "from": "商人肉", "to": "son-in-law", "after": "，就是在", "source": "review", "note": "tier1b: son-in-law"}
 {"start": 647.79, "pos": 0, "before": "", "from": "商人肉", "to": "son-in-law", "after": "會不會在", "source": "review", "note": "tier1b: son-in-law"}
 {"start": 653.87, "pos": 4, "before": "你知道他", "from": "抱", "to": "搏", "after": "下去的瞬", "source": "git:bc19257"}
+{"start": 711.23, "pos": 9, "before": "能你會跳", "from": "騙", "to": "篇", "after": "聽的，我", "source": "dual_asr:breeze25+qwen4+audit", "note": "跳遍應為跳篇並補不在意"}
+{"start": 711.23, "pos": 15, "before": "的，我也", "from": "有", "to": "不在意", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "跳遍應為跳篇並補不在意"}
 {"start": 839.61, "pos": 7, "before": "我覺得中", "from": "壘", "to": "磊", "after": "的法說會", "source": "git:bc19257"}
 {"start": 886.25, "pos": 2, "before": "那中", "from": "壘", "to": "磊", "after": "會是我自", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 890.71, "pos": 0, "before": "", "from": "起基", "to": "啟碁", "after": "，", "source": "git:bc19257"}
@@ -41,6 +48,7 @@
 {"start": 2239.54, "pos": 10, "before": "每個過客", "from": "挨", "to": "癌", "after": "大會如何", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2243.7, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大解惑。", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2297.36, "pos": 0, "before": "", "from": "Florissant", "to": "Fluorescent", "after": " Ado", "source": "git:bc19257"}
+{"start": 2346.4, "pos": 5, "before": "也是不停", "from": "的", "to": "在推進", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「人也是不停在推進」，現行逐字稿漏掉「在推進」，且與後文「生活圈一定會一直換」語意銜接一致。"}
 {"start": 2378.68, "pos": 4, "before": "五星吹謀", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2379.7, "pos": 2, "before": "知道", "from": "AIDA", "to": "癌大", "after": "的制約就", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2389.88, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "自己一支", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -60,6 +68,7 @@
 {"start": 2710.62, "pos": 5, "before": "根本就是", "from": "隻", "to": "只", "after": "放emo", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2881.42, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2898.82, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "罵醒我，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2908.08, "pos": 0, "before": "", "from": "因為我讀書的", "to": "想問癌大當初去發哥演講那些", "after": "員工都大", "source": "dual_asr:breeze25+qwen4+audit", "note": "「因為我讀書的」為幻覺/誤聽，對照聽寫還原為「想問癌大當初去發哥演講那些」，與上下文（聯發科演講、詢問員工學歷）完全吻合。"}
 {"start": 2915.22, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "無私的回", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2917.12, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2922.96, "pos": 5, "before": "外可以請", "from": "AIDA", "to": "癌大", "after": "助我考上", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

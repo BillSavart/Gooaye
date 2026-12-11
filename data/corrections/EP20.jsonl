@@ -2,6 +2,7 @@
 {"start": 8.41, "pos": 2, "before": "茄子", "from": "輕女", "to": "青旅", "after": "是一家位", "source": "git:bc19257"}
 {"start": 8.41, "pos": 36, "before": "，對於有", "from": "K-POW", "to": "開砲", "after": "需求的朋", "source": "llm:qwen/qwen3.8-27b", "note": "K-POW→開砲 (term)"}
 {"start": 30.37, "pos": 22, "before": "搜尋茄子", "from": "輕女", "to": "青旅", "after": "，是紫色", "source": "git:bc19257"}
+{"start": 232.81, "pos": 14, "before": "懶人投資", "from": "。", "to": "，這三個反正你以後聽到這個你的那個", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認此處有漏句「這三個反正你以後聽到這個你的那個」，連接下一段「雷達就要出來」。"}
 {"start": 246.34, "pos": 3, "before": "一個是", "from": "飯起肥", "to": "范琪斐", "after": "的節目，", "source": "git:bc19257"}
 {"start": 246.34, "pos": 16, "before": "外一個是", "from": "Kent跟", "to": "Ken 跟 ", "after": "Kyli", "source": "git:bc19257"}
 {"start": 246.34, "pos": 27, "before": "ylie", "from": "的白", "to": " 的百", "after": "靈果。", "source": "git:bc19257"}
@@ -15,4 +16,9 @@
 {"start": 820.92, "pos": 12, "before": "雅的那個", "from": "保亞", "to": "寶雅", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "保亞→寶雅"}
 {"start": 832.88, "pos": 7, "before": "想過這個", "from": "保亞", "to": "寶雅", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "保亞→寶雅"}
 {"start": 851.25, "pos": 2, "before": "可是", "from": "保亞", "to": "寶雅", "after": "的那個過", "source": "git:bc19257"}
+{"start": 1183.32, "pos": 0, "before": "", "from": "By the way,", "to": "拜託，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「拜託」，語意上承接前文「創業可以偷懶嗎？拜託，以台北市的統計…」完全通順；Whisper 將台語國語的「拜託」誤識為英文片語。"}
+{"start": 1262.46, "pos": 0, "before": "", "from": "跟", "to": "開飲料店，", "after": "三小的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「開餐廳開飲料店三小的」，現行逐字稿漏掉「開飲料店」，補回以還原原始語句。"}
+{"start": 1320.94, "pos": 0, "before": "", "from": "", "to": "散光家產，那就是你不夠了解，", "after": "因為你可", "source": "dual_asr:breeze25+qwen4+audit", "note": "去前段重複補漏句"}
 {"start": 1358.26, "pos": 0, "before": "", "from": "Christine Bell", "to": "Christian Bale", "after": "所飾演的", "source": "git:bc19257"}
+{"start": 1472.74, "pos": 11, "before": "家不要聽", "from": "QA,", "to": "股癌，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "過來實為股癌誤聽"}
+{"start": 1490.12, "pos": 8, "before": "歡迎來聽", "from": "QA", "to": "股癌", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「QA」為語音誤辨，原音應為節目名「股癌」（Breeze 聽作「古來」同屬誤字），依詞彙提示與上下文確認。"}

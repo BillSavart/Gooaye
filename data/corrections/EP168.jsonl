@@ -5,13 +5,24 @@
 {"start": 109.32, "pos": 33, "before": "種月卡、", "from": "計", "to": "季", "after": "票，那這", "source": "git:bc19257"}
 {"start": 438.75, "pos": 32, "before": "給他一個", "from": "P1", "to": "P/E", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 536.57, "pos": 22, "before": "比較純血", "from": "架頭", "to": "價投", "after": "，沒有在", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 578.74, "pos": 25, "before": "開始去試", "from": "彈", "to": "單", "after": "，那我也", "source": "dual_asr:breeze25+qwen4+audit", "note": "試單且防重複我就會"}
 {"start": 642.34, "pos": 20, "before": "在大概是", "from": "45", "to": "14、15", "after": "倍左右", "source": "llm:qwen/qwen3.8-27b", "note": "45倍→14、15倍 (number)"}
+{"start": 679.36, "pos": 7, "before": "發給員工", "from": "揪馬弄", "to": "Jo Malone ", "after": "香水吧，", "source": "dual_asr:breeze25+qwen4+audit", "note": "Jo Malone 是知名香水品牌，發年終獎金發香水符合上下文；「揪馬弄」為明顯誤聽。"}
+{"start": 699.04, "pos": 21, "before": "我現在講", "from": "的都是", "to": "了之後", "after": "竹科媽媽", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意上應為「講了之後…都知道了」，現行稿的「講的都是…都知道」語法不通且與對照聽寫不符。"}
+{"start": 699.04, "pos": 31, "before": "媽都知道", "from": "", "to": "了", "after": "，或是竹", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意上應為「講了之後…都知道了」，現行稿的「講的都是…都知道」語法不通且與對照聽寫不符。"}
 {"start": 803.14, "pos": 12, "before": "像這種高", "from": "利貸", "to": "麗菜", "after": "", "source": "git:bc19257"}
 {"start": 806.52, "pos": 1, "before": "搶", "from": "中", "to": "種", "after": "這樣，就", "source": "git:bc19257"}
+{"start": 845.6, "pos": 9, "before": "會非常的", "from": "時中", "to": "死忠", "after": "力挺，我", "source": "dual_asr:breeze25+qwen4+audit", "note": "「時中」為明顯聽錯，對照聽寫與上下文語意均指向「死忠」（死忠支持者），語音相近。"}
 {"start": 987.32, "pos": 13, "before": "，人家講", "from": "重量", "to": "從良", "after": "啦，什麼", "source": "git:bc19257"}
+{"start": 1062.08, "pos": 2, "before": "公司", "from": "拿", "to": "讓", "after": "你去放棄", "source": "dual_asr:breeze25+qwen4+audit", "note": "「拿」應為「讓」，對照聽寫明確為「讓你去放棄」。"}
+{"start": 1067.2, "pos": 34, "before": "sla ", "from": "Buds", "to": "Bot", "after": "，跟一個", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「TeslaBot」，AI Day 發表的是人形機器人 Tesla Bot。"}
 {"start": 1144.52, "pos": 21, "before": "是VR ", "from": "gargle", "to": "goggles", "after": "，這些都", "source": "git:bc19257"}
+{"start": 1176.8, "pos": 29, "before": "麼你可以", "from": "", "to": "是", "after": "作業員，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認有「是」字，現行漏字。"}
+{"start": 1217.2, "pos": 33, "before": "以乾脆就", "from": "", "to": "他媽的", "after": "讓機器人", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 明確聽出「他媽的」，符合主持人口語習慣。"}
 {"start": 1277.2, "pos": 0, "before": "", "from": "Bosendia", "to": "Boston", "after": " Dyn", "source": "git:bc19257"}
 {"start": 1278.52, "pos": 21, "before": "就是這個", "from": "Adlus,Adlus", "to": "Atlas,Atlas", "after": "就是我貼", "source": "git:bc19257"}
+{"start": 1307.2, "pos": 4, "before": "那只是像", "from": "Bosendia", "to": "Boston", "after": " Dyn", "source": "dual_asr:breeze25+qwen4+audit", "note": "公司名明顯聽錯，對照聽寫與後文均為 Boston Dynamics"}
+{"start": 1436.1, "pos": 0, "before": "", "from": "Tesla Buds", "to": "TeslaBot", "after": "會不會很", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文討論機器人，且對照聽寫為 TeslaBot"}
 {"start": 1627.42, "pos": 17, "before": "有點那種", "from": "餘量", "to": "瑜亮", "after": "情結嘛，", "source": "git:bc19257"}
 {"start": 1750.1, "pos": 2, "before": "大盤", "from": "40型", "to": "市值型 ", "after": "ETF全", "source": "git:bc19257"}
 {"start": 1818.3, "pos": 11, "before": "，長期聽", "from": "骨牌", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

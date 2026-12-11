@@ -1,5 +1,7 @@
 {"start": 90.04, "pos": 0, "before": "", "from": "丘", "to": "秋", "after": "狗是想要", "source": "git:bc19257"}
+{"start": 237.02, "pos": 4, "before": "就是它的", "from": "Mode", "to": "Mall", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文談論台中購物中心（路大、店家大、車道寬敞），應為英文 mall，非 Mode。後文[243.52]的Mode同樣是mall的誤聽，但不在可修改範圍內。"}
 {"start": 256.86, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "媽的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 305.88, "pos": 0, "before": "", "from": "家", "to": "其他人", "after": "先不能下", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「其他人先不能下去」，現行逐字稿漏掉「其他」且「家」為誤聽。"}
 {"start": 910.91, "pos": 7, "before": "ike ", "from": "Charles", "to": "Trout", "after": "", "source": "git:bc19257"}
 {"start": 912.63, "pos": 1, "before": "大", "from": "股詳評", "to": "谷翔平", "after": "", "source": "git:bc19257"}
 {"start": 1242.33, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
@@ -8,10 +10,12 @@
 {"start": 1343.11, "pos": 2, "before": "如果", "from": "匯", "to": "輝", "after": "達自己", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
 {"start": 1593.47, "pos": 14, "before": "發一個光", "from": "照", "to": "罩", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1653.91, "pos": 1, "before": "光", "from": "照", "to": "罩", "after": "的產量直", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
+{"start": 1947.06, "pos": 3, "before": "只是你", "from": "會", "to": "有沒有", "after": "被抓到而", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示原音為「有沒有被抓到」，現行逐字稿漏聽了「有沒有」，語意從反問變成陳述，差異顯著。"}
 {"start": 1969.86, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1996.3, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1998.06, "pos": 2, "before": "那請", "from": "愛", "to": "癌", "after": "大用肥宅", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2009.08, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大好人一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2073.62, "pos": 2, "before": "要給", "from": "之前", "to": "這些人", "after": "一些懲罰", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「這些人」，語境指對不禮讓的行人的態度矯正，「之前」明顯誤聽。"}
 {"start": 2214.56, "pos": 2, "before": "她說", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2229.76, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大建議如", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2233.52, "pos": 1, "before": "二", "from": "挨", "to": "癌", "after": "大目前還", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

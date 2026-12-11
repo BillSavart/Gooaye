@@ -7,6 +7,7 @@
 {"start": 1039.74, "pos": 2, "before": "這個", "from": "加", "to": "稼", "after": "動率是1", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1059.12, "pos": 0, "before": "", "from": "加", "to": "稼", "after": "動率有機", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1278.8, "pos": 5, "before": "前有一個", "from": "忠於浩點", "to": "中裕、浩鼎", "after": "，", "source": "git:bc19257"}
+{"start": 1403.08, "pos": 17, "before": "做到本多", "from": "中盛", "to": "終勝", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「本多終勝」被誤聽為「本多中盛」，語意不同"}
 {"start": 1497.52, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號公股銀", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1511.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號雖然我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1517.12, "pos": 2, "before": "利用", "from": "付", "to": "複", "after": "委託買V", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
@@ -26,6 +27,12 @@
 {"start": 2163.98, "pos": 7, "before": "家大梨渣", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2251.78, "pos": 3, "before": "為了在", "from": "AIDA", "to": "癌大", "after": "的Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2357.75, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2375.51, "pos": 0, "before": "", "from": "", "to": "看到小朋友，自帶八度音你好可愛喔這樣，", "after": "我想說小", "source": "dual_asr:breeze25+qwen4+audit", "note": "補看到避免主詞誤解"}
+{"start": 2375.51, "pos": 29, "before": "應該覺得", "from": "", "to": "幹你", "after": "是低能，", "source": "dual_asr:breeze25+qwen4+audit", "note": "補看到避免主詞誤解"}
+{"start": 2375.51, "pos": 34, "before": "你是低能", "from": "", "to": "兒嗎", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "補看到避免主詞誤解"}
+{"start": 2433.15, "pos": 3, "before": "台股萬", "from": "事", "to": "四", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音萬四非一萬四千"}
 {"start": 2571.4, "pos": 2, "before": "什麼", "from": "臺", "to": "台", "after": "菜二世主", "source": "git:bc19257"}
 {"start": 2571.4, "pos": 6, "before": "台菜二世", "from": "主", "to": "祖", "after": "，", "source": "git:bc19257"}
+{"start": 2638.62, "pos": 11, "before": "設我錯過", "from": "嗎", "to": "媽的", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「錯過媽的」，口語髒話語氣詞被誤辨為「嗎」。"}
+{"start": 2640.46, "pos": 0, "before": "", "from": "我會", "to": "這才是", "after": "最痛苦的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這才是最痛苦的」，現行漏了「才是」。"}
 {"start": 2644.82, "pos": 4, "before": "歡迎收聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

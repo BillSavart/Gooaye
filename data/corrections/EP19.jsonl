@@ -3,13 +3,18 @@
 {"start": 24.71, "pos": 16, "before": "TOFU", "from": "骨牌", "to": "股癌", "after": "豆腐，還", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 31.66, "pos": 2, "before": "是禮", "from": "棉", "to": "眠", "after": "豆腐廠商", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 51.3, "pos": 16, "before": "持台灣的", "from": "Pockets", "to": "Podcast", "after": "。", "source": "git:bc19257"}
+{"start": 127.4, "pos": 25, "before": "預期到，", "from": "事", "to": "失", "after": "業數據開", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論初領失業救濟金，「事業」為「失業」之誤聽"}
 {"start": 282.57, "pos": 0, "before": "", "from": "這隻", "to": "", "after": "元大SM", "source": "git:bc19257"}
 {"start": 282.57, "pos": 2, "before": "元大", "from": "SMP", "to": " S&P", "after": "", "source": "git:bc19257"}
 {"start": 375.2, "pos": 5, "before": "果不是是", "from": "監", "to": "金", "after": "管會的福", "source": "git:bc19257"}
 {"start": 375.2, "pos": 9, "before": "金管會的", "from": "福利熊", "to": "顧立雄", "after": "", "source": "git:bc19257"}
+{"start": 384.68, "pos": 1, "before": "就", "from": "不然", "to": "包含", "after": "說你有沒", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「包含說」，語意更通順且與上下文一致。"}
+{"start": 491.1, "pos": 0, "before": "", "from": "", "to": "反正很多時候這樣，", "after": "反正就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並加逗號分隔"}
+{"start": 532.58, "pos": 2, "before": "所以", "from": "他們就不斷", "to": "說導致大幅", "after": "的虧損", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與上下文語意一致，現行逐字稿明顯誤聽。"}
 {"start": 619.16, "pos": 7, "before": "法就是買", "from": "原", "to": "遠", "after": "期合約", "source": "git:bc19257"}
 {"start": 766.0, "pos": 1, "before": "那", "from": "袁", "to": "元", "after": "大寫兩千", "source": "git:bc19257"}
 {"start": 898.73, "pos": 4, "before": "一種你是", "from": "壽星", "to": "受薪", "after": "階級", "source": "git:bc19257"}
+{"start": 908.59, "pos": 6, "before": "有土地的", "from": "", "to": "，你是有投資股票的", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並去換行"}
 {"start": 941.33, "pos": 14, "before": "以穩定的", "from": "0.5", "to": "5", "after": "%", "source": "llm:qwen/qwen3.8-27b", "note": "0.5%→5% (number)"}
 {"start": 944.21, "pos": 16, "before": "以買的到", "from": "0.5", "to": "5", "after": "%", "source": "llm:qwen/qwen3.8-27b", "note": "0.5%→5% (number)"}
 {"start": 1001.77, "pos": 0, "before": "", "from": "除息權", "to": "儲蓄險", "after": "給你利息", "source": "git:bc19257"}
@@ -18,9 +23,22 @@
 {"start": 1225.59, "pos": 5, "before": "多人把彭", "from": "萬", "to": "淮", "after": "南吹得多", "source": "git:bc19257"}
 {"start": 1272.97, "pos": 2, "before": "台幣", "from": "主", "to": "阻", "after": "升不主貶", "source": "git:bc19257"}
 {"start": 1272.97, "pos": 5, "before": "幣阻升不", "from": "主", "to": "阻", "after": "貶", "source": "git:bc19257"}
+{"start": 1315.85, "pos": 0, "before": "", "from": "", "to": "那因為我們又賺了一堆外匯回來，", "after": "那這些外", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並改空格為逗號"}
+{"start": 1345.78, "pos": 0, "before": "", "from": "", "to": "不給你台幣升值，所以最後面消耗的是誰，其實就是", "after": "消耗著每", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並加適當標點"}
 {"start": 1351.8, "pos": 2, "before": "薪資", "from": "動", "to": "凍", "after": "漲", "source": "git:bc19257"}
+{"start": 1376.38, "pos": 0, "before": "", "from": "他們都", "to": "因為我講你用不同的位置，你就有不", "after": "一樣的腦", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並改空格為逗號"}
+{"start": 1384.82, "pos": 2, "before": "小豬", "from": "鋪", "to": "撲", "after": "滿請大家", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為小豬撲滿非小租"}
+{"start": 1407.62, "pos": 0, "before": "", "from": "", "to": "你努力的工作，結果你他媽的，", "after": "你賺的錢", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並加逗號分隔"}
+{"start": 1473.05, "pos": 7, "before": "戰兵末代", "from": "義", "to": "役", "after": "男", "source": "dual_asr:breeze25+qwen4+audit", "note": "「役男」為正確用詞（替代役／徵集役男），「義男」非詞。對照聽寫亦為同音，前後文軍事語境確認。"}
 {"start": 1475.15, "pos": 8, "before": "指揮部特", "from": "役", "to": "一", "after": "營的特戰", "source": "llm:qwen/qwen3.8-27b", "note": "特役營→特一營 (term)"}
+{"start": 1485.58, "pos": 4, "before": "因為我們", "from": "趕快", "to": "搞不好", "after": "一開戰俄", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「搞不好」，語意上「搞不好一開戰」才合理；「趕快」明顯為誤聽。"}
+{"start": 1503.94, "pos": 0, "before": "", "from": "", "to": "大家互相的在喊這個，", "after": "然後沒有", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並加逗號"}
+{"start": 1555.66, "pos": 10, "before": "有人知道", "from": "", "to": "，很莫名其妙，沒有人在意沒有人知道", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並去換行"}
 {"start": 1564.96, "pos": 6, "before": "就是眾人", "from": "知識", "to": "之事", "after": "", "source": "git:bc19257"}
+{"start": 1583.22, "pos": 11, "before": "工廠之後", "from": "", "to": "，你就是搞出什麼毒米有的沒有的東西，然後把", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並去換行"}
+{"start": 1628.32, "pos": 9, "before": "一種呈現", "from": "", "to": "，只是他比較特別，他是", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去前段重複僅補後半"}
+{"start": 1674.09, "pos": 7, "before": "跳脫這個", "from": "", "to": "受薪階級", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "壽星實為受薪階級"}
 {"start": 1680.03, "pos": 11, "before": "媽的跑到", "from": "成", "to": "誠", "after": "品去找", "source": "git:bc19257"}
 {"start": 1687.17, "pos": 2, "before": "好像", "from": "顏", "to": "嚴", "after": "長壽最喜", "source": "git:bc19257"}
+{"start": 1736.95, "pos": 0, "before": "", "from": "共同", "to": "眾", "after": "人之事你", "source": "dual_asr:breeze25+qwen4+audit", "note": "「眾人之事」是常見成語，語音相同但現行逐字稿誤聽為「共同人之事」。"}
 {"start": 1796.95, "pos": 2, "before": "就像", "from": "蘇營", "to": "輸贏", "after": "嘛", "source": "git:bc19257"}

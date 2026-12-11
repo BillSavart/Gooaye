@@ -2,7 +2,13 @@
 {"start": 799.41, "pos": 3, "before": "你就得", "from": "這樣洗", "to": "降息", "after": "，", "source": "git:bc19257"}
 {"start": 800.49, "pos": 3, "before": "他現在", "from": "FedPool", "to": "Fed tool", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "FedPool→Fed tool (term)"}
 {"start": 857.95, "pos": 0, "before": "", "from": "就是他們國家的指數漲到爛掉，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 869.3, "pos": 0, "before": "", "from": "所以", "to": "就類似", "after": "說我們今", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就類似說」且語境更通順（舉例說明），現行逐字稿的「所以說」語音不符。"}
+{"start": 869.3, "pos": 8, "before": "我們今天", "from": "", "to": "在", "after": "看俄國指", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就類似說」且語境更通順（舉例說明），現行逐字稿的「所以說」語音不符。"}
 {"start": 873.34, "pos": 3, "before": "一個是", "from": "二", "to": "俄", "after": "元計價，", "source": "git:bc19257"}
+{"start": 968.37, "pos": 8, "before": "率在之後", "from": "也就", "to": "還是會", "after": "很漂亮，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「也就」語意不通，對照聽寫為「還是會」，符合上下文語義。"}
+{"start": 1288.38, "pos": 6, "before": "現在都是", "from": "嗅嗅嗅嗅", "to": "笑哈哈", "after": "的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「嗅嗅嗅嗅」為明顯誤聽，語境與對照聽寫均指向「笑哈哈」。"}
+{"start": 1573.86, "pos": 0, "before": "", "from": "就在看", "to": "", "after": "我那個債", "source": "dual_asr:breeze25+qwen4+audit", "note": "holds實為口語hold著"}
+{"start": 1573.86, "pos": 8, "before": "券的部分", "from": "會否持有", "to": "hold著", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "holds實為口語hold著"}
 {"start": 1582.38, "pos": 2, "before": "我配", "from": "QQM", "to": "QQQM", "after": "加TLT", "source": "git:bc19257"}
 {"start": 1633.72, "pos": 0, "before": "", "from": "現在大家回頭看都說買，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1669.82, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大祝我生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -31,3 +37,4 @@
 {"start": 2487.44, "pos": 3, "before": "不曉得", "from": "愛", "to": "癌", "after": "大對此有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2489.58, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2780.44, "pos": 12, "before": "克真的是", "from": "Lassamia", "to": "垃圾咪呀", "after": "之類的，", "source": "llm:qwen/qwen3.8-27b", "note": "Lassamia→垃圾咪呀 (term)"}
+{"start": 2851.4, "pos": 1, "before": "只", "from": "要", "to": "是當然", "after": "你給我一", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「只是當然」，語境為轉折而非條件句；「只要」明顯聽錯。"}

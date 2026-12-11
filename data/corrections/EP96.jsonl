@@ -1,6 +1,11 @@
+{"start": 234.0, "pos": 1, "before": "不", "from": "管怎麼", "to": "過", "after": "講到這個", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze-ASR 亦為「不過」，語意更通順；「不管怎麼」多餘且與上下文不符。"}
+{"start": 354.9, "pos": 0, "before": "", "from": "你", "to": "所以大家", "after": "要互相珍", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「所以大家」，對照聽寫明確含此語句。"}
 {"start": 651.11, "pos": 2, "before": "或是", "from": "Percy Squire", "to": "Pershing Square", "after": "的", "source": "git:bc19257"}
 {"start": 662.27, "pos": 2, "before": "就是", "from": "Winkelvoss", "to": "Winklevoss", "after": "兄弟", "source": "git:bc19257"}
 {"start": 710.63, "pos": 0, "before": "", "from": "Harvard", "to": "Howard", "after": " Mar", "source": "git:bc19257"}
+{"start": 716.45, "pos": 3, "before": "因為像", "from": "Harvard", "to": "Howard", "after": " Mar", "source": "dual_asr:breeze25+qwen4+audit", "note": "前文已正確出現 Howard Marks，此處為同音誤聽"}
+{"start": 945.42, "pos": 2, "before": "就是", "from": "Growth", "to": "Gross", "after": " Boo", "source": "dual_asr:breeze25+qwen4+audit", "note": "OTA產業術語為 Gross Booking Value，非 Growth"}
+{"start": 946.58, "pos": 4, "before": "就是到底", "from": "電", "to": "墊", "after": "了多少錢", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為「總共墊了多少錢」，非「電了」"}
 {"start": 1024.06, "pos": 7, "before": "摸到大概", "from": "100", "to": "1000", "after": "億美元左", "source": "llm:qwen/qwen3.8-27b", "note": "100億美元→1000億美元 (number)"}
 {"start": 1027.14, "pos": 1, "before": "那", "from": "100", "to": "1000", "after": "億美元其", "source": "llm:qwen/qwen3.8-27b", "note": "100億美元→1000億美元 (number)"}
 {"start": 1058.32, "pos": 12, "before": "bnb ", "from": "Xpedia", "to": "Expedia", "after": "", "source": "review", "note": "tier1c: Expedia"}
@@ -18,14 +23,18 @@
 {"start": 1679.35, "pos": 6, "before": "10%繳", "from": "除續", "to": "儲蓄", "after": "險", "source": "qwen:qwen/qwen3.8-27b", "note": "除續險→儲蓄險"}
 {"start": 1707.59, "pos": 5, "before": "外想請問", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2002.86, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "上找到的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2165.14, "pos": 0, "before": "", "from": "拜拜", "to": "bye bye ", "after": "fish", "source": "dual_asr:breeze25+qwen4+audit", "note": "該處為聽眾帳號名稱，應保留英文原文「bye bye fish」而非音譯「拜拜fish」。"}
+{"start": 2165.14, "pos": 12, "before": "fish", "from": "", "to": " ", "after": "說", "source": "dual_asr:breeze25+qwen4+audit", "note": "該處為聽眾帳號名稱，應保留英文原文「bye bye fish」而非音譯「拜拜fish」。"}
 {"start": 2183.62, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2375.14, "pos": 5, "before": "是逢低買", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2379.66, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大分享有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2390.42, "pos": 0, "before": "", "from": "", "to": "想知道癌大還有原本的股票獲利了結之後會馬上", "after": "進場再買", "source": "dual_asr:breeze25+qwen4+audit", "note": "門的應為原本的"}
 {"start": 2434.74, "pos": 0, "before": "", "from": "四字", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 2438.38, "pos": 3, "before": "那你投", "from": "四字", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 2501.2, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2502.04, "pos": 2, "before": "想問", "from": "利基店", "to": "力積電", "after": "的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電"}
 {"start": 2515.12, "pos": 1, "before": "那", "from": "利基店", "to": "力積電", "after": "這支", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電"}
+{"start": 2527.96, "pos": 8, "before": "就是變成", "from": "幣值", "to": "壁紙", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文明確說「那幣值很多人以為死定了」是另一檔股票，此處講利金下市的故事，應為「壁紙」（壁紙公司），非「幣值」。"}
 {"start": 2536.12, "pos": 6, "before": "就變成了", "from": "利基店", "to": "力積電", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電"}
 {"start": 2538.62, "pos": 9, "before": "金裡面的", "from": "利基店", "to": "力積電", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積; 利基店→力積電; 的利→得力"}
 {"start": 2563.1, "pos": 4, "before": "你看他的", "from": "金像", "to": "晶相", "after": "光", "source": "qwen:qwen/qwen3.8-27b", "note": "金像光→晶相光"}

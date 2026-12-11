@@ -37,7 +37,14 @@
 {"start": 1503.86, "pos": 26, "before": "長媽媽。", "from": "掛", "to": "括", "after": "號第三次", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1522.4, "pos": 22, "before": "萬的房。", "from": "掛", "to": "括", "after": "號和先生", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1535.8, "pos": 21, "before": "為寶爸。", "from": "矮", "to": "癌", "after": "大。以我", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1642.94, "pos": 140, "before": "就是媽的", "from": "人質意見", "to": "仁至義盡", "after": "你還能夠", "source": "dual_asr:manual_err_chunk", "note": "成語 仁至義盡"}
+{"start": 1642.94, "pos": 167, "before": "3661", "from": "祝", "to": "主委", "after": "安安我上", "source": "dual_asr:manual_err_chunk", "note": "QA稱呼 主委安安"}
+{"start": 1672.92, "pos": 32, "before": "了上週聽", "from": "有", "to": "友", "after": "提供的網", "source": "dual_asr:manual_err_chunk", "note": "聽友"}
+{"start": 1672.92, "pos": 65, "before": "不出來的", "from": "氣勢", "to": "既視", "after": "感然後才", "source": "dual_asr:manual_err_chunk", "note": "Breeze 既視感"}
+{"start": 1701.3, "pos": 73, "before": "id他說", "from": "古", "to": "股", "after": "海小菜雞", "source": "dual_asr:manual_err_chunk", "note": "股海"}
+{"start": 1701.3, "pos": 142, "before": "問的最後", "from": "做來到", "to": "祝癌大", "after": "一家健康", "source": "dual_asr:manual_err_chunk", "note": "祝癌大"}
 {"start": 1727.82, "pos": 64, "before": "尋找大師", "from": "挨", "to": "癌", "after": "大好感謝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1727.82, "pos": 89, "before": "班時光請", "from": "來到", "to": "癌大", "after": "幫我祝地", "source": "dual_asr:manual_err_chunk", "note": "請癌大"}
 {"start": 1758.62, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好小", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1758.62, "pos": 30, "before": "機會聽到", "from": "挨", "to": "癌", "after": "大一次完", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1773.84, "pos": 14, "before": "也想知道", "from": "挨", "to": "癌", "after": "大對於整", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

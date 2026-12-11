@@ -1,5 +1,11 @@
 {"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾", "to": "耳", "after": "力度生贊", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 62.44, "pos": 17, "before": "，因為拜", "from": "爾", "to": "耳", "after": "已經多次", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
+{"start": 79.5, "pos": 29, "before": "紹一下大", "from": "麻", "to": "媽", "after": "這個生物", "source": "dual_asr:breeze25+qwen4+audit", "note": "前後文討論散戶互稱，「大媽」為散戶自嘲/互嘲用語，非毒品大麻。對照聽寫亦為「大媽」。"}
+{"start": 83.72, "pos": 12, "before": "歡討論大", "from": "麻", "to": "媽", "after": "，討論大", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「大麻」應為「大媽」。"}
+{"start": 83.72, "pos": 17, "before": "，討論大", "from": "麻", "to": "媽", "after": "就像是討", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「大麻」應為「大媽」。"}
+{"start": 489.64, "pos": 3, "before": "他就他", "from": "", "to": "會", "after": "跟大家信", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句不跨段挪移"}
+{"start": 489.64, "pos": 13, "before": "加持說，", "from": "", "to": "有啊，我真的有買啊，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句不跨段挪移"}
+{"start": 578.22, "pos": 0, "before": "", "from": "白眼後", "to": "buy and hold ", "after": "又做得超", "source": "dual_asr:breeze25+qwen4+audit", "note": "「白眼後」為 Whisper 將英文 'buy and hold' 誤聽為中文；對照聽寫明確標註 'buy and hold'，且上下文為投資策略描述（匯率、股"}
 {"start": 670.28, "pos": 2, "before": "就是", "from": "1", "to": "18", "after": "%多，", "source": "llm:qwen/qwen3.8-27b", "note": "1%多→18%多 (number)"}
 {"start": 773.68, "pos": 2, "before": "這個", "from": "臺子", "to": "台指", "after": "期的部位", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 860.36, "pos": 10, "before": "投入這個", "from": "臺子企", "to": "台指期", "after": "業空單部", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
@@ -12,11 +18,13 @@
 {"start": 1865.54, "pos": 2, "before": "你的", "from": "瓶蓋", "to": "蘋概", "after": "股偏軟什", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 2099.26, "pos": 2, "before": "隔在", "from": "金", "to": "京", "after": "華城，", "source": "llm:qwen/qwen3.8-27b", "note": "金華城→京華城 (proper_noun)"}
 {"start": 2102.52, "pos": 0, "before": "", "from": "金", "to": "京", "after": "華城整個", "source": "llm:qwen/qwen3.8-27b", "note": "金華城→京華城 (proper_noun)"}
+{"start": 2110.36, "pos": 7, "before": "來又去了", "from": "金華城", "to": "精英公關", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照為精英公關非京華城"}
 {"start": 2210.32, "pos": 2, "before": "想問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2221.01, "pos": 5, "before": "另外請問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2345.27, "pos": 6, "before": "五星菜雞", "from": "來", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2377.47, "pos": 3, "before": "最後祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2411.59, "pos": 4, "before": "這個是定", "from": "毛", "to": "錨", "after": "站長那時", "source": "git:bc19257"}
+{"start": 2438.89, "pos": 18, "before": "邊口袋配", "from": "", "to": "右邊口袋", "after": "的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「左邊口袋配右邊口袋」，現行逐字稿漏掉「右邊口袋」。"}
 {"start": 2495.73, "pos": 8, "before": "提到這個", "from": "融", "to": "榮", "after": "化爆炸，", "source": "git:bc19257"}
 {"start": 2497.63, "pos": 2, "before": "然後", "from": "續復", "to": "旭富", "after": "工廠大火", "source": "git:bc19257"}
 {"start": 2504.09, "pos": 8, "before": "好是投資", "from": "四星", "to": "世芯", "after": "KY的時", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
@@ -35,3 +43,4 @@
 {"start": 2718.66, "pos": 4, "before": "同時也祝", "from": "愛", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2737.08, "pos": 1, "before": "問", "from": "古來", "to": "股癌", "after": "的大家如", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2741.96, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "的大家會", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2824.28, "pos": 0, "before": "", "from": "比方說", "to": "平常我們都", "after": "講VTI", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「平常我們都講 VTI 跟 VOO」，現行逐字稿「比方說講」明顯誤聽。"}

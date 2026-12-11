@@ -1,6 +1,12 @@
 {"start": 147.34, "pos": 0, "before": "", "from": "為什麼我們要用DAO去取代？", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 178.42, "pos": 19, "before": "就是一群", "from": "瘋魔", "to": "FOMO", "after": "仔，就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze ASR 明確辨識為 FOMO 仔，指 FOMO（錯失恐懼）族繁不及備載的投資人"}
+{"start": 178.42, "pos": 42, "before": "是在他的", "from": "現實", "to": "限時", "after": "動態，就", "source": "dual_asr:breeze25+qwen4+audit", "note": "社群軟體功能名稱為「限時動態」，非「現實動態」"}
+{"start": 723.6, "pos": 3, "before": "像那個", "from": "BD", "to": "Billie", "after": " Eil", "source": "dual_asr:breeze25+qwen4+audit", "note": "歌手名 Billie Eilish，現行逐字稿誤拆為 BD Eilish。"}
+{"start": 725.08, "pos": 0, "before": "", "from": "他", "to": "她", "after": "從小看了", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為他媽看A片非黑片"}
+{"start": 725.08, "pos": 3, "before": "她從小", "from": "看了", "to": "他媽看", "after": "A片超喜", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為他媽看A片非黑片"}
 {"start": 795.08, "pos": 7, "before": "骨圈還是", "from": "臂", "to": "幣", "after": "圈，", "source": "qwen:qwen/qwen3.8-27b", "note": "臂圈→幣圈"}
 {"start": 842.98, "pos": 6, "before": "要跳進去", "from": "避權", "to": "幣圈", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "避權→幣圈"}
+{"start": 903.2, "pos": 8, "before": "給他一個", "from": "準種", "to": "尊重", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為給它尊重非準走"}
 {"start": 1140.91, "pos": 1, "before": "跟", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 1166.29, "pos": 6, "before": "台灣的旺", "from": "紅", "to": "宏", "after": "、華邦電", "source": "qwen:qwen/qwen3.8-27b", "note": "旺紅→旺宏"}
 {"start": 1174.91, "pos": 5, "before": "我們這種", "from": "Nord跟", "to": "NOR 跟 ", "after": "NAND", "source": "git:bc19257"}
@@ -19,11 +25,13 @@
 {"start": 1597.57, "pos": 3, "before": "之前聽", "from": "挨", "to": "癌", "after": "大說過，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1618.79, "pos": 3, "before": "那請教", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1623.49, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1889.23, "pos": 9, "before": "麼盤整盤", "from": "換", "to": "或什麼", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「盤整盤或什麼」，現行「盤換」明顯誤聽。"}
 {"start": 1923.19, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大家一生", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2048.29, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2069.07, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2081.31, "pos": 4, "before": "想問問看", "from": "海", "to": "癌", "after": "大技術分", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2092.71, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2211.62, "pos": 6, "before": "再來就是", "from": "韓期", "to": "含息", "after": "報酬率，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「韓期」為「含息」的誤聽。上下文討論除息、殖利率與還原全息的股價表現，對照聽寫亦標註為「含息報酬率」。"}
 {"start": 2391.25, "pos": 6, "before": "什麼突破", "from": "無", "to": "五", "after": "日線轉強", "source": "qwen:qwen/qwen3.8-27b", "note": "無日線→五日線"}
 {"start": 2393.37, "pos": 8, "before": "往下跌破", "from": "無", "to": "五", "after": "日線又轉", "source": "qwen:qwen/qwen3.8-27b", "note": "無日線→五日線"}
 {"start": 2442.59, "pos": 6, "before": "要先感恩", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

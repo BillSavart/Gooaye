@@ -15,10 +15,13 @@
 {"start": 482.86, "pos": 11, "before": "是會遇到", "from": "非收子", "to": "肥手指", "after": "事件，", "source": "git:bc19257"}
 {"start": 484.92, "pos": 5, "before": "導致你的", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 656.84, "pos": 5, "before": "麼叫做無", "from": "稽之談", "to": "基之彈", "after": "，", "source": "git:bc19257"}
+{"start": 677.16, "pos": 4, "before": "大家會跟", "from": "他", "to": "你講", "after": "說一定會", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「跟大家跟你講說」，上下文是描述當時人們對你說的市場氛圍，「跟他說」語意不通，應修正為「跟你講說」。"}
 {"start": 1027.15, "pos": 14, "before": "就要趕快", "from": "OE", "to": "All-in", "after": "滿倉乾進", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 1054.87, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1182.11, "pos": 4, "before": "那時候的", "from": "shear", "to": "Shiller", "after": " PE是", "source": "git:bc19257"}
 {"start": 1183.69, "pos": 3, "before": "現在的", "from": "shear", "to": "Shiller", "after": " PE是", "source": "git:bc19257"}
+{"start": 1352.77, "pos": 0, "before": "", "from": "有", "to": "那可是也注意到一", "after": "些好的消", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「那可是也注意到一些好的消息」，現行逐字稿漏掉了轉折語。"}
+{"start": 1471.71, "pos": 1, "before": "那", "from": "樂", "to": "悲", "after": "觀的人看", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文邏輯：此處描述「悲觀者」的解讀（基金沒買→繼續跌），後文[1482.43]才出現「那樂觀的人看到這個」。對照聽寫亦為「悲觀的人」。"}
 {"start": 1586.77, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大文字聊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1589.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大上集提", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1620.87, "pos": 2, "before": "的二", "from": "級廚師", "to": "段棋士", "after": "證明，", "source": "git:bc19257"}
@@ -40,9 +43,12 @@
 {"start": 2104.79, "pos": 2, "before": "可能", "from": "0608", "to": "006208", "after": " 10%", "source": "qwen:qwen/qwen3.8-27b", "note": "0608→006208"}
 {"start": 2107.49, "pos": 12, "before": "候就拉到", "from": "0608", "to": "006208", "after": " 20%", "source": "qwen:qwen/qwen3.8-27b", "note": "0608→006208"}
 {"start": 2110.95, "pos": 1, "before": "正", "from": "額", "to": "二", "after": "就慢慢降", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2178.21, "pos": 0, "before": "", "from": "", "to": "幹", "after": "你去當看", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認有「幹」與句尾「嘛」，屬口語強調詞，現行漏失。"}
+{"start": 2178.21, "pos": 6, "before": "去當看看", "from": "", "to": "嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認有「幹」與句尾「嘛」，屬口語強調詞，現行漏失。"}
 {"start": 2204.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2205.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大知道我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2239.32, "pos": 3, "before": "這邊祝", "from": "來", "to": "癌", "after": "大家兔年", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2244.04, "pos": 0, "before": "", "from": "", "to": "的部分我不能認同啊，", "after": "你不要害", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「可是女村民的部分我不能認同啊」，現行逐字稿漏掉了「的部分我不能認同啊」。"}
 {"start": 2252.7, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大晚安第", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2257.44, "pos": 6, "before": "會看到股", "from": "挨", "to": "癌", "after": "的貼文，", "source": "qwen:qwen/qwen3.8-27b", "note": "股挨→股癌"}
 {"start": 2259.06, "pos": 13, "before": "st聽股", "from": "挨", "to": "癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "股挨→股癌"}
@@ -55,6 +61,8 @@
 {"start": 2359.38, "pos": 11, "before": "實做一個", "from": "Long Show", "to": "Long-Short", "after": ",", "source": "git:bc19257"}
 {"start": 2433.25, "pos": 3, "before": "你看他", "from": "秋味姐", "to": "邱威傑", "after": "，", "source": "git:bc19257"}
 {"start": 2434.39, "pos": 4, "before": "你看他陳", "from": "芝海", "to": "之漢", "after": "，", "source": "git:bc19257"}
+{"start": 2488.65, "pos": 7, "before": "單來講說", "from": "我們", "to": "這種", "after": "面試的篩", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這種面試的篩選」，與上下文語意一致；現行逐字稿「我們」明顯誤聽。"}
+{"start": 2536.84, "pos": 9, "before": "只看你跟", "from": "LUBGG", "to": "love GG", "after": "五星吹起", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為 love GG，應為 LINE 群組或帳號名稱，LUBGG 為幻覺拼字。"}
 {"start": 2675.35, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2683.39, "pos": 1, "before": "把", "from": "AIDA", "to": "癌大", "after": "的節目補", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2686.33, "pos": 5, "before": "果有心被", "from": "AIDA", "to": "癌大", "after": "唸到，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

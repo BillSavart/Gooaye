@@ -2,7 +2,11 @@
 {"start": 231.34, "pos": 4, "before": "然後魏哲", "from": "嘉", "to": "家", "after": "有提到這", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 364.32, "pos": 14, "before": "大家證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 388.08, "pos": 5, "before": "國電動車", "from": "山長", "to": "三傻", "after": "，", "source": "git:bc19257"}
+{"start": 504.76, "pos": 2, "before": "可是", "from": "他", "to": "現在", "after": "可以出貨", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「可是現在可以出貨了」，「他」與「現在」語音相近但此處語意明確為「現在」。"}
+{"start": 649.0, "pos": 8, "before": "在電動車", "from": "廠上", "to": "市場", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「電動車市場」，與後文「表現很好的」語意一致；「廠上」明顯誤聽。"}
 {"start": 856.76, "pos": 4, "before": "那使用者", "from": "賬", "to": "帳", "after": "戶也有1", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 903.03, "pos": 2, "before": "我們", "from": "就", "to": "今天先不", "after": "去吐槽他", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文語意為「不吐槽、只討論其內容」，現行逐字稿「就去吐槽他啦」與前後文矛盾，對照聽寫「今天先不去吐槽他」吻合。"}
+{"start": 903.03, "pos": 10, "before": "去吐槽他", "from": "啦", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文語意為「不吐槽、只討論其內容」，現行逐字稿「就去吐槽他啦」與前後文矛盾，對照聽寫「今天先不去吐槽他」吻合。"}
 {"start": 1498.28, "pos": 4, "before": "到聽完股", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1499.24, "pos": 3, "before": "到現在", "from": "每", "to": "美", "after": "股有15", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1559.98, "pos": 6, "before": "突然發現", "from": "海", "to": "癌", "after": "大節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

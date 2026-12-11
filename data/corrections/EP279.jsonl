@@ -2,12 +2,16 @@
 {"start": 41.8, "pos": 9, "before": "P優化了", "from": "賬", "to": "帳", "after": "戶系統，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 41.8, "pos": 33, "before": "有在交割", "from": "賬", "to": "帳", "after": "戶交易的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 188.24, "pos": 26, "before": "，只是在", "from": "秋口", "to": "Choco", "after": "這個事件", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 205.94, "pos": 48, "before": "呢，很多", "from": "事", "to": "飼", "after": "主就會讓", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「飼主」，指養狗的人；現行逐字稿誤聽為「事主」。"}
+{"start": 237.08, "pos": 125, "before": "人飛撲，", "from": "然後那邊", "to": "明明", "after": "就下雨，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「明明就下雨，地板都泥濘泥濘的」；現行逐字稿「然後那边就下雨」語意不通，「凝凝凝凝」為明顯誤聽。"}
+{"start": 237.08, "pos": 134, "before": "，地板都", "from": "凝凝凝凝", "to": "泥濘泥濘", "after": "的，照樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「明明就下雨，地板都泥濘泥濘的」；現行逐字稿「然後那边就下雨」語意不通，「凝凝凝凝」為明顯誤聽。"}
 {"start": 674.38, "pos": 3, "before": "頂尖的", "from": "壽星", "to": "受薪", "after": "階級，", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 856.63, "pos": 0, "before": "", "from": "原來", "to": "能源", "after": "那部分是", "source": "git:bc19257"}
 {"start": 943.13, "pos": 17, "before": "地的這些", "from": "壽星", "to": "受薪", "after": "階級有沒", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 1036.25, "pos": 6, "before": "下我們的", "from": "全資", "to": "權值", "after": "股可能就", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 1042.69, "pos": 7, "before": "有想到說", "from": "那支", "to": "內資", "after": "還真的蠻", "source": "git:bc19257"}
 {"start": 1127.34, "pos": 4, "before": "類似這種", "from": "秋口", "to": "Choco", "after": "中，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1162.72, "pos": 1, "before": "你", "from": "估計", "to": "幾乎", "after": "是沒有辦", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「幾乎」，語意更合理；「估計」在此上下文不通。"}
 {"start": 1346.1, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1352.3, "pos": 2, "before": "感覺", "from": "經驗", "to": "晶圓", "after": "代工只能", "source": "llm:qwen/qwen3.8-27b", "note": "經驗代工→晶圓代工 (term)"}
 {"start": 1357.24, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "個股期，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -34,6 +38,7 @@
 {"start": 2306.26, "pos": 5, "before": "該相較宏", "from": "傑", "to": "捷", "after": "科是比較", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
 {"start": 2313.98, "pos": 2, "before": "像穩", "from": "帽", "to": "懋", "after": "他的PA", "source": "qwen:qwen/qwen3.8-27b", "note": "穩帽→穩懋"}
 {"start": 2331.9, "pos": 1, "before": "穩", "from": "帽", "to": "懋", "after": "確實是好", "source": "qwen:qwen/qwen3.8-27b", "note": "穩帽→穩懋"}
+{"start": 2340.18, "pos": 6, "before": "個部位就", "from": "好", "to": "hold", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為英文hold"}
 {"start": 2375.22, "pos": 5, "before": "也不是說", "from": "每", "to": "美", "after": "股就可以", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2389.56, "pos": 5, "before": "覺得像穩", "from": "茂", "to": "懋", "after": "跟233", "source": "qwen:qwen/qwen3.8-27b", "note": "穩茂→穩懋"}
 {"start": 2588.02, "pos": 3, "before": "想詢問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

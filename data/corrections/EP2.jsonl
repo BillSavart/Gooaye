@@ -1,3 +1,4 @@
+{"start": 57.29, "pos": 4, "before": "比如說是", "from": "各國", "to": "個股", "after": "的問題啊", "source": "dual_asr:breeze25+qwen4+audit", "note": "「各國」與「個股」音近，上下文在談論節目內容建議（市場走向、投資標的），對照聽寫亦為「個股」。"}
 {"start": 581.48, "pos": 15, "before": "算的跟法", "from": "輪", "to": "人", "after": "算的跟肇", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人; 肇事→造市"}
 {"start": 581.48, "pos": 19, "before": "人算的跟", "from": "肇事", "to": "造市", "after": "者算的跟", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人; 肇事→造市"}
 {"start": 653.98, "pos": 13, "before": "業或者是", "from": "細製材", "to": "矽智財", "after": "類。", "source": "qwen:qwen/qwen3.8-27b", "note": "細製材→矽智財"}
@@ -8,3 +9,4 @@
 {"start": 1055.61, "pos": 12, "before": "說現財的", "from": "茂", "to": "貿", "after": "聯。", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1139.98, "pos": 10, "before": "進場猜法", "from": "輪", "to": "人", "after": "會進場投", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1597.08, "pos": 21, "before": "調的消費", "from": "景所", "to": "緊縮", "after": "裡面。", "source": "qwen:qwen/qwen3.8-27b", "note": "消費景所→消費緊縮"}
+{"start": 1757.84, "pos": 10, "before": "非常好的", "from": "比特幣", "to": "管道", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講中國外匯管制下資金移動的替代方案，「管道」語意完全吻合；「比特幣」在此處語不通，為 ASR 誤聽。對照聽寫亦確認原音為「管道」。"}

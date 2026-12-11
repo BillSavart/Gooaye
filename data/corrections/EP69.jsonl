@@ -15,6 +15,7 @@
 {"start": 485.24, "pos": 0, "before": "", "from": "Coplay", "to": "Coldplay", "after": "空白B-", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 587.55, "pos": 1, "before": "有", "from": "林立", "to": "零利率", "after": "，", "source": "git:bc19257"}
 {"start": 602.27, "pos": 6, "before": "我很喜歡", "from": "用Mask", "to": "Elon Musk", "after": "這樣，", "source": "git:bc19257"}
+{"start": 754.5, "pos": 2, "before": "然後", "from": "你都", "to": "很多人", "after": "會講說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「然後很多人講說」，現行逐字稿「你都會講說」語意不通且與上下文不符（前文剛說完Jeff Bezos被靠杯，此處應是很多人質疑股價過高）。"}
 {"start": 860.72, "pos": 0, "before": "", "from": "名稱", "to": "明晟", "after": "指數的豆", "source": "git:bc19257"}
 {"start": 893.9, "pos": 13, "before": "就是擺明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1030.15, "pos": 4, "before": "它是沒有", "from": "失望", "to": "式微", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "失望→式微 (term)"}
@@ -36,6 +37,8 @@
 {"start": 1565.32, "pos": 5, "before": "的會把中", "from": "興", "to": "芯國際", "after": "也掐死嗎", "source": "git:bc19257"}
 {"start": 1640.88, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1679.56, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大動粉是", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 1712.65, "pos": 2, "before": "聽到", "from": "九星吹吹，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "刪幻覺免重複下段"}
+{"start": 1712.93, "pos": 0, "before": "", "from": "就知道我已經是一個很好的", "to": "", "after": "主委的頻", "source": "dual_asr:breeze25+qwen4+audit", "note": "刪幻覺保留實詞"}
 {"start": 1913.01, "pos": 1, "before": "菜", "from": "肌", "to": "雞", "after": "中的菜肌", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 1913.01, "pos": 5, "before": "雞中的菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 1917.23, "pos": 3, "before": "推薦菜", "from": "肌", "to": "雞", "after": "入坑嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}

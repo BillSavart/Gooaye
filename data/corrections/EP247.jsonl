@@ -1,13 +1,21 @@
 {"start": 91.04, "pos": 13, "before": "社寄來的", "from": "汙名球", "to": "吳敏求", "after": "傳，先跟", "source": "llm:qwen/qwen3.8-27b", "note": "汙名球→吳敏求 (company)"}
+{"start": 206.74, "pos": 5, "before": "雞蛋水餃", "from": "果", "to": "股", "after": "，那時候", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「果」應為「股」。"}
 {"start": 317.22, "pos": 10, "before": "ash,", "from": "NandFlash", "to": "NAND Flash", "after": "，或是R", "source": "llm:qwen/qwen3.8-27b", "note": "NandFlash→NAND Flash (term)"}
 {"start": 317.22, "pos": 0, "before": "", "from": "NordFlash", "to": "NOR Flash", "after": ",NAN", "source": "review", "note": "tier1c: NOR Flash"}
 {"start": 317.22, "pos": 23, "before": "h，或是", "from": "Re-only", "to": "Read-only", "after": " Mem", "source": "review", "note": "tier1c: ROM"}
+{"start": 320.36, "pos": 5, "before": "個只是它", "from": "往往", "to": "旺宏", "after": "在做，它", "source": "dual_asr:breeze25+qwen4+audit", "note": "旺宏非忘了或往往"}
 {"start": 363.92, "pos": 2, "before": "像是", "from": "NandFlash", "to": "NOR Flash", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "NandFlash→NOR Flash (term)"}
 {"start": 376.24, "pos": 5, "before": "在於它的", "from": "NandFlash", "to": "NOR Flash", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "NandFlash→NOR Flash (term)"}
 {"start": 377.16, "pos": 0, "before": "", "from": "NandFlash", "to": "NOR Flash", "after": "它有打進", "source": "llm:qwen/qwen3.8-27b", "note": "NandFlash→NOR Flash (term)"}
 {"start": 523.63, "pos": 6, "before": "不會去怪", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 582.39, "pos": 5, "before": "能是一些", "from": "治", "to": "資", "after": "安的風險", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
+{"start": 624.91, "pos": 0, "before": "", "from": "受", "to": "瘦", "after": "死的駱駝", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「瘦死的駱駝比馬大」漏聽了「瘦」字，對照聽寫明確為「瘦死」。"}
+{"start": 672.63, "pos": 4, "before": "開始不是", "from": "媒體", "to": "made in China", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "補齊made in China"}
+{"start": 674.75, "pos": 0, "before": "", "from": "這一點", "to": "雖然 made in ", "after": "Chin", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「雖然 made in china 的東西一定還是佔大多數」，現行逐字稿漏掉「雖然」與「made in」，且「這一點」為幻覺。"}
+{"start": 674.75, "pos": 16, "before": "hina", "from": "", "to": " ", "after": "的東西一", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「雖然 made in china 的東西一定還是佔大多數」，現行逐字稿漏掉「雖然」與「made in」，且「這一點」為幻覺。"}
+{"start": 674.75, "pos": 23, "before": "西一定還", "from": "", "to": "是", "after": "佔大多數", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「雖然 made in china 的東西一定還是佔大多數」，現行逐字稿漏掉「雖然」與「made in」，且「這一點」為幻覺。"}
 {"start": 732.23, "pos": 0, "before": "", "from": "直接", "to": "字節", "after": "跳動旗下", "source": "qwen:qwen/qwen3.8-27b", "note": "直接跳動→字節跳動"}
+{"start": 766.19, "pos": 1, "before": "你", "from": "花", "to": "拿到", "after": "手機就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「你花手機」語意不通，對照聽寫為「你拿到手機」，且與前文「你花四五萬去買一個手機」的句式不同，此處應為「拿到」。"}
 {"start": 955.75, "pos": 0, "before": "", "from": "星星", "to": "欣興", "after": "算是蘋果", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 963.55, "pos": 2, "before": "就是", "from": "星星", "to": "欣興", "after": "所出的貨", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 967.47, "pos": 3, "before": "會是由", "from": "星星", "to": "欣興", "after": "提供這個", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
@@ -22,6 +30,7 @@
 {"start": 1838.7, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "放一兩層", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1978.78, "pos": 3, "before": "然後壓", "from": "全職", "to": "權值", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2087.31, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2098.15, "pos": 4, "before": "還是航空", "from": "運", "to": "，因為", "after": "有些人把", "source": "dual_asr:breeze25+qwen4+audit", "note": "「航空運」為誤聽，應為「航空」；對照聽寫亦為「航空」。補回漏聽的「因為」使語句通順。"}
 {"start": 2168.15, "pos": 11, "before": "開始加入", "from": "古埃", "to": "股癌", "after": "列車，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2185.51, "pos": 5, "before": "左邊領養", "from": "秋口", "to": "Choco", "after": "諾亞出生", "source": "qwen:qwen/qwen3.8-27b", "note": "養秋口→養Choco"}
 {"start": 2201.77, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號第一副", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -29,9 +38,11 @@
 {"start": 2241.61, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大有在玩", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2252.95, "pos": 2, "before": "那住", "from": "愛", "to": "癌", "after": "大跟愛大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2252.95, "pos": 5, "before": "住癌大跟", "from": "愛", "to": "癌", "after": "大聽眾，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2277.1, "pos": 9, "before": "以讓你就", "from": "", "to": "喔幹", "after": "今天好累", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「就喔幹今天好累」，髒話被吞漏，依規則不刪改髒話應還原。"}
 {"start": 2660.41, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2673.5, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大台北有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2776.6, "pos": 4, "before": "那之前聽", "from": "來", "to": "癌", "after": "大家講", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2831.57, "pos": 2, "before": "我跟", "from": "想", "to": "你講", "after": "中過之前", "source": "dual_asr:breeze25+qwen4+audit", "note": "「跟想」明顯為「跟你講」的誤聽，前後文語意及對照聽寫均可確認。"}
 {"start": 2869.71, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大舅舅我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2878.41, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2880.95, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大在操作", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

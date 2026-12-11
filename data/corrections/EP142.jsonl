@@ -1,7 +1,12 @@
+{"start": 30.62, "pos": 65, "before": "車的引擎", "from": "身", "to": "聲", "after": "中盡情的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為引擎聲，身→聲"}
+{"start": 30.62, "pos": 125, "before": "的彩蛋。", "from": "下", "to": "現在", "after": "下載只要", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那現在下載呢你只要輸入」，現行稿漏字且多餘"}
+{"start": 30.62, "pos": 129, "before": "現在下載", "from": "", "to": "你", "after": "只要輸入", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那現在下載呢你只要輸入」，現行稿漏字且多餘"}
+{"start": 58.08, "pos": 200, "before": "第一個國", "from": "慶", "to": "家", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一個國家」，國慶→國家"}
 {"start": 207.55, "pos": 162, "before": "市場裡面", "from": "習受", "to": "惜售", "after": "的標的啦", "source": "git:bc19257"}
 {"start": 207.55, "pos": 172, "before": "，什麼叫", "from": "習受", "to": "惜售", "after": "，就是你", "source": "git:bc19257"}
 {"start": 435.29, "pos": 40, "before": "的名字，", "from": "志", "to": "資", "after": "工心理人", "source": "git:bc19257"}
 {"start": 435.29, "pos": 50, "before": "以及像是", "from": "古海金", "to": "股海肌", "after": "肉人，", "source": "git:bc19257"}
+{"start": 653.65, "pos": 4, "before": "一定先停", "from": "電", "to": "這樣的東西", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原為「一定先停這樣的東西」，現行逐字稿漏聽了「這樣的」且誤將句尾斷詞。"}
 {"start": 843.43, "pos": 2, "before": "那像", "from": "元柏", "to": "遠百", "after": "呢，", "source": "git:bc19257"}
 {"start": 844.73, "pos": 0, "before": "", "from": "元柏", "to": "遠百", "after": "可能在台", "source": "git:bc19257"}
 {"start": 895.55, "pos": 0, "before": "", "from": "Tech2", "to": "Take-Two", "after": " Int", "source": "review", "note": "tier1c: Take-Two Interactive"}
@@ -12,6 +17,7 @@
 {"start": 1259.71, "pos": 0, "before": "", "from": "避", "to": "碧", "after": "血狂殺有", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
 {"start": 1267.87, "pos": 0, "before": "", "from": "避", "to": "碧", "after": "血狂殺裡", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
 {"start": 1275.39, "pos": 1, "before": "在", "from": "避", "to": "碧", "after": "血狂殺就", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
+{"start": 1401.93, "pos": 1, "before": "那", "from": "Tag2", "to": "Take-Two", "after": "整家公司", "source": "dual_asr:breeze25+qwen4+audit", "note": "本集討論標的為 Take-Two Interactive (TTWO)，「Tag2」與「Tech2」均為 ASR 誤辨。"}
 {"start": 1443.51, "pos": 3, "before": "這個法", "from": "輪", "to": "人", "after": "在拉目標", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1448.23, "pos": 4, "before": "不然說法", "from": "輪", "to": "人", "after": "拉目標價", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1480.13, "pos": 2, "before": "就是", "from": "OTGRY", "to": "OTGLY", "after": ",", "source": "git:bc19257"}
@@ -28,6 +34,7 @@
 {"start": 2018.61, "pos": 2, "before": "請問", "from": "艾", "to": "癌", "after": "大建議如", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2019.99, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2020.55, "pos": 2, "before": "那祝", "from": "艾", "to": "癌", "after": "大跟艾嫂", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2169.45, "pos": 18, "before": "我的十大", "from": "恥辱", "to": "持股", "after": "之一，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文邏輯：癌大看好Teladoc，僅因財報增速不如預期才砍掉，不可能是「恥辱」。對照聽寫為「十大持股之一」，語音上「恥辱/持股」相近但語意完全不同。"}
 {"start": 2393.77, "pos": 3, "before": "默默聽", "from": "海", "to": "癌", "after": "大一年多", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2399.27, "pos": 11, "before": "基金追高", "from": "藥燈", "to": "耀登", "after": "，", "source": "git:bc19257"}
 {"start": 2409.23, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}

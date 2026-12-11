@@ -1,10 +1,12 @@
 {"start": 40.52, "pos": 25, "before": "888，", "from": "骨牌", "to": "股癌", "after": "聽眾專屬", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 143.26, "pos": 12, "before": "或是元大", "from": "元幼真", "to": "原油正", "after": "額都是一", "source": "qwen:qwen/qwen3.8-27b", "note": "元幼真→原油正"}
+{"start": 167.82, "pos": 1, "before": "去", "from": "騎車", "to": "站旁邊", "after": "可以賺錢", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文列舉非法赚钱方式（站旁邊拉客、勞保、詐騙車手），「騎車」語意不通，對照聽寫確認原音為「站旁邊」。"}
 {"start": 351.17, "pos": 13, "before": "註定會扣", "from": "息", "to": "血", "after": "的", "source": "git:bc19257"}
 {"start": 419.4, "pos": 6, "before": "是三天之", "from": "下", "to": "類", "after": "好像變成", "source": "git:bc19257"}
 {"start": 421.0, "pos": 7, "before": "成三天之", "from": "下", "to": "類", "after": "好像變成", "source": "git:bc19257"}
 {"start": 460.2, "pos": 16, "before": "跟GG對", "from": "座", "to": "做", "after": "NVID", "source": "llm:qwen/qwen3.8-27b", "note": "對座→對做 (term)"}
 {"start": 467.86, "pos": 4, "before": "決定來對", "from": "座", "to": "做", "after": "一下", "source": "llm:qwen/qwen3.8-27b", "note": "對座→對做 (term)"}
+{"start": 659.9, "pos": 0, "before": "", "from": "蛇", "to": "鴿", "after": "派還是鷹", "source": "dual_asr:breeze25+qwen4+audit", "note": "「蛇派」為誤聽，上下文為鴿派vs鷹派的政策取捨，對照聽寫亦確認為「鴿派」。"}
 {"start": 759.8, "pos": 4, "before": "比方說像", "from": "VTIVO", "to": "VTI、VOO", "after": "", "source": "git:bc19257"}
 {"start": 761.0, "pos": 3, "before": "或是像", "from": "QQQQM", "to": " QQQ、QQQM", "after": "", "source": "git:bc19257"}
 {"start": 794.4, "pos": 0, "before": "", "from": "得收", "to": "德州", "after": "儀器博通", "source": "git:bc19257"}
@@ -20,6 +22,8 @@
 {"start": 1404.52, "pos": 11, "before": "是開車聽", "from": "來", "to": "癌", "after": "大笑出聲", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1626.44, "pos": 6, "before": "家好我是", "from": "谷來", "to": "股癌", "after": "謝鳳公", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 1635.92, "pos": 6, "before": "歡迎收聽", "from": "谷來", "to": "股癌", "after": "也想收掉", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
+{"start": 1637.7, "pos": 0, "before": "", "from": "歡迎收聽五星吹捧還大", "to": "喔", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "劉寶傑屬臆測改依對照作喔"}
+{"start": 1673.12, "pos": 7, "before": "才開始聽", "from": "過來", "to": "股癌", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「聽過來」明顯誤聽，對照為「聽股癌」（節目名稱）。"}
 {"start": 1674.92, "pos": 0, "before": "", "from": "還", "to": "癌", "after": "大最近兩", "source": "git:bc19257"}
 {"start": 1751.36, "pos": 7, "before": "57統一", "from": "FANG PLUS", "to": "FANG+", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "FANG PLUS→FANG+ (term)"}
 {"start": 1754.0, "pos": 2, "before": "以及", "from": "0066", "to": "00646", "after": "元大SP", "source": "llm:qwen/qwen3.8-27b", "note": "0066→00646 (number); SPF→S&P (term)"}
@@ -36,3 +40,6 @@
 {"start": 2154.93, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號除非有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2193.77, "pos": 5, "before": "別是這種", "from": "40", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}
 {"start": 2197.19, "pos": 10, "before": "額給它扣", "from": "006、2008", "to": "006208", "after": "", "source": "git:bc19257"}
+{"start": 2263.07, "pos": 0, "before": "", "from": "那個", "to": "念", "after": "哈佛的時", "source": "dual_asr:breeze25+qwen4+audit", "note": "依對照改念哈佛去那個"}
+{"start": 2315.33, "pos": 3, "before": "特斯拉", "from": "包", "to": "不知道", "after": "賺幾倍的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「不知道賺幾倍」，語意為不確定賺了多少倍；現行「包賺幾倍」語意不通。"}
+{"start": 2405.75, "pos": 9, "before": "不下來的", "from": "", "to": "我一直想要找事做", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「我一直想要找事做」，現行逐字稿漏句。"}

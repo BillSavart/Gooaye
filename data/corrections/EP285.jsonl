@@ -1,21 +1,31 @@
+{"start": 64.31, "pos": 0, "before": "", "from": "截止", "to": "即日起", "after": "到11月", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「即日起到」，語音清晰可辨；「截止到」語意不通且語音不符。"}
 {"start": 66.07, "pos": 9, "before": "官網輸入", "from": "國外", "to": "股癌", "after": "專屬優惠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 185.25, "pos": 4, "before": "就像財報", "from": "局的", "to": "狗的 ", "after": "Jeff", "source": "git:bc19257"}
 {"start": 185.25, "pos": 12, "before": "eff ", "from": "Dada", "to": "大大", "after": "", "source": "git:bc19257"}
+{"start": 225.65, "pos": 7, "before": "應該就是", "from": "LabGG", "to": "LoveGG", "after": "買進美元", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為 LoveGG，上下文指同一人，現行稿誤聽為 LabGG。"}
 {"start": 272.71, "pos": 12, "before": "我們自己", "from": "古來", "to": "股癌", "after": "的人在講", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 322.05, "pos": 0, "before": "", "from": "Upstar", "to": "Upstart", "after": "事件", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
 {"start": 324.95, "pos": 1, "before": "那", "from": "Upstar", "to": "Upstart", "after": "那時候的", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
 {"start": 343.13, "pos": 4, "before": "然後後來", "from": "Upstar", "to": "Upstart", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
+{"start": 620.39, "pos": 3, "before": "我不要", "from": "改", "to": "搞了", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「改」為同音誤聽，原音應為「搞了」，語意為放棄再做股票。"}
 {"start": 794.78, "pos": 6, "before": "汽三星轉", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 800.34, "pos": 2, "before": "轉到", "from": "臺", "to": "台", "after": "積這邊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 830.34, "pos": 0, "before": "", "from": "頭", "to": "投", "after": "片交給台", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1142.1, "pos": 0, "before": "", "from": "Dex Freeman", "to": "Lex Fridman", "after": "的一個說", "source": "git:bc19257"}
+{"start": 1188.86, "pos": 5, "before": "能就是幾", "from": "件", "to": "季", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「幾件」語意不通，對照聽寫為「幾季之後了」，指法說會講完可能已是幾季後的事，前後文吻合。"}
+{"start": 1245.44, "pos": 0, "before": "", "from": "沒有", "to": "我們也會", "after": "講說半導", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為假設語氣（當半導體到高峰時），「沒有講說」語意不通；對照聽寫「我們也會講說」與前後文一致。"}
+{"start": 1279.6, "pos": 0, "before": "", "from": "就是有", "to": "會計術語，", "after": "就是說", "source": "dual_asr:breeze25+qwen4+audit", "note": "去前段重複補術語"}
+{"start": 1280.06, "pos": 10, "before": "些庫存跟", "from": "濫", "to": "爛", "after": "帳", "source": "dual_asr:breeze25+qwen4+audit", "note": "「爛帳」為正確用詞，現行逐字稿誤聽為「濫帳」。"}
 {"start": 1297.52, "pos": 7, "before": "始看到報", "from": "道", "to": "導", "after": "跟你講這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1420.8, "pos": 3, "before": "然後在", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1429.68, "pos": 4, "before": "就是除了", "from": "打抗", "to": "達康", "after": "泡沫", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1605.9, "pos": 1, "before": "你", "from": "不要鬧", "to": "跟他一起套牢", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你跟他一起套牢」，語意為跟巴菲特一起買就會一起被套牢，前後文邏輯一致。"}
 {"start": 1636.0, "pos": 0, "before": "", "from": "有", "to": "記憶", "after": "體有減產", "source": "git:bc19257"}
+{"start": 1749.04, "pos": 0, "before": "", "from": "植樹", "to": "指數", "after": "化投資", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音比對：「植樹化」與「指數化」讀音相近，上下文討論ETF與被動投資，對照聽寫確認為「指數化投資」。"}
 {"start": 1776.9, "pos": 0, "before": "", "from": "0150", "to": "0050", "after": "、620", "source": "qwen:qwen/qwen3.8-27b", "note": "0150→0050"}
 {"start": 1778.08, "pos": 6, "before": "也不要說", "from": "0150", "to": "0050", "after": "跟620", "source": "qwen:qwen/qwen3.8-27b", "note": "0150→0050"}
 {"start": 1788.54, "pos": 1, "before": "在", "from": "0150", "to": "0050", "after": "、620", "source": "qwen:qwen/qwen3.8-27b", "note": "0150→0050"}
+{"start": 1802.58, "pos": 7, "before": "先進製程", "from": "方主義", "to": " foundry ", "after": "的公司", "source": "dual_asr:breeze25+qwen4+audit", "note": "「方主義」是「foundry」的語音誤辨識，台積電為專業晶圓代工（foundry），上下文與對照聽寫均確認。"}
 {"start": 1807.56, "pos": 0, "before": "", "from": "打抗", "to": "達康", "after": "泡沫2.", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1893.24, "pos": 3, "before": "他說 ", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1901.18, "pos": 5, "before": "們都很愛", "from": "挨", "to": "癌", "after": "大酸民的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -26,6 +36,7 @@
 {"start": 2075.2, "pos": 5, "before": "管理費比", "from": "608", "to": "006208", "after": "便宜一點", "source": "qwen:qwen/qwen3.8-27b", "note": "608→006208"}
 {"start": 2180.0, "pos": 4, "before": "這種規模", "from": "式執行", "to": "市值型", "after": "排列", "source": "qwen:qwen/qwen3.8-27b", "note": "式執行→市值型"}
 {"start": 2244.14, "pos": 2, "before": "可能", "from": "打抗", "to": "達康", "after": "泡沫2.", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 2339.32, "pos": 5, "before": "是大立光", "from": "算是", "to": "雖然現在", "after": "有點下去", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「雖然現在」，現行逐字稿漏詞。"}
 {"start": 2645.56, "pos": 5, "before": "說公司被", "from": "愛", "to": "癌", "after": "大點名兩", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2647.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大五星推", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2668.82, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大祝福P", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -37,3 +48,7 @@
 {"start": 2730.46, "pos": 1, "before": "反", "from": "盛一", "to": "聖嬰", "after": "年會很冷", "source": "git:bc19257"}
 {"start": 2832.21, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2852.93, "pos": 6, "before": "人他就是", "from": "隻", "to": "只", "after": "看一個短", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2957.83, "pos": 2, "before": "最後", "from": "住著", "to": "祝主委", "after": "一家平安", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為祝主委"}
+{"start": 3037.6, "pos": 0, "before": "", "from": "你", "to": "因為", "after": "可能會被", "source": "dual_asr:breeze25+qwen4+audit", "note": "「剛」為「肛」的錯字，上下文（洗澡、肥皂）明確指向此笑話；對照聽寫亦為「被肛」。同時依對照聽寫補回「因為」。"}
+{"start": 3037.6, "pos": 6, "before": "可能會被", "from": "剛", "to": "肛", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「剛」為「肛」的錯字，上下文（洗澡、肥皂）明確指向此笑話；對照聽寫亦為「被肛」。同時依對照聽寫補回「因為」。"}
+{"start": 3038.02, "pos": 0, "before": "", "from": "這", "to": "只", "after": "是這個比", "source": "dual_asr:breeze25+qwen4+audit", "note": "「這是」語序異常，對照聽寫為「只是」，更符合口語邏輯。"}

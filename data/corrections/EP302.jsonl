@@ -6,10 +6,14 @@
 {"start": 394.5, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "期夜盤是", "source": "git:bc19257"}
 {"start": 402.98, "pos": 9, "before": "流行喜事", "from": "商", "to": "喪", "after": "辦，商事", "source": "git:bc19257"}
 {"start": 402.98, "pos": 12, "before": "事喪辦，", "from": "商", "to": "喪", "after": "事喜辦。", "source": "git:bc19257"}
+{"start": 411.24, "pos": 2, "before": "要當", "from": "商", "to": "喪", "after": "事來辦。", "source": "dual_asr:breeze25+qwen4+audit", "note": "前文已出現「喜事喪辦」，此處語意為「當喪事來辦」，「商事」為誤聽。"}
+{"start": 412.96, "pos": 9, "before": "出現一個", "from": "商", "to": "喪", "after": "事，就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，語意為「出現一個喪事」，對照聽寫亦確認為「喪事」。"}
+{"start": 412.96, "pos": 46, "before": "應該要當", "from": "商", "to": "喪", "after": "事來辦。", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「商事」應為「喪事」。"}
 {"start": 487.78, "pos": 10, "before": "巴菲特跟", "from": "Pier", "to": "Peter", "after": " Lyn", "source": "git:bc19257"}
 {"start": 594.88, "pos": 4, "before": "下面一個", "from": "CM", "to": "CNY", "after": "", "source": "git:bc19257"}
 {"start": 672.6, "pos": 0, "before": "", "from": "打抗", "to": "dot-com ", "after": "泡沫的時", "source": "git:bc19257"}
 {"start": 925.68, "pos": 4, "before": "他的資本", "from": "氏族", "to": "適足", "after": "率", "source": "git:bc19257"}
+{"start": 1106.59, "pos": 1, "before": "聯", "from": "種", "to": "準", "after": "會怎麼樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "「聯種會」為「聯準會」（Federal Reserve）的語音辨識錯誤，前後文討論Fed政策與衰退嚴重程度。"}
 {"start": 1388.97, "pos": 9, "before": "，黃豆的", "from": "SOIB", "to": "SOYB", "after": "", "source": "git:bc19257"}
 {"start": 1392.99, "pos": 2, "before": "玉米", "from": "CRN", "to": "CORN", "after": "", "source": "git:bc19257"}
 {"start": 1394.41, "pos": 2, "before": "小麥", "from": "WHET", "to": "WEAT", "after": "，天然氣", "source": "git:bc19257"}
@@ -24,6 +28,7 @@
 {"start": 1613.35, "pos": 21, "before": "人遛狗不", "from": "食", "to": "拾", "after": "狗便，實", "source": "git:bc19257"}
 {"start": 1660.26, "pos": 10, "before": "皇家版，", "from": "掛", "to": "括", "after": "號簡稱P", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1697.7, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1697.7, "pos": 34, "before": "的美國券", "from": "的", "to": "商Firstrade也會", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "券商正名為Firstrade"}
 {"start": 1705.4, "pos": 1, "before": "舊", "from": "海", "to": "癌", "after": "大說的什", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1864.32, "pos": 12, "before": "er嗎？", "from": "AIDA", "to": "癌大", "after": "你好，菜", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1873.78, "pos": 3, "before": "想要問", "from": "AIDA", "to": "癌大", "after": "會怎麼評", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
@@ -38,4 +43,5 @@
 {"start": 2746.54, "pos": 11, "before": "想問一下", "from": "愛", "to": "癌", "after": "大對於黃", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2765.4, "pos": 5, "before": "外以黃牛", "from": "掛", "to": "括", "after": "號個人賣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2781.66, "pos": 5, "before": "以想知道", "from": "愛", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2844.04, "pos": 0, "before": "", "from": "", "to": "開外掛", "after": "看到說我", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「可以開外掛看到說」，現行逐字稿漏掉「開外掛」。"}
 {"start": 2928.78, "pos": 20, "before": "一個阿堂", "from": "賢州", "to": "鹹粥", "after": "", "source": "git:bc19257"}

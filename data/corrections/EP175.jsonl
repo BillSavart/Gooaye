@@ -44,8 +44,11 @@
 {"start": 657.4, "pos": 5, "before": "是很多的", "from": "炎掉", "to": "研調", "after": "指出的8", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
 {"start": 695.23, "pos": 5, "before": "種很純的", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 862.53, "pos": 16, "before": "old跟", "from": "Fancy", "to": "分批", "after": "投入嘛，", "source": "git:bc19257"}
+{"start": 1041.71, "pos": 0, "before": "", "from": "叫", "to": "教", "after": "一個朋友", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為教朋友炒股"}
+{"start": 1041.71, "pos": 5, "before": "一個朋友", "from": "超顧", "to": "炒股", "after": "的故事，", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為教朋友炒股"}
 {"start": 1234.98, "pos": 6, "before": "就會問說", "from": "愛", "to": "癌", "after": "大你還抱", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1236.66, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你有除", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1452.24, "pos": 0, "before": "", "from": "", "to": "他就自己就買了一堆書來看這樣，", "after": "所以他其", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫在「跟他講完」與「所以他其實很快就跟上了」之間有「他就自己就買了一堆書來看這樣」，現行逐字稿漏聽此句。"}
 {"start": 1529.74, "pos": 4, "before": "要玩這個", "from": "瓶蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1879.67, "pos": 4, "before": "那就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2025.89, "pos": 6, "before": "它不會有", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
@@ -54,5 +57,6 @@
 {"start": 2106.09, "pos": 1, "before": "說", "from": "AIDA", "to": "癌大", "after": "或LIS", "source": "qwen:qwen/qwen3.8-27b", "note": "說AIDA→說癌大"}
 {"start": 2115.63, "pos": 5, "before": "想問一下", "from": "AIDA", "to": "癌大", "after": "有什麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2347.17, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "覺得我直", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2436.68, "pos": 12, "before": "入股市的", "from": "蔡姬", "to": "菜雞", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確指出「菜雞」為正確寫法，現行逐字稿誤聽為「蔡姬」。"}
 {"start": 2465.44, "pos": 8, "before": "是買到艾", "from": "斯", "to": "司", "after": "摩爾的話", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}
 {"start": 2471.78, "pos": 1, "before": "艾", "from": "斯", "to": "司", "after": "摩爾是最", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}

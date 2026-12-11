@@ -1,16 +1,26 @@
+{"start": 39.34, "pos": 25, "before": "送百，全", "from": "管", "to": "館", "after": "限時優惠", "source": "dual_asr:breeze25+qwen4+audit", "note": "「全管」為同音誤聽，應為「全館」（全館限時優惠）。對照聽寫亦為「全館」。"}
+{"start": 53.18, "pos": 2, "before": "這邊", "from": "聽完也", "to": "提供給", "after": "所有需要", "source": "dual_asr:breeze25+qwen4+audit", "note": "「聽完也」語句不通且與上下文不符，對照聽寫明確為「提供給」。"}
 {"start": 329.47, "pos": 8, "before": "的就是說", "from": "新", "to": "星", "after": "宇航空啦", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 329.47, "pos": 32, "before": "，我認為", "from": "新", "to": "星", "after": "宇航空那", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
+{"start": 353.75, "pos": 24, "before": "？會看本", "from": "金", "to": "淨", "after": "比。", "source": "dual_asr:breeze25+qwen4+audit", "note": "航空估值常用 P/B（Price-to-Book），即「本淨比」，Breeze 聽寫一致為「本淨比」，Whisper 誤聽為「本金比」。"}
 {"start": 377.61, "pos": 2, "before": "就是", "from": "新", "to": "星", "after": "宇航空真", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 393.43, "pos": 3, "before": "假設說", "from": "新", "to": "星", "after": "宇可以撐", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 416.59, "pos": 4, "before": "所以嘛，", "from": "新", "to": "星", "after": "宇航空就", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
+{"start": 416.59, "pos": 21, "before": "的航空標", "from": "誌", "to": "的", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "前文[377.61]已校對為「航空標谷」，此處「標誌」明顯是同音誤聽。"}
 {"start": 417.29, "pos": 1, "before": "那", "from": "新", "to": "星", "after": "宇到底是", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 417.29, "pos": 25, "before": "說什麼法", "from": "輪", "to": "人", "after": "圈的在大", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇; 法輪→法人"}
 {"start": 437.89, "pos": 8, "before": "就是這個", "from": "新", "to": "星", "after": "宇的拉伸", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 450.83, "pos": 18, "before": "，像之前", "from": "新", "to": "星", "after": "宇航空剛", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 459.45, "pos": 23, "before": "同體家在", "from": "新", "to": "星", "after": "宇嘛，那", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
 {"start": 482.49, "pos": 1, "before": "那", "from": "新", "to": "星", "after": "宇航空我", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
+{"start": 482.49, "pos": 8, "before": "空我自己", "from": "再也", "to": "實在", "after": "沒有搭過", "source": "dual_asr:breeze25+qwen4+audit", "note": "「再也沒有」語意為「從未有過」，與上下文（想之後去搭看看）矛盾；對照聽寫「實在沒有」（確實沒搭過）才符合語境。"}
 {"start": 524.61, "pos": 9, "before": "我自己在", "from": "解罵", "to": "減碼", "after": "之後，就", "source": "llm:qwen/qwen3.8-27b", "note": "解罵→減碼 (term)"}
+{"start": 533.23, "pos": 9, "before": "件算是我", "from": "上次的", "to": "篩", "after": "股票。", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為篩股票非選股票"}
+{"start": 533.23, "pos": 12, "before": "我篩股票", "from": "。", "to": "的", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為篩股票非選股票"}
+{"start": 535.39, "pos": 0, "before": "", "from": "在股票的", "to": "", "after": "第一關，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「在股票的」已移至前段末尾，避免重複。"}
+{"start": 535.39, "pos": 8, "before": "就是可能", "from": "居然", "to": "舉例來", "after": "說我自己", "source": "dual_asr:breeze25+qwen4+audit", "note": "修正舉例且去重複就是"}
 {"start": 552.09, "pos": 41, "before": "己要買小", "from": "規固", "to": "鬼股", "after": "了嘛，所", "source": "qwen:qwen/qwen3.8-27b", "note": "小規固→小鬼股"}
+{"start": 620.96, "pos": 12, "before": "業電腦，", "from": "跟你講", "to": "會想", "after": "說，幹，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「會想說」，語意更合理（聽到工業電腦會想說到底是啥小），現行逐字稿「跟你講說」明顯聽錯。"}
 {"start": 756.7, "pos": 8, "before": "，或像是", "from": "華", "to": "樺", "after": "漢，或像", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華; 華漢→樺漢"}
 {"start": 756.7, "pos": 14, "before": "，或像是", "from": "林", "to": "凌", "after": "華，其實", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華; 華漢→樺漢"}
 {"start": 876.28, "pos": 15, "before": "海集團的", "from": "華", "to": "樺", "after": "漢，他就", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華; 華漢→樺漢"}
@@ -34,8 +44,11 @@
 {"start": 1298.78, "pos": 12, "before": "這些小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1452.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大從平凡", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1585.13, "pos": 4, "before": "我說什麼", "from": "在", "to": "債", "after": "的觀念是", "source": "llm:qwen/qwen3.8-27b", "note": "在的→債的 (term)"}
+{"start": 1760.9, "pos": 4, "before": "彈吉他彈", "from": "酒", "to": "久了", "after": "指尖就會", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"彈酒\"為\"彈久了\"的誤聽，語意上指彈吉他時間久了指尖長繭。"}
 {"start": 1915.48, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "小弟是電", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1928.24, "pos": 5, "before": "弟本身是", "from": "OEQQQ", "to": "all in QQQ", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「OEQQQ」為「all in QQQ」的誤聽，對照聽寫明確標出 all in qqq。"}
 {"start": 1941.26, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家要怎", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2079.82, "pos": 15, "before": "掉你那個", "from": "死趴", "to": "Stop", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為設停損點（Stop）被洗掉的語境，對照聽寫辨識出 spa，確認原音為英文 Stop。"}
 {"start": 2159.29, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號閒錢部", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2325.6, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "很好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2341.28, "pos": 2, "before": "還請", "from": "Aida", "to": "癌大", "after": "指點迷津", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}

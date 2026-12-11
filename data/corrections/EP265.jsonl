@@ -12,6 +12,7 @@
 {"start": 1118.32, "pos": 1, "before": "就", "from": "爐心紡織", "to": "如興", "after": "這個事情", "source": "git:bc19257"}
 {"start": 1206.08, "pos": 1, "before": "像", "from": "耀華耀", "to": "藥華藥", "after": "在佔比也", "source": "git:bc19257"}
 {"start": 1567.49, "pos": 6, "before": "他去收了", "from": "洞世報學", "to": "動視暴雪", "after": "，", "source": "git:bc19257"}
+{"start": 1611.21, "pos": 19, "before": "些影響的", "from": "Highline", "to": "highlight", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音為 highlight，Whisper 誤聽為 Highline。"}
 {"start": 1717.17, "pos": 13, "before": "聚焦在烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "git:bc19257"}
 {"start": 1721.61, "pos": 6, "before": "通膨跟烏", "from": "鴉", "to": "俄", "after": "戰爭也很", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1753.99, "pos": 10, "before": "有一個暴", "from": "利集", "to": "力級", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "暴利集→暴力級 (term)"}
@@ -40,6 +41,8 @@
 {"start": 2530.45, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大的聲音", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2543.33, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大讚，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2552.65, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2684.59, "pos": 0, "before": "", "from": "那", "to": "所以你要照顧股東的話，", "after": "勢必就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句且炸應為壓榨之榨"}
+{"start": 2684.59, "pos": 20, "before": "工一定要", "from": "炸", "to": "榨", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句且炸應為壓榨之榨"}
 {"start": 2716.89, "pos": 8, "before": "在這種大", "from": "闊邊", "to": "擴編", "after": "的狀況之", "source": "git:bc19257"}
 {"start": 2845.81, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大真的我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2847.17, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

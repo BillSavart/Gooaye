@@ -14,7 +14,9 @@ from src.dual_asr import (
     build_episode_diff_chunks,
     compute_span_disagreements,
     is_backed_by_breeze,
+    report_dual_asr,
     resolve_breeze_model_path,
+    run_arbitrate,
     validate_dual_asr_edits,
 )
 
@@ -269,3 +271,73 @@ def test_apply_dual_asr_writes_overlay_and_respects_overrides(tmp_path: Path):
     new_text, statuses = apply_edits("這個是扣瓦斯還有明鏡欄目", saved)
     assert new_text == "這個是CoWoS還有明鏡欄目"
     assert statuses == ["applied"]
+
+
+def test_run_arbitrate_and_report(tmp_path: Path):
+    diffs_path = tmp_path / "diffs.jsonl"
+    out_path = tmp_path / "arb.jsonl"
+    chunk = {
+        "id": "EP999:dual:0000:10.00",
+        "ep": "EP999",
+        "date": "2026-05-01",
+        "editable_segments": [{"start": 10.0, "end": 14.0, "text": "這是扣瓦斯產能"}],
+        "ctx_before": [],
+        "ctx_after": [],
+        "breeze_segments": [{"start": 10.0, "end": 14.0, "text": "這是CoWoS產能"}],
+        "tickers": ["TSM"],
+    }
+    diffs_path.write_text(json.dumps(chunk, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    edit = {"start": 10.0, "from": "扣瓦斯", "to": "CoWoS", "confidence": "high", "type": "term", "reason": "tsmc"}
+    with patch("src.dual_asr._call_lmstudio_arbitrate", side_effect=[("ok1", [edit]), ("ok2", [edit])]):
+        run_arbitrate(diffs_path=diffs_path, out_path=out_path, confirm=True, workers=1)
+
+    rep = report_dual_asr(out_path)
+    assert rep == {"chunks": 1, "errors": 0, "edits": 1, "agreed": 1}
+
+
+def test_apply_dual_asr_sequential_multi_edit_same_segment(tmp_path: Path):
+    tdir = tmp_path / "transcripts"
+    cdir = tmp_path / "corrections"
+    tdir.mkdir()
+    cdir.mkdir()
+    orig = "這個扣瓦斯跟台績電都很強"
+    (tdir / "EP998_2026-05-02_test.json").write_text(
+        json.dumps(
+            {"episode": "EP998", "segments": [{"start": 10.0, "end": 14.0, "text": orig}]},
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+    arb_file = tmp_path / "dual_asr_arbitrated.jsonl"
+    arb_file.write_text(
+        json.dumps(
+            {
+                "id": "EP998:dual:0000:10.00",
+                "ep": "EP998",
+                "model": "qwen4-35b-a3b",
+                "edits": [
+                    {"start": 10.0, "from": "扣瓦斯", "to": "CoWoS", "agreed": True, "reason": "r1"},
+                    {"start": 10.0, "from": "台績電", "to": "台積電", "agreed": True, "reason": "r2"},
+                ],
+                "error": None,
+            },
+            ensure_ascii=False,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    stats = apply_dual_asr(
+        arbitrated_path=arb_file,
+        review_path=tmp_path / "missing_review.json",
+        transcripts_dir=tdir,
+        corrections_dir=cdir,
+        write=True,
+    )
+    assert stats["applied"] == 2
+    saved = load_edits("EP998", cdir)
+    new_text, statuses = apply_edits(orig, saved)
+    assert new_text == "這個CoWoS跟台積電都很強"
+    assert all(st == "applied" for st in statuses)
+
+

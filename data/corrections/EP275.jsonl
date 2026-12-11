@@ -2,6 +2,8 @@
 {"start": 81.34, "pos": 4, "before": "那此外米", "from": "紅", "to": "鴻", "after": "還有眾多", "source": "git:bc19257"}
 {"start": 89.78, "pos": 4, "before": "結賬輸入", "from": "古來", "to": "股癌", "after": "的優惠碼", "source": "qwen:qwen/qwen3.8-27b", "note": "入古來→入股癌; 輸入古來→輸入股癌"}
 {"start": 97.26, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "品質堅持", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
+{"start": 188.36, "pos": 0, "before": "", "from": "人家的", "to": "那個", "after": "手腳會不", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那個手腳」，語意上指頸部壓迫導致手腳麻，非「人家的」。"}
+{"start": 220.28, "pos": 6, "before": "會痛背會", "from": "酸", "to": "痠", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「痠」為正確用字，兩份聽寫一致。"}
 {"start": 271.6, "pos": 7, "before": "有買那個", "from": "建", "to": "健", "after": "策", "source": "git:bc19257"}
 {"start": 434.71, "pos": 0, "before": "", "from": "那是大顆", "to": "納斯達克", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "那是大顆→納斯達克"}
 {"start": 499.57, "pos": 0, "before": "", "from": "608", "to": "006208", "after": "它也只有", "source": "git:bc19257"}
@@ -28,6 +30,7 @@
 {"start": 962.25, "pos": 2, "before": "你的", "from": "臺子騎", "to": "台指期", "after": "一口是多", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 997.41, "pos": 2, "before": "因為", "from": "臺子騎", "to": "台指期", "after": "倉其實是", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 1255.05, "pos": 12, "before": "F的出權", "from": "期", "to": "息", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "權期→權息"}
+{"start": 1266.41, "pos": 0, "before": "", "from": "就像", "to": "好舉例來", "after": "說", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「舉」，對照聽寫明確為「好舉例來說」"}
 {"start": 1275.15, "pos": 9, "before": "匯到你的", "from": "賬", "to": "帳", "after": "戶裡面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1328.88, "pos": 3, "before": "然後就", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1329.8, "pos": 7, "before": "權指數的", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
@@ -39,9 +42,11 @@
 {"start": 1568.82, "pos": 6, "before": "部分上槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1592.68, "pos": 7, "before": "果要上槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1642.02, "pos": 9, "before": "票期貨跟", "from": "胎子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子期→台指期"}
+{"start": 1654.3, "pos": 1, "before": "在", "from": "光他笑", "to": "講啥小", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為台語在講啥小"}
 {"start": 1672.64, "pos": 2, "before": "靠到", "from": "未", "to": "胃", "after": "納量全滿", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1810.22, "pos": 4, "before": "地位三重", "from": "蟹夢工", "to": "謝孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "蟹夢工→謝孟恭"}
 {"start": 1812.76, "pos": 6, "before": "下 三重", "from": "蟹夢工", "to": "謝孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "蟹夢工→謝孟恭"}
+{"start": 2028.58, "pos": 1, "before": "老", "from": "老實實", "to": "樣子", "after": "還是要跟", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「老樣子」，語意更通順（老樣子＝as usual），且與後文「心靈雞湯」脈絡一致。"}
 {"start": 2133.45, "pos": 5, "before": "這個中美", "from": "金", "to": "晶", "after": "集團", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
 {"start": 2176.63, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好最近", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2179.35, "pos": 1, "before": "從", "from": "愛", "to": "癌", "after": "大上股爆", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

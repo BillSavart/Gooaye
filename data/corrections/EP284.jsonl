@@ -1,19 +1,28 @@
+{"start": 41.64, "pos": 33, "before": "是輸入股", "from": "外", "to": "癌", "after": "的優惠碼", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為股癌非國外"}
+{"start": 53.62, "pos": 0, "before": "", "from": "下面聽完可以", "to": "這邊提供給", "after": "所有需要", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 清晰聽寫為「這邊提供給所有需要的朋友們」，現行逐字稿語序明顯錯亂。"}
 {"start": 256.66, "pos": 10, "before": "就是那種", "from": "圈子宅", "to": "全職仔", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "圈子宅→全職仔 (term)"}
 {"start": 259.3, "pos": 2, "before": "所以", "from": "圈子宅", "to": "全職仔", "after": "壓力比較", "source": "llm:qwen/qwen3.8-27b", "note": "圈子宅→全職仔 (term)"}
 {"start": 267.46, "pos": 6, "before": "一般那種", "from": "圈子宅", "to": "全職仔", "after": "做起來的", "source": "llm:qwen/qwen3.8-27b", "note": "圈子宅→全職仔 (term)"}
+{"start": 565.0, "pos": 1, "before": "很", "from": "瘋癲", "to": "迷因", "after": "的人", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「很迷因」，且後文提到「比較香的機器人」「放在家裡端茶倒水」正是迷因梗的延伸，語意連貫。"}
+{"start": 862.12, "pos": 15, "before": "大多數的", "from": "工廠人物", "to": "外場", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「工廠人物」為誤聽，對照聽寫與上下文（餐廳送餐機器人）確認原音為「外場」。"}
+{"start": 983.97, "pos": 8, "before": "說不要有", "from": "造一類", "to": "朝一日", "after": "我們的思", "source": "dual_asr:breeze25+qwen4+audit", "note": "「造一類」為「朝一日」的誤聽，對照聽寫明確為「不要有朝一日」。"}
 {"start": 1038.19, "pos": 35, "before": "面的D1", "from": "機面", "to": "晶片", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "D1機面→D1晶片 (term)"}
 {"start": 1086.99, "pos": 0, "before": "", "from": "凱霞", "to": "鎧俠", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "凱霞→鎧俠"}
 {"start": 1213.69, "pos": 7, "before": "一直暴力", "from": "生", "to": "升", "after": "息", "source": "qwen:qwen/qwen3.8-27b", "note": "生息→升息"}
 {"start": 1313.67, "pos": 2, "before": "抄了", "from": "3T", "to": "三梯", "after": "今年打3", "source": "git:bc19257"}
 {"start": 1313.67, "pos": 7, "before": "梯今年打", "from": "3T", "to": "三梯", "after": "", "source": "git:bc19257"}
 {"start": 1329.51, "pos": 12, "before": "講說我是", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1366.85, "pos": 6, "before": "去補保證", "from": "進", "to": "金", "after": "去搞", "source": "dual_asr:breeze25+qwen4+audit", "note": "「保證進去搞」語意不通，對照聽寫為「保證金去搞」，且與後文「這個就叫做拗單」銜接合理。"}
 {"start": 1438.73, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期正價差", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1446.93, "pos": 2, "before": "其實", "from": "臺子", "to": "台指", "after": "期大多時", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1469.61, "pos": 8, "before": "因為儲權", "from": "期", "to": "息", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "權期→權息"}
 {"start": 1518.31, "pos": 3, "before": "所以在", "from": "臺子", "to": "台指", "after": "期這邊放", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1641.81, "pos": 0, "before": "", "from": "就是假設我們以大盤整體來說", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1783.01, "pos": 0, "before": "", "from": "其實", "to": "就是", "after": "在美國這", "source": "dual_asr:breeze25+qwen4+audit", "note": "「瞎拉」是「現在拉到」的誤聽，對照聽寫與上下文語意一致。"}
+{"start": 1783.01, "pos": 7, "before": "美國這邊", "from": "瞎拉", "to": "現在拉到", "after": "6%", "source": "dual_asr:breeze25+qwen4+audit", "note": "「瞎拉」是「現在拉到」的誤聽，對照聽寫與上下文語意一致。"}
 {"start": 1847.09, "pos": 3, "before": "但想想", "from": "愛", "to": "癌", "after": "大說的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1853.09, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大我是想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2240.45, "pos": 7, "before": "資的東西", "from": "拍這裡", "to": "抱歉", "after": "我要跳過", "source": "dual_asr:breeze25+qwen4+audit", "note": "「拍這裡」為「抱歉」的誤聽，對照聽寫與語意皆支持「抱歉」。"}
 {"start": 2249.67, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2256.77, "pos": 2, "before": "還請", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2259.35, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大祝這個", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -27,6 +36,7 @@
 {"start": 2408.64, "pos": 10, "before": "積聯發跟", "from": "臺尼", "to": "台泥", "after": "的後市", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
 {"start": 2408.64, "pos": 5, "before": "因為看好", "from": "臺", "to": "台", "after": "積聯發跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2419.52, "pos": 1, "before": "那", "from": "臺尼", "to": "台泥", "after": "8萬", "source": "qwen:qwen/qwen3.8-27b", "note": "臺尼→台泥"}
+{"start": 2526.66, "pos": 14, "before": "fty ", "from": "50", "to": "Fifty", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處指的是那斯達克綜合指數的舊稱 Nifty Fifty，非 Nifty 50。Breeze 聽寫為 nifty fifty，語意與上下文（權值股時代）一致。"}
 {"start": 2602.97, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大我老大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2622.13, "pos": 3, "before": "想請教", "from": "挨", "to": "癌", "after": "大看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2631.37, "pos": 4, "before": "另外想問", "from": "挨", "to": "癌", "after": "大本身是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

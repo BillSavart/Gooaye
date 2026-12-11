@@ -1,13 +1,30 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "Fu Panda", "to": "foodpanda", "after": "贊助。", "source": "git:bc19257"}
+{"start": 3.02, "pos": 8, "before": "活好幫手", "from": "Fu Panda", "to": "foodpanda", "after": "又來了，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Fu Panda」應為 foodpanda；「制服」明顯是「制服務」的誤聽"}
+{"start": 3.02, "pos": 29, "before": "訂閱制服", "from": "", "to": "務", "after": "Pand", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Fu Panda」應為 foodpanda；「制服」明顯是「制服務」的誤聽"}
+{"start": 8.08, "pos": 36, "before": "號前訂閱", "from": "想", "to": "享", "after": "999的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「想」應為「享」（享受），對照聽寫確認"}
+{"start": 15.36, "pos": 29, "before": "是晚上都", "from": "想", "to": "享", "after": "有無限次", "source": "dual_asr:breeze25+qwen4+audit", "note": "「想有」應為「享有」，對照聽寫確認"}
+{"start": 19.94, "pos": 33, "before": "優惠價，", "from": "Fu Panda", "to": "foodpanda", "after": "再加碼送", "source": "dual_asr:breeze25+qwen4+audit", "note": "只正品牌不臆補Panda"}
 {"start": 61.76, "pos": 14, "before": "吃飯都叫", "from": "Full Panda", "to": "foodpanda", "after": "，不然P", "source": "git:bc19257"}
+{"start": 69.34, "pos": 32, "before": "都是透過", "from": "Full Panda", "to": "foodpanda", "after": "的生鮮外", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為foodpanda，前文亦用Panda Pro/foodpanda，Full Panda為幻覺"}
+{"start": 80.3, "pos": 2, "before": "最後", "from": "Full Panda", "to": "foodpanda", "after": "也有準備", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，Full Panda為幻覺"}
+{"start": 84.4, "pos": 4, "before": "只要你是", "from": "Full Panda", "to": "foodpanda", "after": "的新用戶", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，Full Panda為幻覺"}
+{"start": 84.4, "pos": 28, "before": "碼，即有", "from": "想", "to": "享", "after": "滿200", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為\"即有享滿\"，現行漏掉\"享\"字"}
+{"start": 91.64, "pos": 49, "before": "好好的把", "from": "Full Panda", "to": "foodpanda", "after": "的會員給", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，Full Panda為幻覺"}
+{"start": 129.32, "pos": 54, "before": "多軍全部", "from": "分媽", "to": "拉", "after": "出來集合", "source": "dual_asr:breeze25+qwen4+audit", "note": "「分媽」明顯是同音誤聽，對照聽寫為「拉出來集合」，語意為號召做多的人出擊，前後文完全吻合。"}
+{"start": 139.2, "pos": 34, "before": "後俄羅斯", "from": "壞了", "to": "後來", "after": "就打下去", "source": "dual_asr:breeze25+qwen4+audit", "note": "「壞了」語意不通且與上下文矛盾（前句說他覺得不會打，後面接「後來就打了」才合理），對照聽寫確認為「後來」。"}
+{"start": 315.64, "pos": 5, "before": "以就是下", "from": "有理所", "to": "好離手", "after": "，反正每", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下好離手」是圍棋／賭博常用成語，意為決定後不再更改；ASR 誤聽為「下有理所」。對照聽寫亦確認為「下好離手」。"}
+{"start": 315.64, "pos": 15, "before": "每次都下", "from": "有理所", "to": "好離手", "after": "，其實在", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下好離手」是圍棋／賭博常用成語，意為決定後不再更改；ASR 誤聽為「下有理所」。對照聽寫亦確認為「下好離手」。"}
 {"start": 366.62, "pos": 34, "before": "離島叫做", "from": "舌", "to": "蛇", "after": "島，", "source": "git:bc19257"}
 {"start": 674.34, "pos": 3, "before": "可能北", "from": "海道", "to": "韓", "after": "，", "source": "git:bc19257"}
 {"start": 755.12, "pos": 4, "before": "然後跑去", "from": "莫", "to": "摩爾", "after": "多瓦，", "source": "git:bc19257"}
 {"start": 756.64, "pos": 0, "before": "", "from": "莫", "to": "摩爾", "after": "多瓦的邊", "source": "git:bc19257"}
 {"start": 1151.0, "pos": 9, "before": "真的跌成", "from": "幣值", "to": "壁紙", "after": "的話，", "source": "git:bc19257"}
+{"start": 1183.16, "pos": 0, "before": "", "from": "說", "to": "除了", "after": "我們剛剛", "source": "dual_asr:breeze25+qwen4+audit", "note": "「說」明顯為「除了」之誤聽，對照聽寫與上下文語意完全吻合。"}
 {"start": 1258.12, "pos": 5, "before": "變成一個", "from": "LIP CODE", "to": "LEAPS Call", "after": "的形式，", "source": "git:bc19257"}
 {"start": 1350.27, "pos": 7, "before": "灣的一些", "from": "古襲", "to": "股期", "after": "就是沒有", "source": "git:bc19257"}
+{"start": 1350.27, "pos": 0, "before": "", "from": "據", "to": "就像", "after": "說台灣的", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在舉例說明沒有流動性的東西，「就像說」語意正確；「據說」為同音誤聽。"}
 {"start": 1431.93, "pos": 11, "before": "些納斯達", "from": "剋", "to": "克", "after": "期貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "納斯達剋→納斯達克; 納斯達剋→那斯達克"}
+{"start": 1502.67, "pos": 0, "before": "", "from": "", "to": "還可以，但如果你在", "after": "下跌的時", "source": "dual_asr:breeze25+qwen4+audit", "note": "一併補回漏詞還可以"}
 {"start": 1867.91, "pos": 2, "before": "南方", "from": "事件", "to": "四賤", "after": "客啦，", "source": "git:bc19257"}
 {"start": 1904.85, "pos": 3, "before": "已經入", "from": "京", "to": "金", "after": "了啦，", "source": "git:bc19257"}
 {"start": 1929.61, "pos": 8, "before": "場拿書跟", "from": "捱打", "to": "癌大", "after": "揮手的地", "source": "git:bc19257"}
@@ -21,8 +38,11 @@
 {"start": 2200.22, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2206.84, "pos": 5, "before": "亞就是光", "from": "雷", "to": "磊", "after": "2340", "source": "git:bc19257"}
 {"start": 2345.26, "pos": 7, "before": "L就是艾", "from": "斯", "to": "司", "after": "摩爾，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}
+{"start": 2413.3, "pos": 9, "before": "己也在法", "from": "輸", "to": "說", "after": "會跟你承", "source": "dual_asr:breeze25+qwen4+audit", "note": "「法輸會」為「法說會」誤聽；句尾加回語助詞「嘛」。"}
+{"start": 2413.3, "pos": 15, "before": "跟你承認", "from": "", "to": "嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「法輸會」為「法說會」誤聽；句尾加回語助詞「嘛」。"}
 {"start": 2415.46, "pos": 7, "before": "23可能", "from": "289的", "to": "28奈米", "after": "製程，", "source": "git:bc19257"}
 {"start": 2444.86, "pos": 0, "before": "", "from": "印", "to": "應", "after": "材，", "source": "git:bc19257"}
+{"start": 2512.48, "pos": 0, "before": "", "from": "一個", "to": "任何", "after": "人在股價", "source": "dual_asr:breeze25+qwen4+audit", "note": "「一個人」語意不通；對照聽寫為「任何人」，且上下文「任何人在股價跌的時候就會跟你講說長期持有」語意完整。"}
 {"start": 2617.76, "pos": 8, "before": "我們講的", "from": "Lips", "to": "LEAPS", "after": ",", "source": "git:d43172a"}
 {"start": 2640.2, "pos": 5, "before": "就是使用", "from": "Lip", "to": "LEAPS", "after": " Cal", "source": "git:d43172a"}
 {"start": 2644.74, "pos": 0, "before": "", "from": "Lip", "to": "LEAPS", "after": " Cal", "source": "git:d43172a"}

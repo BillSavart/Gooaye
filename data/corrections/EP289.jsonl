@@ -3,7 +3,15 @@
 {"start": 252.38, "pos": 21, "before": "目標價P", "from": "", "to": "/E", "after": " Rat", "source": "git:bc19257"}
 {"start": 252.38, "pos": 29, "before": "atio", "from": " PPR", "to": "、PBR", "after": "都估出來", "source": "git:bc19257"}
 {"start": 252.38, "pos": 100, "before": "拉抬都是", "from": "隻", "to": "只", "after": "為了出貨", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 605.38, "pos": 182, "before": "至像是打", "from": "鼓旗", "to": "股期", "after": "那樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "「打股期」是股票期貨的說法，對照聽寫為「打股期」，現行逐字稿「打鼓旗」明顯是同音誤聽。"}
 {"start": 635.36, "pos": 112, "before": "凌晨我在", "from": "谷", "to": "股", "after": "癌的臉書", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 635.36, "pos": 161, "before": "一次然後", "from": "不然", "to": "包含", "after": "說因為它", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留然後僅修包含說"}
+{"start": 809.12, "pos": 16, "before": "開始一路", "from": "跪跪", "to": "貴貴", "after": "到底那烏", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為天然氣價格高貴不下，非跪地"}
+{"start": 868.6, "pos": 35, "before": "似這種跌", "from": "升", "to": "深", "after": "的時候然", "source": "dual_asr:breeze25+qwen4+audit", "note": "航運為上船僅修跌深"}
+{"start": 1045.5, "pos": 8, "before": "會怎麼樣", "from": "亡", "to": "玩我", "after": "不知道我", "source": "dual_asr:breeze25+qwen4+audit", "note": "「亡」為同音誤聽，對照聽寫與上下文（沒有參與所以不能分享）應為「玩我」。"}
+{"start": 1048.96, "pos": 23, "before": "經補掉了", "from": "不", "to": "補", "after": "掉就可以", "source": "dual_asr:breeze25+qwen4+audit", "note": "前句已說「已經補掉了」，此處應為「補掉」而非「不掉」。"}
+{"start": 1048.96, "pos": 9, "before": "分為什麼", "from": "", "to": "會", "after": "出來跟大", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「為什麼會出來跟大家講」，現行稿多餘一個「的」且漏了「會」。"}
+{"start": 1048.96, "pos": 16, "before": "跟大家講", "from": "的", "to": "", "after": "因為已經", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「為什麼會出來跟大家講」，現行稿多餘一個「的」且漏了「會」。"}
 {"start": 1162.9, "pos": 14, "before": "ash ", "from": "Club", "to": "Cow", "after": "", "source": "git:bc19257"}
 {"start": 1232.38, "pos": 2, "before": "那像", "from": "REHASTING", "to": "Reed Hastings", "after": "他在一些", "source": "git:bc19257"}
 {"start": 1406.96, "pos": 5, "before": "覺得這是", "from": "往", "to": "網", "after": "飛未來的", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}
@@ -25,10 +33,15 @@
 {"start": 1985.04, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1999.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大都是怎", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2001.18, "pos": 2, "before": "另外", "from": "挨", "to": "癌", "after": "大有了前", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2112.22, "pos": 5, "before": "以為什麼", "from": "我今天", "to": "有些人", "after": "會做匯率", "source": "dual_asr:breeze25+qwen4+audit", "note": "「有些人」被誤聽為「我今天」，前後文在討論不同人的投資選擇，語意上「有些人」更合理。"}
 {"start": 2268.6, "pos": 5, "before": "見的這個", "from": "禁止", "to": "淨值", "after": "是很多的", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
 {"start": 2340.5, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大下輩子", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2451.8, "pos": 1, "before": "祝", "from": "阿", "to": "癌", "after": "大再生一", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為祝癌大再生一女"}
 {"start": 2567.88, "pos": 3, "before": "自己帶", "from": "秋口", "to": "Choco", "after": "去司馬庫", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2582.1, "pos": 3, "before": "那你說", "from": "付", "to": "複", "after": "委託也可", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2597.8, "pos": 0, "before": "", "from": "那再來就是說台灣的指數有這個逆價差的存在", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2609.04, "pos": 4, "before": "然後其實", "from": "臺紙", "to": "台指", "after": "如果說你", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
+{"start": 2744.02, "pos": 1, "before": "我", "from": "們", "to": "有沒有", "after": "講錯是不", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我有沒有講錯」，配合後句反問語氣更合理；現行逐字稿「我們講錯」明顯聽錯。"}
+{"start": 2797.38, "pos": 0, "before": "", "from": "但", "to": "當然", "after": "你可以在", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「當然後可以在那邊怨天尤人」，現行逐字稿漏聽了「當」字。"}
+{"start": 2807.42, "pos": 0, "before": "", "from": "我事業", "to": "世界", "after": "是不公平", "source": "dual_asr:breeze25+qwen4+audit", "note": "修世界並去前段重複"}
 {"start": 2903.02, "pos": 0, "before": "", "from": "Take", "to": "Tax", "after": " the", "source": "llm:qwen/qwen3.8-27b", "note": "Take the rich→Tax the rich (term)"}

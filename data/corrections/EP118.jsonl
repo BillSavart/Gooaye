@@ -1,6 +1,12 @@
 {"start": 21.79, "pos": 23, "before": "ero ", "from": "定員", "to": "零元", "after": "挑戰他們", "source": "git:bc19257"}
 {"start": 29.15, "pos": 46, "before": "ro 的", "from": "臨淵", "to": "零元", "after": "挑戰，這", "source": "git:bc19257"}
+{"start": 58.77, "pos": 0, "before": "", "from": "Voice to", "to": "VoiceTube", "after": " Her", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名應為 VoiceTube Hero，對照聽寫與前文皆一致。"}
+{"start": 547.0, "pos": 4, "before": "市場一般", "from": "的時候", "to": "來說", "after": "都會是恐", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「市場一般來說」，語意更通順且符合口說習慣"}
+{"start": 786.33, "pos": 0, "before": "", "from": "", "to": "但其實也不是只有台灣人這樣，因為你看ARK的贖回量它創了一個歷史的紀錄，而且還持續的在贖回。", "after": "什麼意思", "source": "dual_asr:breeze25+qwen4+audit", "note": "修錯字隻改只"}
 {"start": 1157.97, "pos": 5, "before": "方說像是", "from": "微銀", "to": "緯穎", "after": "6669", "source": "qwen:qwen/qwen3.8-27b", "note": "微銀→緯穎"}
+{"start": 1235.09, "pos": 12, "before": "會直接被", "from": "中", "to": "重", "after": "殺，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「中殺」應為「重殺」（無情爆殺之意），對照聽寫明確為「重殺」。"}
+{"start": 1236.87, "pos": 6, "before": "你財報開", "from": "放", "to": "出來", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「開放」應為「開出來」，對照聽寫為「開出來」。"}
+{"start": 1237.55, "pos": 0, "before": "", "from": "他的", "to": "", "after": "多漂亮都", "source": "dual_asr:breeze25+qwen4+audit", "note": "對齊BRZ去贅詞"}
 {"start": 1344.26, "pos": 6, "before": "IO就是", "from": "未", "to": "蔚", "after": "來汽車，", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
 {"start": 1349.3, "pos": 13, "before": "車公司叫", "from": "IMRIDE", "to": "Einride", "after": ",", "source": "git:bc19257"}
 {"start": 1351.64, "pos": 0, "before": "", "from": "IMRIDE", "to": "Einride", "after": "我之前有", "source": "git:bc19257"}

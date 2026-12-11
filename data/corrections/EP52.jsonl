@@ -48,6 +48,7 @@
 {"start": 1972.88, "pos": 3, "before": "然後這", "from": "地", "to": "帝", "after": "寶，", "source": "qwen:qwen/qwen3.8-27b", "note": "地寶→帝寶"}
 {"start": 1973.34, "pos": 8, "before": "房子那個", "from": "地", "to": "帝", "after": "寶，", "source": "qwen:qwen/qwen3.8-27b", "note": "地寶→帝寶"}
 {"start": 2120.9, "pos": 6, "before": "個所謂的", "from": "Docon", "to": ".com ", "after": "泡沫，", "source": "git:bc19257"}
+{"start": 2122.32, "pos": 6, "before": "候有一堆", "from": "Docon", "to": "dotcom", "after": "相關的也", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Docon」為 dotcom 的誤聽，前後文均在討論 dotcom 泡沫。"}
 {"start": 2275.8, "pos": 0, "before": "", "from": "AKM", "to": "AKAM", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "AKM→AKAM (ticker)"}
 {"start": 2318.18, "pos": 2, "before": "假設", "from": "TTW", "to": "TTWO", "after": ",", "source": "git:bc19257"}
 {"start": 2322.54, "pos": 3, "before": "那假設", "from": "TTW", "to": "TTWO", "after": "一買，", "source": "qwen:qwen/qwen3.8-27b", "note": "TTW→TTWO"}

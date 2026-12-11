@@ -11,6 +11,7 @@
 {"start": 769.64, "pos": 15, "before": "分持股是", "from": "平", "to": "蘋", "after": "概股，", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 772.32, "pos": 0, "before": "", "from": "平", "to": "蘋", "after": "概股今年", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 827.86, "pos": 2, "before": "這個", "from": "租客", "to": "竹科", "after": "會停產，", "source": "git:bc19257"}
+{"start": 890.74, "pos": 6, "before": "果驗證，", "from": "", "to": "後來是他們唬爛的話，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏句還原：對照聽寫明確顯示「如果驗證後來是他們唬爛的話」，現行逐字稿漏掉中間片段。"}
 {"start": 936.42, "pos": 6, "before": "尊就是龍", "from": "眼", "to": "巖", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖; 龍眼，→龍巖，"}
 {"start": 937.78, "pos": 7, "before": "家看到龍", "from": "眼", "to": "巖", "after": "長了兩個", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 947.54, "pos": 1, "before": "龍", "from": "眼", "to": "巖", "after": "長的這個", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
@@ -22,6 +23,7 @@
 {"start": 1023.58, "pos": 13, "before": "紹一下龍", "from": "眼", "to": "巖", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 1026.48, "pos": 3, "before": "其實龍", "from": "眼", "to": "巖", "after": "講北南一", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 1036.0, "pos": 8, "before": "分上面龍", "from": "眼", "to": "巖", "after": "也是有，", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
+{"start": 1060.34, "pos": 0, "before": "", "from": "複", "to": "浮", "after": "存金就可", "source": "dual_asr:breeze25+qwen4+audit", "note": "保險業專業術語為「浮存金」（float），非「複存金」。對照聽寫亦為 float 之音近詞。"}
 {"start": 1066.26, "pos": 1, "before": "龍", "from": "眼", "to": "巖", "after": "也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 1067.95, "pos": 3, "before": "老師龍", "from": "眼", "to": "巖", "after": "的這一塊", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
 {"start": 1097.39, "pos": 3, "before": "所以龍", "from": "眼", "to": "巖", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "龍眼→龍巖"}
@@ -37,6 +39,7 @@
 {"start": 1481.35, "pos": 7, "before": "個14年", "from": "級", "to": "期", "after": "的，", "source": "git:bc19257"}
 {"start": 1482.65, "pos": 4, "before": "假設你抓", "from": "MJ", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
 {"start": 1512.65, "pos": 5, "before": "以搞不好", "from": "MJ", "to": "Munger", "after": "是我們這", "source": "git:bc19257"}
+{"start": 1539.55, "pos": 30, "before": "厭的慣老", "from": "", "to": "闆", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：「慣老」應為「慣老闆」，對照聽寫明確為「慣老闆」。"}
 {"start": 1590.19, "pos": 1, "before": "那", "from": "MJ", "to": "Munger", "after": "長大之後", "source": "git:bc19257"}
 {"start": 1992.9, "pos": 3, "before": "那不過", "from": "Neo", "to": "NIO", "after": "買進到現", "source": "git:bc19257"}
 {"start": 2005.06, "pos": 5, "before": "為我F跟", "from": "M", "to": "NIO", "after": "我都有配", "source": "git:bc19257"}
@@ -45,8 +48,10 @@
 {"start": 2144.48, "pos": 4, "before": "他說想跟", "from": "挨", "to": "癌", "after": "大討個祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2151.54, "pos": 3, "before": "也希望", "from": "挨", "to": "癌", "after": "大生活順", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2154.78, "pos": 2, "before": "然後", "from": "秋口", "to": "Choco", "after": "持續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2217.24, "pos": 4, "before": "然後你去", "from": "補給", "to": "排", "after": "他，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論「排富」政策，對照聽寫亦為「排他」，「補給他」明顯誤聽。"}
 {"start": 2303.1, "pos": 2, "before": "掛號", "from": "難", "to": "南", "after": "電，", "source": "git:bc19257"}
 {"start": 2303.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號南電，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2478.2, "pos": 2, "before": "謝謝", "from": "諸位，", "to": "主委，感謝這個 weird weather，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去換行單行還原"}
 {"start": 2489.26, "pos": 3, "before": "就超級", "from": "肥累", "to": "匪類", "after": "的操作，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
 {"start": 2509.26, "pos": 0, "before": "", "from": "1P142", "to": "EP142", "after": ",", "source": "git:bc19257"}
 {"start": 2556.01, "pos": 6, "before": "丟一個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

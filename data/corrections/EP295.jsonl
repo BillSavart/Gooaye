@@ -1,5 +1,10 @@
 {"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾", "to": "耳", "after": "力度生贊", "source": "git:bc19257"}
 {"start": 0.0, "pos": 22, "before": "拜耳力度", "from": "生", "to": "伸", "after": "贊助。", "source": "git:bc19257"}
+{"start": 64.08, "pos": 13, "before": "不用怕，", "from": "諸位", "to": "主委", "after": "特別跟廠", "source": "dual_asr:breeze25+qwen4+audit", "note": "主委且敲好非敲號"}
+{"start": 64.08, "pos": 21, "before": "跟廠商敲", "from": "號", "to": "好", "after": "，優惠延", "source": "dual_asr:breeze25+qwen4+audit", "note": "主委且敲好非敲號"}
+{"start": 64.08, "pos": 34, "before": "15，點", "from": "點解免書", "to": "連結免輸", "after": "碼，繼續", "source": "dual_asr:breeze25+qwen4+audit", "note": "廣告常用語「點連結免輸碼」，兩邊聽寫比對可確認。"}
+{"start": 379.54, "pos": 0, "before": "", "from": "聽歌", "to": "嚴格", "after": "上來說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「聽歌」為誤聽，原音應為「嚴格」，與上下文語意一致。"}
+{"start": 523.85, "pos": 8, "before": "以為大家", "from": "", "to": "帶來", "after": "一些祝福", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「帶來」，對照聽寫確認原音有此詞。"}
 {"start": 589.23, "pos": 0, "before": "", "from": "利權", "to": "幣圈", "after": "的前三大", "source": "git:bc19257"}
 {"start": 760.47, "pos": 4, "before": "公司叫做", "from": "Elementa", "to": "Alameda", "after": " Res", "source": "git:bc19257"}
 {"start": 760.47, "pos": 24, "before": "，那這個", "from": "Elementa", "to": "Alameda", "after": " Res", "source": "git:bc19257"}
@@ -10,31 +15,48 @@
 {"start": 992.91, "pos": 0, "before": "", "from": "LFTT", "to": "FTT", "after": "，就是我", "source": "git:bc19257"}
 {"start": 1208.02, "pos": 2, "before": "在幣", "from": "券", "to": "圈", "after": "裡面很常", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}
 {"start": 1292.56, "pos": 46, "before": "Buy跟", "from": "Code", "to": "Call", "after": "遠期了，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1355.1, "pos": 4, "before": "可能外界", "from": "家", "to": "現在", "after": "在傳說他", "source": "dual_asr:breeze25+qwen4+audit", "note": "「外界家」明顯聽錯，對照聽寫為「外界現在」；「他的」指 FTX 市值，應為「它的」。"}
+{"start": 1355.1, "pos": 9, "before": "在在傳說", "from": "他", "to": "它", "after": "的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「外界家」明顯聽錯，對照聽寫為「外界現在」；「他的」指 FTX 市值，應為「它的」。"}
+{"start": 1361.44, "pos": 15, "before": "之中這個", "from": "Elemeta", "to": "Alameda", "after": " Res", "source": "dual_asr:breeze25+qwen4+audit", "note": "公司名拼錯，應為 Alameda Research。"}
 {"start": 1365.88, "pos": 2, "before": "去做", "from": "肇事", "to": "造市", "after": "商賺到的", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
+{"start": 1391.66, "pos": 25, "before": "寫給股東", "from": "心", "to": "信的東西", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「股東心」為漏字誤聽，對照聽寫明確為「股東信的東西」，且後文語意銜接需要此處補齊。"}
 {"start": 1485.88, "pos": 7, "before": "雖然說股", "from": "權", "to": "圈", "after": "的風險應", "source": "git:bc19257"}
 {"start": 1548.36, "pos": 7, "before": "票都放在", "from": "吉", "to": "集", "after": "保", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
 {"start": 1554.54, "pos": 16, "before": "的股票在", "from": "吉", "to": "集", "after": "保就會被", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
 {"start": 1568.52, "pos": 12, "before": "東西比幣", "from": "權", "to": "圈", "after": "安全很多", "source": "qwen:qwen/qwen3.8-27b", "note": "幣權→幣圈"}
+{"start": 1576.42, "pos": 4, "before": "好那這期", "from": "影片", "to": "節目", "after": "到這邊，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這期節目」，Podcast 常用語，「影片」明顯誤聽。"}
 {"start": 1615.08, "pos": 1, "before": "嗨", "from": "愛", "to": "癌", "after": "大想請教", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1633.68, "pos": 6, "before": "啤酒後遛", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1734.49, "pos": 0, "before": "", "from": "圈子", "to": "全職", "after": "仔或是花", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確指出此處應為「全職仔」（全職投資人），現行逐字稿誤聽為「圈子仔」，對照聽寫亦確認為「全職仔」。"}
 {"start": 1772.6, "pos": 6, "before": "最後祝福", "from": "來", "to": "癌", "after": "大，欣賞", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1822.34, "pos": 6, "before": "也不會用", "from": "古來", "to": "股癌", "after": "的角度去", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1856.34, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1864.32, "pos": 34, "before": "上千倍的", "from": "愛", "to": "癌", "after": "大青睞", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1869.56, "pos": 1, "before": "從", "from": "千", "to": "前", "after": "年進入股", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「從前年」，語意更合理（前年進股市→今年回吐）"}
+{"start": 1869.56, "pos": 22, "before": "年全部回", "from": "土", "to": "吐", "after": "還倒賠，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「回吐」為股市用語，對照聽寫一致"}
 {"start": 1875.66, "pos": 8, "before": "思考退休", "from": "賬", "to": "帳", "after": "戶的執行", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1887.46, "pos": 16, "before": "以讓退休", "from": "賬", "to": "帳", "after": "戶呈現穩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1890.72, "pos": 20, "before": "園再麻煩", "from": "愛", "to": "癌", "after": "大解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1894.36, "pos": 3, "before": "那現在", "from": "愛", "to": "癌", "after": "大無事分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1894.36, "pos": 11, "before": "分享，做", "from": "愛", "to": "癌", "after": "大成為首", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1898.3, "pos": 1, "before": "那", "from": "VO", "to": "VOO", "after": "就是50", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
+{"start": 2070.96, "pos": 5, "before": "櫃標籤，", "from": "中", "to": "還有Tag Chip，終", "after": "端的", "source": "dual_asr:breeze25+qwen4+audit", "note": "補Tag Chip並修終端"}
+{"start": 2074.24, "pos": 11, "before": "面的一個", "from": "最終", "to": "追蹤", "after": "晶片，所", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為追蹤晶片去重複"}
 {"start": 2076.64, "pos": 31, "before": "只會想到", "from": "源泰", "to": "元太", "after": "", "source": "git:bc19257"}
 {"start": 2080.52, "pos": 1, "before": "那", "from": "源泰", "to": "元太", "after": "的問題就", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
+{"start": 2143.12, "pos": 20, "before": "天買進這", "from": "波", "to": "個部位", "after": "最多會賠", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「這個部位我最多會賠多少」，語意上指進場前已知該部位最大虧損金額；「這波」在此脈絡不通。"}
 {"start": 2229.9, "pos": 7, "before": "星真的在", "from": "32", "to": "3奈米、2", "after": "奈米超車", "source": "git:bc19257"}
 {"start": 2229.9, "pos": 21, "before": "話，這樣", "from": "臺", "to": "台", "after": "積還要玩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2320.06, "pos": 0, "before": "", "from": "", "to": "我覺得", "after": "那個也沒", "source": "dual_asr:breeze25+qwen4+audit", "note": "「太弱留強」在此語境明顯是「太大的威脅」的誤聽；補回「我覺得」。"}
+{"start": 2320.06, "pos": 17, "before": "電造成太", "from": "弱留強", "to": "大的威脅", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「太弱留強」在此語境明顯是「太大的威脅」的誤聽；補回「我覺得」。"}
+{"start": 2350.16, "pos": 8, "before": "力來證明", "from": "那", "to": "", "after": "真的有這", "source": "dual_asr:breeze25+qwen4+audit", "note": "「機器」明顯聽錯，對照聽寫為「跡象」且上下文吻合；同時補回漏聽的「的話」。"}
+{"start": 2350.16, "pos": 16, "before": "樣的一個", "from": "機器", "to": "跡象的話", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「機器」明顯聽錯，對照聽寫為「跡象」且上下文吻合；同時補回漏聽的「的話」。"}
 {"start": 2367.52, "pos": 16, "before": "運作就像", "from": "P2LINK", "to": "Peter Lynch", "after": "講就算你", "source": "git:bc19257"}
 {"start": 2399.96, "pos": 12, "before": "五星推推", "from": "來", "to": "癌", "after": "大鳥想請", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2409.58, "pos": 2, "before": "投資", "from": "家", "to": "這樣的", "after": "公司只能", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「這樣」，對照聽寫明確為「投資這樣的公司」。"}
 {"start": 2419.94, "pos": 2, "before": "啃起", "from": "來", "to": "癌", "after": "大姐或做", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2419.94, "pos": 7, "before": "大姐或做", "from": "來", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2620.14, "pos": 10, "before": "麼自我取", "from": "難", "to": "暖殺小", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "撒嬌實為殺小誤聽"}
 {"start": 2685.82, "pos": 3, "before": "想詢問", "from": "愛", "to": "癌", "after": "大目前的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2747.36, "pos": 12, "before": "在然後邀", "from": "愛", "to": "癌", "after": "大陸黨你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2819.52, "pos": 4, "before": "定期定額", "from": "050", "to": "0050", "after": "那只不過", "source": "git:bc19257"}

@@ -3,9 +3,12 @@
 {"start": 573.87, "pos": 2, "before": "他從", "from": "肇事", "to": "造市", "after": "商這邊抽", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 577.55, "pos": 4, "before": "然後你的", "from": "肇事", "to": "造市", "after": "商，", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 804.17, "pos": 6, "before": "說就是像", "from": "Virtual", "to": "Virtu Financial", "after": "或是Ci", "source": "git:bc19257"}
+{"start": 806.77, "pos": 3, "before": "這種高", "from": "評", "to": "頻", "after": "交易公司", "source": "dual_asr:breeze25+qwen4+audit", "note": "「高頻交易」為 High-Frequency Trading 的標準譯名，現行逐字稿誤聽為「高評」。"}
 {"start": 1191.42, "pos": 3, "before": "你去看", "from": "Mula", "to": "Miula", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1263.08, "pos": 3, "before": "比方說", "from": "Ratian", "to": "Raytheon", "after": " Tec", "source": "git:bc19257"}
 {"start": 1559.25, "pos": 7, "before": "大家聊完", "from": "奇蹟", "to": "啟碁", "after": "科技，", "source": "git:bc19257"}
+{"start": 1780.31, "pos": 2, "before": "其實", "from": "它", "to": "現在", "after": "各國就跟", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「現在」而非「它」，且語意上「現在各國」更合理"}
+{"start": 1781.25, "pos": 9, "before": "針打上癮", "from": "，", "to": "一樣，每天都", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補逗號順接下段"}
 {"start": 1829.19, "pos": 10, "before": "那邊看到", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1844.73, "pos": 2, "before": "謝謝", "from": "骨牌", "to": "股癌", "after": "做了這個", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1848.45, "pos": 6, "before": "繼續跟著", "from": "骨牌", "to": "股癌", "after": "大債，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
@@ -19,11 +22,13 @@
 {"start": 2018.31, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2028.51, "pos": 3, "before": "先感謝", "from": "AIDA", "to": "癌大", "after": "的開支，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2037.71, "pos": 0, "before": "", "from": "建亞", "to": "尖牙", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "建亞→尖牙; 建亞股→尖牙股"}
+{"start": 2160.61, "pos": 14, "before": "鏈他很多", "from": "", "to": "時候", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「很多時候它告訴你說」，現行逐字稿漏掉「時候」。"}
 {"start": 2166.41, "pos": 13, "before": "面的這個", "from": "升", "to": "聲", "after": "學元件啊", "source": "git:bc19257"}
 {"start": 2242.83, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "的看法是", "source": "git:bc19257"}
 {"start": 2274.4, "pos": 3, "before": "所謂的", "from": "閃過", "to": "散戶", "after": "投資人可", "source": "git:bc19257"}
 {"start": 2309.08, "pos": 1, "before": "追", "from": "來", "to": "癌", "after": "大一段時", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2341.12, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "愛你。", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2425.4, "pos": 0, "before": "", "from": "那是風險", "to": "有時候你會賽到，有時候你運氣很", "after": "不好，", "source": "dual_asr:breeze25+qwen4+audit", "note": "台灣俗語賽到非曬到"}
 {"start": 2449.94, "pos": 3, "before": "默默聽", "from": "古來", "to": "股癌", "after": "一段時間", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2458.0, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2458.56, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

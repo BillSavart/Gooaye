@@ -1,5 +1,6 @@
 {"start": 12.79, "pos": 8, "before": "士更發明", "from": "瞭", "to": "了", "after": "全球第一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 63.87, "pos": 6, "before": "就是我們", "from": "國外", "to": "股癌", "after": "的專屬折", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 187.57, "pos": 14, "before": "小的地方", "from": "就", "to": "一定會", "after": "崩潰，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「一定會」，現行逐字稿漏字。"}
 {"start": 191.75, "pos": 1, "before": "說", "from": "乾", "to": "幹", "after": "你今天花", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 360.59, "pos": 3, "before": "想要解", "from": "職", "to": "質", "after": "，", "source": "git:bc19257"}
 {"start": 361.27, "pos": 7, "before": "不給我解", "from": "職", "to": "質", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "解職→解質"}
@@ -10,6 +11,7 @@
 {"start": 1128.51, "pos": 1, "before": "像", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 1234.39, "pos": 3, "before": "蠻多家", "from": "髮", "to": "法", "after": "人以及台", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1319.01, "pos": 10, "before": "到更多的", "from": "WiFi", "to": "wafer", "after": "這樣，", "source": "git:bc19257"}
+{"start": 1425.39, "pos": 14, "before": "保守去看", "from": "Data", "to": "待它", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「看Data」為聽錯，對照聽寫及上下文語意均為「看待它」。"}
 {"start": 1632.53, "pos": 7, "before": "無情辣定", "from": "毛", "to": "錨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨; 定毛，→定錨，"}
 {"start": 1655.43, "pos": 7, "before": "的這個定", "from": "毛", "to": "錨", "after": "跟毛大，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
 {"start": 1657.55, "pos": 3, "before": "就是定", "from": "毛", "to": "錨", "after": "的財經水", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
@@ -23,6 +25,9 @@
 {"start": 1991.67, "pos": 13, "before": "買了9張", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2011.05, "pos": 11, "before": "個人不是", "from": "在意", "to": "債", "after": "的信奉者", "source": "git:bc19257"}
 {"start": 2013.29, "pos": 9, "before": "去挑戰股", "from": "災", "to": "債", "after": "配置這件", "source": "git:bc19257"}
+{"start": 2100.19, "pos": 2, "before": "就是", "from": "cue", "to": "call", "after": "的還算O", "source": "dual_asr:breeze25+qwen4+audit", "note": "股市語境下為 call（進出/叫單），非 cue"}
+{"start": 2101.75, "pos": 0, "before": "", "from": "但", "to": "當然", "after": "也不是要", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，cue→call；「但」對照聽寫為「當然」"}
+{"start": 2101.75, "pos": 6, "before": "也不是要", "from": "cue", "to": "call", "after": "大家這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，cue→call；「但」對照聽寫為「當然」"}
 {"start": 2184.62, "pos": 10, "before": "是有人肥", "from": "瘦子", "to": "手指", "after": "或什麼，", "source": "git:bc19257"}
 {"start": 2191.1, "pos": 0, "before": "", "from": "線軌", "to": "現股", "after": "還是會留", "source": "git:bc19257"}
 {"start": 2244.3, "pos": 4, "before": "那想請教", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -32,4 +37,9 @@
 {"start": 2476.5, "pos": 1, "before": "那", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2519.28, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2577.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號英文沒", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2626.16, "pos": 3, "before": "我覺得", "from": "他", "to": "它", "after": "是可以供", "source": "dual_asr:breeze25+qwen4+audit", "note": "「供應」語意不通；對照聽寫為「共存」，上下文指ETF與個股可以並行不悖。"}
+{"start": 2626.16, "pos": 7, "before": "它是可以", "from": "供應", "to": "共存的", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「供應」語意不通；對照聽寫為「共存」，上下文指ETF與個股可以並行不悖。"}
+{"start": 2627.64, "pos": 11, "before": "說你是開", "from": "著", "to": "始", "after": "在丟ET", "source": "dual_asr:breeze25+qwen4+audit", "note": "「開著」語意不通；對照聽寫為「開始」，符合上下文語境。"}
+{"start": 2651.88, "pos": 2, "before": "這個", "from": "花", "to": "華爾", "after": "街日報或", "source": "dual_asr:breeze25+qwen4+audit", "note": "「花街日報」為「華爾街日報」（Wall Street Journal）之誤聽。"}
 {"start": 2659.52, "pos": 10, "before": "關鍵意見", "from": "理想", "to": "領袖", "after": "要講什麼", "source": "git:bc19257"}
+{"start": 2668.14, "pos": 13, "before": "erg跟", "from": "Wood", "to": "Wall", "after": " Str", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Wood」為「Wall」的誤聽，對照聽寫明確標注 Wall Street Journal。"}

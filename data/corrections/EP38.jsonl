@@ -25,6 +25,7 @@
 {"start": 1596.36, "pos": 8, "before": "對豆漿本", "from": "能", "to": "人", "after": "造成一些", "source": "git:bc19257"}
 {"start": 1733.88, "pos": 3, "before": "知道股", "from": "來", "to": "癌", "after": "大只有2", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1742.48, "pos": 5, "before": "了請問股", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1742.48, "pos": 1, "before": "想", "from": "了", "to": "", "after": "請問股癌", "source": "dual_asr:breeze25+qwen4+audit", "note": "「想了」為前句殘留幻覺，對照聽寫此處僅為「想請問」。"}
 {"start": 1788.54, "pos": 8, "before": "過他的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1790.32, "pos": 9, "before": "對不丟對", "from": "賬", "to": "帳", "after": "單的，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1792.72, "pos": 4, "before": "但他丟對", "from": "賬", "to": "帳", "after": "單給我，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

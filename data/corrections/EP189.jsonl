@@ -4,10 +4,15 @@
 {"start": 264.14, "pos": 70, "before": "，可能大", "from": "全職", "to": "權值", "after": "股是沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值; 新櫃→興櫃"}
 {"start": 635.57, "pos": 6, "before": "來說可能", "from": "MCU", "to": "MU", "after": "的盤不好", "source": "llm:qwen/qwen3.8-27b", "note": "MCU→MU (company)"}
 {"start": 637.17, "pos": 4, "before": "就是晚上", "from": "MCU", "to": "MU", "after": "的盤不好", "source": "llm:qwen/qwen3.8-27b", "note": "MCU→MU (company)"}
+{"start": 682.35, "pos": 0, "before": "", "from": "據理", "to": "舉例", "after": "來說當肥", "source": "dual_asr:breeze25+qwen4+audit", "note": "修舉例保留肥手指"}
 {"start": 1976.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1976.74, "pos": 4, "before": "想請問像", "from": "愛", "to": "癌", "after": "大這樣海", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2116.76, "pos": 0, "before": "", "from": "好繼續", "to": "舉例", "after": "來說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「舉例來說」，語音相近且上下文（接著舉NVIDIA例子）更合理"}
 {"start": 2291.04, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號例如2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2427.14, "pos": 3, "before": "因為有", "from": "所謂", "to": "時候會", "after": "聰明反被", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「因為有時候會」，語意更通順且語音吻合；現行逐字稿「有所謂」明顯聽錯。"}
 {"start": 2438.88, "pos": 11, "before": "城市交易", "from": "臺紙", "to": "台指", "after": "期貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 2449.82, "pos": 2, "before": "聽完", "from": "AIDA", "to": "癌大", "after": "的投資理", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2460.1, "pos": 2, "before": "請教", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2662.34, "pos": 5, "before": "到今天我", "from": "賬", "to": "帳", "after": "戶目前已", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2866.68, "pos": 6, "before": "美股大盤", "from": "大概", "to": "才", "after": "20幾%", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「才 20 幾% 啦」，語意上「才」強調僅20幾%，比「大概」更合理。"}
+{"start": 2866.68, "pos": 11, "before": "20幾%", "from": "了", "to": "啦", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「才 20 幾% 啦」，語意上「才」強調僅20幾%，比「大概」更合理。"}

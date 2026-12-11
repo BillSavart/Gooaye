@@ -4,6 +4,7 @@
 {"start": 104.98, "pos": 33, "before": "些競技人", "from": "帶", "to": "代", "after": "工廠，他", "source": "qwen:qwen/qwen3.8-27b", "note": "帶工廠→代工廠"}
 {"start": 146.38, "pos": 17, "before": "業，在硬", "from": "件", "to": "體", "after": "、在設計", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 179.36, "pos": 11, "before": "其實在硬", "from": "件", "to": "體", "after": "施工這邊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 463.56, "pos": 9, "before": "開始聽到", "from": "的時候", "to": "說", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "去重複後段僅修聽到說"}
 {"start": 564.86, "pos": 5, "before": "後還有當", "from": "通", "to": "沖", "after": "犬，", "source": "review", "note": "tier1b: friend nickname"}
 {"start": 657.32, "pos": 9, "before": "什麼尖牙", "from": "骨", "to": "股", "after": "這些東西", "source": "qwen:qwen/qwen3.8-27b", "note": "尖牙骨→尖牙股"}
 {"start": 1078.24, "pos": 0, "before": "", "from": "Dates of Supply,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -22,8 +23,10 @@
 {"start": 2139.14, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我最近", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2139.14, "pos": 7, "before": "最近生日", "from": "掛", "to": "括", "after": "號17號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2143.74, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2148.79, "pos": 0, "before": "", "from": "該你啊歐陰", "to": "幹你娘all in", "after": "啦，", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為幹你娘all in啦"}
 {"start": 2274.99, "pos": 1, "before": "就", "from": "臺博", "to": "塔雷伯", "after": "槓鈴理論", "source": "qwen:qwen/qwen3.8-27b", "note": "臺博→塔雷伯"}
 {"start": 2291.99, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大心態矯", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2293.15, "pos": 4, "before": "我把好奇", "from": "挨", "to": "癌", "after": "大是否有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2306.25, "pos": 3, "before": "很喜歡", "from": "挨", "to": "癌", "after": "大的心路", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2310.33, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大投資一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2546.93, "pos": 0, "before": "", "from": "Gi", "to": "舉例來", "after": "說你目前", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Gi說」為幻覺，對照聽寫明確為「舉例來說」，語意通順且與上下文一致。"}

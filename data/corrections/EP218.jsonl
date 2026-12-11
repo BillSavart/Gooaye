@@ -1,9 +1,12 @@
+{"start": 264.06, "pos": 12, "before": "後，她就", "from": "點頭", "to": "會回來跟你討論你跟她講的東西", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿「她就點頭」語意不通（前面已說點頭），對照聽寫還原為「她就會回來跟你討論你跟她講的東西」，與上下文邏輯一致：先表達想法→老婆氣消後會回來討論。"}
+{"start": 286.02, "pos": 4, "before": "還是綠扁", "from": "嗎", "to": "帽", "after": "，還是什", "source": "dual_asr:breeze25+qwen4+audit", "note": "「綠扁帽」為美國陸軍特種部隊（Green Berets）的中文譯名，現行逐字稿誤將「帽」聽為「嗎」。對照聽寫亦為「綠匾」（同音），可確認原音為「綠扁帽」。"}
 {"start": 445.6, "pos": 7, "before": "你更聰明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1029.4, "pos": 2, "before": "一些", "from": "中", "to": "終", "after": "端商品開", "source": "git:bc19257"}
 {"start": 1116.79, "pos": 4, "before": "不然說馬", "from": "斯", "to": "士", "after": "基，", "source": "qwen:qwen/qwen3.8-27b", "note": "馬斯基→馬士基"}
 {"start": 1196.85, "pos": 3, "before": "雖然馬", "from": "斯", "to": "士", "after": "基跟你講", "source": "qwen:qwen/qwen3.8-27b", "note": "馬斯基→馬士基"}
 {"start": 1205.96, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "沒有買航", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1244.52, "pos": 1, "before": "馬", "from": "斯", "to": "士", "after": "基跟你講", "source": "git:bc19257"}
+{"start": 1292.33, "pos": 7, "before": "講羊毛出", "from": "來涼", "to": "在羊身上啦", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「羊毛出來涼」為明顯聽錯，成語及對照聽寫均確認原音為「羊毛出在羊身上」。"}
 {"start": 1633.53, "pos": 0, "before": "", "from": "稱收", "to": "成熟", "after": "製程越來", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
 {"start": 1641.41, "pos": 2, "before": "因為", "from": "稱收", "to": "成熟", "after": "製程跟聯", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
 {"start": 1653.05, "pos": 10, "before": "講了這個", "from": "稱收", "to": "成熟", "after": "製程，", "source": "git:bc19257"}
@@ -27,12 +30,14 @@
 {"start": 2449.22, "pos": 10, "before": "是中環跟", "from": "萊", "to": "錸", "after": "德是熱門", "source": "qwen:qwen/qwen3.8-27b", "note": "萊德→錸德"}
 {"start": 2461.61, "pos": 2, "before": "台股", "from": "2022年", "to": " 2020 年無腦噴", "after": "，", "source": "git:bc19257"}
 {"start": 2462.35, "pos": 0, "before": "", "from": "20", "to": "2020-2021 年", "after": "無腦噴，", "source": "git:bc19257"}
+{"start": 2462.35, "pos": 0, "before": "", "from": "2020-2021 年無腦噴，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處僅有一句「臺股2020無腦噴」，現行逐字稿將同一句重複出現兩次（2461.61與2462.35），第二筆為幻覺重複，應刪除。"}
 {"start": 2515.21, "pos": 2, "before": "中環", "from": "跟萊", "to": " 、錸", "after": "德是熱門", "source": "git:bc19257"}
 {"start": 2517.61, "pos": 3, "before": "中環跟", "from": "萊", "to": "錸", "after": "德在炒冷", "source": "qwen:qwen/qwen3.8-27b", "note": "萊德→錸德"}
 {"start": 2529.94, "pos": 7, "before": "中環還是", "from": "萊", "to": "錸", "after": "德，", "source": "qwen:qwen/qwen3.8-27b", "note": "萊德→錸德"}
 {"start": 2596.92, "pos": 3, "before": "他說住", "from": "海", "to": "癌", "after": "大一家都", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2598.94, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大聲音常", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2613.42, "pos": 2, "before": "如果", "from": "海", "to": "癌", "after": "大太忙沒", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2668.1, "pos": 4, "before": "他說五星", "from": "主持", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "避與後段吹上重複"}
 {"start": 2675.08, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "繼續耍屌", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2679.42, "pos": 16, "before": "基材跟宏", "from": "傑", "to": "捷", "after": "科的後事", "source": "git:bc19257"}
 {"start": 2699.84, "pos": 8, "before": "基材跟宏", "from": "傑", "to": "捷", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 傑科，→捷科，; 宏傑科→宏捷科; 宏傑科，→宏捷科，"}
@@ -42,6 +47,7 @@
 {"start": 2712.61, "pos": 2, "before": "不是", "from": "利基", "to": "力積", "after": "電，", "source": "git:bc19257"}
 {"start": 2713.37, "pos": 1, "before": "是", "from": "利基", "to": "立積", "after": "，", "source": "git:bc19257"}
 {"start": 2743.61, "pos": 0, "before": "", "from": "資價", "to": "自駕", "after": "越來越多", "source": "git:bc19257"}
+{"start": 2776.03, "pos": 0, "before": "", "from": "據", "to": "舉例", "after": "來說像是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「據來說」為誤聽，對照聽寫明確為「舉例來說」，語意與上下文一致。"}
 {"start": 2794.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2810.13, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以跟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2818.69, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -1,9 +1,16 @@
 {"start": 4.26, "pos": 26, "before": "All ", "from": "Years", "to": "Ears", "after": " Eng", "source": "git:bc19257"}
+{"start": 214.52, "pos": 7, "before": "的CD ", "from": "PROJECT", "to": "PROJEKT", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "本集報告提及標的為 CD PROJEKT（電玩公司），現行逐字稿誤聽為 CD PROJECT。"}
 {"start": 400.12, "pos": 4, "before": "所以像是", "from": "OTGL", "to": "OTGLY", "after": "還在我帳", "source": "llm:qwen/qwen3.8-27b", "note": "OTGL→OTGLY (ticker)"}
+{"start": 596.53, "pos": 4, "before": "就是軟體", "from": "級", "to": "即", "after": "服務，訂", "source": "dual_asr:breeze25+qwen4+audit", "note": "「級」為錯字，Software as a Service 的標準中文翻譯是「即服務」。對照聽寫亦為「集」（同音），但正確用字應為「即」。"}
+{"start": 702.25, "pos": 5, "before": "後再透過", "from": "Star", "to": "Stock", "after": " Rep", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為庫藏股，原音應為 stock repurchase，Whisper 誤聽為 Star。"}
 {"start": 877.64, "pos": 2, "before": "就是", "from": "Tapper", "to": "Taper", "after": "結束，", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
 {"start": 978.8, "pos": 0, "before": "", "from": "IUT", "to": "RUT", "after": "的元素在", "source": "git:bc19257"}
 {"start": 987.02, "pos": 1, "before": "小", "from": "新", "to": "型", "after": "股在市場", "source": "qwen:qwen/qwen3.8-27b", "note": "小新股→小型股"}
+{"start": 1178.98, "pos": 0, "before": "", "from": "因為說", "to": "有時候", "after": "你的股價", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「有時候」，語意上「有时候你的股價超高可是市值小」才是合理的反例邏輯；「因為說」在此處文意不通。"}
 {"start": 1255.94, "pos": 0, "before": "", "from": "Moddy", "to": "Muddy", "after": " Wat", "source": "qwen:qwen/qwen3.8-27b", "note": "Moddy→Muddy"}
+{"start": 1322.02, "pos": 0, "before": "", "from": "Marty", "to": "Muddy", "after": " Wat", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確標註 Muddy Waters（渾水），對照聽寫亦為 Muddy Waters Research，現行逐字稿誤聽為 Marty。"}
+{"start": 1328.4, "pos": 9, "before": "啡並不是", "from": "Marty", "to": "Muddy", "after": " Wat", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，Muddy Waters Research 誤聽為 Marty。"}
+{"start": 1335.82, "pos": 2, "before": "只是", "from": "Marty", "to": "Muddy", "after": " Wat", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，第三處 Marty → Muddy。"}
 {"start": 1667.26, "pos": 4, "before": "然後再到", "from": "2027", "to": "2021", "after": "那個價格", "source": "git:bc19257"}
 {"start": 1853.04, "pos": 19, "before": "選擇大型", "from": "全職", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1861.66, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "這樣的方", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -12,6 +19,7 @@
 {"start": 1913.02, "pos": 13, "before": "一些大型", "from": "全職", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1921.32, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大寶貝，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1953.88, "pos": 9, "before": "可以透過", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2144.5, "pos": 12, "before": "只打這個", "from": "1 30%", "to": "三十分之一", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「1 30%」為 Whisper 將口語「三十分之一」誤拆為數字，對照聽寫明確為「三十分之一」。"}
 {"start": 2162.94, "pos": 6, "before": "注意不要", "from": "投送繳錢", "to": "頭重腳輕", "after": "，", "source": "git:bc19257"}
 {"start": 2164.16, "pos": 2, "before": "因為", "from": "投送繳錢", "to": "頭重腳輕", "after": "遇到反轉", "source": "git:bc19257"}
 {"start": 2197.8, "pos": 2, "before": "他說", "from": "挨大挨", "to": "癌大癌", "after": "大我老大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -26,4 +34,9 @@
 {"start": 2472.08, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號有試過", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2487.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前試", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2515.56, "pos": 2, "before": "以及", "from": "秋口", "to": "Choco", "after": "身體健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2554.08, "pos": 11, "before": "就是使用", "from": "LIP CODE", "to": "LEAP CALL", "after": "嘛，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為LEAP CALL非CODE"}
+{"start": 2576.02, "pos": 5, "before": "就買一個", "from": "LIP CODE", "to": "LEAP CALL", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論選擇權策略，\"LIP CODE\"與\"deep ITM\"語境不符；LEAP CALL為深度價內長期選擇權，符合前後文建議。"}
+{"start": 2577.02, "pos": 8, "before": "他假設有", "from": "LIP CODE", "to": "LEAP CALL", "after": "可以買的", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，此處應為LEAP CALL。"}
+{"start": 2579.04, "pos": 4, "before": "你就給他", "from": "摳", "to": "call", "after": "下去，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為\"給它 call 下去\"，此處call指買進看涨，非\"摳\"。"}
+{"start": 2864.64, "pos": 7, "before": "論你是用", "from": "LIPCALL", "to": "LEAP CALL", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為遠期LEAP CALL"}
 {"start": 2878.08, "pos": 10, "before": "選擇權的", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

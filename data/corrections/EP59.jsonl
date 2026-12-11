@@ -1,9 +1,15 @@
+{"start": 27.53, "pos": 27, "before": "然後很多", "from": "來", "to": "人還", "after": "跑出去見", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「然後很多人還跑出去見面的」，語意更通順合理。"}
+{"start": 27.53, "pos": 43, "before": "好就快點", "from": "建一建", "to": "見一見", "after": "配一配，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講群組約見面，「建一建」明顯聽錯，應為「見一見」。"}
 {"start": 176.29, "pos": 6, "before": "講說你是", "from": "骨牌", "to": "股癌", "after": "派來的。", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 259.74, "pos": 8, "before": "像沒有在", "from": "這個", "to": "自己的", "after": "節目講過", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「在自己的節目」，語意更合理（強調不是在本節目提過）。"}
+{"start": 325.88, "pos": 2, "before": "然後", "from": "巴鈺", "to": "八月", "after": "有一個B", "source": "dual_asr:breeze25+qwen4+audit", "note": "「巴鈺」為「八月」誤聽；「B.A. Eilish」為幻覺，原音是 Billie Eilish（歌手名），對照聽寫一致。"}
+{"start": 325.88, "pos": 7, "before": "月有一個", "from": "B.A.", "to": "Billie", "after": " Eil", "source": "dual_asr:breeze25+qwen4+audit", "note": "「巴鈺」為「八月」誤聽；「B.A. Eilish」為幻覺，原音是 Billie Eilish（歌手名），對照聽寫一致。"}
 {"start": 385.96, "pos": 11, "before": "D起飛的", "from": "翔", "to": "祥", "after": "碩，", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 388.06, "pos": 0, "before": "", "from": "翔", "to": "祥", "after": "碩我上一", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 399.14, "pos": 2, "before": "那像", "from": "翔", "to": "祥", "after": "碩啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 412.5, "pos": 2, "before": "南電", "from": "緊縮星星", "to": "景碩欣興", "after": "狂噴，", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 緊縮→景碩"}
 {"start": 501.13, "pos": 1, "before": "那", "from": "Room", "to": "Zoom", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Room→Zoom (company)"}
+{"start": 649.01, "pos": 0, "before": "", "from": "那我其實就是envy的意思啦，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "幻覺重複。對照聽寫此處為「西班牙文叫做 invidia」，與後文 649.53「西班牙文叫NVIDIA這樣」重疊，應刪除多餘的幻覺句。"}
 {"start": 1069.88, "pos": 11, "before": "麼是一張", "from": "飛彈", "to": "肥單", "after": "，", "source": "git:bc19257"}
 {"start": 1395.07, "pos": 5, "before": "以如果在", "from": "電影", "to": "疫情", "after": "裡面，", "source": "git:bc19257"}
 {"start": 1395.49, "pos": 1, "before": "再", "from": "居", "to": "繼續", "after": "這樣燒下", "source": "git:bc19257"}
@@ -13,6 +19,7 @@
 {"start": 1811.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好五", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1814.16, "pos": 4, "before": "可是感覺", "from": "挨", "to": "癌", "after": "大的人生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1912.32, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "是用什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2106.31, "pos": 10, "before": "是想給誰", "from": "人", "to": "惹", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「誰惹」為網路流行語用法（＝誰呀），對照聽寫一致確認原音為「惹」而非「人」。"}
 {"start": 2124.94, "pos": 8, "before": "的5G的", "from": "色評", "to": "射頻", "after": "原件股，", "source": "qwen:qwen/qwen3.8-27b", "note": "色評→射頻"}
 {"start": 2124.94, "pos": 10, "before": "G的射頻", "from": "原", "to": "元", "after": "件股，", "source": "qwen:qwen/qwen3.8-27b", "note": "射頻原件→射頻元件; 色評→射頻"}
 {"start": 2131.46, "pos": 5, "before": "後也買了", "from": "corvo", "to": "Qorvo", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "corvo→Qorvo"}

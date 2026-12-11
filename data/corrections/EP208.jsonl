@@ -57,6 +57,7 @@
 {"start": 2453.84, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2454.9, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2455.68, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2472.46, "pos": 6, "before": "我們可以", "from": "早", "to": "找", "after": "一集來跟", "source": "dual_asr:breeze25+qwen4+audit", "note": "「早一集」語意不通，上下文為「之後找時間聊」，對照聽寫亦為「找一集」。"}
 {"start": 2474.28, "pos": 6, "before": "得我對幣", "from": "券", "to": "圈", "after": "的東西下", "source": "qwen:qwen/qwen3.8-27b", "note": "幣券→幣圈"}
 {"start": 2509.88, "pos": 10, "before": "烏斯戴跟", "from": "纖維", "to": "銜尾", "after": "蛇，", "source": "git:bc19257"}
 {"start": 2546.9, "pos": 4, "before": "另外想問", "from": "秋口", "to": "Choco", "after": "容易掉毛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

@@ -1,3 +1,6 @@
+{"start": 5.02, "pos": 30, "before": "門製作無", "from": "缸", "to": "鋼", "after": "圈和機能", "source": "dual_asr:breeze25+qwen4+audit", "note": "「缸圈」為聽錯，正確應為「鋼圈」（underwire），對照聽寫亦確認原音為「鋼圈」。"}
+{"start": 356.58, "pos": 26, "before": "就是很硬", "from": "緊", "to": "頸", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "客家話硬頸非應景"}
+{"start": 384.78, "pos": 17, "before": "往上漲，", "from": "那當然他們都還是有機會再往上漲，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處僅出現一次「那當然他們都還是有機會再往上漲」，Whisper重複生成為幻覺句。"}
 {"start": 518.11, "pos": 14, "before": "有人貼對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 530.53, "pos": 3, "before": "所以裡", "from": "麵", "to": "面", "after": "人很多啦", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 569.27, "pos": 3, "before": "欸那個", "from": "矮", "to": "癌", "after": "大男子我", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
@@ -5,7 +8,9 @@
 {"start": 703.0, "pos": 1, "before": "那", "from": "萊", "to": "錸", "after": "德這檔呢", "source": "qwen:qwen/qwen3.8-27b", "note": "萊德→錸德"}
 {"start": 722.14, "pos": 4, "before": "買到現在", "from": "萊", "to": "錸", "after": "德5塊，", "source": "qwen:qwen/qwen3.8-27b", "note": "萊德→錸德"}
 {"start": 990.29, "pos": 4, "before": "數十個法", "from": "輪", "to": "人", "after": "股東和個", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 1130.59, "pos": 6, "before": "能沒收掉", "from": "50", "to": "超過10", "after": "%的部分", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「超過10%的部分」，現行逐字稿漏聽「超過10%的」，誤留前句殘影「50%」。"}
 {"start": 1191.46, "pos": 5, "before": "近一個就", "from": "遊", "to": "友", "after": "訊，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊訊→友訊"}
+{"start": 1633.76, "pos": 6, "before": "因為討厭", "from": "柳下", "to": "比方說", "after": "柯文哲，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「柳下」為誤聽，對照聽寫與上下文均為「比方說」。"}
 {"start": 1793.96, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你不偏頗", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你"}
 {"start": 1971.8, "pos": 14, "before": "十塊錢的", "from": "臺撥", "to": "台玻", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺撥→台玻"}
 {"start": 1974.6, "pos": 8, "before": "積電換成", "from": "臺撥", "to": "台玻", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺撥→台玻"}
@@ -26,4 +31,5 @@
 {"start": 2238.52, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "的回覆，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2399.42, "pos": 14, "before": "隻股票叫", "from": "和生", "to": "禾伸", "after": "堂，", "source": "qwen:qwen/qwen3.8-27b", "note": "和生堂→禾伸堂"}
 {"start": 2403.0, "pos": 0, "before": "", "from": "和生", "to": "禾伸", "after": "堂在20", "source": "qwen:qwen/qwen3.8-27b", "note": "和生堂→禾伸堂"}
+{"start": 2443.92, "pos": 2, "before": "這個", "from": "M他", "to": " Ann 她", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 'Ann'，現行逐字稿誤聽為 'M'"}
 {"start": 2464.76, "pos": 6, "before": "說第一本", "from": "一筆", "to": "益比", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "本一筆→本益比"}

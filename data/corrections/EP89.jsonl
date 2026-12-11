@@ -2,6 +2,7 @@
 {"start": 14.5, "pos": 38, "before": "績優股，", "from": "文", "to": "穩", "after": "賺不賠，", "source": "llm:qwen/qwen3.8-27b", "note": "機油股→績優股 (term); 文賺不賠→穩賺不賠 (term)"}
 {"start": 22.24, "pos": 7, "before": "你們這些", "from": "超", "to": "炒", "after": "股宅聽到", "source": "llm:qwen/qwen3.8-27b", "note": "超股宅→炒股宅 (term)"}
 {"start": 233.72, "pos": 19, "before": "食KY、", "from": "利豐", "to": "麗豐-KY", "after": "、鮮活果", "source": "git:bc19257"}
+{"start": 298.12, "pos": 16, "before": "在賺代工", "from": "材", "to": "財", "after": "嘛。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「材」為同音誤字，對照聽寫為「財」，語意為賺取代工之財"}
 {"start": 338.96, "pos": 11, "before": "打擊到的", "from": "利基", "to": "立積", "after": "，現在也", "source": "qwen:qwen/qwen3.8-27b", "note": "利基，→立積，"}
 {"start": 347.36, "pos": 6, "before": "家公司叫", "from": "金興", "to": "晶心", "after": "科。", "source": "git:bc19257"}
 {"start": 349.1, "pos": 1, "before": "那", "from": "金興", "to": "晶心", "after": "科呢，它", "source": "git:bc19257"}
@@ -9,8 +10,10 @@
 {"start": 373.46, "pos": 11, "before": "集有提到", "from": "金興", "to": "晶心", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "金興科→晶心科"}
 {"start": 375.38, "pos": 16, "before": "下那個東", "from": "戈", "to": "哥", "after": "筆記就大", "source": "llm:qwen/qwen3.8-27b", "note": "東戈→東哥 (term)"}
 {"start": 460.68, "pos": 12, "before": "候沒有買", "from": "Palaton", "to": "Peloton", "after": "？", "source": "git:bc19257"}
+{"start": 471.9, "pos": 13, "before": "ideo", "from": "", "to": " Communications", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "公司全名補複數s"}
 {"start": 559.67, "pos": 5, "before": "是那天台", "from": "數", "to": "塑", "after": "化大噴，", "source": "git:bc19257"}
 {"start": 895.29, "pos": 4, "before": "有點像是", "from": "MULA", "to": "Miula", "after": "不是有自", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula"}
+{"start": 904.89, "pos": 10, "before": "議一般菜", "from": "市場", "to": "雞", "after": "這樣做，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與詞彙提示均確認為「菜雞」（新手），非「菜市場」"}
 {"start": 1006.01, "pos": 7, "before": "你買大立", "from": "廣", "to": "光", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "大立廣→大立光"}
 {"start": 1169.42, "pos": 2, "before": "請問", "from": "組", "to": "主", "after": "委我該怎", "source": "git:bc19257"}
 {"start": 1169.42, "pos": 10, "before": "怎麼對付", "from": "博", "to": "脖", "after": "柱，", "source": "git:bc19257"}
@@ -28,6 +31,7 @@
 {"start": 1439.0, "pos": 7, "before": "很喜歡聽", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1440.62, "pos": 5, "before": "得喜滋滋", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1445.24, "pos": 2, "before": "聽聽", "from": "古埃", "to": "股癌", "after": "的想法，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1637.32, "pos": 4, "before": "像我老婆", "from": "的姑娘", "to": "跟我講", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「姑娘」在中文語境不合理，對照聽寫為「跟我講說」，且後文接「俄文罵人的話」語意通順。"}
 {"start": 1667.16, "pos": 6, "before": "有脖子的", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1671.78, "pos": 1, "before": "聽", "from": "Ida", "to": "癌大", "after": "節目半年", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1676.72, "pos": 2, "before": "謝謝", "from": "Ida", "to": "癌大", "after": "分享投資", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

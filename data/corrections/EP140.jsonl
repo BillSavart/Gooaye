@@ -5,8 +5,11 @@
 {"start": 147.84, "pos": 25, "before": "真的可以", "from": "手手手", "to": "守守守", "after": "到底這樣", "source": "review", "note": "tier1a: audio-verified cyrillic meltdown fix"}
 {"start": 922.27, "pos": 7, "before": "把你的對", "from": "賬", "to": "帳", "after": "單拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1079.97, "pos": 9, "before": "詠或是瑞", "from": "玉", "to": "昱", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
+{"start": 1163.97, "pos": 6, "before": "說我自己", "from": "以後再", "to": "也有在", "after": "幫忙做旅", "source": "dual_asr:breeze25+qwen4+audit", "note": "「以後再」應為「也有在」，對照聽寫明確顯示原音。"}
 {"start": 1213.55, "pos": 14, "before": "凌 恩智", "from": "普", "to": "浦", "after": " STM", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
+{"start": 1266.21, "pos": 7, "before": "一下這個", "from": "MOMI30", "to": "孟買30", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "MOMI30 為孟買30（Bombay/Mumbai Stock Exchange 30）之誤聽，對照聽寫確認為「孟買30」"}
 {"start": 1267.35, "pos": 7, "before": "看印度的", "from": "MICAP", "to": "Midcap", "after": "跟SMO", "source": "qwen:qwen/qwen3.8-27b", "note": "MICAP→Midcap"}
+{"start": 1267.35, "pos": 14, "before": "cap跟", "from": "SMOKAP", "to": "Small Cap", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "SMOKAP 為 Small Cap 之誤聽，對照聽寫確認為 small cap"}
 {"start": 1428.99, "pos": 0, "before": "", "from": "所以每個投資都會有你要承擔的負擔", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1574.17, "pos": 5, "before": "方說這個", "from": "花朔", "to": "華碩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "花朔→華碩"}
 {"start": 1582.75, "pos": 3, "before": "就是新", "from": "埔", "to": "普", "after": "旗下的小", "source": "qwen:qwen/qwen3.8-27b", "note": "新埔→新普"}
@@ -63,6 +66,7 @@
 {"start": 2196.11, "pos": 10, "before": "的這個瑞", "from": "玉", "to": "昱", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 2206.17, "pos": 1, "before": "瑞", "from": "玉", "to": "昱", "after": "是一家好", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 2211.37, "pos": 7, "before": "你有用瑞", "from": "玉", "to": "昱", "after": "的這個聲", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
+{"start": 2218.89, "pos": 8, "before": "腦的這個", "from": "升", "to": "聲", "after": "學晶片", "source": "dual_asr:breeze25+qwen4+audit", "note": "「升學」與上下文語意不通，對照聽寫為「聲學」，且前文剛提過瑞昱的「聲音的晶片」，語意一致。"}
 {"start": 2226.81, "pos": 3, "before": "確實瑞", "from": "玉", "to": "昱", "after": "會吃到", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 2230.89, "pos": 5, "before": "有講說瑞", "from": "玉", "to": "昱", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 2237.29, "pos": 3, "before": "但是瑞", "from": "玉", "to": "昱", "after": "其實一直", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}

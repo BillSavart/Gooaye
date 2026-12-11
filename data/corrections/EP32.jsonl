@@ -6,8 +6,11 @@
 {"start": 113.8, "pos": 6, "before": "把他的董", "from": "作給白", "to": "座給拔", "after": "了。", "source": "git:bc19257"}
 {"start": 177.34, "pos": 31, "before": "機，一個", "from": "flame forward", "to": "flamethrower", "after": "。", "source": "git:bc19257"}
 {"start": 204.88, "pos": 2, "before": "那他", "from": "台灣", "to": "討厭", "after": "空軍，那", "source": "git:bc19257"}
+{"start": 319.96, "pos": 23, "before": "泡泡戳掉", "from": "", "to": "，特斯拉從300反彈到800嘛，他等於自己拿一根針把它戳掉", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並修正等下為等於"}
 {"start": 736.82, "pos": 2, "before": "根據", "from": "Natural", "to": "Nature", "after": " Rev", "source": "git:bc19257"}
+{"start": 973.65, "pos": 2, "before": "以及", "from": "WFG", "to": "WHO", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「WFG」為幻覺輸出，對照聽寫此處語音即 WHO（世界衛生組織），與後文「大家最討厭的WHO合作」完全吻合。"}
 {"start": 1179.0, "pos": 8, "before": "聽我們的", "from": "古來", "to": "股癌", "after": "的人，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1293.25, "pos": 9, "before": "以為你是", "from": "求生萬", "to": "chosen one", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "求生萬實為chosen one"}
 {"start": 1449.09, "pos": 3, "before": "他現在", "from": "00672LK", "to": "00672L", "after": "買了沒？", "source": "git:bc19257"}
 {"start": 1462.45, "pos": 3, "before": "他是正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1463.35, "pos": 6, "before": "實不是正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
@@ -21,6 +24,7 @@
 {"start": 1568.88, "pos": 3, "before": "不用拿", "from": "廚師", "to": "除濕", "after": "機的水去", "source": "qwen:qwen/qwen3.8-27b", "note": "廚師機→除濕機"}
 {"start": 1784.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我是來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1797.93, "pos": 4, "before": "就上下交", "from": "鄉", "to": "相", "after": "賊啊，", "source": "llm:qwen/qwen3.8-27b", "note": "上下交鄉賊→上下交相賊 (term)"}
+{"start": 1852.58, "pos": 5, "before": "下面這個", "from": "830miv", "to": "830meme", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為 830meme，miv 明顯誤聽。"}
 {"start": 1855.14, "pos": 4, "before": "古萊大我", "from": "興建", "to": "新進", "after": "一家公司", "source": "git:bc19257"}
 {"start": 1928.14, "pos": 7, "before": "底什麼是", "from": "積極", "to": "基期", "after": "低？", "source": "git:bc19257"}
 {"start": 1929.88, "pos": 0, "before": "", "from": "積極", "to": "基期", "after": "低是一個", "source": "git:bc19257"}

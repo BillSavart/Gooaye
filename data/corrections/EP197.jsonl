@@ -1,3 +1,4 @@
+{"start": 50.38, "pos": 20, "before": "前這樣的", "from": "可能", "to": "高", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為「要求沒有以前那麼高」，對照聽寫亦為「高」，現行逐字稿「可能」明顯誤聽。"}
 {"start": 78.06, "pos": 34, "before": "中文數位", "from": "相機", "to": "版", "after": "，", "source": "git:bc19257"}
 {"start": 487.38, "pos": 2, "before": "就是", "from": "乾", "to": "幹", "after": "媽的早知", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 490.0, "pos": 4, "before": "早知道我", "from": "金財", "to": "今彩", "after": "539就", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
@@ -7,7 +8,9 @@
 {"start": 771.6, "pos": 8, "before": "人覺得用", "from": "臺紙", "to": "台指", "after": "期去避險", "source": "git:bc19257"}
 {"start": 992.84, "pos": 0, "before": "", "from": "SARS", "to": "SaaS", "after": "股飆翻掉", "source": "git:bc19257"}
 {"start": 993.94, "pos": 10, "before": "納斯達克", "from": "距今", "to": "巨鯨", "after": "事件先修", "source": "llm:qwen/qwen3.8-27b", "note": "距今→巨鯨 (term)"}
+{"start": 1073.66, "pos": 0, "before": "", "from": "我覺得", "to": "就像", "after": "航運股，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「就像航運股」，現行逐字稿漏聽了「就像」且誤將語意轉折詞改為「我覺得」。"}
 {"start": 1179.42, "pos": 4, "before": "所以其實", "from": "ARG", "to": "ARK", "after": "他整體表", "source": "git:bc19257"}
+{"start": 1340.74, "pos": 0, "before": "", "from": "", "to": "所以特斯拉上漲他", "after": "就必須要", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「所以特斯拉上漲」，現行逐字稿漏聽；前後文在討論特斯拉因風險控管需砍倉，補回語意更完整。"}
 {"start": 1579.33, "pos": 1, "before": "砍", "from": "先好", "to": "鮮花", "after": "，", "source": "git:bc19257"}
 {"start": 1579.75, "pos": 2, "before": "然後", "from": "他", "to": "去", "after": "補雜草，", "source": "git:bc19257"}
 {"start": 1647.23, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -29,7 +32,10 @@
 {"start": 2163.66, "pos": 7, "before": "就是原油", "from": "鎮餓", "to": "正2", "after": "自救會，", "source": "llm:qwen/qwen3.8-27b", "note": "原油鎮餓→原油正2 (term)"}
 {"start": 2240.68, "pos": 5, "before": "說我有買", "from": "回接", "to": "《灰階", "after": "思考，", "source": "git:bc19257"}
 {"start": 2240.68, "pos": 10, "before": "灰階思考", "from": "", "to": "》", "after": "，", "source": "git:bc19257"}
+{"start": 2426.11, "pos": 15, "before": "22的年", "from": "", "to": "營", "after": "收成長是", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：「年收成長」應為「年營收成長」，對照聽寫明確含「營」字。"}
 {"start": 2451.57, "pos": 19, "before": "在做這個", "from": "BNP票", "to": "BNPL", "after": "，", "source": "git:bc19257"}
 {"start": 2496.77, "pos": 4, "before": "但自從被", "from": "挨", "to": "癌", "after": "大態度矯", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2507.25, "pos": 5, "before": "望可以被", "from": "挨", "to": "癌", "after": "大罵一下", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2680.57, "pos": 0, "before": "", "from": "可否幫請大大幹一年啊，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "此句與前文 [2676.97] 完全相同，屬重複幻覺殘留。對照聽寫中該句僅出現一次（在「那可否幫請大大幹一鳥」之後才接「為什麼講話一直卡」），現行逐字稿在前文已"}
 {"start": 2685.15, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大祝福身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2736.52, "pos": 7, "before": "我們先聊", "from": "", "to": "到", "after": "這邊就這", "source": "dual_asr:breeze25+qwen4+audit", "note": "播客非影片補漏字到"}

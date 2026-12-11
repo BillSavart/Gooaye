@@ -7,16 +7,24 @@
 {"start": 93.64, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "這次的備", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 289.6, "pos": 108, "before": "忘錄I ", "from": "Back the", "to": "Beg to", "after": " Dif", "source": "git:bc19257"}
 {"start": 289.6, "pos": 128, "before": "你可以在", "from": "Octree", "to": "Oaktree", "after": " Cap", "source": "git:bc19257"}
+{"start": 349.56, "pos": 63, "before": "，我長期", "from": "後", "to": "hold", "after": "一定沒問", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認：「長期後」應為「長期hold」（口語常用）；「我覺得跟你講說」漏了「我就會」，原音為「我就會跟你講說」。"}
+{"start": 349.56, "pos": 74, "before": "問題，我", "from": "覺得", "to": "就會", "after": "跟你講說", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認：「長期後」應為「長期hold」（口語常用）；「我覺得跟你講說」漏了「我就會」，原音為「我就會跟你講說」。"}
+{"start": 402.64, "pos": 25, "before": "了，那網", "from": "費", "to": "飛", "after": "來講，他", "source": "dual_asr:breeze25+qwen4+audit", "note": "「網費」為「網飛」（Netflix）的誤聽，本集報告已標註 Netflix (網飛)。"}
+{"start": 402.64, "pos": 134, "before": "編進去人", "from": "傢", "to": "家", "after": "什麼價值", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修人傢為人家保留編進去"}
 {"start": 519.16, "pos": 34, "before": "973、", "from": "1974OPEX", "to": "1974 OPEC 石油危機", "after": "事件之後", "source": "git:bc19257"}
 {"start": 519.16, "pos": 175, "before": "些大型的", "from": "圈子", "to": "權值", "after": "股可以直", "source": "git:bc19257"}
+{"start": 519.16, "pos": 56, "before": "，標普跌", "from": "到", "to": "掉", "after": "47%，", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修跌到為跌掉保留原句"}
 {"start": 601.44, "pos": 9, "before": "是真正的", "from": "架頭", "to": "價投", "after": "大師，你", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 601.44, "pos": 23, "before": "一個垃圾", "from": "熱", "to": "冷", "after": "門股而已", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為「不要買熱門股→改買冷門股」的對比論述，且對照聽寫明確為「垃圾冷門股」。Whisper 將「冷門」誤聽為「熱門」。"}
 {"start": 655.52, "pos": 8, "before": "到現在，", "from": "Ultra", "to": "Oaktree", "after": " Cap", "source": "git:bc19257"}
 {"start": 921.3, "pos": 17, "before": "他有講到", "from": "Joe", "to": "Joel", "after": " Gre", "source": "git:bc19257"}
+{"start": 1072.56, "pos": 0, "before": "", "from": "然後GI", "to": "舉例來", "after": "說你怎麼", "source": "dual_asr:breeze25+qwen4+audit", "note": "「然後GI說」為幻覺，對照聽寫及上下文均為「舉例來說」。"}
 {"start": 1775.63, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1785.49, "pos": 2, "before": "聽了", "from": "Ida", "to": "癌大", "after": "的Fak", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1795.13, "pos": 3, "before": "很佩服", "from": "Ida", "to": "癌大", "after": "的能力跟", "source": "git:bc19257"}
 {"start": 1805.87, "pos": 4, "before": "所以都買", "from": "全職", "to": "權值", "after": "跟ETF", "source": "git:bc19257"}
 {"start": 2007.96, "pos": 13, "before": "或是大型", "from": "全資", "to": "權值", "after": "的一個E", "source": "git:bc19257"}
+{"start": 2300.96, "pos": 0, "before": "", "from": "我", "to": "她從小", "after": "就吃麥當", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏詞從小並修人稱"}
 {"start": 2450.44, "pos": 8, "before": "有機會當", "from": "趙", "to": "兆", "after": "華與古惑", "source": "git:bc19257"}
 {"start": 2450.44, "pos": 11, "before": "當兆華與", "from": "古", "to": "股", "after": "惑仔，", "source": "git:bc19257"}
 {"start": 2641.45, "pos": 5, "before": "時常發現", "from": "挨", "to": "癌", "after": "大說的是", "source": "git:bc19257"}

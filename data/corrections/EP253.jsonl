@@ -1,6 +1,7 @@
 {"start": 66.14, "pos": 17, "before": "的時候，", "from": "臺子企", "to": "台指期", "after": "業走勢真", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 76.0, "pos": 11, "before": "講說什麼", "from": "臺子", "to": "台指", "after": "有黑手的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 309.56, "pos": 24, "before": "er他是", "from": "Ducan", "to": "Duquesne", "after": "的首席投", "source": "git:bc19257"}
+{"start": 357.38, "pos": 0, "before": "", "from": "不", "to": "那也", "after": "是一回事", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意邏輯：前句說YouTube提升人類素質，接著說拿來看廢片娛樂「那也是」一回事（同一個平台的兩種用法），然後轉折到學習用途。若為「不是一回事」則語意不通。對照"}
 {"start": 473.2, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "做空，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 514.62, "pos": 6, "before": "一位就是", "from": "Ducane", "to": "Duquesne", "after": "的首席投", "source": "git:bc19257"}
 {"start": 685.04, "pos": 0, "before": "", "from": "Draken Mirror", "to": "Druckenmiller", "after": "的東西是", "source": "review", "note": "tier1c: Stanley Druckenmiller"}
@@ -31,6 +32,7 @@
 {"start": 1977.63, "pos": 9, "before": "問諾亞和", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1982.91, "pos": 2, "before": "還是", "from": "秋口", "to": "Choco", "after": "都閃諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1985.61, "pos": 8, "before": "位聽眾跟", "from": "愛", "to": "癌", "after": "大熬過這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2012.07, "pos": 0, "before": "", "from": "", "to": "其他工作那可能是差不多的，因為你覺得這東西走下坡的，", "after": "那你跳過", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示此處有漏句，補回「其他工作…走下坡的」讓語意完整。"}
 {"start": 2331.1, "pos": 5, "before": "有什麼回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 2363.4, "pos": 6, "before": "最後想請", "from": "來", "to": "癌", "after": "大家跟我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2439.31, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "對以太幣", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
@@ -44,3 +46,4 @@
 {"start": 2873.75, "pos": 2, "before": "想借", "from": "來", "to": "癌", "after": "大家的節", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2921.06, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 3000.66, "pos": 7, "before": "了一個烏", "from": "鴉", "to": "俄", "after": "戰爭之後", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 3019.36, "pos": 5, "before": "真的太難", "from": "想像", "to": "講了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「太難講了」，語意上「難講」比「難想像」更符合上下文（不確定會不會被裁員）。"}

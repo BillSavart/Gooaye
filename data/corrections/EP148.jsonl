@@ -1,9 +1,16 @@
+{"start": 48.88, "pos": 14, "before": "以買到這", "from": "臺", "to": "台", "after": "速度控制", "source": "dual_asr:breeze25+qwen4+audit", "note": "修幻覺避跨段重複"}
+{"start": 48.88, "pos": 17, "before": "這台速度", "from": "控制機。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "修幻覺避跨段重複"}
+{"start": 51.18, "pos": 27, "before": "，特別是", "from": "其他", "to": "現在", "after": "手機其實", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留段句修現在就是"}
+{"start": 51.18, "pos": 37, "before": "動不動一", "from": "臺就剩", "to": "台就是", "after": "三萬塊五", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留段句修現在就是"}
+{"start": 57.9, "pos": 18, "before": "到其他貴", "from": "深深", "to": "桑桑", "after": "手機的體", "source": "dual_asr:breeze25+qwen4+audit", "note": "「貴深深」應為「貴桑桑」（臺灣口語用法），對照聽寫同音可佐證。"}
+{"start": 279.2, "pos": 22, "before": "婆跟小孩", "from": "", "to": "造成什麼樣的傷害", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句保留「頭」"}
 {"start": 609.55, "pos": 9, "before": "略有它的", "from": "未", "to": "胃", "after": "納量，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 616.75, "pos": 7, "before": "策略是有", "from": "未", "to": "胃", "after": "納量的，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 622.51, "pos": 0, "before": "", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 644.97, "pos": 2, "before": "就是", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 780.18, "pos": 5, "before": "二個就是", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 782.7, "pos": 13, "before": "ath ", "from": "Palihapiti", "to": "Palihapitiya", "after": ",", "source": "review", "note": "tier1c: Chamath Palihapitiya"}
+{"start": 813.5, "pos": 7, "before": "有點那種", "from": "欺世", "to": "起死", "after": "回生的現", "source": "dual_asr:breeze25+qwen4+audit", "note": "「欺世回生」非詞彙，對照聽寫為「起死回生」，語意指 ARK 近期稍有回暖現象，完全吻合。"}
 {"start": 816.02, "pos": 7, "before": "覺得真的", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 836.04, "pos": 8, "before": "ath ", "from": "Palihapiti", "to": "Palihapitiya", "after": "他的SP", "source": "review", "note": "tier1c: Chamath Palihapitiya"}
 {"start": 1201.48, "pos": 6, "before": "自己的網", "from": "絡", "to": "路", "after": "上就有很", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

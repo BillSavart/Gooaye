@@ -11,10 +11,13 @@
 {"start": 1170.05, "pos": 14, "before": "是被強制", "from": "計", "to": "技", "after": "轉。", "source": "git:bc19257"}
 {"start": 1172.93, "pos": 5, "before": "後被強制", "from": "計", "to": "技", "after": "轉，被偷", "source": "git:bc19257"}
 {"start": 1276.17, "pos": 6, "before": "台灣的摩", "from": "臺子", "to": "台指", "after": "，也移去", "source": "git:bc19257"}
+{"start": 1432.23, "pos": 6, "before": "的主角是", "from": "Edwin", "to": "Edward", "after": " Nor", "source": "dual_asr:breeze25+qwen4+audit", "note": "Fight Club主角為Edward Norton（愛德華諾頓），非Edwin Norton。對照聽寫亦標註Edward Norton。"}
 {"start": 1440.09, "pos": 16, "before": "想到的是", "from": "Transporting", "to": "Trainspotting", "after": "。", "source": "git:bc19257"}
 {"start": 1443.83, "pos": 2, "before": "就是", "from": "拆", "to": "猜", "after": "火車。", "source": "git:bc19257"}
 {"start": 1445.53, "pos": 1, "before": "那", "from": "拆", "to": "猜", "after": "火車不知", "source": "git:bc19257"}
+{"start": 1764.68, "pos": 3, "before": "並定期", "from": "訂而", "to": "定額", "after": "購買。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「定期定額」是投資常用術語，對照聽寫亦為「定期訂額購買」，Whisper 誤將「額」聽為「而」。"}
 {"start": 1812.84, "pos": 0, "before": "", "from": "然後呢你就可以直接又很明確的去挑選你要的東西。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1819.98, "pos": 6, "before": "下面這個", "from": "2003TI", "to": "2003T癌", "after": "粉說。", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確指出「癌粉」為節目常用稱呼，Breeze 亦聽出「癌粉」；Whisper 誤將「癌」聽成「I」。"}
 {"start": 1824.26, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "在Tel", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1827.08, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "在Tel", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1827.08, "pos": 0, "before": "", "from": "癌大在Telegram上的回覆讓我出現。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -38,6 +41,7 @@
 {"start": 1962.42, "pos": 16, "before": "遛狗聽果", "from": "愛", "to": "癌", "after": "大大的節", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1965.92, "pos": 16, "before": "遛狗聽果", "from": "愛", "to": "癌", "after": "大大的節", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1965.92, "pos": 0, "before": "", "from": "他說發問前先講每次在路上遛狗聽果癌大大的節目。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1967.68, "pos": 0, "before": "", "from": "", "to": "都會不禁嘴角失守想大笑，", "after": "很怕路人", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為嘴角失守"}
 {"start": 1977.38, "pos": 0, "before": "", "from": "路", "to": "陸", "after": "商在馬來", "source": "llm:qwen/qwen3.8-27b", "note": "路商→陸商 (term)"}
 {"start": 1981.44, "pos": 0, "before": "", "from": "路", "to": "陸", "after": "商在馬來", "source": "llm:qwen/qwen3.8-27b", "note": "路商→陸商 (term)"}
 {"start": 1981.44, "pos": 0, "before": "", "from": "陸商在馬來西亞開發社區河濱高的復活場等等的。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}

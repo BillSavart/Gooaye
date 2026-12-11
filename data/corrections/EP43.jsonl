@@ -21,6 +21,8 @@
 {"start": 1075.59, "pos": 2, "before": "你排", "from": "壽星", "to": "受薪", "after": "階級很蠢", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 1133.06, "pos": 9, "before": "M觀點的", "from": "Mula", "to": "Miula", "after": "", "source": "git:bc19257"}
 {"start": 1135.48, "pos": 0, "before": "", "from": "Mula", "to": "Miula", "after": "在我們社", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 1143.46, "pos": 0, "before": "", "from": "只是拿", "to": "真的要", "after": "賺多就繳", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「真的要賺多就繳多」，語意更合理；「只是拿」明顯是同音誤聽。"}
+{"start": 1248.16, "pos": 3, "before": "但那種", "from": "細虐", "to": "戲謔", "after": "的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「細虐」為同音誤聽，前後文討論對政策戲謔迷因的態度，Breeze 亦辨識為「戲謔的」。"}
 {"start": 1321.29, "pos": 7, "before": "大對元大", "from": "0087又", "to": "00876 與 ", "after": "0086", "source": "git:bc19257"}
 {"start": 1321.29, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大對元大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1423.93, "pos": 7, "before": "聽百靈果", "from": "古埃", "to": "股癌", "after": "偶爾敏迪", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -29,9 +31,20 @@
 {"start": 1508.54, "pos": 5, "before": "說想請問", "from": "古埃", "to": "股癌", "after": "怎麼選標", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1519.94, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大最帥了", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1583.1, "pos": 3, "before": "請問股", "from": "挨", "to": "癌", "after": "大對於廣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1609.26, "pos": 2, "before": "下午", "from": "", "to": "他就", "after": "是連續第", "source": "dual_asr:breeze25+qwen4+audit", "note": "「跌舔的」為誤聽，對照聽寫明確為「跌停了好」；配合上下文（廣明被判賠、股價下跌），正確語意為「跌停了」。"}
+{"start": 1609.26, "pos": 11, "before": "第三天跌", "from": "舔的", "to": "停了", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「跌舔的」為誤聽，對照聽寫明確為「跌停了好」；配合上下文（廣明被判賠、股價下跌），正確語意為「跌停了」。"}
+{"start": 1646.44, "pos": 10, "before": "一個代工", "from": "宅", "to": "仔", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「代工宅」為誤聽，上下文與台語口語均指向「代工仔」（小角色之意）"}
 {"start": 1921.48, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "對於劍虎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 1921.48, "pos": 5, "before": "大對於劍", "from": "虎", "to": "湖", "after": "山飆起來", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於; 劍虎山→劍湖山"}
 {"start": 1924.22, "pos": 5, "before": "實不只劍", "from": "虎", "to": "湖", "after": "山", "source": "qwen:qwen/qwen3.8-27b", "note": "劍虎山→劍湖山"}
 {"start": 1925.3, "pos": 4, "before": "還有那燦", "from": "興", "to": "星", "after": "旅", "source": "qwen:qwen/qwen3.8-27b", "note": "燦興旅→燦星旅"}
+{"start": 1967.72, "pos": 2, "before": "我們", "from": "下層", "to": "現在什麼", "after": "最新的方", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下層」明顯誤辨，對照聽寫為「現在什麼」，語境為業務推銷最新方案。"}
 {"start": 2013.33, "pos": 3, "before": "支持果", "from": "愛", "to": "癌", "after": "大開遊戲", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2115.0, "pos": 3, "before": "那你去", "from": "的時候", "to": "了之後回來", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文語意為去國外念書後回來做不一樣的事，「時候」明顯聽錯"}
 {"start": 2228.31, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "大有機會", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2236.85, "pos": 5, "before": "是其中一", "from": "部分", "to": "本", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「其中一本」，指該書是天下放的好禮之一本，語意更通順合理。"}
+{"start": 2446.17, "pos": 0, "before": "", "from": "表現", "to": "標金", "after": "上又花了", "source": "dual_asr:breeze25+qwen4+audit", "note": "5G標金非標誌"}
+{"start": 2455.34, "pos": 2, "before": "所以", "from": "重", "to": "綜", "after": "上所述這", "source": "dual_asr:breeze25+qwen4+audit", "note": "「重上所述」明顯聽錯，應為成語「綜上所述」"}
+{"start": 2457.56, "pos": 6, "before": "外加剛剛", "from": "簽了", "to": "前面還有", "after": "一個QA", "source": "dual_asr:breeze25+qwen4+audit", "note": "「簽了一個QA」語意不通，對照聽寫顯示原音為「前面還有一個QA嘛」"}
+{"start": 2457.56, "pos": 12, "before": "還有一個", "from": "", "to": " ", "after": "QA", "source": "dual_asr:breeze25+qwen4+audit", "note": "「簽了一個QA」語意不通，對照聽寫顯示原音為「前面還有一個QA嘛」"}
+{"start": 2457.56, "pos": 15, "before": "個 QA", "from": "", "to": " 嘛", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「簽了一個QA」語意不通，對照聽寫顯示原音為「前面還有一個QA嘛」"}

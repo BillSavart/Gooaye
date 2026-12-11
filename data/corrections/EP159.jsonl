@@ -1,13 +1,19 @@
 {"start": 58.38, "pos": 11, "before": "，第四個", "from": "成", "to": "誠", "after": "品閱讀b", "source": "llm:qwen/qwen3.8-27b", "note": "成品→誠品 (company)"}
 {"start": 64.54, "pos": 32, "before": "，第一個", "from": "古埃", "to": "股癌", "after": "傳送門裡", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 278.62, "pos": 19, "before": "ARK跟", "from": "Cathy", "to": "Cathie", "after": " Woo", "source": "dual_asr:breeze25+qwen4+audit", "note": "正確為Cathie Wood"}
+{"start": 299.2, "pos": 4, "before": "我就覺得", "from": "", "to": "幹他媽", "after": "超智障，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「幹他媽」，現行逐字稿漏聽，依規則不刪髒話應還原。"}
+{"start": 299.2, "pos": 10, "before": "媽超智障", "from": "", "to": "的", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「幹他媽」，現行逐字稿漏聽，依規則不刪髒話應還原。"}
 {"start": 433.68, "pos": 11, "before": "他的過往", "from": "P1", "to": "P/E", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 435.66, "pos": 2, "before": "那個", "from": "P1", "to": "P/E", "after": "根本算不", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 439.7, "pos": 5, "before": "023的", "from": "P1", "to": "P/E", "after": "現金流，", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
+{"start": 593.44, "pos": 4, "before": "這臺飛上", "from": "的", "to": "了", "after": "328,", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「飛上了」，語意更完整（成功飛上去了），現行逐字稿漏了「了」字。"}
 {"start": 763.34, "pos": 15, "before": "ver ", "from": "Damon", "to": "Daemen", "after": ",", "source": "git:bc19257"}
 {"start": 765.08, "pos": 7, "before": "ver ", "from": "Damon", "to": "Daemen", "after": "他是一個", "source": "git:bc19257"}
+{"start": 906.88, "pos": 2, "before": "因為", "from": "下下", "to": "現在", "after": "時間是下", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下下」應為「現在」，對照聽寫明確為「現在時間」，且語意合理。"}
 {"start": 1223.52, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單什麼，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1332.46, "pos": 8, "before": "年回調了", "from": "2", "to": "20", "after": "%,", "source": "llm:qwen/qwen3.8-27b", "note": "2%→20% (number)"}
 {"start": 1338.68, "pos": 11, "before": "0年就是", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1594.86, "pos": 11, "before": "的去把現", "from": "國", "to": "股", "after": "的部位給", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為現股的部位"}
 {"start": 1669.72, "pos": 4, "before": "或是中美", "from": "晉", "to": "晶", "after": "集團，", "source": "qwen:qwen/qwen3.8-27b", "note": "中美晉→中美晶"}
 {"start": 1670.6, "pos": 3, "before": "像中美", "from": "晉", "to": "晶", "after": "集團真的", "source": "qwen:qwen/qwen3.8-27b", "note": "中美晉→中美晶"}
 {"start": 1672.8, "pos": 2, "before": "中美", "from": "晉", "to": "晶", "after": "集團從1", "source": "qwen:qwen/qwen3.8-27b", "note": "中美晉→中美晶"}

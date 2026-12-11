@@ -21,6 +21,7 @@
 {"start": 883.78, "pos": 3, "before": "台灣的", "from": "臺子", "to": "台指", "after": "期從20", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 946.06, "pos": 3, "before": "灌進去", "from": "全資", "to": "權值", "after": "股裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 1031.2, "pos": 5, "before": "前Fed", "from": "的Dopplus", "to": " 的 Dot plot", "after": "預計20", "source": "git:bc19257"}
+{"start": 1453.79, "pos": 1, "before": "假", "from": "笑", "to": "肖", "after": "啦，", "source": "dual_asr:breeze25+qwen4+audit", "note": "吃瘋誤譯應為假肖啦"}
 {"start": 1651.2, "pos": 7, "before": "有可以請", "from": "挨", "to": "癌", "after": "大推薦是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1681.18, "pos": 4, "before": "因為之前", "from": "Cobo", "to": "Kobo", "after": "贊助我的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 1683.78, "pos": 11, "before": "也都是在", "from": "Cobo", "to": "Kobo", "after": "書城買的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
@@ -37,4 +38,5 @@
 {"start": 2210.86, "pos": 2, "before": "他說", "from": "矮", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2213.76, "pos": 2, "before": "感謝", "from": "矮", "to": "癌", "after": "大講得很", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2220.38, "pos": 2, "before": "請問", "from": "矮", "to": "癌", "after": "大考量到", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2226.14, "pos": 2, "before": "其餘", "from": "OE0050", "to": "all in 0050", "after": "還是留有", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"OE\"為英文 \"all in\"（全倉投入）的誤聽，對照聽寫明確標註 all in 0050。"}
 {"start": 2356.74, "pos": 2, "before": "什麼", "from": "ICLNK", "to": "ICLN", "after": ",", "source": "git:bc19257"}

@@ -1,11 +1,25 @@
+{"start": 40.14, "pos": 17, "before": "機連結、", "from": "讀響", "to": "獨享", "after": "或是重樂", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「獨享」，「讀響」非詞彙且語音不符。"}
+{"start": 55.22, "pos": 17, "before": "可以在全", "from": "臺", "to": "台", "after": "11個G", "source": "dual_asr:breeze25+qwen4+audit", "note": "修據點勿重複下段"}
+{"start": 55.22, "pos": 21, "before": "台11個", "from": "GTB,", "to": "據點，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "修據點勿重複下段"}
 {"start": 88.09, "pos": 29, "before": "k還有寬", "from": "諺", "to": "言", "after": "一起吃飯", "source": "llm:qwen/qwen3.8-27b", "note": "寬諺→寬言 (proper_noun)"}
+{"start": 234.72, "pos": 0, "before": "", "from": "我今", "to": "假設明", "after": "天上漲。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「假設明天上漲」，現行逐字稿漏掉「假設」與「明天」。"}
 {"start": 536.54, "pos": 7, "before": "打長線做", "from": "longshore", "to": " Long/Short", "after": "什麼都有", "source": "git:bc19257"}
 {"start": 672.6, "pos": 4, "before": "所以算是", "from": "通", "to": "同", "after": "路人，", "source": "git:bc19257"}
+{"start": 765.9, "pos": 6, "before": "一批打了", "from": "二批", "to": "23口嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「23口」，且後文[769.04]提到「其實是3000萬的意思」與23口對應；「二批」明顯是同音誤聽。"}
+{"start": 855.13, "pos": 8, "before": "不學學像", "from": "覺得", "to": "舉例來說", "after": "我的做法", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為舉例來說"}
 {"start": 926.37, "pos": 7, "before": "拿了一個", "from": "剔機", "to": "KK", "after": "，", "source": "git:bc19257"}
 {"start": 928.71, "pos": 3, "before": "對方有", "from": "銅花筍", "to": "同花順", "after": "，", "source": "git:bc19257"}
+{"start": 944.0, "pos": 0, "before": "", "from": "O-In", "to": "All in ", "after": "進去，", "source": "dual_asr:breeze25+qwen4+audit", "note": "O-In 是 All in 的誤聽"}
+{"start": 1020.42, "pos": 0, "before": "", "from": "", "to": "10%、10%、", "after": "10%給", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「拆分成10% 10% 10%給自己3次機會去加」，現行漏掉前兩個10%及「給自己」。"}
+{"start": 1020.42, "pos": 12, "before": "10%給", "from": "第", "to": "自己", "after": "三次機會", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「拆分成10% 10% 10%給自己3次機會去加」，現行漏掉前兩個10%及「給自己」。"}
 {"start": 1077.39, "pos": 5, "before": "知道很多", "from": "架頭", "to": "價投", "after": "仔真的是", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 1304.97, "pos": 6, "before": "他們會用", "from": "cap and的", "to": "CAPM ", "after": "模型去定", "source": "git:bc19257"}
+{"start": 1353.73, "pos": 2, "before": "我就", "from": "", "to": "會", "after": "開始跟大", "source": "dual_asr:breeze25+qwen4+audit", "note": "「摳」是 call 的誤聽；對照聽寫為 call。主詞「我就」比「我就開始」更貼近語音。"}
+{"start": 1353.73, "pos": 8, "before": "始跟大家", "from": "摳", "to": "call", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「摳」是 call 的誤聽；對照聽寫為 call。主詞「我就」比「我就開始」更貼近語音。"}
 {"start": 1394.27, "pos": 11, "before": "央行的重", "from": "疊線", "to": "貼現", "after": "率去跑，", "source": "git:bc19257"}
+{"start": 1525.85, "pos": 2, "before": "因為", "from": "", "to": "那", "after": "有些在做", "source": "dual_asr:breeze25+qwen4+audit", "note": "「外小」漏了「銷」字，對照聽寫明確為「外銷」。"}
+{"start": 1525.85, "pos": 8, "before": "些在做外", "from": "小", "to": "銷", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「外小」漏了「銷」字，對照聽寫明確為「外銷」。"}
+{"start": 1526.83, "pos": 0, "before": "", "from": "", "to": "我們要講就是那", "after": "台灣的一", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏掉銜接語句「我們要講就是那」，對照聽寫可確認原音包含此段。"}
 {"start": 1610.13, "pos": 1, "before": "有", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 1656.07, "pos": 5, "before": "果他是有", "from": "賽", "to": "債", "after": "券部位的", "source": "git:bc19257"}
 {"start": 1658.81, "pos": 3, "before": "他是有", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
@@ -34,10 +48,14 @@
 {"start": 2512.58, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大這時候", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2522.28, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大看到報", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2524.7, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2660.91, "pos": 0, "before": "", "from": "我覺得", "to": "舉例來", "after": "說在歐洲", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「舉例來說」，前後文正在舉例說明義大利羅馬現象，語意吻合。"}
+{"start": 2749.97, "pos": 0, "before": "", "from": "他", "to": "她", "after": "說五星吹", "source": "dual_asr:breeze25+qwen4+audit", "note": "「浪天」為誤聽，應為「上天」；女性留言者用「她」。"}
+{"start": 2749.97, "pos": 7, "before": "星吹捧吹", "from": "浪", "to": "上", "after": "天，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「浪天」為誤聽，應為「上天」；女性留言者用「她」。"}
 {"start": 2751.39, "pos": 4, "before": "五星吹捧", "from": "愛", "to": "癌", "after": "大鳥，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2770.43, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以幫", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2775.39, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2776.27, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2780.67, "pos": 4, "before": "你的老婆", "from": "Carol5", "to": "Carol Wu", "after": "要祝你生", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Carol5」為「Carol Wu」的語音誤聽，對照聽寫明確辨識為 Carol Wu。"}
 {"start": 2794.35, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2802.13, "pos": 1, "before": "跟", "from": "愛", "to": "癌", "after": "大及被台", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2817.07, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

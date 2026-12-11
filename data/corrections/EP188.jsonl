@@ -1,14 +1,21 @@
+{"start": 253.45, "pos": 34, "before": "現在也是", "from": "雜種精英", "to": "砸重金去", "after": "做這樣的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「雜種精英」語意不通且與上下文無關，對照聽寫為「砸重金去做」，語意完全吻合（砸大錢投資元宇宙）。"}
 {"start": 272.41, "pos": 1, "before": "它", "from": "Accuracy", "to": "Oculus", "after": "真的是又", "source": "git:bc19257"}
 {"start": 272.41, "pos": 21, "before": "本上它的", "from": "Accuracy", "to": "Oculus", "after": "有點像是", "source": "git:bc19257"}
+{"start": 280.61, "pos": 14, "before": "的補貼，", "from": "Full Panda", "to": "Foodpanda", "after": "也是，就", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在談 Uber/Lyft/Foodpanda 等平台的補貼策略，Breeze-ASR 亦聽寫為 Foodpanda，現行逐字稿誤為 Full Panda。"}
 {"start": 504.13, "pos": 3, "before": "好像國", "from": "際", "to": "巨", "after": "集團在做", "source": "review", "note": "tier1b: Yageo Group"}
+{"start": 640.77, "pos": 2, "before": "那就", "from": "歐音", "to": "all in", "after": "幹進去，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修歐音不加贅字把"}
 {"start": 948.36, "pos": 18, "before": "種所謂的", "from": "Tapper", "to": "Taper", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
+{"start": 1185.35, "pos": 9, "before": "到瘋狂的", "from": "填", "to": "停", "after": "損，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「填損」為「停損」之誤聽，上下文與後文皆討論停損。"}
+{"start": 1378.31, "pos": 9, "before": "一個股票", "from": "有機會", "to": "舉例", "after": "來說像A", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「舉例來說」，現行逐字稿「有機會來說」語意不通且與上下文不符。"}
 {"start": 1610.72, "pos": 2, "before": "叫做", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1611.56, "pos": 0, "before": "", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1614.78, "pos": 7, "before": "會把這個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 1679.78, "pos": 0, "before": "", "from": "Challenge", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
+{"start": 1709.88, "pos": 0, "before": "", "from": "", "to": "我到第二批我曝險", "after": "最多就6", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「我到第二批」為漏句，還原完整語意。"}
 {"start": 1937.19, "pos": 3, "before": "小弟聽", "from": "古來", "to": "股癌", "after": "一陣子，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1981.29, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1982.57, "pos": 1, "before": "跟", "from": "秋口", "to": "Choco", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2181.83, "pos": 13, "before": "OE是一", "from": "堆", "to": "個", "after": "回到均值", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一個」，語意上「一堆…的指標」不通順，應為「一個」。"}
 {"start": 2254.66, "pos": 6, "before": "萬不可以", "from": "OE", "to": "All-in", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 2257.84, "pos": 10, "before": "個低能會", "from": "OE", "to": "All-in", "after": "去買樂透", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 2266.92, "pos": 4, "before": "不會有人", "from": "OE", "to": "All-in", "after": "去買樂透", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
@@ -17,4 +24,5 @@
 {"start": 2454.38, "pos": 2, "before": "轉往", "from": "40型", "to": "市值型 ", "after": "ETF,", "source": "git:bc19257"}
 {"start": 2475.28, "pos": 8, "before": "個股換成", "from": "40", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}
 {"start": 2478.94, "pos": 2, "before": "因為", "from": "40", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}
+{"start": 2481.66, "pos": 10, "before": "還是會選", "from": "40", "to": "市值", "after": "最強的公", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論市值型ETF的編制邏輯，「40」與前後文語意不符；對照聽寫明確為「市值最強」。"}
 {"start": 2489.18, "pos": 2, "before": "但是", "from": "40", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "40型→市值型"}

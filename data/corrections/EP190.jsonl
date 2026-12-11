@@ -1,11 +1,16 @@
+{"start": 235.08, "pos": 9, "before": "天遇到一", "from": "層", "to": "成", "after": "不變的生", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「一成不變」誤聽為「一層不變」，對照聽寫亦為「一成不變」。"}
 {"start": 292.68, "pos": 8, "before": "一直去探", "from": "星", "to": "新", "after": "高，", "source": "llm:qwen/qwen3.8-27b", "note": "探星高→探新高 (term)"}
+{"start": 306.52, "pos": 24, "before": "自己在年", "from": "終", "to": "中", "after": "的時候，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修年中保留的字"}
 {"start": 370.12, "pos": 8, "before": "我們看到", "from": "Tapper", "to": "Taper", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Tapper→Taper"}
+{"start": 1344.27, "pos": 1, "before": "就", "from": "據", "to": "是舉例來", "after": "說很多人", "source": "dual_asr:breeze25+qwen4+audit", "note": "修006208避重複嘛"}
+{"start": 1344.27, "pos": 16, "before": "050跟", "from": "0060吧，", "to": "006208", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "修006208避重複嘛"}
 {"start": 1358.77, "pos": 4, "before": "應該就是", "from": "臺紙", "to": "台指", "after": "期吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1360.25, "pos": 2, "before": "因為", "from": "臺紙", "to": "台指", "after": "期其實就", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1377.51, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "期其實在", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 1473.43, "pos": 5, "before": "是你是買", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1529.94, "pos": 12, "before": "期貨的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1618.56, "pos": 0, "before": "", "from": "揚名", "to": "陽明", "after": "萬海行情", "source": "qwen:qwen/qwen3.8-27b", "note": "揚名→陽明"}
+{"start": 1838.49, "pos": 2, "before": "可能", "from": "來", "to": "再去", "after": "做更進階", "source": "dual_asr:breeze25+qwen4+audit", "note": "依對照修再去做"}
 {"start": 1928.55, "pos": 0, "before": "", "from": "可思磨", "to": "Coxmo", "after": "", "source": "git:bc19257"}
 {"start": 1986.31, "pos": 0, "before": "", "from": "通廷", "to": "Tontine", "after": "這個", "source": "git:bc19257"}
 {"start": 2040.27, "pos": 0, "before": "", "from": "YASOBI", "to": "YOASOBI", "after": "", "source": "review", "note": "tier1c: YOASOBI"}
@@ -33,4 +38,5 @@
 {"start": 2300.87, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2363.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號針對台", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2391.65, "pos": 9, "before": "丟一個對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2506.21, "pos": 0, "before": "", "from": "對你來說", "to": "動", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「它根本就沒有動」，現行逐字稿多出「對你來說」且缺少「動」，判斷為幻覺插入。"}
 {"start": 2564.29, "pos": 0, "before": "", "from": "我相信這也是很多", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}

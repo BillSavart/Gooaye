@@ -1,3 +1,6 @@
+{"start": 313.72, "pos": 5, "before": "以他那個", "from": "帶路", "to": "代入", "after": "感，然後", "source": "dual_asr:breeze25+qwen4+audit", "note": "改代入感保留跟字"}
+{"start": 386.04, "pos": 0, "before": "", "from": "也可能", "to": "就開始跟你", "after": "借錢。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示原音為「就開始跟你借錢」，現行逐字稿誤聽且漏句"}
+{"start": 423.42, "pos": 2, "before": "我不", "from": "知道", "to": "是要", "after": "講說夜店", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我不是要講說」，語音清晰可辨，且上下文邏輯（不是要说…因为毕竟我之前也在夜店放歌）完全吻合。"}
 {"start": 475.42, "pos": 1, "before": "用", "from": "付", "to": "複", "after": "委託買。", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 485.16, "pos": 4, "before": "那是因為", "from": "付", "to": "複", "after": "委託有低", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 825.98, "pos": 6, "before": "的大型的", "from": "全資", "to": "權值", "after": "股。", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
@@ -12,12 +15,15 @@
 {"start": 1740.46, "pos": 3, "before": "就是用", "from": "flagging", "to": "fracking", "after": ",", "source": "git:bc19257"}
 {"start": 1778.38, "pos": 4, "before": "這就叫做", "from": "flagging", "to": "fracking", "after": ",", "source": "git:bc19257"}
 {"start": 1779.54, "pos": 3, "before": "那可是", "from": "flagging", "to": "fracking", "after": "當然也有", "source": "git:bc19257"}
+{"start": 1793.66, "pos": 0, "before": "", "from": "", "to": "讓美國帶領世界秩序，包含在", "after": "中東國家", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處有漏句，補回後與前後文語意連貫。"}
 {"start": 1853.66, "pos": 4, "before": "他是反對", "from": "flagging", "to": "fracking", "after": ",", "source": "git:bc19257"}
 {"start": 1854.88, "pos": 3, "before": "就是水", "from": "利壓力", "to": "力壓裂法", "after": "，", "source": "git:bc19257"}
 {"start": 1881.62, "pos": 8, "before": "國第二大", "from": "競選", "to": "產", "after": "區，", "source": "git:bc19257"}
 {"start": 1892.26, "pos": 11, "before": "就是反對", "from": "flagging", "to": "fracking", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "flagging→fracking"}
 {"start": 1894.56, "pos": 11, "before": "說他贊成", "from": "flagging", "to": "fracking", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "flagging→fracking"}
 {"start": 2000.26, "pos": 5, "before": "他是一個", "from": "古埃", "to": "股癌", "after": "像素風的", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2010.88, "pos": 8, "before": "rise", "from": "", "to": " mother fucker", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示為 surprise mother fucker，現行逐字稿漏聽了 mother fucker。"}
+{"start": 2011.22, "pos": 6, "before": "love", "from": "", "to": " gg", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示為 love gg，現行逐字稿漏聽了 gg。"}
 {"start": 2085.82, "pos": 2, "before": "感恩", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2086.58, "pos": 2, "before": "讚嘆", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2087.9, "pos": 6, "before": "家分享跟", "from": "挨", "to": "癌", "after": "大很像的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

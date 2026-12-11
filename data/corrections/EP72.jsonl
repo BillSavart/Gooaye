@@ -1,5 +1,9 @@
 {"start": 52.86, "pos": 4, "before": "一直都是", "from": "Your Cosme", "to": "UrCosme", "after": "的隔離防", "source": "git:bc19257"}
+{"start": 52.86, "pos": 16, "before": "隔離防曬", "from": "長盛菌", "to": "常勝軍", "after": "，透明無", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「常勝軍」，指 UrCosme 長期蟬聯冠軍的品項，語意明確。"}
+{"start": 66.74, "pos": 48, "before": "支必備的", "from": "歐盈萬", "to": "all in one ", "after": "妝前打底", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「all in one」，且前文已有「1加1,0毛孔」即 all in one 的中文念法，此處為英文原詞。"}
 {"start": 103.69, "pos": 18, "before": "買，輸入", "from": "GOOAY17", "to": "GOOAYE7", "after": "數字的那", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 345.49, "pos": 0, "before": "", "from": "我先", "to": "那在IPO狂潮的時候有", "after": "跟大家提", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫清楚顯示此處為「那在IPO狂潮的時候有跟大家提醒一下」，承接前句「之前有一集在講這個IPO狂潮嘛」，現行稿的「我先跟大家提醒一下」與上下文語意不符。"}
+{"start": 378.63, "pos": 5, "before": "以台灣的", "from": "帳售師", "to": "藏壽司", "after": "來講，成", "source": "dual_asr:breeze25+qwen4+audit", "note": "本集主題為藏壽司(2754)，「帳售師」明顯為 ASR 誤聽。後文[400.39]亦有相同錯誤，但不在本次可修改範圍。"}
 {"start": 435.49, "pos": 8, "before": "呢，就是", "from": "範", "to": "汎", "after": "德永業。", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 437.37, "pos": 1, "before": "那", "from": "範", "to": "汎", "after": "德永業我", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 450.95, "pos": 6, "before": "來就是，", "from": "範", "to": "汎", "after": "德永業本", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
@@ -19,6 +23,7 @@
 {"start": 1019.37, "pos": 1, "before": "那", "from": "Octa34.6", "to": "Okta 34.6", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Octa34.6→Okta"}
 {"start": 1120.79, "pos": 7, "before": "式是比較", "from": "肥累", "to": "匪類", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
 {"start": 1178.75, "pos": 3, "before": "或是像", "from": "均", "to": "軍", "after": "武這些，", "source": "git:bc19257"}
+{"start": 1301.75, "pos": 0, "before": "", "from": "按", "to": "那你", "after": "設定一個", "source": "dual_asr:breeze25+qwen4+audit", "note": "依原音改那你設定"}
 {"start": 1425.19, "pos": 13, "before": "會看到的", "from": "範", "to": "汎", "after": "德永業，", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 1460.69, "pos": 11, "before": "五星等於", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1462.83, "pos": 20, "before": "是奉獻給", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -45,3 +50,5 @@
 {"start": 2243.87, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有沒有推", "source": "git:bc19257"}
 {"start": 2248.98, "pos": 4, "before": "先這樣祝", "from": "AIDA", "to": "癌大", "after": "一些順心", "source": "git:bc19257"}
 {"start": 2317.24, "pos": 2, "before": "想聽", "from": "海", "to": "癌", "after": "大與百靈", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2335.6, "pos": 5, "before": "媽在路上", "from": "入島", "to": "路倒", "after": "產生迅撞", "source": "dual_asr:breeze25+qwen4+audit", "note": "路上路倒與蕈狀雲"}
+{"start": 2335.6, "pos": 9, "before": "路倒產生", "from": "迅撞雲", "to": "蕈狀雲什麼的反正", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "路上路倒與蕈狀雲"}

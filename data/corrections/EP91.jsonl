@@ -1,3 +1,4 @@
+{"start": 30.4, "pos": 25, "before": "覺得如果", "from": "我", "to": "有", "after": "英文的話", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「有」，對照聽寫明確為「如果有英文的話」。"}
 {"start": 64.84, "pos": 6, "before": "折扣碼 ", "from": "GOAYE", "to": "GOOAYE", "after": " 就再達", "source": "review", "note": "tier1c: promo code"}
 {"start": 95.56, "pos": 10, "before": "創辦人，", "from": "Ree", "to": "Reed", "after": " Has", "source": "git:bc19257"}
 {"start": 203.9, "pos": 20, "before": "ill ", "from": "Philps", "to": "Felps", "after": ",", "source": "git:bc19257"}
@@ -23,6 +24,7 @@
 {"start": 1002.92, "pos": 6, "before": "覺得這個", "from": "EOMax", "to": "Elon Musk", "after": "的配股配", "source": "git:bc19257"}
 {"start": 1035.58, "pos": 7, "before": "可能就是", "from": "Kathryn", "to": "Cathie", "after": " Woo", "source": "git:bc19257"}
 {"start": 1090.92, "pos": 4, "before": "就是因為", "from": "Kathy", "to": "Cathie", "after": " Woo", "source": "git:bc19257"}
+{"start": 1142.76, "pos": 0, "before": "", "from": "他", "to": "你不要", "after": "急著馬上", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字修正：對照聽寫與後文語境均為「你不要急著馬上賣」，現行稿漏掉「不要」導致語意相反。"}
 {"start": 1342.9, "pos": 1, "before": "這", "from": "Restall", "to": "Resolute", "after": "很沒品，", "source": "git:bc19257"}
 {"start": 1356.34, "pos": 5, "before": "為搞不好", "from": "Kevin Woods", "to": "Cathie Wood", "after": "雖然他失", "source": "git:bc19257"}
 {"start": 1386.22, "pos": 12, "before": "RK假設", "from": "Kevin Woods", "to": "Cathie Wood", "after": "被股權搶", "source": "git:bc19257"}
@@ -32,7 +34,9 @@
 {"start": 1514.94, "pos": 21, "before": "PPO、", "from": "Vivi", "to": "vivo", "after": "的發展軌", "source": "git:bc19257"}
 {"start": 1625.18, "pos": 10, "before": "到的理想", "from": "未", "to": "蔚", "after": "來小鵬，", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
 {"start": 1654.7, "pos": 12, "before": "直沒有被", "from": "挨", "to": "癌", "after": "大點名，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1674.4, "pos": 6, "before": "主委我愛", "from": "你的啊", "to": "癌大", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "捱打應為癌大"}
 {"start": 1806.44, "pos": 6, "before": "我把我對", "from": "賬", "to": "帳", "after": "單丟出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1899.94, "pos": 0, "before": "", "from": "podcast不能", "to": "問", "after": "代表你就", "source": "dual_asr:breeze25+qwen4+audit", "note": "修問並去重複詞"}
 {"start": 1924.86, "pos": 4, "before": "他說感謝", "from": "海", "to": "癌", "after": "大提供這", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1926.44, "pos": 3, "before": "向請問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 1927.06, "pos": 5, "before": "果想要做", "from": "露骨", "to": "陸股", "after": "的話有什", "source": "git:bc19257"}
@@ -46,6 +50,7 @@
 {"start": 2029.96, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號一萬上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2030.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大會推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2079.74, "pos": 6, "before": "五星大推", "from": "來", "to": "癌", "after": "大吹上天", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2139.56, "pos": 0, "before": "", "from": "孤海菜季", "to": "股癌菜雞", "after": "我還不推", "source": "dual_asr:breeze25+qwen4+audit", "note": "「孤海」為「股癌」（節目名）的誤聽；「菜季」依詞彙提示應為「菜雞」（新手）。對照聽寫「古海菜雞」語音吻合，現行稿的「孤海」非正確校對結果。"}
 {"start": 2142.44, "pos": 0, "before": "", "from": "青黃", "to": "秦皇", "after": "島Spo", "source": "git:bc19257"}
 {"start": 2157.7, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2161.32, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

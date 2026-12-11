@@ -3,7 +3,9 @@
 {"start": 56.4, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "Sach", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 72.1, "pos": 9, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Sach", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 176.64, "pos": 24, "before": "也沒有要", "from": "當", "to": "噹", "after": "大家的意", "source": "llm:qwen/qwen3.8-27b", "note": "當→噹 (term)"}
+{"start": 604.25, "pos": 13, "before": "一點的你", "from": "也是", "to": "會", "after": "去選一個", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你會去選」，且上下文語意（比較講究的人會去選位置）支持此修正。"}
 {"start": 721.07, "pos": 5, "before": "的融資的", "from": "幅", "to": "餘", "after": "額是偏高", "source": "git:bc19257"}
+{"start": 762.99, "pos": 0, "before": "", "from": "", "to": "你也不需要很準，你的", "after": "勝率可能", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「你也不需要很準」且語意銜接自然（不需要很準→勝率只要六成→搭配部位控制→長期獲利），現行逐字稿漏掉此句。"}
 {"start": 804.03, "pos": 7, "before": "之前講的", "from": "援遊政惡", "to": "元油正2", "after": "的時候，", "source": "git:bc19257"}
 {"start": 804.03, "pos": 7, "before": "之前講的", "from": "元", "to": "原", "after": "油正2的", "source": "qwen:qwen/qwen3.8-27b", "note": "元油正→原油正"}
 {"start": 965.77, "pos": 0, "before": "", "from": "然後成長率，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -19,8 +21,11 @@
 {"start": 1776.35, "pos": 6, "before": "很慶幸在", "from": "古埃", "to": "股癌", "after": "這裡認識", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1782.67, "pos": 8, "before": "是會出現", "from": "挨", "to": "癌", "after": "大的種種", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1918.28, "pos": 3, "before": "不知道", "from": "古來", "to": "股癌", "after": "大大對於", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2050.9, "pos": 0, "before": "", "from": "同", "to": "網紅", "after": "聖結石，", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「網紅」，對照聽寫明確為「網紅聖結石」。"}
 {"start": 2052.0, "pos": 9, "before": "專製作了", "from": "Pionnext", "to": "Pionex", "after": ",", "source": "git:bc19257"}
 {"start": 2054.8, "pos": 0, "before": "", "from": "Pionnext", "to": "Pionex", "after": ",", "source": "review", "note": "tier1c: Pionex"}
 {"start": 2055.72, "pos": 0, "before": "", "from": "Pionnext", "to": "Pionex", "after": ",", "source": "review", "note": "tier1c: Pionex"}
 {"start": 2079.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大對於這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2152.78, "pos": 0, "before": "", "from": "乾脆", "to": "幹它", "after": "很多都是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「乾脆」應為「幹它」（口語髒話），「豪小」應為「豪洨」（唬爛之意），「的」後有語助詞「啦」。對照聽寫與上下文語意完全吻合。"}
+{"start": 2152.78, "pos": 7, "before": "多都是豪", "from": "小的", "to": "洨的啦", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「乾脆」應為「幹它」（口語髒話），「豪小」應為「豪洨」（唬爛之意），「的」後有語助詞「啦」。對照聽寫與上下文語意完全吻合。"}
 {"start": 2327.77, "pos": 4, "before": "癌大新出", "from": "會計", "to": "灰階", "after": "思考，", "source": "git:bc19257"}

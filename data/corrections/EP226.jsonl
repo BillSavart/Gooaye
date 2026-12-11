@@ -2,11 +2,15 @@
 {"start": 4.04, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "生衣是台", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 181.52, "pos": 41, "before": "沒有住在", "from": "莫德", "to": "摩爾多", "after": "瓦了，小", "source": "git:bc19257"}
 {"start": 548.12, "pos": 4, "before": "會不會把", "from": "莫多", "to": "摩爾多瓦", "after": "，", "source": "git:bc19257"}
+{"start": 584.48, "pos": 7, "before": "貿易也沒", "from": "問題", "to": "有辦法進行", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意上「沒問題」與上下文矛盾（外匯控管→無法進行貿易），對照聽寫明確為「沒有辦法進行」。"}
 {"start": 713.08, "pos": 0, "before": "", "from": "Foxwagon", "to": "Volkswagen", "after": ",", "source": "git:bc19257"}
 {"start": 749.0, "pos": 0, "before": "", "from": "AxiaMobile", "to": "ExxonMobil", "after": ",", "source": "git:bc19257"}
+{"start": 780.28, "pos": 0, "before": "", "from": "Visa Master,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "幻覺重複片段，對照聽寫此處無獨立「Visa Master」，直接接 Visa MasterCard。"}
 {"start": 782.74, "pos": 2, "before": "還有", "from": "MX", "to": "Amex", "after": ",", "source": "git:bc19257"}
 {"start": 937.7, "pos": 4, "before": "你也沒有", "from": "飛屏", "to": "非蘋", "after": "的，", "source": "git:bc19257"}
 {"start": 938.6, "pos": 2, "before": "因為", "from": "飛屏", "to": "非蘋", "after": "的不管你", "source": "git:bc19257"}
+{"start": 1115.52, "pos": 6, "before": "ll一個", "from": "保險", "to": "put", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論 sell put 策略，Breeze-ASR 明確為「sell一個put」；「保險」是同音幻覺。"}
+{"start": 1146.0, "pos": 2, "before": "不要", "from": "再", "to": "站", "after": "賣方，", "source": "dual_asr:breeze25+qwen4+audit", "note": "選擇權術語站賣方"}
 {"start": 1176.46, "pos": 0, "before": "", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1177.06, "pos": 15, "before": "長股就是", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1179.44, "pos": 7, "before": "are跟", "from": "東", "to": "冬", "after": "海集團，", "source": "git:bc19257"}
@@ -51,6 +55,7 @@
 {"start": 2763.19, "pos": 18, "before": "狂提款的", "from": "臺", "to": "台", "after": "積跟發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2772.63, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大在升息", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2786.07, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2812.38, "pos": 6, "before": "的一個賣", "from": "潮", "to": "超", "after": "還是沒有", "source": "dual_asr:breeze25+qwen4+audit", "note": "外資術語為「賣超」非「賣潮」"}
 {"start": 2853.58, "pos": 6, "before": "電的這個", "from": "KEGGER", "to": "CAGR", "after": ",", "source": "git:bc19257"}
 {"start": 2855.28, "pos": 2, "before": "他的", "from": "CAG", "to": "CAGR", "after": ",", "source": "git:bc19257"}
 {"start": 2901.48, "pos": 1, "before": "謝", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

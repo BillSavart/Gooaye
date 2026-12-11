@@ -1,4 +1,5 @@
 {"start": 152.3, "pos": 77, "before": "ric仁", "from": "雄", "to": "兄", "after": "呢，那他", "source": "llm:qwen/qwen3.8-27b", "note": "仁雄→仁兄 (term)"}
+{"start": 380.38, "pos": 19, "before": "些東西的", "from": "YY跟QOQ", "to": "YoY跟QoQ", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "YY→YoY（year-over-year），對照聽寫明確標出 yoy 及全稱 year on year；QOQ→QoQ（quarter-over-quarte"}
 {"start": 719.85, "pos": 3, "before": "那這個", "from": "做燈", "to": "佐登", "after": "做美容的", "source": "git:bc19257"}
 {"start": 721.85, "pos": 1, "before": "那", "from": "利", "to": "麗", "after": "豐，", "source": "git:bc19257"}
 {"start": 802.19, "pos": 3, "before": "那還有", "from": "未", "to": "蔚", "after": "來汽車，", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
@@ -11,6 +12,8 @@
 {"start": 1630.67, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1675.27, "pos": 10, "before": "報酬指數", "from": "，", "to": "還", "after": "", "source": "git:bc19257"}
 {"start": 1676.51, "pos": 0, "before": "", "from": "來殺", "to": "是啥", "after": "小的，", "source": "git:bc19257"}
+{"start": 1779.39, "pos": 9, "before": "群沒見過", "from": "失眠", "to": "世面", "after": "的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「失眠」與上下文完全不符，對照聽寫為「世面」，成語「沒見過世面」"}
+{"start": 1781.03, "pos": 9, "before": "為一些下", "from": "停", "to": "跌", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下停」非詞彙，對照聽寫為「下跌」，語意通順"}
 {"start": 1870.52, "pos": 8, "before": "偶然聽了", "from": "Aida", "to": "癌大", "after": "你的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你"}
 {"start": 1877.04, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": "因為你給", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 1905.0, "pos": 5, "before": "星大推股", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
@@ -19,6 +22,7 @@
 {"start": 1913.56, "pos": 4, "before": "他說請問", "from": "Aida", "to": "癌大", "after": "以被動投", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1923.26, "pos": 3, "before": "謝謝股", "from": "Aida", "to": "癌大", "after": "好節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2144.6, "pos": 5, "before": "姬五星報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2145.82, "pos": 4, "before": "想請問一", "from": "大大", "to": "下", "after": "最近朋友", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：「想請問一下」被聽成「想請問一大大」，對照聽寫明確為「想請問一下」。"}
 {"start": 2178.28, "pos": 3, "before": "不知道", "from": "來", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2270.42, "pos": 6, "before": "一推薦聽", "from": "古來", "to": "股癌", "after": "後，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2271.74, "pos": 3, "before": "每天聽", "from": "古來", "to": "股癌", "after": "的時間比", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}

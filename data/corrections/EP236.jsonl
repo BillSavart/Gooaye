@@ -5,8 +5,11 @@
 {"start": 59.56, "pos": 24, "before": "優惠，米", "from": "紅", "to": "鴻", "after": "上次的合", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 147.9, "pos": 42, "before": "種頂尖的", "from": "鋰率", "to": "律所", "after": "的合夥人", "source": "git:bc19257"}
 {"start": 313.61, "pos": 17, "before": "用所謂的", "from": "longshore", "to": "Long/Short", "after": "策略。", "source": "git:bc19257"}
+{"start": 359.51, "pos": 30, "before": "空單大於", "from": "空軍", "to": "多單", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在談淨部位多空比較，對照聽寫為「空單大於多單」，現行逐字稿誤將「多單」聽為「空軍」。"}
 {"start": 511.13, "pos": 0, "before": "", "from": "公共", "to": "對沖", "after": "基金，", "source": "git:bc19257"}
+{"start": 514.21, "pos": 0, "before": "", "from": "hedge", "to": "hedging", "after": "就是說你", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 hedging（動名詞形式），呼應前句「為什麼叫對沖 hedge」的解釋語境；現行逐字稿漏掉了 -ing 尾音。"}
 {"start": 623.7, "pos": 6, "before": "去年使用", "from": "古棋", "to": "股期", "after": "的槓上加", "source": "git:bc19257"}
+{"start": 904.93, "pos": 1, "before": "你", "from": "秀", "to": "這個short", "after": "的部位就", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為short非show"}
 {"start": 957.97, "pos": 14, "before": "Long", "from": " Show", "to": "/Short", "after": "組合，", "source": "git:bc19257"}
 {"start": 1055.67, "pos": 8, "before": "個典型的", "from": "國會", "to": "股匯", "after": "雙殺，", "source": "git:bc19257"}
 {"start": 1194.9, "pos": 4, "before": "會被外資", "from": "拘盜", "to": "狙倒", "after": "或什麼的", "source": "llm:qwen/qwen3.8-27b", "note": "拘盜→狙倒 (term)"}
@@ -17,6 +20,7 @@
 {"start": 1660.84, "pos": 7, "before": "來都是以", "from": "Longshore", "to": "Long-Short", "after": "做為一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 1687.18, "pos": 2, "before": "中國", "from": "公", "to": "工", "after": "信這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "公信→工信"}
 {"start": 1734.4, "pos": 1, "before": "像", "from": "艾希克", "to": "ASIC", "after": "文章寫的", "source": "llm:qwen/qwen3.8-27b", "note": "艾希克→ASIC (term)"}
+{"start": 1746.84, "pos": 6, "before": "好好調整", "from": "這些", "to": "自己的", "after": "機會，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「這些」為誤聽，對照聽寫與語意皆為「自己的」。"}
 {"start": 1759.02, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大五星吹", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1760.3, "pos": 2, "before": "吹到", "from": "挨", "to": "癌", "after": "大昇天，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2011.21, "pos": 9, "before": "又有在做", "from": "Corporete", "to": "Corporate", "after": " ASI", "source": "git:bc19257"}

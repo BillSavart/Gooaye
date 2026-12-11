@@ -1,7 +1,19 @@
 {"start": 0.02, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 4.08, "pos": 28, "before": "澳洲進口", "from": "冰的", "to": "賓得", "after": "寶水果氣", "source": "llm:qwen/qwen3.8-27b", "note": "冰的寶→賓得寶 (company)"}
 {"start": 25.34, "pos": 8, "before": "一瓶澳洲", "from": "冰的", "to": "賓得", "after": "寶水果氣", "source": "llm:qwen/qwen3.8-27b", "note": "冰的寶→賓得寶 (company)"}
+{"start": 29.56, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "盤後消暑", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為股癌盤後消暑價"}
+{"start": 29.56, "pos": 6, "before": "盤後消暑", "from": "假", "to": "價", "after": "1980", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為股癌盤後消暑價"}
+{"start": 244.65, "pos": 124, "before": "人不存在", "from": "", "to": "，是你他媽自己創出來的，他媽智障都知道", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏掉「是你他媽自己創出來的，他媽智障都知道」整句，對照聽寫與上下文語意吻合"}
+{"start": 273.77, "pos": 14, "before": "，那一看", "from": "到之後", "to": "就知道", "after": "他自己瞎", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為一看就知道"}
+{"start": 282.65, "pos": 28, "before": "要就把它", "from": "解決", "to": "剪輯", "after": "掉，因為", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為剪輯掉非點滴掉"}
+{"start": 296.39, "pos": 16, "before": "免瓜田李", "from": "一", "to": "", "after": "下，分享", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「瓜田李下」，多餘的「一」為誤聽"}
+{"start": 296.39, "pos": 60, "before": "不爽就去", "from": "吊", "to": "調", "after": "臺大監視", "source": "dual_asr:breeze25+qwen4+audit", "note": "「吊」應為「調」（調閱監視器），對照聽寫一致"}
+{"start": 296.39, "pos": 89, "before": "間都可以", "from": "堆", "to": "對", "after": "到。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「堆到」應為「對到」（時間可以對得上），對照聽寫一致"}
 {"start": 489.65, "pos": 137, "before": "來改成是", "from": "Cotelia", "to": "Cordelia", "after": "，就是有", "source": "git:a4277a0"}
+{"start": 489.65, "pos": 120, "before": "IDIA", "from": "其他", "to": "現在它", "after": "的設計又", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「Nvidia現在它的設計」，現行「其他的」明顯誤聽。"}
+{"start": 489.65, "pos": 243, "before": "講也算是", "from": "勞工", "to": "老梗", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「老梗」，語意完全吻合（這不算新故事），「勞工」明顯誤聽。"}
+{"start": 519.65, "pos": 7, "before": "這個設計", "from": "的跟", "to": "更", "after": "動調回去", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「設計更動調回去」，現行「跟動」為誤聽。"}
+{"start": 618.54, "pos": 88, "before": "是可能跌", "from": "升", "to": "深", "after": "之後有反", "source": "dual_asr:breeze25+qwen4+audit", "note": "「跌升」語意不通，對照聽寫與上下文均為「跌深」（跌幅很深後反彈），屬同音誤聽。"}
 {"start": 731.76, "pos": 22, "before": "給了一個", "from": "Quadrant Quota", "to": "quarter-on-quarter", "after": "是3%喔", "source": "git:a4277a0"}
 {"start": 751.12, "pos": 28, "before": "是接下來", "from": "Quadrant Quota", "to": "quarter-on-quarter", "after": "是好的。", "source": "git:a4277a0"}
 {"start": 755.14, "pos": 14, "before": "會進入到", "from": "COWAS", "to": "CoWoS", "after": "這邊，去", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊"}
@@ -10,6 +22,8 @@
 {"start": 1081.54, "pos": 7, "before": "經在一些", "from": "領主見", "to": "零組件", "after": "是有看到", "source": "qwen:qwen/qwen3.8-27b", "note": "領主見→零組件"}
 {"start": 1096.94, "pos": 0, "before": "", "from": "42023", "to": "for 2023", "after": "的9到1", "source": "git:a4277a0"}
 {"start": 1241.44, "pos": 3, "before": "當地的", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "git:a4277a0"}
+{"start": 1286.64, "pos": 15, "before": "公司派，", "from": "", "to": "以公司派的說法為主，那我只能夠說你可能沒有經歷過", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去重後段空頭的修正"}
+{"start": 1524.06, "pos": 0, "before": "", "from": "", "to": "可是他的一些技術是滿領先的，或是有一些", "after": "特別的k", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處有「可是他的一些技術是滿領先的或是有一些」這段話，現行逐字稿漏聽，導致語意不連貫。"}
 {"start": 1637.92, "pos": 15, "before": "政府沒有", "from": "受益", "to": "授意", "after": "的狀態去", "source": "git:a4277a0"}
 {"start": 1753.15, "pos": 0, "before": "", "from": "VO", "to": "VOO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 1814.07, "pos": 12, "before": "錢放進去", "from": "沒", "to": "美", "after": "債嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "沒債→美債"}
@@ -45,10 +59,14 @@
 {"start": 2516.67, "pos": 3, "before": "開始聽", "from": "艾", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2534.51, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大別介意", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2536.13, "pos": 4, "before": "你還是比", "from": "三下自九", "to": "山下智久", "after": "帥", "source": "git:a4277a0"}
+{"start": 2564.83, "pos": 0, "before": "", "from": "連", "to": "的人", "after": "講話都不", "source": "dual_asr:breeze25+qwen4+audit", "note": "連應為的人"}
+{"start": 2564.83, "pos": 6, "before": "講話都不", "from": "一樣", "to": "會那樣子", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "連應為的人"}
 {"start": 2594.12, "pos": 5, "before": "近在她的", "from": "FRED", "to": "Threads", "after": "上面", "source": "git:a4277a0"}
 {"start": 2625.24, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "會選擇", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2630.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號隱形之", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2635.54, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號景", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2661.32, "pos": 2, "before": "沒有", "from": "隱身", "to": "之一", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為「瞬間移動是最強的功能」，語意上應為「沒有之一」而非「沒有隱身」。對照聽寫亦為「沒有之一」。"}
+{"start": 2707.57, "pos": 3, "before": "也謝謝", "from": "國外", "to": "股癌", "after": "陪伴他", "source": "dual_asr:breeze25+qwen4+audit", "note": "國外果大皆為股癌"}
 {"start": 2759.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2759.99, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2774.32, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -1,4 +1,5 @@
 {"start": 59.86, "pos": 0, "before": "", "from": "連續使用28天，更是感受到肌膚光澤度、水潤度跟保濕度都有感的提升。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 66.36, "pos": 39, "before": "潔面露，", "from": "就", "to": "只", "after": "有3天。", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為「優惠只有3天」，對照聽寫亦為「只有3天」，現行逐字稿誤將「只」聽為「就」。"}
 {"start": 73.66, "pos": 6, "before": "不要錯過", "from": "朱葦", "to": "主委", "after": "專屬的福", "source": "git:bc19257"}
 {"start": 124.56, "pos": 12, "before": "他的新的", "from": "3F", "to": "13F", "after": "報告出來", "source": "git:bc19257"}
 {"start": 134.82, "pos": 61, "before": "有去塞空", "from": "袋", "to": "單", "after": "。", "source": "git:bc19257"}
@@ -36,6 +37,8 @@
 {"start": 1438.97, "pos": 10, "before": "一點那種", "from": "通尿", "to": "駝鳥", "after": "心態，", "source": "llm:qwen/qwen3.8-27b", "note": "通尿→駝鳥 (term)"}
 {"start": 1444.81, "pos": 2, "before": "除了", "from": "SEACON CARBIDE", "to": "Silicon Carbide", "after": "縮掉75", "source": "git:bc19257"}
 {"start": 1458.31, "pos": 11, "before": "含稀土的", "from": "泳池", "to": "永磁", "after": "馬達，", "source": "git:bc19257"}
+{"start": 1594.78, "pos": 5, "before": "要去降低", "from": "Seacon", "to": "Silicon", "after": " Car", "source": "dual_asr:breeze25+qwen4+audit", "note": "SiC（碳化矽）為本集討論主題之一，Breeze聽寫為silicon carbide，Whisper誤聽為Seacon Carbide。"}
+{"start": 1616.9, "pos": 4, "before": "只是這個", "from": "Seacon", "to": "Silicon", "after": " Car", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Seacon Carbide」為幻覺拼字，前後文討論特斯拉降低碳化矽採用，對照聽寫亦為 silicon carbide。"}
 {"start": 1728.88, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好人一生", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1732.4, "pos": 5, "before": "天想要的", "from": "表弟", "to": "標的", "after": "直接al", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 1740.74, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -48,6 +51,7 @@
 {"start": 2278.23, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號加上老", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2299.71, "pos": 5, "before": "前持股是", "from": "旱壘附頂，", "to": "漢磊、富鼎、", "after": "", "source": "git:bc19257"}
 {"start": 2301.73, "pos": 2, "before": "技嘉", "from": "新", "to": "、欣", "after": "興，", "source": "git:bc19257"}
+{"start": 2329.23, "pos": 6, "before": "時間30", "from": "幾", "to": "集", "after": "以上，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修正集字去換行重複"}
 {"start": 2451.44, "pos": 6, "before": "得就是像", "from": "蓮花", "to": "聯華", "after": "食品，", "source": "git:bc19257"}
 {"start": 2707.24, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大吉貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2784.79, "pos": 5, "before": "次想要借", "from": "愛", "to": "癌", "after": "大的高人", "source": "git:bc19257"}

@@ -1,3 +1,7 @@
+{"start": 2.12, "pos": 28, "before": "藥師羅希", "from": "·蒂森·羅希", "to": " Decent Rossi", "after": "贊助播出", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名Decent Rossi"}
+{"start": 8.66, "pos": 4, "before": "藥師羅希", "from": "·蒂森·羅希", "to": " Decent Rossi ", "after": "是一款以", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名且曾為患者心情"}
+{"start": 8.66, "pos": 27, "before": "師專業和", "from": "成", "to": "曾", "after": "為患者心", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名且曾為患者心情"}
+{"start": 138.62, "pos": 16, "before": "要有一個", "from": "frotto", "to": "throttle", "after": "，就是你", "source": "dual_asr:breeze25+qwen4+audit", "note": "模擬飛行油門控制器為 throttle，Breeze-ASR 與上下文一致"}
 {"start": 225.58, "pos": 25, "before": "要有一個", "from": "Flutter", "to": "Throttle", "after": "你才可以", "source": "review", "note": "tier1b: flight sim throttle"}
 {"start": 658.32, "pos": 16, "before": "在瘋這個", "from": "勇士", "to": "又是", "after": "天國一揮", "source": "git:bc19257"}
 {"start": 658.32, "pos": 21, "before": "是天國一", "from": "揮", "to": "輝", "after": "。", "source": "git:bc19257"}
@@ -6,6 +10,8 @@
 {"start": 777.04, "pos": 55, "before": "為他就是", "from": "B&W", "to": "BMW", "after": "的代理商", "source": "git:bc19257"}
 {"start": 788.42, "pos": 23, "before": "，所以是", "from": "範", "to": "汎", "after": "德永業一", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 793.66, "pos": 1, "before": "那", "from": "範", "to": "汎", "after": "德永業他", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
+{"start": 857.48, "pos": 23, "before": "一集，黃", "from": "獨獨", "to": "賭毒", "after": "發大財的", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為黃賭毒"}
+{"start": 863.04, "pos": 23, "before": "看的所有", "from": "社群", "to": "色情", "after": "網站，P", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文談論 Pornhub、Brazzers 等成人網站，對照聽寫為「色情網站」語意更貼切。"}
 {"start": 888.94, "pos": 1, "before": "像", "from": "範", "to": "汎", "after": "德永業，", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 888.94, "pos": 34, "before": "講，這個", "from": "範", "to": "汎", "after": "德永業未", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
 {"start": 898.98, "pos": 0, "before": "", "from": "範", "to": "汎", "after": "德永業之", "source": "qwen:qwen/qwen3.8-27b", "note": "範德永業→汎德永業"}
@@ -17,6 +23,8 @@
 {"start": 1231.54, "pos": 17, "before": "r，還有", "from": "Bellard", "to": "Ballard", "after": " Pow", "source": "qwen:qwen/qwen3.8-27b", "note": "Bellard Power→Ballard Power; Bellard→Ballard"}
 {"start": 1513.11, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "放一個影", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1516.91, "pos": 0, "before": "", "from": "Dog Dossi", "to": "Doug Ducey", "after": "也轉貼了", "source": "git:bc19257"}
+{"start": 1546.91, "pos": 0, "before": "", "from": "而Trevor", "to": "但我覺得這個", "after": "是還好。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與後文語境一致，原音為「但我覺得這個是還好」"}
+{"start": 1547.75, "pos": 4, "before": "就像賈伯", "from": "茲", "to": "斯", "after": "他自己也", "source": "dual_asr:breeze25+qwen4+audit", "note": "Jobs 標準譯名為「賈伯斯」"}
 {"start": 1570.51, "pos": 2, "before": "那叫", "from": "Trevor", "to": "Travis", "after": " Mil", "source": "llm:qwen/qwen3.8-27b", "note": "Trevor Milton→Travis Milton (proper_noun)"}
 {"start": 1606.91, "pos": 9, "before": "ware", "from": "", "to": " ", "after": "就是物體", "source": "git:bc19257"}
 {"start": 1606.91, "pos": 12, "before": "e 就是", "from": "物體", "to": "霧件", "after": "。", "source": "git:bc19257"}
@@ -31,6 +39,7 @@
 {"start": 1785.63, "pos": 10, "before": "深深深愛", "from": "Coplay", "to": "Coldplay", "after": "的《Se", "source": "git:bc19257"}
 {"start": 1798.27, "pos": 26, "before": "水，讚嘆", "from": "挨", "to": "癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1815.83, "pos": 27, "before": "天，想問", "from": "挨", "to": "癌", "after": "大，我是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1875.83, "pos": 0, "before": "", "from": "總共", "to": "所以你不用", "after": "把VOO", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在說 VTI 與 VOO 差不多、是一樣的東西，語意應為「所以你不用把VOO賣掉轉VTI」。「總共」明顯是誤聽。"}
 {"start": 1907.79, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於量化", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 1919.1, "pos": 14, "before": "略，請問", "from": "AIDA", "to": "癌大", "after": "的想法？", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2052.9, "pos": 8, "before": "講好像很", "from": "肥累", "to": "匪類", "after": "，好像說", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
@@ -39,6 +48,7 @@
 {"start": 2139.46, "pos": 14, "before": "專心的弄", "from": "古埃", "to": "股癌", "after": "就好。", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2149.98, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大節目主", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2153.92, "pos": 20, "before": "在電車聽", "from": "愛", "to": "癌", "after": "大節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2199.84, "pos": 0, "before": "", "from": "", "to": "日本的一些東西可能", "after": "就有被低", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「日本的一些東西可能」，現行逐字稿漏掉，前後文語意完整還原"}
 {"start": 2318.52, "pos": 19, "before": "說25倍", "from": "P1", "to": " PE", "after": ",", "source": "git:bc19257"}
 {"start": 2323.34, "pos": 6, "before": "到40倍", "from": "P1", "to": "P/E", "after": ",50倍", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 2323.34, "pos": 13, "before": ",50倍", "from": "P1", "to": "P/E", "after": "有沒有可", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}

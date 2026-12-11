@@ -1,6 +1,8 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 9.8, "pos": 17, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 17.28, "pos": 17, "before": "交給森歐", "from": "里昂", "to": "黎漾", "after": "淨平衡茶", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 71.34, "pos": 21, "before": "480毫", "from": "瓶", "to": "升之外", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「480 毫升之外」，現行漏了「升之」且多了「瓶」字。"}
+{"start": 75.96, "pos": 23, "before": "歡茶樹抗", "from": "洩", "to": "屑", "after": "洗髮精的", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留喜歡並修抗洩為抗屑"}
 {"start": 84.6, "pos": 6, "before": "請到森歐", "from": "里昂", "to": "黎漾", "after": "的官網購", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 397.82, "pos": 6, "before": "如果你的", "from": "OPR", "to": "OP", "after": "很大就是", "source": "git:bc19257"}
 {"start": 412.64, "pos": 5, "before": "之前去空", "from": "Helion", "to": "Hyliion", "after": "就是那個", "source": "git:bc19257"}
@@ -10,6 +12,7 @@
 {"start": 925.28, "pos": 4, "before": "我們以本", "from": "金", "to": "淨", "after": "比或是4", "source": "git:bc19257"}
 {"start": 925.28, "pos": 8, "before": "淨比或是", "from": "4P", "to": "Forward P/E", "after": "來看，", "source": "git:bc19257"}
 {"start": 1042.34, "pos": 3, "before": "就像是", "from": "Harmox", "to": "Howard Marks", "after": "在最新的", "source": "git:bc19257"}
+{"start": 1060.68, "pos": 6, "before": "只能夠跟", "from": "兩", "to": "你講一", "after": "個機率，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「跟兩個」明顯為誤聽；對照聽寫為「跟你講一個」，且上下文語意為「只能提供機率、無法給絕對數字」，支持此修正。"}
 {"start": 1134.44, "pos": 0, "before": "", "from": "加", "to": "稼", "after": "動率是有", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1281.76, "pos": 8, "before": "去跟那個", "from": "星", "to": "鈊", "after": "象嘛，", "source": "git:bc19257"}
 {"start": 1322.98, "pos": 0, "before": "", "from": "Monique Poplight", "to": "Mohnish Pabrai", "after": "幹你給我", "source": "git:bc19257"}
@@ -22,6 +25,8 @@
 {"start": 2180.8, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號留好幾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2209.16, "pos": 10, "before": "ack ", "from": "Age", "to": "Edge", "after": ",", "source": "git:bc19257"}
 {"start": 2213.3, "pos": 10, "before": "ack ", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
+{"start": 2268.6, "pos": 2, "before": "他說", "from": "朱惠", "to": "主委", "after": "好帥朱惠", "source": "dual_asr:breeze25+qwen4+audit", "note": "「朱惠」為同音誤聽，前後文與詞彙提示均確認應為「主委」（ listeners 對主持人的稱呼）。"}
+{"start": 2268.6, "pos": 6, "before": "主委好帥", "from": "朱惠", "to": "主委", "after": "好Man", "source": "dual_asr:breeze25+qwen4+audit", "note": "「朱惠」為同音誤聽，前後文與詞彙提示均確認應為「主委」（ listeners 對主持人的稱呼）。"}
 {"start": 2306.2, "pos": 11, "before": "健康平安", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2392.98, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2396.0, "pos": 4, "before": "一開始聽", "from": "愛", "to": "癌", "after": "大是因為", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -58,3 +58,5 @@
 {"start": 2339.68, "pos": 1, "before": "像", "from": "佳", "to": "嘉", "after": "澤還直接", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 2369.74, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大以股票", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2372.3, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會清楚", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2413.26, "pos": 3, "before": "好那這", "from": "期", "to": "集", "after": "我們先聊", "source": "dual_asr:breeze25+qwen4+audit", "note": "節目慣用「這集」而非「這期」；對照聽寫亦為「這集」。另補回漏字「到」（聊到這邊）。"}
+{"start": 2413.26, "pos": 8, "before": "我們先聊", "from": "", "to": "到", "after": "這邊就這", "source": "dual_asr:breeze25+qwen4+audit", "note": "節目慣用「這集」而非「這期」；對照聽寫亦為「這集」。另補回漏字「到」（聊到這邊）。"}

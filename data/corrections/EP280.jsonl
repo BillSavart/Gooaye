@@ -1,7 +1,9 @@
 {"start": 25.06, "pos": 12, "before": "威脅防護", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:bc19257"}
 {"start": 25.06, "pos": 52, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "git:bc19257"}
 {"start": 42.5, "pos": 35, "before": "輸入我們", "from": "骨牌", "to": "股癌", "after": "的優惠碼", "source": "git:bc19257"}
+{"start": 143.44, "pos": 4, "before": "首先要先", "from": "介紹一下EVGA。", "to": "釐清，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "避與後段文字重複"}
 {"start": 202.52, "pos": 23, "before": "能ABC", "from": "加", "to": "家", "after": "廠商。", "source": "git:bc19257"}
+{"start": 233.12, "pos": 6, "before": "大家還是", "from": "使", "to": "死", "after": "命的做下", "source": "dual_asr:breeze25+qwen4+audit", "note": "「使命」為同音誤字，語意上「死命的做下去」才合理，對照聽寫亦確認為「死命」。"}
 {"start": 398.06, "pos": 4, "before": "也可以綁", "from": "銅管", "to": "同捆", "after": "包，", "source": "git:bc19257"}
 {"start": 457.86, "pos": 6, "before": "以做這個", "from": "Pedro Singer", "to": "Pat Gelsinger", "after": "的顯示卡", "source": "git:bc19257"}
 {"start": 468.9, "pos": 3, "before": "這個韓", "from": "太神", "to": "泰生", "after": "有情有義", "source": "git:bc19257"}
@@ -9,9 +11,13 @@
 {"start": 513.46, "pos": 5, "before": "是曼菲斯", "from": "輝雄", "to": "灰熊", "after": "的老闆。", "source": "git:bc19257"}
 {"start": 515.7, "pos": 10, "before": "ert ", "from": "Perra", "to": "Pera", "after": "就住在新", "source": "git:bc19257"}
 {"start": 515.7, "pos": 21, "before": "新義區的", "from": "左", "to": "琢", "after": "白。", "source": "git:bc19257"}
+{"start": 658.88, "pos": 1, "before": "那", "from": "所以", "to": "最後", "after": "我們就稍", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「那最後」而非「那所以」，現行逐字稿漏聽了「最後」。"}
 {"start": 721.9, "pos": 0, "before": "", "from": "灰", "to": "輝", "after": "達他們是", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 919.16, "pos": 0, "before": "", "from": "現在猜", "to": "財", "after": "測，", "source": "git:bc19257"}
 {"start": 919.74, "pos": 2, "before": "啟動", "from": "專捷", "to": "撙節", "after": "，", "source": "git:bc19257"}
+{"start": 1170.0, "pos": 4, "before": "跟DHL", "from": "他", "to": "它", "after": "的母公司", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確出現「Deutsche Post」，現行逐字稿漏聽此公司名。"}
+{"start": 1170.0, "pos": 9, "before": "的母公司", "from": "", "to": "Deutsche Post", "after": "是差不多", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確出現「Deutsche Post」，現行逐字稿漏聽此公司名。"}
+{"start": 1451.76, "pos": 2, "before": "他說", "from": "", "to": "紅鯉魚與綠鯉魚與驢", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「紅鯉魚與綠鯉魚與驢」，現行逐字稿漏聽此句。"}
 {"start": 1455.94, "pos": 3, "before": "應該跟", "from": "AIDA", "to": "癌大", "after": "的小孩也", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1458.0, "pos": 3, "before": "最近聽", "from": "AIDA", "to": "癌大", "after": "分享育兒", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1469.2, "pos": 3, "before": "先前聽", "from": "AIDA", "to": "癌大", "after": "在投資股", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -43,5 +49,6 @@
 {"start": 2396.72, "pos": 4, "before": "聽您說您", "from": "每", "to": "美", "after": "股大概每", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2629.75, "pos": 10, "before": "過一個很", "from": "微米", "to": "萎靡", "after": "的生活，", "source": "git:bc19257"}
 {"start": 2755.41, "pos": 1, "before": "很", "from": "肥累", "to": "匪類", "after": "打電動的", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
+{"start": 2859.74, "pos": 4, "before": "就是默默", "from": "的", "to": "當聽眾", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「當聽眾」，現行逐字稿漏詞。"}
 {"start": 3053.14, "pos": 2, "before": "這個", "from": "弟友", "to": "待遇", "after": "真的是很", "source": "git:bc19257"}
 {"start": 3055.78, "pos": 3, "before": "你可以", "from": "囤", "to": "吞", "after": "，", "source": "git:bc19257"}

@@ -1,7 +1,12 @@
+{"start": 306.77, "pos": 14, "before": "國的鋼鐵", "from": "率", "to": "鋁", "after": "，或者說", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修鋼鐵鋁留建設股"}
+{"start": 310.67, "pos": 37, "before": "股票，老", "from": "老", "to": "樣", "after": "子要記得", "source": "dual_asr:breeze25+qwen4+audit", "note": "「老老子」為「老樣子」的誤聽，Breeze 確認。"}
+{"start": 310.67, "pos": 67, "before": "一個循環", "from": "股", "to": "", "after": "可能會比", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 無「股可能」三字，現行稿多餘；但此處口語不確定性高，保留觀望。"}
 {"start": 430.77, "pos": 0, "before": "", "from": "Monish Pablai", "to": "Mohnish Pabrai", "after": "", "source": "review", "note": "tier1c: Mohnish Pabrai"}
 {"start": 654.12, "pos": 7, "before": "從他賀寶", "from": "福", "to": "芙", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
+{"start": 659.06, "pos": 0, "before": "", "from": "", "to": "標題寫這個然後就講說", "after": "他去打直", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫在「一集節目」與「他去打直銷」之間有「標題寫這個然後就講說」，現行逐字稿漏句。"}
 {"start": 720.48, "pos": 0, "before": "", "from": "建亞", "to": "尖牙", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "建亞→尖牙; 建亞股→尖牙股"}
 {"start": 788.7, "pos": 3, "before": "那像是", "from": "Parenting", "to": "Palantir", "after": "那時候也", "source": "llm:qwen/qwen3.8-27b", "note": "Parenting→Palantir (company)"}
+{"start": 913.48, "pos": 6, "before": "是由這個", "from": "B.O.H.", "to": "Bill Hwang", "after": "去操盤", "source": "dual_asr:breeze25+qwen4+audit", "note": "正名為Bill Hwang"}
 {"start": 1008.84, "pos": 3, "before": "像是瑞", "from": "幸", "to": "信", "after": "野村", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞幸→瑞信"}
 {"start": 1033.54, "pos": 1, "before": "瑞", "from": "幸", "to": "信", "after": "目前是講", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞幸→瑞信"}
 {"start": 1050.77, "pos": 6, "before": "你看到瑞", "from": "幸", "to": "信", "after": "跟這個", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞幸→瑞信"}
@@ -16,6 +21,8 @@
 {"start": 1254.62, "pos": 0, "before": "", "from": "楊", "to": "揚", "after": "明光就是", "source": "qwen:qwen/qwen3.8-27b", "note": "楊明→陽明; 楊明光→揚明光"}
 {"start": 1255.92, "pos": 6, "before": "隻股票叫", "from": "楊", "to": "揚", "after": "明光", "source": "qwen:qwen/qwen3.8-27b", "note": "楊明→陽明; 楊明光→揚明光"}
 {"start": 1280.82, "pos": 19, "before": "nel跟", "from": "VRCOMCBS", "to": "ViacomCBS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "VRCOMCBS→ViacomCBS"}
+{"start": 1288.86, "pos": 2, "before": "各個", "from": "三位", "to": "山峰", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為山峰配山谷"}
+{"start": 1296.84, "pos": 0, "before": "", "from": "資金", "to": "所以你", "after": "可能就要", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze-ASR 此處為「所以你可能就要搞清楚說」，與前句「代表你可以賺到很多錢」語意銜接合理；「資金可能」明顯為誤聽。"}
 {"start": 1312.44, "pos": 6, "before": "了很多的", "from": "VRCOMCBS", "to": "ViacomCBS", "after": "跟Dis", "source": "qwen:qwen/qwen3.8-27b", "note": "VRCOMCBS→ViacomCBS"}
 {"start": 1333.14, "pos": 2, "before": "然後", "from": "VRCOMCBS", "to": "ViacomCBS", "after": "高點發債", "source": "qwen:qwen/qwen3.8-27b", "note": "VRCOMCBS→ViacomCBS"}
 {"start": 1395.64, "pos": 3, "before": "就是瑞", "from": "幸", "to": "信", "after": "野村", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞幸→瑞信"}
@@ -26,12 +33,15 @@
 {"start": 1755.05, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大陪我度", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1760.97, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大能夠說", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1763.55, "pos": 3, "before": "最後祝", "from": "愛", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1795.65, "pos": 0, "before": "", "from": "", "to": "越拉", "after": "越長的話", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「越拉越長」，現行逐字稿漏掉「拉」字。"}
 {"start": 2013.97, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大好這個", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2043.07, "pos": 3, "before": "想請教", "from": "挨", "to": "癌", "after": "大建議哪", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2044.87, "pos": 7, "before": "面是感謝", "from": "挨", "to": "癌", "after": "大祝福挨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2044.87, "pos": 11, "before": "癌大祝福", "from": "挨", "to": "癌", "after": "大跟Li", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2046.85, "pos": 8, "before": "出生的小", "from": "挨", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2049.53, "pos": 7, "before": "你這個是", "from": "谷", "to": "股", "after": "海大哉問", "source": "review", "note": "審核時整詞修正（Qwen 只能改【】內的字）：股海大哉問（使用者在審核頁指定）"}
+{"start": 2121.25, "pos": 2, "before": "那個", "from": "不然", "to": "部位", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「不然」語意不通，對照聽寫為「部位」（倉位），與上下文定期定額扣的語境完全吻合。"}
+{"start": 2150.53, "pos": 6, "before": "你等得到", "from": "", "to": "嗎", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「嗎」，語意完全相反；對照聽寫與後文語境均支持疑問句。"}
 {"start": 2213.01, "pos": 0, "before": "", "from": "圈支", "to": "權值", "after": "股的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
 {"start": 2374.83, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2375.23, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大我愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -39,3 +49,5 @@
 {"start": 2393.95, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "終於有新", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2415.82, "pos": 6, "before": "都直接找", "from": "蘇丹", "to": "書單", "after": "的書", "source": "git:bc19257"}
 {"start": 2495.24, "pos": 0, "before": "", "from": "KDRSI ", "to": "KD、RSI、", "after": "MACD", "source": "review", "note": "tier1c: technical indicators"}
+{"start": 2510.3, "pos": 4, "before": "或是說上", "from": "GN", "to": "鉅亨", "after": "網", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為鉅亨網非巨人王"}
+{"start": 2511.22, "pos": 0, "before": "", "from": "GN", "to": "鉅亨", "after": "網有一個", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為鉅亨網非巨人王"}

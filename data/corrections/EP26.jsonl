@@ -1,4 +1,5 @@
 {"start": 45.69, "pos": 14, "before": "購，輸入", "from": "GLOAYE", "to": "GOOAYE", "after": "還可以享", "source": "git:bc19257"}
+{"start": 75.64, "pos": 0, "before": "", "from": "藍叫常規常", "to": "懶叫長歸長", "after": "啦，但是", "source": "dual_asr:breeze25+qwen4+audit", "note": "修懶叫與長歸長"}
 {"start": 328.89, "pos": 1, "before": "那", "from": "白雲過", "to": "百靈果", "after": "也被攻擊", "source": "git:bc19257"}
 {"start": 472.19, "pos": 3, "before": "我覺得", "from": "白", "to": "百", "after": "靈果的分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 562.6, "pos": 2, "before": "我在", "from": "白雲國", "to": "百靈果", "after": "的節目，", "source": "git:bc19257"}
@@ -12,5 +13,6 @@
 {"start": 1091.85, "pos": 11, "before": "的義大利", "from": "捧魚宴", "to": "彭于晏", "after": "，", "source": "git:bc19257"}
 {"start": 1319.65, "pos": 7, "before": "個所謂的", "from": "池多", "to": "褫奪", "after": "公權的應", "source": "git:bc19257"}
 {"start": 1331.39, "pos": 3, "before": "你也就", "from": "池多", "to": "褫奪", "after": "公權，", "source": "git:bc19257"}
+{"start": 1495.81, "pos": 0, "before": "", "from": "這", "to": "那我就講了，政治的", "after": "角力我們", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏詞並拒理性看到"}
 {"start": 1594.99, "pos": 4, "before": "今天我們", "from": "骨骸", "to": "股癌", "after": "現在，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1627.63, "pos": 3, "before": "我覺得", "from": "骨骸", "to": "股癌", "after": "我喜歡你", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}

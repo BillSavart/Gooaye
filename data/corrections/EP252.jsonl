@@ -2,8 +2,12 @@
 {"start": 391.18, "pos": 65, "before": "或者是法", "from": "輪", "to": "人", "after": "圈的人，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 545.3, "pos": 30, "before": "一下，說", "from": "愛", "to": "癌", "after": "大我覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 545.3, "pos": 53, "before": "，或者說", "from": "愛", "to": "癌", "after": "大我覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1068.31, "pos": 5, "before": "面那些講", "from": "說", "to": "的都是", "after": "錯的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「前面那些講的都是錯的」，語意通順且與上下文一致（前文提到某些預測是錯的）；現行逐字稿「講說錯的」語法不通，明顯辨識錯誤。"}
 {"start": 1317.77, "pos": 6, "before": "是關於烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 1475.09, "pos": 2, "before": "如果", "from": "要減", "to": "想要撿", "after": "的話我就", "source": "dual_asr:breeze25+qwen4+audit", "note": "「如果」→「如果想要」（Breeze 一致）；「減」→「撿」。"}
 {"start": 1556.36, "pos": 4, "before": "張錫還是", "from": "艾謝", "to": "愛榭", "after": "克他喊多", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
+{"start": 1659.46, "pos": 0, "before": "", "from": "裡面", "to": "也", "after": "沒有人看", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我們也沒有人看得懂」，現行「裡面没有人看得到」語意有誤且漏字。"}
+{"start": 1659.46, "pos": 6, "before": "有人看得", "from": "到", "to": "懂", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我們也沒有人看得懂」，現行「裡面没有人看得到」語意有誤且漏字。"}
 {"start": 1752.88, "pos": 21, "before": "過一個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1827.7, "pos": 8, "before": "有宇宙大", "from": "博", "to": "崩", "after": "盤，", "source": "git:bc19257"}
 {"start": 1830.02, "pos": 12, "before": "麼時候會", "from": "博企", "to": "崩盤", "after": "，", "source": "git:bc19257"}
@@ -12,6 +16,7 @@
 {"start": 1888.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1889.5, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2115.31, "pos": 5, "before": "上就買了", "from": "陣容", "to": "正隆", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "陣容→正隆 (company)"}
+{"start": 2202.45, "pos": 4, "before": "然後之後", "from": "舉例講", "to": "繼續漲的", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "長應為漲表股價上漲"}
 {"start": 2395.89, "pos": 4, "before": "所以希望", "from": "AIDA", "to": "癌大", "after": "能夠幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2400.81, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2401.37, "pos": 3, "before": "最後祝", "from": "AIDA", "to": "癌大", "after": "心想事成", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -25,5 +30,6 @@
 {"start": 2913.5, "pos": 5, "before": "後上集聽", "from": "Ida", "to": "癌大", "after": "說視況不", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2913.5, "pos": 8, "before": "聽癌大說", "from": "視", "to": "市", "after": "況不好，", "source": "llm:qwen/qwen3.8-27b", "note": "視況→市況 (term)"}
 {"start": 2915.5, "pos": 11, "before": "經發哥在", "from": "PR10", "to": "PE10", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "PR10→PE10 (term)"}
+{"start": 2945.5, "pos": 8, "before": "ong ", "from": "Show", "to": "Short", "after": "部位維持", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Show」與「Short」語音相近，上下文為多空部位對沖策略，應為 Long Short。"}
 {"start": 2957.92, "pos": 8, "before": "注意到馬", "from": "斯", "to": "士", "after": "基跟ZI", "source": "qwen:qwen/qwen3.8-27b", "note": "馬斯基→馬士基"}
 {"start": 3001.14, "pos": 17, "before": "收斂它的", "from": "進製", "to": "淨值", "after": "，", "source": "git:bc19257"}

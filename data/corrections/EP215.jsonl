@@ -1,4 +1,5 @@
 {"start": 89.6, "pos": 6, "before": "透過我們", "from": "古來", "to": "股癌", "after": "的賣場購", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 124.06, "pos": 12, "before": "性，但是", "from": "素", "to": "恕", "after": "難想像每", "source": "dual_asr:breeze25+qwen4+audit", "note": "「恕難想像」為正確用詞，ASR 誤聽為「素難想像」。"}
 {"start": 394.57, "pos": 11, "before": "購德國的", "from": "試", "to": "世", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "試創→世創"}
 {"start": 400.53, "pos": 15, "before": "鎖死死的", "from": "試", "to": "世", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "試創→世創"}
 {"start": 409.63, "pos": 6, "before": "事後證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -7,9 +8,14 @@
 {"start": 482.21, "pos": 4, "before": "對於環球", "from": "鏡", "to": "晶", "after": "來說，", "source": "qwen:qwen/qwen3.8-27b", "note": "環球鏡→環球晶"}
 {"start": 519.73, "pos": 7, "before": "測是環球", "from": "鏡", "to": "晶", "after": "應該不會", "source": "qwen:qwen/qwen3.8-27b", "note": "環球鏡→環球晶"}
 {"start": 559.21, "pos": 5, "before": "領的中美", "from": "金", "to": "晶", "after": "環球界，", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
+{"start": 559.21, "pos": 8, "before": "美晶環球", "from": "界", "to": "晶集團", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「環球界」為誤聽，對照聽寫及上下文（中美晶子公司）可確認原音為「環球晶集團」。"}
 {"start": 560.87, "pos": 6, "before": "購德國的", "from": "事", "to": "世", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "事創→世創"}
 {"start": 619.51, "pos": 0, "before": "", "from": "Cathyway", "to": "Cathie Wood", "after": "也被大家", "source": "git:bc19257"}
 {"start": 1017.85, "pos": 10, "before": "到他們法", "from": "術", "to": "說", "after": "會講，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 1349.13, "pos": 7, "before": "Pal的", "from": "Vamo", "to": "Venmo", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "Venmo 是 PayPal 旗下的數位支付服務，正確拼寫為 Venmo，現行逐字稿誤聽為 Vamo。"}
+{"start": 1388.59, "pos": 0, "before": "", "from": "以", "to": "像之", "after": "前隱私權", "source": "dual_asr:breeze25+qwen4+audit", "note": "「以前隱私權益回價區」語意不通且與上下文不符；對照聽寫為「像之前隱私權一揮下去」，搭配下一句「那些第三方電商就受到很大的打擊」完全吻合（指 Apple 隱私權政"}
+{"start": 1388.59, "pos": 6, "before": "前隱私權", "from": "益回價區", "to": "一揮下去", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「以前隱私權益回價區」語意不通且與上下文不符；對照聽寫為「像之前隱私權一揮下去」，搭配下一句「那些第三方電商就受到很大的打擊」完全吻合（指 Apple 隱私權政"}
+{"start": 1727.03, "pos": 8, "before": "就是什麼", "from": "web free", "to": "web3", "after": "什麼，", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文[1729.55]即為「因為web3有很多非常難以克服的東西」，對照聽寫亦為 web3，「web free」明顯是同音誤聽。"}
 {"start": 1904.15, "pos": 16, "before": "n旗下的", "from": "Cybersystem", "to": "Kuiper Systems", "after": ",", "source": "git:bc19257"}
 {"start": 2129.97, "pos": 0, "before": "", "from": "Kyber System", "to": "Kuiper Systems", "after": "跟Spa", "source": "git:bc19257"}
 {"start": 2293.29, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安安你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -17,4 +23,6 @@
 {"start": 2310.79, "pos": 0, "before": "", "from": "008", "to": "", "after": "跟美國的", "source": "git:bc19257"}
 {"start": 2675.56, "pos": 10, "before": "人會衝去", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2867.18, "pos": 7, "before": "像是塔雷", "from": "波", "to": "伯", "after": "反脆弱裡", "source": "git:bc19257"}
+{"start": 2877.84, "pos": 0, "before": "", "from": "據", "to": "那舉例來", "after": "說我念的", "source": "dual_asr:breeze25+qwen4+audit", "note": "兼正工科同音誤聽"}
+{"start": 2877.84, "pos": 10, "before": "念的其他", "from": "功課", "to": "工科", "after": "的東西，", "source": "dual_asr:breeze25+qwen4+audit", "note": "兼正工科同音誤聽"}
 {"start": 2904.84, "pos": 7, "before": "去賭這個", "from": "齊全", "to": "期權", "after": "的味道，", "source": "git:bc19257"}

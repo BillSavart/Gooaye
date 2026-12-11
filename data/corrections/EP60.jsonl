@@ -1,3 +1,4 @@
+{"start": 86.12, "pos": 6, "before": "真的非常", "from": "棒", "to": "的快", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文都在強調速度快，對照聽寫為「非常的快」，「非常棒」明顯是同音誤聽。"}
 {"start": 98.12, "pos": 18, "before": "屬優惠碼", "from": "Lagooay", "to": "Lagooaye", "after": "，首次下", "source": "git:bc19257"}
 {"start": 540.88, "pos": 5, "before": "且也不是", "from": "隻", "to": "只", "after": "買美國業", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 544.46, "pos": 7, "before": "件事情對", "from": "智捷", "to": "字節", "after": "跳動來說", "source": "qwen:qwen/qwen3.8-27b", "note": "智捷跳動→字節跳動"}
@@ -12,8 +13,11 @@
 {"start": 1084.34, "pos": 0, "before": "", "from": "艾謝", "to": "愛榭", "after": "克的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 1159.12, "pos": 0, "before": "", "from": "我現在錄影", "to": "錄音公布入手騰訊", "after": "，", "source": "git:bc19257"}
 {"start": 1159.44, "pos": 0, "before": "", "from": "不", "to": "陸續", "after": "入手騰訊", "source": "git:bc19257"}
+{"start": 1207.72, "pos": 6, "before": "一位這個", "from": "Avengersof4,", "to": "Avengers of Thor，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 'Avengers of Thor'（聽眾ID），現行逐字稿 'Avengersof4' 為誤聽。"}
 {"start": 1268.7, "pos": 4, "before": "五星吹捧", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1270.72, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大脾氣真", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1275.5, "pos": 0, "before": "", "from": "長", "to": "漲", "after": "一點就爽", "source": "dual_asr:breeze25+qwen4+audit", "note": "漲一點就爽得接下段"}
+{"start": 1275.5, "pos": 5, "before": "一點就爽", "from": "了一點，", "to": "得", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "漲一點就爽得接下段"}
 {"start": 1285.44, "pos": 5, "before": "自從聽了", "from": "挨", "to": "癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1287.76, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1292.9, "pos": 7, "before": "家認真聽", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -39,6 +43,7 @@
 {"start": 1800.92, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1814.8, "pos": 2, "before": "感謝", "from": "骨骸", "to": "股癌", "after": "改善我們", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1823.32, "pos": 7, "before": "雞跪著吹", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 1823.32, "pos": 0, "before": "", "from": "知", "to": "汁", "after": "男菜雞跪", "source": "dual_asr:breeze25+qwen4+audit", "note": "股癌梗汁男非吃南"}
 {"start": 1826.92, "pos": 3, "before": "站著吹", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1827.9, "pos": 3, "before": "坐著吹", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1828.74, "pos": 5, "before": "著也要吹", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

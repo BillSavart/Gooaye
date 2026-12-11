@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 24, "before": "、優迪與", "from": "Laonge棉脂淨", "to": "L'ange 棉之境", "after": "贊助。", "source": "git:bc19257"}
+{"start": 407.71, "pos": 0, "before": "", "from": "不", "to": "你的部位", "after": "要開始縮", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「你的部位要開始縮起來」，現行逐字稿漏掉「你的部位要」且誤將「要」聽成「不要」。"}
 {"start": 850.18, "pos": 5, "before": "覺得在烏", "from": "鴉", "to": "俄", "after": "戰爭之後", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 857.26, "pos": 6, "before": "人會講說", "from": "古埃", "to": "股癌", "after": "謝孟恭他", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1106.88, "pos": 0, "before": "", "from": "Cross track", "to": "CrowdStrike", "after": "我有加，", "source": "git:bc19257"}
@@ -13,6 +14,7 @@
 {"start": 1704.6, "pos": 0, "before": "", "from": "ASMO", "to": "ASML", "after": "是垃圾嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "ASMO→ASML"}
 {"start": 1705.94, "pos": 0, "before": "", "from": "硬", "to": "應", "after": "材是垃圾", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
 {"start": 1782.81, "pos": 12, "before": "都是透過", "from": "QQM", "to": "QQQM", "after": ",", "source": "git:bc19257"}
+{"start": 1937.63, "pos": 9, "before": "這個不夠", "from": "賺", "to": "專業", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在說「坐在電腦前面有兩個螢幕」才叫專業，對照聽寫明確為「不夠專業」。"}
 {"start": 1979.82, "pos": 4, "before": "再來就是", "from": "每", "to": "美", "after": "股只要有", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2017.56, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "唸到留言", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2122.82, "pos": 9, "before": "在買什麼", "from": "VTVO0050", "to": "VT、VOO、0050", "after": ",", "source": "git:bc19257"}

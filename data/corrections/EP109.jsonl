@@ -1,3 +1,6 @@
+{"start": 13.89, "pos": 18, "before": "保養專家", "from": "漫代馬聯", "to": "曼黛瑪蓮", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名應為曼黛瑪蓮，兩份聽寫均指向此名稱"}
+{"start": 17.77, "pos": 0, "before": "", "from": "漫代馬聯", "to": "曼黛瑪蓮", "after": "源自於法", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名修正；法文名稱依品牌官網應為 Mode Marie"}
+{"start": 17.77, "pos": 9, "before": "自於法文", "from": "Maud", "to": "Mode", "after": " Mar", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名修正；法文名稱依品牌官網應為 Mode Marie"}
 {"start": 65.67, "pos": 28, "before": "下面有個", "from": "骨骸", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 152.15, "pos": 39, "before": "它翻成說", "from": "自負", "to": "致富", "after": "心態。", "source": "git:bc19257"}
 {"start": 214.65, "pos": 16, "before": "提供兩個", "from": "魚露", "to": "Lulu ", "after": "以及秋口", "source": "git:bc19257"}
@@ -55,6 +58,7 @@
 {"start": 1860.34, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1861.02, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1911.36, "pos": 4, "before": "他說感謝", "from": "矮", "to": "癌", "after": "大以及G", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1947.3, "pos": 8, "before": "感謝這個", "from": "Waji", "to": "瓦基", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "Waji為網紅瓦基不可刪"}
 {"start": 1967.04, "pos": 9, "before": "GG的對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2030.44, "pos": 7, "before": "為群組裡", "from": "麵", "to": "面", "after": "人這麼多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2060.36, "pos": 8, "before": "什麼中磊", "from": "奇蹟", "to": " 、啟碁", "after": "", "source": "git:bc19257"}

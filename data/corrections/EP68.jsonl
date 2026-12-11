@@ -1,3 +1,5 @@
+{"start": 738.7, "pos": 8, "before": "錯的標的", "from": "地", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「標的地」為誤聽，應為「標的」；對照聽寫同段落亦為「標的」。"}
+{"start": 739.76, "pos": 9, "before": "錯的標的", "from": "地", "to": "", "after": "其實也已", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「標的地」應為「標的」。"}
 {"start": 869.23, "pos": 5, "before": "訴新的菜", "from": "肌", "to": "雞", "after": "說", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 987.47, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面他發", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1015.89, "pos": 0, "before": "", "from": "Invidia", "to": "NVIDIA", "after": "", "source": "review", "note": "tier1c: NVIDIA"}
@@ -10,11 +12,15 @@
 {"start": 1083.53, "pos": 7, "before": "軟銀他買", "from": "Code", "to": "Call", "after": "在這家現", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1135.21, "pos": 1, "before": "軟", "from": "硬", "to": "銀", "after": "持有的T", "source": "qwen:qwen/qwen3.8-27b", "note": "軟硬→軟銀"}
 {"start": 1190.27, "pos": 3, "before": "你看軟", "from": "硬", "to": "銀", "after": "的孫正義", "source": "qwen:qwen/qwen3.8-27b", "note": "軟硬→軟銀"}
+{"start": 1299.38, "pos": 3, "before": "馬斯克", "from": "架", "to": "駕", "after": "崩啊", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為駕崩非架崩"}
 {"start": 1411.38, "pos": 2, "before": "搭配", "from": "古", "to": "股", "after": "癌的新客", "source": "llm:qwen/qwen3.8-27b", "note": "古癌→股癌 (proper_noun)"}
 {"start": 1413.24, "pos": 12, "before": "yena", "from": "古", "to": "股", "after": "癌", "source": "llm:qwen/qwen3.8-27b", "note": "古癌→股癌 (proper_noun)"}
+{"start": 1413.24, "pos": 0, "before": "", "from": "innagooayena股癌", "to": "INNAGOOAYE", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "折扣碼應為 INNAGOOAYE，對照聽寫與詞彙提示均一致；「na股癌」為辨識幻覺殘留。"}
+{"start": 1430.02, "pos": 6, "before": "西韋靠邊", "from": "", "to": "站", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：原音為「靠邊站」，現行逐字稿缺少「站」字。"}
 {"start": 1438.56, "pos": 2, "before": "如合", "from": "醫", "to": "一、", "after": "生華科", "source": "git:bc19257"}
 {"start": 1501.27, "pos": 0, "before": "", "from": "壽星", "to": "受薪", "after": "階級都還", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 1540.95, "pos": 1, "before": "中", "from": "育", "to": "裕", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "中育→中裕"}
+{"start": 1562.72, "pos": 3, "before": "大家就", "from": "嚇了一", "to": "下裡", "after": "巴人", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語應為下里巴人"}
 {"start": 1643.62, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1652.3, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大讚嘆挨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1652.3, "pos": 6, "before": "癌大讚嘆", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

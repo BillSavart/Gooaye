@@ -3,6 +3,8 @@
 {"start": 118.48, "pos": 0, "before": "", "from": "Anel", "to": "Anello", "after": " 360", "source": "review", "note": "tier1c: Anello 360"}
 {"start": 119.2, "pos": 0, "before": "", "from": "A Nero", "to": "Anel 360", "after": " 那個也", "source": "git:bc19257"}
 {"start": 119.2, "pos": 0, "before": "", "from": "Anel", "to": "Anello", "after": " 360", "source": "review", "note": "tier1c: Anello 360"}
+{"start": 190.46, "pos": 1, "before": "就", "from": "貝拉翹貝拉翹", "to": "Bella Ciao Bella Ciao", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "統一義文歌名"}
+{"start": 198.06, "pos": 2, "before": "叫做", "from": "Alivedici", "to": "Arrivederci", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "義大利語「再見」為 Arrivederci，現行逐字稿拼寫錯誤。"}
 {"start": 209.04, "pos": 1, "before": "那", "from": "Alivedici", "to": "Arrivederci", "after": "就單純的", "source": "git:bc19257"}
 {"start": 271.68, "pos": 3, "before": "或是講", "from": "Alleveteci", "to": "Arrivederci", "after": "", "source": "git:bc19257"}
 {"start": 351.32, "pos": 2, "before": "富邦", "from": "精", "to": "金", "after": "要去病日", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦精→富邦金; 日勝精→日盛金"}
@@ -11,6 +13,10 @@
 {"start": 407.0, "pos": 6, "before": "是有富邦", "from": "精", "to": "金", "after": "或日勝精", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦精→富邦金; 日勝精→日盛金"}
 {"start": 407.0, "pos": 9, "before": "邦金或日", "from": "勝精", "to": "盛金", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦精→富邦金; 日勝精→日盛金"}
 {"start": 410.8, "pos": 3, "before": "那富邦", "from": "精", "to": "金", "after": "就是因為", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦精→富邦金"}
+{"start": 561.72, "pos": 2, "before": "我就", "from": "", "to": "有", "after": "進去壓日", "source": "dual_asr:breeze25+qwen4+audit", "note": "「日升」應為「日盛金 (5820)」；對照聽寫與上下文一致。"}
+{"start": 561.72, "pos": 7, "before": "進去壓日", "from": "升", "to": "盛", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「日升」應為「日盛金 (5820)」；對照聽寫與上下文一致。"}
+{"start": 562.96, "pos": 6, "before": "在那個股", "from": "來", "to": "癌", "after": "的", "source": "dual_asr:breeze25+qwen4+audit", "note": "股癌且後段已有粉專上面"}
+{"start": 565.04, "pos": 0, "before": "", "from": "那個股來的", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "幻覺重複段，對照聽寫無此句。"}
 {"start": 565.98, "pos": 14, "before": "小小的對", "from": "賬", "to": "帳", "after": "單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 572.82, "pos": 6, "before": "來你也會", "from": "找蟹", "to": "早洩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
 {"start": 575.12, "pos": 13, "before": "urry", "from": "找蟹", "to": "早洩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
@@ -28,9 +34,13 @@
 {"start": 927.76, "pos": 0, "before": "", "from": "Tag2", "to": "Take-Two", "after": " Int", "source": "review", "note": "tier1c: Take-Two Interactive"}
 {"start": 938.66, "pos": 10, "before": "I就是動", "from": "勢", "to": "視", "after": "暴雪", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
 {"start": 941.04, "pos": 1, "before": "動", "from": "勢", "to": "視", "after": "暴雪也是", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
+{"start": 970.96, "pos": 19, "before": "077電", "from": "域", "to": "馭", "after": "叛客這家", "source": "dual_asr:breeze25+qwen4+audit", "note": "「電域叛客」為聽錯，官方中文名稱為「電馭叛客」（Cyberpunk 2077），對照聽寫亦確認為「電馭叛客」。"}
 {"start": 1012.03, "pos": 0, "before": "", "from": "不是在賣什麼保養品", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1082.97, "pos": 11, "before": "一個黑屌", "from": "梯", "to": "T", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "黑屌梯→黑屌T (term)"}
 {"start": 1087.39, "pos": 2, "before": "黑屌", "from": "梯", "to": "T", "after": "還是沒抽", "source": "llm:qwen/qwen3.8-27b", "note": "黑屌梯→黑屌T (term)"}
+{"start": 1190.63, "pos": 7, "before": "是股東的", "from": "鴨子", "to": "壓力", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「鴨子」為「壓力」之誤聽，上下文為趕鴨子上架的原因推測"}
+{"start": 1214.75, "pos": 6, "before": "是當時的", "from": "543", "to": "巫師3", "after": "或是GT", "source": "dual_asr:breeze25+qwen4+audit", "note": "「543」為語音辨識誤聽，對照聽寫明確顯示原音為「巫師3」（The Witcher 3），符合上下文討論年度遊戲的語境。"}
+{"start": 1340.97, "pos": 5, "before": "8歲遊戲", "from": "師族", "to": "時數", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為遊戲時數非次數"}
 {"start": 1516.72, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "有在賣這", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1526.04, "pos": 8, "before": "那個黑屌", "from": "梯", "to": "T", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "黑屌梯→黑屌T (term)"}
 {"start": 1664.2, "pos": 5, "before": "是一個是", "from": "TC-TZF", "to": "TCEZF", "after": "", "source": "git:bc19257"}
@@ -40,5 +50,9 @@
 {"start": 1882.23, "pos": 2, "before": "雖然", "from": "AIDA", "to": "癌大", "after": "說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1887.07, "pos": 2, "before": "好險", "from": "AIDA", "to": "癌大", "after": "沒有考上", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1907.49, "pos": 5, "before": "後最後面", "from": "掛", "to": "括", "after": "號說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1976.33, "pos": 7, "before": "我要贊助", "from": "QA", "to": "股癌", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "國外與QA皆股癌誤聽"}
 {"start": 2254.49, "pos": 4, "before": "五星吹吹", "from": "來", "to": "癌", "after": "大出品必", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2264.69, "pos": 3, "before": "都必聽", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2398.05, "pos": 5, "before": "已經拆成", "from": "1 1 1 1", "to": "五分之一五分之一", "after": "這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "「1 1 1 1」為語音辨識將「五分之一」誤聽反複所致，對照聽寫與分批投入語境均確認原音為「五分之一」。"}
+{"start": 2401.75, "pos": 6, "before": "以突破追", "from": "1 1 1", "to": "五分之一嘛", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「1 1 1」應為「五分之一」；句尾「嘛」為語氣詞，對照聽寫確認存在。"}
+{"start": 2406.55, "pos": 3, "before": "你追了", "from": "1 1 1", "to": "五分之一", "after": "之後", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「1 1 1」應為「五分之一」。"}

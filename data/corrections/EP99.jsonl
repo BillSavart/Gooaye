@@ -1,4 +1,7 @@
 {"start": 58.27, "pos": 52, "before": "優惠碼，", "from": "吉祥", "to": "旗下", "after": "臉部保養", "source": "llm:qwen/qwen3.8-27b", "note": "吉祥→旗下 (term)"}
+{"start": 390.71, "pos": 0, "before": "", "from": "廣告啊我今天買了一大堆", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "與[389.65]「那我今天買了一大堆」重複，對照聽寫此處無對應語句，屬辨識幻覺。"}
+{"start": 693.09, "pos": 4, "before": "然後最後", "from": "", "to": "面就", "after": "變成我一", "source": "dual_asr:breeze25+qwen4+audit", "note": "「抓人啊」語意不通，對照聽寫「坐在那」更符合上下文語境。"}
+{"start": 693.09, "pos": 12, "before": "我一個人", "from": "抓人啊", "to": "坐在那", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「抓人啊」語意不通，對照聽寫「坐在那」更符合上下文語境。"}
 {"start": 998.45, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不會餓", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1006.41, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號並不是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1007.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號詢問我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -20,11 +23,18 @@
 {"start": 1378.09, "pos": 2, "before": "同意", "from": "挨", "to": "癌", "after": "大說的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1381.35, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1394.17, "pos": 5, "before": "時候去百", "from": "年廣大", "to": "靈果", "after": "訪問才知", "source": "review", "note": "tier1b: Bailingguo Podcast"}
+{"start": 1433.69, "pos": 4, "before": "那種熱血", "from": "宅", "to": "仔", "after": "是最可怕", "source": "dual_asr:breeze25+qwen4+audit", "note": "「熱血仔」為台語常見說法，Breeze 亦聽為「熱血仔」；「宅」為同音誤字。"}
+{"start": 1448.39, "pos": 3, "before": "你可以", "from": "結愛", "to": "接案", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「結愛」為同音誤聽，上下文與對照聽寫均為「接案」（接案子）"}
+{"start": 1469.53, "pos": 4, "before": "然後這個", "from": "朱偉哥", "to": "主委歌", "after": "單讚", "source": "dual_asr:breeze25+qwen4+audit", "note": "「朱偉」應為「主委」（聽眾對主持人的稱呼），「哥單」應為「歌單」。後文[1471.81]「推薦朱偉跟印尼歌手」同樣有誤但不在可修改範圍。"}
+{"start": 1548.07, "pos": 2, "before": "你看", "from": "國外", "to": "股癌", "after": "這樣會可", "source": "dual_asr:breeze25+qwen4+audit", "note": "國外應為股癌且漏我字"}
+{"start": 1548.07, "pos": 6, "before": "股癌這樣", "from": "會", "to": "我也", "after": "可以這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "國外應為股癌且漏我字"}
 {"start": 1562.55, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大是優質", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1576.81, "pos": 4, "before": "另外想請", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1585.15, "pos": 4, "before": "ikeg", "from": "底線", "to": "_", "after": "19的男", "source": "git:bc19257"}
 {"start": 1589.49, "pos": 6, "before": "想聽看看", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1624.66, "pos": 9, "before": "去看它裡", "from": "麵", "to": "面", "after": "包的是什", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1657.06, "pos": 10, "before": "點像是用", "from": "財產", "to": "猜的", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「財產」與上下文語意不符，對照聽寫為「猜的」，且前後文描述0056由團隊推估高股息，用「猜的」才合理。"}
+{"start": 1769.86, "pos": 2, "before": "哈哈", "from": "白了位", "to": " by the way", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「白了位」為幻覺，對照聽寫與上下文均指向英文片語 by the way。"}
 {"start": 1873.42, "pos": 5, "before": "碼了多張", "from": "續婦", "to": "旭富", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "續婦→旭富"}
 {"start": 1882.7, "pos": 8, "before": "慰他看看", "from": "星星", "to": "欣興", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 1892.18, "pos": 3, "before": "禮拜一", "from": "續婦", "to": "旭富", "after": "發重訊說", "source": "qwen:qwen/qwen3.8-27b", "note": "續婦→旭富"}

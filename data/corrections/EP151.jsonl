@@ -6,6 +6,7 @@
 {"start": 66.26, "pos": 25, "before": "跟芬蘭的", "from": "4KIND", "to": "Fourkind", "after": "認知服務", "source": "git:bc19257"}
 {"start": 448.86, "pos": 5, "before": "剛剛講拿", "from": "呂素", "to": "旅宿", "after": "當例子，", "source": "qwen:qwen/qwen3.8-27b", "note": "呂素→旅宿"}
 {"start": 653.5, "pos": 10, "before": "邊有這種", "from": "錠毛", "to": "定錨", "after": "站長這種", "source": "git:bc19257"}
+{"start": 1166.28, "pos": 11, "before": "當了一下", "from": "missbuster", "to": " Myth Buster", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「當了一下」語意不通，對照聽寫為 Myth Buster（迷思破解），是常見節目段落名稱。Whisper 將 Myth 誤聽為 miss，且漏掉空格與大寫。"}
 {"start": 1236.88, "pos": 4, "before": "或是一些", "from": "效", "to": "校", "after": "務基金，", "source": "llm:qwen/qwen3.8-27b", "note": "效務基金→校務基金 (term)"}
 {"start": 1479.44, "pos": 6, "before": "才開始聽", "from": "來", "to": "癌", "after": "大家的p", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1491.88, "pos": 10, "before": "持股富邦", "from": "煤", "to": "媒", "after": "以及航運", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}

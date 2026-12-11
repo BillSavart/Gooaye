@@ -1,14 +1,22 @@
 {"start": 0.31, "pos": 38, "before": "節目是由", "from": "Coloran", "to": "Klorane", "after": "贊助。C", "source": "git:bc19257"}
 {"start": 0.31, "pos": 48, "before": "e贊助。", "from": "Coloran", "to": "Klorane", "after": "是歐洲藥", "source": "git:bc19257"}
 {"start": 0.31, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 13.97, "pos": 63, "before": "次合作的", "from": "羊", "to": "養", "after": "髮系列用", "source": "dual_asr:breeze25+qwen4+audit", "note": "「羊髮」→「養髮」（同音錯字）；「蜜乳的」→「秘魯的」（地名聽錯）；「金基納」→「金雞納」（Quinine 標準譯名）。對照聽寫與後文語境均可確認。"}
+{"start": 13.97, "pos": 71, "before": "用的就是", "from": "蜜乳", "to": "秘魯", "after": "的金基納", "source": "dual_asr:breeze25+qwen4+audit", "note": "「羊髮」→「養髮」（同音錯字）；「蜜乳的」→「秘魯的」（地名聽錯）；「金基納」→「金雞納」（Quinine 標準譯名）。對照聽寫與後文語境均可確認。"}
+{"start": 13.97, "pos": 75, "before": "秘魯的金", "from": "基", "to": "雞", "after": "納樹皮植", "source": "dual_asr:breeze25+qwen4+audit", "note": "「羊髮」→「養髮」（同音錯字）；「蜜乳的」→「秘魯的」（地名聽錯）；「金基納」→「金雞納」（Quinine 標準譯名）。對照聽寫與後文語境均可確認。"}
 {"start": 68.25, "pos": 49, "before": "雌激素、", "from": "Peregrine", "to": "Paraben ", "after": "防腐劑，", "source": "git:bc19257"}
 {"start": 104.01, "pos": 2, "before": "因為", "from": "扣籃", "to": "Klorane", "after": "它提供限", "source": "git:bc19257"}
 {"start": 104.01, "pos": 20, "before": "的古埃蟹", "from": "竹尾", "to": "主委", "after": "，折了再", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 104.01, "pos": 17, "before": "時獨家的", "from": "古埃蟹", "to": "股癌謝", "after": "主委，折", "source": "dual_asr:breeze25+qwen4+audit", "note": "股癌謝主委與優惠碼"}
+{"start": 104.01, "pos": 33, "before": "惠，優惠", "from": "吧", "to": "碼", "after": "，這個2", "source": "dual_asr:breeze25+qwen4+audit", "note": "股癌謝主委與優惠碼"}
 {"start": 237.52, "pos": 7, "before": "含像沈榮", "from": "金", "to": "津", "after": "他做的一", "source": "git:bc19257"}
 {"start": 275.7, "pos": 7, "before": "天講說吳", "from": "志", "to": "斯", "after": "懷KQ好", "source": "review", "note": "tier1b: Wu Sz-huai"}
 {"start": 682.54, "pos": 3, "before": "這個袁", "from": "真", "to": "征", "after": "，", "source": "git:bc19257"}
 {"start": 709.0, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股大跌1", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 796.79, "pos": 8, "before": "看到這個", "from": "B.O.Eckman", "to": "Bill Ackman", "after": "。", "source": "git:bc19257"}
+{"start": 800.49, "pos": 0, "before": "", "from": "B.O.Eckman", "to": "Bill Ackman", "after": "在股災的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「B.O.Eckman」為幻覺，對照聽寫與上下文確認原音為 Bill Ackman；「暴轉」應為「爆賺」。"}
+{"start": 800.49, "pos": 17, "before": "災的時候", "from": "暴轉", "to": "爆賺", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「B.O.Eckman」為幻覺，對照聽寫與上下文確認原音為 Bill Ackman；「暴轉」應為「爆賺」。"}
+{"start": 871.13, "pos": 0, "before": "", "from": "", "to": "mother fucker，", "after": "這些人都", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示在「這些人都有帶來營收」前有 mother fucker，現行逐字稿漏掉此句。"}
 {"start": 896.83, "pos": 10, "before": "羅斯的車", "from": "程", "to": "臣", "after": "。", "source": "git:bc19257"}
 {"start": 1128.87, "pos": 8, "before": "今天是保", "from": "時捷時富", "to": "險實支實付", "after": "的，", "source": "git:bc19257"}
 {"start": 1396.42, "pos": 8, "before": "然對於東", "from": "點", "to": "典", "after": "，", "source": "git:bc19257"}
@@ -18,6 +26,7 @@
 {"start": 1450.1, "pos": 0, "before": "", "from": "廉價", "to": "聯嘉", "after": "這種，", "source": "git:bc19257"}
 {"start": 1450.94, "pos": 2, "before": "因為", "from": "廉價", "to": "聯嘉", "after": "它出貨給", "source": "git:bc19257"}
 {"start": 1495.7, "pos": 5, "before": "在手上有", "from": "偽", "to": "緯", "after": "創和廣達", "source": "git:bc19257"}
+{"start": 1734.18, "pos": 0, "before": "", "from": "算", "to": "賺", "after": "的比我多", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為左膠減法邏輯：房子比我好、賺的比我多，「算」明顯是同音誤聽。"}
 {"start": 1932.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號你已經", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1935.12, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1944.76, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號雙鴨，", "source": "git:bc19257"}

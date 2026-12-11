@@ -1,13 +1,19 @@
 {"start": 139.54, "pos": 12, "before": "很喜歡看", "from": "Belber", "to": "Bill Burr", "after": "", "source": "git:bc19257"}
 {"start": 141.62, "pos": 8, "before": "沒有看過", "from": "Belber", "to": "Bill Burr", "after": "去道歉", "source": "qwen:qwen/qwen3.8-27b", "note": "Belber→Bill Burr"}
 {"start": 219.1, "pos": 3, "before": "苗栗人", "from": "他吃十壺", "to": "吃石虎", "after": "", "source": "git:bc19257"}
+{"start": 250.64, "pos": 8, "before": "好像坐實", "from": "的", "to": "了這個", "after": "批判這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「了這個」，Breeze 可確認原音"}
+{"start": 266.18, "pos": 4, "before": "就奶子的", "from": "罩", "to": "照片", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「奶子的照片」，且上下文有人說從股癌群變成乳癌群，貼的是照片而非罩杯。"}
+{"start": 414.67, "pos": 10, "before": "下特斯拉", "from": "國中", "to": "股東", "after": "會講的內", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為特斯拉股東會，「國中」為誤聽"}
 {"start": 437.43, "pos": 9, "before": "動卡車跟", "from": "Roaster", "to": "Roadster", "after": " 2", "source": "git:bc19257"}
+{"start": 514.57, "pos": 7, "before": "便宜來打", "from": "到", "to": "造", "after": "更大的一", "source": "dual_asr:breeze25+qwen4+audit", "note": "「市站」為「市佔」（市場佔有率）之誤聽；「打到」依對照聽寫與語意應為「打造」。"}
+{"start": 514.57, "pos": 14, "before": "的一個市", "from": "站", "to": "佔", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「市站」為「市佔」（市場佔有率）之誤聽；「打到」依對照聽寫與語意應為「打造」。"}
 {"start": 549.81, "pos": 5, "before": "們會進入", "from": "相", "to": "廂", "after": "型車的市", "source": "git:bc19257"}
 {"start": 743.77, "pos": 6, "before": "是用鋁壓", "from": "柱", "to": "鑄", "after": "車身", "source": "git:bc19257"}
 {"start": 748.11, "pos": 0, "before": "", "from": "不是零升", "to": "零件", "after": "", "source": "git:bc19257"}
 {"start": 750.01, "pos": 8, "before": "說用鋁壓", "from": "柱", "to": "鑄", "after": "的話", "source": "git:bc19257"}
 {"start": 751.51, "pos": 7, "before": "大型的壓", "from": "柱", "to": "鑄", "after": "機", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
 {"start": 760.09, "pos": 7, "before": "大型的壓", "from": "柱", "to": "鑄", "after": "機", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
+{"start": 775.01, "pos": 12, "before": "會往這個", "from": "區域", "to": "趨勢去做", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「這個區域」語意不通，對照聽寫為「這個趨勢去做」，符合上下文語境。"}
 {"start": 778.07, "pos": 2, "before": "這個", "from": "IDA", "to": "IDRA", "after": "的母公司", "source": "git:bc19257"}
 {"start": 779.13, "pos": 5, "before": "一家叫做", "from": "利晉", "to": "力勁", "after": "科技的", "source": "git:bc19257"}
 {"start": 799.38, "pos": 9, "before": "鋁合金壓", "from": "柱", "to": "鑄", "after": "技術", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
@@ -16,6 +22,8 @@
 {"start": 1111.49, "pos": 6, "before": "會擴大公", "from": "車", "to": "測", "after": "", "source": "git:bc19257"}
 {"start": 1173.57, "pos": 8, "before": "保險就是", "from": "user based", "to": "Usage-based", "after": " ins", "source": "git:bc19257"}
 {"start": 1350.77, "pos": 0, "before": "", "from": "Upstar", "to": "Upstart", "after": "及時停歷", "source": "git:bc19257"}
+{"start": 1354.01, "pos": 2, "before": "好 ", "from": "之前", "to": "這邊", "after": "我幫大家", "source": "dual_asr:breeze25+qwen4+audit", "note": "「千辛提要」為聽錯，對照聽寫與上下文均為「前情提要」；「之前」亦應為「這邊」。"}
+{"start": 1354.01, "pos": 8, "before": "我幫大家", "from": "千辛", "to": "前情", "after": "提要一下", "source": "dual_asr:breeze25+qwen4+audit", "note": "「千辛提要」為聽錯，對照聽寫與上下文均為「前情提要」；「之前」亦應為「這邊」。"}
 {"start": 1356.85, "pos": 8, "before": "GG看到", "from": "Upstar", "to": "Upstart", "after": "的股東都", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
 {"start": 1362.59, "pos": 5, "before": "一買這個", "from": "Upstar", "to": "Upstart", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
 {"start": 1370.11, "pos": 0, "before": "", "from": "Upstar", "to": "Upstart", "after": "是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Upstar→Upstart"}
@@ -41,3 +49,4 @@
 {"start": 2419.5, "pos": 10, "before": "收聽的菜", "from": "肌", "to": "雞", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2438.52, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大開始住", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2439.62, "pos": 5, "before": "家平安小", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2474.08, "pos": 0, "before": "", "from": "根本", "to": "幹嘛", "after": "不要貸2", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「幹嘛不要貸」，語意為反問，與上下文一致；現行逐字稿「根本」明顯聽錯。"}

@@ -9,6 +9,7 @@
 {"start": 1073.88, "pos": 0, "before": "", "from": "Celantis", "to": "Stellantis", "after": "不知道的", "source": "qwen:qwen/qwen3.8-27b", "note": "Celantis→Stellantis"}
 {"start": 1096.1, "pos": 0, "before": "", "from": "Celantis", "to": "Stellantis", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "Celantis→Stellantis"}
 {"start": 1304.95, "pos": 4, "before": "所以像是", "from": "Stelantis", "to": "Stellantis", "after": "在他們的", "source": "qwen:qwen/qwen3.8-27b", "note": "Stelantis→Stellantis"}
+{"start": 1321.07, "pos": 10, "before": "完全的轉", "from": "價", "to": "嫁", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論車商無法將原物料成本漲幅「轉嫁」給消費者，對照聽寫亦為「轉嫁」。"}
 {"start": 1358.59, "pos": 8, "before": "就看一下", "from": "Celantis", "to": "Stellantis", "after": "的庫存狀", "source": "qwen:qwen/qwen3.8-27b", "note": "Celantis→Stellantis"}
 {"start": 1442.81, "pos": 9, "before": "年的尖牙", "from": "骨", "to": "股", "after": "斷兩隻牙", "source": "qwen:qwen/qwen3.8-27b", "note": "尖牙骨→尖牙股"}
 {"start": 1523.85, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
@@ -33,7 +34,9 @@
 {"start": 2230.92, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝今", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2241.52, "pos": 3, "before": "也祝福", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2493.85, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大對於T", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2567.89, "pos": 14, "before": "在裡面互", "from": "鬥", "to": "動", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論群組內交流，「互動」語意合理；「互鬥」不符語境。"}
 {"start": 2630.89, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大之前被", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2746.31, "pos": 0, "before": "", "from": "", "to": "你沒有任何義務，你也不用巡版，你只要有看到，你剛好在上面，", "after": "你不爽他", "source": "dual_asr:breeze25+qwen4+audit", "note": "尋敗為巡版誤聽"}
 {"start": 2787.07, "pos": 8, "before": "操作的是", "from": "臺子企", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 2823.28, "pos": 3, "before": "再麻煩", "from": "來", "to": "癌", "after": "大家解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2877.02, "pos": 10, "before": "已經在買", "from": "臺子旗", "to": "台指期", "after": "了，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
@@ -41,6 +44,7 @@
 {"start": 2950.7, "pos": 13, "before": "代QQ跟", "from": "QQM", "to": "QQQM", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
 {"start": 2955.76, "pos": 3, "before": "QQ跟", "from": "QQM", "to": "QQQM", "after": "本身就夠", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
 {"start": 2965.42, "pos": 5, "before": "為QQ跟", "from": "QQM", "to": "QQQM", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
+{"start": 2997.66, "pos": 6, "before": "實際上他", "from": "終於", "to": "最後面", "after": "就是被鬼", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「最後面」，語意上「最後面被鬼牽走」比「終於被鬼牽走」更合理；Whisper可能因相近音而誤判。"}
 {"start": 3010.64, "pos": 3, "before": "你使用", "from": "QQM", "to": "QQQM", "after": "開1.5", "source": "qwen:qwen/qwen3.8-27b", "note": "QQM→QQQM"}
 {"start": 3021.72, "pos": 2, "before": "你用", "from": "臺紙", "to": "台指", "after": "去買，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 3037.78, "pos": 0, "before": "", "from": "臺紙旗", "to": "台指期", "after": "其實是覆", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙旗→台指期"}

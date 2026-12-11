@@ -1,9 +1,19 @@
 {"start": 4.68, "pos": 2, "before": "藍的", "from": "法尼法拉", "to": "髮泥髮蠟", "after": "不同於市", "source": "git:bc19257"}
+{"start": 16.74, "pos": 26, "before": "很厭世的", "from": "前行", "to": "情形", "after": "，此外也", "source": "dual_asr:breeze25+qwen4+audit", "note": "「前行」為語音誤辨，對照聽寫與上下文均為「情形」"}
+{"start": 16.74, "pos": 34, "before": "外也很抗", "from": "旱", "to": "汗", "after": "，從此不", "source": "dual_asr:breeze25+qwen4+audit", "note": "髮蠟產品特性應為「抗汗」，非「抗旱」"}
+{"start": 27.02, "pos": 112, "before": "孩團體，", "from": "就", "to": "結果", "after": "她說很像", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「結果她說」，現行漏聽「結果」"}
+{"start": 27.02, "pos": 154, "before": "以留幾罐", "from": "法拉", "to": "髮蠟", "after": "在家裡，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「法拉」應為產品名「髮蠟」"}
+{"start": 48.44, "pos": 3, "before": "那藍的", "from": "法拉", "to": "髮蠟", "after": "我試了一", "source": "dual_asr:breeze25+qwen4+audit", "note": "「法拉」應為產品名「髮蠟」"}
+{"start": 48.44, "pos": 49, "before": "，那藍的", "from": "法拉", "to": "髮蠟", "after": "是屬於非", "source": "dual_asr:breeze25+qwen4+audit", "note": "「法拉」應為產品名「髮蠟」"}
+{"start": 73.56, "pos": 10, "before": "海洋跟春", "from": "枝果曼", "to": "之果蔓", "after": "，兩款固", "source": "dual_asr:breeze25+qwen4+audit", "note": "固態香水香型名，對照聽寫為「春之果蔓」"}
 {"start": 79.32, "pos": 8, "before": "在除了有", "from": "古來", "to": "股癌", "after": "的優惠組", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 79.32, "pos": 26, "before": "的優惠碼", "from": "goaie", "to": "GOOAYE", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "股癌專屬優惠碼為 GOOAYE，現行拼寫有誤"}
+{"start": 84.2, "pos": 12, "before": "888，", "from": "吉祥諸位", "to": "即享主委", "after": "優惠結帳", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為即享主委優惠"}
 {"start": 283.98, "pos": 6, "before": "只要跑去", "from": "吉", "to": "集", "after": "保中心，", "source": "git:bc19257"}
 {"start": 292.62, "pos": 2, "before": "因為", "from": "吉", "to": "集", "after": "保中心一", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
 {"start": 294.9, "pos": 12, "before": "己手上的", "from": "吉保益存者", "to": "集保e存摺", "after": "，", "source": "git:bc19257"}
 {"start": 331.38, "pos": 8, "before": "沒有使用", "from": "付", "to": "複", "after": "委託的，", "source": "git:bc19257"}
+{"start": 348.24, "pos": 6, "before": "來也會把", "from": "他促進促", "to": "它出金出", "after": "掉，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為出金出掉"}
 {"start": 561.59, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託這時", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 563.17, "pos": 4, "before": "然後因為", "from": "付", "to": "複", "after": "委託不用", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 578.83, "pos": 5, "before": "務上來看", "from": "付", "to": "複", "after": "委託這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
@@ -20,6 +30,8 @@
 {"start": 960.24, "pos": 10, "before": "為了要看", "from": "Gang", "to": "Game", "after": " of ", "source": "git:bc19257"}
 {"start": 960.24, "pos": 18, "before": " of ", "from": "thrones", "to": "Thrones", "after": ",", "source": "git:bc19257"}
 {"start": 1030.4, "pos": 9, "before": "現在最近", "from": "晉級", "to": "進擊", "after": "的巨人，", "source": "git:bc19257"}
+{"start": 1176.26, "pos": 0, "before": "", "from": "", "to": "為什麼騎腳踏車故意要放雙手啊，或是", "after": "有些人開", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫在「比方說」後、「有些人開車」前有「為什麼騎腳踏車故意要放雙手啊」整句，現行逐字稿明顯漏句。"}
+{"start": 1183.64, "pos": 4, "before": "結果後來", "from": "梗", "to": "哽", "after": "到，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「梗到」應為「哽到」（食物哽到喉嚨），對照聽寫亦為「哽到」。"}
 {"start": 1354.45, "pos": 1, "before": "宏", "from": "街", "to": "捷", "after": "科，", "source": "git:bc19257"}
 {"start": 1354.91, "pos": 2, "before": "中美", "from": "金", "to": "晶", "after": "，", "source": "git:bc19257"}
 {"start": 1355.59, "pos": 2, "before": "環球", "from": "金", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}

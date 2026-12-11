@@ -1,14 +1,19 @@
+{"start": 113.15, "pos": 11, "before": "經把黑屌", "from": "的題", "to": "T", "after": "全部都寄", "source": "dual_asr:breeze25+qwen4+audit", "note": "T恤簡稱黑屌T"}
 {"start": 193.05, "pos": 2, "before": "就是", "from": "茉莉", "to": "魔力", "after": "紅的那個", "source": "git:bc19257"}
 {"start": 194.89, "pos": 6, "before": "家都知道", "from": "茉莉", "to": "魔力", "after": "紅是一個", "source": "git:bc19257"}
 {"start": 200.89, "pos": 0, "before": "", "from": "Edan", "to": "Adam", "after": " Lev", "source": "git:bc19257"}
 {"start": 283.21, "pos": 4, "before": "你看那個", "from": "乾", "to": "幹", "after": "媽的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 381.05, "pos": 0, "before": "", "from": "蔡伊比", "to": "菜逼", "after": "巴", "source": "dual_asr:breeze25+qwen4+audit", "note": "「菜逼巴」為台語常用詞，意為菜鳥、新手；ASR誤聽為同音的「蔡伊比巴」。對照聽寫亦確認此處語音為 tsʰai-pit-pa。"}
 {"start": 394.59, "pos": 0, "before": "", "from": "005、006、008", "to": "0050、006208", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "005、006、008→0050、006208 (ticker)"}
 {"start": 412.95, "pos": 6, "before": "很多人稱", "from": "Kathleen", "to": "Cathie", "after": " Woo", "source": "git:bc19257"}
 {"start": 440.33, "pos": 7, "before": "ric ", "from": "Bolton", "to": "Balchunas", "after": "的", "source": "git:bc19257"}
 {"start": 475.65, "pos": 2, "before": "跌回", "from": "200億", "to": "210", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "200億→210 (number)"}
+{"start": 497.61, "pos": 2, "before": "但是", "from": "嚇傻", "to": "下殺", "after": "一天", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文談下跌時的恐懼反應，「下殺」才是正確用語；Breeze 亦聽為「下殺」。"}
+{"start": 498.75, "pos": 5, "before": "就覺得幹", "from": "什麼", "to": "他媽的", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 明確聽出「幹他媽的」，現行稿漏聽；符合主持人口語風格。"}
 {"start": 504.43, "pos": 7, "before": "ric ", "from": "Bouchanis", "to": "Balchunas", "after": "", "source": "git:bc19257"}
 {"start": 692.58, "pos": 0, "before": "", "from": "肇事", "to": "造市", "after": "商其實蠻", "source": "git:bc19257"}
 {"start": 707.22, "pos": 1, "before": "那", "from": "肇事", "to": "造市", "after": "商呢", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
+{"start": 712.6, "pos": 0, "before": "", "from": "弄好利", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "與前句同為「都給你」的反覆誤聽，對照聽寫此處無對應重複語句，屬幻覺殘留，清空。"}
 {"start": 723.12, "pos": 2, "before": "我用", "from": "禁止", "to": "淨值", "after": "去申購E", "source": "git:bc19257"}
 {"start": 723.12, "pos": 7, "before": "值去申購", "from": "", "to": " ", "after": "ETF", "source": "git:bc19257"}
 {"start": 750.3, "pos": 6, "before": "之前他在", "from": "Katherine", "to": "Cathie", "after": " Woo", "source": "git:bc19257"}
@@ -28,9 +33,11 @@
 {"start": 1448.34, "pos": 12, "before": "ETF的", "from": "禁止", "to": "淨值", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
 {"start": 1501.6, "pos": 2, "before": "就像", "from": "卡山卓", "to": "Cassandra", "after": "這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "卡山卓→Cassandra"}
 {"start": 1562.4, "pos": 6, "before": "你有看大", "from": "麥克風", "to": "賣空", "after": "", "source": "git:bc19257"}
+{"start": 1621.3, "pos": 0, "before": "", "from": "當然現", "to": "大家", "after": "在市場上", "source": "dual_asr:breeze25+qwen4+audit", "note": "前段已有然後可能防重複"}
 {"start": 1738.53, "pos": 7, "before": "期開始聽", "from": "AIDA", "to": "癌大", "after": "的蔡姬", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1740.17, "pos": 10, "before": "本身有買", "from": "月", "to": "越", "after": "股嗎", "source": "git:bc19257"}
 {"start": 1740.17, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "本身有買", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1748.19, "pos": 0, "before": "", "from": "是", "to": "興致", "after": "缺缺", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為成語興致缺缺"}
 {"start": 1852.71, "pos": 4, "before": "五星吹捧", "from": "愛", "to": "癌", "after": "大戰戰戰", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1854.29, "pos": 5, "before": "然查一下", "from": "愛", "to": "癌", "after": "大來歷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1857.21, "pos": 6, "before": "一直覺得", "from": "愛", "to": "癌", "after": "大名字好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -42,6 +49,7 @@
 {"start": 1928.25, "pos": 4, "before": "最後感謝", "from": "挨", "to": "癌", "after": "大一直給", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1929.91, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大節目長", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1956.06, "pos": 4, "before": "單一部位", "from": "OE", "to": "All-in", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
+{"start": 1984.72, "pos": 7, "before": "為你看到", "from": "紅雞", "to": "宏碁", "after": "跌", "source": "dual_asr:breeze25+qwen4+audit", "note": "集數報告明確指出「紅雞」為宏碁(2353)之誤聽，對照聽寫亦為「宏碁碟」。"}
 {"start": 2168.97, "pos": 2, "before": "國泰", "from": "海外", "to": "網路", "after": "資安ET", "source": "git:bc19257"}
 {"start": 2168.97, "pos": 6, "before": "網路資安", "from": "", "to": " ", "after": "ETF的", "source": "git:bc19257"}
 {"start": 2184.24, "pos": 3, "before": "想知道", "from": "愛", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

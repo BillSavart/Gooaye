@@ -1,5 +1,8 @@
+{"start": 235.31, "pos": 0, "before": "", "from": "所以", "to": "雖然", "after": "我剛剛開", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「雖然我剛剛開頭就講說」，與後文「但是只能說…」形成轉折語氣一致。"}
 {"start": 868.78, "pos": 6, "before": "這個玻璃", "from": "機", "to": "基", "after": "板的就是", "source": "qwen:qwen/qwen3.8-27b", "note": "玻璃機板→玻璃基板"}
 {"start": 926.2, "pos": 2, "before": "也是", "from": "春", "to": "村", "after": "田他去往", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 1009.38, "pos": 0, "before": "", "from": "他", "to": "那", "after": "等到他開", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「等到它開始漲漲漲」，主詞應為「它」（指股價），非「他」。且前段銜接語氣為「那」。"}
+{"start": 1009.38, "pos": 3, "before": "那等到", "from": "他", "to": "它", "after": "開始漲漲", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「等到它開始漲漲漲」，主詞應為「它」（指股價），非「他」。且前段銜接語氣為「那」。"}
 {"start": 1075.72, "pos": 11, "before": "這邊就有", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1078.78, "pos": 6, "before": "灣呢也有", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1084.94, "pos": 3, "before": "他就是", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
@@ -20,10 +23,12 @@
 {"start": 1577.74, "pos": 4, "before": "因為像它", "from": "襯金潤良", "to": "秤斤論兩", "after": "，", "source": "git:bc19257"}
 {"start": 1628.62, "pos": 4, "before": "可能是法", "from": "輪", "to": "人", "after": "去槓桿，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1684.98, "pos": 0, "before": "", "from": "KBOX", "to": "KKBOX", "after": "一個活動", "source": "llm:qwen/qwen3.8-27b", "note": "KBOX→KKBOX (company)"}
+{"start": 1756.46, "pos": 0, "before": "", "from": "", "to": "那可是你在什麼時候要買，那是你自己可以決定的，", "after": "那你決定", "source": "dual_asr:breeze25+qwen4+audit", "note": "補標點及漏詞可是"}
 {"start": 1813.24, "pos": 4, "before": "他說感謝", "from": "AIDA", "to": "癌大", "after": "各種優質", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1816.92, "pos": 9, "before": "題想要問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1830.28, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1892.88, "pos": 3, "before": "痛載法", "from": "輪", "to": "人", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 1901.8, "pos": 2, "before": "但是", "from": "Aitoro", "to": "eToro", "after": "真的是相", "source": "dual_asr:breeze25+qwen4+audit", "note": "集數報告與對照聽寫均為 eToro，Whisper 誤聽為 Aitoro。"}
 {"start": 1910.56, "pos": 5, "before": "有在那個", "from": "DDCC", "to": "DTCC", "after": ",", "source": "git:bc19257"}
 {"start": 2194.33, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "對於私募", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
 {"start": 2206.09, "pos": 1, "before": "請", "from": "AIDA", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}

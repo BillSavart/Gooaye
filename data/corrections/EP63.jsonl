@@ -1,5 +1,7 @@
 {"start": 4.98, "pos": 5, "before": "集節目由", "from": "英股", "to": "Engoo", "after": "線上英文", "source": "git:bc19257"}
 {"start": 7.78, "pos": 0, "before": "", "from": "英股", "to": "Engoo", "after": "是一個線", "source": "git:bc19257"}
+{"start": 156.1, "pos": 28, "before": "就是到底", "from": "當", "to": "他", "after": "媽的什麼", "source": "dual_asr:breeze25+qwen4+audit", "note": "「當媽的」應為「他媽的」（髒話），「都喝」應為「人會喝」。對照聽寫與前後文一致確認。"}
+{"start": 156.1, "pos": 35, "before": "什麼樣的", "from": "都", "to": "人會", "after": "喝這樣的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「當媽的」應為「他媽的」（髒話），「都喝」應為「人會喝」。對照聽寫與前後文一致確認。"}
 {"start": 329.68, "pos": 5, "before": "叫什麼？", "from": "俄亜寒極，俄亜寒極", "to": "芋仔番薯，芋仔番薯", "after": "。", "source": "review", "note": "tier1b: Taiwanese idiom"}
 {"start": 332.28, "pos": 3, "before": "那我是", "from": "俄亜寒極", "to": "芋仔番薯", "after": "，所以對", "source": "review", "note": "tier1b: Taiwanese idiom"}
 {"start": 658.36, "pos": 8, "before": "家分享說", "from": "靈骨", "to": "零股", "after": "投資，", "source": "git:bc19257"}
@@ -11,6 +13,7 @@
 {"start": 876.16, "pos": 5, "before": "紅的這個", "from": "編劇預", "to": "邊緣運", "after": "算相關的", "source": "git:bc19257"}
 {"start": 903.06, "pos": 0, "before": "", "from": "Alessian", "to": "Atlassian", "after": "這家公司", "source": "git:bc19257"}
 {"start": 1062.24, "pos": 3, "before": "連聯發", "from": "客", "to": "科", "after": "的晶片都", "source": "git:bc19257"}
+{"start": 1241.72, "pos": 13, "before": "怎麼買就", "from": "亮", "to": "那樣啊", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「就亮」為誤聽，對照聽寫及上下文語意均為「就那樣啊」。"}
 {"start": 1368.7, "pos": 16, "before": "兇的就是", "from": "利基", "to": "立積", "after": "，", "source": "git:bc19257"}
 {"start": 1371.36, "pos": 0, "before": "", "from": "利基", "to": "立積", "after": "這個就蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}
 {"start": 1373.1, "pos": 2, "before": "因為", "from": "利基", "to": "立積", "after": "他不是直", "source": "qwen:qwen/qwen3.8-27b", "note": "利基→立積"}

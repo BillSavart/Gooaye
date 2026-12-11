@@ -3,6 +3,7 @@
 {"start": 37.88, "pos": 42, "before": "的優惠碼", "from": "gooay1", "to": "gooaye", "after": "，就可以", "source": "git:bc19257"}
 {"start": 49.96, "pos": 11, "before": "家在日本", "from": "營作", "to": "銀座", "after": "，反正那", "source": "git:bc19257"}
 {"start": 503.84, "pos": 2, "before": "小野", "from": "龍市", "to": "隆士", "after": "他會講中", "source": "git:bc19257"}
+{"start": 586.98, "pos": 4, "before": "可是你還", "from": "說", "to": "是會", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「可是你還是會」，與後文「我就先問他」語意一致；現行逐字稿「可是你還說」明顯聽錯。"}
 {"start": 617.39, "pos": 0, "before": "", "from": "只是因為他們就是太有秩序，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 697.95, "pos": 4, "before": "所以我在", "from": "金魚", "to": "警語", "after": "要先跟你", "source": "git:bc19257"}
 {"start": 1046.87, "pos": 10, "before": "年的一個", "from": "KEGGER", "to": "CAGR", "after": "成長性是", "source": "git:bc19257"}
@@ -13,8 +14,10 @@
 {"start": 1562.62, "pos": 3, "before": "你看元", "from": "泰", "to": "太", "after": "最近破底", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
 {"start": 1643.64, "pos": 8, "before": "混用一些", "from": "架頭", "to": "價投", "after": "的觀念，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 1661.82, "pos": 2, "before": "誰的", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:bc19257"}
+{"start": 1791.3, "pos": 14, "before": "超過他們", "from": "放", "to": "fund", "after": "的10%", "source": "dual_asr:breeze25+qwen4+audit", "note": "「放的」是英文 fund 被誤聽為中文，對照聽寫明確標註為 fund。"}
 {"start": 1832.54, "pos": 14, "before": "到某一個", "from": "體", "to": "題", "after": "材，", "source": "llm:qwen/qwen3.8-27b", "note": "體材→題材 (term)"}
 {"start": 1834.48, "pos": 12, "before": "丟了一個", "from": "quotient", "to": "quote", "after": "過來說，", "source": "llm:qwen/qwen3.8-27b", "note": "quotient→quote (term)"}
+{"start": 1874.32, "pos": 0, "before": "", "from": "所以", "to": "那除了", "after": "我們剛剛", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那除了」，語意上承接前句轉入下一話題更通順；「所以」在此處語法不自然。"}
 {"start": 1966.1, "pos": 4, "before": "或者說進", "from": "儲", "to": "處", "after": "置股之後", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 2151.18, "pos": 8, "before": "的有某個", "from": "阻", "to": "主", "after": "力存在，", "source": "git:bc19257"}
 {"start": 2291.68, "pos": 4, "before": "有些還會", "from": "電餅", "to": "墊丙", "after": "，", "source": "git:bc19257"}
@@ -26,6 +29,9 @@
 {"start": 2715.59, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大請問，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2720.11, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大祝旅途", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2762.14, "pos": 9, "before": "說不要跟", "from": "古來", "to": "股癌", "after": "一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2784.74, "pos": 0, "before": "", "from": "最好", "to": "所以它", "after": "可能是一", "source": "dual_asr:breeze25+qwen4+audit", "note": "「最好」應為「所以它」（語意銜接），「連環暴會」應為「連環爆會」（連環爆係常見金融術語）"}
+{"start": 2784.74, "pos": 10, "before": "一個連環", "from": "暴", "to": "爆", "after": "會發生", "source": "dual_asr:breeze25+qwen4+audit", "note": "「最好」應為「所以它」（語意銜接），「連環暴會」應為「連環爆會」（連環爆係常見金融術語）"}
+{"start": 2818.61, "pos": 1, "before": "你", "from": "怎麼", "to": "他媽", "after": "嗆到自己", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你他媽嗆到自己進棺材」，現行逐字稿漏掉「他媽」且多了「怎麼」。依規則不刪改髒話，應還原。"}
 {"start": 2897.07, "pos": 6, "before": "是想聽聽", "from": "AIDA", "to": "癌大", "after": "對這個說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 2899.75, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "的開示", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2963.07, "pos": 2, "before": "哈囉", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

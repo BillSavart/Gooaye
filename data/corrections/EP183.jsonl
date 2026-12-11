@@ -1,14 +1,22 @@
 {"start": 87.24, "pos": 31, "before": "就額外再", "from": "想", "to": "享", "after": "888就", "source": "llm:qwen/qwen3.8-27b", "note": "想→享 (term)"}
 {"start": 87.24, "pos": 7, "before": "結帳輸入", "from": "GOOAY188", "to": "GOOAYE88", "after": "，也就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 87.24, "pos": 32, "before": "額外再享", "from": "888就是", "to": "88折", "after": "優惠。", "source": "dual_asr:breeze25+qwen4+audit", "note": "原碼GOOAYE88享88折"}
+{"start": 92.48, "pos": 46, "before": "放在連結", "from": "在", "to": "欄", "after": "這邊，提", "source": "dual_asr:breeze25+qwen4+audit", "note": "連結欄這邊不加在"}
+{"start": 125.7, "pos": 34, "before": "元指數，", "from": "然後", "to": "我要", "after": "一直跟大", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我要一直跟大家強調」，現行逐字稿的「然後」明顯誤聽。"}
 {"start": 138.62, "pos": 32, "before": "預期會在", "from": "2020", "to": "2022", "after": "年下半年", "source": "git:bc19257"}
 {"start": 272.04, "pos": 182, "before": "這邊要收", "from": "容", "to": "攏", "after": "，所以台", "source": "git:bc19257"}
 {"start": 342.8, "pos": 84, "before": "，你把它", "from": "DN", "to": "遞延", "after": "到202", "source": "git:bc19257"}
 {"start": 421.66, "pos": 29, "before": "，什麼大", "from": "連", "to": "聯", "after": "大之類的", "source": "qwen:qwen/qwen3.8-27b", "note": "大連大→大聯大"}
 {"start": 426.42, "pos": 14, "before": "往這個電", "from": "鈴", "to": "零", "after": "組去看，", "source": "git:bc19257"}
+{"start": 446.66, "pos": 4, "before": "就是各種", "from": "利口", "to": "類型的利空", "after": "幾乎都是", "source": "dual_asr:breeze25+qwen4+audit", "note": "利口利恐實為利空"}
+{"start": 446.66, "pos": 15, "before": "都是年初", "from": "才", "to": "就", "after": "存在啊，", "source": "dual_asr:breeze25+qwen4+audit", "note": "利口利恐實為利空"}
+{"start": 573.1, "pos": 2, "before": "那都", "from": "會在TOOP", "to": "有在吐槽", "after": "說是在學", "source": "dual_asr:breeze25+qwen4+audit", "note": "TOOP實為吐槽非Tools"}
+{"start": 604.46, "pos": 10, "before": "是很喜歡", "from": "先去", "to": "一些", "after": "唱衰的東", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一些唱衰」，且「先去唱衰」文意不通。"}
 {"start": 617.32, "pos": 13, "before": "邊跟這個", "from": "Loristown", "to": "Lordstown", "after": "買了他的", "source": "qwen:qwen/qwen3.8-27b", "note": "Loristown→Lordstown"}
 {"start": 629.58, "pos": 8, "before": "會幫這個", "from": "Loristown", "to": "Lordstown", "after": "生產他們", "source": "git:bc19257"}
 {"start": 637.86, "pos": 16, "before": "io這個", "from": "Loristown", "to": "Lordstown", "after": "工廠呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Loristown→Lordstown"}
 {"start": 682.36, "pos": 10, "before": "些國外的", "from": "SpecIP,", "to": "SPAC", "after": "", "source": "git:bc19257"}
+{"start": 900.98, "pos": 0, "before": "", "from": "那這個古", "to": "股", "after": "本還有他", "source": "dual_asr:breeze25+qwen4+audit", "note": "「古本」為「股本」之誤聽，上下文談資本額與市值，語意明確。"}
 {"start": 929.96, "pos": 4, "before": "好像這個", "from": "偽", "to": "緯", "after": "創就把伺", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
 {"start": 929.96, "pos": 18, "before": "出去叫做", "from": "微影", "to": "緯穎", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
 {"start": 1175.29, "pos": 16, "before": "給一家叫", "from": "蘭斯", "to": "藍思科技", "after": "的公司，", "source": "git:bc19257"}
@@ -32,6 +40,8 @@
 {"start": 1836.41, "pos": 8, "before": "公有從聽", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1844.23, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大祝福他", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1846.13, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大全家幸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1953.72, "pos": 7, "before": "不自覺的", "from": "搞巴", "to": "高八", "after": "度這樣，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「高八度」為音調術語，指不知不覺提高音調跟小孩說話；「搞巴度」明顯是同音誤聽。"}
+{"start": 1955.64, "pos": 8, "before": "我老婆就", "from": "問他", "to": "跟我講", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「跟我講說」，語意更合理（老婆跟他說用正常聲音就好）；「問他說」語意不通。"}
 {"start": 1966.38, "pos": 12, "before": "一年的菜", "from": "肌", "to": "雞", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 2138.83, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大真的唱", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2142.75, "pos": 3, "before": "最近的", "from": "挨", "to": "癌", "after": "大真的是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

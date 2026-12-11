@@ -1,12 +1,17 @@
 {"start": 11.56, "pos": 13, "before": "脅防護、", "from": "Fret", "to": "Threat", "after": " Pro", "source": "git:a4277a0"}
 {"start": 27.08, "pos": 48, "before": "如果遇到", "from": "所需", "to": "鎖區", "after": "的問題也", "source": "git:a4277a0"}
 {"start": 58.1, "pos": 9, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 117.32, "pos": 0, "before": "", "from": "這", "to": "就是進入一", "after": "個戰場整", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確有「就是進入一個」，現行逐字稿漏掉。"}
+{"start": 122.14, "pos": 25, "before": "在不要亂", "from": "力", "to": "立", "after": "flag", "source": "dual_asr:breeze25+qwen4+audit", "note": "「立flag」為常見口語用法（立旗幟），「力」為同音誤聽。"}
 {"start": 643.9, "pos": 7, "before": "應該只有", "from": "Besson", "to": "Bessent", "after": "有話語權", "source": "git:a4277a0"}
 {"start": 650.68, "pos": 0, "before": "", "from": "Ludnick", "to": "Lutnick", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ludnick→Lutnick"}
 {"start": 682.86, "pos": 2, "before": "明天", "from": "Ludnick", "to": "Lutnick", "after": "又講另外", "source": "git:a4277a0"}
 {"start": 730.3, "pos": 0, "before": "", "from": "Polgram", "to": "Paul Graham", "after": "就發了一", "source": "git:a4277a0"}
 {"start": 752.22, "pos": 1, "before": "那", "from": "bullicker", "to": "bootlicker", "after": "就是那一", "source": "git:a4277a0"}
+{"start": 957.52, "pos": 0, "before": "", "from": "投資", "to": "產業", "after": "圈的人也", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「產業圈」，與前句「投資圈」形成遞進語意，且音近合理。"}
+{"start": 1390.16, "pos": 6, "before": "最近才剛", "from": "書成", "to": "宣稱", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "書成應為宣稱"}
 {"start": 1562.64, "pos": 2, "before": "或是", "from": "Ludnick", "to": "Lutnick", "after": "這樣的人", "source": "qwen:qwen/qwen3.8-27b", "note": "Ludnick→Lutnick"}
+{"start": 1612.75, "pos": 0, "before": "", "from": "他", "to": "其實在市場上", "after": "已經有在", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「其實在市場上已經有在傳說」，現行逐字稿漏聽了「其實在市場上已經有在」這段。"}
 {"start": 1613.61, "pos": 7, "before": "跟Q4的", "from": "COAS", "to": "CoWoS", "after": "的數字有", "source": "git:a4277a0"}
 {"start": 1741.63, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安一年", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1748.79, "pos": 5, "before": "另外想用", "from": "愛", "to": "癌", "after": "大最新的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -28,6 +33,7 @@
 {"start": 2381.16, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "幫五星謀", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2386.34, "pos": 4, "before": "最後恭喜", "from": "AIDA", "to": "癌大", "after": "喜得二寶", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2609.44, "pos": 0, "before": "", "from": "葡萄可樂", "to": "Put Call", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "葡萄可樂→Put Call (term)"}
+{"start": 2695.48, "pos": 0, "before": "", "from": "", "to": "上到什麼1.2、1.3之類的，", "after": "但這波完", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「上到什麼1.2、1.3之類的」，現行逐字稿漏句。"}
 {"start": 2733.55, "pos": 3, "before": "最愛果", "from": "愛", "to": "癌", "after": "大大念我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2735.79, "pos": 1, "before": "果", "from": "愛", "to": "癌", "after": "大大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2754.57, "pos": 3, "before": "請問果", "from": "愛", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -42,3 +48,4 @@
 {"start": 2909.63, "pos": 6, "before": "來講說在", "from": "臺子旗", "to": "台指期", "after": "諜聽那一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2961.95, "pos": 4, "before": "那邊狂敲", "from": "臺子旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2980.87, "pos": 2, "before": "因為", "from": "臺子", "to": "台指", "after": "是直接全", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 2984.83, "pos": 5, "before": "面一位，", "from": "", "to": "RockoYa台南布丁爸，祝福主委全家平安健康，老二健康長大，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原暱稱與老二"}

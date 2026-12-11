@@ -3,7 +3,11 @@
 {"start": 120.12, "pos": 21, "before": "片給林哲", "from": "軒", "to": "瑄", "after": "，你知道", "source": "git:bc19257"}
 {"start": 120.12, "pos": 28, "before": "知道林哲", "from": "軒", "to": "瑄", "after": "是誰嗎？", "source": "git:bc19257"}
 {"start": 120.12, "pos": 2, "before": "那周", "from": "瑞", "to": "磊", "after": "跟我講說", "source": "llm:qwen/qwen3.8-27b", "note": "周瑞→周磊 (proper_noun)"}
+{"start": 120.12, "pos": 1, "before": "那", "from": "周磊", "to": "之後就", "after": "跟我講說", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze-ASR 同樣聽為「之後」，上下文無其他人物可指，「周磊」明顯誤辨。"}
+{"start": 124.56, "pos": 20, "before": "嘛，滑倒", "from": "的時候", "to": "之後", "after": "整個台灣", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze-ASR 為「滑倒之後」，現行逐字稿漏聽「後」字。"}
 {"start": 177.58, "pos": 57, "before": "家只看過", "from": "君君", "to": "峮峮", "after": "。", "source": "git:bc19257"}
+{"start": 293.2, "pos": 0, "before": "", "from": "", "to": "可是現在它開始有慢慢地去改善，", "after": "所以其實", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認漏聽「可是現在它開始有慢慢地去改善」；「造車上」應為「造車廠」（同音誤聽）。"}
+{"start": 293.2, "pos": 76, "before": "傳統造車", "from": "上", "to": "廠", "after": "有很大的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認漏聽「可是現在它開始有慢慢地去改善」；「造車上」應為「造車廠」（同音誤聽）。"}
 {"start": 322.48, "pos": 18, "before": "是說這個", "from": "編輯", "to": "邊際", "after": "效應會遞", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 475.36, "pos": 0, "before": "", "from": "Fresh", "to": "Freight", "after": " Seg", "source": "git:bc19257"}
 {"start": 499.32, "pos": 2, "before": "因為", "from": "Fuse or Charge", "to": "Fuel Surcharge", "after": "，它跟大", "source": "git:bc19257"}
@@ -11,6 +15,8 @@
 {"start": 625.28, "pos": 9, "before": "道說有些", "from": "NOT", "to": "Node", "after": ",", "source": "git:bc19257"}
 {"start": 694.0, "pos": 6, "before": "得可能跟", "from": "Dubplot", "to": "Dot Plot", "after": "有一點關", "source": "git:bc19257"}
 {"start": 696.68, "pos": 5, "before": "準會的點", "from": "證", "to": "陣", "after": "圖是他們", "source": "git:bc19257"}
+{"start": 713.02, "pos": 2, "before": "有票", "from": "尾它", "to": "委他", "after": "是把它框", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為FOMC票委"}
+{"start": 715.4, "pos": 3, "before": "從這個", "from": "Dubplot", "to": "dot plot", "after": "就可以很", "source": "dual_asr:breeze25+qwen4+audit", "note": "FedEx的利率預測工具為「dot plot」（點陣圖），非「Dubplot」。"}
 {"start": 768.89, "pos": 0, "before": "", "from": "高", "to": "鮑", "after": "威爾已經", "source": "git:bc19257"}
 {"start": 788.23, "pos": 2, "before": "像烏", "from": "鴉", "to": "俄", "after": "戰爭導致", "source": "git:bc19257"}
 {"start": 794.81, "pos": 18, "before": "去解決烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
@@ -19,10 +25,13 @@
 {"start": 1419.5, "pos": 11, "before": "那個什麼", "from": "Vulcan", "to": "Volcker", "after": " mom", "source": "git:bc19257"}
 {"start": 1432.22, "pos": 4, "before": "可是現在", "from": "伊朗伊爾", "to": "Year-over-Year", "after": "是一個負", "source": "git:bc19257"}
 {"start": 1474.98, "pos": 12, "before": "10%的", "from": "伊朗伊爾", "to": "Year-over-Year", "after": "，", "source": "git:bc19257"}
+{"start": 1570.58, "pos": 6, "before": "手上持有", "from": "一件衣服", "to": "蘋果", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "巴菲特持有Apple，上下文談消費必需品，「一件衣服」為誤聽。"}
 {"start": 1582.98, "pos": 10, "before": "前面講的", "from": "Dopplot", "to": "Dot Plot", "after": ",", "source": "git:bc19257"}
 {"start": 1593.42, "pos": 9, "before": "們專注在", "from": "ButtonUp", "to": "Bottom-Up", "after": "的分析，", "source": "git:bc19257"}
+{"start": 1598.92, "pos": 10, "before": "種大盤狂", "from": "點", "to": "跌的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「狂點」為誤聽，對照聽寫與上下文語意均為「狂跌的時候」"}
 {"start": 1653.5, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號老師從", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1656.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1661.56, "pos": 0, "before": "", "from": "阿大", "to": "可能怕", "after": "丟臉，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「阿大」顯然是「可能怕」的誤聽，前後文為老師怕丟臉還是派他出去。"}
 {"start": 1787.4, "pos": 6, "before": "自認半個", "from": "架頭", "to": "價投", "after": "仔，", "source": "qwen:qwen/qwen3.8-27b", "note": "個架頭→個價投; 架頭→價投"}
 {"start": 1793.58, "pos": 13, "before": "6月買元", "from": "鈦", "to": "太", "after": "，", "source": "git:bc19257"}
 {"start": 1814.74, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大塗鴉往", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,11 +39,14 @@
 {"start": 1926.14, "pos": 3, "before": "像什麼", "from": "古來", "to": "股癌", "after": "跟臺通，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1929.26, "pos": 4, "before": "你就找林", "from": "鄉", "to": "襄", "after": "，", "source": "git:bc19257"}
 {"start": 1960.6, "pos": 2, "before": "就是", "from": "歐維德", "to": "All Weather ", "after": "Port", "source": "git:bc19257"}
+{"start": 1991.48, "pos": 16, "before": "lio的", "from": "歐維德", "to": "All Weather ", "after": "Port", "source": "dual_asr:breeze25+qwen4+audit", "note": "Ray Dalio的全天候組合原名為All Weather Portfolio，\"歐維德\"是語音辨識誤聽。"}
+{"start": 2005.74, "pos": 2, "before": "很多", "from": "銷", "to": "校", "after": "務基金也", "source": "dual_asr:breeze25+qwen4+audit", "note": "「銷務基金」為誤聽，原文應為「校務基金」（大學校務基金），對照聽寫明確輸出「校務基金」。"}
 {"start": 2039.28, "pos": 7, "before": "問如果在", "from": "來", "to": "癌", "after": "大的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2045.72, "pos": 2, "before": "還請", "from": "來", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2356.64, "pos": 1, "before": "做", "from": "來", "to": "癌", "after": "大可以再", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2491.24, "pos": 3, "before": "開始聽", "from": "海", "to": "癌", "after": "大老師說", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2501.16, "pos": 3, "before": "最後祝", "from": "海", "to": "癌", "after": "大家人們", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2551.0, "pos": 2, "before": "下面", "from": "問問", "to": "一位", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為轉場詞下面一位"}
 {"start": 2553.44, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2569.98, "pos": 4, "before": "那不曉得", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2576.32, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大會建議", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

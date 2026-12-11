@@ -1,9 +1,12 @@
 {"start": 0.12, "pos": 44, "before": "bone", "from": "追作", "to": " 椎座", "after": "工學贊助", "source": "git:bc19257"}
+{"start": 130.24, "pos": 31, "before": "候有一個", "from": "France", "to": "Franz", "after": " Fer", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為 Franz Ferdinand，且該團確實於2004年出道、2002年前後活躍，符合上下文。"}
+{"start": 139.64, "pos": 28, "before": "本來那個", "from": "France", "to": "Franz", "after": " Fer", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，同一樂團名稱第二次出現，一併修正。"}
 {"start": 593.76, "pos": 9, "before": "雲運算的", "from": "編輯", "to": "邊緣", "after": "運算的一", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 682.74, "pos": 3, "before": "那天在", "from": "古埃", "to": "股癌", "after": "的臉書上", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌; 零華→凌華"}
 {"start": 682.74, "pos": 18, "before": "6166", "from": "零", "to": "凌", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌; 零華→凌華"}
 {"start": 687.45, "pos": 1, "before": "那", "from": "零", "to": "凌", "after": "華其實也", "source": "qwen:qwen/qwen3.8-27b", "note": "零華→凌華"}
 {"start": 687.45, "pos": 8, "before": "實也是做", "from": "編輯", "to": "邊緣", "after": "運算的工", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際; 零華→凌華"}
+{"start": 801.62, "pos": 0, "before": "", "from": "然後你每天注意到了哪些個股，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "與 [799.20] 完全相同的句子重複出現，對照聽寫此處無第二次重複，屬幻覺重複句。"}
 {"start": 1030.74, "pos": 0, "before": "", "from": "白", "to": "百", "after": "靈果有在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1034.68, "pos": 2, "before": "因為", "from": "白", "to": "百", "after": "靈果凱裡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1452.69, "pos": 0, "before": "", "from": "那這個卡戴珊未來會在Spotify上面推出關於冤獄平反的節目，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -21,6 +24,8 @@
 {"start": 1856.11, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "大aka", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1872.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號有認真", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1878.99, "pos": 3, "before": "所以我", "from": "古埃", "to": "股癌", "after": "大有考慮", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1950.51, "pos": 11, "before": "市場為依", "from": "規", "to": "歸", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「依規」→「依歸」，同音異字誤辨。"}
+{"start": 1953.15, "pos": 6, "before": "你看到的", "from": "時候", "to": "所有消息", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「所有消息」，與上下文語意一致。"}
 {"start": 1968.29, "pos": 5, "before": "星吹捧股", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1971.39, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2004.61, "pos": 8, "before": "用外資的", "from": "賬", "to": "帳", "after": "號去買", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

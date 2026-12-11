@@ -3,6 +3,8 @@
 {"start": 66.08, "pos": 19, "before": "，中西合", "from": "幣", "to": "璧", "after": "配方連營", "source": "qwen:qwen/qwen3.8-27b", "note": "合幣→合併"}
 {"start": 71.36, "pos": 11, "before": "一樣享有", "from": "古埃", "to": "股癌", "after": "的專屬驚", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 335.3, "pos": 5, "before": "德大光幫", "from": "尼歐託馬塔", "to": "NieR:Automata", "after": "推一個2", "source": "review", "note": "tier1b: NieR:Automata"}
+{"start": 352.64, "pos": 6, "before": "ime ", "from": "Wine", "to": "1", "after": " Stu", "source": "dual_asr:breeze25+qwen4+audit", "note": "雕像品牌為 Prime 1 Studio，「Wine」明顯誤聽。"}
+{"start": 354.56, "pos": 42, "before": "ime ", "from": "Wine", "to": "1", "after": " Stu", "source": "dual_asr:breeze25+qwen4+audit", "note": "同一品牌名，此處也需修正。"}
 {"start": 464.49, "pos": 14, "before": "，就算是", "from": "隻", "to": "只", "after": "好一點點", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 655.53, "pos": 28, "before": "個數字裡", "from": "麵", "to": "面", "after": "包含了你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 723.75, "pos": 3, "before": "如果是", "from": "隻", "to": "只", "after": "講自己的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -12,13 +14,24 @@
 {"start": 1129.57, "pos": 7, "before": "身上去做", "from": "沙漏", "to": "殺肉", "after": "", "source": "git:a4277a0"}
 {"start": 1131.55, "pos": 8, "before": "灣的這些", "from": "自", "to": "資", "after": "通伺服器", "source": "qwen:qwen/qwen3.8-27b", "note": "自通→資通"}
 {"start": 1156.79, "pos": 11, "before": "灣的這些", "from": "自", "to": "資", "after": "通伺服器", "source": "qwen:qwen/qwen3.8-27b", "note": "自通→資通"}
+{"start": 1390.69, "pos": 25, "before": "要看一些", "from": "Silver Line", "to": "silver lining", "after": "，就是一", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確標注為 silver lining（一線生機），現行逐字稿誤拆為 Silver Line。"}
+{"start": 1689.63, "pos": 37, "before": "他啦，就", "from": "覺得", "to": "舉例來", "after": "說你真的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就舉例來說」，現行逐字稿漏了「舉例來」三字。"}
+{"start": 1769.91, "pos": 5, "before": "後想問空", "from": "投", "to": "頭", "after": "的時候指", "source": "dual_asr:breeze25+qwen4+audit", "note": "留最後想問改空頭"}
+{"start": 1783.77, "pos": 1, "before": "他", "from": "一直", "to": "的意思是", "after": "講說", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為轉述聽眾破解的說法，「他的意思是講說」語意通順；「他一直講說」與前後文不連貫。"}
+{"start": 1953.26, "pos": 0, "before": "", "from": "Time", "to": "彈", "after": "了一下然", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為反彈的彈"}
+{"start": 2084.0, "pos": 8, "before": "已經走空", "from": "了走", "to": "的時候", "after": "然後講這", "source": "dual_asr:breeze25+qwen4+audit", "note": "「走空了走」語句不通，對照聽寫為「走空的時候」，屬明顯誤聽。"}
+{"start": 2176.85, "pos": 11, "before": "在後面會", "from": "很少", "to": "橫掃", "after": "所有的軟", "source": "dual_asr:breeze25+qwen4+audit", "note": "「很少」語意不通，對照聽寫為「橫掃」，且上下文指科技巨頭在後面橫掃所有軟體產業，語意完全吻合。"}
+{"start": 2263.23, "pos": 7, "before": "費者面對", "from": "pro", "to": "普羅", "after": "大眾的我", "source": "dual_asr:breeze25+qwen4+audit", "note": "「pro大眾」為「普羅大眾」的語音誤聽，對照聽寫明確標註為「普羅大眾」。"}
 {"start": 2428.71, "pos": 11, "before": "技的力量", "from": "掛", "to": "括", "after": "號防丟棄", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2435.11, "pos": 3, "before": "我是用", "from": "Triplo", "to": "Chipolo ", "after": "卡片掛號", "source": "git:a4277a0"}
 {"start": 2435.11, "pos": 13, "before": "o 卡片", "from": "掛", "to": "括", "after": "號真心推", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2499.13, "pos": 0, "before": "", "from": "Evra", "to": "Avra", "after": " Bev", "source": "git:a4277a0"}
 {"start": 2509.23, "pos": 14, "before": "另外一個", "from": "Spargo Spargo", "to": "Spago Spago", "after": "是", "source": "git:a4277a0"}
+{"start": 2597.42, "pos": 20, "before": "樣我覺得", "from": "全智隆", "to": "權志龍", "after": "是這樣的", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論歌手，Breeze 聽寫為「權志龍」即 G-Dragon，現行逐字稿誤聽。"}
 {"start": 2613.88, "pos": 15, "before": "了也謝謝", "from": "AIDA", "to": "癌大", "after": "錄製優質", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2863.38, "pos": 31, "before": "也覺得說", "from": "CPJOE", "to": "Sleepy Joe", "after": "的一些操", "source": "git:a4277a0"}
+{"start": 2890.96, "pos": 15, "before": "我們前面", "from": "算", "to": "雖然", "after": "吐槽他", "source": "dual_asr:breeze25+qwen4+audit", "note": "「算吐槽」語意不通，前後文與對照聽寫均為「雖然吐槽」。"}
+{"start": 2893.64, "pos": 8, "before": "然後走向", "from": "計畫", "to": "激化", "after": "什麼的但", "source": "dual_asr:breeze25+qwen4+audit", "note": "「走向計畫」語意不通，對照聽寫為「走向激化」，符合批評政策escalation的脈絡。"}
 {"start": 2921.05, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好從2", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2926.61, "pos": 2, "before": "但是", "from": "愛", "to": "癌", "after": "大好觀念", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2935.01, "pos": 18, "before": "們的相處", "from": "掛", "to": "括", "after": "號還有偶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -2,6 +2,8 @@
 {"start": 300.6, "pos": 7, "before": "這個大盤", "from": "四", "to": "市", "after": "值型ET", "source": "qwen:qwen/qwen3.8-27b", "note": "四值型→市值型"}
 {"start": 666.29, "pos": 4, "before": "你把你的", "from": "吉", "to": "集", "after": "保庫存我", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
 {"start": 668.07, "pos": 1, "before": "那", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 701.53, "pos": 5, "before": "比方說你", "from": "專門", "to": "最後因為", "after": "貸款下不", "source": "dual_asr:breeze25+qwen4+audit", "note": "「專門」明顯聽錯，對照聽寫為「最後因為」，語意上「最後因為貸款下不來」才合理。"}
+{"start": 1207.54, "pos": 0, "before": "", "from": "那", "to": "這真的是上", "after": "天給你一", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「這真的是上天給你一個機會」，與後文「他給你了一個機會重新做人」語意一致；現行逐字稿「那天」明顯誤聽。"}
 {"start": 1224.44, "pos": 1, "before": "借", "from": "兵", "to": "丙", "after": "種或什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
 {"start": 1276.62, "pos": 6, "before": "詠做這個", "from": "TTDI", "to": "TDDI", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "TTDI→TDDI"}
 {"start": 1286.3, "pos": 6, "before": "說像是世", "from": "新", "to": "芯", "after": "KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
@@ -10,8 +12,10 @@
 {"start": 1766.25, "pos": 3, "before": "可以讓", "from": "AIDA", "to": "癌大", "after": "舉近期有", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1773.25, "pos": 1, "before": "二", "from": "AIDA", "to": "癌大", "after": "建議新手", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1782.15, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "開示和選", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開; 謝AIDA→謝癌大; 謝AIDA開→謝癌大開; 謝謝AIDA→謝謝癌大"}
+{"start": 1951.9, "pos": 24, "before": "s只給到", "from": "12", "to": "10而已", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "前文已述最高點P/S=12、現在約10，此處語意為「目前只給到10而已」，對照聽寫亦為10。"}
 {"start": 2117.19, "pos": 5, "before": "上在麻煩", "from": "來", "to": "癌", "after": "大開師的", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2119.99, "pos": 4, "before": "光好包含", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2347.18, "pos": 0, "before": "", "from": "他開始", "to": "絕對跟什麼 podcast 或", "after": "說什麼家", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「絕對跟什麼 podcast 或說什麼」，現行逐字稿漏聽此段。"}
 {"start": 2364.6, "pos": 2, "before": "認識", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2383.58, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2385.42, "pos": 4, "before": "目前有塞", "from": "林斯", "to": "靈思", "after": "跟做GA", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思"}

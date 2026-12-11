@@ -1,8 +1,10 @@
 {"start": 86.48, "pos": 0, "before": "", "from": "然後又聽到你們是義大利人。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 236.75, "pos": 3, "before": "我記得", "from": "李綠", "to": "理律", "after": "還有一個", "source": "llm:qwen/qwen3.8-27b", "note": "李綠→理律 (company)"}
+{"start": 287.88, "pos": 0, "before": "", "from": "就", "to": "結果他", "after": "一來一按", "source": "dual_asr:breeze25+qwen4+audit", "note": "師傅應用人稱他"}
 {"start": 891.28, "pos": 8, "before": "P石油正", "from": "額", "to": "二", "after": "0067", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 930.25, "pos": 8, "before": "S&P正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 976.48, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單給我看", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1028.19, "pos": 2, "before": "結果", "from": "他家", "to": "它現在", "after": "要往淨值", "source": "dual_asr:breeze25+qwen4+audit", "note": "他家實為它現在誤聽"}
 {"start": 1120.81, "pos": 9, "before": "敢去買正", "from": "惡", "to": "二", "after": "商品咧？", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1123.97, "pos": 4, "before": "要記得正", "from": "惡", "to": "二", "after": "他是有開", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1143.32, "pos": 6, "before": "S&P正", "from": "惡", "to": "二", "after": "的跌幅3", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}

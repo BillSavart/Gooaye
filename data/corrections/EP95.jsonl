@@ -4,6 +4,7 @@
 {"start": 27.87, "pos": 25, "before": "可以使用", "from": "Alpsin", "to": "Alpecin", "after": " Hyb", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 44.95, "pos": 26, "before": "可以使用", "from": "Alpsin", "to": "Alpecin", "after": "的Dou", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 60.67, "pos": 14, "before": "嘗試使用", "from": "Alpsin", "to": "Alpecin", "after": " Spo", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 70.17, "pos": 34, "before": "個洗髮露", "from": "很乾淨", "to": "的成分深入你的頭皮", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原完整語句，現行稿漏聽「的成分深入你的頭皮」且多出無意義的「很乾淨」。"}
 {"start": 79.83, "pos": 6, "before": "洗髮品，", "from": "Alpsin", "to": "Alpecin", "after": "也有推出", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 79.83, "pos": 17, "before": "也有推出", "from": "Alpsin", "to": "Alpecin", "after": " Liq", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 100.33, "pos": 3, "before": "那現在", "from": "Alpsin", "to": "Alpecin", "after": "有推出股", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -13,10 +14,12 @@
 {"start": 388.41, "pos": 7, "before": "些東西是", "from": "機非程式", "to": "積非成是", "after": "。", "source": "git:bc19257"}
 {"start": 405.21, "pos": 14, "before": "的勢頭對", "from": "坐", "to": "撞", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "對坐→對撞 (term)"}
 {"start": 450.23, "pos": 12, "before": "造成一個", "from": "欠債", "to": "潛在", "after": "的賣壓。", "source": "git:bc19257"}
+{"start": 639.55, "pos": 0, "before": "", "from": "偷", "to": "PO", "after": "一篇文討", "source": "dual_asr:breeze25+qwen4+audit", "note": "「偷」與「PO」語音相近，對照聽寫明確為 PO（發帖），且後文「結果討論完馬上央行手段就打下去了」呼應發文行為。"}
 {"start": 676.74, "pos": 8, "before": "都像是趙", "from": "騰", "to": "藤", "after": "雄這樣幹", "source": "llm:qwen/qwen3.8-27b", "note": "趙騰雄→趙藤雄 (proper_noun)"}
 {"start": 934.28, "pos": 7, "before": "會有這麼", "from": "訓練", "to": "迅雷", "after": "不及言而", "source": "git:bc19257"}
 {"start": 934.28, "pos": 11, "before": "迅雷不及", "from": "言而", "to": "掩耳", "after": "。", "source": "git:bc19257"}
 {"start": 1065.6, "pos": 13, "before": "個上下交", "from": "箱", "to": "相", "after": "賊。", "source": "git:bc19257"}
+{"start": 1117.06, "pos": 6, "before": "有些建商", "from": "的講", "to": "常常這樣", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為建商常常這樣"}
 {"start": 1228.16, "pos": 5, "before": "們現在在", "from": "谷來", "to": "股癌", "after": "上面的一", "source": "git:bc19257"}
 {"start": 1260.44, "pos": 4, "before": "那他有在", "from": "谷來", "to": "股癌", "after": "上面去貢", "source": "git:bc19257"}
 {"start": 1262.68, "pos": 8, "before": "都可以上", "from": "谷來", "to": "股癌", "after": "的網站去", "source": "git:bc19257"}
@@ -36,6 +39,7 @@
 {"start": 1627.3, "pos": 5, "before": "面說請教", "from": "挨", "to": "癌", "after": "大一個投", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1632.02, "pos": 5, "before": "號買下金", "from": "礦公司", "to": "鑛咖啡", "after": "。", "source": "git:bc19257"}
 {"start": 1632.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號買下金", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1633.38, "pos": 0, "before": "", "from": "像咖啡", "to": "", "after": "那家。", "source": "dual_asr:breeze25+qwen4+audit", "note": "前段已有咖啡僅留那家"}
 {"start": 1668.56, "pos": 11, "before": "%的利息", "from": "掛", "to": "括", "after": "號。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1769.1, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "博主大大", "source": "git:bc19257"}
 {"start": 1776.62, "pos": 3, "before": "股林跟", "from": "海", "to": "癌", "after": "大差不多", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

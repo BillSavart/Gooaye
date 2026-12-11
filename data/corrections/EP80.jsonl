@@ -1,3 +1,5 @@
+{"start": 119.81, "pos": 3, "before": "因為我", "from": "今天", "to": "之前", "after": "有在節目", "source": "dual_asr:breeze25+qwen4+audit", "note": "改之前去重複避衝突"}
+{"start": 119.81, "pos": 9, "before": "有在節目", "from": "節目", "to": "", "after": "中，", "source": "dual_asr:breeze25+qwen4+audit", "note": "改之前去重複避衝突"}
 {"start": 174.57, "pos": 8, "before": "再用我們", "from": "谷崴", "to": "股癌", "after": "的專屬優", "source": "llm:qwen/qwen3.8-27b", "note": "谷崴→股癌 (proper_noun)"}
 {"start": 228.59, "pos": 7, "before": "他們在出", "from": "徵", "to": "征", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 229.59, "pos": 11, "before": "下一個是", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -11,8 +13,14 @@
 {"start": 1117.61, "pos": 7, "before": "時候我在", "from": "谷來", "to": "股癌", "after": "也有跟大", "source": "qwen:qwen/qwen3.8-27b", "note": "在谷來→在股癌; 谷來→股癌"}
 {"start": 1216.37, "pos": 5, "before": "像我算被", "from": "", "to": " ", "after": "Spot", "source": "git:bc19257"}
 {"start": 1216.37, "pos": 13, "before": "tify", "from": "引導", "to": " 陰到", "after": "啊，", "source": "git:bc19257"}
+{"start": 1216.37, "pos": 3, "before": "就像我", "from": "算", "to": "雖然", "after": "被 Sp", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「雖然被」，語意上「雖然被Spotify陰到」更合理，與後續「反正我就最多不加碼」形成轉折。"}
 {"start": 1394.05, "pos": 0, "before": "", "from": "你們去查Post Malone的照片，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1714.03, "pos": 0, "before": "", "from": "就", "to": "結果", "after": "現在怎麼", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「結果現在怎麼又因為同樣的話題再跌一次」，現行稿漏了「結果」且缺「又」。"}
+{"start": 1714.03, "pos": 6, "before": "現在怎麼", "from": "回事", "to": "又", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「結果現在怎麼又因為同樣的話題再跌一次」，現行稿漏了「結果」且缺「又」。"}
+{"start": 1714.99, "pos": 7, "before": "樣的話題", "from": "在", "to": "再", "after": "跌一次，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「在跌」應為「再跌」，表示重複跌。"}
 {"start": 1758.41, "pos": 0, "before": "", "from": "UltraX", "to": "Alteryx", "after": "之後呢，", "source": "git:bc19257"}
+{"start": 1774.99, "pos": 0, "before": "", "from": "就", "to": "如果你今天", "after": "是跟他的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原完整語句「如果你今天是跟它的」，現行逐字稿明顯漏詞且語法不通。"}
+{"start": 1774.99, "pos": 7, "before": "今天是跟", "from": "他", "to": "它", "after": "的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原完整語句「如果你今天是跟它的」，現行逐字稿明顯漏詞且語法不通。"}
 {"start": 1804.99, "pos": 2, "before": "要有", "from": "Solio", "to": "Portfolio", "after": "的觀念，", "source": "git:bc19257"}
 {"start": 1860.59, "pos": 2, "before": "聽到", "from": "Aida", "to": "癌大", "after": "說不喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1862.21, "pos": 2, "before": "聽到", "from": "Aida", "to": "癌大", "after": "說，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
@@ -22,15 +30,20 @@
 {"start": 1890.25, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2006.97, "pos": 12, "before": "以再看到", "from": "朱偉", "to": "主委", "after": "的小夢週", "source": "git:bc19257"}
 {"start": 2006.97, "pos": 16, "before": "主委的小", "from": "夢", "to": "孟", "after": "週報，", "source": "git:bc19257"}
+{"start": 2063.1, "pos": 3, "before": "真的是", "from": "蔡吉", "to": "菜雞", "after": "說五星吹", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確指出「菜雞」為網路用語指新手；「蔡吉」為同音誤聽。"}
 {"start": 2065.54, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大說說看", "source": "git:bc19257"}
 {"start": 2065.54, "pos": 8, "before": "看外匯保", "from": "險", "to": "證", "after": "金的原理", "source": "git:bc19257"}
 {"start": 2094.44, "pos": 5, "before": "未成功拉", "from": "地底", "to": "弟弟", "after": "一起參與", "source": "git:bc19257"}
 {"start": 2183.09, "pos": 5, "before": "跟大家聊", "from": "CCR", "to": "CCL", "after": ",", "source": "git:bc19257"}
 {"start": 2183.99, "pos": 8, "before": "在有在聊", "from": "CCR", "to": "CCL", "after": " PCB", "source": "git:bc19257"}
+{"start": 2195.41, "pos": 1, "before": "你", "from": "會", "to": "有沒有", "after": "發現台股", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示「一座山」重複三次（口語強調），且原音為「你有沒有發現」而非「你會發現」。"}
+{"start": 2195.41, "pos": 13, "before": "是一座山", "from": "", "to": "一座山一座山", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示「一座山」重複三次（口語強調），且原音為「你有沒有發現」而非「你會發現」。"}
 {"start": 2239.51, "pos": 5, "before": "能我只要", "from": "walk", "to": "watch", "after": "一個月，", "source": "git:bc19257"}
 {"start": 2287.53, "pos": 7, "before": "方說這種", "from": "全資", "to": "權值", "after": "股ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2289.43, "pos": 0, "before": "", "from": "全資", "to": "權值", "after": "股ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2300.97, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股多少，", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2356.29, "pos": 4, "before": "你就是個", "from": "卡", "to": "咖", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為咖非car"}
+{"start": 2386.51, "pos": 0, "before": "", "from": "就是", "to": "我覺得", "after": "看財經新", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我覺得看」，現行誤聽為「就是看」，語意不同。"}
 {"start": 2421.41, "pos": 4, "before": "用五星幫", "from": "AIDA", "to": "癌大", "after": "吹吹，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2426.19, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2438.49, "pos": 4, "before": "台股就是", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}

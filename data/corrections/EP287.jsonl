@@ -1,3 +1,5 @@
+{"start": 52.44, "pos": 2, "before": "會員", "from": "想鞋累", "to": "享鞋類", "after": "5%嗎？", "source": "dual_asr:breeze25+qwen4+audit", "note": "修錯字避重複紅利"}
+{"start": 52.44, "pos": 7, "before": "鞋類5%", "from": "嗎？", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "修錯字避重複紅利"}
 {"start": 973.09, "pos": 11, "before": "說現在跟", "from": "打抗", "to": "達康", "after": "泡沫是一", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 981.21, "pos": 3, "before": "然後跟", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1106.75, "pos": 3, "before": "哇這個", "from": "AIDA", "to": "癌大", "after": "預測好準", "source": "qwen:qwen/qwen3.8-27b", "note": "個AIDA→個癌大; 這個AIDA→這個癌大"}
@@ -19,6 +21,9 @@
 {"start": 2298.96, "pos": 2, "before": "想聽", "from": "Aida", "to": "癌大", "after": "學習投資", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2303.68, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2418.2, "pos": 6, "before": "說你把對", "from": "賬", "to": "帳", "after": "單拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2541.36, "pos": 3, "before": "想請問", "from": "來", "to": "一下", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「想請問一下大家」，現行逐字稿漏了「一」且多了「來」（應為口語停頓誤判）"}
+{"start": 2574.92, "pos": 5, "before": "的定存有", "from": "照樣率", "to": "朝一日", "after": "可以回到", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為有朝一日"}
+{"start": 2674.66, "pos": 7, "before": "西漲上來", "from": "說", "to": "的時候", "after": "是不會再", "source": "dual_asr:breeze25+qwen4+audit", "note": "「說」為誤聽，漏掉「時候的」語音，對照聽寫明確還原。"}
 {"start": 2758.88, "pos": 3, "before": "再搭配", "from": "愛", "to": "癌", "after": "大提出的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2769.38, "pos": 1, "before": "但", "from": "愛", "to": "癌", "after": "大這裡是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2773.32, "pos": 5, "before": "有機會被", "from": "愛", "to": "癌", "after": "大唸到留", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

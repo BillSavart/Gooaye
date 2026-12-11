@@ -1,4 +1,5 @@
 {"start": 207.52, "pos": 0, "before": "", "from": "你不談錢才傷感情", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 268.12, "pos": 0, "before": "", "from": "該你拿", "to": "幹你娘", "after": "我100", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為幹你娘我"}
 {"start": 654.88, "pos": 0, "before": "", "from": "SARS", "to": "、SaaS", "after": "", "source": "git:bc19257"}
 {"start": 698.4, "pos": 5, "before": "灣的三大", "from": "全職", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 766.84, "pos": 9, "before": "公司環球", "from": "金", "to": "晶", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
@@ -8,6 +9,8 @@
 {"start": 791.74, "pos": 4, "before": "就是碳化", "from": "錫", "to": "矽", "after": "的基板的", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化錫→碳化矽"}
 {"start": 799.72, "pos": 2, "before": "然後", "from": "IIVI", "to": "II-VI", "after": "這家公司", "source": "git:bc19257"}
 {"start": 819.4, "pos": 7, "before": "說他並的", "from": "Celtronic", "to": "Siltronic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Celtronic→Siltronic; 的Celtronic→的Siltronic"}
+{"start": 819.4, "pos": 5, "before": "就是說他", "from": "並", "to": "併", "after": "的Sil", "source": "dual_asr:breeze25+qwen4+audit", "note": "語境為矽晶圓公司併購，\"併\"（併購）才是正確用字；Breeze 亦辨識為 celltronic（即 Siltronic）。"}
+{"start": 821.58, "pos": 8, "before": "是非常高", "from": "機率的盆", "to": "的機會噴", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 還原為\"非常高的機會噴\"，與後文\"因為畢竟你吃下來的公司…獲利變大\"語意吻合；\"盆\"為漏聽。"}
 {"start": 838.52, "pos": 8, "before": "買的大型", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 840.56, "pos": 2, "before": "環球", "from": "金", "to": "晶", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "環球金→環球晶"}
 {"start": 869.35, "pos": 2, "before": "根據", "from": "Tranforce", "to": "TrendForce", "after": "的調查", "source": "git:bc19257"}
@@ -30,6 +33,7 @@
 {"start": 1182.55, "pos": 3, "before": "我媽的", "from": "平", "to": "蘋", "after": "概股在去", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1206.65, "pos": 5, "before": "謂的四大", "from": "產", "to": "慘", "after": "業之一", "source": "git:bc19257"}
 {"start": 1265.77, "pos": 3, "before": "一個是", "from": "翼", "to": "億", "after": "光", "source": "git:bc19257"}
+{"start": 1335.39, "pos": 0, "before": "", "from": "Lumilux", "to": "Lumileds", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "LED大廠Lumileds"}
 {"start": 1339.99, "pos": 2, "before": "就是", "from": "Kree", "to": "Cree", "after": " LED", "source": "git:bc19257"}
 {"start": 1341.35, "pos": 0, "before": "", "from": "Kree", "to": "Cree", "after": "", "source": "git:bc19257"}
 {"start": 1347.95, "pos": 17, "before": "前就叫做", "from": "Kree", "to": "Cree", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Kree→Cree"}
@@ -69,6 +73,7 @@
 {"start": 2391.93, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大好五星", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2393.71, "pos": 3, "before": "每集聽", "from": "挨", "to": "癌", "after": "大pod", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2397.15, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大有推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2433.43, "pos": 0, "before": "", "from": "據我看", "to": "舉例來", "after": "說像中國", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為舉例來說"}
 {"start": 2450.1, "pos": 3, "before": "華爾街", "from": "建文", "to": "見聞", "after": "", "source": "git:bc19257"}
 {"start": 2451.0, "pos": 3, "before": "華爾街", "from": "建文", "to": "見聞", "after": "是中國這", "source": "git:bc19257"}
 {"start": 2614.94, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

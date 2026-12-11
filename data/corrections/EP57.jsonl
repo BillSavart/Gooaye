@@ -1,10 +1,21 @@
 {"start": 30.07, "pos": 25, "before": "年，發明", "from": "瞭", "to": "了", "after": "第一個休", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 147.36, "pos": 12, "before": "拒絕當紅", "from": "朋友", "to": "播客", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「朋友」誤聽；後文[155.50]明確出現「當紅播客」，對照聽寫亦為「當紅播客」。"}
+{"start": 269.44, "pos": 0, "before": "", "from": "", "to": "那可是我有一些比較懂的同事他就講說為什麼我要簽你應該是要資遣啊，", "after": "這樣子我", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原漏句：同事質疑為何要簽自願離職而非資遣"}
+{"start": 359.72, "pos": 0, "before": "", "from": "", "to": "你就發現有聽跟沒聽是一樣的，", "after": "那老人的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「你就發現有聽跟沒聽是一樣的」，現行逐字稿漏句。"}
+{"start": 539.9, "pos": 0, "before": "", "from": "", "to": "改成一個買進的評價，", "after": "所以他的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認「買進」後有「改成一個買進的評價」一句，現行逐字稿漏掉導致語句跳接。"}
+{"start": 629.44, "pos": 0, "before": "", "from": "", "to": "然後你就套在那邊好一陣子的一個點，", "after": "這是有機", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫清楚顯示在「買進之後」與「這是有機會的」之間漏掉了「然後你就套在那邊好一陣子的一個點」，語意為買在高點後被套牢。"}
+{"start": 629.44, "pos": 23, "before": "有機會的", "from": "，", "to": "。", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫清楚顯示在「買進之後」與「這是有機會的」之間漏掉了「然後你就套在那邊好一陣子的一個點」，語意為買在高點後被套牢。"}
 {"start": 828.81, "pos": 10, "before": "都有一個", "from": "升隆權", "to": "神龍拳", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "升隆權→神龍拳 (term)"}
 {"start": 830.89, "pos": 6, "before": "什麼會有", "from": "升隆權", "to": "神龍拳", "after": "？", "source": "llm:qwen/qwen3.8-27b", "note": "升隆權→神龍拳 (term)"}
+{"start": 852.79, "pos": 0, "before": "", "from": "", "to": "假設台幣突然漲到，我們講一個比較誇張的例子，", "after": "台幣從3", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示「台幣從30塊漲到20塊」前有漏句「假設台幣突然漲到我們講一個比較誇張的例子」，補回。"}
+{"start": 874.01, "pos": 6, "before": "說我們去", "from": "主升", "to": "阻升它", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "央行阻升非組升"}
 {"start": 881.99, "pos": 5, "before": "天我有在", "from": "古來", "to": "股癌", "after": "貼文，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1041.59, "pos": 1, "before": "去", "from": "選其", "to": "遠期", "after": "外匯的方", "source": "git:bc19257"}
+{"start": 1071.65, "pos": 0, "before": "", "from": "", "to": "那如果說你知道這家公司的發展不錯你也持續看好的話呢，", "after": "我覺得有", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含此句，現行逐字稿漏句。"}
+{"start": 1123.03, "pos": 12, "before": "市場來說", "from": "，", "to": "是一個很甜的價位，5%是一個非常甜的價位的話呢，那會發生什麼事情？就會變成說大家覺得其實", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示 [1123.03] 與 [1131.79] 之間有大段內容被漏失，現行逐字稿僅保留了句首殘片。"}
 {"start": 1263.54, "pos": 9, "before": "才要去買", "from": "圈支", "to": "權值", "after": "股什麼的", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
 {"start": 1292.16, "pos": 8, "before": "個人覺得", "from": "圈支", "to": "權值", "after": "股就是一", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
+{"start": 1328.08, "pos": 0, "before": "", "from": "", "to": "增資一定會跌", "after": "沒有這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「增資一定會跌」，現行逐字稿漏掉此句。"}
 {"start": 1432.66, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "會參考台", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 1484.79, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大選我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1486.67, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大對於", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

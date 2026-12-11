@@ -1,5 +1,8 @@
 {"start": 41.4, "pos": 21, "before": "或是輸入", "from": "骨牌", "to": "股癌", "after": "的專屬優", "source": "git:bc19257"}
+{"start": 240.78, "pos": 10, "before": "都丟一堆", "from": "八字味", "to": "buzzword", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「八字味」為 buzzword 的語音誤聽，對照聽寫明確標註為 buzzword，且後文列舉工業5.0等潮語即為 buzzword 例證。"}
+{"start": 461.76, "pos": 0, "before": "", "from": "好 換成", "to": "不管", "after": "說未來會", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「不管說」，現行逐字稿的「好 換成說」明顯誤聽。"}
 {"start": 523.1, "pos": 8, "before": "ow獲得", "from": "Andresen", "to": "Andreessen", "after": " Hor", "source": "review", "note": "tier1c: a16z"}
+{"start": 576.66, "pos": 8, "before": "一家公司", "from": "的公司", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「先是開了一家公司叫做Crawler」，現行稿多出「的公司」屬幻覺。"}
 {"start": 577.58, "pos": 2, "before": "叫做", "from": "Crawler", "to": "Krawlers", "after": "", "source": "git:bc19257"}
 {"start": 578.64, "pos": 0, "before": "", "from": "Crawler", "to": "Krawlers", "after": "這家公司", "source": "git:bc19257"}
 {"start": 689.68, "pos": 7, "before": "那種中租", "from": "抵合", "to": "迪和", "after": "的感覺", "source": "git:bc19257"}
@@ -12,8 +15,11 @@
 {"start": 986.7, "pos": 21, "before": "n他訪問", "from": "Ellen Newman", "to": "Adam Neumann", "after": "", "source": "git:bc19257"}
 {"start": 1069.88, "pos": 3, "before": "的這個", "from": "S.O.Z", "to": "a16z", "after": "", "source": "git:bc19257"}
 {"start": 1071.34, "pos": 0, "before": "", "from": "Andresen", "to": "Andreessen", "after": " Hor", "source": "git:bc19257"}
+{"start": 1141.16, "pos": 6, "before": "把房地產", "from": "輸", "to": "贖", "after": "回回去", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為租購方式讓承租人把房地產「贖回」，對照聽寫亦為「贖回」。"}
+{"start": 1142.4, "pos": 8, "before": "覺得沒事", "from": "錢", "to": "情耶", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「事錢」為同音誤聽，對照聽寫明確為「沒事情耶」。"}
 {"start": 1294.36, "pos": 16, "before": "rew ", "from": "Shulkin", "to": "Ross Sorkin", "after": " 的一個", "source": "git:bc19257"}
 {"start": 1342.38, "pos": 0, "before": "", "from": "Stamp the Belt", "to": "Time to Build", "after": "", "source": "git:bc19257"}
+{"start": 1347.1, "pos": 4, "before": "那他有一", "from": "句Owen", "to": "集All-In", "after": " Pod", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為有一集"}
 {"start": 1460.64, "pos": 7, "before": "DM大廠", "from": "Qovo", "to": "Qorvo", "after": "", "source": "git:bc19257"}
 {"start": 1480.64, "pos": 8, "before": "你是投資", "from": "Qovo", "to": "Qorvo", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Qovo→Qorvo"}
 {"start": 1506.3, "pos": 2, "before": "當然", "from": "Qovo", "to": "Qorvo", "after": "這個", "source": "qwen:qwen/qwen3.8-27b", "note": "Qovo→Qorvo"}
@@ -27,16 +33,19 @@
 {"start": 1883.25, "pos": 2, "before": "像是", "from": "臺尼亞尼", "to": "台泥、亞泥", "after": "聯茂", "source": "llm:qwen/qwen3.8-27b", "note": "臺尼亞尼→台泥、亞泥 (company)"}
 {"start": 1892.99, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大這種職", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1899.17, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大好人一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1944.21, "pos": 11, "before": "灣都會被", "from": "佔", "to": "戰", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為台灣都會被戰"}
 {"start": 2013.97, "pos": 1, "before": "對", "from": "賬", "to": "帳", "after": "單都假的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2015.47, "pos": 3, "before": "你丟對", "from": "賬", "to": "帳", "after": "單出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2016.37, "pos": 4, "before": "其實丟對", "from": "賬", "to": "帳", "after": "單這件事", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2040.41, "pos": 6, "before": "同時兩個", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2269.45, "pos": 10, "before": "isa ", "from": "Ciocco", "to": "Choco", "after": "", "source": "review", "note": "tier1c: host dog Choco"}
+{"start": 2410.49, "pos": 7, "before": "掌握不到", "from": "聯名", "to": "留言密碼", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏詞留言密碼"}
 {"start": 2420.77, "pos": 0, "before": "", "from": "除序", "to": "儲蓄", "after": "險", "source": "git:bc19257"}
 {"start": 2421.77, "pos": 5, "before": "雖然知道", "from": "除序", "to": "儲蓄", "after": "險", "source": "git:bc19257"}
 {"start": 2423.73, "pos": 2, "before": "接下", "from": "來", "to": "癌", "after": "大家每集", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2442.43, "pos": 2, "before": "祝福", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2484.13, "pos": 4, "before": "我會去找", "from": "tenq", "to": "10-Q", "after": "", "source": "git:bc19257"}
+{"start": 2585.81, "pos": 1, "before": "或", "from": "什麼", "to": "啥小", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為台語啥小"}
 {"start": 2671.21, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "用磁性的", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2674.13, "pos": 3, "before": "也祝福", "from": "Aida", "to": "癌大", "after": "投資長紅", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2689.33, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好", "source": "git:bc19257"}
@@ -44,6 +53,12 @@
 {"start": 2860.81, "pos": 3, "before": "而我在", "from": "鬱金", "to": "玉晶", "after": "光工作的", "source": "git:bc19257"}
 {"start": 2870.33, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2872.67, "pos": 1, "before": "看", "from": "愛", "to": "癌", "after": "大兒子吃", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2914.72, "pos": 1, "before": "就", "from": "", "to": "是", "after": "現在我們", "source": "dual_asr:breeze25+qwen4+audit", "note": "「頂」應為「盯那個…嘛」，對照聽寫與上下文（VR光學透鏡設計）可確認。"}
+{"start": 2914.72, "pos": 8, "before": "我們都是", "from": "頂", "to": "盯那個 ", "after": "panc", "source": "dual_asr:breeze25+qwen4+audit", "note": "「頂」應為「盯那個…嘛」，對照聽寫與上下文（VR光學透鏡設計）可確認。"}
+{"start": 2914.72, "pos": 24, "before": "lens", "from": "", "to": " 嘛", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「頂」應為「盯那個…嘛」，對照聽寫與上下文（VR光學透鏡設計）可確認。"}
+{"start": 2986.46, "pos": 7, "before": "星吹捧吹", "from": "風", "to": "一吹", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「吹一吹」，現行漏聽「一」。"}
+{"start": 2987.42, "pos": 0, "before": "", "from": "吹吹", "to": "", "after": "黑狗就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「吹吹」為幻覺多字，對照聽寫此處直接接「黑狗就是讚」。"}
 {"start": 2988.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3000.74, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大如果覺", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 3002.74, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3150.4, "pos": 2, "before": "那這", "from": "期影片", "to": "集就", "after": "聊到這邊", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那這集就聊到這邊」，Podcast 用「集」而非「影片」。"}

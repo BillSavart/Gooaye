@@ -9,5 +9,8 @@
 {"start": 1519.4, "pos": 5, "before": "非常感謝", "from": "MULA", "to": "Miula", "after": "的推薦，", "source": "git:bc19257"}
 {"start": 1666.75, "pos": 3, "before": "她有聽", "from": "古來", "to": "股癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大; 有聽古來→有聽股癌; 聽古來→聽股癌"}
 {"start": 1813.48, "pos": 6, "before": "天開一個", "from": "30", "to": "車型代號", "after": "去追他，", "source": "git:bc19257"}
+{"start": 1813.48, "pos": 6, "before": "天開一個", "from": "車型代號", "to": "三菱", "after": "去追他，", "source": "dual_asr:breeze25+qwen4+audit", "note": "山林實為三菱汽車誤聽"}
+{"start": 1987.11, "pos": 1, "before": "我", "from": "幫", "to": "不知道", "after": "他講的是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「幫」與「知道」語音差距大，但對照聽寫明確為「不知道」，且語意上「不敢笑他，我不知道他講的是真是假」才合理。"}
+{"start": 2021.46, "pos": 0, "before": "", "from": "就", "to": "你說", "after": "國債，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你說國債」，與後文「還是說垃圾債」句式一致；現行逐字稿的「就」明顯誤聽。"}
 {"start": 2053.38, "pos": 2, "before": "他說", "from": "古來", "to": "股癌", "after": "大有用美", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2104.45, "pos": 3, "before": "想請問", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}

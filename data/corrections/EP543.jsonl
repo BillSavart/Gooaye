@@ -1,10 +1,22 @@
 {"start": 25.82, "pos": 14, "before": "家純鈦渾", "from": "源", "to": "圓", "after": "杯組合滿", "source": "llm:qwen/qwen3.8-27b", "note": "渾源杯→渾圓杯 (term)"}
+{"start": 173.14, "pos": 17, "before": "什麼溜滑", "from": "泳圈", "to": "梯之類的", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「溜滑泳圈」為明顯誤識；對照聽寫與後文（[183.56] 提到溜滑梯）均指向「溜滑梯之類的」。"}
+{"start": 434.45, "pos": 9, "before": "開始一直", "from": "詭教", "to": "鬼叫", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「鬼叫」才是正確詞，Breeze 亦聽為「鬼叫」。"}
+{"start": 759.59, "pos": 2, "before": "它的", "from": "一輪一輪", "to": "year on year", "after": "的成長", "source": "dual_asr:breeze25+qwen4+audit", "note": "「一輪一輪」為 Whisper 將英文 'year on year' 聽成中文的典型錯誤，對照聽寫明確標註為 year on year，且語意（年成長率放緩）完"}
+{"start": 911.46, "pos": 1, "before": "量", "from": "化", "to": "縮", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論成交量從高點萎缩到2000多億，「量縮」才是正確語意；「量化」為同音誤聽。"}
 {"start": 1164.33, "pos": 11, "before": "於伺服器", "from": "REX", "to": "racks", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
+{"start": 1291.49, "pos": 7, "before": "一下行情", "from": "部", "to": "不好", "after": "就講說是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「行情部」為明顯聽錯，對照聽寫與上下文語意均指向「行情不好」。"}
+{"start": 1390.79, "pos": 10, "before": "他可以去", "from": "RAM Deep-Seek", "to": "run DeepSeek", "after": "最大參數", "source": "dual_asr:breeze25+qwen4+audit", "note": "「RAM」應為動詞「run」，「Deep-Seek」正確寫法為「DeepSeek」（公司名）"}
+{"start": 1416.07, "pos": 14, "before": "在CSP", "from": "上的", "to": "裡面", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「CSP裡面」，語意更完整合理。"}
+{"start": 1724.24, "pos": 3, "before": "你就做", "from": "陶雞", "to": "頭家", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "台語做頭家"}
+{"start": 1956.3, "pos": 3, "before": "可以請", "from": "大家", "to": "癌大", "after": "用川普的", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為癌大非阿達安"}
 {"start": 2014.3, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號跟你一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2057.58, "pos": 3, "before": "孟恭學", "from": "秋口", "to": "Choco", "after": "抗議跟辛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2196.59, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2216.73, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "的新髮型", "source": "git:a4277a0"}
 {"start": 2219.17, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "安弟是在", "source": "git:a4277a0"}
+{"start": 2219.17, "pos": 3, "before": "癌大安", "from": "弟是", "to": "第一次", "after": "在Pod", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為第一次在"}
+{"start": 2221.49, "pos": 4, "before": "男友一直", "from": "盡量", "to": "是你的", "after": "忠實聽眾", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze「男友一直是你的忠實聽眾」語意完整；Whisper「盡量」明顯誤聽，且漏掉「是你的」。"}
+{"start": 2222.63, "pos": 2, "before": "感謝", "from": "曾安喬", "to": "直男巧", "after": "虎孟恭", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為直男巧虎孟恭"}
 {"start": 2226.69, "pos": 4, "before": "最後想起", "from": "來", "to": "癌", "after": "大家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2234.03, "pos": 2, "before": "感謝", "from": "Ida", "to": "癌大", "after": "", "source": "git:a4277a0"}
 {"start": 2234.55, "pos": 1, "before": "祝", "from": "Ida", "to": "癌大", "after": "全家平安", "source": "git:a4277a0"}
@@ -16,6 +28,7 @@
 {"start": 2574.3, "pos": 6, "before": "體的市場", "from": "KEGG", "to": " CAGR", "after": "是很好的", "source": "git:a4277a0"}
 {"start": 2604.52, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "買右上角", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2662.1, "pos": 4, "before": "然後一些", "from": "緊急懸吊", "to": "景氣循環", "after": "股", "source": "git:a4277a0"}
+{"start": 2943.56, "pos": 2, "before": "那個", "from": "承諾", "to": " commitment ", "after": "還是太大", "source": "dual_asr:breeze25+qwen4+audit", "note": "講者中英夾雜，此處為英文 commitment（承諾），非中文「承諾」。對照聽寫亦標註 commitment。"}
 {"start": 2965.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2970.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大對於G", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2974.88, "pos": 5, "before": "較少聽到", "from": "挨", "to": "癌", "after": "大介紹", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

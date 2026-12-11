@@ -5,6 +5,7 @@
 {"start": 231.36, "pos": 2, "before": "那光", "from": "陽", "to": "洋", "after": "科本來已", "source": "qwen:qwen/qwen3.8-27b", "note": "光陽科→光洋科"}
 {"start": 235.1, "pos": 6, "before": "卻合作了", "from": "把柴", "to": "靶材", "after": "的部分。", "source": "git:bc19257"}
 {"start": 237.42, "pos": 3, "before": "所以光", "from": "陽", "to": "洋", "after": "科也是翻", "source": "qwen:qwen/qwen3.8-27b", "note": "光陽科→光洋科"}
+{"start": 381.4, "pos": 0, "before": "", "from": "美", "to": "愛", "after": "國主義的", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論國防部發包打掃與愛國情緒，「美國主義」為誤聽，應為「愛國主義」。"}
 {"start": 398.98, "pos": 3, "before": "就是邱", "from": "慶", "to": "欽", "after": "庭，", "source": "git:bc19257"}
 {"start": 401.18, "pos": 1, "before": "林", "from": "國文院", "to": "郭文豔", "after": "，", "source": "git:bc19257"}
 {"start": 411.4, "pos": 4, "before": "提起一個", "from": "結論", "to": "解任", "after": "訴訟。", "source": "git:bc19257"}
@@ -15,14 +16,17 @@
 {"start": 980.74, "pos": 4, "before": "或是這個", "from": "谷愛", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 1503.1, "pos": 7, "before": "多別人的", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 1570.18, "pos": 4, "before": "我開始寫", "from": "古埃", "to": "股癌", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1658.89, "pos": 0, "before": "", "from": "他", "to": "這從來", "after": "都不是我", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這從來都不是」，現行逐字稿漏聽了「從來」且「他」應為「這」。"}
 {"start": 1704.17, "pos": 3, "before": "先謝謝", "from": "古埃", "to": "股癌", "after": "大回復，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1949.55, "pos": 4, "before": "它有跟上", "from": "偽", "to": "緯", "after": "創的這一", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1960.65, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "曾經講過", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1967.09, "pos": 5, "before": "此想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 1971.37, "pos": 8, "before": "下還在除", "from": "全", "to": "權", "after": "息前出貨", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為除權息非出權息"}
 {"start": 2016.41, "pos": 1, "before": "那", "from": "偽", "to": "緯", "after": "創它是一", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2037.49, "pos": 9, "before": "你是看好", "from": "偽", "to": "緯", "after": "創這家公", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2088.61, "pos": 1, "before": "軟", "from": "井", "to": "體", "after": "菜雞，", "source": "git:bc19257"}
 {"start": 2212.39, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大選我，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2218.87, "pos": 9, "before": "過機師的", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2326.0, "pos": 3, "before": "一般是", "from": "123", "to": " one two three ", "after": "嘛，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講航空英文數字唸法，對照聽寫明確為 one two three"}
 {"start": 2330.22, "pos": 2, "before": "那個", "from": "3", "to": " 3 ", "after": "你要念3", "source": "git:bc19257"}
 {"start": 2330.22, "pos": 8, "before": " 你要念", "from": "3", "to": " Tree", "after": ",", "source": "git:bc19257"}

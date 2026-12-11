@@ -4,16 +4,21 @@
 {"start": 141.87, "pos": 6, "before": "你們這些", "from": "友情人物", "to": "有心人士", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "友情人物→有心人士 (term)"}
 {"start": 142.95, "pos": 0, "before": "", "from": "友情人", "to": "有心人士", "after": "是做空的", "source": "llm:qwen/qwen3.8-27b", "note": "友情人→有心人士 (term); 拖曳→禿鷹 (term)"}
 {"start": 142.95, "pos": 8, "before": "是做空的", "from": "拖曳", "to": "禿鷹", "after": "，要搞我", "source": "llm:qwen/qwen3.8-27b", "note": "友情人→有心人士 (term); 拖曳→禿鷹 (term)"}
+{"start": 225.33, "pos": 23, "before": "根第四根", "from": "蝶蜓", "to": "跌停", "after": "，他就被", "source": "dual_asr:breeze25+qwen4+audit", "note": "前文[214.77]同样出现「蝶蜓」，但对照听写明确为「跌停」（股票跌停板），属同音错字。"}
+{"start": 236.05, "pos": 0, "before": "", "from": "那就", "to": "就讓他在之後的交易都是以風險為主，", "after": "能夠每年", "source": "dual_asr:breeze25+qwen4+audit", "note": "对照听写显示原文为「差點破產的經驗就讓他在之後的交易都是以風險為主能夠每年打贏一點大牌他就很高興了」，现行逐字稿漏掉中间关键语句。"}
 {"start": 289.05, "pos": 9, "before": "把這個淘", "from": "弟", "to": "帝", "after": "的故事講", "source": "qwen:qwen/qwen3.8-27b", "note": "淘弟→淘帝"}
 {"start": 294.03, "pos": 2, "before": "那淘", "from": "弟", "to": "帝", "after": "這個公司", "source": "qwen:qwen/qwen3.8-27b", "note": "淘弟→淘帝"}
 {"start": 322.03, "pos": 9, "before": "位就是淘", "from": "弟", "to": "帝", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "淘弟→淘帝"}
 {"start": 337.79, "pos": 5, "before": "於是在淘", "from": "弟", "to": "帝", "after": "出事情的", "source": "qwen:qwen/qwen3.8-27b", "note": "淘弟→淘帝"}
 {"start": 353.59, "pos": 1, "before": "淘", "from": "弟", "to": "帝", "after": "我們家公", "source": "qwen:qwen/qwen3.8-27b", "note": "淘弟→淘帝"}
 {"start": 514.71, "pos": 4, "before": "就像你看", "from": "掏地", "to": "淘帝", "after": "的財報", "source": "qwen:qwen/qwen3.8-27b", "note": "掏地→淘帝"}
+{"start": 614.2, "pos": 0, "before": "", "from": "不然", "to": "包含", "after": "說你要去", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「包含說」，上下文在列舉風險提示事項，語意一致。"}
 {"start": 643.32, "pos": 11, "before": "面的合一", "from": "藥燈", "to": "耀登", "after": "什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "藥燈→耀登"}
+{"start": 1149.84, "pos": 11, "before": "廁所裡面", "from": "拖客", "to": "偷看", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「拖客」在此語境不通，對照聽寫為「偷看盤什麼的」，且前文討論上班時無法盯盤、只能偷偷看盤的情境。"}
 {"start": 1195.14, "pos": 5, "before": "到什麼東", "from": "豐", "to": "峰", "after": "上", "source": "git:bc19257"}
 {"start": 1348.68, "pos": 5, "before": "你去算出", "from": "4PE", "to": "Forward PE", "after": "是多少", "source": "qwen:qwen/qwen3.8-27b", "note": "4PE→Forward PE"}
 {"start": 1350.88, "pos": 1, "before": "那", "from": "4PE", "to": "Forward PE", "after": "的下緣就", "source": "qwen:qwen/qwen3.8-27b", "note": "4PE→Forward PE"}
+{"start": 1568.72, "pos": 0, "before": "", "from": "Nai", "to": "無奈", "after": "的小資", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「無奈的小資」，Whisper 誤將「无奈」拆為英文 NAI。"}
 {"start": 1687.94, "pos": 7, "before": "說我們的", "from": "骨骸", "to": "股癌", "after": "出事了", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1689.88, "pos": 4, "before": "拜託先救", "from": "骨骸", "to": "股癌", "after": "這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1703.26, "pos": 5, "before": "陣子發現", "from": "真頂", "to": "臻鼎", "after": "似乎被低", "source": "qwen:qwen/qwen3.8-27b", "note": "真頂→臻鼎"}
@@ -35,5 +40,7 @@
 {"start": 1876.65, "pos": 6, "before": "在講這個", "from": "CE Project", "to": "CD Projekt", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CE Project→Projekt"}
 {"start": 1904.65, "pos": 3, "before": "再來是", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2301.97, "pos": 5, "before": "女萬事主", "from": "愛", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2321.71, "pos": 0, "before": "", "from": "歐英", "to": "all in ", "after": "又不敢", "source": "dual_asr:breeze25+qwen4+audit", "note": "「歐英」為「all in」的誤聽，上下文為投資分批進場策略，語意完全吻合。"}
 {"start": 2331.03, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號約40", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2334.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大太年輕", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2341.73, "pos": 0, "before": "", "from": "現在", "to": "我之後應該", "after": "再拼一個", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示原音為「我之後應該再拼一個女兒」，現行逐字稿漏聽了「我」「之後」「應該」。"}

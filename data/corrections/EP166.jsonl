@@ -2,9 +2,16 @@
 {"start": 167.46, "pos": 0, "before": "", "from": "MSEI", "to": "MSCI", "after": "調降，其", "source": "qwen:qwen/qwen3.8-27b", "note": "MSEI→MSCI"}
 {"start": 167.46, "pos": 9, "before": "降，其實", "from": "MSEI", "to": "MSCI", "after": "已經連續", "source": "qwen:qwen/qwen3.8-27b", "note": "MSEI→MSCI"}
 {"start": 190.64, "pos": 12, "before": "數據呢，", "from": "MSEI", "to": "MSCI", "after": "這次的調", "source": "qwen:qwen/qwen3.8-27b", "note": "MSEI→MSCI"}
+{"start": 393.02, "pos": 2, "before": "這個", "from": "當然", "to": "大家應該", "after": "可以理解", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「這個大家應該可以理解吧」，現行逐字稿漏聽「大家應該」。"}
 {"start": 636.42, "pos": 3, "before": "說這個", "from": "Modena", "to": "Moderna", "after": "一直往上", "source": "qwen:qwen/qwen3.8-27b", "note": "Modena→Moderna"}
+{"start": 708.8, "pos": 2, "before": "然後", "from": "終於", "to": "最後面", "after": "變成大家", "source": "dual_asr:breeze25+qwen4+audit", "note": "「終於」與上下文語意不通（不是「最終」的意思），對照聽寫為「最後面」，且後文[713.22]也用「最後面的圍盤」，前後呼應。"}
 {"start": 851.18, "pos": 5, "before": "果說你聽", "from": "古埃", "to": "股癌", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1037.68, "pos": 4, "before": "然後去算", "from": "P1", "to": "P/E", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
+{"start": 1106.64, "pos": 3, "before": "我知道", "from": "你", "to": "很多人", "after": "都會拿理", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「很多人」，現行逐字稿漏詞。"}
+{"start": 1180.8, "pos": 4, "before": "甚至稍微", "from": "買", "to": "慢", "after": "一點是在", "source": "dual_asr:breeze25+qwen4+audit", "note": "慢一點且止跌移後"}
+{"start": 1180.8, "pos": 7, "before": "微慢一點", "from": "", "to": "，", "after": "是在子彈", "source": "dual_asr:breeze25+qwen4+audit", "note": "慢一點且止跌移後"}
+{"start": 1180.8, "pos": 10, "before": "點，是在", "from": "子彈，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "慢一點且止跌移後"}
+{"start": 1182.32, "pos": 0, "before": "", "from": "在下", "to": "止", "after": "跌回升之", "source": "dual_asr:breeze25+qwen4+audit", "note": "止跌回升完整保留"}
 {"start": 1427.1, "pos": 3, "before": "現在是", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}
 {"start": 1531.0, "pos": 3, "before": "那請問", "from": "來", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1558.14, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大的觀念", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -16,6 +23,7 @@
 {"start": 1925.15, "pos": 2, "before": "只是", "from": "VO", "to": "VOO", "after": "在之前像", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 2219.95, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大每週精", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2256.21, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "回覆，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA回→癌大回; AIDA回覆→癌大回覆; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大; 謝AIDA回→謝癌大回; 謝AIDA回覆→謝癌大回覆"}
+{"start": 2288.22, "pos": 0, "before": "", "from": "那我幫你", "to": "包含", "after": "說你已經", "source": "dual_asr:breeze25+qwen4+audit", "note": "「那我幫你說」語意不通且與上下文不符；對照聽寫為「包含說」，承接前句「心態上的規劃了」，語意連貫。"}
 {"start": 2383.08, "pos": 6, "before": "依然抱著", "from": "掛", "to": "括", "after": "號大概賺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2654.09, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號雖然不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2660.57, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號例如直", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

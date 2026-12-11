@@ -1,3 +1,7 @@
+{"start": 145.82, "pos": 2, "before": "所以", "from": "我回家來", "to": "快篩篩", "after": "的時候也", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講老婆家裡放快篩，對照聽寫明確為「那快篩篩的時候也是沒有什麼事情」；現行逐字稿「所以我回家來的時候」明顯誤聽。"}
+{"start": 210.85, "pos": 21, "before": "可能九點", "from": "都還", "to": "多才", "after": "睡覺，有", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏「多」字致語意反轉，對照聽寫與前後文確認原音為「九點多才睡覺」"}
+{"start": 351.89, "pos": 8, "before": "天最大的", "from": "說法", "to": "收穫", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「收穫」，語意上「昨天最大的收穫」合理；「說法」在此脈絡不通。"}
+{"start": 580.92, "pos": 10, "before": "球各地的", "from": "fabric", "to": "Fabless", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確列出 Fabless 為無晶圓廠 IC 設計公司，對照聽寫亦確認原音為 Fabless。Whisper 誤聽為 fabric。"}
 {"start": 613.22, "pos": 7, "before": "聯詠，瑞", "from": "玉", "to": "昱", "after": "，聯發科", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱; 瑞玉，→瑞昱，"}
 {"start": 741.02, "pos": 11, "before": "上都是用", "from": "稱收", "to": "成熟", "after": "製程，", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
 {"start": 812.56, "pos": 8, "before": "今天這些", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
@@ -7,11 +11,13 @@
 {"start": 1356.82, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "對於目前", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1360.98, "pos": 4, "before": "或是氫氧", "from": "", "to": "燃料", "after": "電池的看", "source": "llm:qwen/qwen3.8-27b", "note": "氫氧電池→氫氧燃料電池 (term)"}
 {"start": 1365.4, "pos": 1, "before": "祝", "from": "Ida", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1390.62, "pos": 0, "before": "", "from": "好", "to": "就是這麼簡單的一個道理", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "去尾重複「所以」"}
 {"start": 1424.5, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1438.18, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1458.2, "pos": 4, "before": "那最後祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1462.82, "pos": 9, "before": "為什麼要", "from": "乾", "to": "幹", "after": "你娘，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1555.54, "pos": 4, "before": "他In ", "from": "Rambles", "to": "Rainbows", "after": "的歌，", "source": "qwen:qwen/qwen3.8-27b", "note": "Rambles→Rainbows"}
+{"start": 1571.1, "pos": 2, "before": "我們", "from": "都不", "to": "一定", "after": "會被討厭", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文邏輯：前文說「這麼美好的東西還是會有人討厭」，接著應為「我們一定（也會）被討厭」，現行逐字稿的「都不會被討厭」語意相反。對照聽寫明確為「一定會被討厭」。"}
 {"start": 1587.36, "pos": 2, "before": "有點", "from": "肥累", "to": "匪類", "after": "肥累的，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
 {"start": 1587.36, "pos": 4, "before": "有點匪類", "from": "肥累", "to": "匪類", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "肥累→匪類"}
 {"start": 1622.25, "pos": 8, "before": "麼看好穩", "from": "茂", "to": "懋", "after": "在今年的", "source": "qwen:qwen/qwen3.8-27b", "note": "穩茂→穩懋"}

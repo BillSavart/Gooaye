@@ -1,9 +1,12 @@
+{"start": 120.94, "pos": 1, "before": "那", "from": "姑娘", "to": "跟我講", "after": "說一定要", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為聽眾私訊反饋，Breeze-ASR明確辨識為「跟我講說」；「姑娘說」語意不通且與前後文不符。"}
 {"start": 365.34, "pos": 1, "before": "在", "from": "Ready", "to": "Reddit", "after": "上面的一", "source": "git:bc19257"}
 {"start": 367.46, "pos": 5, "before": "針對像是", "from": "GMEMC、BVBY", "to": "GME、AMC、BBBY", "after": "等股票的", "source": "git:bc19257"}
 {"start": 440.0, "pos": 0, "before": "", "from": "那一般最慘的就是去相信這種故事的。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 683.18, "pos": 16, "before": "國的一個", "from": "加", "to": "家", "after": "配連鎖店", "source": "dual_asr:breeze25+qwen4+audit", "note": "BBBY（Bed Bath & Beyond）為家居用品配送連鎖店，「加配」應為「家配」（家居配送），兩份聽寫皆誤，依語意與公司性質修正。"}
 {"start": 697.18, "pos": 9, "before": "現在在錄", "from": "OM", "to": "All-In", "after": " Pod", "source": "git:bc19257"}
 {"start": 697.18, "pos": 24, "before": "ast的", "from": "Chemex", "to": "Chamath", "after": " Pal", "source": "git:bc19257"}
 {"start": 739.56, "pos": 28, "before": "在做這種", "from": "Spec", "to": "SPAC ", "after": "公司的嘛", "source": "git:bc19257"}
+{"start": 746.44, "pos": 9, "before": "始弄那個", "from": "OM", "to": "All In", "after": " Pod", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確辨識為 all in podcast，Chris Hughes 的節目名稱為 All In Podcast，現行逐字稿「OM」明顯誤聽。"}
 {"start": 866.78, "pos": 11, "before": "的有去卡", "from": "丁倒置", "to": "進董事", "after": "啊。", "source": "llm:qwen/qwen3.8-27b", "note": "卡丁倒置→卡進董事 (term)"}
 {"start": 945.14, "pos": 9, "before": "們的碳化", "from": "系", "to": "矽", "after": "佈局，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
 {"start": 985.06, "pos": 0, "before": "", "from": "RAVI26", "to": "II-VI", "after": ",", "source": "git:bc19257"}
@@ -25,6 +28,7 @@
 {"start": 1823.2, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大幣圈常", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1832.68, "pos": 2, "before": "還是", "from": "未", "to": "胃", "after": "納量還沒", "source": "git:bc19257"}
 {"start": 1840.86, "pos": 4, "before": "想聽聽看", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1886.0, "pos": 9, "before": "說他是靠", "from": "KDRSI", "to": "KD、RSI、MACD", "after": "在賺錢，", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏寫R應為RSI"}
 {"start": 1906.24, "pos": 4, "before": "就所謂的", "from": "未", "to": "胃", "after": "納量之下", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1927.38, "pos": 8, "before": "他都是有", "from": "未", "to": "胃", "after": "納量的，", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 1933.96, "pos": 4, "before": "我們就是", "from": "隻", "to": "只", "after": "放50萬", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -36,6 +40,7 @@
 {"start": 2220.7, "pos": 3, "before": "小弟聽", "from": "AIDA", "to": "癌大", "after": "也快2.", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2224.34, "pos": 12, "before": "日可以請", "from": "AIDA", "to": "癌大", "after": "祝我，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 2229.5, "pos": 3, "before": "那祝福", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
+{"start": 2288.2, "pos": 0, "before": "", "from": "那", "to": "癌大", "after": "你好，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為癌大"}
 {"start": 2312.12, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝他", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2317.74, "pos": 2, "before": "如果", "from": "AIDA", "to": "癌大", "after": "您哪天搬", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2323.26, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

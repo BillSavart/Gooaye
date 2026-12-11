@@ -4,8 +4,10 @@
 {"start": 830.26, "pos": 8, "before": "中有像是", "from": "Belly", "to": "Baillie", "after": " Gif", "source": "git:bc19257"}
 {"start": 889.82, "pos": 12, "before": "已經證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 904.08, "pos": 0, "before": "", "from": "打抗", "to": "達康", "after": "泡沫這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1062.32, "pos": 3, "before": "台積電", "from": "恰恰", "to": "現在", "after": "非常的強", "source": "dual_asr:breeze25+qwen4+audit", "note": "「恰恰」為「現在」的誤辨，對照聽寫可確認原音。"}
 {"start": 1089.36, "pos": 8, "before": "物半導體", "from": "廠校電廠，", "to": "場效電晶", "after": "", "source": "git:bc19257"}
 {"start": 1092.32, "pos": 0, "before": "", "from": "金", "to": "", "after": "體，", "source": "git:bc19257"}
+{"start": 1182.48, "pos": 1, "before": "我", "from": "方便", "to": "會", "after": "跟大家分", "source": "dual_asr:breeze25+qwen4+audit", "note": "去多餘方便二字"}
 {"start": 1237.52, "pos": 4, "before": "就是這個", "from": "利利", "to": "力麗", "after": "，", "source": "git:bc19257"}
 {"start": 1238.4, "pos": 9, "before": "人在討論", "from": "利利", "to": "力麗", "after": "這一支，", "source": "git:bc19257"}
 {"start": 1240.1, "pos": 1, "before": "那", "from": "利利", "to": "力麗", "after": "，", "source": "git:bc19257"}
@@ -23,11 +25,17 @@
 {"start": 1424.09, "pos": 5, "before": "是這個康", "from": "有", "to": "友", "after": "的財報看", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 1438.29, "pos": 6, "before": "不要講康", "from": "有", "to": "友", "after": "啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 1498.49, "pos": 5, "before": "可以站在", "from": "挨", "to": "癌", "after": "大的肩膀", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1524.19, "pos": 0, "before": "", "from": "", "to": "我就", "after": "看有沒有", "source": "dual_asr:breeze25+qwen4+audit", "note": "補全遺漏分句"}
+{"start": 1524.19, "pos": 9, "before": "有人要回", "from": "答，", "to": "他，沒有人要回他，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補全遺漏分句"}
 {"start": 1673.08, "pos": 5, "before": "利率大概", "from": "", "to": " ", "after": "2.5萬", "source": "git:bc19257"}
 {"start": 1673.08, "pos": 9, "before": " 2.5", "from": "萬", "to": "%", "after": "，", "source": "git:bc19257"}
 {"start": 1737.88, "pos": 12, "before": "題想請教", "from": "挨", "to": "癌", "after": "大，", "source": "git:bc19257"}
 {"start": 1812.48, "pos": 4, "before": "我覺得有", "from": "受", "to": "壽", "after": "險的你要", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 1822.76, "pos": 1, "before": "就", "from": "受", "to": "壽", "after": "險也要花", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
+{"start": 1832.04, "pos": 10, "before": "有點像是", "from": "下", "to": "你知道現在", "after": "退休金，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「你知道現在」，現行逐字稿漏掉且多出無意義的「下」字"}
 {"start": 2227.81, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大我的美", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2241.71, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大解惑，", "source": "git:bc19257"}
 {"start": 2250.79, "pos": 4, "before": "或甚至用", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2334.43, "pos": 0, "before": "", "from": "又", "to": "因為我", "after": "不希望幫", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「因為我不希望幫他背書」，現行稿漏了「因為我」且「他」應為「它」（指平台）；口語中他/它同音，但此處指 eToro 平台用「它」較正確。"}
+{"start": 2334.43, "pos": 7, "before": "不希望幫", "from": "他", "to": "它", "after": "背書，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「因為我不希望幫他背書」，現行稿漏了「因為我」且「他」應為「它」（指平台）；口語中他/它同音，但此處指 eToro 平台用「它」較正確。"}
+{"start": 2335.95, "pos": 3, "before": "沒有收", "from": "到", "to": "它", "after": "錢，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「沒有收他錢」，語意是「沒有收它的錢（業配費）」，現行稿「沒有收到錢」語意偏差。"}

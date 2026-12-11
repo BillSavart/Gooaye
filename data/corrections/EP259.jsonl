@@ -1,19 +1,32 @@
+{"start": 316.44, "pos": 1, "before": "苗", "from": "林影", "to": "慄人", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "苗栗非苗慄"}
+{"start": 317.34, "pos": 2, "before": "從苗", "from": "栗", "to": "慄", "after": "上來哈嘎", "source": "dual_asr:breeze25+qwen4+audit", "note": "苗栗非苗慄"}
+{"start": 317.34, "pos": 5, "before": "苗慄上來", "from": "哈嘎影", "to": "的客家人", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "苗栗非苗慄"}
+{"start": 370.43, "pos": 7, "before": "多愁善感", "from": "說", "to": "的時候", "after": "講這種幹", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「時候」，對照聽寫可確認原音為「多愁善感的時候」。"}
+{"start": 372.83, "pos": 10, "before": "真的腦袋", "from": "在", "to": "", "after": "他媽打擊", "source": "dual_asr:breeze25+qwen4+audit", "note": "「打擊」應為「打結」（腦袋打結），對照聽寫「要麻打結」即「他媽打結」。"}
+{"start": 372.83, "pos": 13, "before": "袋他媽打", "from": "擊", "to": "結", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「打擊」應為「打結」（腦袋打結），對照聽寫「要麻打結」即「他媽打結」。"}
 {"start": 450.27, "pos": 2, "before": "那個", "from": "耀", "to": "燿", "after": "華耀跟遠", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 457.73, "pos": 2, "before": "那像", "from": "耀", "to": "燿", "after": "華耀，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 476.13, "pos": 0, "before": "", "from": "忠", "to": "中", "after": "裕，", "source": "qwen:qwen/qwen3.8-27b", "note": "忠裕→中裕"}
 {"start": 506.89, "pos": 16, "before": "股最近就", "from": "保", "to": "寶", "after": "雅，", "source": "qwen:qwen/qwen3.8-27b", "note": "保雅→寶雅"}
 {"start": 751.53, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "蝦本來說", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 753.63, "pos": 0, "before": "", "from": "臺紙", "to": "台指", "after": "蝦也追了", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
+{"start": 898.75, "pos": 2, "before": "西德", "from": "爾", "to": "州", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "WTI 全名「西德州原油」，現行逐字稿漏了「州」字"}
 {"start": 945.81, "pos": 6, "before": "發生了烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1004.81, "pos": 5, "before": "箔一些電", "from": "磷", "to": "零", "after": "組件，", "source": "qwen:qwen/qwen3.8-27b", "note": "磷組件→零組件"}
+{"start": 1224.05, "pos": 3, "before": "那我有", "from": "照", "to": "在我的", "after": "臉書貼出", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「在」，對照聽寫確認原音為「在我的臉書」。"}
+{"start": 1247.49, "pos": 0, "before": "", "from": "因為", "to": "喔幹原來", "after": "我自己是", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「喔幹原来」驚嘆語，屬講者口語強調，現行稿漏掉。"}
 {"start": 1436.4, "pos": 0, "before": "", "from": "IPC制裁", "to": "IP矽智財", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "IPC制裁→IP矽智財 (term)"}
+{"start": 1476.77, "pos": 6, "before": "樣講下去", "from": "說", "to": "的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我這樣講下去的時候」，漏聽了「時」字。"}
+{"start": 1477.69, "pos": 12, "before": "自己有中", "from": "強", "to": "槍", "after": "的感覺，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「中強」為「中槍」的誤聽，上下文語意（被套牢後回本急賣）完全吻合。"}
 {"start": 1873.77, "pos": 8, "before": "電旗下的", "from": "彩域", "to": "采鈺", "after": "有在做，", "source": "qwen:qwen/qwen3.8-27b", "note": "彩域→采鈺"}
 {"start": 1941.09, "pos": 8, "before": "30%的", "from": "Invidia", "to": "NVIDIA", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Invidia→NVIDIA (company)"}
+{"start": 2136.87, "pos": 2, "before": "不可", "from": "掛幣", "to": "靠杯", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「不可掛幣」為幻覺；對照聽寫「不可掛閉」與上下文（聽眾感嘆公司在MiniLED良率已達88-90%）比對，原音應為口語髒話「不可靠杯」（意同「靠北/太扯了」）。"}
 {"start": 2175.43, "pos": 12, "before": "家公司叫", "from": "NITRON", "to": "錼創", "after": ",", "source": "review", "note": "tier1b: PlayNitride 6854"}
 {"start": 2187.75, "pos": 17, "before": "下金利的", "from": "負財", "to": "富采", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "負財→富采"}
 {"start": 2313.93, "pos": 5, "before": "近在回聽", "from": "愛", "to": "癌", "after": "大以前的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2315.23, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2375.13, "pos": 1, "before": "萬", "from": "事", "to": "四", "after": "你反而不", "source": "llm:qwen/qwen3.8-27b", "note": "萬事→萬四 (number)"}
+{"start": 2425.43, "pos": 11, "before": "又在問我", "from": "什麼Beta", "to": "他媽smart beta", "after": " ETF", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「他媽 smart beta ETF」，現行稿漏掉髒話與「smart」。"}
 {"start": 2607.03, "pos": 8, "before": "候有什麼", "from": "AQ", "to": "AQR", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "AQ→AQR (company)"}
 {"start": 2655.37, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2659.93, "pos": 2, "before": "想聽", "from": "愛", "to": "癌", "after": "大分享平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

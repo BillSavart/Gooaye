@@ -3,9 +3,13 @@
 {"start": 66.06, "pos": 0, "before": "", "from": "木製田羊", "to": "慕之恬廊", "after": "專為0-", "source": "git:bc19257"}
 {"start": 138.1, "pos": 32, "before": "，就像是", "from": "澎湃男", "to": "彭淮南", "after": "時代，就", "source": "llm:qwen/qwen3.8-27b", "note": "澎湃男→彭淮南 (proper_noun)"}
 {"start": 192.44, "pos": 81, "before": "一個那種", "from": "錠毛", "to": "定錨", "after": "的效應，", "source": "git:bc19257"}
+{"start": 308.6, "pos": 0, "before": "", "from": "那", "to": "其實大多數", "after": "是內資的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「其實大多數是內資的資金」，現行逐字稿漏掉「其實大多數是」。"}
+{"start": 308.6, "pos": 158, "before": "內還會再", "from": "生", "to": "升", "after": "一碼，這", "source": "dual_asr:breeze25+qwen4+audit", "note": "升息語境，「生」應為「升」。"}
 {"start": 520.48, "pos": 25, "before": "它會去定", "from": "毛", "to": "錨", "after": "所有資產", "source": "git:bc19257"}
+{"start": 795.58, "pos": 11, "before": "一大堆股", "from": "產", "to": "票", "after": "，你不會", "source": "dual_asr:breeze25+qwen4+audit", "note": "「股產」非詞，對照聽寫為「股票」，上下文談有錢人持有資產，語意完全吻合。"}
 {"start": 874.62, "pos": 5, "before": "麼現在是", "from": "文", "to": "現金為", "after": "王的時候", "source": "git:bc19257"}
 {"start": 879.14, "pos": 23, "before": "預測到烏", "from": "鴉", "to": "俄", "after": "會打戰，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 894.72, "pos": 31, "before": "都喊幹，", "from": "在", "to": "再", "after": "壞掉的鐘", "source": "dual_asr:breeze25+qwen4+audit", "note": "正同音再字不改但"}
 {"start": 1012.66, "pos": 24, "before": "因為去年", "from": "泰國", "to": "台股", "after": "公司真的", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 1070.58, "pos": 10, "before": "去想要去", "from": "涉涉", "to": "削削", "after": "配息的時", "source": "llm:qwen/qwen3.8-27b", "note": "涉涉→削削 (term)"}
 {"start": 1074.48, "pos": 3, "before": "有時候", "from": "涉涉", "to": "削削", "after": "反被涉涉", "source": "llm:qwen/qwen3.8-27b", "note": "涉涉→削削 (term); 涉涉→削削 (term)"}
@@ -38,13 +42,16 @@
 {"start": 2307.26, "pos": 7, "before": "外一個就", "from": "直立", "to": "殖利率", "after": "倒掛，", "source": "qwen:qwen/qwen3.8-27b", "note": "直立→殖利率"}
 {"start": 2331.68, "pos": 2, "before": "油價", "from": "直立", "to": "殖利率", "after": "倒掛都是", "source": "git:bc19257"}
 {"start": 2333.9, "pos": 14, "before": "家聊這個", "from": "直立", "to": "殖利率", "after": "倒掛的東", "source": "git:bc19257"}
+{"start": 2348.08, "pos": 7, "before": "能在去年", "from": "覺得", "to": "舉例來", "after": "說我們沒", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「舉例來說」，現行逐字稿誤聽為「覺得說」，語意上「舉例來說」更合理。"}
 {"start": 2419.64, "pos": 9, "before": "友在美國", "from": "事務", "to": "四巫", "after": "日的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "事務日→四巫日"}
 {"start": 2458.74, "pos": 12, "before": "種所謂的", "from": "架頭", "to": "價投", "after": "仔，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2500.5, "pos": 2, "before": "這是", "from": "封", "to": "風", "after": "控的一個", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 2632.71, "pos": 8, "before": "資像什麼", "from": "Seas Candy", "to": "See's Candies", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "波克夏旗下知名糖果品牌為 See's Candies，現行逐字稿拼成 Seas Candy 有誤"}
 {"start": 2732.25, "pos": 13, "before": "通勤台北", "from": "輕浦", "to": "青埔", "after": "，", "source": "git:bc19257"}
 {"start": 2748.19, "pos": 12, "before": "你跟敏迪", "from": "", "to": "選讀", "after": "，", "source": "git:bc19257"}
 {"start": 2762.07, "pos": 14, "before": "很適合聽", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2783.05, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以助", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2819.45, "pos": 6, "before": "望能夠被", "from": "愛", "to": "癌", "after": "大唸到，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2821.35, "pos": 3, "before": "最後祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2867.32, "pos": 0, "before": "", "from": "現在把", "to": "要不要", "after": "趁機賣掉", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與上下文語意均為「要不要趁機賣掉」，現行逐字稿明顯誤聽。"}
 {"start": 2889.86, "pos": 4, "before": "那你要把", "from": "輕樸", "to": "青埔", "after": "的東西賣", "source": "git:bc19257"}

@@ -3,6 +3,8 @@
 {"start": 56.74, "pos": 103, "before": "唱歌，在", "from": "鴻輝", "to": "宏匯", "after": "廣場裡面", "source": "git:bc19257"}
 {"start": 220.14, "pos": 13, "before": "說，挪威", "from": "爾伯", "to": "卑爾", "after": "根這個地", "source": "git:bc19257"}
 {"start": 264.15, "pos": 27, "before": "會在那邊", "from": "mushpiece", "to": "mosh pit", "after": "，在那邊", "source": "git:bc19257"}
+{"start": 348.63, "pos": 6, "before": "發現說，", "from": "", "to": "欸", "after": "其實好像", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「欸」「代溝產生了」，「代表性」為誤聽幻覺，前後文談與朋友生活圈不同、沒話聊，語意明確指向「代溝」。"}
+{"start": 348.63, "pos": 18, "before": "有一點代", "from": "表性", "to": "溝產生了", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「欸」「代溝產生了」，「代表性」為誤聽幻覺，前後文談與朋友生活圈不同、沒話聊，語意明確指向「代溝」。"}
 {"start": 436.86, "pos": 20, "before": "做In ", "from": "Rambles", "to": "Rainbows", "after": ",", "source": "git:bc19257"}
 {"start": 625.53, "pos": 3, "before": "但是在", "from": "AGE", "to": "Edge ", "after": "的部分，", "source": "git:bc19257"}
 {"start": 901.99, "pos": 0, "before": "", "from": "Bart", "to": "Bard", "after": "在後面追", "source": "git:bc19257"}
@@ -10,12 +12,19 @@
 {"start": 1196.57, "pos": 2, "before": "像是", "from": "NEVER", "to": "NAVER", "after": ",", "source": "git:bc19257"}
 {"start": 1208.91, "pos": 2, "before": "像是", "from": "DPEX", "to": "DeepX", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "DPEX→DeepX (company)"}
 {"start": 1214.57, "pos": 14, "before": "過創意跟", "from": "試行", "to": "世芯", "after": "來做執行", "source": "qwen:qwen/qwen3.8-27b", "note": "試行→世芯"}
+{"start": 1341.49, "pos": 20, "before": "第三第四", "from": "熟", "to": "手了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "熟應為手(第三四手)"}
+{"start": 1358.97, "pos": 0, "before": "", "from": "進", "to": "你媽今天", "after": "去無腦壓", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原原話去多餘吧字"}
+{"start": 1358.97, "pos": 11, "before": "壓就可以", "from": "", "to": "了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原原話去多餘吧字"}
 {"start": 1443.81, "pos": 12, "before": "的一個年", "from": "負額", "to": "複合", "after": "成長，", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
 {"start": 1457.25, "pos": 4, "before": "AI的年", "from": "負額", "to": "複合", "after": "成長是多", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
+{"start": 1471.39, "pos": 3, "before": "然後外", "from": "景是高的", "to": "加", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修正外加去下段重複"}
+{"start": 1480.25, "pos": 7, "before": "它是有在", "from": "game", "to": "gain", "after": " sha", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為搶佔市佔率（gain share），非「game share」"}
 {"start": 1483.74, "pos": 12, "before": "產業的年", "from": "負額", "to": "複合", "after": "成長是3", "source": "qwen:qwen/qwen3.8-27b", "note": "負額成→複合成; 負額成長→複合成長"}
+{"start": 1560.82, "pos": 4, "before": "代表他在", "from": "game", "to": "gain", "after": " sha", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為gain share"}
 {"start": 1577.4, "pos": 2, "before": "你看", "from": "微影", "to": "緯穎", "after": "這種做伺", "source": "git:bc19257"}
 {"start": 1586.42, "pos": 2, "before": "像是", "from": "微影", "to": "緯穎", "after": "這樣子的", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1628.1, "pos": 10, "before": "可能一些", "from": "ethic", "to": "ASIC ", "after": "業者，", "source": "git:bc19257"}
+{"start": 1640.26, "pos": 3, "before": "那就是", "from": "扣折", "to": "Hold著", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "續抱應為Hold著非code"}
 {"start": 1654.92, "pos": 8, "before": "今天是用", "from": "PV", "to": "P/E", "after": " Rat", "source": "git:bc19257"}
 {"start": 1670.58, "pos": 1, "before": "就", "from": "PV", "to": "P/E", "after": " Rat", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
 {"start": 1746.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大嗨，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,13 +39,19 @@
 {"start": 2171.66, "pos": 4, "before": "像是富邦", "from": "煤", "to": "媒", "after": "或是寶雅", "source": "git:bc19257"}
 {"start": 2178.16, "pos": 3, "before": "像富邦", "from": "煤", "to": "媒", "after": "跟寶雅，", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦煤→富邦媒"}
 {"start": 2235.34, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "再繼續上", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 2286.0, "pos": 10, "before": "是他媽的", "from": "", "to": "低能兒", "after": "活該去死", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「低能兒活該去死」，現行逐字稿漏掉「低能兒」且多了「的」、少了「啊」，還原語句。"}
+{"start": 2286.0, "pos": 17, "before": "活該去死", "from": "", "to": "啊", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「低能兒活該去死」，現行逐字稿漏掉「低能兒」且多了「的」、少了「啊」，還原語句。"}
 {"start": 2387.82, "pos": 20, "before": "ast聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2402.64, "pos": 0, "before": "", "from": "", "to": "那", "after": "他前面提", "source": "dual_asr:breeze25+qwen4+audit", "note": "「摳」為英文 call 的誤辨；漏了「這個…喔」口語詞。"}
+{"start": 2402.64, "pos": 6, "before": "前面提到", "from": "摳", "to": "這個 call ", "after": "公司，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「摳」為英文 call 的誤辨；漏了「這個…喔」口語詞。"}
+{"start": 2402.64, "pos": 16, "before": "l 公司", "from": "", "to": "喔", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「摳」為英文 call 的誤辨；漏了「這個…喔」口語詞。"}
 {"start": 2405.33, "pos": 6, "before": "上你要摳", "from": "臺", "to": "台", "after": "積發哥，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2407.43, "pos": 3, "before": "就要摳", "from": "臺", "to": "台", "after": "積發哥，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2507.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2510.98, "pos": 5, "before": "我不想讓", "from": "挨", "to": "癌", "after": "大恭喜他", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2525.2, "pos": 2, "before": "那請", "from": "挨", "to": "癌", "after": "大幫忙勸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2761.26, "pos": 4, "before": "那不知道", "from": "AIDA", "to": "癌大", "after": "有沒有什", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2905.23, "pos": 5, "before": "還在前面", "from": "聽過", "to": "先跟我", "after": "講說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行「聽過」為誤聽，對照與後文確認原音為「先跟我講說」"}
 {"start": 2968.09, "pos": 7, "before": "留言請附", "from": "帳", "to": "上", "after": "時間，", "source": "review", "note": "tier1b: attach"}
 {"start": 2981.49, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號改ID", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3009.48, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

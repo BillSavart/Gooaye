@@ -1,4 +1,6 @@
+{"start": 143.8, "pos": 0, "before": "", "from": "很", "to": "雖然有更", "after": "多聽眾就", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「雖然有更多聽眾」，語意更合理：雖然有人答出，但仍很多人問。現行逐字稿漏了「雖然有」。"}
 {"start": 258.02, "pos": 6, "before": "個紐西蘭", "from": "基石", "to": "機師", "after": "", "source": "git:bc19257"}
+{"start": 303.12, "pos": 5, "before": "的老婆對", "from": "人家", "to": "他很", "after": "糟", "source": "dual_asr:breeze25+qwen4+audit", "note": "「對人家糟」語意不通，應為「對他很糟」，與前後文（家庭事、狗咬他、憂鬱）一致。"}
 {"start": 339.64, "pos": 8, "before": "國際四和", "from": "絃", "to": "弦", "after": "啊", "source": "llm:qwen/qwen3.8-27b", "note": "國際四和絃→國際四和弦 (term)"}
 {"start": 341.42, "pos": 0, "before": "", "from": "CMIFG", "to": "C、Am、F、G", "after": "", "source": "git:bc19257"}
 {"start": 397.64, "pos": 2, "before": "丹麥", "from": "握蓄", "to": "沃旭", "after": "要怎麼買", "source": "git:bc19257"}
@@ -7,6 +9,8 @@
 {"start": 486.55, "pos": 2, "before": "就是", "from": "域名星星", "to": "裕民、新興", "after": "這一種", "source": "git:bc19257"}
 {"start": 572.49, "pos": 18, "before": "摸上了萬", "from": "物", "to": "五", "after": "", "source": "git:bc19257"}
 {"start": 616.63, "pos": 0, "before": "", "from": "那我目前當然身邊也有一些在做", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 668.67, "pos": 3, "before": "那營收", "from": "給卡", "to": "呢 營收可以看", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「給卡」為「呢？…可以看」的誤聽，對照聽寫與前後文（670.33 起談每月營收）可確認。"}
+{"start": 735.96, "pos": 0, "before": "", "from": "", "to": "搞不好明天又漲回來了，", "after": "但其實我", "source": "dual_asr:breeze25+qwen4+audit", "note": "去換行補漏句"}
 {"start": 956.0, "pos": 7, "before": "是選擇用", "from": "漢", "to": "撼", "after": "訊的卡", "source": "git:bc19257"}
 {"start": 959.72, "pos": 0, "before": "", "from": "漢", "to": "撼", "after": "訊的卡在", "source": "git:bc19257"}
 {"start": 961.44, "pos": 5, "before": "以那時候", "from": "漢", "to": "撼", "after": "訊就大飆", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訊→撼訊"}
@@ -50,6 +54,7 @@
 {"start": 1869.62, "pos": 4, "before": "所以你說", "from": "金財", "to": "精材", "after": "或是創意", "source": "qwen:qwen/qwen3.8-27b", "note": "金財→精材"}
 {"start": 1903.64, "pos": 5, "before": "方說中美", "from": "金", "to": "晶", "after": "集團的中", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
 {"start": 1903.64, "pos": 11, "before": "團的中美", "from": "金", "to": "晶", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
+{"start": 1986.15, "pos": 0, "before": "", "from": "看到", "to": "講更多", "after": "自己選股", "source": "dual_asr:breeze25+qwen4+audit", "note": "「看到」語意不通，對照聽寫為「講更多」，且上下文「希望大家可以講更多自己選股的策略」語意完整合理。"}
 {"start": 1991.15, "pos": 2, "before": "因為", "from": "AIDA", "to": "癌大", "after": "的這個選", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1995.47, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "分享", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2009.07, "pos": 3, "before": "很認同", "from": "AIDA", "to": "癌大", "after": "提到", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -59,4 +64,6 @@
 {"start": 2118.35, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2128.47, "pos": 4, "before": "智能合約", "from": "for such", "to": "Forsage", "after": "的廣告", "source": "git:bc19257"}
 {"start": 2141.85, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2244.67, "pos": 9, "before": "可以去寫", "from": "這些", "to": "自己的", "after": "東西", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「寫自己的東西」，語意更通順合理（去中心化→大家都能寫自己的東西），且非口語微差。"}
+{"start": 2268.09, "pos": 2, "before": "因為", "from": "人家", "to": "你現在", "after": "可能到每", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「因為你現在可能到每個醫院」，現行逐字稿「人家」明顯誤聽，語意上「你現在到每個醫院」才通順。"}
 {"start": 2356.83, "pos": 6, "before": "價值的定", "from": "貓", "to": "錨", "after": "的存在", "source": "qwen:qwen/qwen3.8-27b", "note": "定貓→定錨"}

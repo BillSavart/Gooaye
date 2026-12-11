@@ -1,16 +1,22 @@
 {"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾", "to": "耳", "after": "拜維嘉贊", "source": "git:bc19257"}
 {"start": 145.18, "pos": 54, "before": "就他弟弟", "from": "Kimbo", "to": "Kimbal", "after": " Mus", "source": "git:bc19257"}
+{"start": 294.96, "pos": 0, "before": "", "from": "", "to": "確實我建議", "after": "大家會小", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「確實我建議大家會小心一點」，現行逐字稿漏掉「確實我建議」，導致語意不連貫。"}
 {"start": 333.94, "pos": 11, "before": "age跟", "from": "Sagret", "to": "Sergey", "after": " Bri", "source": "git:bc19257"}
+{"start": 435.56, "pos": 10, "before": "現在想要", "from": "退更", "to": "推", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "下段已有一個避重複"}
 {"start": 438.06, "pos": 6, "before": "法案叫做", "from": "Bellback", "to": "Build Back", "after": " Bet", "source": "git:bc19257"}
 {"start": 439.28, "pos": 3, "before": "那這個", "from": "Bellback", "to": "Build Back", "after": " Bet", "source": "git:bc19257"}
 {"start": 469.48, "pos": 8, "before": "般的這個", "from": "壽星", "to": "受薪", "after": "階級", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 510.06, "pos": 3, "before": "或者說", "from": "亞斯", "to": "雅詩", "after": "蘭黛的這", "source": "git:bc19257"}
+{"start": 737.82, "pos": 0, "before": "", "from": "是真的還", "to": "就", "after": "是假的", "source": "dual_asr:breeze25+qwen4+audit", "note": "前文脈絡為「資本不停減損」→結論是配息「就是假的」，非疑問句。對照聽寫一致。"}
 {"start": 858.06, "pos": 7, "before": "是跑去打", "from": "臺子騎", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 865.54, "pos": 0, "before": "", "from": "QEQ跟TQEQ", "to": "QQQ跟TQQQ", "after": "", "source": "git:bc19257"}
 {"start": 868.92, "pos": 0, "before": "", "from": "QEQ", "to": "QQQ", "after": "就是一個", "source": "git:bc19257"}
 {"start": 871.56, "pos": 1, "before": "那", "from": "TQEQ", "to": "TQQQ", "after": "就是加了", "source": "git:bc19257"}
+{"start": 1178.94, "pos": 0, "before": "", "from": "好", "to": "", "after": "像我最近", "source": "dual_asr:breeze25+qwen4+audit", "note": "金融術語為造市非肇事"}
+{"start": 1178.94, "pos": 7, "before": "近測試造", "from": "勢", "to": "市", "after": "很積極的", "source": "dual_asr:breeze25+qwen4+audit", "note": "金融術語為造市非肇事"}
 {"start": 1190.86, "pos": 4, "before": "有好像是", "from": "劍車", "to": "健策", "after": "", "source": "git:bc19257"}
 {"start": 1192.04, "pos": 5, "before": "熱這支的", "from": "劍車", "to": "健策", "after": "", "source": "git:bc19257"}
+{"start": 1274.96, "pos": 8, "before": "現貨做得", "from": "哩啦啦", "to": "零零落落", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「哩啦啦」非口語成語，對照聽寫「零零落落」為正確台語用法，前後文語意一致。"}
 {"start": 1542.1, "pos": 6, "before": "你又是做", "from": "單重", "to": "當沖", "after": "的", "source": "git:bc19257"}
 {"start": 1649.1, "pos": 12, "before": "案例是瑞", "from": "玉", "to": "昱", "after": "", "source": "git:bc19257"}
 {"start": 1651.5, "pos": 1, "before": "瑞", "from": "玉", "to": "昱", "after": "", "source": "git:bc19257"}
@@ -35,8 +41,15 @@
 {"start": 2042.86, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "是要分批", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2045.56, "pos": 2, "before": "還是", "from": "AIDA", "to": "癌大", "after": "對於車輪", "source": "git:bc19257"}
 {"start": 2048.44, "pos": 5, "before": "最後主委", "from": "AIDA", "to": "癌大", "after": "", "source": "git:bc19257"}
+{"start": 2053.76, "pos": 5, "before": "那個新竹", "from": "燕", "to": "彥", "after": "勳設備工", "source": "dual_asr:breeze25+qwen4+audit", "note": "「燕勳」為人名誤聽，對照聽寫與上下文均指向「彥勳」。"}
+{"start": 2055.92, "pos": 1, "before": "我", "from": "把", "to": "不知道", "after": "他們兩個", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「不知道」的「不知」及口語強調詞「他媽的」，對照聽寫可確認原音。"}
+{"start": 2055.92, "pos": 9, "before": "們兩個是", "from": "", "to": "他媽的", "after": "好基佬還", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「不知道」的「不知」及口語強調詞「他媽的」，對照聽寫可確認原音。"}
+{"start": 2102.86, "pos": 0, "before": "", "from": "他", "to": "我們現在", "after": "加班都好", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「我們現在」，現行逐字稿漏詞"}
 {"start": 2154.92, "pos": 12, "before": "個月之後", "from": "來", "to": "癌", "after": "", "source": "git:bc19257"}
 {"start": 2227.58, "pos": 8, "before": "健康活潑", "from": "秋口", "to": "Choco", "after": "居爽", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2227.58, "pos": 0, "before": "", "from": "想要", "to": "小小", "after": "主委健康", "source": "dual_asr:breeze25+qwen4+audit", "note": "小小主委與Choco繼續爽"}
+{"start": 2227.58, "pos": 8, "before": "健康活潑", "from": "", "to": "，", "after": "Choc", "source": "dual_asr:breeze25+qwen4+audit", "note": "小小主委與Choco繼續爽"}
+{"start": 2227.58, "pos": 14, "before": "hoco", "from": "居", "to": "繼續", "after": "爽", "source": "dual_asr:breeze25+qwen4+audit", "note": "小小主委與Choco繼續爽"}
 {"start": 2306.38, "pos": 2, "before": "麻煩", "from": "來", "to": "癌", "after": "大念他的", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2363.93, "pos": 3, "before": "那謝謝", "from": "來", "to": "癌", "after": "大助", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2441.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大來叫招", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -45,15 +58,18 @@
 {"start": 2462.81, "pos": 4, "before": "癌大對於", "from": "食音", "to": "石英", "after": "原件概念", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 食音→石英"}
 {"start": 2466.65, "pos": 3, "before": "那感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2471.27, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "都不屌你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2501.11, "pos": 5, "before": "不要只會", "from": "Share", "to": "炫", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Share」為幻覺，對照聽寫還原為「炫」（炫耀），符合上下文語意。"}
 {"start": 2505.49, "pos": 0, "before": "", "from": "食音原", "to": "石英元", "after": "件概念股", "source": "git:bc19257"}
 {"start": 2514.87, "pos": 2, "before": "像是", "from": "經濟", "to": "晶技", "after": "", "source": "git:bc19257"}
 {"start": 2516.61, "pos": 0, "before": "", "from": "經濟", "to": "晶技", "after": "就是", "source": "git:bc19257"}
 {"start": 2518.89, "pos": 6, "before": "大的一個", "from": "食音", "to": "石英", "after": "原件廠", "source": "qwen:qwen/qwen3.8-27b", "note": "食音→石英"}
 {"start": 2522.21, "pos": 2, "before": "這個", "from": "食音", "to": "石英", "after": "原件", "source": "qwen:qwen/qwen3.8-27b", "note": "食音→石英"}
 {"start": 2525.59, "pos": 2, "before": "就是", "from": "食音", "to": "石英", "after": "的震盪器", "source": "qwen:qwen/qwen3.8-27b", "note": "食音→石英"}
+{"start": 2560.69, "pos": 0, "before": "", "from": "他", "to": "她", "after": "說", "source": "dual_asr:breeze25+qwen4+audit", "note": "留言者汪婷婷為女性，對照聽寫亦為「她說」，現行稿誤判性別。"}
 {"start": 2560.87, "pos": 2, "before": "我愛", "from": "愛", "to": "癌", "after": "大我不是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2562.79, "pos": 2, "before": "然後", "from": "愛", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2591.68, "pos": 2, "before": "開了", "from": "first trade", "to": "Firstrade", "after": "的戶頭", "source": "git:bc19257"}
+{"start": 2680.99, "pos": 7, "before": "不要拆太", "from": "善", "to": "散", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「太善」為同音誤聽，原文應為「太散」（不要把資金拆得太分散），與上下文語意一致。"}
 {"start": 2704.45, "pos": 5, "before": "實你透過", "from": "付", "to": "複", "after": "委託也是", "source": "git:bc19257"}
 {"start": 2709.49, "pos": 2, "before": "因為", "from": "付", "to": "複", "after": "委託它的", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2725.41, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託你是", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}

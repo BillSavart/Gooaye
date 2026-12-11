@@ -15,6 +15,7 @@
 {"start": 1220.2, "pos": 3, "before": "或是立", "from": "基", "to": "積", "after": "的代工廠", "source": "qwen:qwen/qwen3.8-27b", "note": "立基→立積"}
 {"start": 1228.6, "pos": 12, "before": "磊或是啟", "from": "基", "to": "碁", "after": "等等的，", "source": "git:bc19257"}
 {"start": 1375.36, "pos": 8, "before": "的華為海", "from": "獅", "to": "思", "after": "，", "source": "git:bc19257"}
+{"start": 1577.63, "pos": 0, "before": "", "from": "評審", "to": "首先", "after": "第一位是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「評審」為誤聽，對照聽寫與後文脈絡皆為「首先第一位」。"}
 {"start": 1678.1, "pos": 10, "before": "有買過中", "from": "域", "to": "裕", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中域→中裕"}
 {"start": 1679.44, "pos": 1, "before": "中", "from": "域", "to": "裕", "after": "的加拿大", "source": "qwen:qwen/qwen3.8-27b", "note": "中域→中裕"}
 {"start": 1732.96, "pos": 0, "before": "", "from": "生耐", "to": "神奈", "after": "川三井壽", "source": "git:bc19257"}
@@ -22,6 +23,7 @@
 {"start": 1763.38, "pos": 4, "before": "另外請問", "from": "AIDA", "to": "癌大", "after": "有沒有推", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1766.64, "pos": 8, "before": "上開美金", "from": "賬", "to": "帳", "after": "戶的？", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1768.7, "pos": 5, "before": "上開美金", "from": "賬", "to": "帳", "after": "戶的當然", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1783.25, "pos": 0, "before": "", "from": "然後", "to": "要", "after": "分批投入", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意上「要分批投入」才是正確建議語句，對照聽寫一致。"}
 {"start": 1895.94, "pos": 17, "before": "in在上", "from": "鎮2", "to": "證2X", "after": ",", "source": "git:bc19257"}
 {"start": 1936.12, "pos": 2, "before": "唯獨", "from": "地", "to": "帝", "after": "寶增跌快", "source": "git:bc19257"}
 {"start": 1945.84, "pos": 5, "before": "講的這個", "from": "地", "to": "帝", "after": "寶是在做", "source": "qwen:qwen/qwen3.8-27b", "note": "地寶→帝寶"}

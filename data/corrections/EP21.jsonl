@@ -1,6 +1,8 @@
 {"start": 5.36, "pos": 26, "before": "，一個是", "from": "泛起肥", "to": "范琪斐", "after": "的寰宇漫", "source": "git:bc19257"}
 {"start": 27.74, "pos": 27, "before": "來，剛好", "from": "泛起肥範潔", "to": "范琪斐", "after": "邀請我上", "source": "git:bc19257"}
 {"start": 40.72, "pos": 0, "before": "", "from": "泛起肥", "to": "范琪斐", "after": "的節目其", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐; 泛起肥的→范琪斐的"}
+{"start": 116.8, "pos": 0, "before": "", "from": "那", "to": "所以很多 FMCG 廠商", "after": "他可能要", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽整句「所以很多 FMCG 廠商」，對照聽寫明確包含此段且語意通順。"}
+{"start": 234.03, "pos": 38, "before": "政黨們，", "from": "欺侮", "to": "起舞", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「欺侮」為誤聽，對照聽寫明確為「起舞」，語意為不會再跟著政治人物起舞。"}
 {"start": 247.71, "pos": 23, "before": "天在那邊", "from": "贊同讀", "to": "戰統獨", "after": "，每天在", "source": "git:bc19257"}
 {"start": 324.32, "pos": 25, "before": "我之前幫", "from": "祭祀", "to": "機師", "after": "們寫了一", "source": "git:bc19257"}
 {"start": 354.67, "pos": 201, "before": "所以如果", "from": "祭司", "to": "機師", "after": "今天出來", "source": "git:bc19257"}

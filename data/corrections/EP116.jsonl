@@ -3,6 +3,8 @@
 {"start": 87.62, "pos": 34, "before": "我覺得郭", "from": "鼎", "to": "頂", "after": "的歌很好", "source": "git:bc19257"}
 {"start": 473.58, "pos": 16, "before": "人在一個", "from": "Cubhouse", "to": "Clubhouse", "after": "裡面跟E", "source": "git:bc19257"}
 {"start": 528.32, "pos": 2, "before": "根據", "from": "Cubhouse", "to": "Clubhouse", "after": "裡面對話", "source": "git:bc19257"}
+{"start": 592.1, "pos": 5, "before": "是我在我", "from": "這些", "to": "之前的", "after": "節目跟大", "source": "dual_asr:breeze25+qwen4+audit", "note": "「這些」應為「之前」，對照聽寫明確為「之前的節目」。"}
+{"start": 637.94, "pos": 5, "before": "相信可能", "from": "WorldStreetBets", "to": "WallStreetBets", "after": "上面很多", "source": "dual_asr:breeze25+qwen4+audit", "note": "該論壇名稱為 WallStreetBets（WSB），現行逐字稿誤聽為 WorldStreetBets。"}
 {"start": 875.93, "pos": 16, "before": "rry的", "from": "Sion", "to": "Scion", "after": ",", "source": "git:bc19257"}
 {"start": 880.01, "pos": 8, "before": "把它稱為", "from": "找蟹", "to": "早洩", "after": "仔，", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩; 找蟹仔→早洩仔"}
 {"start": 885.49, "pos": 3, "before": "他也是", "from": "找蟹", "to": "早洩", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
@@ -17,6 +19,7 @@
 {"start": 1004.46, "pos": 19, "before": "rry的", "from": "殺人", "to": "Scion", "after": "之外呢，", "source": "git:bc19257"}
 {"start": 1079.62, "pos": 5, "before": "看完這個", "from": "博客下", "to": "波克夏", "after": "海社會之", "source": "qwen:qwen/qwen3.8-27b", "note": "博客下→波克夏"}
 {"start": 1082.84, "pos": 26, "before": "man的", "from": "Ball Post", "to": "Baupost Group", "after": ",", "source": "git:bc19257"}
+{"start": 1086.06, "pos": 1, "before": "那", "from": "Ball Post", "to": "Baupost", "after": "比較有趣", "source": "dual_asr:breeze25+qwen4+audit", "note": "前文已校對為 Baupost Group，此處 Ball Post 為同一機構名稱的誤聽，應統一。"}
 {"start": 1092.08, "pos": 7, "before": "STH,", "from": "Persian", "to": "Pershing", "after": " Squ", "source": "git:bc19257"}
 {"start": 1092.08, "pos": 23, "before": "are ", "from": "Taunting", "to": "Tontine", "after": ",", "source": "git:bc19257"}
 {"start": 1167.26, "pos": 5, "before": "再來就是", "from": "Percy", "to": "Pershing", "after": " Squ", "source": "qwen:qwen/qwen3.8-27b", "note": "Percy Square→Pershing Square"}

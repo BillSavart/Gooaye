@@ -1,4 +1,6 @@
 {"start": 4.18, "pos": 9, "before": "由海尼根", "from": "0.009斤", "to": "0.0 零酒精", "after": "贊助。", "source": "git:bc19257"}
+{"start": 55.42, "pos": 15, "before": "一個人雷", "from": "拳", "to": "全", "after": "隊空大，", "source": "dual_asr:breeze25+qwen4+audit", "note": "遊戲用語雷全隊非累"}
+{"start": 208.29, "pos": 11, "before": "他們有跟", "from": "限制", "to": "先知", "after": "瑪麗嗎？", "source": "dual_asr:breeze25+qwen4+audit", "note": "「限制瑪麗」為誤聽，對照聽寫及樂隊英文名 See the Future 均可確認中文名為「先知瑪麗」。"}
 {"start": 270.31, "pos": 0, "before": "", "from": "好那總之我就想推薦一下說，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 286.39, "pos": 6, "before": "先呢這個", "from": "TZBag", "to": "Tizzy Bac", "after": "我喜歡他", "source": "qwen:qwen/qwen3.8-27b", "note": "TZBag→Tizzy Bac"}
 {"start": 600.59, "pos": 8, "before": "創辦人袁", "from": "真", "to": "征", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "袁真→袁征; 袁真，→袁征，"}
@@ -10,6 +12,7 @@
 {"start": 1378.7, "pos": 5, "before": "直接跟你", "from": "套繞", "to": "透露", "after": "，", "source": "git:bc19257"}
 {"start": 1467.92, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號除了鮪", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1542.58, "pos": 3, "before": "最近從", "from": "愛", "to": "癌", "after": "大的書單", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1765.62, "pos": 0, "before": "", "from": "", "to": "你要有一個 portfolio，", "after": "你要有個", "source": "dual_asr:breeze25+qwen4+audit", "note": "去換行補漏詞"}
 {"start": 1815.15, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1815.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大節目一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1824.41, "pos": 3, "before": "想透過", "from": "挨", "to": "癌", "after": "大來祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

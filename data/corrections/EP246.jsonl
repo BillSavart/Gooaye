@@ -5,12 +5,19 @@
 {"start": 283.01, "pos": 13, "before": "月前看到", "from": "A0C的Mark Andresen", "to": "a16z 的 Marc Andreessen", "after": ",", "source": "git:bc19257"}
 {"start": 356.31, "pos": 5, "before": "是聯動在", "from": "拿", "to": "放", "after": "一些無薪", "source": "git:bc19257"}
 {"start": 428.39, "pos": 8, "before": "突然發明", "from": "瞭", "to": "了", "after": "什麼量子", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 649.81, "pos": 4, "before": "就跟那個", "from": "小臺", "to": "融資維持率", "after": "一樣，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就跟那個融資維持率一樣」，且後文 [651.27] 接續討論「當今天融資維持率掉到很低」，語意完全吻合；現行逐字稿「小臺」明顯誤聽。"}
 {"start": 873.73, "pos": 11, "before": "22這種", "from": "臨時", "to": "凌遲", "after": "盤也是一", "source": "git:bc19257"}
 {"start": 1129.85, "pos": 10, "before": "大家分享", "from": "Longshore", "to": "Long-Short", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 1131.89, "pos": 3, "before": "但是我", "from": "Longshore", "to": "Long-Short", "after": "其實只有", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 1200.49, "pos": 9, "before": "op5 ", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
+{"start": 1261.29, "pos": 1, "before": "烏", "from": "鵝", "to": "俄", "after": "打成這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "烏俄戰爭非如果"}
 {"start": 1331.47, "pos": 5, "before": "是納斯達", "from": "剋", "to": "克", "after": "期貨在做", "source": "qwen:qwen/qwen3.8-27b", "note": "納斯達剋→納斯達克; 納斯達剋→那斯達克"}
+{"start": 1352.49, "pos": 7, "before": "到第四季", "from": "來", "to": "再", "after": "回補，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「來回補」語意不通，對照聽寫為「再回補」（先放空、之後再買回），符合交易術語。"}
+{"start": 1355.53, "pos": 11, "before": "就是說以", "from": "進", "to": "淨", "after": "多單為主", "source": "dual_asr:breeze25+qwen4+audit", "note": "「進多單」非交易術語；對照聽寫為「淨多單」（net long），與後文「多單還是比較多、空單有塞」語意一致。"}
 {"start": 1374.65, "pos": 0, "before": "", "from": "艾謝", "to": "愛榭", "after": "克還是誰", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
+{"start": 1410.03, "pos": 7, "before": "設當時我", "from": "鎖longshore", "to": "守long short", "after": "的話，", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，語音為「守 long short」。"}
+{"start": 1467.15, "pos": 14, "before": "納斯達克", "from": "超貨", "to": "抄底嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「超貨」為「抄底嘛」的誤聽；後文[1471.33]即接「NQ抄底之後」可交叉驗證。"}
+{"start": 1603.67, "pos": 9, "before": "起來我就", "from": "踹", "to": "try", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「踹」為同音誤聽，原文為中英夾雜「try」（每次反彈就 try short），對照聽寫亦標記為 try。"}
 {"start": 1704.1, "pos": 6, "before": "開始在網", "from": "絡", "to": "路", "after": "上悲憤的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1707.24, "pos": 15, "before": "列文在罵", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 1740.74, "pos": 6, "before": "可能會像", "from": "彪晃", "to": "Bill Hwang", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "彪晃→Bill Hwang (proper_noun)"}
@@ -44,6 +51,7 @@
 {"start": 2714.4, "pos": 7, "before": "波動率的", "from": "VXY", "to": " SVXY", "after": "來回抽差", "source": "git:bc19257"}
 {"start": 2754.02, "pos": 6, "before": "ARK的", "from": "產", "to": "散", "after": "戶，", "source": "qwen:qwen/qwen3.8-27b", "note": "產戶→散戶"}
 {"start": 2812.64, "pos": 3, "before": "你在跟", "from": "FedTel", "to": "Fat Tail", "after": "做一個對", "source": "qwen:qwen/qwen3.8-27b", "note": "FedTel→Fat Tail"}
+{"start": 2815.3, "pos": 14, "before": "念就是講", "from": "", "to": "說你要去賭Fat Tail", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "只補漏句勿重複下段"}
 {"start": 2818.92, "pos": 2, "before": "你跟", "from": "FedTel", "to": "Fat Tail", "after": "對賭其實", "source": "git:bc19257"}
 {"start": 2869.5, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大五星幫", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2872.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大關於出", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -52,6 +60,7 @@
 {"start": 2947.18, "pos": 5, "before": "後想請問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2954.02, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2954.76, "pos": 2, "before": "祝福", "from": "海", "to": "癌", "after": "大帶著臺", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 3027.57, "pos": 7, "before": "事可樂的", "from": "G-league,", "to": "，舉例，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "加逗號釐清舉例語意"}
 {"start": 3167.31, "pos": 0, "before": "", "from": "4PE", "to": "Forward PE", "after": "或是一個", "source": "git:bc19257"}
 {"start": 3167.31, "pos": 14, "before": "或是一個", "from": "4PS", "to": "Forward PS", "after": "來估", "source": "git:bc19257"}
 {"start": 3169.51, "pos": 0, "before": "", "from": "4PE", "to": "Forward PE", "after": "來估的話", "source": "git:bc19257"}

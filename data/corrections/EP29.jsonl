@@ -1,4 +1,6 @@
 {"start": 69.8, "pos": 187, "before": "把東西搞", "from": "完", "to": "彎", "after": "，", "source": "git:bc19257"}
+{"start": 69.8, "pos": 187, "before": "把東西搞", "from": "彎", "to": "複雜", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「搞複雜」，與上下文「把事情弄得很複雜」一致。"}
+{"start": 99.8, "pos": 67, "before": "重新鋪過", "from": "嘛，都", "to": "，很多人", "after": "想說為什", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫有「很多人」，現行逐字稿漏聽。"}
 {"start": 189.78, "pos": 145, "before": "行銷，跟", "from": "餐館", "to": "產管", "after": "，物流，", "source": "llm:qwen/qwen3.8-27b", "note": "餐館→產管 (term)"}
 {"start": 219.78, "pos": 42, "before": "能之後，", "from": "原餐", "to": "圓山", "after": "飯店打一", "source": "git:bc19257"}
 {"start": 219.78, "pos": 78, "before": "跑出一個", "from": "盤石間", "to": "磐石艦", "after": "這樣，然", "source": "git:bc19257"}
@@ -18,10 +20,14 @@
 {"start": 606.15, "pos": 5, "before": "非定律在", "from": "骨牌", "to": "股癌", "after": "上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1172.71, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大大常說", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 1364.73, "pos": 20, "before": "比方說信", "from": "化", "to": "驊", "after": "，比方說", "source": "git:bc19257"}
+{"start": 1410.44, "pos": 11, "before": "是產業分", "from": "子", "to": "析", "after": "啦", "source": "dual_asr:breeze25+qwen4+audit", "note": "「分子」為「分析」之誤聽，上下文談的是挑選熟悉產業去研究，語意明確指向「產業分析」。"}
 {"start": 1583.8, "pos": 3, "before": "會，他", "from": "禁止", "to": "淨值", "after": "是可以變", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
+{"start": 1709.88, "pos": 23, "before": "也不要過", "from": "分的", "to": "度停損", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「過度停損」，現行逐字稿漏掉「停損」且「的」應為「度」。"}
+{"start": 1798.4, "pos": 13, "before": "，想請問", "from": "國外", "to": "股癌", "after": "大大人生", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 聽為「古萊大大」即「股癌大大」（節目名稱），現行逐字稿誤為「國外大大」。"}
 {"start": 1837.14, "pos": 12, "before": "我訪問過", "from": "Mula", "to": "Miula", "after": "，應該很", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1837.14, "pos": 34, "before": "多人知道", "from": "Mula", "to": "Miula", "after": "，反正就", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1858.68, "pos": 2, "before": "但是", "from": "Mula", "to": "Miula", "after": "那時候已", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1869.56, "pos": 6, "before": "其實後來", "from": "Mula", "to": "Miula", "after": "離開之後", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1883.75, "pos": 5, "before": "是呢近期", "from": "Mula", "to": "Miula", "after": "就突然密", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1891.71, "pos": 3, "before": "我講幹", "from": "Mula", "to": "Miula", "after": "在聽我的", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 2079.5, "pos": 0, "before": "", "from": "他還會持續好一陣子", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "此段為前段重複應刪除"}

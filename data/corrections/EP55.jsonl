@@ -5,7 +5,10 @@
 {"start": 23.82, "pos": 34, "before": "利的百貨", "from": "Rena Chante", "to": "La Rinascente", "after": " 英國、", "source": "git:bc19257"}
 {"start": 23.82, "pos": 0, "before": "", "from": "TTN", "to": "TTM", "after": "上架的通", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
 {"start": 38.92, "pos": 33, "before": "是ODT", "from": "精", "to": "經", "after": "皮吸收的", "source": "git:bc19257"}
+{"start": 38.92, "pos": 0, "before": "", "from": "TTN", "to": "TTM", "after": "要告訴大", "source": "dual_asr:breeze25+qwen4+audit", "note": "ODT正確僅改TTM"}
+{"start": 45.86, "pos": 17, "before": "合，你肌", "from": "", "to": "膚", "after": "表面的溫", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字，對照聽寫為「你肌膚表面」"}
 {"start": 51.66, "pos": 0, "before": "", "from": "淨化", "to": "精華", "after": "液會在1", "source": "git:bc19257"}
+{"start": 51.66, "pos": 13, "before": "0分鐘內", "from": "浮現", "to": "有效地被吸收", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「浮現」為幻覺，對照聽寫及上下文語意均為「有效地被吸收」"}
 {"start": 53.54, "pos": 13, "before": "的許多菜", "from": "肌", "to": "雞", "after": "，我想在", "source": "git:bc19257"}
 {"start": 76.41, "pos": 10, "before": "了，因為", "from": "TTN", "to": "TTM", "after": "他們寄了", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
 {"start": 97.13, "pos": 1, "before": "那", "from": "TTN", "to": "TTM", "after": "他們這一", "source": "llm:qwen/qwen3.8-27b", "note": "TTN→TTM (company)"}
@@ -30,6 +33,7 @@
 {"start": 767.32, "pos": 5, "before": "實老實講", "from": "鴻基", "to": "宏碁", "after": "他當斜槓", "source": "git:bc19257"}
 {"start": 869.09, "pos": 0, "before": "", "from": "紅機", "to": "宏碁", "after": "是裡面四", "source": "git:bc19257"}
 {"start": 897.45, "pos": 3, "before": "他們跟", "from": "AllSIM", "to": "OSIM", "after": "共同推出", "source": "git:bc19257"}
+{"start": 941.06, "pos": 1, "before": "那", "from": "直下", "to": "接下來", "after": "這個Pr", "source": "dual_asr:breeze25+qwen4+audit", "note": "「直下」為誤聽，對照聽寫與後文語境均為「接下來」。"}
 {"start": 1040.26, "pos": 2, "before": "在陳", "from": "君勝", "to": "俊聖", "after": "董事長的", "source": "git:bc19257"}
 {"start": 1084.26, "pos": 16, "before": "S代理的", "from": "四", "to": "是", "after": "方電訊，", "source": "git:bc19257"}
 {"start": 1121.68, "pos": 6, "before": "一個叫做", "from": "斬雞", "to": "展碁國際", "after": "，", "source": "git:bc19257"}
@@ -53,10 +57,12 @@
 {"start": 1527.51, "pos": 6, "before": "也變聰明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1716.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1732.87, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大解惑，", "source": "git:bc19257"}
+{"start": 1838.44, "pos": 0, "before": "", "from": "這樣", "to": "既然", "after": "你要制裁", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「既然」，且與後文「那我就脫離你的美元體系」構成「既然…那就…」語法結構。"}
 {"start": 1898.88, "pos": 3, "before": "超愛聽", "from": "AIDA", "to": "癌大", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1902.64, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1924.0, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "的節目，", "source": "git:bc19257"}
 {"start": 2093.42, "pos": 5, "before": "然蠻喜歡", "from": "古來", "to": "股癌", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2117.6, "pos": 7, "before": "個Mo ", "from": "PDD", "to": "PTT", "after": "專業粉絲", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為Mo PTT"}
 {"start": 2159.72, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大講話流", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2166.26, "pos": 2, "before": "許願", "from": "挨", "to": "癌", "after": "大開一集", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2177.48, "pos": 1, "before": "如", "from": "Cloudfare", "to": "Cloudflare", "after": ",", "source": "git:bc19257"}

@@ -1,11 +1,13 @@
 {"start": 106.36, "pos": 33, "before": "現在那個", "from": "秋口", "to": "Choco", "after": "又糙皮的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 129.38, "pos": 32, "before": "煩，因為", "from": "秋口", "to": "Choco", "after": "他算是一", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 188.74, "pos": 0, "before": "", "from": "那其實我覺得這會進入一個兩難啊，每次這種雨超大的時候，我就在思考一件事情，就是你在風雨很大的時候，還是要出來跑外送的。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 395.42, "pos": 0, "before": "", "from": "那是", "to": "其實都會", "after": "回歸正軌", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「其實都會回歸正軌」，現行逐字稿漏掉「其實都會」且「那」為誤聽；語意上承接前句物流部分，補回後更完整。"}
 {"start": 451.9, "pos": 9, "before": "於整個蘋", "from": "蓋", "to": "概", "after": "或是蘋果", "source": "git:bc19257"}
 {"start": 1125.6, "pos": 2, "before": "高途", "from": "交易", "to": "教育", "after": "殺了63", "source": "git:bc19257"}
 {"start": 1236.08, "pos": 15, "before": "期待它的", "from": "SHOP RATIO", "to": "Sharpe Ratio", "after": ",", "source": "git:bc19257"}
 {"start": 1470.44, "pos": 4, "before": "可能像深", "from": "層紙", "to": "證指", "after": "也只有1", "source": "git:bc19257"}
 {"start": 1487.36, "pos": 12, "before": "理蒙格跟", "from": "Monich PubLight", "to": "Mohnish Pabrai", "after": ",", "source": "git:bc19257"}
+{"start": 1512.38, "pos": 8, "before": "是一個人", "from": "質", "to": "治", "after": "社會，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修正多打一字「一」"}
 {"start": 1536.32, "pos": 7, "before": "期以整個", "from": "喬", "to": "橋", "after": "水的表現", "source": "git:bc19257"}
 {"start": 1575.91, "pos": 15, "before": "的這種人", "from": "質", "to": "治", "after": "社會的隱", "source": "git:bc19257"}
 {"start": 1694.34, "pos": 2, "before": "這個", "from": "black shoals公司", "to": "Black-Scholes 公式", "after": "的話，", "source": "git:bc19257"}
@@ -18,6 +20,9 @@
 {"start": 1962.99, "pos": 8, "before": "集有聽到", "from": "iPhone", "to": "癌粉", "after": "說，", "source": "git:bc19257"}
 {"start": 1964.95, "pos": 0, "before": "", "from": "積來數", "to": "雞來速", "after": "是奇怪的", "source": "git:bc19257"}
 {"start": 1966.87, "pos": 4, "before": "一直以為", "from": "iPhone", "to": "癌粉", "after": ",", "source": "git:bc19257"}
+{"start": 1998.59, "pos": 0, "before": "", "from": "就", "to": "結果", "after": "怎麼有這", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「結果」，現行誤聽為「就」。"}
+{"start": 1999.39, "pos": 2, "before": "我從", "from": "下", "to": "現在", "after": "開始不要", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下」應為「現在」漏字；「股來」為「股癌」語音誤辨。"}
+{"start": 1999.39, "pos": 10, "before": "不要追股", "from": "來", "to": "癌", "after": "了，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下」應為「現在」漏字；「股來」為「股癌」語音誤辨。"}
 {"start": 2098.57, "pos": 8, "before": "才有這個", "from": "Sion", "to": "Scion ", "after": "基金，", "source": "git:bc19257"}
 {"start": 2169.46, "pos": 0, "before": "", "from": "然後突然更膩，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2187.61, "pos": 15, "before": "一名不是", "from": "愛", "to": "癌", "after": "大就不爽", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -33,3 +38,6 @@
 {"start": 2471.66, "pos": 4, "before": "自從套了", "from": "AIDA", "to": "癌大", "after": "的分批方", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2481.14, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "祝賀7月", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 2498.0, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "、LIS", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2539.16, "pos": 3, "before": "我覺得", "from": "白頭偉", "to": "by the way ", "after": "推薦主委", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為入坑非錄坑"}
+{"start": 2539.16, "pos": 18, "before": "推薦主委", "from": "路", "to": "入", "after": "坑巫師3", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為入坑非錄坑"}
+{"start": 2567.86, "pos": 2, "before": "直接", "from": "扣", "to": "這個Call", "after": "買滿", "source": "dual_asr:breeze25+qwen4+audit", "note": "選擇權Call非code"}

@@ -2,10 +2,15 @@
 {"start": 103.02, "pos": 39, "before": "，一次是", "from": "鄭博文", "to": "曾博恩", "after": "演唱會，", "source": "llm:qwen/qwen3.8-27b", "note": "鄭博文→曾博恩 (proper_noun); 形勢→形式 (term)"}
 {"start": 103.02, "pos": 99, "before": "，這個形", "from": "勢", "to": "式", "after": "竟然在台", "source": "llm:qwen/qwen3.8-27b", "note": "鄭博文→曾博恩 (proper_noun); 形勢→形式 (term)"}
 {"start": 103.02, "pos": 133, "before": "抓彼此的", "from": "窗巴", "to": "瘡疤", "after": "出來吐槽", "source": "review", "note": "tier1b: scars"}
+{"start": 401.82, "pos": 122, "before": "就是送去", "from": "拖音", "to": "託嬰", "after": "或什麼解", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留小孩子僅修托嬰"}
 {"start": 491.1, "pos": 2, "before": "什麼", "from": "Dario", "to": "Ray Dalio", "after": "啊，Ho", "source": "git:bc19257"}
 {"start": 491.1, "pos": 42, "before": "像台灣的", "from": "骨牌", "to": "股癌", "after": "啊，這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 590.98, "pos": 27, "before": "到郭董的", "from": "賬", "to": "帳", "after": "戶，然後", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 692.7, "pos": 19, "before": "0，那本", "from": "盡", "to": "淨", "after": "比呢小於", "source": "dual_asr:breeze25+qwen4+audit", "note": "「本盡比」應為「本淨比」（Price-to-Book Ratio），對照聽寫亦為「本淨比」，屬財務術語錯字。"}
 {"start": 806.2, "pos": 35, "before": "、9月，", "from": "一而然一而", "to": "YoY ", "after": "成長是", "source": "llm:qwen/qwen3.8-27b", "note": "一而然一而成長→YoY 成長 (term)"}
+{"start": 1134.55, "pos": 3, "before": "以前超", "from": "級", "to": "多", "after": "人送那種", "source": "dual_asr:breeze25+qwen4+audit", "note": "超多人且改贈品"}
+{"start": 1134.55, "pos": 8, "before": "人送那種", "from": "正", "to": "贈", "after": "品的", "source": "dual_asr:breeze25+qwen4+audit", "note": "超多人且改贈品"}
+{"start": 1179.41, "pos": 4, "before": "當我今天", "from": "誤", "to": "悟", "after": "得了這個", "source": "dual_asr:breeze25+qwen4+audit", "note": "「誤得」應為「悟得」（領悟、領會之意），前後文討論的是理解支撐與壓力概念，語意上為「領悟」。對照聽寫亦支持此讀音。"}
 {"start": 1223.57, "pos": 35, "before": "那個觀念", "from": "FedTel", "to": "Fat Tail", "after": "", "source": "git:bc19257"}
 {"start": 1749.85, "pos": 0, "before": "", "from": "會計", "to": "灰色", "after": "思考一樣", "source": "git:bc19257"}
 {"start": 1902.89, "pos": 16, "before": "一年多，", "from": "掛", "to": "括", "after": "號三刷", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -19,6 +24,11 @@
 {"start": 1981.13, "pos": 3, "before": "那謝謝", "from": "愛", "to": "癌", "after": "大，祝全", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2134.63, "pos": 6, "before": "個美國在", "from": "2022", "to": "2020", "after": "年3月，", "source": "git:bc19257"}
 {"start": 2169.95, "pos": 2, "before": "他說", "from": "古埃", "to": "股癌", "after": "有限公司", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2328.59, "pos": 6, "before": "三強調我", "from": "們", "to": "沒有", "after": "要戰，因", "source": "dual_asr:breeze25+qwen4+audit", "note": "補句並修正存股族"}
+{"start": 2328.59, "pos": 20, "before": "很多存股", "from": "主", "to": "族", "after": "很兇，就", "source": "dual_asr:breeze25+qwen4+audit", "note": "補句並修正存股族"}
+{"start": 2328.59, "pos": 55, "before": "被你挑戰", "from": "", "to": "，我沒有要挑戰信仰", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補句並修正存股族"}
+{"start": 2391.51, "pos": 21, "before": "的領先領", "from": "先", "to": "導者", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「領先領先」明顯是辨識錯誤，對照聽寫為「領先領導者」，語意通順且符合上下文。"}
 {"start": 2462.51, "pos": 5, "before": "花費，兆", "from": "鳳", "to": "豐", "after": "金至少會", "source": "qwen:qwen/qwen3.8-27b", "note": "兆鳳金→兆豐金"}
 {"start": 2477.61, "pos": 32, "before": "持要存兆", "from": "鳳", "to": "豐", "after": "金", "source": "qwen:qwen/qwen3.8-27b", "note": "兆鳳金→兆豐金"}
 {"start": 2483.95, "pos": 16, "before": "搞不好兆", "from": "鳳", "to": "豐", "after": "金在未來", "source": "qwen:qwen/qwen3.8-27b", "note": "兆鳳金→兆豐金"}
+{"start": 2500.89, "pos": 3, "before": "所以大", "from": "家就", "to": "概是", "after": "這樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "去重複後段僅修大概"}

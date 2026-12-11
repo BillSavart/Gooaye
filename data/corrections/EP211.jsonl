@@ -8,6 +8,8 @@
 {"start": 702.13, "pos": 8, "before": "他就是前", "from": "市民", "to": "四名", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "前市民→前四名 (term)"}
 {"start": 795.17, "pos": 12, "before": "可以把動", "from": "勢", "to": "視", "after": "暴雪四億", "source": "qwen:qwen/qwen3.8-27b", "note": "動勢暴雪→動視暴雪"}
 {"start": 1460.39, "pos": 5, "before": "他手上的", "from": "狗屎", "to": "個股", "after": "，", "source": "git:bc19257"}
+{"start": 1460.39, "pos": 5, "before": "他手上的", "from": "個股", "to": "那些狗屎", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為反例論述（停損、拖累績效），\"狗屎\"比\"個股\"更符合語意；對照聽寫亦為\"狗屎\"。"}
+{"start": 1729.07, "pos": 4, "before": "可是最後", "from": "明天", "to": "我們已經", "after": "發現說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「明天」語意不通且與上下文不符；對照聽寫為「我們已經」，配合前文討論不同人用相同框架但結果不同的語境，確認原音為「我們已經發現說」。"}
 {"start": 1908.6, "pos": 3, "before": "不知道", "from": "挨", "to": "癌", "after": "大怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2018.32, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2025.36, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大會推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -23,6 +25,8 @@
 {"start": 2241.2, "pos": 2, "before": "感謝", "from": "艾", "to": "癌", "after": "大大願意", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2242.82, "pos": 1, "before": "祝", "from": "艾", "to": "癌", "after": "大大新年", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2296.9, "pos": 18, "before": "AOR、", "from": "AOMLK", "to": "AOM、AOK", "after": "都可以考", "source": "git:bc19257"}
+{"start": 2349.52, "pos": 0, "before": "", "from": "", "to": "那幹", "after": "難怪你們", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認原音含髒話「那幹」及語助詞「啦」，現行漏字且語助詞不符"}
+{"start": 2349.52, "pos": 7, "before": "怪你們窮", "from": "了", "to": "啦", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認原音含髒話「那幹」及語助詞「啦」，現行漏字且語助詞不符"}
 {"start": 2439.47, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大很大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2442.17, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大根本是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2443.19, "pos": 8, "before": "題其實跟", "from": "挨", "to": "癌", "after": "大越久，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,4 +34,5 @@
 {"start": 2452.13, "pos": 8, "before": "自從聽到", "from": "挨", "to": "癌", "after": "大說不要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2460.21, "pos": 7, "before": "自從聽到", "from": "挨", "to": "癌", "after": "大之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2465.89, "pos": 4, "before": "真的超愛", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2484.94, "pos": 8, "before": "有辦法彈", "from": "蛇", "to": "舌", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「彈蛇」應為「彈舌」（舌尖震顫音），對照聽寫明確為「彈舌」。"}
 {"start": 2544.8, "pos": 7, "before": "跑去買中", "from": "碳層", "to": "探針", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "中碳層→中探針 (company)"}

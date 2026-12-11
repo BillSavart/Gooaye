@@ -4,10 +4,14 @@
 {"start": 198.87, "pos": 7, "before": "一位就是", "from": "Mula", "to": "Miula", "after": ",M觀點", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula; 的Mula→的Miula; 點的Mula→點的Miula"}
 {"start": 198.87, "pos": 17, "before": "M觀點的", "from": "Mula", "to": "Miula", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula; 的Mula→的Miula; 點的Mula→點的Miula"}
 {"start": 213.53, "pos": 2, "before": "但是", "from": "Mula", "to": "Miula", "after": "有很多原", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 405.27, "pos": 17, "before": "，像是漢", "from": "沙", "to": "莎", "after": "航空就有", "source": "dual_asr:breeze25+qwen4+audit", "note": "Lufthansa 標準中文譯名為「漢莎」，非「漢沙」。對照聽寫亦為「漢莎」。"}
 {"start": 531.21, "pos": 9, "before": "像是現在", "from": "聯", "to": "廉", "after": "航這樣，", "source": "llm:qwen/qwen3.8-27b", "note": "聯航→廉航 (term)"}
+{"start": 691.51, "pos": 3, "before": "為什麼", "from": "我現在", "to": "有人", "after": "去幹預別", "source": "dual_asr:breeze25+qwen4+audit", "note": "有人且應為干預"}
 {"start": 1254.51, "pos": 4, "before": "因為你在", "from": "刺激", "to": "次級", "after": "市場買賣", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 1466.29, "pos": 0, "before": "", "from": "普", "to": "譜", "after": "瑞KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1467.31, "pos": 0, "before": "", "from": "雅德克", "to": "亞德客", "after": "KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "雅德克→亞德客"}
+{"start": 1469.53, "pos": 1, "before": "那", "from": "要", "to": "還有", "after": "什麼美食", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那還有什麼美食 KY 現在就有點下去了」，現行稿的「要」「一下」明顯誤聽。"}
+{"start": 1469.53, "pos": 9, "before": "美食KY", "from": "一下，", "to": "，現在", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那還有什麼美食 KY 現在就有點下去了」，現行稿的「要」「一下」明顯誤聽。"}
 {"start": 1472.41, "pos": 2, "before": "那中", "from": "豬", "to": "租", "after": "KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "中豬→中租"}
 {"start": 1473.39, "pos": 0, "before": "", "from": "TBKKY", "to": "TPK-KY", "after": ",", "source": "git:bc19257"}
 {"start": 1474.23, "pos": 0, "before": "", "from": "茂", "to": "貿", "after": "聯KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
@@ -20,6 +24,7 @@
 {"start": 1718.78, "pos": 1, "before": "康", "from": "有", "to": "友", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 1738.54, "pos": 13, "before": "做六安華", "from": "園", "to": "源", "after": "製藥，", "source": "git:bc19257"}
 {"start": 1803.86, "pos": 4, "before": "你去看康", "from": "有", "to": "友", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
+{"start": 1806.86, "pos": 7, "before": "真的出大", "from": "貨的時候", "to": "事", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「出大貨」語意不通且與上下文不符；對照聽寫為「出大事」，搭配後句「爆出來之前」語意完全吻合。"}
 {"start": 1832.9, "pos": 2, "before": "那康", "from": "有", "to": "友", "after": "這個不要", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 1833.86, "pos": 1, "before": "康", "from": "有", "to": "友", "after": "這是一次", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}
 {"start": 1878.16, "pos": 7, "before": "這邊把康", "from": "有", "to": "友", "after": "的悲劇分", "source": "qwen:qwen/qwen3.8-27b", "note": "康有→康友"}

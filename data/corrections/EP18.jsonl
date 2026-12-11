@@ -9,10 +9,16 @@
 {"start": 618.56, "pos": 30, "before": "今年又被", "from": "Stanley", "to": "Standard", "after": " & P", "source": "git:bc19257"}
 {"start": 618.56, "pos": 41, "before": "d & ", "from": "Poole", "to": "Poor's", "after": "降級，那", "source": "git:bc19257"}
 {"start": 670.57, "pos": 29, "before": "，我就是", "from": "乾", "to": "幹", "after": "你娘回報", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 677.63, "pos": 8, "before": "很多來問", "from": "了", "to": "的問題", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：「問題」的「題」被吞掉，對照聽寫明確為「大家很多來問的問題」。"}
 {"start": 750.97, "pos": 12, "before": "部署是上", "from": "熔岩", "to": "龍巖", "after": "去訂塔位", "source": "git:bc19257"}
 {"start": 779.55, "pos": 30, "before": "？你講到", "from": "API", "to": "AP", "after": " Rou", "source": "git:bc19257"}
+{"start": 976.7, "pos": 117, "before": "司呢，大", "from": "概", "to": "家", "after": "也可以就", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 與上下文語意一致，Whisper 明顯聽錯。"}
+{"start": 976.7, "pos": 121, "before": "家也可以", "from": "就是當初", "to": "當作", "after": "觀察一下", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 與上下文語意一致，Whisper 明顯聽錯。"}
+{"start": 1005.66, "pos": 7, "before": "市場是不", "from": "一樣", "to": "這麼看", "after": "的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 明確聽出「不這麼看的」，現行逐字稿漏尾。"}
 {"start": 1007.72, "pos": 20, "before": "就是美商", "from": "異店", "to": "藝電", "after": "啦，大家", "source": "git:bc19257"}
 {"start": 1069.19, "pos": 157, "before": "的，叫做", "from": "Tech2,Tech2", "to": "Take-Two Interactive,Take-Two Interactive", "after": "呢，講名", "source": "git:bc19257"}
+{"start": 1069.19, "pos": 0, "before": "", "from": "好", "to": "不過因為有這樣子的平台關係", "after": "，他的會", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「不過因為有這樣子的平臺關係」，現行逐字稿漏掉。"}
+{"start": 1069.19, "pos": 251, "before": "是GTA", "from": ",", "to": "，俠盜獵車手，或是大陸翻橫行霸道，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「俠盜獵車手…橫行霸道」譯名補充，現行逐字稿漏掉。"}
 {"start": 1100.85, "pos": 69, "before": "叫什麼，", "from": "避", "to": "碧", "after": "血狂殺，", "source": "git:bc19257"}
 {"start": 1100.85, "pos": 75, "before": "狂殺，那", "from": "避", "to": "碧", "after": "血狂殺呢", "source": "git:bc19257"}
 {"start": 1219.35, "pos": 5, "before": "超喜歡看", "from": "果凍", "to": "國動", "after": "的，統神", "source": "git:bc19257"}

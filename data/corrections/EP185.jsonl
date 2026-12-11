@@ -1,13 +1,17 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂Sahoria", "to": "黎漾 SAHORIA", "after": "贊助", "source": "git:bc19257"}
 {"start": 12.68, "pos": 9, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 42.08, "pos": 9, "before": "得是森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 49.8, "pos": 5, "before": "常推薦給", "from": "幫手", "to": "包含說", "after": "你可能是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「幫手你」語意不通，對照聽寫為「包含說你」，符合口語語境"}
 {"start": 64.36, "pos": 9, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 73.14, "pos": 13, "before": "起至森歐", "from": "里昂", "to": "黎漾", "after": "的官網購", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 76.54, "pos": 2, "before": "輸入", "from": "骨牌", "to": "股癌", "after": "專屬折扣", "source": "qwen:qwen/qwen3.8-27b", "note": "入骨牌→入股癌; 輸入骨牌→輸入股癌"}
+{"start": 89.4, "pos": 7, "before": "訊我放在", "from": "留言", "to": "連結欄", "after": "這邊提供", "source": "dual_asr:breeze25+qwen4+audit", "note": "慣用語為連結欄這邊"}
 {"start": 94.4, "pos": 5, "before": "一部叫做", "from": "MADE", "to": "Maid", "after": "女傭浮生", "source": "git:bc19257"}
 {"start": 172.64, "pos": 3, "before": "同時有", "from": "Margaret", "to": "Margot", "after": " Rob", "source": "git:bc19257"}
+{"start": 193.18, "pos": 5, "before": "性愛自修", "from": "式", "to": "室", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "劇名為性愛自修室"}
 {"start": 205.62, "pos": 15, "before": "定自己的", "from": "pronounce", "to": "pronouns", "after": "是什麼", "source": "git:bc19257"}
 {"start": 210.6, "pos": 3, "before": "我要當", "from": "lay", "to": "they", "after": "", "source": "git:bc19257"}
+{"start": 237.28, "pos": 4, "before": "性愛自修", "from": "式", "to": "室", "after": "前面兩季", "source": "dual_asr:breeze25+qwen4+audit", "note": "劇名為性愛自修室"}
 {"start": 241.94, "pos": 4, "before": "不過其實", "from": "王菲", "to": "網飛", "after": "她的選擇", "source": "git:bc19257"}
 {"start": 255.66, "pos": 8, "before": "來看一下", "from": "王菲", "to": "網飛", "after": "的第三季", "source": "qwen:qwen/qwen3.8-27b", "note": "王菲→網飛"}
 {"start": 259.16, "pos": 9, "before": "4.81", "from": "", "to": " 億美元", "after": "%", "source": "git:bc19257"}
@@ -15,12 +19,16 @@
 {"start": 400.32, "pos": 0, "before": "", "from": "就是在全球造成一個非常巨大的成功", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 400.46, "pos": 0, "before": "", "from": "就是在全球造成一個非常巨大的成功", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 404.26, "pos": 0, "before": "", "from": "那我覺得這就是網飛再一次的去跟大家無力展示", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 407.88, "pos": 14, "before": "拍一部戲", "from": "", "to": "，你說拍就拍得出來，導演是誰，演員是誰，那那個", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去換行並刪重複後段"}
+{"start": 542.68, "pos": 3, "before": "之前唱", "from": "水", "to": "衰，因為", "after": "迪士尼會", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為唱衰因為非唱說"}
 {"start": 592.68, "pos": 2, "before": "就像", "from": "Crossstrike", "to": "CrowdStrike", "after": "開一個財", "source": "git:bc19257"}
 {"start": 763.78, "pos": 4, "before": "Pat ", "from": "Joe Singer", "to": "Gelsinger", "after": "的新聞", "source": "git:bc19257"}
 {"start": 766.02, "pos": 1, "before": "《", "from": "鹿", "to": "陸", "after": "行之》", "source": "git:bc19257"}
 {"start": 865.0, "pos": 2, "before": "就是", "from": "Patrick Singer", "to": "Pat Gelsinger", "after": "", "source": "git:bc19257"}
+{"start": 877.82, "pos": 6, "before": "我殊難想", "from": "象", "to": "像", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語殊難想像非酥"}
 {"start": 927.42, "pos": 2, "before": "劍指", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 957.58, "pos": 6, "before": "去比一下", "from": "Invidia", "to": "NVIDIA", "after": "", "source": "git:bc19257"}
+{"start": 1018.26, "pos": 1, "before": "這", "from": "檯", "to": "台", "after": "筆電", "source": "dual_asr:breeze25+qwen4+audit", "note": "繁體量詞應為「臺」，非「檯」。對照聽寫亦為「這臺筆電」。"}
 {"start": 1048.98, "pos": 9, "before": "oid ", "from": "相朔", "to": "祥碩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "相朔→祥碩"}
 {"start": 1050.66, "pos": 1, "before": "創", "from": "偉", "to": "惟", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "創偉→創惟"}
 {"start": 1079.0, "pos": 2, "before": "可能", "from": "平", "to": "蘋", "after": "概股的表", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
@@ -40,8 +48,10 @@
 {"start": 1933.7, "pos": 3, "before": "廣宇 ", "from": "紅", "to": "鴻", "after": "準 然後", "source": "git:bc19257"}
 {"start": 1938.18, "pos": 4, "before": "就我們講", "from": "紅", "to": "鴻", "after": "準", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
 {"start": 1939.48, "pos": 2, "before": "其實", "from": "紅", "to": "鴻", "after": "準就是", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
+{"start": 2057.03, "pos": 0, "before": "", "from": "或者", "to": "就像是去唸了一個", "after": "碩士班", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原：「就像是你今天去唸了一個碩士班」，現行稿漏掉「就像是…去唸了一個」且誤將「就像是」聽為「或者」。"}
 {"start": 2077.53, "pos": 7, "before": "吹吹感恩", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2078.65, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大一間公", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2233.25, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2234.35, "pos": 8, "before": "人生的我", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2237.23, "pos": 2, "before": "祝小", "from": "谷來", "to": "股癌", "after": "快樂長大", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
+{"start": 2314.21, "pos": 0, "before": "", "from": "我", "to": "什麼", "after": "老婆可不", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「什麼老婆」，現行逐字稿漏聽了「什麼」。"}

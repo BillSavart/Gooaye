@@ -4,10 +4,13 @@
 {"start": 649.69, "pos": 152, "before": "的子公司", "from": "WofferTech", "to": "WaferTech", "after": ",", "source": "git:bc19257"}
 {"start": 740.76, "pos": 109, "before": "，是由賽", "from": "林斯", "to": "靈思", "after": "所供應，", "source": "git:bc19257"}
 {"start": 740.76, "pos": 119, "before": "那這個賽", "from": "林斯", "to": "靈思", "after": "就是下單", "source": "git:bc19257"}
+{"start": 1070.93, "pos": 0, "before": "", "from": "你不要講", "to": "想", "after": "太多，你", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「想太多」，與後文「你當大家是白痴嗎」語意連貫；現行稿「你不要講太多」語意不通。"}
 {"start": 1114.35, "pos": 6, "before": "有封測的", "from": "Encore,Encore", "to": "Amkor,Amkor", "after": "就是艾克", "source": "git:bc19257"}
 {"start": 1309.9, "pos": 0, "before": "", "from": "世界", "to": "失業", "after": "數據很差", "source": "llm:qwen/qwen3.8-27b", "note": "世界數據→失業數據 (term)"}
 {"start": 1432.79, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大對於可", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1638.78, "pos": 0, "before": "", "from": "福利熊", "to": "顧立雄", "after": "留任，", "source": "git:bc19257"}
+{"start": 1787.2, "pos": 2, "before": "他就", "from": "偶爾", "to": " all in ", "after": "跟著買，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「all in」，上下文在討論用1%還是100%去跟進，語意完全吻合；「偶爾」明顯是同音誤聽。"}
+{"start": 1899.8, "pos": 3, "before": "那可以", "from": "辦", "to": "幫你", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「辦」為誤聽，對照聽寫明確為「幫你」，且語意上「可以幫你帶來快樂」才通順。"}
 {"start": 1993.64, "pos": 16, "before": "r有在打", "from": "Low", "to": " LoL", "after": "的話，", "source": "git:bc19257"}
 {"start": 1997.94, "pos": 8, "before": "才CEO", "from": "摩死", "to": "摸使", "after": "上節目，", "source": "git:bc19257"}
 {"start": 2128.75, "pos": 1, "before": "說", "from": "飛幾", "to": "非 A 即 ", "after": "B,", "source": "git:bc19257"}

@@ -1,8 +1,11 @@
+{"start": 167.84, "pos": 2, "before": "只是", "from": "秋狗", "to": "Choco他", "after": "對我造成", "source": "dual_asr:breeze25+qwen4+audit", "note": "「秋狗」為幻聽錯字，對照聽寫與詞彙提示確認原音為 Choco（主持人寵物犬名）。"}
 {"start": 282.16, "pos": 3, "before": "我就說", "from": "馬丘", "to": "罵秋狗", "after": "幹你娘，", "source": "git:bc19257"}
 {"start": 454.58, "pos": 3, "before": "就說幹", "from": "西藥膏", "to": "死老猴", "after": "，", "source": "git:bc19257"}
 {"start": 498.98, "pos": 11, "before": "了台灣的", "from": "壽星", "to": "受薪", "after": "階級的，", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
+{"start": 524.04, "pos": 4, "before": "但錢未必", "from": "有", "to": "守得下來", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「但錢未必守得下來」，現行逐字稿漏掉動詞部分。"}
 {"start": 591.76, "pos": 3, "before": "這個是", "from": "壽星", "to": "受薪", "after": "階級的頂", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 725.38, "pos": 14, "before": "一些小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 1131.19, "pos": 0, "before": "", "from": "一兩年", "to": "year on year ", "after": "可能也會", "source": "dual_asr:breeze25+qwen4+audit", "note": "「一兩年」是 Whisper 將英文 'year on year' 誤聽為中文；對照聽寫明確標註 'year on year'，且前句已用 'Quad on Q"}
 {"start": 1716.33, "pos": 6, "before": "推推感謝", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1744.05, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大家有沒", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1747.93, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -19,9 +22,12 @@
 {"start": 2213.98, "pos": 0, "before": "", "from": "IG", "to": "癌大", "after": "你好，", "source": "git:bc19257"}
 {"start": 2222.08, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前已", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2236.76, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號怕害到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2376.28, "pos": 1, "before": "我", "from": "不", "to": "自己負", "after": "擔不起當", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音比對：「我不擔不起」→「我自己負擔不起」、「當算命」→「當酸民」，前後文在討論薪水與消費能力，酸民（酸言酸語）語意完全吻合。"}
+{"start": 2376.28, "pos": 8, "before": "擔不起當", "from": "算命", "to": "酸民", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音比對：「我不擔不起」→「我自己負擔不起」、「當算命」→「當酸民」，前後文在討論薪水與消費能力，酸民（酸言酸語）語意完全吻合。"}
 {"start": 2841.24, "pos": 2, "before": "還有", "from": "AIDA", "to": "癌大", "after": "如果當年", "source": "git:bc19257"}
 {"start": 2845.04, "pos": 3, "before": "然後祝", "from": "AIDA", "to": "癌大", "after": "今年鼠仙", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2890.09, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你啊，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2952.45, "pos": 7, "before": "級久違的", "from": "秋口", "to": "Choco", "after": "幹你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2961.23, "pos": 6, "before": "久違的秋", "from": "口", "to": "狗", "after": "幹你娘，", "source": "git:bc19257"}
+{"start": 2965.95, "pos": 7, "before": "留言希望", "from": "別", "to": "能被", "after": "唸到，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為聽眾想被主持人念到留言，「別」應為「能被」。"}
 {"start": 2970.35, "pos": 3, "before": "我們聽", "from": "古萊", "to": "股癌", "after": "其實，", "source": "git:bc19257"}

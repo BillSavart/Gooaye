@@ -2,6 +2,7 @@
 {"start": 56.92, "pos": 1, "before": "到", "from": "PC用", "to": "PChome", "after": "輸入折扣", "source": "git:bc19257"}
 {"start": 56.92, "pos": 12, "before": "入折扣碼", "from": "GO。", "to": "GOOAYE", "after": "", "source": "git:bc19257"}
 {"start": 58.74, "pos": 0, "before": "", "from": "AYE", "to": "", "after": "在想超驚", "source": "git:bc19257"}
+{"start": 117.4, "pos": 17, "before": "就到這個", "from": "鏡花", "to": "京華", "after": "城的一家", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為台北京華城"}
 {"start": 193.54, "pos": 10, "before": "城就只有", "from": "Pittara", "to": "屁孩", "after": "回去。", "source": "llm:qwen/qwen3.8-27b", "note": "Pittara→屁孩 (term)"}
 {"start": 315.47, "pos": 10, "before": "Roxy", "from": "奶奶", "to": " 99", "after": "也收掉了", "source": "git:bc19257"}
 {"start": 460.69, "pos": 6, "before": "說中國的", "from": "生成值", "to": "深證成指", "after": "，", "source": "git:bc19257"}
@@ -43,6 +44,7 @@
 {"start": 2127.27, "pos": 6, "before": "也很常聽", "from": "愛", "to": "癌", "after": "大說，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2132.15, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大的業配", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2137.13, "pos": 5, "before": "說現在是", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
+{"start": 2149.97, "pos": 1, "before": "我", "from": "", "to": "有", "after": "去寫一篇", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「有去寫」，現行逐字稿漏掉「有」字。"}
 {"start": 2185.85, "pos": 12, "before": "幫他分析", "from": "文貌", "to": "穩懋", "after": "，", "source": "git:bc19257"}
 {"start": 2243.46, "pos": 5, "before": "後說分析", "from": "文貌", "to": "穩懋", "after": "，", "source": "git:bc19257"}
 {"start": 2245.0, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "就是三國", "source": "git:bc19257"}
@@ -56,6 +58,7 @@
 {"start": 2292.6, "pos": 1, "before": "那", "from": "文茂", "to": "穩懋", "after": "這家公司", "source": "git:bc19257"}
 {"start": 2326.36, "pos": 4, "before": "挨大對於", "from": "F51", "to": "F-5E", "after": "墜機的看", "source": "git:bc19257"}
 {"start": 2326.36, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大對於F", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2330.64, "pos": 6, "before": "兒子很早", "from": "的時候", "to": "說", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「很早說」，與後文「結果真的出事了」銜接更合理；「很早的時候」語意不完整。"}
 {"start": 2418.5, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大常常說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2425.22, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2450.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

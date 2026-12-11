@@ -1,4 +1,5 @@
 {"start": 35.98, "pos": 23, "before": "防毒不是", "from": "隻", "to": "只", "after": "看運氣，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 61.02, "pos": 17, "before": "假臉書粉", "from": "磚", "to": "專", "after": "跟社群詐", "source": "dual_asr:breeze25+qwen4+audit", "note": "「粉磚」為「粉專」（粉絲專頁）之誤聽，對照聽寫亦為「粉專」。"}
 {"start": 92.52, "pos": 12, "before": "能很重視", "from": "治", "to": "資", "after": "安的朋友", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
 {"start": 193.48, "pos": 15, "before": "rk，那", "from": "CrossStrike,CrossStrike", "to": "CrowdStrike,CrowdStrike", "after": "應該已經", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 197.76, "pos": 17, "before": "還有就是", "from": "PowerAuto Network", "to": "Palo Alto Networks", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "PowerAuto Network→Palo Alto Networks"}
@@ -6,6 +7,8 @@
 {"start": 347.84, "pos": 12, "before": "提到那個", "from": "CloudStrike", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 353.98, "pos": 1, "before": "那", "from": "CloudStrike", "to": "CrowdStrike", "after": "的Log", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 391.06, "pos": 5, "before": "我覺得像", "from": "CloudStrike", "to": "CrowdStrike", "after": "這家公司", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 690.44, "pos": 12, "before": "國內部的", "from": "習", "to": "洗", "after": "地文，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為中國網路「洗地」文章，非「習地文」。對照聽寫亦為\"洗地文\"。"}
+{"start": 693.82, "pos": 9, "before": "有超多的", "from": "習", "to": "洗", "after": "地文，", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修洗地文留原句"}
 {"start": 762.74, "pos": 1, "before": "像", "from": "微保單", "to": "未爆彈", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "微保單→未爆彈 (term)"}
 {"start": 940.7, "pos": 1, "before": "中", "from": "興", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
 {"start": 1086.84, "pos": 0, "before": "", "from": "敘", "to": "旭", "after": "富嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "敘富→旭富"}
@@ -26,6 +29,9 @@
 {"start": 2095.92, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2111.98, "pos": 4, "before": "想來請教", "from": "挨", "to": "癌", "after": "大開市", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2277.98, "pos": 4, "before": "他說聽了", "from": "序復", "to": "旭富", "after": "那集", "source": "qwen:qwen/qwen3.8-27b", "note": "序復→旭富"}
+{"start": 2310.18, "pos": 2, "before": "我都", "from": "按", "to": "讓你", "after": "廣告嘛", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為我都讓你廣告嘛"}
 {"start": 2367.98, "pos": 2, "before": "逐漸", "from": "龍冠", "to": "融貫", "after": "形塑了", "source": "llm:qwen/qwen3.8-27b", "note": "龍冠→融貫 (term)"}
 {"start": 2372.52, "pos": 2, "before": "逐漸", "from": "龍冠", "to": "融貫", "after": "形塑", "source": "llm:qwen/qwen3.8-27b", "note": "龍冠→融貫 (term)"}
+{"start": 2464.72, "pos": 0, "before": "", "from": "Jeshka", "to": "Jascha", "after": " Hei", "source": "dual_asr:breeze25+qwen4+audit", "note": "大師名Jascha Heifetz"}
 {"start": 2470.2, "pos": 0, "before": "", "from": "Didas", "to": "Dieses", "after": " ein", "source": "llm:qwen/qwen3.8-27b", "note": "Didas→Dieses (term)"}
+{"start": 2470.2, "pos": 0, "before": "", "from": "Dieses", "to": "die das", "after": " ein", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為 di das，現行逐字稿的 Dieses 與語音不符。"}

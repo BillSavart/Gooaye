@@ -4,8 +4,10 @@
 {"start": 474.92, "pos": 9, "before": "生了八仙", "from": "的城堡", "to": "塵爆", "after": "事件嘛", "source": "git:bc19257"}
 {"start": 636.19, "pos": 0, "before": "", "from": "SpaceX", "to": "Elon Musk 的", "after": "", "source": "git:bc19257"}
 {"start": 636.99, "pos": 0, "before": "", "from": "EOMax", "to": "SpaceX", "after": "的Spa", "source": "git:bc19257"}
+{"start": 680.24, "pos": 6, "before": "用的一個", "from": "存在", "to": "措施", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意上「控制人類所採用的一個措施」才合理，「存在」為誤聽。"}
 {"start": 704.59, "pos": 1, "before": "變", "from": "帕黛爾", "to": "趴帶", "after": "之類的", "source": "llm:qwen/qwen3.8-27b", "note": "帕黛爾→趴帶 (term)"}
 {"start": 886.84, "pos": 2, "before": "新日", "from": "新啊", "to": "興、", "after": "", "source": "git:bc19257"}
 {"start": 887.8, "pos": 0, "before": "", "from": "趙力啊", "to": "兆利", "after": "", "source": "git:bc19257"}
 {"start": 1260.4, "pos": 9, "before": "一堆人在", "from": "結帳", "to": "照常 ", "after": "part", "source": "git:bc19257"}
 {"start": 1269.72, "pos": 6, "before": "他們還在", "from": "結帳", "to": "照常", "after": "度假", "source": "git:bc19257"}
+{"start": 1513.18, "pos": 4, "before": "那個叫反", "from": "轉", "to": "彈", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論市場走勢：正向發展一個月然後又消失，應為「反彈」而非「反轉」。對照聽寫亦為反彈。"}

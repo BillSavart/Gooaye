@@ -8,13 +8,22 @@
 {"start": 450.98, "pos": 8, "before": "現在在炒", "from": "紅達店", "to": "宏達電", "after": "的這些人", "source": "qwen:qwen/qwen3.8-27b", "note": "紅達店→宏達電"}
 {"start": 759.72, "pos": 5, "before": "力應該是", "from": "一年兩", "to": "尹衍樑", "after": "", "source": "git:bc19257"}
 {"start": 781.0, "pos": 2, "before": "還有", "from": "新", "to": "興", "after": "櫃公司", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 1007.5, "pos": 1, "before": "就", "from": "是", "to": "只", "after": "因為我也", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與後文「我也不計較說可能我做一個是賠一個」語意一致，應為「就只因為我為了要打進這個市場」。"}
+{"start": 1007.5, "pos": 5, "before": "只因為我", "from": "也", "to": "為了", "after": "要打進這", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與後文「我也不計較說可能我做一個是賠一個」語意一致，應為「就只因為我為了要打進這個市場」。"}
 {"start": 1156.92, "pos": 6, "before": "或是像是", "from": "CrossStrike", "to": "CrowdStrike", "after": "", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 1237.0, "pos": 2, "before": "然後", "from": "這種人", "to": "之後你", "after": "想說", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「然後之後你想說」，語意上「之後你想說好反過來」更通順合理。"}
+{"start": 1543.21, "pos": 0, "before": "", "from": "好不然", "to": "包含", "after": "說基本面", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「包含說基本面」，現行逐字稿的「好不然說」明顯是誤聽，原文語意為「跟這家公司的包含說基本面是絕對沒有關係的」。"}
 {"start": 1604.05, "pos": 10, "before": "是一個小", "from": "三", "to": "傷", "after": "股價", "source": "llm:qwen/qwen3.8-27b", "note": "小三→小傷 (term)"}
 {"start": 1693.41, "pos": 7, "before": "五星推爆", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1694.73, "pos": 3, "before": "想請教", "from": "來", "to": "癌", "after": "大一個", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1754.29, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示萬分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 1756.39, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "一家幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
+{"start": 1848.38, "pos": 4, "before": "所以就想", "from": "讓", "to": "像", "after": "你今天是", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「像」，原音為「就想像你今天是賺」，對照聽寫可確認。"}
 {"start": 2063.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2087.71, "pos": 7, "before": "什麼產業", "from": "比", "to": "別", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字：「產業別」少了「別」，對照聽寫與語意皆確認。"}
+{"start": 2164.21, "pos": 0, "before": "", "from": "然後GI", "to": "舉例來", "after": "說我要去", "source": "dual_asr:breeze25+qwen4+audit", "note": "「然後GI說」為幻覺，對照聽寫還原為「舉例來說」。"}
+{"start": 2200.59, "pos": 3, "before": "就前面", "from": "就", "to": "已經有", "after": "很多人試", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字修正：對照聽寫確認原文為「就前面已經有很多人試過」，現行逐字稿漏掉了「已經」。"}
+{"start": 2369.51, "pos": 0, "before": "", "from": "", "to": "有時候會遇到這樣的事情但如果說你真的要", "after": "去嘗試的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示 [2369.51] 前有漏句「有時候會遇到這樣的事情但如果說你真的要」，現行逐字稿直接跳到「去嘗試的話」。"}
 {"start": 2443.43, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2452.41, "pos": 9, "before": "打比較多", "from": "太鼓", "to": "台股", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}
 {"start": 2455.05, "pos": 7, "before": "家都在做", "from": "太鼓", "to": "台股", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "太鼓→台股 (term)"}

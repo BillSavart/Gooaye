@@ -8,6 +8,7 @@
 {"start": 263.76, "pos": 90, "before": "正就是高", "from": "鴻", "to": "虹", "after": "安先被人", "source": "git:bc19257"}
 {"start": 263.76, "pos": 129, "before": "，媽我是", "from": "匪陶匪", "to": "斐陶斐", "after": "出來的，", "source": "git:bc19257"}
 {"start": 263.76, "pos": 161, "before": "都在討論", "from": "匪陶匪", "to": "斐陶斐", "after": "，然後什", "source": "git:bc19257"}
+{"start": 631.72, "pos": 30, "before": "己啊，趁", "from": "下", "to": "現在", "after": "去看一些", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「趁現在去看一些書」，語意更通順且符合上下文。"}
 {"start": 681.2, "pos": 46, "before": "上那種毒", "from": "素國", "to": "樹果實", "after": "理論嘛，", "source": "git:bc19257"}
 {"start": 694.1, "pos": 39, "before": "不是你的", "from": "Age", "to": "Edge", "after": "，他是B", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 694.1, "pos": 52, "before": "ack ", "from": "Age", "to": "Edge", "after": "，他可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
@@ -17,6 +18,7 @@
 {"start": 869.5, "pos": 16, "before": "然後那個", "from": "未", "to": "胃", "after": "納量打滿", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 889.32, "pos": 0, "before": "", "from": "JC", "to": "Jesse", "after": " Liv", "source": "git:bc19257"}
 {"start": 890.7, "pos": 9, "before": "去看傑西", "from": "里佛魔術", "to": "·李佛摩", "after": "就會發現", "source": "git:bc19257"}
+{"start": 903.8, "pos": 21, "before": "情就是跟", "from": "JC", "to": "Jesse", "after": " Liv", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文均在討論 Jesse Livermore，「JC」為明顯誤聽。"}
 {"start": 922.32, "pos": 2, "before": "你有", "from": "AGE", "to": "Edge", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 923.24, "pos": 2, "before": "你的", "from": "AGE", "to": "Edge", "after": "就是你是", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 925.22, "pos": 14, "before": "ack ", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
@@ -25,12 +27,17 @@
 {"start": 1359.14, "pos": 5, "before": "們都是在", "from": "Holland", "to": "唬爛", "after": ",", "source": "git:bc19257"}
 {"start": 1425.16, "pos": 2, "before": "就是", "from": "1516的", "to": "2015、2016 年", "after": "那時候做", "source": "git:bc19257"}
 {"start": 1425.16, "pos": 17, "before": "那時候做", "from": "護身", "to": "滬深", "after": "的那種感", "source": "git:bc19257"}
+{"start": 1447.56, "pos": 0, "before": "", "from": "他", "to": "我覺得這會讓大家", "after": "產生很多", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示原音為「我覺得這會讓大家產生很多問題嘛」，現行稿漏掉主詞與動詞且語氣詞錯誤。"}
+{"start": 1447.56, "pos": 14, "before": "很多問題", "from": "嗎", "to": "嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示原音為「我覺得這會讓大家產生很多問題嘛」，現行稿漏掉主詞與動詞且語氣詞錯誤。"}
 {"start": 1470.46, "pos": 15, "before": "還是維持", "from": "long show", "to": "Long-Short", "after": "配置，", "source": "git:bc19257"}
 {"start": 1566.62, "pos": 12, "before": "期都會做", "from": "東秀", "to": "Long-Short", "after": "，", "source": "git:bc19257"}
 {"start": 1635.3, "pos": 6, "before": "給這些法", "from": "輪", "to": "人", "after": "玩，", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1863.48, "pos": 5, "before": "樣來說在", "from": "骨骸", "to": "股海", "after": "中唯一的", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1901.08, "pos": 6, "before": "再就是說", "from": "骨骸", "to": "股海", "after": "中唯一的", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1903.94, "pos": 0, "before": "", "from": "骨骸", "to": "股海", "after": "中有非常", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 1946.68, "pos": 2, "before": "然後", "from": "這邊", "to": "買200萬的，然後最後面", "after": "就會買8", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確有「然後買200萬的」一句，現行逐字稿漏聽；「這邊」依後文一致性應為「最後面」。"}
+{"start": 1947.86, "pos": 2, "before": "然後", "from": "這邊", "to": "最後面", "after": "買120", "source": "dual_asr:breeze25+qwen4+audit", "note": "「這邊」依後文一致性應為「最後面」。"}
+{"start": 2004.9, "pos": 10, "before": "進入退休", "from": "的時候", "to": "狀態了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「退休狀態了」，語意更貼切上下文"}
 {"start": 2024.04, "pos": 8, "before": "明燈想問", "from": "AIDA", "to": "癌大", "after": "關於期貨", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2027.12, "pos": 7, "before": "長期投資", "from": "臺紙", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙期→台指期"}
 {"start": 2030.14, "pos": 3, "before": "想問問", "from": "AIDA", "to": "癌大", "after": "都是買進", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -43,3 +50,4 @@
 {"start": 2410.24, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大吹捧吹", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2411.1, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大去年前", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2424.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大這樣是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2527.84, "pos": 9, "before": "慢的丟，", "from": "", "to": "慢慢的丟，慢慢的丟，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示三次重複「慢慢的丟」，現行逐字稿漏掉了後兩次。"}

@@ -5,7 +5,9 @@
 {"start": 194.44, "pos": 0, "before": "", "from": "然後警察就幫他找到他媽，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 194.54, "pos": 0, "before": "", "from": "然後警察就幫他找到他媽，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 343.1, "pos": 2, "before": "那我", "from": "越沒", "to": "岳母", "after": "來這邊算", "source": "git:bc19257"}
+{"start": 367.98, "pos": 3, "before": "那這個", "from": "路程", "to": "對我來說是很好的事情", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "刪重複路程補漏句"}
 {"start": 597.48, "pos": 5, "before": "覺得是在", "from": "asset location", "to": "Asset Allocation", "after": ",", "source": "git:bc19257"}
+{"start": 667.02, "pos": 10, "before": "減碼做得", "from": "哩啦啦", "to": "零零落落", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為做得零零落落"}
 {"start": 684.1, "pos": 15, "before": "變成說你", "from": "over time", "to": "over-time the", "after": " mar", "source": "git:bc19257"}
 {"start": 766.88, "pos": 18, "before": "ros跟", "from": "Jacquemire", "to": "Druckenmiller", "after": ",", "source": "review", "note": "tier1b: Stanley Druckenmiller"}
 {"start": 769.8, "pos": 0, "before": "", "from": "Jacquemire", "to": "Druckenmiller", "after": "以前是幫", "source": "review", "note": "tier1b: Stanley Druckenmiller"}
@@ -23,9 +25,11 @@
 {"start": 1366.36, "pos": 10, "before": "去買原油", "from": "增", "to": "正", "after": "額，", "source": "qwen:qwen/qwen3.8-27b", "note": "原油增→原油正"}
 {"start": 1399.04, "pos": 3, "before": "假設有", "from": "出貨", "to": "贖回", "after": "狀況的話", "source": "llm:qwen/qwen3.8-27b", "note": "出貨→贖回 (term)"}
 {"start": 1468.62, "pos": 6, "before": "石油的正", "from": "額", "to": "二", "after": "，", "source": "git:bc19257"}
+{"start": 1488.76, "pos": 1, "before": "這", "from": "", "to": "是", "after": "為什麼他", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「是」，對照聽寫明確為「這是為什麼」"}
 {"start": 1555.78, "pos": 8, "before": "才可以出", "from": "鏡", "to": "金", "after": "之後他會", "source": "git:bc19257"}
 {"start": 1557.62, "pos": 14, "before": "就可以出", "from": "鏡", "to": "金", "after": "，", "source": "git:bc19257"}
 {"start": 1606.34, "pos": 8, "before": "覺得可以", "from": "貪品", "to": "攤平", "after": "，", "source": "git:bc19257"}
+{"start": 1615.12, "pos": 2, "before": "不可", "from": "能", "to": "以攤平", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「不可以攤平」，現行逐字稿漏掉「以攤平」且誤將「可以」聽成「可能」。上下文討論攤平爭議，語意完全吻合。"}
 {"start": 1736.02, "pos": 5, "before": "2367", "from": "耀", "to": " 燿", "after": "華這隻，", "source": "git:bc19257"}
 {"start": 1961.34, "pos": 9, "before": "程度上的", "from": "貪便", "to": "攤平", "after": "，", "source": "git:bc19257"}
 {"start": 1985.04, "pos": 10, "before": "到像是康", "from": "有", "to": "友-KY", "after": "那種案例", "source": "git:bc19257"}
@@ -72,6 +76,7 @@
 {"start": 2451.93, "pos": 1, "before": "被", "from": "AIDA", "to": "癌大", "after": "看不順眼", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2468.83, "pos": 7, "before": "它放進去", "from": "臺子", "to": "台指", "after": "期跟半導", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2517.27, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "期的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2605.1, "pos": 22, "before": "ting", "from": "就", "to": "之前有", "after": "跟大家提", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「之前有跟大家提到」，現行逐字稿誤將「之前有」聽成「就」，語意不同。"}
 {"start": 2646.06, "pos": 11, "before": "果粉愛亞", "from": "愛", "to": "癌", "after": "大選我選", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2657.56, "pos": 3, "before": "像推坑", "from": "愛", "to": "癌", "after": "大這個讓", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2660.88, "pos": 6, "before": "想要請問", "from": "愛", "to": "癌", "after": "大對於智", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

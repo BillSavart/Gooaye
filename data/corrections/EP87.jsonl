@@ -1,6 +1,8 @@
 {"start": 52.25, "pos": 22, "before": "，買到全", "from": "年", "to": "聯", "after": "必須要請", "source": "git:bc19257"}
 {"start": 52.25, "pos": 27, "before": "必須要請", "from": "志願收贏", "to": "支援收銀", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "志願收贏→支援收銀 (term)"}
 {"start": 84.43, "pos": 9, "before": "入折扣碼", "from": "GOAYE", "to": "GOOAYE", "after": "的話，還", "source": "llm:qwen/qwen3.8-27b", "note": "GOAYE→GOOAYE (proper_noun)"}
+{"start": 84.43, "pos": 33, "before": "星吹爆》", "from": "", "to": "，獲得這個稱號衝啥小，但他們蠻有想法的", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "衝阿小應為衝啥小"}
+{"start": 92.51, "pos": 6, "before": "以在連結", "from": "案", "to": "欄", "after": "找到輸入", "source": "dual_asr:breeze25+qwen4+audit", "note": "「連結案」→「連結欄」，Breeze 明確為「連結欄」。"}
 {"start": 542.74, "pos": 8, "before": "給你給到", "from": "4P1", "to": "Forward P/E", "after": "到20到", "source": "git:bc19257"}
 {"start": 1018.22, "pos": 2, "before": "下面", "from": "鵬城", "to": "朋程", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程; 鵬城，→朋程，"}
 {"start": 1019.84, "pos": 6, "before": "086宏", "from": "傑", "to": "捷", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 傑科，→捷科，; 宏傑科→宏捷科; 宏傑科，→宏捷科，"}
@@ -20,6 +22,7 @@
 {"start": 1311.5, "pos": 3, "before": "那《反", "from": "制", "to": "智", "after": "》這本我", "source": "llm:qwen/qwen3.8-27b", "note": "反制→反智 (term)"}
 {"start": 1326.28, "pos": 11, "before": "看看《反", "from": "制", "to": "智", "after": "》這本書", "source": "llm:qwen/qwen3.8-27b", "note": "反制→反智 (term)"}
 {"start": 1534.16, "pos": 6, "before": "ETF ", "from": "Power", "to": "Bubble", "after": ",", "source": "git:bc19257"}
+{"start": 1534.16, "pos": 5, "before": "個ETF", "from": " Bubble", "to": "泡沫", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文[1538.24]使用「ETF泡沫」，對照聽寫亦為「ETF 泡沫」，現行逐字稿的英文Bubble與上下文不一致。"}
 {"start": 1802.42, "pos": 6, "before": "下有很多", "from": "賬", "to": "帳", "after": "戶啦，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1869.14, "pos": 19, "before": "rgin", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2082.8, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
@@ -28,6 +31,7 @@
 {"start": 2099.06, "pos": 2, "before": "感恩", "from": "竹尾", "to": "主委", "after": "讚嘆竹尾", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2099.06, "pos": 6, "before": "主委讚嘆", "from": "竹尾", "to": "主委", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2100.34, "pos": 4, "before": "五星吹幫", "from": "竹尾", "to": "主委", "after": "吹到軟腳", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
+{"start": 2100.34, "pos": 10, "before": "吹到軟腳", "from": "", "to": "吹到射", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "吹到舌應為吹到射"}
 {"start": 2101.98, "pos": 10, "before": "推薦來聽", "from": "竹尾", "to": "主委", "after": "的頻道，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2104.94, "pos": 7, "before": "己身為跟", "from": "竹尾", "to": "主委", "after": "同年出生", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2108.64, "pos": 4, "before": "現在投入", "from": "骨骸", "to": "股海", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
@@ -38,6 +42,7 @@
 {"start": 2206.64, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大投資心", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2214.25, "pos": 8, "before": "萬至少在", "from": "付", "to": "複", "after": "委託這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2230.23, "pos": 2, "before": "今天", "from": "愛", "to": "癌", "after": "大這個當", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2233.83, "pos": 7, "before": "當機師的", "from": "iPhone,", "to": "癌粉，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留By且改癌粉"}
 {"start": 2286.33, "pos": 6, "before": "覺得那是", "from": "甜粉", "to": "天分", "after": "啦，", "source": "git:bc19257"}
 {"start": 2381.87, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大分享優", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2438.94, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "之前推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 18, "before": "期節目由", "from": "Yoxy", "to": "yoxi", "after": "贊助。", "source": "git:bc19257"}
+{"start": 658.06, "pos": 0, "before": "", "from": "我們", "to": "股價早上", "after": "先炒一波", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原完整語句"}
 {"start": 733.86, "pos": 3, "before": "你那個", "from": "SARS", "to": "SaaS", "after": "股隨便亂", "source": "git:bc19257"}
 {"start": 1047.14, "pos": 8, "before": "漲最多的", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}
 {"start": 1063.36, "pos": 9, "before": "做資安的", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
@@ -10,6 +11,7 @@
 {"start": 1619.8, "pos": 4, "before": "然後這是", "from": "Pierre", "to": "Peter", "after": " Lyn", "source": "git:bc19257"}
 {"start": 1621.4, "pos": 6, "before": "己用他的", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
 {"start": 1779.06, "pos": 8, "before": "的報告是", "from": "大", "to": "他", "after": "媽垃圾，", "source": "llm:qwen/qwen3.8-27b", "note": "大媽→他媽 (term)"}
+{"start": 1802.94, "pos": 1, "before": "像", "from": "Cathy", "to": "Cathie", "after": " Woo", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確指出 Cathie Wood（木頭姐），現行逐字稿拼成 Cathy 有誤。"}
 {"start": 1936.33, "pos": 2, "before": "站在", "from": "愛", "to": "癌", "after": "大小弟因", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1952.33, "pos": 8, "before": "就是想問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1958.11, "pos": 12, "before": "可以跟上", "from": "愛", "to": "癌", "after": "大的語述", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -20,6 +22,7 @@
 {"start": 2020.63, "pos": 4, "before": "其實股票", "from": "起火", "to": "期貨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起火→股票期貨"}
 {"start": 2237.55, "pos": 5, "before": "然發現幹", "from": "核", "to": "哲", "after": "A是很有", "source": "review", "note": "tier1b: 哲A"}
 {"start": 2239.31, "pos": 0, "before": "", "from": "核", "to": "哲", "after": "A講的那", "source": "review", "note": "tier1b: 哲A"}
+{"start": 2239.31, "pos": 9, "before": "個相信我", "from": "指數", "to": "之術", "after": "是對的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留哲A修相信我之術"}
 {"start": 2293.85, "pos": 2, "before": "聽到", "from": "AIDA", "to": "癌大", "after": "要來台中", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2298.57, "pos": 2, "before": "歡迎", "from": "AIDA", "to": "癌大", "after": "來當鄰居", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2308.71, "pos": 6, "before": "外想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
@@ -36,6 +39,7 @@
 {"start": 2580.65, "pos": 7, "before": "到癌大的", "from": "秋口", "to": "Choco", "after": "幹你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 秋口→Choco"}
 {"start": 2597.99, "pos": 3, "before": "想跟起", "from": "來", "to": "癌", "after": "大家在節", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2600.13, "pos": 2, "before": "多跟", "from": "秋口", "to": "Choco", "after": "多一點互", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2610.15, "pos": 3, "before": "五星推", "from": "出的", "to": "，主委", "after": "之前說過", "source": "dual_asr:breeze25+qwen4+audit", "note": "修為五星推主委"}
 {"start": 2626.85, "pos": 4, "before": "一定就是", "from": "四十", "to": "市值", "after": "型大盤E", "source": "git:bc19257"}
 {"start": 2626.85, "pos": 9, "before": "值型大盤", "from": "", "to": " ", "after": "ETF,", "source": "git:bc19257"}
 {"start": 2628.23, "pos": 7, "before": "果你是買", "from": "四十", "to": "市值", "after": "型大盤E", "source": "git:bc19257"}

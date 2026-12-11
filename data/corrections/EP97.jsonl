@@ -2,16 +2,25 @@
 {"start": 0.05, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 20.99, "pos": 2, "before": "龍血", "from": "球粒", "to": "求麗", "after": "修護系列", "source": "git:bc19257"}
 {"start": 47.13, "pos": 2, "before": "龍血", "from": "球粒", "to": "求麗", "after": "修護系列", "source": "git:bc19257"}
+{"start": 74.11, "pos": 1, "before": "並", "from": "貼", "to": "添", "after": "加在保養", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「並添加」，現行逐字稿「貼加」明顯誤聽。"}
+{"start": 81.33, "pos": 25, "before": "清潔的洗", "from": "澡水", "to": "卸產品", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「洗卸產品」，現行逐字稿「洗澡水」明顯誤聽。"}
+{"start": 85.67, "pos": 0, "before": "", "from": "機械產品、", "to": "", "after": "身體的清", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處無「機械產品」，現行逐字稿為幻覺插入。"}
+{"start": 85.67, "pos": 20, "before": "辦，反正", "from": "", "to": "就", "after": "覺得這東", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「反正就覺得…就他媽的」，現行逐字稿「當媽」誤聽且漏了「就」。"}
+{"start": 85.67, "pos": 29, "before": "西好，就", "from": "當媽", "to": "他媽的", "after": "全部用下", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「反正就覺得…就他媽的」，現行逐字稿「當媽」誤聽且漏了「就」。"}
 {"start": 175.05, "pos": 6, "before": "要徵黑屌", "from": "題", "to": "T", "after": "這樣，我", "source": "git:bc19257"}
 {"start": 350.99, "pos": 4, "before": "可是這些", "from": "紅雞", "to": "宏碁", "after": "的斜槓感", "source": "git:bc19257"}
 {"start": 385.05, "pos": 3, "before": "有點像", "from": "網", "to": "王", "after": "品就是旗", "source": "git:bc19257"}
+{"start": 583.89, "pos": 1, "before": "那", "from": "這", "to": "之前", "after": "有跟大家", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「前」：對照聽寫為「之前有跟大家介紹過」，語意更完整。"}
 {"start": 593.47, "pos": 3, "before": "像是有", "from": "Brazers", "to": "Brazzers", "after": ",", "source": "git:bc19257"}
 {"start": 596.33, "pos": 10, "before": "ean ", "from": "Cardi", "to": "Cody", "after": "這種做同", "source": "git:bc19257"}
+{"start": 624.79, "pos": 11, "before": "報的指控", "from": "的時候", "to": "是什麼呢", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「的時候」語法不通且與上下文不符；對照聽寫為「是什麼呢」，配合後文列舉肉片內容，語意完全吻合。"}
 {"start": 753.09, "pos": 7, "before": "要看他的", "from": "Pushing", "to": "Pershing", "after": " Squ", "source": "git:bc19257"}
 {"start": 753.09, "pos": 23, "before": "are ", "from": "Tonti", "to": "Tontine", "after": ",", "source": "git:bc19257"}
 {"start": 793.11, "pos": 6, "before": "問說那你", "from": "Discovery", "to": "Discover", "after": "哪時候要", "source": "git:bc19257"}
+{"start": 931.7, "pos": 6, "before": "然說可能", "from": "下", "to": "其他", "after": "最大的競", "source": "dual_asr:breeze25+qwen4+audit", "note": "「下最大」語意不通，對照聽寫為「其他最大」，屬漏聽。"}
 {"start": 1072.3, "pos": 12, "before": "肯定像是", "from": "PointHub", "to": "Pornhub", "after": "這個做法", "source": "qwen:qwen/qwen3.8-27b", "note": "PointHub→Pornhub"}
 {"start": 1090.1, "pos": 9, "before": "可能會從", "from": "PointHub", "to": "Pornhub", "after": "慢慢的去", "source": "qwen:qwen/qwen3.8-27b", "note": "PointHub→Pornhub"}
+{"start": 1098.56, "pos": 10, "before": "本是就是", "from": "FarCard", "to": "發卡", "after": "機構就在", "source": "dual_asr:breeze25+qwen4+audit", "note": "僅修發卡留原口語"}
 {"start": 1121.6, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大拜託不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1128.76, "pos": 29, "before": "e新時記", "from": "掛", "to": "括", "after": "號動畫，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1138.66, "pos": 12, "before": "美美的海", "from": "闊魚", "to": "蛞蝓", "after": "嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "闊魚→蛞蝓"}
@@ -31,6 +40,8 @@
 {"start": 1965.51, "pos": 5, "before": "邊先謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1966.61, "pos": 2, "before": "感恩", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1967.07, "pos": 2, "before": "讚嘆", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2058.07, "pos": 0, "before": "", "from": "", "to": "就是", "after": "在選擇前", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就是在選擇權去當賣方」，現行漏「就」且「前」誤聽自「權」（選擇權）。"}
+{"start": 2058.07, "pos": 5, "before": "是在選擇", "from": "前", "to": "權", "after": "去當賣方", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就是在選擇權去當賣方」，現行漏「就」且「前」誤聽自「權」（選擇權）。"}
 {"start": 2078.15, "pos": 2, "before": "那是", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2097.95, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2102.51, "pos": 6, "before": "生日希望", "from": "挨", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

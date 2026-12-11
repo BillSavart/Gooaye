@@ -6,6 +6,7 @@
 {"start": 79.54, "pos": 5, "before": "果你是有", "from": "每", "to": "美", "after": "股定期定", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 101.72, "pos": 26, "before": "看到一個", "from": "爵士", "to": "絕世", "after": "大屌嘎。", "source": "git:bc19257"}
 {"start": 101.72, "pos": 30, "before": "絕世大屌", "from": "嘎", "to": "軋", "after": "。", "source": "git:bc19257"}
+{"start": 402.36, "pos": 1, "before": "不", "from": "然", "to": "管", "after": "什麼砍單", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「不管什麼砍單」，語意更通順合理。"}
 {"start": 425.42, "pos": 13, "before": "DIA新", "from": "弦", "to": "顯", "after": "卡賣得很", "source": "qwen:qwen/qwen3.8-27b", "note": "弦卡→顯卡"}
 {"start": 450.21, "pos": 13, "before": "有錢在買", "from": "弦", "to": "顯", "after": "卡？", "source": "qwen:qwen/qwen3.8-27b", "note": "弦卡→顯卡"}
 {"start": 453.51, "pos": 22, "before": "他媽住在", "from": "Mounts", "to": "Mom's", "after": " bas", "source": "git:bc19257"}
@@ -28,12 +29,15 @@
 {"start": 1341.62, "pos": 10, "before": "看高通、", "from": "惠", "to": "輝", "after": "達跟AM", "source": "git:bc19257"}
 {"start": 1599.48, "pos": 4, "before": "馬斯克跟", "from": "Kathy Woods", "to": "Cathie Wood", "after": "說的是對", "source": "git:bc19257"}
 {"start": 1621.0, "pos": 10, "before": "去影響到", "from": "烏鴉", "to": "俄烏", "after": "戰爭就就", "source": "git:bc19257"}
+{"start": 1717.96, "pos": 0, "before": "", "from": "就", "to": "我目前做的都", "after": "是最出錢", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏詞並修粗淺"}
+{"start": 1717.96, "pos": 8, "before": "的都是最", "from": "出錢的", "to": "粗淺的，", "after": "每個月記", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏詞並修粗淺"}
 {"start": 1996.5, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大要如何", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1998.04, "pos": 5, "before": "後最後做", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2174.5, "pos": 3, "before": "諾亞跟", "from": "秋口", "to": "Choco", "after": "每天都開", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2247.34, "pos": 11, "before": "的是白鳥", "from": "栗子", "to": "麗次", "after": "，", "source": "git:bc19257"}
 {"start": 2275.42, "pos": 6, "before": "最流行罵", "from": "艾謝", "to": "愛榭", "after": "克，", "source": "git:bc19257"}
 {"start": 2276.52, "pos": 5, "before": "實我覺得", "from": "艾謝", "to": "愛榭", "after": "克你要好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
+{"start": 2296.94, "pos": 8, "before": "麼大崩盤", "from": "說", "to": "的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「大崩盤的時候」，現行逐字稿漏掉「時候」且多出一個「說」字。"}
 {"start": 2351.54, "pos": 0, "before": "", "from": "Jacques Miller", "to": "Druckenmiller", "after": "講的，", "source": "review", "note": "tier1b: Stanley Druckenmiller"}
 {"start": 2372.3, "pos": 9, "before": "社會上的", "from": "標宅", "to": "飆仔", "after": "，", "source": "git:bc19257"}
 {"start": 2376.98, "pos": 6, "before": "討厭那種", "from": "蓋棺材", "to": "改管仔", "after": "，", "source": "git:bc19257"}

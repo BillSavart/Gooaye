@@ -1,6 +1,11 @@
 {"start": 27.32, "pos": 26, "before": "添加物，", "from": "明", "to": "嚴選", "after": "物料彩無", "source": "llm:qwen/qwen3.8-27b", "note": "明物料彩→嚴選物料採 (term)"}
 {"start": 27.32, "pos": 30, "before": "嚴選物料", "from": "彩", "to": "採", "after": "無農藥栽", "source": "llm:qwen/qwen3.8-27b", "note": "明物料彩→嚴選物料採 (term)"}
 {"start": 290.24, "pos": 20, "before": "，有些在", "from": "出食", "to": "豬屎", "after": "屋，de", "source": "git:bc19257"}
+{"start": 444.11, "pos": 0, "before": "", "from": "據理來", "to": "就應該", "after": "說法人還", "source": "dual_asr:breeze25+qwen4+audit", "note": "「據理」明顯誤聽，對照聽寫還原為「就應該說」，配合上下文語意通順。"}
+{"start": 477.45, "pos": 3, "before": "即便是", "from": "白債", "to": " buy side ", "after": "也不是他", "source": "dual_asr:breeze25+qwen4+audit", "note": "「白債」為 buy side 的誤聽；上下文討論 sell side / buy side 區分。"}
+{"start": 477.45, "pos": 16, "before": " 也不是", "from": "", "to": "說", "after": "他報告就", "source": "dual_asr:breeze25+qwen4+audit", "note": "「白債」為 buy side 的誤聽；上下文討論 sell side / buy side 區分。"}
+{"start": 479.97, "pos": 0, "before": "", "from": "消債", "to": "sell side ", "after": "更不要講", "source": "dual_asr:breeze25+qwen4+audit", "note": "「消債」為 sell side 的誤聽；與 buy side 相對。"}
+{"start": 480.91, "pos": 0, "before": "", "from": "消債", "to": "sell side ", "after": "賣的報告", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「消債」為 sell side 誤聽。"}
 {"start": 793.91, "pos": 8, "before": "財報狗定", "from": "貓", "to": "錨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "定貓→定錨"}
 {"start": 822.69, "pos": 10, "before": "進它自製", "from": "色品", "to": "射頻", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "色品→射頻"}
 {"start": 866.57, "pos": 0, "before": "", "from": "色品", "to": "射頻", "after": "晶片的那", "source": "qwen:qwen/qwen3.8-27b", "note": "色品→射頻"}
@@ -34,6 +39,8 @@
 {"start": 1237.36, "pos": 1, "before": "聯", "from": "貿", "to": "茂", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "聯貿→聯茂"}
 {"start": 1269.14, "pos": 6, "before": "它其實跟", "from": "文貿", "to": "穩懋", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貿→穩懋"}
 {"start": 1411.62, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率會掉", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1438.76, "pos": 11, "before": "講記憶體", "from": "靈通", "to": "凜冬", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "記憶體凜冬非靈冬"}
+{"start": 1440.7, "pos": 3, "before": "記憶體", "from": "靈通", "to": "凜冬", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "記憶體凜冬非靈冬"}
 {"start": 1500.46, "pos": 14, "before": "好遇到了", "from": "凱霞", "to": "鎧俠", "after": "的汙染事", "source": "qwen:qwen/qwen3.8-27b", "note": "凱霞→鎧俠"}
 {"start": 1596.98, "pos": 3, "before": "旺宏跟", "from": "花幫店", "to": "華邦電", "after": "可能多多", "source": "qwen:qwen/qwen3.8-27b", "note": "花幫店→華邦電"}
 {"start": 1682.62, "pos": 12, "before": "下面的原", "from": "項", "to": "相", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "原項→原相"}
@@ -42,6 +49,7 @@
 {"start": 1744.98, "pos": 8, "before": "小組委給", "from": "AIDA", "to": "癌大", "after": "態度矯正", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1744.98, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "聯合小組", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 秋口→Choco"}
 {"start": 1769.58, "pos": 0, "before": "", "from": "Invidia", "to": "NVIDIA", "after": ",", "source": "review", "note": "tier1c: NVIDIA"}
+{"start": 1804.98, "pos": 0, "before": "", "from": "美國", "to": "科技", "after": "公司大者", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「科技公司大者恆大」，現行逐字稿誤聽為「美國公司」，漏失關鍵詞。"}
 {"start": 1818.92, "pos": 4, "before": "像台灣陳", "from": "忠剛", "to": "中鋼", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "忠剛→中鋼"}
 {"start": 1821.18, "pos": 0, "before": "", "from": "忠剛", "to": "中鋼", "after": "後來有飆", "source": "qwen:qwen/qwen3.8-27b", "note": "忠剛→中鋼"}
 {"start": 1833.28, "pos": 2, "before": "因為", "from": "VO", "to": "VOO", "after": "它的特性", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
@@ -63,6 +71,7 @@
 {"start": 2375.67, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大廚藝精", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2378.93, "pos": 2, "before": "諾亞", "from": "秋口", "to": "Choco", "after": "健康可愛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2410.75, "pos": 4, "before": "可能是法", "from": "輪", "to": "人", "after": "圈的貸客", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 2479.75, "pos": 3, "before": "在什麼", "from": "7張", "to": "起漲", "after": "點10%", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為起漲點10%"}
 {"start": 2505.31, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號環保節", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2543.23, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2660.98, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大鳥小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

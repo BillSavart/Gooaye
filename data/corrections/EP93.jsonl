@@ -3,15 +3,19 @@
 {"start": 315.61, "pos": 7, "before": "有一個對", "from": "賬", "to": "帳", "after": "單告訴你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 406.95, "pos": 7, "before": "過了這個", "from": "10B5G1", "to": "10b5-1", "after": ",", "source": "git:bc19257"}
 {"start": 621.21, "pos": 0, "before": "", "from": "SLAC", "to": "Slack", "after": "要被CR", "source": "git:bc19257"}
+{"start": 664.97, "pos": 8, "before": "金比例，", "from": "", "to": "到底我的現金比例要抓多少，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含此句，現行逐字稿漏聽。"}
 {"start": 686.07, "pos": 5, "before": "為他銀行", "from": "賬", "to": "帳", "after": "戶信用卡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 754.11, "pos": 0, "before": "", "from": "酒祭", "to": "九記", "after": "牛腩，", "source": "git:bc19257"}
 {"start": 956.19, "pos": 22, "before": "are ", "from": "Tunting", "to": "Tontine", "after": ",", "source": "git:bc19257"}
+{"start": 989.57, "pos": 9, "before": "是買這種", "from": "直輸", "to": "指數", "after": "型的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「直輸型」為誤聽，上下文討論的是指數型 ETF 的資產配置策略，對照聽寫亦為「指數型」。"}
 {"start": 1184.87, "pos": 9, "before": "丟出一個", "from": "郵主", "to": "游組", "after": "長，", "source": "git:bc19257"}
 {"start": 1186.93, "pos": 0, "before": "", "from": "郵主", "to": "游組", "after": "長他要負", "source": "git:bc19257"}
 {"start": 1679.01, "pos": 3, "before": "終於把", "from": "愛", "to": "癌", "after": "大全部9", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1683.55, "pos": 5, "before": "是只要聽", "from": "愛", "to": "癌", "after": "大開矯彰", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1949.14, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大學生時", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1951.0, "pos": 0, "before": "", "from": "追", "to": "最近", "after": "看投資最", "source": "dual_asr:breeze25+qwen4+audit", "note": "書名漏看應為最近看"}
 {"start": 1956.2, "pos": 4, "before": "就是什麼", "from": "下谷比例", "to": "夏普比率", "after": "啊，", "source": "git:bc19257"}
+{"start": 1981.62, "pos": 5, "before": "你買什麼", "from": "子", "to": "指", "after": "數型ET", "source": "dual_asr:breeze25+qwen4+audit", "note": "「子數型」為「指數型」的誤聽"}
 {"start": 2040.62, "pos": 14, "before": "有用這段", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2069.04, "pos": 1, "before": "烹", "from": "養活動，", "to": "羊", "after": "", "source": "git:bc19257"}
 {"start": 2069.82, "pos": 0, "before": "", "from": "長載", "to": "宰", "after": "牛且為樂", "source": "git:bc19257"}
@@ -20,6 +24,7 @@
 {"start": 2074.66, "pos": 4, "before": "應該是長", "from": "頓哥", "to": "恨歌", "after": "，", "source": "git:bc19257"}
 {"start": 2085.8, "pos": 6, "before": "我把琵琶", "from": "琴", "to": "行", "after": "背完，", "source": "git:bc19257"}
 {"start": 2255.9, "pos": 0, "before": "", "from": "Sitron", "to": "Citron", "after": "真的WS", "source": "git:bc19257"}
+{"start": 2264.62, "pos": 0, "before": "", "from": "", "to": "就是一個", "after": "Meta", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處有「就是一個」，現行逐字稿漏詞。"}
 {"start": 2280.44, "pos": 2, "before": "感恩", "from": "AIDA", "to": "癌大", "after": "的投資觀", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2285.48, "pos": 2, "before": "期待", "from": "AIDA", "to": "癌大", "after": "能夠繼續", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2305.76, "pos": 4, "before": "但是有了", "from": "AIDA", "to": "癌大", "after": "每週兩次", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

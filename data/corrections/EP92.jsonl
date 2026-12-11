@@ -16,14 +16,19 @@
 {"start": 711.74, "pos": 0, "before": "", "from": "Penalty", "to": "Palantir", "after": "哪裡做假", "source": "git:bc19257"}
 {"start": 759.1, "pos": 2, "before": "叫做", "from": "建", "to": "晶", "after": "科能源，", "source": "git:bc19257"}
 {"start": 759.1, "pos": 6, "before": "晶科能源", "from": "，", "to": "", "after": "", "source": "git:bc19257"}
+{"start": 761.08, "pos": 3, "before": "直接被", "from": "尬", "to": "軋", "after": "了五倍不", "source": "dual_asr:breeze25+qwen4+audit", "note": "軋空之「軋」誤為同音字「尬」"}
+{"start": 762.74, "pos": 4, "before": "然後放空", "from": "Neo", "to": "NIO", "after": "也被尬，", "source": "dual_asr:breeze25+qwen4+audit", "note": "公司名應為NIO（蔚來汽車），且「軋空」誤為「尬」"}
+{"start": 762.74, "pos": 9, "before": "IO也被", "from": "尬", "to": "軋", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "公司名應為NIO（蔚來汽車），且「軋空」誤為「尬」"}
 {"start": 823.67, "pos": 6, "before": "前我覺得", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "git:bc19257"}
 {"start": 836.31, "pos": 2, "before": "其實", "from": "Pantheon", "to": "Palantir", "after": "算是現在", "source": "git:bc19257"}
 {"start": 853.37, "pos": 2, "before": "他輸", "from": "冰氣", "to": "兵器", "after": "榜上，", "source": "git:bc19257"}
 {"start": 855.35, "pos": 0, "before": "", "from": "冰氣", "to": "兵器", "after": "榜上幾個", "source": "git:bc19257"}
 {"start": 868.89, "pos": 0, "before": "", "from": "Parentier", "to": "Palantir", "after": "其實才二", "source": "git:bc19257"}
+{"start": 1151.15, "pos": 6, "before": "直接去查", "from": "show", "to": "short", "after": " int", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講空單餘額，術語為 short interest（放空部位），「show」是同音誤聽。"}
 {"start": 1564.53, "pos": 4, "before": "比方說像", "from": "Paliton", "to": "Peloton", "after": ",", "source": "git:bc19257"}
 {"start": 1565.51, "pos": 0, "before": "", "from": "Paliton", "to": "Peloton", "after": "就代表他", "source": "git:bc19257"}
 {"start": 1607.45, "pos": 3, "before": "哇找到", "from": "童文成", "to": "同溫層", "after": "，", "source": "git:bc19257"}
+{"start": 1708.95, "pos": 4, "before": "然後後來", "from": "", "to": "那個什麼，不是中華，是", "after": "台灣大哥", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句且避重複"}
 {"start": 1729.25, "pos": 6, "before": "說玩那個", "from": "七八玉", "to": "騎馬與", "after": "砍殺什麼", "source": "llm:qwen/qwen3.8-27b", "note": "七八玉→騎馬與 (term)"}
 {"start": 1863.56, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號第一次", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1873.42, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有執", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -45,6 +50,7 @@
 {"start": 2069.62, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "五星吹捧", "source": "git:bc19257"}
 {"start": 2071.12, "pos": 2, "before": "他說", "from": "Aida", "to": "癌大", "after": "你好，", "source": "git:bc19257"}
 {"start": 2102.42, "pos": 6, "before": "他說謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
+{"start": 2316.2, "pos": 0, "before": "", "from": "", "to": "神奇的好像每次都是選舉前，", "after": "不管是台", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「神奇的好像每次都是選舉前」，現行逐字稿漏掉此句。"}
 {"start": 2376.38, "pos": 0, "before": "", "from": "盧", "to": "蘆", "after": "洲龍翔啊", "source": "git:bc19257"}
 {"start": 2392.82, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大上級的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2401.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

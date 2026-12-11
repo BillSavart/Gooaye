@@ -12,8 +12,10 @@
 {"start": 470.12, "pos": 29, "before": "去衝擊到", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
 {"start": 474.88, "pos": 2, "before": "就是", "from": "Paliton", "to": "Peloton", "after": "還是有他", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
 {"start": 480.04, "pos": 6, "before": "看到這個", "from": "Paliton", "to": "Peloton", "after": "直接先往", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton→Peloton"}
+{"start": 497.74, "pos": 6, "before": "該是動畫", "from": "在家", "to": "再加", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "在家應為再加"}
 {"start": 556.6, "pos": 8, "before": "灣的這個", "from": "小犬", "to": "犬小", "after": "病毒的數", "source": "git:bc19257"}
 {"start": 560.38, "pos": 9, "before": "是英文叫", "from": "power virus", "to": "Parvovirus", "after": ",", "source": "git:bc19257"}
+{"start": 1081.13, "pos": 8, "before": "根本是老", "from": "姑", "to": "古", "after": "板的觀念", "source": "dual_asr:breeze25+qwen4+audit", "note": "「老古板」為正確詞彙，「姑」為同音誤字。"}
 {"start": 1235.65, "pos": 6, "before": "會被川普", "from": "黏", "to": "輾", "after": "過去，", "source": "git:bc19257"}
 {"start": 1269.31, "pos": 0, "before": "", "from": "UN Black", "to": "You ain't black", "after": ",", "source": "git:bc19257"}
 {"start": 1433.58, "pos": 7, "before": "一家叫做", "from": "金興", "to": "晶心", "after": "科653", "source": "qwen:qwen/qwen3.8-27b", "note": "金興科→晶心科"}
@@ -22,6 +24,7 @@
 {"start": 1458.7, "pos": 0, "before": "", "from": "金興", "to": "晶心", "after": "科這家公", "source": "qwen:qwen/qwen3.8-27b", "note": "金興科→晶心科"}
 {"start": 1465.82, "pos": 10, "before": "15個是", "from": "金興", "to": "晶心", "after": "科的，", "source": "qwen:qwen/qwen3.8-27b", "note": "金興科→晶心科"}
 {"start": 1476.92, "pos": 0, "before": "", "from": "金興", "to": "晶心", "after": "科英文叫", "source": "qwen:qwen/qwen3.8-27b", "note": "金興科→晶心科"}
+{"start": 1503.14, "pos": 1, "before": "那", "from": "", "to": "RISC-V這邊", "after": "就先聊這", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫清楚辨識出「risk five 這邊」（RISC-V），這是從前一個話題轉到 ARM/孫正義主題的過渡語句，現行逐字稿漏掉了。"}
 {"start": 1663.68, "pos": 6, "before": "什麼叫做", "from": "Risk", "to": "RISC", "after": ",", "source": "git:bc19257"}
 {"start": 1670.6, "pos": 1, "before": "跟", "from": "RiskFi", "to": "RISC-V", "after": "的差別是", "source": "git:bc19257"}
 {"start": 1694.3, "pos": 0, "before": "", "from": "Risk", "to": "RISC", "after": "是什麼，", "source": "git:bc19257"}
@@ -34,6 +37,7 @@
 {"start": 2142.8, "pos": 4, "before": "那你後面", "from": "掛", "to": "括", "after": "號提到說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2328.32, "pos": 4, "before": "他說關於", "from": "闊魚", "to": "蛞蝓", "after": "和蝸牛，", "source": "qwen:qwen/qwen3.8-27b", "note": "闊魚→蛞蝓"}
 {"start": 2332.73, "pos": 6, "before": "主委分享", "from": "闊魚", "to": "蛞蝓", "after": "和蝸牛的", "source": "git:bc19257"}
+{"start": 2350.11, "pos": 0, "before": "", "from": "他說", "to": "幹", "after": "有一次又", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示為「幹有一次」，非「他說有一次」。"}
 {"start": 2352.51, "pos": 7, "before": "邊有一隻", "from": "闊魚", "to": "蛞蝓", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "闊魚→蛞蝓"}
 {"start": 2353.85, "pos": 6, "before": "我不喜歡", "from": "闊魚", "to": "蛞蝓", "after": "，", "source": "git:bc19257"}
 {"start": 2356.91, "pos": 2, "before": "但是", "from": "闊魚", "to": "蛞蝓", "after": "沒有讓我", "source": "git:bc19257"}

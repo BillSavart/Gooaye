@@ -5,7 +5,9 @@
 {"start": 36.5, "pos": 13, "before": "支架配件", "from": "信流頓", "to": "犀牛盾", "after": "固架系列", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 109.82, "pos": 58, "before": "是來自於", "from": "Adnaval", "to": "Naval Ravikant", "after": "，這個A", "source": "git:bc19257"}
 {"start": 109.82, "pos": 75, "before": "t，這個", "from": "Adnaval", "to": "Naval Ravikant", "after": "他是一個", "source": "git:bc19257"}
+{"start": 138.26, "pos": 14, "before": "怎麼樣在", "from": "Web Free", "to": "Web3", "after": "裡面賺錢", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「Web3」，「Web Free」為誤聽"}
 {"start": 332.24, "pos": 26, "before": "r上面，", "from": "Soul", "to": "搜", "after": " AOC", "source": "git:bc19257"}
+{"start": 395.64, "pos": 8, "before": "一群跑去", "from": "飯骨化", "to": "梵谷畫", "after": "潑番茄湯", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為梵谷畫非凡爾賽"}
 {"start": 659.19, "pos": 5, "before": "覺得就是", "from": "哲哲", "to": "嘖嘖", "after": "，他幫你", "source": "llm:qwen/qwen3.8-27b", "note": "哲哲→嘖嘖 (company)"}
 {"start": 664.19, "pos": 16, "before": "最後面，", "from": "哲哲", "to": "嘖嘖", "after": "都可以賺", "source": "llm:qwen/qwen3.8-27b", "note": "哲哲→嘖嘖 (company)"}
 {"start": 667.43, "pos": 0, "before": "", "from": "哲哲", "to": "嘖嘖", "after": "就是一個", "source": "llm:qwen/qwen3.8-27b", "note": "哲哲→嘖嘖 (company)"}
@@ -14,6 +16,8 @@
 {"start": 961.67, "pos": 7, "before": "他會賣掉", "from": "BRD", "to": "BYD", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}
 {"start": 1399.52, "pos": 8, "before": "是因為像", "from": "Neville", "to": "Naval Ravikant", "after": "講的，", "source": "git:bc19257"}
 {"start": 1560.0, "pos": 2, "before": "它是", "from": "Permission", "to": "Permissionless", "after": " Lev", "source": "git:bc19257"}
+{"start": 1867.09, "pos": 35, "before": "red ", "from": "cup", "to": "calendar", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「cup」為幻覺，上下文與後文均在談行事曆（calendar），對照聽寫亦為 calendar。"}
+{"start": 2036.17, "pos": 2, "before": "其實", "from": "乾脆", "to": "幹你娘", "after": "就是在你", "source": "dual_asr:breeze25+qwen4+audit", "note": "「乾脆」語意不通，對照聽寫為「幹你娘」，符合主持人口吻與上下文語境。"}
 {"start": 2180.03, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 2195.89, "pos": 6, "before": "是會想問", "from": "海", "to": "癌", "after": "大，", "source": "git:bc19257"}
 {"start": 2259.73, "pos": 6, "before": "llo ", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
@@ -41,5 +45,7 @@
 {"start": 2614.07, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2623.49, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2624.21, "pos": 2, "before": "讚嘆", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2706.39, "pos": 9, "before": "堆人了，", "from": "", "to": "會變這樣子，所以像Podcast節目我如果要跟", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並去後段重複"}
 {"start": 2795.97, "pos": 8, "before": "成為這個", "from": "骨牌", "to": "股癌 ", "after": "2.0,", "source": "git:bc19257"}
 {"start": 2801.99, "pos": 13, "before": "找什麼好", "from": "位", "to": "味", "after": "小姐，", "source": "git:bc19257"}
+{"start": 2885.47, "pos": 0, "before": "", "from": "他的", "to": "那個", "after": "都是一個", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「它那個都是一個很隨機的」，語意上「那個」比「他的」更合理。"}

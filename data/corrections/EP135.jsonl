@@ -4,6 +4,9 @@
 {"start": 250.04, "pos": 27, "before": "庫存證明", "from": "瞭", "to": "了", "after": "，我賣掉", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 350.05, "pos": 5, "before": "們可能連", "from": "勝負", "to": "審核", "after": "責任也不", "source": "git:bc19257"}
 {"start": 383.95, "pos": 41, "before": "全部都是", "from": "1.3億", "to": "1.31%", "after": "，最佳條", "source": "git:bc19257"}
+{"start": 407.23, "pos": 28, "before": "非常非常", "from": "難", "to": "的累", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「難」語意不通，對照聽寫為「累」，上下文指配合第一家銀行會被搞得很累，語意更合理。"}
+{"start": 436.17, "pos": 14, "before": "你可以去", "from": "檢思", "to": "撿屍", "after": "的話，你", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在談買房撿便宜，Breeze 聽寫為「撿屍」，語意吻合。"}
+{"start": 454.21, "pos": 15, "before": "很多，就", "from": "不然", "to": "包含", "after": "說你可以", "source": "dual_asr:breeze25+qwen4+audit", "note": "口癖包含說非不能說"}
 {"start": 749.86, "pos": 25, "before": "話，像旺", "from": "虹", "to": "宏", "after": "現在出來", "source": "git:bc19257"}
 {"start": 830.58, "pos": 0, "before": "", "from": "或是說每個族群最後面都是走出一個很好的結果。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 844.77, "pos": 7, "before": "前在投資", "from": "星耀", "to": "新藥", "after": "公司的時", "source": "llm:qwen/qwen3.8-27b", "note": "星耀公司→新藥公司 (term)"}
@@ -16,6 +19,7 @@
 {"start": 1730.06, "pos": 12, "before": "的小白報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1753.16, "pos": 2, "before": "還請", "from": "AIDA", "to": "癌大", "after": "開示指教", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 1759.18, "pos": 6, "before": "D最後祝", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1878.22, "pos": 4, "before": "閒錢就沒", "from": "了", "to": "問題", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文強調不是借錢投資就沒問題，對照聽寫明確為「沒問題」而非「沒了」。"}
 {"start": 1887.76, "pos": 8, "before": "人去放空", "from": "付綁", "to": "富邦", "after": "VIX,", "source": "qwen:qwen/qwen3.8-27b", "note": "付綁→富邦"}
 {"start": 1958.91, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1959.71, "pos": 9, "before": "就是等待", "from": "古來", "to": "股癌", "after": "的星期上", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
@@ -26,5 +30,8 @@
 {"start": 2147.95, "pos": 2, "before": "碳化", "from": "系", "to": "矽", "after": "氮化加，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
 {"start": 2153.57, "pos": 6, "before": "像是這個", "from": "SIGWEFER", "to": "SiC wafer", "after": "啊，", "source": "git:bc19257"}
 {"start": 2158.99, "pos": 3, "before": "比方說", "from": "JN ON SIC", "to": "GaN on SiC", "after": "之類的，", "source": "git:bc19257"}
+{"start": 2186.29, "pos": 0, "before": "", "from": "", "to": "大概可能到三年四年會可以進入到可以非常", "after": "廣泛的商", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏聽了中間一大段語句，對照聽寫還原完整內容"}
 {"start": 2199.69, "pos": 2, "before": "用在", "from": "攝", "to": "射", "after": "頻，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 2235.99, "pos": 1, "before": "那", "from": "Kree", "to": "Cree", "after": "這檔公司", "source": "git:bc19257"}
+{"start": 2379.49, "pos": 0, "before": "", "from": "我都", "to": "你不可能談環保人權或什麼有的", "after": "沒有雞巴", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並去下句重複"}
+{"start": 2517.79, "pos": 0, "before": "", "from": "老闆", "to": "包含", "after": "說香港的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「老闆說」語意不通且與上下文無關；對照聽寫為「包含說」，符合句意（帶動整個包含說香港的IPO或科技股的一個風潮）。"}

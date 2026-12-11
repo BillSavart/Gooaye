@@ -3,8 +3,11 @@
 {"start": 294.45, "pos": 36, "before": "戶，就是", "from": "復國的", "to": "富果", "after": "證券戶，", "source": "git:bc19257"}
 {"start": 294.45, "pos": 40, "before": "富果證券", "from": "", "to": "帳", "after": "戶，所以", "source": "git:bc19257"}
 {"start": 457.61, "pos": 54, "before": "部分是在", "from": "新", "to": "興", "after": "櫃裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
+{"start": 478.13, "pos": 6, "before": "至你還要", "from": "晚", "to": "玩", "after": "一點人性", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「玩一點人性」，語意為要會玩人性才能操作生技股。"}
 {"start": 523.11, "pos": 3, "before": "就是生", "from": "衣", "to": "醫", "after": "股其實沒", "source": "git:bc19257"}
 {"start": 530.65, "pos": 6, "before": "有一個中", "from": "玉", "to": "裕", "after": "", "source": "git:bc19257"}
+{"start": 1325.14, "pos": 7, "before": "一個貧窮", "from": "縣", "to": "線", "after": "之下", "source": "dual_asr:breeze25+qwen4+audit", "note": "語境為貧窮線（poverty line），「縣」為同音誤聽"}
+{"start": 1690.4, "pos": 35, "before": "的是什麼", "from": "ccc", "to": "誰誰誰", "after": "操弄的", "source": "dual_asr:breeze25+qwen4+audit", "note": "誰誰誰且免重複前段"}
 {"start": 1818.66, "pos": 2, "before": "但是", "from": "複果", "to": "富果證券帳戶", "after": "他是可以", "source": "git:bc19257"}
 {"start": 1818.66, "pos": 36, "before": "山旗下的", "from": "複果", "to": "富果證券帳戶", "after": "賬戶", "source": "git:bc19257"}
 {"start": 1818.66, "pos": 42, "before": "證券帳戶", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -13,6 +16,7 @@
 {"start": 1860.9, "pos": 12, "before": "標想知道", "from": "挨", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2088.97, "pos": 5, "before": "我會避開", "from": "受", "to": "壽", "after": "險", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2173.02, "pos": 15, "before": "樂活大叔", "from": "失聲", "to": "施昇", "after": "輝005", "source": "git:bc19257"}
+{"start": 2225.03, "pos": 4, "before": "那如果這", "from": "頓", "to": "個人", "after": "真的是必", "source": "dual_asr:breeze25+qwen4+audit", "note": "「這頓」為明顯聽錯，對照聽寫與上下文語意均為「這個人」（指某種技術指標操作法門），修正。"}
 {"start": 2425.13, "pos": 3, "before": "將請問", "from": "Ritz", "to": "REITs", "after": "的看法", "source": "git:bc19257"}
 {"start": 2427.23, "pos": 1, "before": "那", "from": "Ritz", "to": "REITs", "after": "就是RE", "source": "git:bc19257"}
 {"start": 2440.25, "pos": 1, "before": "那", "from": "Ritz", "to": "REITs", "after": "的標的", "source": "git:bc19257"}

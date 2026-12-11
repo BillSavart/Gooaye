@@ -21,6 +21,8 @@
 {"start": 1506.87, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "不會限制", "source": "git:bc19257"}
 {"start": 1525.35, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "說的沒錯", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1534.69, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大真的很", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 1544.13, "pos": 0, "before": "", "from": "這", "to": "他幹真", "after": "是吹上天", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原髒話與句尾了"}
+{"start": 1544.13, "pos": 7, "before": "是吹上天", "from": "的", "to": "了", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原髒話與句尾了"}
 {"start": 1564.69, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大的忠實", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 1573.15, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "大對於一", "source": "git:bc19257"}
 {"start": 1585.72, "pos": 0, "before": "", "from": "產", "to": "散", "after": "戶持股的", "source": "git:bc19257"}

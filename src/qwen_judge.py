@@ -57,7 +57,7 @@ from src.corrections import episode_key, load_edits
 from src.mine_rules import _PAREN_RE, QUEUE_DIR, Corpus, _is_word_char, content, expansions, is_content_edit
 
 DEFAULT_URL = os.environ.get("LMSTUDIO_URL", "http://localhost:1234/v1")
-DEFAULT_MODEL = "qwen/qwen3.8-27b"
+DEFAULT_MODEL = "qwen4-35b-a3b"
 LEFT_CONTEXT = 90
 RIGHT_CONTEXT = 60
 EDGE = 4

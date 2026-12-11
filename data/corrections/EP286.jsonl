@@ -8,6 +8,8 @@
 {"start": 296.62, "pos": 15, "before": "這種西方", "from": "債", "to": "派", "after": "的思維，", "source": "git:bc19257"}
 {"start": 300.9, "pos": 6, "before": "那種開放", "from": "債", "to": "派", "after": "都是這樣", "source": "git:bc19257"}
 {"start": 302.16, "pos": 2, "before": "清零", "from": "債", "to": "派", "after": "就是比較", "source": "git:bc19257"}
+{"start": 517.34, "pos": 16, "before": "說你停手", "from": "下", "to": "這樣", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「停手下」為誤聽，對照聽寫與語意皆為「停手這樣」。"}
+{"start": 543.12, "pos": 7, "before": "部分像是", "from": "馬斯克", "to": " Mark Zuckerberg", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 Mark Zuckerberg；且上下文「被中國趕出來的」「他才會講實話」與 Zuckerberg 批評北京的語境吻合，馬斯克（Elon Mus"}
 {"start": 723.98, "pos": 8, "before": "聽我們講", "from": "Invidia", "to": "NVIDIA", "after": "預告財報", "source": "git:bc19257"}
 {"start": 728.38, "pos": 3, "before": "不可能", "from": "回答", "to": "輝達", "after": "這樣子A", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 840.0, "pos": 10, "before": "要還是以", "from": "稱", "to": "成", "after": "機整機市", "source": "git:bc19257"}
@@ -25,16 +27,22 @@
 {"start": 1117.49, "pos": 5, "before": "有128", "from": "成數", "to": " 層", "after": "以上的N", "source": "git:bc19257"}
 {"start": 1133.59, "pos": 14, "before": "去封殺你", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1233.53, "pos": 6, "before": "能就在講", "from": "臺", "to": "台", "after": "積金南京", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1467.49, "pos": 13, "before": "的一個主", "from": "權", "to": "旋律", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「主權」語意不通，對照聽寫為「主旋律」，且上下文 discussing 未來趨勢主題，完全吻合。"}
 {"start": 1475.43, "pos": 4, "before": "像是什麼", "from": "硬", "to": "應", "after": "材，", "source": "qwen:qwen/qwen3.8-27b", "note": "硬材→應材"}
 {"start": 1541.75, "pos": 2, "before": "想跟", "from": "海", "to": "癌", "after": "大分享一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1593.32, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "我這樣先", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1595.18, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有經歷過", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1741.39, "pos": 4, "before": "最神奇的", "from": "LabGG", "to": "LoveGG", "after": "指標，", "source": "git:bc19257"}
 {"start": 1820.88, "pos": 3, "before": "那就像", "from": "Nove G", "to": "LoveGG", "after": "這種收入", "source": "git:bc19257"}
+{"start": 2055.38, "pos": 0, "before": "", "from": "他", "to": "香香", "after": "的樂天啦", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「香香的」而非「他的」，語意為推薦香香的啦啦隊影片。"}
 {"start": 2165.57, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "現在的市", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2167.41, "pos": 3, "before": "尤其是", "from": "銳性", "to": "瑞信", "after": "危機，", "source": "git:bc19257"}
 {"start": 2172.59, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會將多單", "source": "git:bc19257"}
 {"start": 2174.69, "pos": 5, "before": "另外想問", "from": "AIDA", "to": "癌大", "after": "相信主力", "source": "git:bc19257"}
+{"start": 2410.21, "pos": 1, "before": "我", "from": "抄", "to": "超", "after": "黑人問號", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我超黑人問號」，現行漏聽「超」。"}
+{"start": 2413.27, "pos": 0, "before": "", "from": "", "to": "想請癌大在這人生的", "after": "重要十字", "source": "dual_asr:breeze25+qwen4+audit", "note": "補想請癌大修路口"}
+{"start": 2413.27, "pos": 13, "before": "重要十字", "from": "入", "to": "路", "after": "口幫忙開", "source": "dual_asr:breeze25+qwen4+audit", "note": "補想請癌大修路口"}
+{"start": 2414.89, "pos": 2, "before": "謝謝", "from": "I,", "to": "癌大，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "保留句末逗號"}
 {"start": 2503.82, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "可愛，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2534.26, "pos": 11, "before": "請教關於", "from": "知哀", "to": "職涯", "after": "選擇的建", "source": "git:bc19257"}
 {"start": 2590.92, "pos": 2, "before": "網路", "from": "馬", "to": "碼", "after": "農多三倍", "source": "git:bc19257"}

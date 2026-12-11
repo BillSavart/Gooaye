@@ -33,6 +33,7 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.error
 import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
@@ -72,7 +73,7 @@ from src.qwen_correct import (
     phonetic_similarity,
     strip_cjk_affixes,
 )
-from src.qwen_judge import DEFAULT_MODEL, DEFAULT_URL, core_bounds, load_hints, load_report_tickers, read_rows
+from src.qwen_judge import DEFAULT_MODEL, DEFAULT_URL, HINTS, core_bounds, load_hints, load_report_tickers, read_rows
 from src.transcribe import _atomic_write_text, preload_nvidia_cuda_libs
 
 BREEZE_DIR = QUEUE_DIR / "breeze_asr"
@@ -691,41 +692,95 @@ def _select_hints(text: str, hints: dict[str, str], limit: int = MAX_HINTS_IN_PR
     return out
 
 
+def _trim_breeze_for_prompt(
+    breeze_segs: Sequence[dict[str, Any]],
+    edit_segs: Sequence[dict[str, Any]],
+    max_chars: int = 1000,
+) -> list[dict[str, Any]]:
+    """Keep Breeze segments overlapping the editable window and cap extraneous margin text."""
+    if not breeze_segs:
+        return []
+    if edit_segs:
+        e_lo = float(edit_segs[0]["start"]) - 0.5
+        e_hi = float(edit_segs[-1].get("end", edit_segs[-1]["start"])) + 0.5
+        tight = [s for s in breeze_segs if float(s["end"]) >= e_lo and float(s["start"]) <= e_hi]
+        segs = tight or list(breeze_segs)
+    else:
+        segs = list(breeze_segs)
+
+    total = sum(len(s.get("text", "")) for s in segs)
+    if total <= max_chars or not edit_segs:
+        return segs
+
+    # Trim only extraneous leading/trailing margin of first/last Breeze segments by timestamp ratio
+    e_lo = float(edit_segs[0]["start"])
+    e_hi = float(edit_segs[-1].get("end", edit_segs[-1]["start"]))
+    out: list[dict[str, Any]] = []
+    for idx, s in enumerate(segs):
+        txt = s.get("text", "")
+        st, en = float(s["start"]), float(s["end"])
+        dur = max(0.1, en - st)
+        if idx == 0 and st < e_lo - 2.0 and len(txt) > 120:
+            frac = max(0.0, min(0.85, (e_lo - 2.0 - st) / dur))
+            cut = int(len(txt) * frac)
+            txt = "…" + txt[cut:]
+        if idx == len(segs) - 1 and en > e_hi + 2.0 and len(txt) > 120:
+            frac = max(0.15, min(1.0, (e_hi + 2.0 - st) / dur))
+            cut = int(len(txt) * frac)
+            txt = txt[:cut] + "…"
+        out.append({"start": st, "end": en, "text": txt})
+
+    # Hard cap fallback if still over budget
+    budget = max_chars
+    capped: list[dict[str, Any]] = []
+    for s in out:
+        if budget <= 0:
+            break
+        txt = s["text"]
+        if len(txt) > budget:
+            txt = txt[:budget] + "…"
+        capped.append({**s, "text": txt})
+        budget -= len(txt)
+    return capped
+
+
 def build_arbitration_prompt(chunk: dict[str, Any], hints: dict[str, str]) -> str:
     """Build side-by-side Model A vs Model B prompt for Qwen arbitration."""
     parts = [f"集數：{chunk['ep']}" + (f"（{chunk['date']}）" if chunk.get("date") else "")]
     if chunk.get("tickers"):
         parts.append("本集報告提及標的：" + "、".join(chunk["tickers"][:MAX_TICKERS_IN_PROMPT]))
 
-    combined_text = " ".join(
-        [s["text"] for s in chunk.get("editable_segments", [])]
-        + [s["text"] for s in chunk.get("breeze_segments", [])]
-    )
+    edit_segs = chunk.get("editable_segments", [])
+    breeze_segs = _trim_breeze_for_prompt(chunk.get("breeze_segments", []), edit_segs)
+
+    combined_text = " ".join([s["text"] for s in edit_segs] + [s["text"] for s in breeze_segs])
     prompt_hints = _select_hints(combined_text, hints, limit=MAX_HINTS_IN_PROMPT)
     if prompt_hints:
         parts.append("詞彙提示：\n" + "\n".join(f"- {k}：{v}" for k, v in prompt_hints))
 
     if chunk.get("ctx_before"):
-        parts.append(
-            "[前文（僅供理解上下文，不可修改）]\n"
-            + "\n".join(f"[{s['start']:.2f}] {s['text']}" for s in chunk["ctx_before"])
-        )
+        ctx_b_lines = [f"[{s['start']:.2f}] {s['text']}" for s in chunk["ctx_before"]]
+        ctx_b_txt = "\n".join(ctx_b_lines)
+        if len(ctx_b_txt) > 300:
+            ctx_b_txt = "…" + ctx_b_txt[-300:]
+        parts.append("[前文（僅供理解上下文，不可修改）]\n" + ctx_b_txt)
 
     parts.append(
         "[現行逐字稿 (Whisper large-v3) — 僅此區段可修改]\n"
-        + "\n".join(f"[{s['start']:.2f}] {s['text']}" for s in chunk["editable_segments"])
+        + "\n".join(f"[{s['start']:.2f}] {s['text']}" for s in edit_segs)
     )
 
     parts.append(
         "[對照聽寫 (Breeze-ASR-25 台灣口音模型) — 僅供參考比對語音真相，勿照抄錯字]\n"
-        + "\n".join(f"[{s['start']:.2f}-{s['end']:.2f}] {s['text']}" for s in chunk.get("breeze_segments", []))
+        + "\n".join(f"[{s['start']:.2f}-{s['end']:.2f}] {s['text']}" for s in breeze_segs)
     )
 
     if chunk.get("ctx_after"):
-        parts.append(
-            "[後文（僅供理解上下文，不可修改）]\n"
-            + "\n".join(f"[{s['start']:.2f}] {s['text']}" for s in chunk["ctx_after"])
-        )
+        ctx_a_lines = [f"[{s['start']:.2f}] {s['text']}" for s in chunk["ctx_after"]]
+        ctx_a_txt = "\n".join(ctx_a_lines)
+        if len(ctx_a_txt) > 240:
+            ctx_a_txt = ctx_a_txt[:240] + "…"
+        parts.append("[後文（僅供理解上下文，不可修改）]\n" + ctx_a_txt)
 
     parts.append("請先在 check 簡述判斷（50字內），再於 edits 列出應修正項目；若現行逐字稿已正確或無把握，回傳 edits: []。")
     return "\n\n".join(parts)
@@ -747,7 +802,7 @@ def _call_lmstudio_arbitrate(
     body = {
         "model": model,
         "temperature": temperature,
-        "max_tokens": 768,
+        "max_tokens": 1024,
         "reasoning_effort": "none",
         "messages": [
             {"role": "system", "content": ARBITRATION_SYSTEM},
@@ -763,8 +818,12 @@ def _call_lmstudio_arbitrate(
         json.dumps(body).encode("utf-8"),
         {"Content-Type": "application/json"},
     )
-    with urllib.request.urlopen(request, timeout=timeout) as response:
-        payload = json.load(response)
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            payload = json.load(response)
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="ignore")[:240]
+        raise RuntimeError(f"HTTP {exc.code}: {detail or exc.reason}") from exc
     content = payload["choices"][0]["message"]["content"]
     parsed = json.loads(content)
     edits = parsed.get("edits")
@@ -913,6 +972,25 @@ def validate_dual_asr_edits(
     return accepted, rejected
 
 
+def _call_lmstudio_with_retry(
+    prompt: str,
+    url: str = DEFAULT_URL,
+    model: str = DEFAULT_MODEL,
+    temperature: float = PASS1_TEMP,
+    attempts: int = 3,
+) -> tuple[str, list[dict[str, Any]]]:
+    last: Exception | None = None
+    for attempt in range(max(1, attempts)):
+        try:
+            return _call_lmstudio_arbitrate(prompt, url=url, model=model, temperature=temperature)
+        except Exception as exc:
+            last = exc
+            if attempt + 1 < attempts:
+                time.sleep(3 * (attempt + 1))
+    assert last is not None
+    raise last
+
+
 def arbitrate_chunk(
     chunk: dict[str, Any],
     hints: dict[str, str],
@@ -924,10 +1002,10 @@ def arbitrate_chunk(
     prompt = build_arbitration_prompt(chunk, hints)
     t0 = time.time()
     try:
-        check1, raw1 = _call_lmstudio_arbitrate(prompt, url=url, model=model, temperature=PASS1_TEMP)
+        check1, raw1 = _call_lmstudio_with_retry(prompt, url=url, model=model, temperature=PASS1_TEMP)
         acc1, rej1 = validate_dual_asr_edits(raw1, chunk)
         if confirm and acc1:
-            _, raw2 = _call_lmstudio_arbitrate(prompt, url=url, model=model, temperature=PASS2_TEMP)
+            _, raw2 = _call_lmstudio_with_retry(prompt, url=url, model=model, temperature=PASS2_TEMP)
             acc2, _ = validate_dual_asr_edits(raw2, chunk)
             keys2 = {_dual_edit_key(e) for e in acc2}
             for e in acc1:
@@ -966,6 +1044,7 @@ def run_arbitrate(
     workers: int = 2,
     limit: int = 0,
     dry_run: bool = False,
+    hints_path: Path | None = None,
 ) -> None:
     """Resumably arbitrate all Dual-ASR disagreement chunks with local Qwen."""
     chunks = [json.loads(line) for line in diffs_path.read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -974,19 +1053,23 @@ def run_arbitrate(
     if limit > 0:
         todo = todo[:limit]
 
-    print(f"Dual-ASR arbitrate: total={len(chunks)}, already_done={len(done_ids)}, todo={len(todo)}")
+    print(f"Dual-ASR arbitrate: total={len(chunks)}, already_done={len(done_ids)}, todo={len(todo)}", flush=True)
     if dry_run or not todo:
         return
 
-    hints = load_hints()
+    resolved_hints = hints_path if hints_path is not None else (QUEUE_DIR / HINTS)
+    hints = load_hints(resolved_hints) if resolved_hints.is_file() else {}
     out_path.parent.mkdir(parents=True, exist_ok=True)
     lock = threading.Lock()
     completed = 0
     total_edits = 0
+    total_agreed = 0
+    total_errors = 0
     t_start = time.time()
+    pool = ThreadPoolExecutor(max_workers=max(1, workers))
 
-    with out_path.open("a", encoding="utf-8") as fh:
-        with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+    try:
+        with out_path.open("a", encoding="utf-8", newline="\n") as fh:
             pending = {}
             it = iter(todo)
             for _ in range(min(len(todo), max(1, workers) * 2)):
@@ -994,7 +1077,7 @@ def run_arbitrate(
                 if c is not None:
                     pending[pool.submit(arbitrate_chunk, c, hints, url, model, confirm)] = c
             while pending:
-                done_futs, _ = wait(pending, return_when=FIRST_COMPLETED)
+                done_futs, _ = wait(pending, timeout=0.5, return_when=FIRST_COMPLETED)
                 for fut in done_futs:
                     pending.pop(fut)
                     res = fut.result()
@@ -1002,18 +1085,54 @@ def run_arbitrate(
                         fh.write(json.dumps(res, ensure_ascii=False) + "\n")
                         fh.flush()
                         completed += 1
-                        total_edits += len(res.get("edits", []))
+                        if res.get("error"):
+                            total_errors += 1
+                            if total_errors <= 3:
+                                print(f"  ! error on {res['id']}: {res['error']}", file=sys.stderr, flush=True)
+                        else:
+                            eds = res.get("edits", [])
+                            total_edits += len(eds)
+                            total_agreed += sum(1 for e in eds if e.get("agreed") is True)
                         if completed % 10 == 0 or completed == len(todo):
                             rate = completed / max(0.01, time.time() - t_start)
                             eta = (len(todo) - completed) / max(1e-6, rate) / 60.0
                             print(
-                                f"  [{completed}/{len(todo)}] edits={total_edits} "
-                                f"({rate:.2f} chunks/s, ETA={eta:.1f}m)",
+                                f"  [{completed}/{len(todo)}] edits={total_edits} agreed={total_agreed} "
+                                f"errs={total_errors} ({rate:.2f} chunks/s, ETA={eta:.1f}m)",
                                 flush=True,
                             )
                     nxt = next(it, None)
                     if nxt is not None:
                         pending[pool.submit(arbitrate_chunk, nxt, hints, url, model, confirm)] = nxt
+    except KeyboardInterrupt:
+        print(
+            f"\nInterrupted after {completed}/{len(todo)} chunks (progress saved). Re-run to resume.",
+            flush=True,
+        )
+        pool.shutdown(wait=False, cancel_futures=True)
+        os._exit(130)
+    else:
+        pool.shutdown(wait=True)
+
+
+def report_dual_asr(arbitrated_path: Path = ARBITRATED_FILE) -> dict[str, int]:
+    """Summarize Dual-ASR arbitration results."""
+    latest: dict[str, dict[str, Any]] = {}
+    errors = 0
+    for row in read_rows(arbitrated_path):
+        if row.get("error"):
+            errors += 1
+        else:
+            latest[row["id"]] = row
+    edits = [e for r in latest.values() for e in r.get("edits", [])]
+    rejected = [e for r in latest.values() for e in r.get("rejected", [])]
+    agreed = sum(1 for e in edits if e.get("agreed") is True)
+    backed = sum(1 for e in edits if e.get("breeze_backed") is True)
+    print(f"Dual-ASR report ({arbitrated_path}): chunks_done={len(latest)}, errors={errors}")
+    print(f"  edits={len(edits)} (agreed={agreed}, breeze_backed={backed}) | rejected={len(rejected)}")
+    if rejected:
+        print("  rejected reasons:", dict(Counter(e.get("reject_reason", "unknown") for e in rejected)))
+    return {"chunks": len(latest), "errors": errors, "edits": len(edits), "agreed": agreed}
 
 
 # ---------------------------------------------------------------------------
@@ -1081,6 +1200,7 @@ def apply_dual_asr(
             new_edits = record_change(
                 edits, s, new_text, source=f"dual_asr:breeze25+{model}", note=e.get("reason", "")
             )
+            s["text"] = new_text
             ep_added += len(new_edits)
             stats["applied"] += 1
         if write and ep_added:
@@ -1127,6 +1247,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     p_ar.add_argument("--limit", type=int, default=0)
     p_ar.add_argument("--dry-run", action="store_true")
 
+    p_rp = sub.add_parser("report", help="Summarize Dual-ASR arbitration results")
+    p_rp.add_argument("--out", type=Path, default=ARBITRATED_FILE)
+
     p_ap = sub.add_parser("apply", help="Write reviewed Dual-ASR arbitration edits into overlays")
     p_ap.add_argument("--write", action="store_true")
     p_ap.add_argument("--agreed-only", action="store_true")
@@ -1164,6 +1287,9 @@ def main(argv: Sequence[str] | None = None) -> int:
             limit=args.limit,
             dry_run=args.dry_run,
         )
+        return 0
+    if args.cmd == "report":
+        report_dual_asr(arbitrated_path=args.out)
         return 0
     if args.cmd == "apply":
         apply_dual_asr(write=args.write, agreed_only=args.agreed_only)

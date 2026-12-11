@@ -1,4 +1,7 @@
 {"start": 538.34, "pos": 58, "before": "數，那對", "from": "VO", "to": "VOO", "after": ",IVV", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
+{"start": 538.34, "pos": 0, "before": "", "from": "那", "to": "你在台灣", "after": "一定就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「你在臺灣」，現行逐字稿漏聽。"}
+{"start": 538.34, "pos": 95, "before": "能就是對", "from": "格", "to": "個", "after": "納斯達克", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音為「對個納斯達克」，非「格納斯達克」。"}
+{"start": 598.34, "pos": 36, "before": "他們的對", "from": "仗", "to": "帳", "after": "單的時候", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音為「對帳單」（交易對帳單），ASR誤聽為同音的「對仗單」。"}
 {"start": 700.58, "pos": 4, "before": "是我也會", "from": "向他釀牙", "to": "像他那樣押", "after": "，", "source": "git:bc19257"}
 {"start": 769.95, "pos": 2, "before": "就像", "from": "奶", "to": "奈", "after": "哥，", "source": "git:bc19257"}
 {"start": 770.57, "pos": 3, "before": "你就變", "from": "奶", "to": "奈", "after": "哥，", "source": "git:bc19257"}
@@ -11,15 +14,20 @@
 {"start": 1454.75, "pos": 12, "before": "能是遇到", "from": "平", "to": "蘋", "after": "概股的下", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1480.56, "pos": 13, "before": "自己的對", "from": "賬", "to": "帳", "after": "單裡面，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1488.16, "pos": 8, "before": "在你的對", "from": "賬", "to": "帳", "after": "單裡面找", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1665.04, "pos": 0, "before": "", "from": "也有一個", "to": "當然你可以從他們身上學到東西可是我真的覺得那是 ", "after": "for ", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏聽了「當然你可以從他們身上學到東西可是我真的覺得那是」以及「也有一個」為幻覺，對照聽寫可確認完整語句。"}
+{"start": 1665.04, "pos": 32, "before": "show", "from": "", "to": " ", "after": "的成分比", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏聽了「當然你可以從他們身上學到東西可是我真的覺得那是」以及「也有一個」為幻覺，對照聽寫可確認完整語句。"}
 {"start": 1693.72, "pos": 8, "before": "台積電的", "from": "布", "to": "部位", "after": "，", "source": "git:bc19257"}
 {"start": 1694.94, "pos": 17, "before": "台積電的", "from": "布", "to": "部位", "after": "，", "source": "git:bc19257"}
 {"start": 1704.14, "pos": 11, "before": "台積電的", "from": "布", "to": "部位", "after": "也加大，", "source": "git:bc19257"}
 {"start": 1711.02, "pos": 10, "before": "美國的大", "from": "全職", "to": "權值", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1731.56, "pos": 5, "before": "是說一些", "from": "攝", "to": "射", "after": "頻元件相", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1751.3, "pos": 5, "before": "台灣最大", "from": "全職過", "to": "權值股", "after": "，", "source": "git:bc19257"}
+{"start": 1756.48, "pos": 9, "before": "不要打手", "from": "牆", "to": "槍", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「打手牆」非詞彙，對照聽寫為「打手槍」，語境為新年第一天不要打手槍，合理。"}
+{"start": 1758.24, "pos": 11, "before": "五星吹到", "from": "初祥", "to": "出翔", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "網路用語為出翔非出響"}
 {"start": 1761.14, "pos": 0, "before": "", "from": "果然", "to": "股癌", "after": "大大新年", "source": "git:bc19257"}
 {"start": 1785.94, "pos": 3, "before": "那想問", "from": "果然", "to": "股癌", "after": "大大是否", "source": "git:bc19257"}
 {"start": 1871.68, "pos": 2, "before": "好像", "from": "平", "to": "蘋", "after": "概股就很", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
+{"start": 1909.31, "pos": 5, "before": "天不知道", "from": "屁屁", "to": "PTT", "after": "裡面那個", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為PTT裡面非批評文"}
 {"start": 1954.79, "pos": 1, "before": "大", "from": "全職", "to": "權值", "after": "在貢獻環", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2018.9, "pos": 9, "before": "y140", "from": "迭蘭", "to": "跌爛", "after": "還是更好", "source": "llm:qwen/qwen3.8-27b", "note": "迭蘭→跌爛 (term); 跟滿→跟買 (term)"}
 {"start": 2018.9, "pos": 16, "before": "是更好跟", "from": "滿", "to": "買", "after": "成本21", "source": "llm:qwen/qwen3.8-27b", "note": "迭蘭→跌爛 (term); 跟滿→跟買 (term)"}

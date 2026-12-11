@@ -6,6 +6,7 @@
 {"start": 229.77, "pos": 0, "before": "", "from": "Belbert", "to": "Bill Burr", "after": "就曾經在", "source": "git:bc19257"}
 {"start": 261.67, "pos": 2, "before": "你生", "from": "弟弟回臺", "to": "第幾胎", "after": "了", "source": "llm:qwen/qwen3.8-27b", "note": "生弟弟回臺→生第幾胎 (term)"}
 {"start": 307.03, "pos": 8, "before": "幫他們出", "from": "軌", "to": "櫃", "after": "", "source": "git:bc19257"}
+{"start": 384.94, "pos": 4, "before": "很多時候", "from": "講", "to": "是這樣", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「講」語意不通，對照聽寫為「是這樣」，前後文語義一致。"}
 {"start": 459.71, "pos": 7, "before": "要比如說", "from": "事實", "to": "適時", "after": "減碼", "source": "git:bc19257"}
 {"start": 586.84, "pos": 8, "before": "不會引發", "from": "零", "to": "連", "after": "鎖效應", "source": "git:bc19257"}
 {"start": 884.4, "pos": 7, "before": "很多人去", "from": "許", "to": "噓", "after": "他", "source": "git:bc19257"}
@@ -14,7 +15,9 @@
 {"start": 1062.58, "pos": 13, "before": "義的社會", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1099.82, "pos": 2, "before": "相信", "from": "Hallmark", "to": "Howard Marks", "after": "這樣的說", "source": "git:bc19257"}
 {"start": 1103.44, "pos": 2, "before": "無節", "from": "超市", "to": "操式", "after": "的做法", "source": "git:bc19257"}
+{"start": 1233.55, "pos": 3, "before": "要不要", "from": "冷", "to": "忍", "after": "痛殺出你", "source": "dual_asr:breeze25+qwen4+audit", "note": "冷痛冷凍均為忍痛誤聽"}
 {"start": 1235.35, "pos": 9, "before": "TI就是", "from": "吸的", "to": "西德州", "after": "原油又大", "source": "git:bc19257"}
 {"start": 1244.61, "pos": 8, "before": "果持有到", "from": "焦哥", "to": "交割", "after": "的話", "source": "git:bc19257"}
 {"start": 1301.8, "pos": 12, "before": "認識台中", "from": "margarobie", "to": "Margot Robbie", "after": "", "source": "git:bc19257"}
+{"start": 1491.07, "pos": 2, "before": "這個", "from": "基礎", "to": "居住", "after": "正義我之", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論房價與稅制，「居住正義」為正確用語；對照聽寫亦為「居住正義」。"}
 {"start": 1596.87, "pos": 1, "before": "多", "from": "於", "to": "益 ", "after": "950", "source": "git:bc19257"}

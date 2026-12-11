@@ -1,12 +1,15 @@
 {"start": 0.0, "pos": 28, "before": "one ", "from": "追作", "to": "椎座", "after": "工學贊助", "source": "git:bc19257"}
 {"start": 58.0, "pos": 18, "before": "要輸入 ", "from": "GOAYE", "to": "GOOAYE", "after": " 就現折", "source": "review", "note": "tier1c: promo code"}
 {"start": 63.34, "pos": 13, "before": "，輸入 ", "from": "GOAYE666", "to": "GOOAYE666", "after": " 就現折", "source": "review", "note": "tier1c: promo code"}
+{"start": 425.5, "pos": 0, "before": "", "from": "", "to": "只能夠說相對，因為那個勝率", "after": "可能我猜", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「只能夠說相對因為那個勝率」，現行稿漏句。"}
 {"start": 653.78, "pos": 13, "before": "個月前瑞", "from": "玉", "to": "昱", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱; 瑞玉，→瑞昱，"}
 {"start": 660.42, "pos": 4, "before": "那時候瑞", "from": "玉", "to": "昱", "after": "的現貨價", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
 {"start": 919.01, "pos": 6, "before": "能就會去", "from": "臺子", "to": "台指", "after": "期這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 922.59, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期這邊就", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1436.09, "pos": 12, "before": "麼原油正", "from": "惡", "to": "二", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1533.33, "pos": 8, "before": "什麼大成", "from": "剛", "to": "鋼", "after": "發一個重", "source": "qwen:qwen/qwen3.8-27b", "note": "大成剛→大成鋼"}
+{"start": 1567.23, "pos": 0, "before": "", "from": "我", "to": "不知道", "after": "為什麼避", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「不知道為什麼避險會避這麼大」，現行逐字稿漏了「不知道」、且「比」應為「避」（避險的避），前後文語意一致。"}
+{"start": 1567.23, "pos": 9, "before": "麼避險會", "from": "比", "to": "避", "after": "這麼大，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「不知道為什麼避險會避這麼大」，現行逐字稿漏了「不知道」、且「比」應為「避」（避險的避），前後文語意一致。"}
 {"start": 1582.77, "pos": 5, "before": "是對家是", "from": "佳", "to": "嘉", "after": "能可，", "source": "git:bc19257"}
 {"start": 1713.41, "pos": 3, "before": "或者說", "from": "加南", "to": "嘉能", "after": "可，", "source": "git:bc19257"}
 {"start": 1829.01, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
@@ -19,7 +22,11 @@
 {"start": 1958.33, "pos": 7, "before": "問題想問", "from": "挨", "to": "癌", "after": "大業配的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1965.13, "pos": 2, "before": "如果", "from": "挨", "to": "癌", "after": "大業配清", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1969.91, "pos": 4, "before": "那最後做", "from": "挨", "to": "癌", "after": "大全家又", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2026.82, "pos": 3, "before": "好，那", "from": "大家", "to": "咪納桑", "after": "我們就來", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽日語「みなさん」（咪納桑）及口語「這個」，對照聽寫可確認原音。"}
+{"start": 2026.82, "pos": 11, "before": "們就來祝", "from": "", "to": "這個", "after": "凱西3月", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽日語「みなさん」（咪納桑）及口語「這個」，對照聽寫可確認原音。"}
+{"start": 2189.52, "pos": 0, "before": "", "from": "你", "to": "癌大您", "after": "好，", "source": "dual_asr:breeze25+qwen4+audit", "note": "正阿一大為癌大"}
 {"start": 2236.2, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "怎麼看這", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2237.66, "pos": 3, "before": "最後祝", "from": "AIDA", "to": "癌大", "after": "一家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2467.72, "pos": 7, "before": "一開始就", "from": "GI", "to": "舉例來", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「GI說」為語音辨識錯誤，對照聽寫明確顯示原音為「舉例來說」。"}
 {"start": 2553.08, "pos": 3, "before": "我愛死", "from": "愛", "to": "癌", "after": "大的市場", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2667.96, "pos": 2, "before": "懇請", "from": "Ida", "to": "癌大", "after": "解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

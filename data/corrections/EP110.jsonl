@@ -1,7 +1,12 @@
+{"start": 508.29, "pos": 6, "before": "是有一個", "from": "扣", "to": "call", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「扣」是 call 的誤聽，此處討論選擇權術語，對照聽寫確認為 call。"}
+{"start": 509.55, "pos": 7, "before": "個人賣你", "from": "扣", "to": "call", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「扣」應為 call。"}
+{"start": 730.67, "pos": 9, "before": "沒有聽股", "from": "外", "to": "癌", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「股外」為本節目名稱誤讀，應為「股癌」。"}
 {"start": 847.43, "pos": 2, "before": "這個", "from": "肇事", "to": "造市", "after": "商他必須", "source": "git:bc19257"}
 {"start": 854.05, "pos": 11, "before": "又逼這個", "from": "肇事", "to": "造市", "after": "商去買股", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 1016.97, "pos": 9, "before": "選擇權的", "from": "Code", "to": "Call", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1068.83, "pos": 3, "before": "我就是", "from": "乾", "to": "幹他", "after": "媽不小心", "source": "dual_asr:breeze25+qwen4+audit", "note": "「乾媽」為明顯聽錯，對照聽寫與上下文（髒話比喻）均指向「幹他媽」。"}
 {"start": 1087.13, "pos": 0, "before": "", "from": "肇事", "to": "造市", "after": "商呢他們", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
+{"start": 1142.77, "pos": 3, "before": "就叫做", "from": "高馬修", "to": " gamma short", "after": " squ", "source": "dual_asr:breeze25+qwen4+audit", "note": "雙聽寫皆有short音"}
 {"start": 1144.15, "pos": 11, "before": "權的這些", "from": "肇事", "to": "造市", "after": "商。", "source": "git:bc19257"}
 {"start": 1163.51, "pos": 3, "before": "就現在", "from": "GMV", "to": "GME ", "after": "事件。", "source": "git:bc19257"}
 {"start": 1207.89, "pos": 15, "before": "ry他的", "from": "Cyan", "to": "Scion", "after": "。", "source": "git:bc19257"}
@@ -26,11 +31,20 @@
 {"start": 1987.23, "pos": 1, "before": "對", "from": "AIDA", "to": "癌大", "after": "請問之前", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2043.03, "pos": 4, "before": "像什麼世", "from": "新", "to": "芯-", "after": "KY就是", "source": "git:bc19257"}
 {"start": 2092.93, "pos": 7, "before": "聽就愛上", "from": "愛", "to": "癌", "after": "大的小菜", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2105.81, "pos": 0, "before": "", "from": "就是", "to": "真的", "after": "蠻多人就", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並加標點"}
+{"start": 2105.81, "pos": 10, "before": "是私訊我", "from": "。", "to": "，覺得我可能還要去檢查，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並加標點"}
 {"start": 2112.33, "pos": 8, "before": "想要請教", "from": "愛", "to": "癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2228.21, "pos": 0, "before": "", "from": "古", "to": "股", "after": "癌大家好", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2245.39, "pos": 13, "before": "了一年的", "from": "古", "to": "股", "after": "癌。", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2257.91, "pos": 2, "before": "你聽", "from": "古", "to": "股", "after": "癌節目不", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2298.31, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大主委五", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2298.31, "pos": 9, "before": "委五星推", "from": "", "to": "，", "after": "讓我每週", "source": "dual_asr:breeze25+qwen4+audit", "note": "勿改吳欣並修耳妊娠"}
+{"start": 2298.31, "pos": 18, "before": "三六都耳", "from": "認成", "to": "妊娠", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "勿改吳欣並修耳妊娠"}
 {"start": 2305.55, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大關於分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2309.45, "pos": 3, "before": "然後都", "from": "長", "to": "漲", "after": "得很開心", "source": "dual_asr:breeze25+qwen4+audit", "note": "語境為綠能股進場價差，「漲」才是股價上漲；「長得」為同音誤聽。"}
+{"start": 2310.35, "pos": 7, "before": "幾天突然", "from": "看了", "to": "砍回來", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「砍回來」，且後文緊接「如果再繼續砍的話」，語意完全吻合；「看了」明顯誤聽。"}
 {"start": 2341.01, "pos": 6, "before": "什麼時候", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
+{"start": 2392.69, "pos": 4, "before": "到什麼%", "from": "", "to": "數", "after": "我要出三", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「數」，Breeze 聽寫為「part 數」即「%數」，語意更完整。"}
 {"start": 2404.83, "pos": 2, "before": "但是", "from": "秋口", "to": "Choco", "after": "的紅包袋", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2407.39, "pos": 1, "before": "對", "from": "", "to": "，", "after": "我就知道", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音應為像你這種的"}
+{"start": 2407.39, "pos": 9, "before": "道一定有", "from": "下年週", "to": "像你這種的", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音應為像你這種的"}

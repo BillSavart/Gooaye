@@ -5,10 +5,13 @@
 {"start": 992.19, "pos": 5, "before": "地生產的", "from": "BRD", "to": "BYD", "after": "跟小鵬", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}
 {"start": 994.61, "pos": 2, "before": "還是", "from": "未", "to": "蔚", "after": "來嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
 {"start": 1312.65, "pos": 10, "before": "在特斯拉", "from": "里", "to": "裡", "after": "面工作的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1682.29, "pos": 2, "before": "我跟", "from": "南海", "to": "男友", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「男友」，且後文[1690.39]出現「肥宅男友」可交叉驗證。"}
+{"start": 1704.77, "pos": 8, "before": "訓練我去", "from": "課", "to": "客", "after": "語演講", "source": "dual_asr:breeze25+qwen4+audit", "note": "「課語」為「客語」（Hakka）之誤聽，前後文談論客語演講比賽，對照聽寫亦確認。"}
 {"start": 1712.71, "pos": 0, "before": "", "from": "然後要一直笑", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1779.65, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大果然是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1782.47, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大能不能", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1924.71, "pos": 4, "before": "然後中間", "from": "賬", "to": "帳", "after": "面經歷過", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2308.87, "pos": 0, "before": "", "from": "那種很", "to": "我們投入一堆研究經費，研究一個看起來沒", "after": "屌用的東", "source": "dual_asr:breeze25+qwen4+audit", "note": "修正沒那種很屌用語病"}
 {"start": 2342.99, "pos": 3, "before": "不如請", "from": "來", "to": "癌", "after": "大家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2374.93, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2471.85, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積加發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -25,6 +28,8 @@
 {"start": 2594.91, "pos": 5, "before": "順便請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2599.99, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2600.85, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大的挨友", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2748.01, "pos": 0, "before": "", "from": "大年老", "to": "癌大你好，", "after": "第一次留", "source": "dual_asr:breeze25+qwen4+audit", "note": "大年老讓你有皆癌大你好"}
+{"start": 2763.77, "pos": 5, "before": "吉也成為", "from": "iPhone的", "to": "癌粉了", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為癌粉了並刪下段重複"}
 {"start": 2769.11, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2777.27, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2777.99, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

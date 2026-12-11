@@ -1,3 +1,5 @@
+{"start": 105.99, "pos": 0, "before": "", "from": "首到", "to": "手刀", "after": "購買，你", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為手刀購買"}
+{"start": 148.47, "pos": 16, "before": "，去逛個", "from": "山", "to": "三", "after": "創啊，帶", "source": "dual_asr:breeze25+qwen4+audit", "note": "「山創」為誤聽，原音應為台北「三創」（三創數位生活園區），對照聽寫明確標註為「三創」。"}
 {"start": 560.04, "pos": 0, "before": "", "from": "鴿", "to": "鷹", "after": "派就是比", "source": "git:bc19257"}
 {"start": 1009.14, "pos": 15, "before": "是太透明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1222.82, "pos": 2, "before": "這個", "from": "通波", "to": "銅箔", "after": "基板相關", "source": "qwen:qwen/qwen3.8-27b", "note": "通波基板→銅箔基板"}
@@ -13,6 +15,7 @@
 {"start": 1674.83, "pos": 13, "before": "10張天", "from": "玉", "to": "鈺", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "天玉→天鈺"}
 {"start": 1678.87, "pos": 10, "before": "買下3張", "from": "四星", "to": "世芯", "after": "的隔天，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1695.63, "pos": 9, "before": "0萬買了", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
+{"start": 1741.25, "pos": 5, "before": "有紐約新", "from": "一", "to": "醫", "after": "革命，", "source": "dual_asr:breeze25+qwen4+audit", "note": "劇名紐約新醫革命"}
 {"start": 1768.03, "pos": 8, "before": "你遇到世", "from": "新", "to": "芯", "after": "這樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 1770.19, "pos": 1, "before": "世", "from": "新", "to": "芯", "after": "就是遇到", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}
 {"start": 1774.19, "pos": 3, "before": "導致世", "from": "新", "to": "芯", "after": "的大客戶", "source": "qwen:qwen/qwen3.8-27b", "note": "世新→世芯"}

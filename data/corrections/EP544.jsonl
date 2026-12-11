@@ -1,4 +1,5 @@
 {"start": 47.92, "pos": 23, "before": "器下殺三", "from": "氣", "to": "七", "after": "折，不到", "source": "llm:qwen/qwen3.8-27b", "note": "三氣折→三七折 (term)"}
+{"start": 111.1, "pos": 6, "before": "要去求知", "from": "，求知", "to": "、求教", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「想要去求知求教」，現行逐字稿誤將「求教」聽為第二個「求知」。"}
 {"start": 171.2, "pos": 1, "before": "那", "from": "打抗", "to": "Dot-com ", "after": "泡沫跟現", "source": "git:a4277a0"}
 {"start": 184.64, "pos": 10, "before": "的估值跟", "from": "打抗", "to": "達康", "after": "泡沫那時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 258.24, "pos": 0, "before": "", "from": "馬爾圖的木子", "to": "媽的，to the moon", "after": "", "source": "git:a4277a0"}
@@ -6,6 +7,7 @@
 {"start": 548.97, "pos": 7, "before": "面使用的", "from": "HPM", "to": "HBM", "after": "", "source": "git:a4277a0"}
 {"start": 620.53, "pos": 2, "before": "讓它", "from": "reg", "to": "RAG", "after": "之後", "source": "git:a4277a0"}
 {"start": 638.89, "pos": 4, "before": "現在在網", "from": "絡", "to": "路", "after": "上的討論", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 733.07, "pos": 0, "before": "", "from": "據他", "to": "舉例來", "after": "說", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「舉例來說」，語音相近但「據他說」語意不通；上下文是作者在舉例說明 Palantir 的商業模式，非引述他人。"}
 {"start": 733.63, "pos": 5, "before": "大家都對", "from": "Panthea", "to": "Palantir", "after": "", "source": "git:a4277a0"}
 {"start": 762.43, "pos": 4, "before": "就是去網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 769.45, "pos": 3, "before": "你要有", "from": "治", "to": "資", "after": "安的考量", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
@@ -13,6 +15,7 @@
 {"start": 941.09, "pos": 0, "before": "", "from": "微", "to": "威", "after": "強電還是", "source": "git:a4277a0"}
 {"start": 1092.79, "pos": 1, "before": "跟", "from": "IR", "to": "HR ", "after": "使用的模", "source": "git:a4277a0"}
 {"start": 1182.59, "pos": 1, "before": "像", "from": "Pantier", "to": "Palantir", "after": "", "source": "git:a4277a0"}
+{"start": 1380.11, "pos": 0, "before": "", "from": "貴", "to": "櫃", "after": "買大概是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「貴買」應為「櫃買」（櫃買中心），對照聽寫與上下文一致。"}
 {"start": 1457.29, "pos": 8, "before": "他後面的", "from": "asset", "to": "ASIC ", "after": "佈局一樣", "source": "git:a4277a0"}
 {"start": 1762.57, "pos": 3, "before": "就金像", "from": "店", "to": "電", "after": "", "source": "git:a4277a0"}
 {"start": 1763.21, "pos": 4, "before": "然後金像", "from": "店", "to": "電", "after": "就是往下", "source": "git:a4277a0"}
@@ -34,5 +37,7 @@
 {"start": 2360.38, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號單到處", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2480.98, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號選我正", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2525.72, "pos": 5, "before": "管是一些", "from": "HAI", "to": "AI", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "HAI→AI (term)"}
+{"start": 2574.69, "pos": 0, "before": "", "from": "Mel底蟹", "to": "Melody 謝", "after": "您好", "source": "dual_asr:breeze25+qwen4+audit", "note": "留言者自報姓名，「Mel底蟹」明顯為 Whisper 聽錯，對照聽寫「Melody 謝」可確認原音。"}
 {"start": 2941.0, "pos": 4, "before": "當然請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2943.94, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大之前有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3032.57, "pos": 3, "before": "可是不", "from": "忘", "to": "知道為", "after": "什麼", "source": "dual_asr:breeze25+qwen4+audit", "note": "「不忘什麼」為明顯誤聽，對照聽寫還原為「不知道為什麼」，與前後文語意完全吻合。"}

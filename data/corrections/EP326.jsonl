@@ -1,3 +1,15 @@
+{"start": 114.66, "pos": 25, "before": "很適合耍", "from": "風", "to": "廢", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為「找海島耍廢（放鬆）」，對照聽寫明確為「耍廢」"}
+{"start": 118.12, "pos": 34, "before": "帶著小孩", "from": "", "to": "一", "after": "起來這邊", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫有「來」字，現行漏字"}
+{"start": 118.12, "pos": 48, "before": "是說因為", "from": "廉價", "to": "連假", "after": "外加他的", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文談連假期間出遊，對照聽寫為「連假」"}
+{"start": 118.12, "pos": 79, "before": "我最討厭", "from": "廉價", "to": "連假", "after": "的一個點", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，語意為「連假」"}
+{"start": 118.12, "pos": 102, "before": "幹話，對", "from": "廉價", "to": "連假", "after": "大家都放", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，語意為「連假」"}
+{"start": 148.24, "pos": 0, "before": "", "from": "", "to": "那來到這個地方呢，", "after": "我覺得好", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「那來到這個地方呢」及句尾語助詞「喔」，現行逐字稿漏聽。"}
+{"start": 148.24, "pos": 24, "before": "有好無聊", "from": "", "to": "喔", "after": "，真的是", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「那來到這個地方呢」及句尾語助詞「喔」，現行逐字稿漏聽。"}
+{"start": 208.71, "pos": 171, "before": "我本來在", "from": "Xperia定", "to": "Expedia訂", "after": "的時候，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為訂機票，Expedia是旅遊訂房平台；「Xperia」是新力手機品牌，明顯誤聽。對照聽寫亦標記為Expedia。"}
+{"start": 208.71, "pos": 64, "before": "看，幹你", "from": "啊", "to": "娘", "after": "，真的是", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為幹你娘非幹娘"}
+{"start": 331.46, "pos": 32, "before": "前去印尼", "from": "巴釐", "to": "峇裡", "after": "島求婚的", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為峇里島非裡"}
+{"start": 458.34, "pos": 1, "before": "那", "from": "人家", "to": "你現在", "after": "可能也會", "source": "dual_asr:breeze25+qwen4+audit", "note": "「人家」語意不通，對照聽寫「你現在」指 listeners 在收聽時聽到背景聲音，前後文吻合。"}
+{"start": 543.48, "pos": 13, "before": "子在那邊", "from": "過去游", "to": "跟我一起遊", "after": "泳，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為游泳非遊泳"}
 {"start": 959.16, "pos": 5, "before": "其實本來", "from": "匯", "to": "輝", "after": "達這家公", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
 {"start": 966.32, "pos": 13, "before": "的市佔率", "from": "匯", "to": "輝", "after": "達應該是", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
 {"start": 971.3, "pos": 9, "before": "今天是以", "from": "AGE", "to": "Edge", "after": "為角度來", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
@@ -5,14 +17,22 @@
 {"start": 977.88, "pos": 24, "before": "子，因為", "from": "AGE", "to": "Edge", "after": " com", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1011.7, "pos": 40, "before": "透過這些", "from": "AGE", "to": "Edge", "after": " com", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1018.68, "pos": 12, "before": "需求，那", "from": "AGE", "to": "Edge", "after": " com", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
+{"start": 1038.48, "pos": 28, "before": "說，其實", "from": "沒幾", "to": "每集", "after": "講的東西", "source": "dual_asr:breeze25+qwen4+audit", "note": "「沒幾講」為「每集講」之誤聽；「那是」漏了「因為」。"}
+{"start": 1038.48, "pos": 46, "before": "膏，那是", "from": "", "to": "因為", "after": "我自己也", "source": "dual_asr:breeze25+qwen4+audit", "note": "「沒幾講」為「每集講」之誤聽；「那是」漏了「因為」。"}
 {"start": 1047.88, "pos": 23, "before": "東西，那", "from": "回答", "to": "輝達", "after": "已經算是", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1077.88, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "很明顯是", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1228.27, "pos": 0, "before": "", "from": "不", "to": "但是你", "after": "要說他在", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處為轉折句「但是你要說它」，現行逐字稿漏聽了「但是你要說」且代名詞有誤。"}
+{"start": 1228.27, "pos": 5, "before": "是你要說", "from": "他", "to": "它", "after": "在商業上", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處為轉折句「但是你要說它」，現行逐字稿漏聽了「但是你要說」且代名詞有誤。"}
+{"start": 1232.27, "pos": 0, "before": "", "from": "", "to": "他媽", "after": "太牽強了", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示「他媽」一詞，現行逐字稿漏聽此髒話。"}
 {"start": 1264.57, "pos": 24, "before": "ngs ", "from": "Code", "to": "Call", "after": "有點吹過", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1415.35, "pos": 0, "before": "", "from": "Quadcom", "to": "Qualcomm", "after": "的Sna", "source": "qwen:qwen/qwen3.8-27b", "note": "Quadcom→Qualcomm"}
 {"start": 1463.53, "pos": 9, "before": "果要去看", "from": "回答", "to": "輝達", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1465.65, "pos": 15, "before": "就是他的", "from": "Jackson", "to": "Jetson", "after": " Xav", "source": "git:bc19257"}
 {"start": 1502.61, "pos": 12, "before": "們看到的", "from": "微影，微影", "to": "緯穎，緯穎", "after": "因為接了", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1636.75, "pos": 25, "before": "孟恭，聽", "from": "古埃", "to": "股癌", "after": "德孟恭，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1643.53, "pos": 0, "before": "", "from": "新貴", "to": "興櫃", "after": "股票", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為興櫃非新櫃"}
+{"start": 1644.25, "pos": 6, "before": "間看到了", "from": "新語好", "to": "星宇", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去多餘好字銜接下段"}
+{"start": 1645.75, "pos": 4, "before": "航空基於", "from": "新語", "to": "星宇", "after": "的Log", "source": "dual_asr:breeze25+qwen4+audit", "note": "「新語」應為「星宇」。"}
 {"start": 1689.52, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好小", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1694.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號1小弟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1712.82, "pos": 20, "before": "報酬，請", "from": "愛", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -28,6 +48,15 @@
 {"start": 2311.61, "pos": 12, "before": "個基金，", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "qwen:qwen/qwen3.8-27b", "note": "Majoran→Magellan"}
 {"start": 2315.19, "pos": 0, "before": "", "from": "Majoran", "to": "Magellan", "after": " Fun", "source": "qwen:qwen/qwen3.8-27b", "note": "Majoran→Magellan"}
 {"start": 2447.4, "pos": 21, "before": "，諾亞，", "from": "秋口", "to": "Choco", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2513.62, "pos": 0, "before": "", "from": "不要聽", "to": "簽", "after": "任何東西", "source": "dual_asr:breeze25+qwen4+audit", "note": "防騙應為簽非牽"}
 {"start": 2573.62, "pos": 17, "before": "的，還請", "from": "挨", "to": "癌", "after": "大開示", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2782.09, "pos": 0, "before": "", "from": "所以我會深深", "to": "我又太認真", "after": "回答這個", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為我又太認真"}
+{"start": 2782.09, "pos": 7, "before": "認真回答", "from": "", "to": "你", "after": "這個問題", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為我又太認真"}
+{"start": 2783.25, "pos": 32, "before": "一到底是", "from": "居", "to": "狙", "after": "殺美元的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「居殺」應為「狙殺」（jū shā），對照聽寫一致。"}
+{"start": 2857.69, "pos": 2, "before": "政府", "from": "被", "to": "會不會", "after": "停擺，我", "source": "dual_asr:breeze25+qwen4+audit", "note": "「政府被停擺」為幻覺，對照聽寫與上下文應為「政府會不會停擺」；「都可以印」→「可以印」。"}
+{"start": 2857.69, "pos": 41, "before": "印多少他", "from": "都", "to": "就", "after": "可以印多", "source": "dual_asr:breeze25+qwen4+audit", "note": "「政府被停擺」為幻覺，對照聽寫與上下文應為「政府會不會停擺」；「都可以印」→「可以印」。"}
+{"start": 2863.39, "pos": 0, "before": "", "from": "他這", "to": "它真的", "after": "就是一個", "source": "dual_asr:breeze25+qwen4+audit", "note": "「他這就是」→「它真的就是」（指美元）；「這樣一日」→「朝一日」。"}
+{"start": 2863.39, "pos": 18, "before": "非今天有", "from": "這樣", "to": "朝", "after": "一日，大", "source": "dual_asr:breeze25+qwen4+audit", "note": "「他這就是」→「它真的就是」（指美元）；「這樣一日」→「朝一日」。"}
+{"start": 2869.87, "pos": 9, "before": "可以繼續", "from": "拷", "to": "靠", "after": "這一招", "source": "dual_asr:breeze25+qwen4+audit", "note": "「拷」為幻覺，應為「靠」。"}
 {"start": 2934.49, "pos": 8, "before": "派大陸的", "from": "臺積", "to": "台籍", "after": "幹部，今", "source": "git:bc19257"}
 {"start": 3158.95, "pos": 2, "before": "遊戲", "from": "網", "to": "王", "after": "卡收集到", "source": "git:bc19257"}

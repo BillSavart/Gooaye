@@ -1,18 +1,28 @@
+{"start": 110.88, "pos": 0, "before": "", "from": "TOMORROW.", "to": "Tomorrow War.", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示原音為「tomorrow war」，現行逐字稿漏聽了 war。"}
 {"start": 141.16, "pos": 0, "before": "", "from": "那再來就是說他那個，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 225.6, "pos": 16, "before": "說什麼松", "from": "岡", "to": "崗", "after": "代理的電", "source": "qwen:qwen/qwen3.8-27b", "note": "松岡→松崗"}
+{"start": 459.28, "pos": 9, "before": "家推薦我", "from": "", "to": "才去看", "after": "的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「推薦我才去看」，現行漏聽「才去看」。"}
 {"start": 677.62, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 712.2, "pos": 2, "before": "這種", "from": "四字", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 755.54, "pos": 0, "before": "", "from": "骨牌", "to": "股癌", "after": "在講這個", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 787.42, "pos": 2, "before": "聽到", "from": "骨牌", "to": "股癌", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
+{"start": 804.14, "pos": 0, "before": "", "from": "我才一直去loop,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處無對應語句，屬幻覺重複行。"}
 {"start": 885.42, "pos": 6, "before": "人在討論", "from": "CrossTrade", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 890.5, "pos": 8, "before": "定要有牌", "from": "來", "to": "才可以", "after": "討論，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「才可以討論」，語意更合理"}
+{"start": 912.74, "pos": 9, "before": "沒有可能", "from": "大", "to": "打", "after": "贏大盤，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「打贏大盤」為口語慣用語，兩份逐字稿上下文一致。"}
+{"start": 916.64, "pos": 0, "before": "", "from": "", "to": "你", "after": "真的沒有", "source": "dual_asr:breeze25+qwen4+audit", "note": "「打贏」誤聽為「大贏」；對照聽寫確認有「真的」。"}
+{"start": 916.64, "pos": 7, "before": "沒有可能", "from": "大", "to": "打", "after": "贏大盤，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「打贏」誤聽為「大贏」；對照聽寫確認有「真的」。"}
 {"start": 924.96, "pos": 0, "before": "", "from": "005,", "to": "0050", "after": "", "source": "git:bc19257"}
 {"start": 925.34, "pos": 0, "before": "", "from": "006,", "to": "、", "after": "", "source": "git:bc19257"}
 {"start": 925.82, "pos": 0, "before": "", "from": "008", "to": "006208", "after": ",", "source": "git:bc19257"}
+{"start": 929.46, "pos": 0, "before": "", "from": "我", "to": "如果", "after": "說大盤的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「我说」與上下文語意不合；對照聽寫為「如果說」，且後文接「那其實這個就最適合」，語句通順。"}
 {"start": 1349.08, "pos": 20, "before": "差不多是", "from": "811", "to": "81", "after": ",000", "source": "git:bc19257"}
 {"start": 1353.06, "pos": 1, "before": "那", "from": "811", "to": "81", "after": ",000", "source": "git:bc19257"}
 {"start": 1442.3, "pos": 13, "before": "價格乘以", "from": "200期", "to": "270", "after": "，", "source": "git:bc19257"}
 {"start": 1442.3, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "放標的股", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1491.1, "pos": 2, "before": "股票", "from": "起", "to": "期", "after": "貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "股票起貨→股票期貨"}
+{"start": 1723.9, "pos": 6, "before": "ell在", "from": "旅", "to": "履", "after": "約價是7", "source": "dual_asr:breeze25+qwen4+audit", "note": "「旅約價」為「履約價」（strike price）之誤聽"}
+{"start": 1849.34, "pos": 0, "before": "", "from": "根據", "to": "可是就", "after": "想如果你", "source": "dual_asr:breeze25+qwen4+audit", "note": "「根據想」為幻覺，對照聽寫與上下文均為「可是就想」"}
 {"start": 1883.32, "pos": 3, "before": "像之前", "from": "GMV", "to": "GME", "after": " AMC", "source": "git:bc19257"}
 {"start": 2051.24, "pos": 11, "before": "跟GG對", "from": "坐", "to": "做", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "對坐→對做 (term)"}
 {"start": 2096.2, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家平平", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

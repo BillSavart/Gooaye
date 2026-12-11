@@ -1,5 +1,7 @@
 {"start": 26.38, "pos": 6, "before": "們主打的", "from": "ECNO", "to": "ACNO ", "after": "戰鬥品，", "source": "git:bc19257"}
 {"start": 26.38, "pos": 13, "before": "O 戰鬥", "from": "品", "to": "瓶", "after": "，控油又", "source": "git:bc19257"}
+{"start": 159.48, "pos": 10, "before": "來講，大", "from": "到", "to": "道", "after": "至簡，觀", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語「大道至簡」被誤聽為「大到至簡」。"}
+{"start": 163.44, "pos": 12, "before": "這些外交", "from": "問題", "to": "辭令", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文談說話方式，「外交辭令」才合理；「問題」為誤聽。"}
 {"start": 197.13, "pos": 6, "before": "當你想到", "from": "伯", "to": "波", "after": "克夏海社", "source": "qwen:qwen/qwen3.8-27b", "note": "伯克夏→波克夏"}
 {"start": 208.71, "pos": 13, "before": "負責的是", "from": "伯", "to": "波", "after": "克夏海社", "source": "qwen:qwen/qwen3.8-27b", "note": "伯克夏→波克夏"}
 {"start": 246.45, "pos": 8, "before": "說像過往", "from": "伯", "to": "波", "after": "克夏海社", "source": "qwen:qwen/qwen3.8-27b", "note": "伯克夏→波克夏"}
@@ -23,6 +25,8 @@
 {"start": 1386.47, "pos": 5, "before": "方說像是", "from": "帕裡哈伯提拉", "to": "Chamath Palihapitiya", "after": "也提到類", "source": "git:bc19257"}
 {"start": 1497.61, "pos": 0, "before": "", "from": "IGJEN", "to": "Ajit Jain", "after": "就直接講", "source": "git:bc19257"}
 {"start": 1832.26, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2079.58, "pos": 3, "before": "所以你", "from": "家", "to": "現在", "after": "在公園裡", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「所以你現在在公園裡面」，語意更合理（追問對方是否真的睡公園）。"}
+{"start": 2081.36, "pos": 2, "before": "那記", "from": "者", "to": "得", "after": "如果說天", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那記得如果說」，語意為提醒讀者記得，非「記者」。"}
 {"start": 2121.24, "pos": 4, "before": "就是大盤", "from": "四子", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四子型→市值型"}
 {"start": 2122.76, "pos": 16, "before": "SPY ", "from": "00500 6008", "to": "0050、006208", "after": ",", "source": "git:bc19257"}
 {"start": 2176.19, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我又來", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -33,6 +37,7 @@
 {"start": 2458.91, "pos": 7, "before": "神主牌去", "from": "愛", "to": "癌", "after": "大簽書會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2461.35, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大自從知", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2468.37, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大變成搞", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2473.71, "pos": 4, "before": "五星捧起", "from": "奶", "to": "來", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "去前段重複僅修來"}
 {"start": 2476.59, "pos": 6, "before": "美股是用", "from": "付", "to": "複", "after": "委託嗎，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2482.51, "pos": 8, "before": "設你要用", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2495.73, "pos": 0, "before": "", "from": "付", "to": "複", "after": "委託可能", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}

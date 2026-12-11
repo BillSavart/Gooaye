@@ -1,11 +1,16 @@
 {"start": 63.7, "pos": 10, "before": "的折扣碼", "from": "谷I", "to": "股癌", "after": "，就是谷", "source": "git:bc19257"}
 {"start": 63.7, "pos": 15, "before": "癌，就是", "from": "谷I", "to": "股癌", "after": "兩個字，", "source": "git:bc19257"}
+{"start": 235.8, "pos": 4, "before": "或是你就", "from": "假可以假", "to": "呷K呷", "after": "到他媽你", "source": "dual_asr:breeze25+qwen4+audit", "note": "修呷K一生包尿布及完了"}
+{"start": 235.8, "pos": 12, "before": "他媽你一", "from": "身爆", "to": "生包", "after": "尿布，你", "source": "dual_asr:breeze25+qwen4+audit", "note": "修呷K一生包尿布及完了"}
+{"start": 235.8, "pos": 19, "before": "布，你就", "from": "被打死", "to": "完", "after": "了。", "source": "dual_asr:breeze25+qwen4+audit", "note": "修呷K一生包尿布及完了"}
+{"start": 327.44, "pos": 1, "before": "我", "from": "自己是", "to": "們這種", "after": "被討厭的", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在談班級裡「被討厭的人」這個群體，對照聽寫為「我們這種被討厭的」，語意更通順且與後文銜接一致。"}
 {"start": 789.65, "pos": 5, "before": "天鵝不是", "from": "隻", "to": "只", "after": "會發生在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 806.59, "pos": 2, "before": "雷曼", "from": "石", "to": "事件", "after": "，", "source": "git:bc19257"}
 {"start": 807.53, "pos": 12, "before": "不是雷曼", "from": "石", "to": "事件", "after": "，", "source": "git:bc19257"}
 {"start": 916.19, "pos": 9, "before": "和黨拿下", "from": "遺願", "to": "議院", "after": "，", "source": "git:bc19257"}
 {"start": 926.33, "pos": 4, "before": "開始要去", "from": "彈劾", "to": "談和", "after": "，", "source": "git:bc19257"}
 {"start": 1167.61, "pos": 6, "before": "因為有烏", "from": "鴉", "to": "俄", "after": "戰爭的推", "source": "git:bc19257"}
+{"start": 1420.87, "pos": 7, "before": "要去抓美", "from": "齡中", "to": "林鐘", "after": "的四個階", "source": "dual_asr:breeze25+qwen4+audit", "note": "總經術語應為美林鐘"}
 {"start": 1428.39, "pos": 9, "before": "接類似達", "from": "裡", "to": "瑞", "after": "歐的歐元", "source": "git:bc19257"}
 {"start": 1428.39, "pos": 12, "before": "達瑞歐的", "from": "歐元，", "to": " All", "after": "", "source": "git:bc19257"}
 {"start": 1430.89, "pos": 0, "before": "", "from": "做", "to": "", "after": "Weat", "source": "git:bc19257"}

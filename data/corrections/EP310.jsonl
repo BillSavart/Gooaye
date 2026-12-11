@@ -1,16 +1,31 @@
+{"start": 237.91, "pos": 70, "before": "然後整天", "from": "跟他", "to": "開始", "after": "傳影片給", "source": "dual_asr:breeze25+qwen4+audit", "note": "去重複連接詞然後"}
+{"start": 251.19, "pos": 24, "before": "麼地方，", "from": "跟", "to": "你看", "after": "他輕鬆去", "source": "dual_asr:breeze25+qwen4+audit", "note": "「跟他」語意不通，對照聽寫為「你看他」，上下文在描述朋友示範揮棒動作。"}
+{"start": 298.05, "pos": 33, "before": "09班，", "from": "108啊", "to": "110班", "after": "，要不要", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「110班」，與「109班」連號合理"}
+{"start": 443.97, "pos": 31, "before": "窮了，我", "from": "這", "to": "之前一", "after": "段時間還", "source": "dual_asr:breeze25+qwen4+audit", "note": "『這段時間』應為『之前一段時間』；『老婆娘說』應為『老婆講說』。"}
+{"start": 443.97, "pos": 43, "before": "跟我老婆", "from": "娘", "to": "講", "after": "說，我絕", "source": "dual_asr:breeze25+qwen4+audit", "note": "『這段時間』應為『之前一段時間』；『老婆娘說』應為『老婆講說』。"}
+{"start": 462.27, "pos": 36, "before": "一件事情", "from": "", "to": "，幹", "after": "，我現在", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認此處有『幹』作為語氣詞。"}
+{"start": 462.27, "pos": 29, "before": "呢，我就", "from": "直接", "to": "仔細的", "after": "想一件事", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為『仔細的想』，非『直接想』。"}
+{"start": 462.27, "pos": 114, "before": "解到說，", "from": "早就", "to": "你知道，", "after": "每個人都", "source": "dual_asr:breeze25+qwen4+audit", "note": "『早就』為誤聽，對照聽寫為『你知道』。"}
+{"start": 495.38, "pos": 0, "before": "", "from": "", "to": "上研究所還在幫他修電腦，修了六、七年的電腦，", "after": "一個女朋", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏掉『上研究所還在幫他修電腦，修了六、七年的電腦』，對照聽寫可確認。"}
+{"start": 495.38, "pos": 224, "before": "的精力都", "from": "攢了，", "to": "砸", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "修砸字去後段重複"}
 {"start": 675.28, "pos": 19, "before": "是在昨天", "from": "Barence", "to": "Barron's", "after": "出了一個", "source": "git:bc19257"}
 {"start": 675.28, "pos": 158, "before": "就是說，", "from": "Barence", "to": "Barron's", "after": "是一個垃", "source": "git:bc19257"}
 {"start": 705.28, "pos": 212, "before": "rry ", "from": "Allison", "to": "Ellison", "after": "，紅杉，", "source": "git:bc19257"}
 {"start": 705.28, "pos": 223, "before": "，紅杉，", "from": "碧", "to": "幣", "after": "安什麼，", "source": "git:bc19257"}
+{"start": 832.5, "pos": 43, "before": "薛丁格的", "from": "毛", "to": "貓的", "after": "疊加太，", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為「薛丁格的貓的疊加態」，Whisper 誤聽為「毛疊加太」。對照聽寫明確標註「薛丁格的毛疊加態」，結合上下文（量子力學概念比喻馬斯克是否被 margin "}
+{"start": 832.5, "pos": 47, "before": "貓的疊加", "from": "太", "to": "態", "after": "，就他要", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為「薛丁格的貓的疊加態」，Whisper 誤聽為「毛疊加太」。對照聽寫明確標註「薛丁格的毛疊加態」，結合上下文（量子力學概念比喻馬斯克是否被 margin "}
 {"start": 847.6, "pos": 13, "before": "年的一個", "from": "10k slash a", "to": "10-K/A", "after": "報告上面", "source": "git:bc19257"}
 {"start": 1041.97, "pos": 173, "before": "道，但是", "from": "Baren's", "to": "Barron's", "after": "的報導也", "source": "git:bc19257"}
+{"start": 1071.97, "pos": 34, "before": "能要等到", "from": "波雲監督", "to": "撥雲見日", "after": "那天才知", "source": "dual_asr:breeze25+qwen4+audit", "note": "成語撥雲見日"}
 {"start": 1280.2, "pos": 8, "before": "像阿根廷", "from": "圖爾", "to": "、土耳其", "after": "，", "source": "git:bc19257"}
 {"start": 1431.42, "pos": 174, "before": "扛住一個", "from": "Hire", "to": "Higher", "after": " for", "source": "git:bc19257"}
 {"start": 1493.4, "pos": 233, "before": "是下一波", "from": "產", "to": "散", "after": "戶啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "產戶→散戶"}
 {"start": 1523.4, "pos": 45, "before": "新能源跟", "from": "離", "to": "鋰", "after": "電相關的", "source": "git:bc19257"}
+{"start": 1552.34, "pos": 6, "before": "上從本來", "from": "一開始就有很多的價值股", "to": "年初是萬口以上", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修幻覺去後段重複"}
 {"start": 1554.4, "pos": 133, "before": "然後搭配", "from": "00685", "to": "00685L", "after": "作為是一", "source": "git:bc19257"}
 {"start": 1554.4, "pos": 114, "before": "是放進去", "from": "臺子", "to": "台指", "after": "期裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1554.4, "pos": 125, "before": "下次使用", "from": "臺子", "to": "台指", "after": "期，然後", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1554.4, "pos": 121, "before": "裡面，我", "from": "下次", "to": "現在是", "after": "使用台指", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我現在是使用臺子期」，上下文在描述目前操作方式（放進台指期搭配00685L做保本配置），「下次」語意不通。"}
 {"start": 1588.72, "pos": 159, "before": "感覺，那", "from": "臺子", "to": "台指", "after": "期就是使", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1646.26, "pos": 13, "before": "ard的", "from": "植樹頭", "to": "指數投", "after": "，", "source": "git:bc19257"}
 {"start": 1649.44, "pos": 186, "before": "其實有些", "from": "植樹", "to": "指數", "after": "化投資做", "source": "git:bc19257"}
@@ -26,11 +41,14 @@
 {"start": 1925.54, "pos": 7, "before": "們的寶貝", "from": "忘", "to": "旺", "after": "來，謝謝", "source": "llm:qwen/qwen3.8-27b", "note": "忘來→旺來 (proper_noun)"}
 {"start": 1945.9, "pos": 28, "before": "光是想到", "from": "秋口", "to": "Choco", "after": "有一天會", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2008.91, "pos": 23, "before": "家有算過", "from": "秋口", "to": "Choco", "after": "一年的生", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2068.98, "pos": 15, "before": "有疫苗，", "from": "餵活", "to": "可不可以活，", "after": "可以，就", "source": "dual_asr:breeze25+qwen4+audit", "note": "補回漏刪的可以"}
 {"start": 2180.1, "pos": 24, "before": "就是說，", "from": "秋口", "to": "Choco", "after": "一年的生", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2188.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安安弟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2215.32, "pos": 12, "before": "個事實，", "from": "愛", "to": "癌", "after": "大對於這", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 愛大→癌大"}
 {"start": 2215.32, "pos": 33, "before": "法，想起", "from": "來", "to": "癌", "after": "大開意識", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 愛大→癌大"}
 {"start": 2215.32, "pos": 41, "before": "識，感謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 愛大→癌大"}
+{"start": 2312.35, "pos": 9, "before": "錢賺很多", "from": "", "to": "的", "after": "人", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「的人」，對照聽寫明確含此二字，且後文以「就是他真的是花費很多心力」承接主詞。"}
+{"start": 2408.55, "pos": 11, "before": "，林北開", "from": "", "to": "始", "after": "來接案", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「林北開始來接案」，現行逐字稿漏了「始」字。"}
 {"start": 2448.43, "pos": 15, "before": "次留言，", "from": "艾", "to": "癌", "after": "大，聽不", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2473.16, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大，你知", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2554.68, "pos": 23, "before": "，就問搭", "from": "C13棟", "to": "C-130", "after": "的時候有", "source": "git:bc19257"}

@@ -20,6 +20,7 @@
 {"start": 1090.87, "pos": 9, "before": "的就是信", "from": "華", "to": "驊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1093.19, "pos": 6, "before": "6669", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1094.61, "pos": 0, "before": "", "from": "微影", "to": "緯穎", "after": "是在做組", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1097.35, "pos": 5, "before": "能毛利是", "from": "不是騙不了，", "to": "偏", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"騙不了\"為幻覺/誤聽，對照聽寫為\"是偏\"，語意為「毛利是偏比較低的」，前後文完全吻合。"}
 {"start": 1098.89, "pos": 5, "before": "再來就是", "from": "普", "to": "譜", "after": "瑞是做P", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1102.07, "pos": 4, "before": "然後以及", "from": "佳", "to": "嘉", "after": "澤353", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 1111.23, "pos": 2, "before": "那信", "from": "華", "to": "驊", "after": "雖然他是", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
@@ -37,6 +38,7 @@
 {"start": 1472.17, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "git:bc19257"}
 {"start": 1506.29, "pos": 5, "before": "另外想問", "from": "海", "to": "癌", "after": "大是在何", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1515.13, "pos": 2, "before": "麻煩", "from": "海", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1596.99, "pos": 0, "before": "", "from": "有在我十大持股佔比比較大的，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "重複前段直接刪除"}
 {"start": 1721.93, "pos": 5, "before": "先想拜託", "from": "AIDA", "to": "癌大", "after": "幫忙宣導", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1747.27, "pos": 5, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": "幫俊宇祝", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 1849.85, "pos": 4, "before": "那先恭喜", "from": "艾", "to": "癌", "after": "大麗莎小", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -50,5 +52,6 @@
 {"start": 2154.68, "pos": 5, "before": "是你講的", "from": "找蟹", "to": "早洩", "after": "仔嘛，", "source": "git:bc19257"}
 {"start": 2157.48, "pos": 0, "before": "", "from": "找蟹", "to": "早洩", "after": "仔就是M", "source": "git:bc19257"}
 {"start": 2220.21, "pos": 1, "before": "買", "from": "88", "to": "BABA", "after": "套牢套到", "source": "git:bc19257"}
+{"start": 2231.63, "pos": 5, "before": "了一大堆", "from": "88", "to": "巴巴結果他媽的", "after": "也是套在", "source": "dual_asr:breeze25+qwen4+audit", "note": "「88」為 BABA（巴巴）誤聽；對照聽寫確認漏聽「結果他媽的」。"}
 {"start": 2312.99, "pos": 6, "before": "小菜雞報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2328.95, "pos": 4, "before": "直到聽了", "from": "挨", "to": "癌", "after": "大的節目", "source": "git:bc19257"}

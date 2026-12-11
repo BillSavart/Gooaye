@@ -2,12 +2,14 @@
 {"start": 255.42, "pos": 7, "before": "健身房裡", "from": "麵", "to": "面", "after": "人一樣多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 280.24, "pos": 7, "before": "3歲的小", "from": "扁山", "to": "癟三", "after": "，", "source": "git:bc19257"}
 {"start": 320.54, "pos": 2, "before": "他的", "from": "soul city", "to": "SolarCity", "after": ",", "source": "git:bc19257"}
+{"start": 790.68, "pos": 13, "before": "股的主流", "from": "任務", "to": "熱門", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "改熱門免重複題材"}
 {"start": 841.24, "pos": 0, "before": "", "from": "星星錦", "to": "欣興景", "after": "碩南電，", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 錦碩→景碩"}
 {"start": 859.54, "pos": 5, "before": "就會知道", "from": "星星錦", "to": "欣興景", "after": "碩南電，", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 錦碩→景碩"}
 {"start": 1133.88, "pos": 10, "before": "飆的這種", "from": "SARS", "to": "SaaS", "after": "的股票，", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 1218.42, "pos": 2, "before": "那連", "from": "PATRON", "to": "Pegatron", "after": "都不清楚", "source": "llm:qwen/qwen3.8-27b", "note": "PATRON→Pegatron (company)"}
 {"start": 1247.24, "pos": 2, "before": "像是", "from": "志", "to": "智", "after": "邦正文，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 1249.72, "pos": 1, "before": "那", "from": "志", "to": "智", "after": "邦還可以", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
+{"start": 1463.76, "pos": 8, "before": "ary ", "from": "C的", "to": "See the ", "after": "Futu", "source": "dual_asr:breeze25+qwen4+audit", "note": "團名Mary See the Future"}
 {"start": 1468.0, "pos": 0, "before": "", "from": "也知貝克", "to": "Tizzy Bac", "after": "，", "source": "git:bc19257"}
 {"start": 1475.2, "pos": 0, "before": "", "from": "TZ Back", "to": "Tizzy Bac", "after": "我之前看", "source": "git:bc19257"}
 {"start": 1589.5, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好棒棒", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -15,6 +17,7 @@
 {"start": 1595.28, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大對於台", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1700.46, "pos": 4, "before": "上次聽到", "from": "Ida", "to": "癌大", "after": "在QA回", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1708.54, "pos": 10, "before": "TF加上", "from": "付", "to": "複", "after": "委託的，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 1824.06, "pos": 6, "before": "說你多比", "from": "之前", "to": "較", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「多比之前」語意不通，對照聽寫為「多比較」，上下文建議選最便宜的ETF，語意完全吻合。"}
 {"start": 1850.22, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有很多名", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1874.76, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "錄製這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1889.34, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
@@ -30,5 +33,6 @@
 {"start": 2129.44, "pos": 11, "before": "問有沒有", "from": "挨", "to": "癌", "after": "大聽眾，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2172.88, "pos": 0, "before": "", "from": "知識", "to": "姿勢", "after": "一秒鐘，", "source": "git:bc19257"}
 {"start": 2175.68, "pos": 2, "before": "他寫", "from": "知識", "to": "姿勢", "after": "，", "source": "git:bc19257"}
+{"start": 2197.06, "pos": 3, "before": "我們的", "from": "Paul", "to": "POA", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "國軍輔導長簡稱POA"}
 {"start": 2209.72, "pos": 6, "before": "2174", "from": "純推", "to": "梯 純", "after": "特戰，", "source": "git:bc19257"}
 {"start": 2288.86, "pos": 2, "before": "秀對", "from": "象膽", "to": "帳單", "after": "嘛，", "source": "git:bc19257"}

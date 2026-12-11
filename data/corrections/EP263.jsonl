@@ -7,11 +7,16 @@
 {"start": 1007.23, "pos": 7, "before": "001年", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1069.83, "pos": 2, "before": "就是", "from": "OPEC,", "to": "", "after": "", "source": "git:bc19257"}
 {"start": 1187.13, "pos": 3, "before": "好像是", "from": "GlowFound", "to": "GlobalFoundries", "after": "或是台積", "source": "git:bc19257"}
+{"start": 1205.79, "pos": 3, "before": "有可能", "from": "魚", "to": "雨", "after": "露均沾，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「雨露均沾」為正確成語，Whisper 誤聽為「魚露」。"}
 {"start": 1316.25, "pos": 0, "before": "", "from": "IPC制裁", "to": "IP 矽智財", "after": "公司也可", "source": "git:bc19257"}
 {"start": 1329.21, "pos": 1, "before": "智", "from": "源", "to": "原", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智源→智原; 智源，→智原，"}
+{"start": 1458.65, "pos": 1, "before": "那", "from": "Operatings", "to": "Operating margin", "after": "呢，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與後文均為 operating margin，現行逐字稿漏掉 margin。"}
 {"start": 1465.35, "pos": 1, "before": "那", "from": "Operatings", "to": "Operating margin", "after": "可以有一", "source": "git:bc19257"}
 {"start": 1509.55, "pos": 5, "before": "些人會舉", "from": "打抗", "to": "達康", "after": "泡沫來講", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1511.71, "pos": 2, "before": "因為", "from": "打抗", "to": "達康", "after": "泡沫他們", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1519.85, "pos": 0, "before": "", "from": "", "to": "等於說大家都是活久見，", "after": "真的是活", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「等於說大家都是」整句被漏聽；「活躍久」應為「活越久」（活得越久之意），與「活久見」相呼應。"}
+{"start": 1519.85, "pos": 15, "before": "真的是活", "from": "躍", "to": "越", "after": "久可以看", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「等於說大家都是」整句被漏聽；「活躍久」應為「活越久」（活得越久之意），與「活久見」相呼應。"}
+{"start": 1519.85, "pos": 23, "before": "看到很多", "from": "", "to": "很", "after": "奇怪的事", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「等於說大家都是」整句被漏聽；「活躍久」應為「活越久」（活得越久之意），與「活久見」相呼應。"}
 {"start": 1607.51, "pos": 14, "before": "是躲在聖", "from": "魁", "to": "盔", "after": "谷，", "source": "git:bc19257"}
 {"start": 1809.09, "pos": 6, "before": "後來到大", "from": "五", "to": "武", "after": "營的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 1886.93, "pos": 2, "before": "在大", "from": "五營售閃訊", "to": "武營受傘訓", "after": "的，", "source": "git:bc19257"}
@@ -25,6 +30,7 @@
 {"start": 2644.78, "pos": 9, "before": "五星吹吧", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2650.22, "pos": 7, "before": "想要請教", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2652.74, "pos": 9, "before": "美股少數", "from": "SARS", "to": "SaaS ", "after": "股，", "source": "git:bc19257"}
+{"start": 2660.12, "pos": 8, "before": "可以藉由", "from": "Farm", "to": "Fund", "after": " Man", "source": "dual_asr:breeze25+qwen4+audit", "note": "原文為基金經理人調查（Fund Manager Survey），現行逐字稿誤聽為 Farm。"}
 {"start": 2678.78, "pos": 4, "before": "以上懇請", "from": "來", "to": "癌", "after": "大解惑謝", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2680.7, "pos": 5, "before": "後最後祝", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2684.52, "pos": 10, "before": "青春美麗", "from": "秋口", "to": "Choco", "after": "諾亞，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

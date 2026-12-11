@@ -1,7 +1,9 @@
 {"start": 323.15, "pos": 0, "before": "", "from": "就是我看到，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 460.77, "pos": 5, "before": "裡面的貴", "from": "賜", "to": "智", "after": "律師呢，", "source": "llm:qwen/qwen3.8-27b", "note": "貴賜→貴智 (proper_noun)"}
 {"start": 713.0, "pos": 3, "before": "不然像", "from": "Draken Mirror", "to": "Stanley Druckenmiller", "after": "在幾個月", "source": "git:bc19257"}
+{"start": 905.91, "pos": 0, "before": "", "from": "雖然", "to": "這有點", "after": "類似說很", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「這有點類似說」，現行逐字稿誤將「這有點」聽成「雖然」。"}
 {"start": 1055.14, "pos": 6, "before": "01年的", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1501.25, "pos": 0, "before": "", "from": "atmeng", "to": "@mengkunghsieh", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "推特應為@mengkunghsieh"}
 {"start": 1794.46, "pos": 5, "before": "尺寸面板", "from": "TVB", "to": "TV 面板", "after": "的價格最", "source": "git:bc19257"}
 {"start": 1806.98, "pos": 16, "before": "因為大家", "from": "駕", "to": "稼", "after": "動率很低", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1812.76, "pos": 4, "before": "你有一堆", "from": "駕", "to": "稼", "after": "動率你不", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}

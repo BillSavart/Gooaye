@@ -1,8 +1,13 @@
+{"start": 0.0, "pos": 27, "before": "nch、", "from": "世", "to": "嗜", "after": "香氛贊助", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名為嗜香氛"}
 {"start": 4.22, "pos": 2, "before": "李國", "from": "一", "to": "毅", "after": "為了妻子", "source": "llm:qwen/qwen3.8-27b", "note": "李國一→李國毅 (proper_noun)"}
+{"start": 4.22, "pos": 19, "before": "困擾而與", "from": "世", "to": "嗜", "after": "香氛合作", "source": "dual_asr:breeze25+qwen4+audit", "note": "品牌名為嗜香氛"}
 {"start": 39.22, "pos": 36, "before": "韌髮根是", "from": "執法", "to": "植髮", "after": "醫師陳永", "source": "llm:qwen/qwen3.8-27b", "note": "執法→植髮 (term)"}
 {"start": 259.8, "pos": 8, "before": "像那時候", "from": "泛起肥", "to": "范琪斐", "after": "找我去的", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
+{"start": 275.52, "pos": 8, "before": "點關係，", "from": "真的", "to": "只是那", "after": "我不在意", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「只是那我不在意」，語意更通順合理。"}
+{"start": 275.52, "pos": 15, "before": "我不在意", "from": "啊", "to": "", "after": "，我只在", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「只是那我不在意」，語意更通順合理。"}
 {"start": 278.42, "pos": 5, "before": "以那時候", "from": "泛起肥", "to": "范琪斐", "after": "是被當狗", "source": "qwen:qwen/qwen3.8-27b", "note": "泛起肥→范琪斐"}
 {"start": 483.35, "pos": 5, "before": "為現在幣", "from": "權", "to": "圈", "after": "已經進入", "source": "qwen:qwen/qwen3.8-27b", "note": "幣權→幣圈"}
+{"start": 594.56, "pos": 9, "before": "美國政府", "from": "居然", "to": "繼續這樣", "after": "打下去的", "source": "dual_asr:breeze25+qwen4+audit", "note": "「居然」與上下文語意不通，對照聽寫為「繼續這樣」，符合前後文邏輯（討論美國政府持續打壓晶片管制）。"}
 {"start": 856.8, "pos": 0, "before": "", "from": "當然也不是只有這些CSP會用到資料中心跟雲端晶片，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 886.84, "pos": 0, "before": "", "from": "像是Amazon這邊就有去開發了Graviton晶片跟Inferentia的一個AI晶片，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1059.64, "pos": 2, "before": "像是", "from": "A7100 Harper", "to": "H100 Hopper ", "after": "架構是下", "source": "git:bc19257"}
@@ -20,6 +25,7 @@
 {"start": 1701.46, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大可以矯", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1794.83, "pos": 7, "before": "開始接觸", "from": "Longshore", "to": "Long-Short", "after": "的策略多", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore的→Long-Short的; Longshore的策→Long-Short的策"}
 {"start": 1852.06, "pos": 3, "before": "然後空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1852.86, "pos": 5, "before": "也是一個", "from": "longshore", "to": "long short", "after": "的配置，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「longshore」非投資術語；根據上下文（做多個股＋空台指期）及對照聽寫「long show」，原音應為「long short」（多頭／空頭配置）。"}
 {"start": 1860.17, "pos": 7, "before": "透過去空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1866.15, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期的空單", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1869.47, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期也會跟", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}

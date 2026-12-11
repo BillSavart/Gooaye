@@ -7,6 +7,8 @@
 {"start": 66.34, "pos": 17, "before": "ield", "from": "新牛頓", "to": "犀牛盾", "after": "還提供客", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 82.78, "pos": 41, "before": "的折扣碼", "from": "古埃", "to": "股癌", "after": "兩個字，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 82.78, "pos": 24, "before": "找到犀牛", "from": "頓", "to": "盾", "after": "的官網網", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 379.48, "pos": 16, "before": "VXY的", "from": "扣", "to": "Call", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "扣實為選擇權Call"}
+{"start": 418.66, "pos": 6, "before": "他們使用", "from": "扣", "to": "這個call", "after": "去買VX", "source": "dual_asr:breeze25+qwen4+audit", "note": "「扣去」是英文 call（選擇權）的誤聽，上下文為選擇權交易語境。"}
 {"start": 590.8, "pos": 9, "before": "有買到的", "from": "信心", "to": "新興", "after": "市場債，", "source": "qwen:qwen/qwen3.8-27b", "note": "信心→欣興"}
 {"start": 913.1, "pos": 10, "before": "開始去報", "from": "稅", "to": "歲", "after": "修，", "source": "llm:qwen/qwen3.8-27b", "note": "報稅修→報歲修 (term)"}
 {"start": 917.2, "pos": 4, "before": "他們去報", "from": "稅", "to": "歲", "after": "修，", "source": "llm:qwen/qwen3.8-27b", "note": "報稅修→報歲修 (term)"}
@@ -37,16 +39,21 @@
 {"start": 1606.88, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股群有跟", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1750.86, "pos": 13, "before": "以把那個", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1753.02, "pos": 7, "before": "畫的那個", "from": "秋口", "to": "Choco", "after": "圖拿去做", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1780.26, "pos": 13, "before": "是NFT", "from": ",", "to": "，non-fungible token，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含 'non-fungible token' 全稱，現行逐字稿漏掉此處。"}
+{"start": 1892.56, "pos": 14, "before": "太誇張說", "from": "BOOSRIGHT", "to": "BO ALWAYS RIGHT", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為\"bo always right\"，應為聽眾綽號引用，Whisper誤合併為BOOSRIGHT。"}
 {"start": 1927.26, "pos": 19, "before": "接買大盤", "from": "四指", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四指型→市值型"}
 {"start": 1952.76, "pos": 0, "before": "", "from": "四指", "to": "市值", "after": "型的ET", "source": "qwen:qwen/qwen3.8-27b", "note": "四指型→市值型"}
 {"start": 1973.72, "pos": 2, "before": "大盤", "from": "四指", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四指型→市值型"}
 {"start": 1997.22, "pos": 9, "before": "灣的大盤", "from": "四指", "to": "市值", "after": "型ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "四指型→市值型"}
 {"start": 2064.6, "pos": 14, "before": "就開始聽", "from": "愛", "to": "癌", "after": "大節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2083.28, "pos": 4, "before": "下面這個", "from": "ChocoBall", "to": "Chocobo", "after": "他說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示與對照聽寫均為 Chocobo（電玩角色），非 ChocoBall。"}
+{"start": 2106.02, "pos": 6, "before": "感謝這個", "from": "ChocoBall", "to": "Chocobo", "after": "的冷知識", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為 chocobo（FINAL FANTASY 系列經典召喚獸），與金氏世界紀錄冷知識主題吻合；ChocoBall 為幻覺。"}
 {"start": 2117.46, "pos": 12, "before": "一兩年的", "from": "Lip Code", "to": "LEAPS Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call; Lip→LEAPS"}
 {"start": 2170.9, "pos": 10, "before": "使用這個", "from": "Lip Code", "to": "LEAPS Call", "after": "一兩年的", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call; Lip→LEAPS"}
 {"start": 2178.54, "pos": 4, "before": "但是選擇", "from": "Lip Code", "to": "LEAPS Call", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call; Lip→LEAPS"}
 {"start": 2186.64, "pos": 11, "before": "買在價品", "from": "Lip Code", "to": "LEAPS Call", "after": "之類的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call; Lip→LEAPS"}
 {"start": 2210.4, "pos": 6, "before": "必要使用", "from": "Lip Code", "to": "LEAPS Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call; Lip→LEAPS"}
+{"start": 2213.04, "pos": 17, "before": "也可以，", "from": "", "to": "只要那利率夠低就好了，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「只要那利率檯那夠低就好了」，現行逐字稿漏掉此句。"}
 {"start": 2216.94, "pos": 4, "before": "那你使用", "from": "Lip Code", "to": "LEAPS Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call; Lip→LEAPS"}
 {"start": 2239.2, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，恐", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2242.88, "pos": 2, "before": "請問", "from": "艾", "to": "癌", "after": "大大學上", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

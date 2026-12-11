@@ -1,5 +1,7 @@
 {"start": 28.02, "pos": 1, "before": "銀", "from": "保50家", "to": "寶善存 50+", "after": "女性綜合", "source": "git:bc19257"}
+{"start": 87.94, "pos": 0, "before": "", "from": "", "to": "叫", "after": "他付錢給", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「叫」，對照聽寫可確認原音為「叫他付錢給你」"}
 {"start": 415.74, "pos": 0, "before": "", "from": "ASMO", "to": "ASML", "after": ",", "source": "git:bc19257"}
+{"start": 867.4, "pos": 7, "before": "種厲害的", "from": "", "to": "hedge fund", "after": "做lon", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽 hedge fund，對照聽寫明確含此詞且語意更完整（厲害的避險基金做多空）"}
 {"start": 970.98, "pos": 13, "before": "gin ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 988.18, "pos": 12, "before": "gin ", "from": "Code", "to": "Call", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1024.18, "pos": 16, "before": "gin ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
@@ -20,7 +22,11 @@
 {"start": 2488.88, "pos": 2, "before": "聽到", "from": "挨", "to": "癌", "after": "大想來，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2492.8, "pos": 2, "before": "歡迎", "from": "挨", "to": "癌", "after": "大到宜蘭", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2574.69, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大好想請", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
+{"start": 2603.07, "pos": 5, "before": "陣子不是", "from": "就", "to": "一堆人", "after": "在那邊資", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一堆人在那邊」，語意更完整合理。"}
+{"start": 2605.03, "pos": 0, "before": "", "from": "這個B", "to": "幣", "after": "圈的東西", "source": "dual_asr:breeze25+qwen4+audit", "note": "幣圈非逼圈或B圈"}
+{"start": 2605.03, "pos": 5, "before": "圈的東西", "from": "", "to": "我", "after": "都沒有跟", "source": "dual_asr:breeze25+qwen4+audit", "note": "幣圈非逼圈或B圈"}
 {"start": 2768.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2772.22, "pos": 4, "before": "我也想請", "from": "愛", "to": "癌", "after": "大幫忙呼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2807.02, "pos": 1, "before": "瑞", "from": "玉", "to": "昱", "after": "2379", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
+{"start": 2889.94, "pos": 1, "before": "蔡", "from": "立", "to": "力", "after": "行就老闆", "source": "dual_asr:breeze25+qwen4+audit", "note": "聯發科共同營運長為 MK Tsai 蔡力行，非「蔡立行」"}
 {"start": 2937.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

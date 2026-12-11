@@ -20,7 +20,9 @@
 {"start": 1438.03, "pos": 0, "before": "", "from": "稱頭自成", "to": "成熟製程", "after": "一定會大", "source": "git:bc19257"}
 {"start": 1510.15, "pos": 8, "before": "價的理由", "from": "蔑視", "to": "滅失", "after": "之後，", "source": "git:bc19257"}
 {"start": 1644.77, "pos": 7, "before": "部分它的", "from": "Wall", "to": "Walled", "after": " Gar", "source": "git:bc19257"}
+{"start": 1649.41, "pos": 10, "before": "這個蘋果", "from": "", "to": "稅", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「稅」。對照聽寫明確為「蘋果稅就是一個很純的高毛利的營收」，語意完整。"}
 {"start": 1766.63, "pos": 7, "before": "美股其實", "from": "超差", "to": "操作", "after": "未必會比", "source": "llm:qwen/qwen3.8-27b", "note": "超差→操作 (term)"}
+{"start": 1857.83, "pos": 5, "before": "個很強的", "from": "驚喜", "to": "surprise", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 surprise，此處是微軟財報語境中的常見用法，非中文「驚喜」。"}
 {"start": 1967.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1971.88, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股配置是", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1973.46, "pos": 2, "before": "三成", "from": "顆機具投", "to": "科技巨頭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "顆機具投→科技巨頭"}

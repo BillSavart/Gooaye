@@ -8,6 +8,7 @@
 {"start": 1078.73, "pos": 5, "before": "例來說像", "from": "Fuji", "to": "FTSE", "after": "", "source": "git:bc19257"}
 {"start": 1216.4, "pos": 12, "before": "008的", "from": "4P", "to": "Forward P/E", "after": "", "source": "git:bc19257"}
 {"start": 1353.99, "pos": 3, "before": "就是用", "from": "4P", "to": "Forward P/E", "after": "的合流圖", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
+{"start": 1494.09, "pos": 9, "before": "舉就是大", "from": "招", "to": "家只要", "after": "拍手通過", "source": "dual_asr:breeze25+qwen4+audit", "note": "「大招拍手通過」語意不通；對照聽寫為「大家只要拍手通過」，前後文在講中國20大不是真正選舉、只是大家拍手表決通過，語意完全吻合。"}
 {"start": 1590.51, "pos": 3, "before": "這也是", "from": "Holler", "to": "Howard", "after": " Mar", "source": "git:bc19257"}
 {"start": 1641.97, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1662.31, "pos": 3, "before": "但是有", "from": "挨", "to": "癌", "after": "大的優質", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,7 +31,10 @@
 {"start": 2452.22, "pos": 6, "before": "最後祝福", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2459.38, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2636.14, "pos": 3, "before": "來 請", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2652.82, "pos": 6, "before": "什麼不換", "from": "勸章", "to": "券商", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論換券商，「勸章」為誤聽。"}
+{"start": 2653.78, "pos": 13, "before": "就直接換", "from": "條路隊", "to": "掉就對了", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「換條路隊」為誤聽，對照聽寫與語意均指向「換掉就對了」。"}
 {"start": 2671.34, "pos": 5, "before": "灣前三大", "from": "全職", "to": "權值", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 2733.28, "pos": 2, "before": "裡面", "from": "是", "to": "有一隻", "after": "蟑螂在咬", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「裡面有一隻蟑螂在咬我的腳」，現行逐字稿漏掉量詞「一隻」且多了「是」。"}
 {"start": 2747.54, "pos": 4, "before": "會是發哥", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2749.82, "pos": 4, "before": "然後再來", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2800.18, "pos": 0, "before": "", "from": "B of Material", "to": "", "after": "是整個變", "source": "git:bc19257"}

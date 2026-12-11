@@ -3,23 +3,44 @@
 {"start": 849.22, "pos": 0, "before": "", "from": "NTK", "to": "、MTK", "after": "廣達這樣", "source": "git:a4277a0"}
 {"start": 911.86, "pos": 20, "before": "搞出什麼", "from": "淨", "to": "禁", "after": "空令啊或", "source": "git:a4277a0"}
 {"start": 955.0, "pos": 23, "before": "就是所謂", "from": "唐江", "to": "糖漿", "after": "標的就是", "source": "git:a4277a0"}
+{"start": 1029.0, "pos": 0, "before": "", "from": "", "to": "那像瑞士這種就是他根本就沒有對美國課關稅", "after": "他照樣要", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏句還原：Breeze-ASR-25 明確辨識出「那像瑞士這種就是他根本就沒有對美國課關稅」這段話，Whisper 遺失。上下文邏輯為：越南談了沒撤→瑞士根本沒"}
+{"start": 1268.46, "pos": 0, "before": "", "from": "因為", "to": "就即便", "after": "這一次確", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 聽寫為「就即便」，與上下文語意一致（讓步轉折），現行逐字稿的「因為」邏輯不通。"}
+{"start": 1298.46, "pos": 0, "before": "", "from": "世界上", "to": "這樣", "after": "的一個行", "source": "dual_asr:breeze25+qwen4+audit", "note": "「世界上」明顯為誤聽，對照聽寫與前後文均為「這樣的」，語意才通順。"}
 {"start": 1424.47, "pos": 2, "before": "金像", "from": "墊", "to": "電", "after": "是我在肺", "source": "git:a4277a0"}
 {"start": 1501.65, "pos": 7, "before": "我們是會", "from": "封", "to": "風", "after": "控的傻多", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 1507.85, "pos": 23, "before": "發生然後", "from": "這邊", "to": "順便", "after": "把這個市", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「順便」，與前文「把它救上去」語境一致，「這邊」明顯誤聽。"}
 {"start": 1721.25, "pos": 28, "before": "奮鬥了有", "from": "來", "to": "癌", "after": "大聲音跟", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1735.39, "pos": 3, "before": "他們把", "from": "秋口", "to": "Choco", "after": "帶去非常", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1774.99, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號就是懂", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1788.08, "pos": 12, "before": "孩帶財主", "from": "要", "to": "委", "after": "好先住上", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確指出「主委」為主持人稱呼；「先住上」語意不通，對照聽寫為「先祝上」更合理。"}
+{"start": 1788.08, "pos": 15, "before": "主委好先", "from": "住", "to": "祝", "after": "上再一次", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示明確指出「主委」為主持人稱呼；「先住上」語意不通，對照聽寫為「先祝上」更合理。"}
+{"start": 1788.08, "pos": 28, "before": "喜回想諾", "from": "娜", "to": "亞", "after": "出生好像", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為長子諾亞"}
 {"start": 1801.76, "pos": 10, "before": "家四口家", "from": "秋口", "to": "Choco", "after": "健康喜樂", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1808.32, "pos": 2, "before": "掛號", "from": "白衛", "to": "By the way ", "after": "書桌右上", "source": "git:a4277a0"}
 {"start": 1808.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號By ", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1938.02, "pos": 7, "before": "完了沒有", "from": "Merry", "to": "Melody", "after": "謝謝您好", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文 [1973.90] 明確出現「祝 Melody」，此處為同一人名；「還留言的」漏了「來」字。"}
+{"start": 1938.02, "pos": 34, "before": "睡不著就", "from": "還", "to": "來", "after": "留言的", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文 [1973.90] 明確出現「祝 Melody」，此處為同一人名；「還留言的」漏了「來」字。"}
 {"start": 1979.7, "pos": 36, "before": "真正解脫", "from": "瞭", "to": "了", "after": "如果說真", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1987.54, "pos": 25, "before": "會有那種", "from": "引", "to": "隱", "after": "睪", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為隱睪非陰睪"}
+{"start": 1991.8, "pos": 1, "before": "但", "from": "引", "to": "隱", "after": "睪本身是", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為隱睪非陰睪"}
 {"start": 2017.61, "pos": 7, "before": "斷供美國", "from": "塑IC", "to": "ASIC", "after": "伺服器消", "source": "llm:qwen/qwen3.8-27b", "note": "塑IC→ASIC (term)"}
 {"start": 2103.07, "pos": 1, "before": "老", "from": "爾好打", "to": "二好大 ", "after": "晚上九點", "source": "git:a4277a0"}
 {"start": 2103.07, "pos": 11, "before": "九點半謝", "from": "夢", "to": "孟恭", "after": "公園集合", "source": "git:a4277a0"}
+{"start": 2158.8, "pos": 9, "before": "市場然後", "from": "正", "to": "最後", "after": "面", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為最後面非中間"}
+{"start": 2181.06, "pos": 4, "before": "他們內部", "from": "家", "to": "現在", "after": "已經開始", "source": "dual_asr:breeze25+qwen4+audit", "note": "「家」漏聽「在」字；句尾「嗎」應為「了」（對照與語意均確認）"}
+{"start": 2181.06, "pos": 17, "before": "些鬥爭了", "from": "嗎", "to": "", "after": "像是馬斯", "source": "dual_asr:breeze25+qwen4+audit", "note": "「家」漏聽「在」字；句尾「嗎」應為「了」（對照與語意均確認）"}
+{"start": 2198.54, "pos": 2, "before": "十三", "from": "", "to": "十四", "after": "十五十五", "source": "dual_asr:breeze25+qwen4+audit", "note": "數字序列缺漏「十四」，對照聽寫確認原音為 12、13、14、15、15"}
 {"start": 2201.08, "pos": 7, "before": "自公恭喜", "from": "來", "to": "癌", "after": "大二寶誕", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2201.08, "pos": 21, "before": "一堆白痴", "from": "地", "to": "低", "after": "能股票賺", "source": "dual_asr:breeze25+qwen4+audit", "note": "「地能」應為「低能」；「說」漏聽，對照確認原音為「的時候」"}
+{"start": 2201.08, "pos": 27, "before": "股票賺錢", "from": "說", "to": "的時候", "after": "自己好棒", "source": "dual_asr:breeze25+qwen4+audit", "note": "「地能」應為「低能」；「說」漏聽，對照確認原音為「的時候」"}
 {"start": 2411.87, "pos": 15, "before": "很多科技", "from": "新", "to": "興", "after": "櫃然後又", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 2411.87, "pos": 36, "before": "個錢去炒", "from": "防火", "to": "房好", "after": "手那已經", "source": "llm:qwen/qwen3.8-27b", "note": "炒防火手→炒房好手 (term)"}
 {"start": 2466.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安挨大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2466.46, "pos": 3, "before": "癌大安", "from": "挨", "to": "癌", "after": "大安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2467.38, "pos": 5, "before": "喜大大喜", "from": "悅", "to": "獲二寶", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「喜獲二寶」，上下文正在討論生二寶，且後文接續補名字話題。"}
+{"start": 2468.68, "pos": 31, "before": "美勝英文", "from": "職業", "to": "直接", "after": "叫Mas", "source": "dual_asr:breeze25+qwen4+audit", "note": "「職業」明顯誤聽，對照聽寫為「直接」。"}
+{"start": 2475.46, "pos": 2, "before": "雖然", "from": "機位", "to": "雞味", "after": "很濃但兩", "source": "dual_asr:breeze25+qwen4+audit", "note": "「機位」應為「雞味」（台語梗）；「也有」對照聽寫為「又」。"}
+{"start": 2475.46, "pos": 11, "before": "兩全其美", "from": "也有", "to": "又", "after": "充滿祝福", "source": "dual_asr:breeze25+qwen4+audit", "note": "「機位」應為「雞味」（台語梗）；「也有」對照聽寫為「又」。"}
 {"start": 2550.5, "pos": 19, "before": "生日快樂", "from": "挨", "to": "癌", "after": "大你好我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2561.06, "pos": 18, "before": "大錢也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2566.12, "pos": 9, "before": "所以就大", "from": "輪", "to": "崙", "after": "國中嘛胎", "source": "git:a4277a0"}

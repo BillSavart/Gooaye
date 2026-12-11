@@ -1,5 +1,6 @@
 {"start": 25.98, "pos": 49, "before": "唸的那個", "from": "Jepson", "to": "Jeppesen", "after": "還要大本", "source": "git:bc19257"}
 {"start": 85.88, "pos": 32, "before": "小時內到", "from": "古埃", "to": "股癌", "after": "的活動專", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 324.58, "pos": 0, "before": "", "from": "好那接下來就進入太鼓的話題。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "此句與前文[315.56]完全重複，屬幻覺殘留，應刪除。"}
 {"start": 591.56, "pos": 8, "before": "你有看到", "from": "MULA", "to": "Miula", "after": "在這個美", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula"}
 {"start": 659.42, "pos": 2, "before": "可能", "from": "打抗", "to": "達康", "after": "泡沫他就", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 897.9, "pos": 8, "before": "錯過很多", "from": "非洲", "to": "飛走", "after": "的東西，", "source": "git:bc19257"}
@@ -31,6 +32,7 @@
 {"start": 2000.1, "pos": 7, "before": "確實這個", "from": "付", "to": "複", "after": "委託，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2003.56, "pos": 2, "before": "然後", "from": "付", "to": "複", "after": "委託的折", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2005.2, "pos": 9, "before": "的要透過", "from": "付", "to": "複", "after": "委託買的", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 2010.42, "pos": 0, "before": "", "from": "因為", "to": "一個就是", "after": "投美國以", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一個就是投美國以外市場」，現行逐字稿誤將「一個就是」聽為「因為」。"}
 {"start": 2154.56, "pos": 2, "before": "感謝", "from": "骨骸", "to": "股癌", "after": "大立下一", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2173.9, "pos": 2, "before": "感謝", "from": "骨骸", "to": "股癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2186.14, "pos": 3, "before": "一定比", "from": "骨骸", "to": "股癌", "after": "學到髒話", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}

@@ -1,5 +1,7 @@
 {"start": 13.96, "pos": 53, "before": "成分菸鹼", "from": "錫", "to": "醯", "after": "胺，可以", "source": "git:bc19257"}
 {"start": 70.86, "pos": 0, "before": "", "from": "足溫報", "to": "組合包", "after": "原價27", "source": "git:bc19257"}
+{"start": 480.06, "pos": 3, "before": "我也不", "from": "想", "to": "知道怎麼", "after": "突然要先", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原：「我也不知道怎麼突然要先分享這個東西，好，那接下來有一部電影有一部電影叫做 No Country for Old Men」。現行逐字稿漏聽「也不知"}
+{"start": 480.06, "pos": 18, "before": "個東西，", "from": "介紹", "to": "好，那接下來有", "after": "一部電影", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原：「我也不知道怎麼突然要先分享這個東西，好，那接下來有一部電影有一部電影叫做 No Country for Old Men」。現行逐字稿漏聽「也不知"}
 {"start": 575.04, "pos": 18, "before": "了這個飯", "from": "糰", "to": "圈", "after": "們，就是", "source": "git:bc19257"}
 {"start": 618.08, "pos": 37, "before": "邊有蠻多", "from": "架頭", "to": "價投", "after": "人", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 1043.72, "pos": 4, "before": "還有這個", "from": "Karin", "to": "Kering", "after": "", "source": "git:bc19257"}
@@ -10,6 +12,7 @@
 {"start": 1063.82, "pos": 4, "before": "伯爵錶、", "from": "薑絲", "to": "江詩", "after": "丹頓、朗", "source": "git:bc19257"}
 {"start": 1118.94, "pos": 5, "before": "還有這個", "from": "Ames", "to": "Hermès", "after": "，愛馬仕", "source": "git:bc19257"}
 {"start": 1173.87, "pos": 0, "before": "", "from": "Tiffani", "to": "Tiffany & Co.", "after": "的時候也", "source": "git:bc19257"}
+{"start": 1268.35, "pos": 0, "before": "", "from": "Bernardo", "to": "Bernard Arnault", "after": "又看到這", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論歐洲精品奢侈品，此處指的是 LVMH 執行長 Bernard Arnault，現行逐字稿誤聽為 Bernardo。對照聽寫明確標註為 Bernard "}
 {"start": 1278.61, "pos": 23, "before": "到說這個", "from": "經驗", "to": "晶圓", "after": "代工所造", "source": "git:bc19257"}
 {"start": 1316.77, "pos": 0, "before": "", "from": "IPC制裁", "to": "IP 矽智財", "after": "的公司，", "source": "git:bc19257"}
 {"start": 1319.77, "pos": 10, "before": "可以跟著", "from": "經驗", "to": "晶圓", "after": "代工報價", "source": "git:bc19257"}
@@ -18,6 +21,8 @@
 {"start": 1354.31, "pos": 13, "before": "%的嘛，", "from": "新華", "to": "信驊", "after": "跟", "source": "qwen:qwen/qwen3.8-27b", "note": "新華→信驊"}
 {"start": 1356.89, "pos": 1, "before": "跟", "from": "翔", "to": "祥", "after": "碩，看起", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 1356.89, "pos": 16, "before": "打擊啊，", "from": "翔", "to": "祥", "after": "碩甚至是", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
+{"start": 1387.83, "pos": 40, "before": "呢，快速", "from": "的", "to": "地", "after": "去分析然", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為做進出"}
+{"start": 1387.83, "pos": 51, "before": "做一個進", "from": "階的交易", "to": "出", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為做進出"}
 {"start": 1540.89, "pos": 5, "before": "像是太陽", "from": "優", "to": "誘", "after": "電啊", "source": "git:bc19257"}
 {"start": 1542.13, "pos": 0, "before": "", "from": "春田", "to": "村田製作所", "after": "啊，其實", "source": "git:bc19257"}
 {"start": 1575.83, "pos": 1, "before": "通", "from": "貨", "to": "路", "after": "商去降價", "source": "git:bc19257"}
@@ -38,8 +43,10 @@
 {"start": 2420.2, "pos": 11, "before": "眾留言問", "from": "AIDA", "to": "癌大", "after": "英文怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2430.66, "pos": 19, "before": "，最後祝", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2435.1, "pos": 7, "before": "康長大，", "from": "秋口", "to": "Choco", "after": "吃不完的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2455.46, "pos": 16, "before": "順心，小", "from": "孩寶", "to": "癌", "after": "寶快樂長", "source": "dual_asr:breeze25+qwen4+audit", "note": "稱呼應為小癌寶"}
 {"start": 2512.16, "pos": 12, "before": "CB啊、", "from": "瓶蓋", "to": "蘋概", "after": "股啊，就", "source": "git:bc19257"}
 {"start": 2553.72, "pos": 0, "before": "", "from": "音", "to": "英", "after": "業達，就", "source": "git:bc19257"}
+{"start": 2638.81, "pos": 3, "before": "好，那", "from": "這", "to": "最後一", "after": "位這個", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「最後一位」，現行漏聽「最後」"}
 {"start": 2647.63, "pos": 2, "before": "凍結", "from": "賬", "to": "帳", "after": "號收走股", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2649.73, "pos": 11, "before": "享過被凍", "from": "賬", "to": "帳", "after": "號的經驗", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2667.83, "pos": 5, "before": "這個凍結", "from": "賬", "to": "帳", "after": "號的部分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

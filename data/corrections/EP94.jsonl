@@ -1,10 +1,15 @@
+{"start": 72.47, "pos": 44, "before": "P輸入股", "from": "牌", "to": "癌", "after": "的邀請碼", "source": "dual_asr:breeze25+qwen4+audit", "note": "股癌邀請碼及字母拼讀"}
+{"start": 72.47, "pos": 54, "before": "AZ82", "from": ",5AFAZUL82", "to": "，5 Alpha Zulu 82", "after": "，那個A", "source": "dual_asr:breeze25+qwen4+audit", "note": "股癌邀請碼及字母拼讀"}
 {"start": 292.35, "pos": 12, "before": "ian ", "from": "Kahn", "to": "Bale", "after": ",", "source": "git:bc19257"}
+{"start": 296.67, "pos": 0, "before": "", "from": "剛剛克里斯汀貝爾摔", "to": "幹他媽的 Christian Bale 帥", "after": "到一個靠", "source": "dual_asr:breeze25+qwen4+audit", "note": "補幹他媽的並修帥到"}
+{"start": 629.95, "pos": 0, "before": "", "from": "因為", "to": "讓有點", "after": "像是，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「讓有點像是」，現行逐字稿誤聽為「因為像是」。"}
 {"start": 787.69, "pos": 2, "before": "他是", "from": "Kinnecos", "to": "Kynikos", "after": " Ass", "source": "git:bc19257"}
 {"start": 812.27, "pos": 0, "before": "", "from": "Tesla Killa", "to": "Teslaquila", "after": ",", "source": "git:bc19257"}
 {"start": 1345.28, "pos": 5, "before": "金吹想請", "from": "來", "to": "癌", "after": "大家介紹", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1403.96, "pos": 6, "before": "被託管在", "from": "吉", "to": "集", "after": "保中心的", "source": "git:bc19257"}
 {"start": 1417.72, "pos": 4, "before": "應該根據", "from": "臺博", "to": "塔雷伯", "after": "定義來說", "source": "qwen:qwen/qwen3.8-27b", "note": "臺博→塔雷伯"}
 {"start": 1435.32, "pos": 3, "before": "但是在", "from": "臺博", "to": "塔雷伯", "after": "最嚴格定", "source": "git:bc19257"}
+{"start": 1458.6, "pos": 0, "before": "", "from": "", "to": "像是國債這樣的東西就是它平常", "after": "根本不會", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「像是國債這樣的東西就是它平常」，現行逐字稿漏聽此段。"}
 {"start": 1617.1, "pos": 2, "before": "聽完", "from": "骨牌", "to": "股癌", "after": "和一些節", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1628.26, "pos": 3, "before": "超感謝", "from": "骨牌", "to": "股癌", "after": "讓我這個", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1634.38, "pos": 3, "before": "但想聽", "from": "骨牌", "to": "股癌", "after": "一針講解", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

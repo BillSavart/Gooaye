@@ -7,27 +7,39 @@
 {"start": 26.41, "pos": 1, "before": "羅", "from": "記", "to": "技", "after": "618現", "source": "qwen:qwen/qwen3.8-27b", "note": "羅記→羅技"}
 {"start": 80.87, "pos": 1, "before": "羅", "from": "記", "to": "技", "after": "的網路旗", "source": "qwen:qwen/qwen3.8-27b", "note": "羅記→羅技; 骨哀→股癌"}
 {"start": 80.87, "pos": 9, "before": "旗艦墊給", "from": "骨哀", "to": "股癌", "after": "粉絲專屬", "source": "qwen:qwen/qwen3.8-27b", "note": "羅記→羅技; 骨哀→股癌"}
+{"start": 80.87, "pos": 7, "before": "網路旗艦", "from": "墊", "to": "店", "after": "給股癌粉", "source": "dual_asr:breeze25+qwen4+audit", "note": "「旗艦墊」應為「旗艦店」（Logitech 網路旗艦店），比對聽寫亦為「旗艦店」。"}
+{"start": 85.49, "pos": 5, "before": "入折扣碼", "from": "LOGIGOOAYLOGICUI", "to": "LOGIGOOAYE，LOGI股癌", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原折扣碼與股癌"}
 {"start": 95.87, "pos": 7, "before": "得去上羅", "from": "記", "to": "技", "after": "的活動頁", "source": "qwen:qwen/qwen3.8-27b", "note": "羅記→羅技"}
 {"start": 139.35, "pos": 4, "before": "一款是《", "from": "帶生", "to": "戴森", "after": "球計畫》", "source": "git:bc19257"}
+{"start": 144.83, "pos": 1, "before": "前", "from": "幾年", "to": "進", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「前進中古時期」，語意為要挑戰中世紀題材遊戲，與後文「看我不能當翻譯」銜接合理。"}
 {"start": 159.79, "pos": 2, "before": "那《", "from": "帶生", "to": "戴森", "after": "球計畫》", "source": "git:bc19257"}
+{"start": 533.5, "pos": 0, "before": "", "from": "他有", "to": "我可以堅持我講的", "after": "這種信念", "source": "dual_asr:breeze25+qwen4+audit", "note": "我家的應為我講的"}
 {"start": 572.98, "pos": 4, "before": "你去把對", "from": "賬", "to": "帳", "after": "單打開來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 696.88, "pos": 0, "before": "", "from": "碼頭", "to": "媽的", "after": "盤中發現", "source": "git:bc19257"}
+{"start": 742.0, "pos": 0, "before": "", "from": "當日有", "to": "創", "after": "新高我是", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「創新高」，且後文「只要當日有新高價」已含「當日」，此處應為「創新高」。"}
+{"start": 802.2, "pos": 5, "before": "果後來南", "from": "店加", "to": "電現在是", "after": "300多", "source": "dual_asr:breeze25+qwen4+audit", "note": "「南店」為「南電(8046)」誤聽；對照聽寫確認原音為「南電現在是」，現行逐字稿漏了「現在是」。"}
 {"start": 831.34, "pos": 6, "before": "過往的對", "from": "賬", "to": "帳", "after": "單表現之", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 842.26, "pos": 4, "before": "除了用對", "from": "賬", "to": "帳", "after": "單可以去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 868.54, "pos": 6, "before": "什麼唐奇", "from": "恩", "to": "安通道", "after": "嘛", "source": "git:bc19257"}
 {"start": 874.06, "pos": 6, "before": "什麼布林", "from": "結代", "to": "通道", "after": "", "source": "git:bc19257"}
 {"start": 888.5, "pos": 3, "before": "我覺得", "from": "未", "to": "胃", "after": "納量超過", "source": "git:bc19257"}
 {"start": 972.76, "pos": 10, "before": "全球交易", "from": "史", "to": "室", "after": "", "source": "git:bc19257"}
+{"start": 1036.86, "pos": 9, "before": "個打工仔", "from": "", "to": "，這可以穩定的賺到錢，我可以當一個自營商", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去換行單行補漏句"}
+{"start": 1494.21, "pos": 7, "before": "怎麼遇到", "from": "進入", "to": "金融", "after": "海嘯", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「金融」，對照聽寫為「金融海嘯」"}
 {"start": 1495.65, "pos": 4, "before": "或是遇到", "from": "打抗", "to": "達康", "after": "泡沫", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1518.77, "pos": 5, "before": "然說買進", "from": "裡又", "to": "的理由", "after": "不見了", "source": "dual_asr:breeze25+qwen4+audit", "note": "「裡又」為「理由」的誤聽，上下文談停損條件與買進理由消失。"}
 {"start": 1614.87, "pos": 4, "before": "其實那個", "from": "Granton", "to": "Jeremy Grantham", "after": "就是一樣", "source": "git:bc19257"}
 {"start": 1665.49, "pos": 10, "before": "票市場裡", "from": "麵", "to": "面", "after": "人出事", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1676.47, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大安近期", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1683.99, "pos": 0, "before": "", "from": "搶口", "to": "Choco ", "after": "幹你娘", "source": "dual_asr:breeze25+qwen4+audit", "note": "狗名Choco非Choke"}
 {"start": 1691.55, "pos": 4, "before": "最後祝福", "from": "海", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1697.09, "pos": 2, "before": "很多", "from": "公安", "to": "管委", "after": "會都有這", "source": "review", "note": "tier1b: HOA"}
 {"start": 1923.38, "pos": 8, "before": "好像標普", "from": "590", "to": "500", "after": "的公司", "source": "git:bc19257"}
+{"start": 1936.22, "pos": 2, "before": "應該", "from": "在公司裡", "to": "都會跟你", "after": "講說", "source": "dual_asr:breeze25+qwen4+audit", "note": "「在公司裡講說」語意不通，對照聽寫「都會跟你講說」與前後文一致。"}
 {"start": 1981.56, "pos": 6, "before": "地方菜雞", "from": "屎", "to": "史", "after": "小姐", "source": "git:bc19257"}
 {"start": 2007.44, "pos": 3, "before": "之前聽", "from": "挨", "to": "癌", "after": "大說除了", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2016.58, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大祝闔家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2172.64, "pos": 6, "before": "要算你有", "from": "20000", "to": "2%", "after": "以上", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論擊敗通膨的報酬率門檻，應為 2%（兩個百分點），非兩萬。對照聽寫亦標註「2%」。"}
 {"start": 2225.28, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大家上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2237.16, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號媽的差", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2251.52, "pos": 6, "before": "打開群組", "from": "掛", "to": "括", "after": "號真的會", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -37,4 +49,5 @@
 {"start": 2292.04, "pos": 1, "before": "請", "from": "矮矮諸位", "to": "癌癌主委", "after": "解夢", "source": "git:bc19257"}
 {"start": 2314.28, "pos": 2, "before": "希望", "from": "矮", "to": "癌", "after": "大可以有", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2318.12, "pos": 1, "before": "祝", "from": "矮", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2552.44, "pos": 9, "before": "場上市上", "from": "過一個", "to": "櫃的", "after": "公司", "source": "dual_asr:breeze25+qwen4+audit", "note": "「上市上過一個公司」為聽錯，對照聽寫與後文均為「上市上櫃的公司」。"}
 {"start": 2578.88, "pos": 3, "before": "可以上", "from": "新", "to": "興", "after": "櫃或上櫃", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}

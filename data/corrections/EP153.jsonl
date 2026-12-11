@@ -1,5 +1,7 @@
 {"start": 0.0, "pos": 20, "before": "目由犀牛", "from": "頓", "to": "盾", "after": "贊助。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3.36, "pos": 25, "before": "d，犀牛", "from": "頓", "to": "盾", "after": "推出一系", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 80.62, "pos": 10, "before": "屬折扣碼", "from": "谷I", "to": "股癌", "after": "，就是兩", "source": "dual_asr:breeze25+qwen4+audit", "note": "兩個中文字為股癌"}
+{"start": 80.62, "pos": 20, "before": "個中文字", "from": "谷I", "to": "股癌", "after": "，你可以", "source": "dual_asr:breeze25+qwen4+audit", "note": "兩個中文字為股癌"}
 {"start": 263.86, "pos": 66, "before": "，那這個", "from": "平蓋", "to": "蘋概", "after": "股，在台", "source": "qwen:qwen/qwen3.8-27b", "note": "平蓋股→蘋概股"}
 {"start": 263.86, "pos": 77, "before": "是買蠻多", "from": "平蓋", "to": "蘋概", "after": "股的，", "source": "qwen:qwen/qwen3.8-27b", "note": "平蓋股→蘋概股"}
 {"start": 284.68, "pos": 39, "before": "塞了蠻多", "from": "平蓋", "to": "蘋概", "after": "股，但平", "source": "qwen:qwen/qwen3.8-27b", "note": "平蓋股→蘋概股"}
@@ -30,6 +32,7 @@
 {"start": 1327.84, "pos": 2, "before": "這個", "from": "社評", "to": "射頻", "after": "相關的高", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
 {"start": 1435.98, "pos": 6, "before": "以把這些", "from": "肇事", "to": "造市", "after": "商就想像", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 1450.14, "pos": 13, "before": "的人就是", "from": "肇事", "to": "造市", "after": "商，", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
+{"start": 1453.28, "pos": 2, "before": "就是", "from": "marking", "to": "market", "after": " mak", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"marking maker\" 為誤聽，應為 \"market maker\"（造市商），與前後文及詞彙提示一致。"}
 {"start": 1454.34, "pos": 9, "before": "動作就是", "from": "肇事", "to": "造市", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 1486.36, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大鳥上禮", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1488.2, "pos": 1, "before": "聽", "from": "挨", "to": "癌", "after": "大說是小", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -43,11 +46,13 @@
 {"start": 1989.65, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以一直", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 1995.03, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "幹你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1996.55, "pos": 9, "before": "講的時候", "from": "秋口", "to": "Choco", "after": "會跑過來", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 1996.55, "pos": 9, "before": "講的時候", "from": "", "to": "他媽的", "after": "Choc", "source": "dual_asr:breeze25+qwen4+audit", "note": "依原音調整他媽的位置"}
 {"start": 2002.19, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2010.25, "pos": 2, "before": "看到", "from": "AIDA", "to": "癌大", "after": "的書單發", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2013.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號雖然還", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2026.57, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": "在當時剛", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2032.47, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2242.61, "pos": 0, "before": "", "from": "", "to": "你可以度假什麼的，那你", "after": "甚至是贏", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫清楚顯示此處有「你可以度假什麼的那」，現行逐字稿漏掉。"}
 {"start": 2263.83, "pos": 1, "before": "推", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2268.49, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2272.83, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號買美國", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -1,5 +1,7 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "第三Rossi", "to": "decent rossi", "after": "藥師羅希", "source": "review", "note": "tier1b: decent rossi brand"}
 {"start": 266.2, "pos": 37, "before": "司，像是", "from": "SARS", "to": "SaaS", "after": "、像是P", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
+{"start": 638.24, "pos": 0, "before": "", "from": "不然", "to": "包含", "after": "說像我自", "source": "dual_asr:breeze25+qwen4+audit", "note": "「不然」與上下文語意不符，對照聽寫為「包含」，且前文在談期待發表會，用「包含」更合理。"}
+{"start": 720.14, "pos": 0, "before": "", "from": "今年", "to": "晶圓", "after": "代工什麼", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「晶圓」，上下文為電子零組件與半導體話題，對照聽寫明確為「晶圓代工什麼」。"}
 {"start": 729.58, "pos": 5, "before": "覺得其實", "from": "平蓋", "to": "蘋概", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "平蓋股→蘋概股"}
 {"start": 1142.32, "pos": 0, "before": "", "from": "然後組裝廠在網上反映到各個原件廠", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1145.62, "pos": 0, "before": "", "from": "就是如同我們一直跟大家提到的", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -15,6 +17,8 @@
 {"start": 1562.99, "pos": 2, "before": "繼續", "from": "秋口", "to": "Choco", "after": "幹你娘", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1723.48, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大太貴", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1754.58, "pos": 6, "before": "不能突破", "from": "古來", "to": "股癌", "after": "的耳朵", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1757.7, "pos": 6, "before": "個樂團跟", "from": "追明林琴", "to": "椎名林檎", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為歌手椎名林檎"}
+{"start": 1781.42, "pos": 2, "before": "什麼", "from": "Athens", "to": "Atoms", "after": " for", "source": "dual_asr:breeze25+qwen4+audit", "note": "Atoms for Peace 是 Thom Yorke (Radiohead) 與 Flea (Red Hot Chili Peppers) 組的 side "}
 {"start": 1832.56, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1846.76, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1860.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前配", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

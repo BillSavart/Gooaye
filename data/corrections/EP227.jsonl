@@ -4,12 +4,16 @@
 {"start": 14.56, "pos": 55, "before": "方溫和無", "from": "細菱", "to": "矽靈", "after": "，無人工", "source": "git:bc19257"}
 {"start": 14.56, "pos": 9, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "橫掃各項", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 72.56, "pos": 11, "before": "網去輸入", "from": "古來", "to": "股癌", "after": "專屬的折", "source": "git:bc19257"}
+{"start": 263.4, "pos": 10, "before": "的，你也", "from": "定", "to": "訂", "after": "了什麼N", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Discord」為幻覺/誤聽，對照聽寫明確為 Disney Plus（訂閱服務）；「定了」→「訂了」同音修正。"}
+{"start": 263.4, "pos": 21, "before": "flix", "from": ",Discord，什麼的，", "to": "、Disney Plus，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Discord」為幻覺/誤聽，對照聽寫明確為 Disney Plus（訂閱服務）；「定了」→「訂了」同音修正。"}
 {"start": 333.64, "pos": 4, "before": "身為一個", "from": "junko", "to": "Jungle", "after": ",", "source": "git:bc19257"}
 {"start": 366.0, "pos": 2, "before": "什麼", "from": "補丁中", "to": "普丁丟", "after": "核彈之類", "source": "git:bc19257"}
 {"start": 463.28, "pos": 5, "before": "家就會酸", "from": "打理由", "to": "達里歐", "after": "，", "source": "git:bc19257"}
 {"start": 481.0, "pos": 4, "before": "你不相信", "from": "打理由", "to": "達里歐", "after": "講的，", "source": "qwen:qwen/qwen3.8-27b", "note": "打理由→達里歐"}
 {"start": 482.08, "pos": 2, "before": "因為", "from": "打理由", "to": "達里歐", "after": "看多中國", "source": "qwen:qwen/qwen3.8-27b", "note": "打理由→達里歐"}
 {"start": 488.74, "pos": 6, "before": "你不相信", "from": "打理由", "to": "達里歐", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "打理由→達里歐"}
+{"start": 633.26, "pos": 1, "before": "講", "from": "", "to": "一", "after": "個政治正", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「講一個政治正確的字」，現行逐字稿漏了「一」和「字」。"}
+{"start": 633.26, "pos": 7, "before": "政治正確", "from": "", "to": "的字", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示「講一個政治正確的字」，現行逐字稿漏了「一」和「字」。"}
 {"start": 747.04, "pos": 3, "before": "或者說", "from": "臺紙", "to": "台指", "after": "拉了一個", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 764.56, "pos": 3, "before": "也有法", "from": "輪", "to": "人", "after": "圈的朋友", "source": "git:bc19257"}
 {"start": 904.06, "pos": 0, "before": "", "from": "露", "to": "擼", "after": "一點破動", "source": "git:bc19257"}
@@ -20,6 +24,7 @@
 {"start": 1060.97, "pos": 3, "before": "是我在", "from": "蓬勃", "to": "彭博  ", "after": "分析師的", "source": "git:bc19257"}
 {"start": 1095.01, "pos": 13, "before": "到那個妖", "from": "孽", "to": "鎳", "after": "事件，", "source": "git:bc19257"}
 {"start": 1163.65, "pos": 6, "before": "這個金屬", "from": "價格", "to": "交易", "after": "所協調好", "source": "git:bc19257"}
+{"start": 1237.87, "pos": 0, "before": "", "from": "每", "to": "我們也", "after": "只能從旁", "source": "dual_asr:breeze25+qwen4+audit", "note": "語音辨識錯誤，Breeze 與上下文均為「我們也只能」"}
 {"start": 1762.46, "pos": 14, "before": "是應該是", "from": "Dial ", "to": "Dell、", "after": "HP這些", "source": "git:bc19257"}
 {"start": 1802.42, "pos": 6, "before": "體有在做", "from": "NBA", "to": "NB ", "after": "相關的可", "source": "git:bc19257"}
 {"start": 1810.46, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -35,6 +40,7 @@
 {"start": 1907.94, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "git:bc19257"}
 {"start": 1908.48, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "git:bc19257"}
 {"start": 1908.8, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "git:bc19257"}
+{"start": 2227.92, "pos": 2, "before": "他說", "from": "PO PO", "to": "Popo", "after": "教練的小", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文明確提到 NBA 馬刺總教練 Popovich，此處應為「Popo」而非「PO PO」。"}
 {"start": 2233.3, "pos": 13, "before": "隊總教練", "from": "PO PO", "to": "Popovich", "after": "的一個小", "source": "git:bc19257"}
 {"start": 2285.96, "pos": 7, "before": "你今天是", "from": "彪晃", "to": "Bill Hwang", "after": "這一種，", "source": "git:bc19257"}
 {"start": 2373.72, "pos": 14, "before": "通事業群", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -53,6 +59,7 @@
 {"start": 2602.03, "pos": 4, "before": "像什麼茂", "from": "熙", "to": "矽", "after": "，", "source": "git:bc19257"}
 {"start": 2603.33, "pos": 0, "before": "", "from": "鵬城", "to": "朋程", "after": "，", "source": "git:bc19257"}
 {"start": 2604.17, "pos": 7, "before": "面講的宏", "from": "傑克", "to": "捷科", "after": "，", "source": "git:bc19257"}
+{"start": 2619.23, "pos": 6, "before": "你要知道", "from": "GI", "to": "舉例來", "after": "說，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「GI說」為幻覺，對照聽寫明確為「舉例來說」，語意通順。"}
 {"start": 2620.97, "pos": 8, "before": "講到中美", "from": "金", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
 {"start": 2622.21, "pos": 2, "before": "中美", "from": "金", "to": "晶", "after": "它的營收", "source": "qwen:qwen/qwen3.8-27b", "note": "中美金→中美晶"}
 {"start": 2652.87, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

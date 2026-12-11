@@ -1,20 +1,28 @@
 {"start": 99.84, "pos": 12, "before": "什麼遊戲", "from": "網", "to": "王", "after": "卡這些東", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 294.38, "pos": 6, "before": "輯封面是", "from": "士", "to": "釋", "after": "廣德，那", "source": "git:a4277a0"}
 {"start": 294.38, "pos": 11, "before": "廣德，那", "from": "士", "to": "釋", "after": "廣德是越", "source": "git:a4277a0"}
+{"start": 301.32, "pos": 35, "before": "呢，這個", "from": "無", "to": "吳", "after": "姓領導人", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「吳姓領導人」，指越南總統吴廷琰（姓吳），現行逐字稿誤將「吳」聽為「無」。"}
 {"start": 493.15, "pos": 18, "before": "的，就是", "from": "臺", "to": "台", "after": "積的海外", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 517.21, "pos": 3, "before": "建廠給", "from": "貪玩", "to": "攤完", "after": "的一個生", "source": "git:a4277a0"}
 {"start": 537.71, "pos": 42, "before": "多錢要去", "from": "貪", "to": "攤", "after": "", "source": "git:a4277a0"}
+{"start": 814.65, "pos": 7, "before": "邪教洗腦", "from": "，都", "to": "的就", "after": "長這樣子", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏了「就」字，對照聽寫確認原音為「的就長這樣子」"}
+{"start": 845.15, "pos": 3, "before": "那後面", "from": "的那", "to": "當然", "after": "我們還是", "source": "dual_asr:breeze25+qwen4+audit", "note": "「後面的」→「後面當然」、「一下」→「現在」，與對照聽寫及語意一致。"}
+{"start": 845.15, "pos": 22, "before": "南跟印度", "from": "一下", "to": "現在", "after": "都是進入", "source": "dual_asr:breeze25+qwen4+audit", "note": "「後面的」→「後面當然」、「一下」→「現在」，與對照聽寫及語意一致。"}
+{"start": 850.95, "pos": 0, "before": "", "from": "", "to": "而且是", "after": "很明顯", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏了「而且是」，對照聽寫確認原音為「而且是很明顯」。"}
+{"start": 951.39, "pos": 7, "before": " of ", "from": "a", "to": "the", "after": " dea", "source": "dual_asr:breeze25+qwen4+audit", "note": "川普自傳書名及常用口號為 \"Art of the Deal\"，非 \"a deal\"。"}
 {"start": 1173.65, "pos": 0, "before": "", "from": "CoreOS", "to": "CoWoS", "after": "的下調", "source": "git:a4277a0"}
 {"start": 1229.58, "pos": 4, "before": "那個誰的", "from": "COS", "to": "CoWoS", "after": "是要下調", "source": "git:a4277a0"}
 {"start": 1232.82, "pos": 4, "before": "下的這個", "from": "頭", "to": "投", "after": "片數字會", "source": "git:a4277a0"}
 {"start": 1291.46, "pos": 17, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "git:a4277a0"}
 {"start": 1304.58, "pos": 16, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1315.2, "pos": 15, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1319.52, "pos": 0, "before": "", "from": "間斷", "to": "簡短", "after": "的跟大家", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「簡短的」，語意更貼切：最後面簡單聊一下Tesla財報。"}
 {"start": 1320.72, "pos": 15, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1322.44, "pos": 13, "before": "ngs ", "from": "Code", "to": "Call", "after": "的數字", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1367.86, "pos": 18, "before": "nst ", "from": "Iran", "to": "Elon", "after": "", "source": "git:a4277a0"}
 {"start": 1475.24, "pos": 13, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1511.52, "pos": 4, "before": "就是在網", "from": "絡", "to": "路", "after": "上整天講", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1652.69, "pos": 7, "before": "西我覺得", "from": "", "to": "甚至是撐起了他估值的很大的一塊餅", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏句還原：對照聽寫明確包含「甚至是撐起了他估值的很大的一塊餅」，現行逐字稿僅保留前半句。"}
 {"start": 1696.67, "pos": 2, "before": "除非", "from": "Cybercap", "to": "Cybercab", "after": "獲得一個", "source": "git:a4277a0"}
 {"start": 1714.21, "pos": 8, "before": "在晶片的", "from": "頭", "to": "投", "after": "片規劃上", "source": "git:a4277a0"}
 {"start": 1718.33, "pos": 7, "before": "他晶片的", "from": "頭", "to": "投", "after": "片規劃上", "source": "git:a4277a0"}
@@ -24,7 +32,9 @@
 {"start": 2033.96, "pos": 8, "before": "幾乎只記", "from": "禁止", "to": "淨值", "after": "", "source": "git:a4277a0"}
 {"start": 2035.94, "pos": 1, "before": "就", "from": "禁止", "to": "淨值", "after": "的變化", "source": "git:a4277a0"}
 {"start": 2151.13, "pos": 1, "before": "在", "from": "Fupenda", "to": "Foodpanda", "after": "上班的小", "source": "git:a4277a0"}
+{"start": 2155.61, "pos": 8, "before": "你的聲音", "from": "", "to": "跟我說聲生日快樂跟愛我嗎那另外我再幾個月就要去英國念碩士了", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處有漏句，現行逐字稿在「聲音」後直接跳到下一句提問，缺少「跟我說聲生日快樂跟愛我嗎那另外我再幾個月就要去英國念碩士了」。"}
 {"start": 2421.33, "pos": 2, "before": "祝孟", "from": "宮", "to": "恭", "after": "錢包", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2423.55, "pos": 3, "before": "那我們", "from": "就", "to": "祝他這個", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫還原完整語句「那我們祝他這個」，銜接後文「男朋友孟澤生日快樂」。"}
 {"start": 2439.71, "pos": 3, "before": "恭喜孟", "from": "宮", "to": "恭", "after": "爸爸", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2440.59, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "哥你好", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2584.73, "pos": 2, "before": "過往", "from": "乘風", "to": "層峰", "after": "等級的人", "source": "llm:qwen/qwen3.8-27b", "note": "乘風→層峰 (term)"}
@@ -35,6 +45,7 @@
 {"start": 2769.03, "pos": 0, "before": "", "from": "找蟹", "to": "早洩", "after": "體質", "source": "qwen:qwen/qwen3.8-27b", "note": "找蟹→早洩"}
 {"start": 2785.51, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2791.25, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2853.17, "pos": 2, "before": "希望", "from": "還", "to": "癌大也", "after": "可以祝我", "source": "dual_asr:breeze25+qwen4+audit", "note": "大家還可以皆為癌大"}
 {"start": 2857.43, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2929.85, "pos": 0, "before": "", "from": "陳建平", "to": "程建評", "after": "", "source": "git:a4277a0"}
 {"start": 2946.05, "pos": 0, "before": "", "from": "LIT", "to": "LITE", "after": " CSC", "source": "llm:qwen/qwen3.8-27b", "note": "LIT→LITE (company)"}

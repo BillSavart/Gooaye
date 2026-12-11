@@ -1,5 +1,7 @@
 {"start": 5.08, "pos": 31, "before": "5G高效", "from": "比電極", "to": "筆電級", "after": "平板，大", "source": "git:bc19257"}
 {"start": 17.32, "pos": 72, "before": "000跟", "from": "1090mAh", "to": "10090mAh", "after": "電量和閃", "source": "git:bc19257"}
+{"start": 794.14, "pos": 0, "before": "", "from": "最", "to": "之所以", "after": "會突然有", "source": "dual_asr:breeze25+qwen4+audit", "note": "「最會」明顯為誤聽，對照聽寫與上下文語意均為「之所以會」。"}
+{"start": 826.08, "pos": 4, "before": "不知道在", "from": "跟他", "to": "幹三", "after": "小", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音應為幹三小"}
 {"start": 879.52, "pos": 3, "before": "什麼權", "from": "政", "to": "證", "after": "這些東西", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 883.04, "pos": 3, "before": "那種權", "from": "政", "to": "證", "after": "跟", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 887.22, "pos": 9, "before": "要在玩權", "from": "政", "to": "證", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
@@ -8,6 +10,7 @@
 {"start": 915.69, "pos": 1, "before": "權", "from": "政", "to": "證", "after": "的過往的", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 919.65, "pos": 4, "before": "所有的權", "from": "政", "to": "證", "after": "的走勢", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 923.55, "pos": 3, "before": "因為權", "from": "政", "to": "證", "after": "它是有時", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
+{"start": 937.69, "pos": 8, "before": "跟著公司", "from": "繼續", "to": "一起", "after": "成長", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「一起成長」而非「繼續成長」"}
 {"start": 942.71, "pos": 3, "before": "你買權", "from": "政", "to": "證", "after": "就比較不", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 946.55, "pos": 5, "before": "謂的高槓", "from": "杆", "to": "桿", "after": "的期權", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 948.65, "pos": 5, "before": "槓杆的權", "from": "政", "to": "證", "after": "跟選擇權", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
@@ -23,9 +26,12 @@
 {"start": 1569.7, "pos": 6, "before": "快進去買", "from": "全政", "to": "權證", "after": "選擇權啦", "source": "qwen:qwen/qwen3.8-27b", "note": "全政→權證"}
 {"start": 1629.48, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大開市", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1641.4, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大概一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1728.28, "pos": 7, "before": "知道我就", "from": "籤", "to": "簽", "after": "這個號碼", "source": "dual_asr:breeze25+qwen4+audit", "note": "「籤」應為「簽」，簽樂透之「簽」。"}
+{"start": 2101.44, "pos": 0, "before": "", "from": "諸位", "to": "主委", "after": "可以忍受", "source": "dual_asr:breeze25+qwen4+audit", "note": "實為主委非除非"}
 {"start": 2141.9, "pos": 5, "before": "什麼郭明", "from": "琦", "to": "錤", "after": "蘋果的第", "source": "git:bc19257"}
 {"start": 2191.24, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我是女", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2231.68, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號台中第", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2252.62, "pos": 3, "before": "你知道", "from": "都會", "to": "很多人", "after": "想說", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「很多人想說」，語意上「很多人都會想說你先玩虛擬交易」更合理。"}
 {"start": 2290.74, "pos": 0, "before": "", "from": "鋼", "to": "岡", "after": "山吳清風", "source": "git:bc19257"}
 {"start": 2293.74, "pos": 2, "before": "聽了", "from": "AIDA", "to": "癌大", "after": " Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2297.8, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}

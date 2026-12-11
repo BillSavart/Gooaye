@@ -1,9 +1,14 @@
 {"start": 5.68, "pos": 6, "before": "節目是由", "from": "BHKS無暇激勵", "to": "BHK's 無瑕肌力", "after": "贊助。", "source": "git:bc19257"}
 {"start": 66.82, "pos": 1, "before": "有", "from": "鑰匙", "to": "藥師", "after": "的推薦並", "source": "git:bc19257"}
+{"start": 147.84, "pos": 0, "before": "", "from": "就是", "to": "那比方說在我這邊賣到那種最暴力的、", "after": "最頂尖的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「那比方說在我這邊賣到那種最暴力的」，現行逐字稿漏聽此段，導致語意跳接。"}
+{"start": 291.2, "pos": 3, "before": "為什麼", "from": "一家", "to": "最近會說它", "after": "垃圾公司", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏聽「最近會說它」，原文應為「為什麼最近會說它垃圾公司呢」，與前後文語意一致。"}
 {"start": 359.89, "pos": 12, "before": "你公司是", "from": "美", "to": "沒", "after": "紅幹，就", "source": "llm:qwen/qwen3.8-27b", "note": "美紅幹→沒紅幹 (term)"}
+{"start": 379.03, "pos": 0, "before": "", "from": "然後他上一次的低點差不多最後面是摸到了225,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "與 [376.19] 完全重複的幻覺句，對照聽寫此處僅出現一次。"}
 {"start": 397.63, "pos": 16, "before": "方說左側", "from": "窄", "to": "仔", "after": "就是在下", "source": "git:bc19257"}
 {"start": 405.89, "pos": 7, "before": "屬於右側", "from": "窄", "to": "仔", "after": "啦，就是", "source": "git:bc19257"}
 {"start": 438.29, "pos": 4, "before": "最後一根", "from": "道理", "to": "稻草", "after": "是什麼呢", "source": "git:bc19257"}
+{"start": 671.13, "pos": 0, "before": "", "from": "", "to": "還好這個癌大", "after": "把我拉出", "source": "dual_asr:breeze25+qwen4+audit", "note": "iDOT應為癌大"}
+{"start": 679.37, "pos": 3, "before": "我覺得", "from": "是", "to": "這", "after": "到底發生", "source": "dual_asr:breeze25+qwen4+audit", "note": "改這並去口吃重複"}
 {"start": 692.17, "pos": 20, "before": "覺得他恐", "from": "童", "to": "同", "after": "嘛，", "source": "git:bc19257"}
 {"start": 695.49, "pos": 17, "before": "gan恐", "from": "童", "to": "同", "after": "，", "source": "git:bc19257"}
 {"start": 750.03, "pos": 19, "before": "看起來是", "from": "押不出", "to": "壓不住", "after": "自己的員", "source": "git:bc19257"}
@@ -18,6 +23,8 @@
 {"start": 1197.37, "pos": 6, "before": "普辦募款", "from": "參", "to": "餐", "after": "會的，", "source": "git:bc19257"}
 {"start": 1365.99, "pos": 7, "before": "cle跟", "from": "沃瑪", "to": "Walmart", "after": "真的遲到", "source": "git:bc19257"}
 {"start": 1365.99, "pos": 16, "before": "rt真的", "from": "遲", "to": "吃", "after": "到的話，", "source": "git:bc19257"}
+{"start": 1372.53, "pos": 0, "before": "", "from": "沃瑪", "to": "Walmart", "after": "跟Ora", "source": "dual_asr:breeze25+qwen4+audit", "note": "沃瑪→Walmart（詞庫未收錄之公司名）；你保證→我跟你保證（漏字）"}
+{"start": 1372.53, "pos": 14, "before": "acle", "from": "", "to": "我", "after": "跟你保證", "source": "dual_asr:breeze25+qwen4+audit", "note": "沃瑪→Walmart（詞庫未收錄之公司名）；你保證→我跟你保證（漏字）"}
 {"start": 1714.09, "pos": 4, "before": "我試過搞", "from": "鞋", "to": "笑", "after": "，", "source": "git:bc19257"}
 {"start": 1715.65, "pos": 4, "before": "我試過搞", "from": "鞋", "to": "笑", "after": "，", "source": "git:bc19257"}
 {"start": 1715.65, "pos": 0, "before": "", "from": "我試過搞笑，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -25,6 +32,8 @@
 {"start": 1942.72, "pos": 9, "before": "是過往的", "from": "P1", "to": "P/E", "after": "偏高了，", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 1984.38, "pos": 5, "before": "星就獻給", "from": "AIDA", "to": "癌大", "after": ",", "source": "git:bc19257"}
 {"start": 2005.12, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
+{"start": 2070.59, "pos": 0, "before": "", "from": "水", "to": "雖", "after": "小跌到4", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為雖小並去換行"}
+{"start": 2070.59, "pos": 7, "before": "到420", "from": ",", "to": "，你再買一股，可是這樣子，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為雖小並去換行"}
 {"start": 2112.63, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2138.1, "pos": 5, "before": "DS一般", "from": "商", "to": "散", "after": "戶買不到", "source": "git:bc19257"}
 {"start": 2293.0, "pos": 3, "before": "比方說", "from": "記", "to": "季", "after": "平均成本", "source": "git:bc19257"}

@@ -8,6 +8,8 @@
 {"start": 88.12, "pos": 17, "before": "，然後就", "from": "谷I", "to": "股癌", "after": "，那你可", "source": "review", "note": "tier1a: discount code GOOAYE/股癌"}
 {"start": 88.12, "pos": 33, "before": "上直接去", "from": "全", "to": "選", "after": "購你需要", "source": "review", "note": "tier1a: audio-verified"}
 {"start": 96.04, "pos": 34, "before": "也學聰明", "from": "瞭", "to": "了", "after": "。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 258.22, "pos": 0, "before": "", "from": "實質", "to": "又不是說什麼辭職就去辭職", "after": "這麼簡單", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏句還原：對照聽寫明確包含「又不是說什麼辭職就去辭職」，現行逐字稿僅保留末尾「這麼簡單嘛」而遺漏前方整句。"}
+{"start": 346.92, "pos": 10, "before": "能力範圍", "from": "，就是他自己的能力範圍。", "to": "內，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "刪句內重複並補內字"}
 {"start": 367.88, "pos": 42, "before": "我的這個", "from": "古埃", "to": "股癌", "after": "的粉專上", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 441.03, "pos": 10, "before": "瘋狂，那", "from": "多拉", "to": "哆啦", "after": "王就是屬", "source": "qwen:qwen/qwen3.8-27b", "note": "多拉王→哆啦王"}
 {"start": 554.93, "pos": 0, "before": "", "from": "那我也懶得去追究，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
@@ -16,6 +18,7 @@
 {"start": 1588.53, "pos": 0, "before": "", "from": "就是我跟你講說我看好的一些東西，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1622.21, "pos": 7, "before": "oom跟", "from": "Paliton", "to": "Peloton", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Paliton,→Peloton,; Paliton→Peloton"}
 {"start": 1743.43, "pos": 6, "before": "ric ", "from": "Pachunas", "to": "Balchunas", "after": "在幾季前", "source": "llm:qwen/qwen3.8-27b", "note": "Pachunas→Balchunas (proper_noun)"}
+{"start": 1749.77, "pos": 7, "before": "時候就是", "from": "扣", "to": "call", "after": "說一些成", "source": "dual_asr:breeze25+qwen4+audit", "note": "「扣說」為「call說」的誤聽，對照聽寫明確標註為 call。"}
 {"start": 1777.59, "pos": 5, "before": "為我覺得", "from": "Pentier", "to": "Palantir", "after": "的相關資", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
 {"start": 1812.75, "pos": 4, "before": "就是說以", "from": "Pentier", "to": "Palantir", "after": "的角度來", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir"}
 {"start": 1828.37, "pos": 3, "before": "五星給", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

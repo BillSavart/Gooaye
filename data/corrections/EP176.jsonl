@@ -1,4 +1,11 @@
 {"start": 12.14, "pos": 20, "before": "聯動英雄", "from": "Direct", "to": " Daryl", "after": "》通通免", "source": "git:bc19257"}
+{"start": 30.94, "pos": 12, "before": "末日美劇", "from": "的《", "to": "《The ", "after": "Walk", "source": "dual_asr:breeze25+qwen4+audit", "note": "補The並修書名號"}
+{"start": 30.94, "pos": 34, "before": "《陰屍路", "from": "", "to": "》", "after": "聯動》中", "source": "dual_asr:breeze25+qwen4+audit", "note": "補The並修書名號"}
+{"start": 30.94, "pos": 37, "before": "路》聯動", "from": "》", "to": "", "after": "中，《陰", "source": "dual_asr:breeze25+qwen4+audit", "note": "補The並修書名號"}
+{"start": 30.94, "pos": 59, "before": "球代言人", "from": "", "to": "，", "after": "劇情聯動", "source": "dual_asr:breeze25+qwen4+audit", "note": "補The並修書名號"}
+{"start": 66.04, "pos": 23, "before": "大的事件", "from": "", "to": "，就有人問嘛我就稍微答了一下", "after": "，只是後", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「就有人問嘛我就稍微答了一下」，現行逐字稿漏聽。"}
+{"start": 78.76, "pos": 4, "before": "台股今天", "from": "疊的", "to": "跌", "after": "是因為中", "source": "dual_asr:breeze25+qwen4+audit", "note": "「疊」為「跌」的誤聽；對照聽寫明確為「臺股今天跌」。"}
+{"start": 255.76, "pos": 15, "before": "量的槓桿", "from": "", "to": "，然後最後面就擴展到全世界", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處有「然後最後面就擴展到全世界」，現行逐字稿漏失該句"}
 {"start": 303.86, "pos": 0, "before": "", "from": "防棄", "to": "房企", "after": "他們剔除", "source": "git:bc19257"}
 {"start": 321.62, "pos": 8, "before": "有很多的", "from": "防棄", "to": "房企", "after": "，在那個", "source": "git:bc19257"}
 {"start": 350.08, "pos": 6, "before": "當然這些", "from": "防棄", "to": "房企", "after": "的股價，", "source": "git:bc19257"}
@@ -8,6 +15,7 @@
 {"start": 699.36, "pos": 18, "before": "are ", "from": "Tungting", "to": "Tontine", "after": ",", "source": "git:bc19257"}
 {"start": 737.28, "pos": 4, "before": "你是買在", "from": "Part", "to": "Par", "after": " Val", "source": "git:bc19257"}
 {"start": 782.06, "pos": 5, "before": "TW就是", "from": "Power to Wheeler", "to": "Powered Two-Wheeler", "after": ",", "source": "git:bc19257"}
+{"start": 821.36, "pos": 0, "before": "", "from": "這", "to": "在那", "after": "邊上市的", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「在那邊上市」，現行逐字稿漏了「在」且「這」與原音不符"}
 {"start": 870.82, "pos": 4, "before": "如果是在", "from": "Spec", "to": "SPAC", "after": "之亂上的", "source": "qwen:qwen/qwen3.8-27b", "note": "Spec→SPAC"}
 {"start": 882.02, "pos": 2, "before": "因為", "from": "Spec", "to": "SPAC", "after": "之亂已經", "source": "qwen:qwen/qwen3.8-27b", "note": "Spec→SPAC"}
 {"start": 883.76, "pos": 11, "before": "會有下個", "from": "Spec", "to": "SPAC", "after": "之亂，", "source": "qwen:qwen/qwen3.8-27b", "note": "Spec→SPAC"}
@@ -24,7 +32,9 @@
 {"start": 1484.48, "pos": 8, "before": "是說開了", "from": "IBE", "to": "IB", "after": ",", "source": "git:bc19257"}
 {"start": 1486.6, "pos": 2, "before": "對，", "from": "IBE", "to": "IB", "after": "是目前最", "source": "qwen:qwen/qwen3.8-27b", "note": "IBE→IB"}
 {"start": 1496.88, "pos": 0, "before": "", "from": "IBE", "to": "IB", "after": "也是1%", "source": "qwen:qwen/qwen3.8-27b", "note": "IBE→IB"}
+{"start": 1499.46, "pos": 0, "before": "", "from": "8%", "to": "他們是直接就給大家就是這個趴數", "after": "就對了，", "source": "dual_asr:breeze25+qwen4+audit", "note": "par數應為趴數"}
 {"start": 1500.04, "pos": 12, "before": "美元轉到", "from": "IBE", "to": "IB", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "IBE→IB"}
+{"start": 1529.46, "pos": 0, "before": "", "from": "他", "to": "你一定要", "after": "賺很多錢", "source": "dual_asr:breeze25+qwen4+audit", "note": "補回你字貼合原音"}
 {"start": 1720.66, "pos": 3, "before": "然後說", "from": "Aida", "to": "癌大", "after": " hi,", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1722.16, "pos": 2, "before": "請問", "from": "Aida", "to": "癌大", "after": "可以介紹", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以"}
 {"start": 1732.1, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "應該有看", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}

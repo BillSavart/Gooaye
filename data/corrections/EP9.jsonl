@@ -1,5 +1,6 @@
 {"start": 119.03, "pos": 17, "before": "&P原油", "from": "政", "to": "正", "after": "惡006", "source": "qwen:qwen/qwen3.8-27b", "note": "原油政→原油正"}
 {"start": 119.03, "pos": 18, "before": "P原油正", "from": "惡00672L", "to": "200672L", "after": "，它不是", "source": "llm:qwen/qwen3.8-27b", "note": "正惡→正2 (company)"}
+{"start": 146.45, "pos": 17, "before": "天跌幅是", "from": "3.7元", "to": "30幾%，溢價是200多%", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "統一百分比符號格式"}
 {"start": 168.88, "pos": 23, "before": "道現在在", "from": "PTC", "to": "PTT", "after": "上面，或", "source": "llm:qwen/qwen3.8-27b", "note": "PTC→PTT (proper_noun)"}
 {"start": 422.63, "pos": 35, "before": "航空叫做", "from": "Flybee", "to": "Flybe", "after": "。", "source": "git:bc19257"}
 {"start": 460.67, "pos": 5, "before": "林航空、", "from": "郡王", "to": "君主", "after": "航空、義", "source": "git:bc19257"}
@@ -8,5 +9,7 @@
 {"start": 476.59, "pos": 22, "before": "們那時候", "from": "單機", "to": "淡季", "after": "卻營運得", "source": "git:bc19257"}
 {"start": 598.6, "pos": 4, "before": "比方說大", "from": "昌酒和精", "to": "倉久和晶", "after": "華或是M", "source": "llm:qwen/qwen3.8-27b", "note": "大昌酒和→大倉久和 (company); 精華→晶華 (company); Mario→Marriott (company)"}
 {"start": 598.6, "pos": 11, "before": "晶華或是", "from": "Mario", "to": "Marriott", "after": "萬豪，住", "source": "llm:qwen/qwen3.8-27b", "note": "大昌酒和→大倉久和 (company); 精華→晶華 (company); Mario→Marriott (company)"}
+{"start": 789.63, "pos": 4, "before": "大政府的", "from": "概念就是", "to": "幹預", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "繁體應作干預非幹預"}
+{"start": 849.19, "pos": 5, "before": "均跌幅是", "from": "1.3", "to": "1.47", "after": "%。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 1.47%，現行逐字稿漏掉 '47'，僅留 1.3%。"}
 {"start": 1122.59, "pos": 15, "before": "ber叫", "from": "Mula", "to": "Miula", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1171.15, "pos": 1, "before": "聽", "from": "古來", "to": "股癌", "after": "，一起度", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}

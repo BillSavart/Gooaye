@@ -27,6 +27,7 @@
 {"start": 1423.68, "pos": 10, "before": "多的車用", "from": "頭", "to": "投", "after": "片會加入", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1654.46, "pos": 7, "before": "是講一些", "from": "地方", "to": "低檔", "after": "先拿的觀", "source": "llm:qwen/qwen3.8-27b", "note": "地方先拿→低檔先拿 (term)"}
 {"start": 1843.56, "pos": 4, "before": "我們來看", "from": "退位", "to": "推文", "after": "的部分", "source": "git:bc19257"}
+{"start": 1872.22, "pos": 6, "before": "主委唱兩", "from": "首", "to": "句生日快樂", "after": "歌", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「唱兩句生日快樂歌」，且後文[1880.30]有「祝你生日快樂」呼應，現行逐字稿漏掉「句生日樂」關鍵詞。"}
 {"start": 1966.52, "pos": 11, "before": "說我要聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1983.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大無安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1990.42, "pos": 4, "before": "原本以為", "from": "全資", "to": "權值", "after": "股不會跌", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
@@ -59,8 +60,12 @@
 {"start": 2318.47, "pos": 9, "before": "記者會借", "from": "兵", "to": "丙", "after": "種資金", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
 {"start": 2320.47, "pos": 6, "before": "當然這種", "from": "兵", "to": "丙", "after": "種資金它", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
 {"start": 2466.21, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股把原本", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2466.21, "pos": 10, "before": "0%獲利", "from": "土", "to": "吐", "after": "光", "source": "dual_asr:breeze25+qwen4+audit", "note": "「土光」為「吐光」之誤聽，語意為將獲利全部吐回。"}
+{"start": 2468.53, "pos": 2, "before": "再多", "from": "土塊", "to": "吐快", "after": "10%", "source": "dual_asr:breeze25+qwen4+audit", "note": "「土塊」為「吐快」之誤聽，與前句「吐光」連貫，語意為再吐回約10%。"}
 {"start": 2708.76, "pos": 3, "before": "最後請", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2827.86, "pos": 4, "before": "想問一下", "from": "挨", "to": "癌", "after": "大心目中", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2831.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大選擇營", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2963.64, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號框當數", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2996.56, "pos": 0, "before": "", "from": "他把Dr.", "to": "賣", "after": "情趣用品", "source": "dual_asr:breeze25+qwen4+audit", "note": "依對照改為賣情趣用品"}
+{"start": 2997.06, "pos": 5, "before": "後用非常", "from": "震驚", "to": "正經", "after": "的臉", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「非常正經的臉」，語意上「正經」合理。"}
 {"start": 3142.18, "pos": 5, "before": "應該就是", "from": "隻", "to": "只", "after": "放50萬", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

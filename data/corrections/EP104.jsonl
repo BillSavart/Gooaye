@@ -6,17 +6,23 @@
 {"start": 875.6, "pos": 3, "before": "然後簽", "from": "King", "to": "Kim", "after": " Kar", "source": "git:bc19257"}
 {"start": 877.9, "pos": 2, "before": "就是", "from": "Ken and Wes", "to": "Kanye West", "after": "的老婆，", "source": "git:bc19257"}
 {"start": 1036.05, "pos": 2, "before": "叫做", "from": "Walk it", "to": "Woke", "after": ",", "source": "git:bc19257"}
+{"start": 1230.43, "pos": 0, "before": "", "from": "我要買", "to": "到底要不要賣", "after": "出，", "source": "dual_asr:breeze25+qwen4+audit", "note": "買出應為賣出"}
 {"start": 1294.43, "pos": 0, "before": "", "from": "朱惠", "to": "主委", "after": "怎麼看中", "source": "review", "note": "tier1b: 5871 Chailease"}
 {"start": 1294.43, "pos": 7, "before": "麼看中租", "from": "KY587", "to": "KY5871", "after": "出40寸", "source": "review", "note": "tier1b: 5871 Chailease"}
 {"start": 1378.37, "pos": 7, "before": "一位這個", "from": "梅谷", "to": "美股", "after": "小菜雞，", "source": "qwen:qwen/qwen3.8-27b", "note": "梅谷→美股"}
 {"start": 1389.55, "pos": 0, "before": "", "from": "誤設", "to": "物色", "after": "了一陣子", "source": "llm:qwen/qwen3.8-27b", "note": "誤設→物色 (term)"}
+{"start": 1404.89, "pos": 1, "before": "你", "from": "就", "to": "一定會", "after": "覺得說好", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你一定會覺得」，語意更完整合理。"}
 {"start": 1473.73, "pos": 8, "before": "不讀書聽", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1477.29, "pos": 5, "before": "是之前在", "from": "古埃", "to": "股癌", "after": "問答有問", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1490.93, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
 {"start": 1521.27, "pos": 2, "before": "在聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1582.84, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你說去年", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你"}
 {"start": 1588.46, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
+{"start": 1608.94, "pos": 12, "before": "家時間，", "from": "", "to": "他就整天一直想要按投降，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含此句，現行逐字稿漏聽。"}
+{"start": 1859.37, "pos": 7, "before": "P102", "from": ",", "to": "的內容讓我收穫", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "後段已有「很多」防重複"}
 {"start": 1877.57, "pos": 2, "before": "聽到", "from": "來", "to": "癌", "after": "大家覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1979.85, "pos": 0, "before": "", "from": "Lison", "to": "Edison", "after": " Cha", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為 Edison Chang，Lison 非常見英文名且語音相近。"}
+{"start": 1980.73, "pos": 4, "before": "桃園羅時", "from": "鋒", "to": "豐", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "羅時豐為知名藝人，對照聽寫亦為「羅時豐」，鋒為同音誤字。"}
 {"start": 1982.49, "pos": 2, "before": "我在", "from": "每", "to": "美", "after": "股的資產", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2124.51, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "選我，", "source": "qwen:qwen/qwen3.8-27b", "note": "他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 2126.07, "pos": 2, "before": "然後", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}

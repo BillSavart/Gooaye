@@ -4,6 +4,8 @@
 {"start": 279.3, "pos": 25, "before": "開始去做", "from": "Stop", "to": "Stock", "after": " Rep", "source": "git:bc19257"}
 {"start": 279.3, "pos": 47, "before": "是所謂的", "from": "Stop Buy Back", "to": "Stock Buyback", "after": "，去做庫", "source": "git:bc19257"}
 {"start": 376.36, "pos": 19, "before": "..就是", "from": "勸", "to": "券", "after": "商提供給", "source": "git:bc19257"}
+{"start": 430.86, "pos": 12, "before": "擊敗分析", "from": "是", "to": "師", "after": "預期，可", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「師」＋錯字「是→師」，語意為分析師的預期"}
+{"start": 430.86, "pos": 31, "before": "低於分析", "from": "...", "to": "師的預期，", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "去多餘刪節號補逗號"}
 {"start": 436.18, "pos": 22, "before": "想說像是", "from": "Faxet", "to": "FactSet", "after": "這個網站", "source": "git:bc19257"}
 {"start": 456.08, "pos": 9, "before": "去用這個", "from": "Tune", "to": "Zoom", "after": " Vid", "source": "llm:qwen/qwen3.8-27b", "note": "Tune Video Complication→Zoom Video Communications (company)"}
 {"start": 456.08, "pos": 20, "before": "deo ", "from": "Complication", "to": "Communications", "after": "，因為你", "source": "llm:qwen/qwen3.8-27b", "note": "Tune Video Complication→Zoom Video Communications (company)"}
@@ -11,6 +13,9 @@
 {"start": 499.16, "pos": 109, "before": "就是因為", "from": "踢招", "to": "提前", "after": "反應，然", "source": "git:bc19257"}
 {"start": 531.14, "pos": 204, "before": "字呢，是", "from": "Chain", "to": "Churn", "after": " Rat", "source": "git:bc19257"}
 {"start": 592.98, "pos": 11, "before": "去看這個", "from": "Shop", "to": "Sharpe", "after": " Rat", "source": "git:bc19257"}
+{"start": 714.32, "pos": 42, "before": "ise，", "from": "罵個buzz", "to": "媽個巴子", "after": "，然後一", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為媽個巴子及不好抱"}
+{"start": 714.32, "pos": 65, "before": "一支不好", "from": "報", "to": "抱", "after": "的股票，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為媽個巴子及不好抱"}
+{"start": 721.16, "pos": 51, "before": "的內容，", "from": "當然", "to": "大家", "after": "有片子看", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「大家有片子看也是蠻爽的」，現行逐字稿漏了「大家」。"}
 {"start": 822.4, "pos": 8, "before": "個配置跟", "from": "王菲", "to": "網飛", "after": "的配置，", "source": "git:bc19257"}
 {"start": 864.22, "pos": 1, "before": "那", "from": "王菲", "to": "網飛", "after": "殺手現在", "source": "git:bc19257"}
 {"start": 864.22, "pos": 54, "before": "講自己是", "from": "王菲", "to": "網飛", "after": "殺手，可", "source": "git:bc19257"}

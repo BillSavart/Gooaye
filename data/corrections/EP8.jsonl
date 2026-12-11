@@ -11,6 +11,8 @@
 {"start": 107.06, "pos": 5, "before": "是換成是", "from": "真", "to": "臻", "after": "鼎的股票", "source": "qwen:qwen/qwen3.8-27b", "note": "真鼎→臻鼎"}
 {"start": 128.92, "pos": 7, "before": "&P原油", "from": "震", "to": "正", "after": "惡，今天", "source": "qwen:qwen/qwen3.8-27b", "note": "原油震→原油正"}
 {"start": 137.06, "pos": 7, "before": "&P原油", "from": "震", "to": "正", "after": "儀今天是", "source": "qwen:qwen/qwen3.8-27b", "note": "原油震→原油正"}
+{"start": 137.06, "pos": 8, "before": "P原油正", "from": "儀", "to": "一", "after": "今天是上", "source": "dual_asr:breeze25+qwen4+audit", "note": "本集討論00672（原油正1），對照聽寫亦為「正一」；「正儀」為同音誤字。"}
+{"start": 139.78, "pos": 8, "before": "元大石油", "from": "震惡", "to": "正二", "after": "的溢價本", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處指原油正二（兩倍槓桿ETF）的溢價，「震惡」為「正二」之誤聽。"}
 {"start": 241.94, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "有兩位工", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 263.66, "pos": 9, "before": "位目前做", "from": "古埃", "to": "股癌", "after": "這個計畫", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 284.8, "pos": 5, "before": "只是金像", "from": "店", "to": "電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "金像店→金像電"}
@@ -18,4 +20,5 @@
 {"start": 301.6, "pos": 3, "before": "那金像", "from": "店", "to": "電", "after": "這隻股票", "source": "git:bc19257"}
 {"start": 305.2, "pos": 1, "before": "做", "from": "剛購", "to": "鋼構", "after": "的，", "source": "llm:qwen/qwen3.8-27b", "note": "剛購→鋼構 (term)"}
 {"start": 1132.74, "pos": 6, "before": "E下聯盟", "from": "ECB", "to": "ECW", "after": "的冠軍，", "source": "git:bc19257"}
+{"start": 1183.1, "pos": 9, "before": "狂捶他一", "from": "下", "to": "頓", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「狂捶他一頓」，語意更合理（打一頓），現行逐字稿「一下」明顯聽錯。"}
 {"start": 1254.93, "pos": 8, "before": "有實際的", "from": "時機", "to": "實績", "after": "，", "source": "git:bc19257"}

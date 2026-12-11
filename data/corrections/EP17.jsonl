@@ -1,10 +1,12 @@
 {"start": 7.01, "pos": 1, "before": "投", "from": "過", "to": "顧", "after": "老師教你", "source": "git:bc19257"}
 {"start": 7.01, "pos": 18, "before": "學到錢也", "from": "缺料料", "to": "去了了", "after": "。", "source": "git:bc19257"}
+{"start": 114.71, "pos": 0, "before": "", "from": "有一", "to": "蓋", "after": "個慘字在", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「蓋個慘字」，與上下文「公司加國家認證」的語意更吻合（蓋章之意）。"}
 {"start": 175.69, "pos": 5, "before": "為你只比", "from": "銀", "to": "營", "after": "收的話，", "source": "git:bc19257"}
 {"start": 175.69, "pos": 14, "before": "台積電的", "from": "銀", "to": "營", "after": "收跟一個", "source": "git:bc19257"}
 {"start": 175.69, "pos": 26, "before": "的公司的", "from": "銀", "to": "營", "after": "收當然是", "source": "git:bc19257"}
 {"start": 203.45, "pos": 13, "before": "的騙局，", "from": "季中季，季中季中季", "to": "計中計，計中計中計", "after": "一樣。", "source": "git:bc19257"}
 {"start": 244.62, "pos": 32, "before": "面套牢的", "from": "產", "to": "散", "after": "戶覺得說", "source": "git:bc19257"}
+{"start": 349.5, "pos": 0, "before": "", "from": "", "to": "因為它就是最典型的出貨出在利多實現的時候，", "after": "很多人都", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句並修利多實現"}
 {"start": 358.32, "pos": 26, "before": "報來當作", "from": "媒介", "to": "每季", "after": "的衡量，", "source": "llm:qwen/qwen3.8-27b", "note": "媒介→每季 (term)"}
 {"start": 377.1, "pos": 76, "before": "演了，跟", "from": "奶", "to": "乃", "after": "哥一樣，", "source": "git:bc19257"}
 {"start": 377.1, "pos": 82, "before": "一樣，不", "from": "入", "to": "錄", "after": "了，說走", "source": "git:bc19257"}

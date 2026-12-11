@@ -4,14 +4,18 @@
 {"start": 39.45, "pos": 2, "before": "樂天", "from": "Cobo", "to": "Kobo", "after": "電子書閱", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 47.77, "pos": 3, "before": "我覺得", "from": "Cobo", "to": "Kobo", "after": "這段寫的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
 {"start": 53.79, "pos": 7, "before": "覺得樂天", "from": "Cobo", "to": "Kobo", "after": "的閱讀器", "source": "qwen:qwen/qwen3.8-27b", "note": "Cobo→Kobo"}
+{"start": 137.41, "pos": 15, "before": "每一天》", "from": "", "to": "，About Time，", "after": "很像。", "source": "dual_asr:breeze25+qwen4+audit", "note": "英文片名大寫About Time"}
 {"start": 372.43, "pos": 0, "before": "", "from": "是有一點異曲同歸的，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 589.51, "pos": 12, "before": "中國的中", "from": "興", "to": "芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
+{"start": 599.91, "pos": 7, "before": "像是這個", "from": "INFELIN", "to": "Infineon", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與詞彙提示均確認為英飛凌 Infineon，現行稿 INFELIN 為誤聽。"}
+{"start": 639.53, "pos": 0, "before": "", "from": "", "to": "要去跟你台積電競爭，", "after": "要去做三", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「要去跟你臺積電競爭」，現行逐字稿漏聽此句。"}
 {"start": 957.7, "pos": 8, "before": "一個叫做", "from": "SENHANS", "to": "Senhance", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
 {"start": 960.8, "pos": 5, "before": "們中文叫", "from": "SENHANS", "to": "Senhance", "after": "的一個醫", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
 {"start": 963.98, "pos": 8, "before": "講說這個", "from": "SENHANS", "to": "Senhance", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
 {"start": 969.42, "pos": 4, "before": "然後這個", "from": "SENHANS", "to": "Senhance", "after": "手術系統", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
 {"start": 971.46, "pos": 3, "before": "但其實", "from": "SENHANS", "to": "Senhance", "after": "這家公司", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (term)"}
 {"start": 995.5, "pos": 3, "before": "那這個", "from": "SENHANS", "to": "Senhance", "after": "的系統呢", "source": "llm:qwen/qwen3.8-27b", "note": "SENHANS→Senhance (company)"}
+{"start": 1018.1, "pos": 8, "before": "哈你看這", "from": "都", "to": "就是為", "after": "什麼專業", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫與後文語意均指向「這就是為什麼」，現行逐字稿漏字致語句不通。"}
 {"start": 1038.02, "pos": 9, "before": "到比方說", "from": "四星", "to": "世芯", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1041.22, "pos": 3, "before": "或是說", "from": "藥燈", "to": "耀登", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "藥燈→耀登"}
 {"start": 1187.74, "pos": 2, "before": "好像", "from": "連", "to": "聯", "after": "電也就漲", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
@@ -23,6 +27,7 @@
 {"start": 1263.46, "pos": 4, "before": "像比方說", "from": "普", "to": "譜", "after": "瑞是千元", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1264.98, "pos": 0, "before": "", "from": "佳", "to": "嘉", "after": "澤也是要", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 1268.14, "pos": 1, "before": "那", "from": "微影", "to": "緯穎", "after": "也是很貴", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1312.82, "pos": 10, "before": "r開出來", "from": "都很好", "to": "也是雙Beat", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "財報術語雙Beat非bit"}
 {"start": 1495.12, "pos": 2, "before": "乾媽", "from": "Catherine", "to": "Cathie", "after": " Woo", "source": "qwen:qwen/qwen3.8-27b", "note": "Catherine→Cathie"}
 {"start": 1548.96, "pos": 18, "before": "unes", "from": "賬", "to": "帳", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1580.86, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大不吝分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -36,10 +41,13 @@
 {"start": 1762.15, "pos": 14, "before": "面聊到的", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1764.11, "pos": 6, "before": "你設一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1771.39, "pos": 2, "before": "所以", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1871.74, "pos": 5, "before": "後比方說", "from": "中", "to": "重", "after": "壓某個東", "source": "dual_asr:breeze25+qwen4+audit", "note": "「中壓」為同音誤聽，語意與上下文均指「重壓」（重倉加碼），對照聽寫亦為「重壓」。"}
 {"start": 2140.42, "pos": 7, "before": "設定一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2178.32, "pos": 2, "before": "五星", "from": "海", "to": "癌", "after": "大崔崔崔", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2193.84, "pos": 3, "before": "就他們", "from": "一下", "to": "要", "after": "輪流的反", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「要輪流」，語意更合理；「一下輪流」不符上下文邏輯。"}
 {"start": 2217.7, "pos": 1, "before": "那", "from": "打理由", "to": "達里歐", "after": "雖然買中", "source": "qwen:qwen/qwen3.8-27b", "note": "打理由→達里歐"}
 {"start": 2257.16, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好小弟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
+{"start": 2264.46, "pos": 8, "before": "怎麼都不", "from": "OE", "to": " all in", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「OE」為「all in」的語音誤辨識，對照聽寫明確標註為 all in，語意為調侃聽眾什麼都懷疑、不 all in 任何股票。"}
 {"start": 2266.86, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "在能力跟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2278.24, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "最後祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 祝福AIDA→祝福癌大; 福AIDA→福癌大; 謝AIDA→謝癌大"}
 {"start": 2278.24, "pos": 8, "before": "最後祝福", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 祝福AIDA→祝福癌大; 福AIDA→福癌大; 謝AIDA→謝癌大"}

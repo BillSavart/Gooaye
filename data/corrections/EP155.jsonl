@@ -1,5 +1,6 @@
 {"start": 154.62, "pos": 24, "before": "來有一個", "from": "JEDY", "to": "JEDI", "after": "合約，J", "source": "git:bc19257"}
 {"start": 154.62, "pos": 138, "before": "，從本來", "from": "JEDY", "to": "JEDI", "after": "變成JW", "source": "git:bc19257"}
+{"start": 154.62, "pos": 31, "before": "I合約，", "from": "Join", "to": "Joint", "after": " Ent", "source": "dual_asr:breeze25+qwen4+audit", "note": "JEDI 全名為 Joint Enterprise Defense Infrastructure，Breeze 聽寫亦為 Joint，現行逐字稿 Join 有誤"}
 {"start": 197.84, "pos": 15, "before": "本來尖牙", "from": "鼓", "to": "股", "after": "之一的這", "source": "qwen:qwen/qwen3.8-27b", "note": "尖牙鼓→尖牙股"}
 {"start": 197.84, "pos": 31, "before": "人說尖牙", "from": "鼓", "to": "股", "after": "的N應該", "source": "qwen:qwen/qwen3.8-27b", "note": "尖牙鼓→尖牙股"}
 {"start": 205.04, "pos": 68, "before": "了一集，", "from": "往", "to": "網", "after": "飛往地上", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}

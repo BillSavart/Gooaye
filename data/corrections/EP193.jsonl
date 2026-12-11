@@ -1,5 +1,8 @@
 {"start": 158.96, "pos": 68, "before": "就是他的", "from": "Chain", "to": "Churn", "after": " Rat", "source": "git:bc19257"}
+{"start": 215.82, "pos": 62, "before": "商業片小", "from": "片", "to": "品", "after": "這樣，但", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「小品」，指小型商業片，語意更精確。"}
 {"start": 321.38, "pos": 24, "before": "B的話，", "from": "Internet Broker", "to": "Interactive Brokers", "after": "它是目前", "source": "git:bc19257"}
+{"start": 346.92, "pos": 12, "before": "你交易量", "from": "在一定的程度上的話，你可以去做當沖。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "刪重複幻覺保留開頭"}
+{"start": 349.28, "pos": 0, "before": "", "from": "但是", "to": "", "after": "在一定的", "source": "dual_asr:breeze25+qwen4+audit", "note": "刪贅詞但是留一點多"}
 {"start": 369.14, "pos": 21, "before": "例來說像", "from": "付", "to": "複", "after": "委託就是", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 515.32, "pos": 11, "before": "啊，那囤", "from": "金", "to": "晶", "after": "片也確實", "source": "qwen:qwen/qwen3.8-27b", "note": "金片→晶片"}
 {"start": 602.18, "pos": 8, "before": "詠啊、瑞", "from": "玉", "to": "昱", "after": "啊、發哥", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞玉→瑞昱"}
@@ -10,6 +13,7 @@
 {"start": 777.6, "pos": 4, "before": "南亞科跟", "from": "萬", "to": "旺", "after": "宏還有華", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
 {"start": 1039.34, "pos": 0, "before": "", "from": "Lucy Mortar", "to": "Lucid Motors", "after": "上漲，", "source": "git:bc19257"}
 {"start": 1132.62, "pos": 14, "before": "ath ", "from": "Palihapiti", "to": "Palihapitiya", "after": ",", "source": "git:bc19257"}
+{"start": 1190.94, "pos": 13, "before": "ian跟", "from": "Lucy Mortar", "to": "Lucid Motors", "after": "的出現，", "source": "dual_asr:breeze25+qwen4+audit", "note": "本集報告提及標的為 Lucid Motors (LCID)，對照聽寫亦為相近音，Whisper 誤聽為 Lucy Mortar。"}
 {"start": 1258.3, "pos": 0, "before": "", "from": "他已經沒有在空特斯拉，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1259.92, "pos": 7, "before": "進了這個", "from": "Lucky", "to": "Lockheed", "after": " Mar", "source": "git:bc19257"}
 {"start": 1306.37, "pos": 7, "before": "面講那個", "from": "Chumash Palihapiti", "to": "Chamath Palihapitiya", "after": ",", "source": "review", "note": "tier1c: Chamath Palihapitiya"}
@@ -24,6 +28,8 @@
 {"start": 1529.22, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "繼續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1567.82, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大覺得主", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1729.66, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1749.54, "pos": 10, "before": "出了幾根", "from": "時薪", "to": "實心", "after": "大紅K,", "source": "dual_asr:breeze25+qwen4+audit", "note": "「時薪」為誤聽，技術線型應為「實心大紅K」，對照聽寫確認。"}
+{"start": 1752.66, "pos": 5, "before": "為瘋狗流", "from": "行", "to": "的交易", "after": "者，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「瘋狗流行者」為誤聽，應為交易流派名詞「瘋狗流的交易者」。"}
 {"start": 1759.9, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1761.92, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大秋口L", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1761.92, "pos": 3, "before": "祝癌大", "from": "秋口Lisa", "to": "ChocoLisa", "after": "小竹偉身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 秋口→Choco"}
@@ -33,6 +39,7 @@
 {"start": 2087.9, "pos": 3, "before": "那最近", "from": "挨", "to": "癌", "after": "大教了很", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2094.24, "pos": 5, "before": "最後想問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2100.3, "pos": 13, "before": "在不會咬", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2100.3, "pos": 8, "before": "我的兒子", "from": "實", "to": "現", "after": "在不會咬", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為現在非再也"}
 {"start": 2109.8, "pos": 8, "before": "他去欺負", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2136.45, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大好想問", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2136.45, "pos": 6, "before": "大好想問", "from": "挨", "to": "癌", "after": "大對於能", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -44,3 +51,5 @@
 {"start": 2445.29, "pos": 11, "before": "股癌跟寫", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2546.57, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號幹，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2621.89, "pos": 13, "before": " of ", "from": "Fund", "to": "Thumb", "after": ",", "source": "git:bc19257"}
+{"start": 2680.5, "pos": 12, "before": "會知道說", "from": "你", "to": "幹其實", "after": "找錢沒有", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 明確聽出「說幹」「其實」「啦」，現行漏詞且多了個多餘的「你」。"}
+{"start": 2680.5, "pos": 21, "before": "沒有很難", "from": "", "to": "啦", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze 明確聽出「說幹」「其實」「啦」，現行漏詞且多了個多餘的「你」。"}

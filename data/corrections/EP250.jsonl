@@ -1,5 +1,6 @@
 {"start": 214.21, "pos": 102, "before": "點就是在", "from": "Cuphead", "to": "cockpit", "after": "裡面這個", "source": "git:bc19257"}
 {"start": 214.21, "pos": 116, "before": "個人，在", "from": "Box", "to": "cockpit", "after": "裡面這個", "source": "git:bc19257"}
+{"start": 441.29, "pos": 11, "before": "ery ", "from": "power", "to": "packs", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "後文提到「你是在做電池包的」，原文應為 battery packs（電池包），非 battery power。"}
 {"start": 911.1, "pos": 14, "before": "你真的是", "from": "隻", "to": "只", "after": "看得到壞", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1296.15, "pos": 1, "before": "烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1778.59, "pos": 12, "before": "di推薦", "from": "挨", "to": "癌", "after": "大漲知識", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

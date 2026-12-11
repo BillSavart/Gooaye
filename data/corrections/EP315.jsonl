@@ -4,9 +4,13 @@
 {"start": 610.47, "pos": 21, "before": "導體期、", "from": "胎質", "to": "台指", "after": "期，然後", "source": "qwen:qwen/qwen3.8-27b", "note": "胎質期→台指期"}
 {"start": 671.83, "pos": 19, "before": "或是一些", "from": "胎質", "to": "台指", "after": "期的部位", "source": "qwen:qwen/qwen3.8-27b", "note": "胎質期→台指期"}
 {"start": 682.87, "pos": 28, "before": "還是要做", "from": "湄谷", "to": "美股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "湄谷→美股"}
+{"start": 826.44, "pos": 0, "before": "", "from": "前", "to": "什麼基本", "after": "面什麼公", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「基本面什麼」及「成長的」中的「的」字，對照聽寫可確認原音。"}
+{"start": 826.44, "pos": 13, "before": "未來成長", "from": "", "to": "的 ", "after": "GDP，", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏聽「基本面什麼」及「成長的」中的「的」字，對照聽寫可確認原音。"}
 {"start": 994.08, "pos": 5, "before": "直接去買", "from": "臺子旗", "to": "台指期", "after": "算了，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 995.62, "pos": 4, "before": "只是當然", "from": "臺子旗", "to": "台指期", "after": "跟這個半", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1052.42, "pos": 1, "before": "生", "from": "計", "to": "技", "after": "旗旗也是", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
+{"start": 1059.78, "pos": 3, "before": "希望說", "from": "給", "to": "可以有", "after": "更多的造", "source": "dual_asr:breeze25+qwen4+audit", "note": "期貨術語造市"}
+{"start": 1059.78, "pos": 10, "before": "更多的造", "from": "勢", "to": "市", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "期貨術語造市"}
 {"start": 1240.93, "pos": 4, "before": "然後還有", "from": "QVC", "to": "QQQ", "after": ",", "source": "git:bc19257"}
 {"start": 1507.47, "pos": 2, "before": "請教", "from": "AIDA", "to": "癌大", "after": "有關融資", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1509.35, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
@@ -14,12 +18,20 @@
 {"start": 1526.89, "pos": 2, "before": "反起", "from": "來", "to": "癌", "after": "大開意識", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1549.15, "pos": 2, "before": "可是", "from": "臺子", "to": "台指", "after": "期竟然相", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1554.22, "pos": 4, "before": "就是一般", "from": "臺子", "to": "台指", "after": "期會處在", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 1760.78, "pos": 6, "before": "他開始補", "from": "不補", "to": "部位的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「補不補」為誤聽，對照聽寫明確為「補部位的時候」，且語意上承接前文外資買超邏輯。"}
 {"start": 1796.86, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1801.88, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1834.98, "pos": 7, "before": "士天國一", "from": "揮", "to": "輝", "after": "的組合技", "source": "qwen:qwen/qwen3.8-27b", "note": "天國一揮→天國一輝"}
+{"start": 1876.44, "pos": 9, "before": "他們都會", "from": "趴", "to": "爬", "after": "回來，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「趴回來」為同音錯字，語意應為「爬回來」（東山再起之意），對照聽寫亦為「爬回來」。"}
+{"start": 1939.96, "pos": 0, "before": "", "from": "那種很多存股族的，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此區段僅出現一次「那種很多存股族的」，現行逐字稿在1938.40與1939.96重複出現相同句子，屬幻覺重複，刪除第二筆。"}
+{"start": 1996.84, "pos": 17, "before": "動一個大", "from": "型股票", "to": "槓桿", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在講保單的高槓桿特性，「大型股票」語意不通，對照聽寫為「大槓桿」。"}
 {"start": 2151.64, "pos": 3, "before": "最後問", "from": "Ida", "to": "癌大", "after": "跟Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2169.62, "pos": 2, "before": "只是", "from": "就是用", "to": "這方", "after": "面也是全", "source": "dual_asr:breeze25+qwen4+audit", "note": "「用面」明顯為「方面」的誤聽，對照聽寫與上下文一致。"}
 {"start": 2263.56, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2291.9, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大釣魚嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2557.72, "pos": 11, "before": "這個為本", "from": "源", "to": "業", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「本源」聽錯，對照聽寫與語意皆為「本業」（指以投資為本職工作），與後句「全職宅」呼應。"}
+{"start": 2704.52, "pos": 8, "before": "也是什麼", "from": "臨", "to": "領", "after": "死薪水，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「臨死薪水」應為「領死薪水」（固定死薪水的意思），語音上「領」被誤聽為「臨」。"}
+{"start": 2706.74, "pos": 6, "before": "我們也不", "from": "知道", "to": "是要", "after": "去歧視公", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「也不是要去」，語意更通順（不是要去歧視），與上下文一致；現行稿「也不知道去」語意不通。"}
 {"start": 2940.72, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號本身年", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2963.36, "pos": 6, "before": "就沒有小", "from": "麥", "to": "賣", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "小麥→小賣 (term)"}
 {"start": 2970.8, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

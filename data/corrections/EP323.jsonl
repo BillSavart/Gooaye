@@ -1,4 +1,9 @@
 {"start": 16.4, "pos": 47, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 42.56, "pos": 33, "before": "是輸入股", "from": "外", "to": "癌", "after": "的優惠碼", "source": "dual_asr:breeze25+qwen4+audit", "note": "修股癌保留GOOAYE"}
+{"start": 54.12, "pos": 15, "before": "格就可以", "from": "購買", "to": "取得VPN的服務", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「就可以取得 VPN 的服务」，現行逐字稿的「購買」與語音不符，且漏掉了「取得VPN的服務」。"}
+{"start": 86.14, "pos": 7, "before": "被大家講", "from": "真", "to": "中", "after": "了，我真", "source": "dual_asr:breeze25+qwen4+audit", "note": "「講真」語意不通，對照聽寫為「講中」，上下文指被listeners說中。"}
+{"start": 214.7, "pos": 0, "before": "", "from": "我想", "to": "講", "after": "說那個其", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「講說」，語意更通順（向老婆承認時說的），但兩者音近，把握中等。"}
+{"start": 416.09, "pos": 0, "before": "", "from": "其實哈利波特", "to": "因為 JK Rowling 他", "after": "是一個，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「因為 JK Rowling 他是一個」，現行逐字稿漏聽了 JK Rowling 且誤將主詞寫成哈利波特。"}
 {"start": 944.82, "pos": 4, "before": "台積電的", "from": "加", "to": "稼", "after": "動率最差", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 977.82, "pos": 7, "before": "第三季的", "from": "加", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 1109.58, "pos": 5, "before": "外一支大", "from": "全職", "to": "權值", "after": "臺達電，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
@@ -12,6 +17,7 @@
 {"start": 1758.28, "pos": 2, "before": "說出", "from": "AIDA", "to": "癌大", "after": "瘦回瓜子", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1796.7, "pos": 2, "before": "還是", "from": "實行", "to": "新興", "after": "媒體，", "source": "git:bc19257"}
 {"start": 2050.96, "pos": 2, "before": "他的", "from": "4P", "to": "Forward P/E", "after": "是接近快", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
+{"start": 2123.68, "pos": 0, "before": "", "from": "最安", "to": "主委安安，", "after": "五星好評", "source": "dual_asr:breeze25+qwen4+audit", "note": "聽眾問候主委安安"}
 {"start": 2125.24, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "有沒有聽", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2137.64, "pos": 5, "before": "然只能夠", "from": "AIDA", "to": "癌大", "after": "線上陪我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2140.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號從頭開", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -38,4 +44,5 @@
 {"start": 2651.24, "pos": 9, "before": "分幾筆打", "from": "0608", "to": "006208", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "0608→006208"}
 {"start": 2655.54, "pos": 2, "before": "負力", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2671.72, "pos": 2, "before": "那做", "from": "來", "to": "癌", "after": "大家在投", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2671.72, "pos": 1, "before": "那", "from": "做癌", "to": "祝", "after": "大家在投", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處語境為祝福聽眾「祝大家在投資生涯上」，非稱呼癌大。Breeze 亦聽為「大家」。"}
 {"start": 2693.78, "pos": 16, "before": "灣的債券", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}

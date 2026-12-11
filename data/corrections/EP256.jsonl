@@ -1,8 +1,12 @@
 {"start": 91.32, "pos": 21, "before": "只要輸入", "from": "GOOAY1-90", "to": "GOOAYE-90", "after": "就可以享", "source": "llm:qwen/qwen3.8-27b", "note": "GOOAY1-90→GOOAYE-90 (term)"}
 {"start": 91.32, "pos": 6, "before": "也提供了", "from": "國外", "to": "股癌", "after": "專屬的聽", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 169.0, "pos": 44, "before": "是為了哄", "from": "架", "to": "價", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "脈絡為收藏與炒高價格，哄價（炒價）才是正確用詞。"}
+{"start": 176.02, "pos": 0, "before": "", "from": "所以我", "to": "那有更多人可能就是單純", "after": "想說就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫確認漏聽「那有更多人可能就是單純想說就是」整句，原音為承接上句有些人收藏、有些人哄價的對比。"}
 {"start": 339.8, "pos": 13, "before": "什麼火箭", "from": "牙杯在墓寺", "to": "阿伯在募資", "after": "一樣，然", "source": "git:bc19257"}
 {"start": 533.96, "pos": 5, "before": "退是個人", "from": "賬", "to": "帳", "after": "戶沒錯，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 868.16, "pos": 11, "before": "000年", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1096.2, "pos": 10, "before": "ple ", "from": "Modern", "to": "Modem", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "語境為高通在蘋果手機中的數據機晶片，應為 modem（調變解調器），非 modern。對照聽寫亦標為 apple modem。"}
+{"start": 1179.88, "pos": 3, "before": "他們的", "from": "", "to": " guidance", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確顯示此處為「guidance」，現行逐字稿漏掉該英文詞。"}
 {"start": 1454.44, "pos": 6, "before": "如果你看", "from": "臺子", "to": "台指", "after": "夜盤就知", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1757.58, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1758.12, "pos": 5, "before": "教一下元", "from": "泰", "to": "太", "after": "在強極點", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
@@ -22,12 +26,22 @@
 {"start": 2235.97, "pos": 1, "before": "法", "from": "輪", "to": "人", "after": "現在買什", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2283.01, "pos": 6, "before": "我們的大", "from": "全資", "to": "權值", "after": "股聯發科", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
 {"start": 2297.25, "pos": 8, "before": "什麼財經", "from": "王", "to": "網", "after": "美，", "source": "git:bc19257"}
+{"start": 2446.07, "pos": 2, "before": "他媽", "from": "抬", "to": "台", "after": "股直接破", "source": "dual_asr:breeze25+qwen4+audit", "note": "「破跌」非正確用法，應為「破底」（跌破底部）；Breeze 聽寫亦為「破底」。另「抬股」應為「臺股」。"}
+{"start": 2446.07, "pos": 7, "before": "股直接破", "from": "跌", "to": "底", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「破跌」非正確用法，應為「破底」（跌破底部）；Breeze 聽寫亦為「破底」。另「抬股」應為「臺股」。"}
 {"start": 2504.43, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你上次", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2513.61, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大說上一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2519.23, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大心中一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2520.65, "pos": 10, "before": "已經深植", "from": "愛", "to": "癌", "after": "大內心了", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2645.45, "pos": 0, "before": "", "from": "因", "to": "", "after": "為Jef", "source": "dual_asr:breeze25+qwen4+audit", "note": "勿刪Jeff改為為Jeff"}
+{"start": 2645.45, "pos": 5, "before": "Jeff", "from": "", "to": "，", "after": "然後去跟", "source": "dual_asr:breeze25+qwen4+audit", "note": "勿刪Jeff改為為Jeff"}
 {"start": 2665.75, "pos": 4, "before": "上述都是", "from": "一人一人", "to": "year-on-year", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "一人一人→year-on-year"}
 {"start": 2672.51, "pos": 10, "before": "AMD跟", "from": "Marvel", "to": "Marvell", "after": "", "source": "git:bc19257"}
 {"start": 2675.45, "pos": 2, "before": "好那", "from": "Marvel", "to": "Marvell", "after": "是已經早", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2705.45, "pos": 2, "before": "然後", "from": "扣", "to": "call", "after": "又沒有扣", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論AMD選擇權部位，「扣」是「call」（買權）的誤聽。對照聽寫亦為code（即call）。"}
+{"start": 2705.45, "pos": 9, "before": "l又沒有", "from": "扣", "to": "call", "after": "很遠", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文在討論AMD選擇權部位，「扣」是「call」（買權）的誤聽。對照聽寫亦為code（即call）。"}
+{"start": 2707.53, "pos": 0, "before": "", "from": "扣", "to": "call", "after": "幾個月之", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「扣」應為「call」。"}
+{"start": 2707.53, "pos": 9, "before": "個月之後", "from": "扣", "to": "call", "after": "在100", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，「扣」應為「call」。"}
+{"start": 2709.21, "pos": 3, "before": "非常高", "from": "几", "to": "機", "after": "率會吃歸", "source": "dual_asr:breeze25+qwen4+audit", "note": "「几率」→「機率」（繁簡混用）；「吃歸零高」明顯聽錯，對照聽寫為「吃龜苓膏」，為選擇權到期歸零的俗稱。"}
+{"start": 2709.21, "pos": 7, "before": "機率會吃", "from": "歸零高", "to": "龜苓膏", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「几率」→「機率」（繁簡混用）；「吃歸零高」明顯聽錯，對照聽寫為「吃龜苓膏」，為選擇權到期歸零的俗稱。"}
 {"start": 2923.77, "pos": 3, "before": "那白衛", "from": "挨", "to": "癌", "after": "大借高後", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2949.91, "pos": 8, "before": "到那個元", "from": "泰", "to": "太", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}

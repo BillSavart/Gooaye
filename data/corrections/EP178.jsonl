@@ -1,9 +1,19 @@
+{"start": 5.62, "pos": 7, "before": "在考完多", "from": "億", "to": "益", "after": "之後常常", "source": "dual_asr:breeze25+qwen4+audit", "note": "「多億」為「多益」（TOEIC 英檢）之誤聽，對照聽寫明確為「多益」。"}
 {"start": 67.44, "pos": 19, "before": "999的", "from": "多益之愛", "to": "艾", "after": "力線上課", "source": "git:bc19257"}
+{"start": 67.44, "pos": 19, "before": "999的", "from": "艾", "to": "多益職涯", "after": "力線上課", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫兩處均為「多益職涯力線上課程」，現行稿漏聽「多益職涯力」僅留殘片「艾力」。"}
 {"start": 73.36, "pos": 42, "before": "999的", "from": "多益之愛", "to": "艾", "after": "力線上課", "source": "git:bc19257"}
+{"start": 73.36, "pos": 42, "before": "999的", "from": "艾", "to": "多益職涯", "after": "力線上課", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，對照聽寫此處亦為「多益之愛力」（即多益職涯力），現行稿同樣漏聽。"}
 {"start": 147.74, "pos": 22, "before": "方說像《", "from": "自負", "to": "致富", "after": "心態》很", "source": "llm:qwen/qwen3.8-27b", "note": "自負心態→致富心態 (term)"}
+{"start": 410.5, "pos": 0, "before": "", "from": "sharp", "to": "Sharpe", "after": " rat", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處討論策略績效指標，應為 Sharpe ratio（夏普比率）與 Sortino ratio（索提諾比率），現行稿 sortium 為明顯誤聽。"}
+{"start": 410.5, "pos": 14, "before": "io或是", "from": "sortium", "to": "Sortino", "after": " rat", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處討論策略績效指標，應為 Sharpe ratio（夏普比率）與 Sortino ratio（索提諾比率），現行稿 sortium 為明顯誤聽。"}
 {"start": 516.78, "pos": 13, "before": "iff ", "from": "Esness", "to": "Asness", "after": ",", "source": "git:bc19257"}
 {"start": 522.6, "pos": 10, "before": "一位叫做", "from": "Bob", "to": "Boaz", "after": " Wei", "source": "git:bc19257"}
+{"start": 942.61, "pos": 0, "before": "", "from": "他", "to": "我掛", "after": "在那邊給", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我掛在那邊給你買」，語境是主力自己掛價引誘散戶上鉤，主詞應為「我」、動詞應為「掛在」。現行逐字稿「他在那邊」明顯聽錯。"}
 {"start": 981.79, "pos": 2, "before": "就是", "from": "骨牌", "to": "股癌", "after": "傳送門點", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 1253.97, "pos": 5, "before": "一些巨石", "from": "相生", "to": "強森", "after": "的片子，", "source": "dual_asr:breeze25+qwen4+audit", "note": "台灣譯名巨石強森"}
+{"start": 1357.43, "pos": 9, "before": "那個什麼", "from": "Rack It Rough", "to": "Wreck-It Ralph", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "電影名《Wreck-It Ralph》被誤聽為 Rack It Rough，後文「修屋子的工人」可確認。"}
+{"start": 1360.31, "pos": 7, "before": "個角色是", "from": "Rack It Rough", "to": "Wreck-It Ralph", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "同上，電影與角色名皆為 Wreck-It Ralph。"}
+{"start": 1473.77, "pos": 0, "before": "", "from": "因為我沒有預購到第一波iPhone,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "此句與[1470.95]完全重複，屬幻覺；對照聽寫此時間點為「因為我用電腦網頁版的超卡」，但後文[1473.91]已正確承接該句，故直接刪除重複段即可。"}
 {"start": 1505.23, "pos": 3, "before": "那感謝", "from": "來", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1506.45, "pos": 3, "before": "想請問", "from": "來", "to": "癌", "after": "大對於零", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1515.03, "pos": 2, "before": "那問", "from": "來", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -29,4 +39,5 @@
 {"start": 2280.4, "pos": 1, "before": "那", "from": "MULA", "to": "Miula", "after": "我之前有", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula"}
 {"start": 2282.02, "pos": 0, "before": "", "from": "MULA", "to": "Miula", "after": "也不錯，", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula"}
 {"start": 2282.56, "pos": 0, "before": "", "from": "MULA", "to": "Miula", "after": "也是會跟", "source": "qwen:qwen/qwen3.8-27b", "note": "MULA→Miula"}
+{"start": 2412.17, "pos": 0, "before": "", "from": "直接", "to": "你可以", "after": "這樣做，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你可以這樣做」，與上下文語意一致（建議年輕人可以嘗試），現行逐字稿可能誤聽。"}
 {"start": 2583.4, "pos": 6, "before": "再加一個", "from": "EVE、EVDA", "to": "EV/EBITDA", "after": ",", "source": "review", "note": "tier1c: EV/EBITDA"}

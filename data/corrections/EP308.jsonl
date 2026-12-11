@@ -1,3 +1,5 @@
+{"start": 85.31, "pos": 5, "before": "婚紀念日", "from": "或什麼的", "to": "也會忘記", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "去重保留句內修正"}
+{"start": 503.1, "pos": 0, "before": "", "from": "就", "to": "我之前", "after": "跟他講說", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確有「之前」二字，現行逐字稿漏詞。"}
 {"start": 596.02, "pos": 8, "before": "廠就中砂", "from": "聖洋", "to": "昇陽", "after": "辦，", "source": "qwen:qwen/qwen3.8-27b", "note": "聖洋→昇陽"}
 {"start": 612.58, "pos": 10, "before": "些人在看", "from": "廣照", "to": "光罩", "after": "，", "source": "git:bc19257"}
 {"start": 614.82, "pos": 4, "before": "為什麼看", "from": "廣照", "to": "光罩", "after": "？", "source": "qwen:qwen/qwen3.8-27b", "note": "廣照→光罩"}
@@ -17,17 +19,22 @@
 {"start": 1266.14, "pos": 0, "before": "", "from": "加勒", "to": "家樂", "after": "福可能要", "source": "git:bc19257"}
 {"start": 1301.43, "pos": 2, "before": "富邦", "from": "美", "to": "媒", "after": "，", "source": "git:bc19257"}
 {"start": 1302.41, "pos": 7, "before": "會挑富邦", "from": "美", "to": "媒", "after": "？", "source": "git:bc19257"}
+{"start": 1360.22, "pos": 12, "before": "O會統一", "from": "這樣", "to": "江山", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「統一這樣」語意不通，對照聽寫為「統一江山」（成語），前後文在講MOMO購物種類齊全、什麼都買得到，用「統一江山」合理。"}
 {"start": 1365.78, "pos": 7, "before": "認為富邦", "from": "美", "to": "媒", "after": "是可以買", "source": "qwen:qwen/qwen3.8-27b", "note": "富邦美→富邦媒"}
 {"start": 1368.04, "pos": 2, "before": "再來", "from": "COCO", "to": "可口", "after": "可樂，", "source": "git:bc19257"}
 {"start": 1379.32, "pos": 4, "before": "寶雅大樹", "from": "要舉", "to": "藥局", "after": "，", "source": "git:bc19257"}
+{"start": 1391.1, "pos": 4, "before": "以前我不", "from": "喜歡", "to": "懂", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「以前我不懂」，與前後文邏輯一致（因為不懂所以從來沒進去過寶雅），現行逐字稿「不喜歡」明顯聽錯。"}
 {"start": 1431.26, "pos": 2, "before": "再來", "from": "Unicor", "to": "Uniqlo", "after": ",", "source": "git:bc19257"}
 {"start": 1435.44, "pos": 0, "before": "", "from": "Unicor", "to": "Uniqlo", "after": "是買得到", "source": "qwen:qwen/qwen3.8-27b", "note": "Unicor→Uniqlo"}
 {"start": 1436.26, "pos": 5, "before": "就跟我說", "from": "Unicor", "to": "Uniqlo", "after": "還是比Z", "source": "qwen:qwen/qwen3.8-27b", "note": "Unicor→Uniqlo"}
 {"start": 1609.53, "pos": 12, "before": "的價值股", "from": "付P", "to": "復辟", "after": ",", "source": "review", "note": "tier1b: value stock revival"}
 {"start": 1711.57, "pos": 11, "before": "一個會有", "from": "painting", "to": "panic", "after": " att", "source": "git:bc19257"}
+{"start": 1734.13, "pos": 4, "before": "醫生來巡", "from": "訪", "to": "房", "after": "的時候，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「巡房」，醫院場景用「巡房」更合理。"}
+{"start": 1796.99, "pos": 0, "before": "", "from": "撿完鰭袋", "to": "剪完臍帶", "after": "之後，", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為剪完臍帶"}
 {"start": 1982.09, "pos": 11, "before": "接開一桌", "from": "古埃", "to": "股癌", "after": "雙北韭菜", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1992.15, "pos": 6, "before": "想來感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2104.79, "pos": 4, "before": "白衛我聽", "from": "來", "to": "癌", "after": "大這麼久", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2301.14, "pos": 2, "before": "我是", "from": "在", "to": "來", "after": "體驗世界", "source": "dual_asr:breeze25+qwen4+audit", "note": "漏字「來」，對照聽寫明確為「我是來體驗世界的」"}
 {"start": 2397.48, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有金", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2402.98, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號預算5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2480.46, "pos": 12, "before": "那種什麼", "from": "TikTrak", "to": "Tick Trade", "after": "之類的，", "source": "git:bc19257"}

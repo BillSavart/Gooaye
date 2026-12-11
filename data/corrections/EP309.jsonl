@@ -1,21 +1,28 @@
 {"start": 4.38, "pos": 31, "before": "壓力加上", "from": "骨骸", "to": "股海", "after": "人生起起", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 4.38, "pos": 7, "before": "夜的打拼", "from": "丁", "to": "盯", "after": "盤、經常", "source": "dual_asr:breeze25+qwen4+audit", "note": "「盯盤」為股市常用術語（密切注視盤面），Breeze 亦聽出「盯盤」，現行逐字稿誤為同音的「丁盤」。"}
+{"start": 145.38, "pos": 23, "before": "班，親愛", "from": "的京城", "to": "精誠", "after": "上餐廳，", "source": "dual_asr:breeze25+qwen4+audit", "note": "軍校口號親愛精誠"}
+{"start": 316.8, "pos": 19, "before": "，像我們", "from": "家", "to": "現在", "after": "總統是女", "source": "dual_asr:breeze25+qwen4+audit", "note": "「家」應為「在」，語意為「像我們現在總統是女的」，對照聽寫一致。"}
 {"start": 448.42, "pos": 33, "before": "是所謂的", "from": "散", "to": "傘", "after": "兵啦，", "source": "git:bc19257"}
 {"start": 455.36, "pos": 8, "before": "始會在大", "from": "五", "to": "武", "after": "營受訓，", "source": "git:bc19257"}
 {"start": 455.36, "pos": 16, "before": "，現在大", "from": "五", "to": "武", "after": "營聽說好", "source": "git:bc19257"}
 {"start": 473.66, "pos": 38, "before": "，所以大", "from": "五", "to": "武", "after": "營的氛圍", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 480.82, "pos": 2, "before": "就大", "from": "五", "to": "武", "after": "營是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 515.56, "pos": 17, "before": "麼他媽搭", "from": "C13棟", "to": "C-130", "after": "，然後要", "source": "git:bc19257"}
+{"start": 569.54, "pos": 10, "before": "多打一點", "from": "把", "to": "靶", "after": "，然後可", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為軍事訓練射擊語境，「把」應為「靶」（靶場），對照聽寫亦為「靶」。"}
 {"start": 698.84, "pos": 7, "before": "正就有兩", "from": "匹", "to": "皮", "after": "將軍的名", "source": "git:bc19257"}
 {"start": 728.62, "pos": 4, "before": "像你在大", "from": "五", "to": "武", "after": "營的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 971.92, "pos": 18, "before": "Long", "from": " Show", "to": "/Short", "after": "的多空配", "source": "git:bc19257"}
+{"start": 1176.22, "pos": 2, "before": "方唐", "from": "靖", "to": "鏡", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "粵語成語「胡亂噏廿四、方唐鏡」，現行稿誤以同音字「靖」替代「鏡」。"}
 {"start": 1538.35, "pos": 9, "before": "想不到烏", "from": "鴉", "to": "俄", "after": "戰爭嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1567.61, "pos": 3, "before": "你把對", "from": "賬", "to": "帳", "after": "單拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1582.89, "pos": 4, "before": "那你把對", "from": "賬", "to": "帳", "after": "單拿出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1623.55, "pos": 0, "before": "", "from": "", "to": "因為最終他們背後", "after": "都是公司", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「因為最終他們背後」，現行逐字稿漏句。"}
 {"start": 1868.95, "pos": 10, "before": "要有一個", "from": "Age", "to": "Edge", "after": "在那邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1870.99, "pos": 12, "before": "股算是有", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1895.89, "pos": 3, "before": "那對於", "from": "Bitman", "to": "Bitmain", "after": ",", "source": "git:bc19257"}
 {"start": 1896.77, "pos": 8, "before": "大陸他的", "from": "頭", "to": "投", "after": "片量什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1930.29, "pos": 14, "before": "不會超過", "from": "20", "to": "120", "after": "%,", "source": "llm:qwen/qwen3.8-27b", "note": "20%→120% (number)"}
+{"start": 1975.49, "pos": 4, "before": "那本來也", "from": "說", "to": "都是", "after": "在正軌上", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「那本來也都是在正軌上面的」，現行逐字稿漏了「都」字且「說」應為「在」。"}
 {"start": 2002.43, "pos": 9, "before": "認為他跟", "from": "王菲", "to": "網飛", "after": "的劇本比", "source": "git:bc19257"}
 {"start": 2018.15, "pos": 1, "before": "像", "from": "王菲", "to": "網飛", "after": "是從高點", "source": "qwen:qwen/qwen3.8-27b", "note": "王菲→網飛"}
 {"start": 2034.01, "pos": 5, "before": "可能除了", "from": "margin code", "to": "Margin Call", "after": ",", "source": "git:bc19257"}
@@ -29,6 +36,7 @@
 {"start": 2222.32, "pos": 2, "before": "記得", "from": "愛", "to": "癌", "after": "大有一集", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2227.44, "pos": 6, "before": "問題想問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2296.12, "pos": 5, "before": "能都在網", "from": "絡", "to": "路", "after": "論壇上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2301.28, "pos": 7, "before": "自己身邊", "from": "", "to": "一堆這樣的人嘛，然後再來就是說自己", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "補漏句去後段重複"}
 {"start": 2394.02, "pos": 7, "before": "建商又有", "from": "受", "to": "壽", "after": "險", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2396.22, "pos": 3, "before": "自己的", "from": "受", "to": "壽", "after": "險買", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2396.98, "pos": 0, "before": "", "from": "受", "to": "壽", "after": "險錢哪來", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
@@ -47,3 +55,4 @@
 {"start": 3013.95, "pos": 2, "before": "聽到", "from": "挨", "to": "癌", "after": "大小舅子", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 3046.59, "pos": 0, "before": "", "from": "伊洛戰鏡", "to": "遺落戰境", "after": "", "source": "git:bc19257"}
 {"start": 3058.59, "pos": 0, "before": "", "from": "Water Meaty", "to": "Walter Mitty", "after": "一樣", "source": "git:bc19257"}
+{"start": 3069.97, "pos": 0, "before": "", "from": "我可都", "to": "會回頭", "after": "看你", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「會回頭看你」，與前句「有一個正妹」語意完全吻合；現行逐字稿「我可都看你」明顯誤聽。"}

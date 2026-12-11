@@ -4,16 +4,22 @@
 {"start": 567.4, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "我選擇是", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 570.48, "pos": 9, "before": "的錢換到", "from": "Marvel", "to": "Marvell", "after": "去，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 573.56, "pos": 9, "before": "麼高通跟", "from": "Marvel", "to": "Marvell", "after": "是一個競", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 659.68, "pos": 5, "before": "夠回正是", "from": "Omitofo", "to": "阿彌陀佛", "after": ",", "source": "dual_asr:breeze25+qwen4+audit", "note": "「Omitofo」為語音辨識幻覺，對照聽寫確認原音為「阿彌陀佛」。"}
 {"start": 729.5, "pos": 28, "before": "gon ", "from": "Agent", "to": "8 Gen", "after": " 1，就", "source": "git:bc19257"}
 {"start": 746.9, "pos": 0, "before": "", "from": "Fabulous", "to": "Fabless", "after": "，應該會", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
+{"start": 823.6, "pos": 17, "before": "是高通的", "from": "Agent1", "to": "8 Gen 1", "after": "，其實一", "source": "dual_asr:breeze25+qwen4+audit", "note": "高通8 Gen 1非Armv1"}
+{"start": 870.19, "pos": 18, "before": "dry的", "from": "過程", "to": "鍋", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「過程」明顯是「鍋」（台語用法：都是它的鍋）的同音誤聽，上下文在討論發熱責任歸屬。"}
 {"start": 895.61, "pos": 34, "before": "去台積電", "from": "頭", "to": "投", "after": "片的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 902.61, "pos": 7, "before": "等到他的", "from": "Agent", "to": "8 Gen", "after": " 2出來", "source": "git:bc19257"}
 {"start": 932.61, "pos": 1, "before": "在", "from": "頭", "to": "投", "after": "片到", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1060.83, "pos": 2, "before": "恩智", "from": "普", "to": "浦", "after": "，英飛凌", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1082.61, "pos": 1, "before": "那", "from": "奧巴克", "to": "聯發科", "after": "有ASI", "source": "git:bc19257"}
+{"start": 1251.97, "pos": 16, "before": "個消息為", "from": "證", "to": "真", "after": "的話，那", "source": "dual_asr:breeze25+qwen4+audit", "note": "「為證」明顯聽錯，對照聽寫為「為真」；句尾漏「吧」語助詞"}
+{"start": 1251.97, "pos": 33, "before": "就是三星", "from": "", "to": "吧", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「為證」明顯聽錯，對照聽寫為「為真」；句尾漏「吧」語助詞"}
 {"start": 1280.35, "pos": 10, "before": "的這個獵", "from": "物", "to": "戶", "after": "座Exy", "source": "git:bc19257"}
 {"start": 1303.49, "pos": 35, "before": "米轉投到", "from": "GrowthFounder", "to": "GlobalFoundries", "after": "，我覺得", "source": "git:bc19257"}
 {"start": 1330.99, "pos": 1, "before": "又", "from": "粗薄", "to": "出包", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "粗薄→出包 (term)"}
+{"start": 1413.47, "pos": 0, "before": "", "from": "", "to": "我跟你講我現在聊台股標的", "after": "我都超注", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示此處有漏句「我跟你講我現在聊臺股標的」，現行逐字稿直接跳到「我都超注意的」，漏失了關鍵語句。"}
 {"start": 1618.66, "pos": 1, "before": "天", "from": "氣", "to": "璣 ", "after": "8100", "source": "git:bc19257"}
 {"start": 1621.86, "pos": 1, "before": "天", "from": "氣", "to": "璣 ", "after": "8100", "source": "git:bc19257"}
 {"start": 1676.97, "pos": 5, "before": "是說什麼", "from": "Kager", "to": "CAGR", "after": "成長率", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}
@@ -32,6 +38,8 @@
 {"start": 2027.48, "pos": 29, "before": "或是選擇", "from": "00608", "to": "006208", "after": "等產品，", "source": "git:bc19257"}
 {"start": 2027.48, "pos": 39, "before": "等產品，", "from": "掛", "to": "括", "after": "號資金大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2038.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號因為買", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2067.94, "pos": 0, "before": "", "from": "覺得", "to": "舉例來說", "after": "如果你是", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「它可以舉例來說如果你是正指標或是反指標」，語意上「舉例來說」才通順；「覺得」明顯是誤聽。"}
+{"start": 2067.94, "pos": 11, "before": "是正指標", "from": "還", "to": "或", "after": "是反指標", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「它可以舉例來說如果你是正指標或是反指標」，語意上「舉例來說」才通順；「覺得」明顯是誤聽。"}
 {"start": 2141.59, "pos": 6, "before": "果你說買", "from": "0608", "to": "006208", "after": "，我覺得", "source": "git:bc19257"}
 {"start": 2158.31, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "身為特斯", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2158.31, "pos": 32, "before": "嗎？那駐", "from": "AIDA", "to": "癌大", "after": "股市賺蛋", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -41,6 +49,9 @@
 {"start": 2213.04, "pos": 22, "before": "六個月，", "from": "掛", "to": "括", "after": "號賺兩個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2224.2, "pos": 25, "before": "是設一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2281.72, "pos": 14, "before": "始一起聽", "from": "AIDA", "to": "癌大", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
+{"start": 2307.81, "pos": 2, "before": "是在", "from": "秀感", "to": "修竿", "after": "的時候會", "source": "dual_asr:breeze25+qwen4+audit", "note": "修竿會聽與股癌"}
+{"start": 2307.81, "pos": 8, "before": "的時候會", "from": "停", "to": "聽", "after": "是不是，", "source": "dual_asr:breeze25+qwen4+audit", "note": "修竿會聽與股癌"}
+{"start": 2307.81, "pos": 31, "before": "歡迎收聽", "from": "鼓勵", "to": "股癌", "after": "，我是謝", "source": "dual_asr:breeze25+qwen4+audit", "note": "修竿會聽與股癌"}
 {"start": 2320.7, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "你好想請", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2607.33, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大好，小", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2616.81, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大的聲音", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -57,6 +68,8 @@
 {"start": 2921.49, "pos": 14, "before": "法了嗎，", "from": "掛", "to": "括", "after": "號您說早", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2931.45, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號每次是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2942.01, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大以供應", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2974.55, "pos": 24, "before": "魔嗎，就", "from": "一起說", "to": "提到", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就提到」，語意為之前那集有提到走火入魔的事。"}
+{"start": 3022.59, "pos": 10, "before": "以無法回", "from": "饋", "to": "答", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "語意為「無法回答（大家的問題）」，對照聽寫亦為「無法回答」；「回饋」在此脈絡不通。"}
 {"start": 3024.63, "pos": 15, "before": "很典型的", "from": "架頭", "to": "價投", "after": "做法，架", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 3024.63, "pos": 20, "before": "投做法，", "from": "架頭", "to": "價投", "after": "做法就是", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 3076.06, "pos": 25, "before": "下面有個", "from": "佳", "to": "嘉", "after": "晶，就漢", "source": "qwen:qwen/qwen3.8-27b", "note": "佳晶→嘉晶"}
@@ -65,6 +78,11 @@
 {"start": 3104.0, "pos": 18, "before": "是有切到", "from": "生化加", "to": "砷化鎵", "after": "", "source": "git:bc19257"}
 {"start": 3107.58, "pos": 6, "before": "矽，氮化", "from": "加", "to": "鎵", "after": "，磷化鷹", "source": "git:bc19257"}
 {"start": 3107.58, "pos": 10, "before": "鎵，磷化", "from": "鷹", "to": "銦", "after": "的", "source": "git:bc19257"}
+{"start": 3123.1, "pos": 6, "before": "要高，他", "from": "", "to": "是", "after": "可以在更", "source": "dual_asr:breeze25+qwen4+audit", "note": "修再並保GMC口誤"}
+{"start": 3123.1, "pos": 9, "before": "他是可以", "from": "在", "to": "再", "after": "更高的什", "source": "dual_asr:breeze25+qwen4+audit", "note": "修再並保GMC口誤"}
+{"start": 3123.1, "pos": 13, "before": "再更高的", "from": "", "to": "，", "after": "什麼GM", "source": "dual_asr:breeze25+qwen4+audit", "note": "修再並保GMC口誤"}
+{"start": 3123.1, "pos": 19, "before": "麼GMC", "from": " ", "to": "、", "after": "AME", "source": "dual_asr:breeze25+qwen4+audit", "note": "修再並保GMC口誤"}
 {"start": 3133.9, "pos": 4, "before": "我覺得漢", "from": "磷", "to": "磊", "after": "跟佳晶這", "source": "git:bc19257"}
 {"start": 3133.9, "pos": 6, "before": "得漢磊跟", "from": "佳", "to": "嘉", "after": "晶這樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "佳晶→嘉晶"}
+{"start": 3153.72, "pos": 5, "before": "是有基本", "from": "", "to": "面", "after": "支撐沒錯", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「基本面支撐」，ABF載板語境下「基本面」更合理。"}
 {"start": 3159.66, "pos": 9, "before": "這樣子的", "from": "表弟", "to": "標的", "after": "啊", "source": "git:bc19257"}

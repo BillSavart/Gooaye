@@ -1,15 +1,26 @@
 {"start": 2.0, "pos": 161, "before": "茫然的菜", "from": "肌", "to": "雞", "after": "父母在小", "source": "qwen:qwen/qwen3.8-27b", "note": "菜肌→菜雞"}
 {"start": 237.9, "pos": 7, "before": "很怪異的", "from": "XH-812", "to": "X Æ A-12", "after": " Mus", "source": "git:bc19257"}
+{"start": 237.9, "pos": 0, "before": "", "from": "", "to": "然後他們生了一個", "after": "名字也很", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「然後他們生了一個」，現行逐字稿漏掉此句，導致語意跳接不順。補回漏句。"}
+{"start": 237.9, "pos": 15, "before": "很怪異的", "from": "", "to": " ", "after": "X Æ ", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「然後他們生了一個」，現行逐字稿漏掉此句，導致語意跳接不順。補回漏句。"}
+{"start": 714.65, "pos": 5, "before": "是如果說", "from": "Cathy", "to": "Cathie", "after": "的選股是", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處討論 ARK Invest，主持人所指為 Cathie Wood。現行逐字稿「Cathy」為拼寫錯誤，對照聽寫「Cassie」亦指向同一人名（發音相近），應"}
 {"start": 855.99, "pos": 8, "before": "今天跑去", "from": "零樓方", "to": "林東芳", "after": "就要吃牛", "source": "git:bc19257"}
 {"start": 887.59, "pos": 3, "before": "1.5", "from": "億", "to": "%、", "after": "", "source": "git:bc19257"}
 {"start": 888.09, "pos": 3, "before": "1.3", "from": "億", "to": "%", "after": "", "source": "git:bc19257"}
+{"start": 918.09, "pos": 0, "before": "", "from": "幾", "to": "", "after": "多%", "source": "dual_asr:breeze25+qwen4+audit", "note": "前段已有點避重複"}
 {"start": 977.9, "pos": 3, "before": "現在對", "from": "Gamma", "to": "乾媽", "after": "應該是嗤", "source": "git:bc19257"}
+{"start": 1156.7, "pos": 4, "before": "我現在只", "from": "看到", "to": "是", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「我現在只是跟大家聊一個現象」，語意更通順且與後文銜接一致。"}
+{"start": 1185.7, "pos": 4, "before": "不是只是", "from": "指紋", "to": "止穩", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為止穩且只勿改隻"}
+{"start": 1186.84, "pos": 2, "before": "還有", "from": "居民", "to": "繼續", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為「不是隻是指紋，還有繼續往上進攻」，對照聽寫確認原音為「繼續」。"}
 {"start": 1244.8, "pos": 5, "before": "買我們家", "from": "CNP", "to": "CMP ", "after": "礦卡去挖", "source": "git:bc19257"}
+{"start": 1275.62, "pos": 4, "before": "超豪華的", "from": "", "to": "陣容", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「超豪華的陣容」，現行逐字稿漏掉「陣容」二字。"}
+{"start": 1455.05, "pos": 2, "before": "其實", "from": "", "to": "就", "after": "是把傳統", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「其實就是把傳統金融的東西」，現行漏了「就」和「的」，且「化」應為「的」。"}
+{"start": 1455.05, "pos": 9, "before": "傳統金融", "from": "化", "to": "的", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「其實就是把傳統金融的東西」，現行漏了「就」和「的」，且「化」應為「的」。"}
 {"start": 1785.13, "pos": 5, "before": "是一般的", "from": "boss", "to": "Bose", "after": "而已", "source": "git:bc19257"}
 {"start": 1796.19, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1813.71, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大可以稍", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1912.53, "pos": 9, "before": "以前是特", "from": "職", "to": "指", "after": "部", "source": "git:bc19257"}
 {"start": 1921.89, "pos": 10, "before": "任選去當", "from": "迎", "to": "營", "after": "戰兵這樣", "source": "git:bc19257"}
+{"start": 2053.27, "pos": 0, "before": "", "from": "你", "to": "很多人", "after": "又受不了", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確含「很多」，現行逐字稿漏詞。"}
 {"start": 2251.05, "pos": 1, "before": "瑞", "from": "譽", "to": "昱", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
 {"start": 2259.03, "pos": 1, "before": "那", "from": "每", "to": "美", "after": "股40萬", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2300.37, "pos": 9, "before": "股大盤和", "from": "建亞", "to": "尖牙", "after": "股", "source": "git:bc19257"}

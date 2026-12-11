@@ -1,22 +1,36 @@
 {"start": 25.22, "pos": 12, "before": "威脅防護", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:bc19257"}
 {"start": 25.22, "pos": 51, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 36.1, "pos": 44, "before": "電腦用、", "from": "拼", "to": "平", "after": "板也可以", "source": "dual_asr:breeze25+qwen4+audit", "note": "「拼板」明顯為「平板」（tablet）之誤聽，對照聽寫亦為「平板」。"}
 {"start": 43.84, "pos": 38, "before": "輸入我們", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 55.1, "pos": 3, "before": "在這邊", "from": "請歡迎", "to": "提供給", "after": "所有需要", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿「請歡迎…可以」與對照聽寫「提供給…你可以」語句結構不同，以對照聽寫為準還原。"}
+{"start": 55.1, "pos": 14, "before": "的朋友們", "from": "", "to": "你", "after": "可以在連", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿「請歡迎…可以」與對照聽寫「提供給…你可以」語句結構不同，以對照聽寫為準還原。"}
+{"start": 58.86, "pos": 22, "before": "該直接被", "from": "尬", "to": "軋", "after": "到屁股噴", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處語境為空頭被軋空（short squeeze），應為「軋」而非「尬」。"}
 {"start": 176.24, "pos": 1, "before": "我", "from": "付幫", "to": "富邦", "after": "VIX的", "source": "qwen:qwen/qwen3.8-27b", "note": "付幫→富邦"}
 {"start": 188.0, "pos": 0, "before": "", "from": "護身", "to": "滬深", "after": "三百正二", "source": "qwen:qwen/qwen3.8-27b", "note": "護身→滬深"}
 {"start": 568.19, "pos": 6, "before": "英 魏哲", "from": "嘉", "to": "家", "after": "是白痴嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
+{"start": 571.07, "pos": 8, "before": "知道現在", "from": "公顧", "to": "供過", "after": "於求", "source": "dual_asr:breeze25+qwen4+audit", "note": "「公顧於求」為成語「供過於求」的誤聽，對照聽寫亦為同音錯字，正確應為「供過於求」。"}
 {"start": 620.45, "pos": 0, "before": "", "from": "賬", "to": "帳", "after": "戶裡面2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 660.93, "pos": 2, "before": "奇怪", "from": "的概念", "to": "了幹", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "口語語氣詞「奇怪了」加髒話「幹」，非「奇怪的概念」；對照聽寫可確認原音。"}
+{"start": 661.73, "pos": 9, "before": "一堆垃圾", "from": "黏針", "to": "年增", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「黏針」為聽錯，原文應為「年增」（營收年增率），與後句「guidance」並列。"}
+{"start": 707.25, "pos": 0, "before": "", "from": "還等一下", "to": "欸癌大你現在", "after": "是不是睡", "source": "dual_asr:breeze25+qwen4+audit", "note": "來搭一下為癌大你現在誤聽"}
+{"start": 715.27, "pos": 0, "before": "", "from": "人家", "to": "幹現在", "after": "整個人都", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze「幹現在」比「人家」更符合口語語氣與上下文"}
 {"start": 789.29, "pos": 3, "before": "股市的", "from": "賬", "to": "帳", "after": "戶好像會", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 808.23, "pos": 9, "before": "050 ", "from": "608", "to": "006208", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "608→006208"}
 {"start": 918.59, "pos": 15, "before": "商品叫做", "from": "TQQQ5", "to": "QQQ5", "after": "", "source": "git:bc19257"}
+{"start": 1012.25, "pos": 5, "before": "如同比特", "from": "", "to": "幣、", "after": "ARK", "source": "dual_asr:breeze25+qwen4+audit", "note": "比特幣與ARK並列加頓號"}
 {"start": 1059.05, "pos": 0, "before": "", "from": "打抗", "to": "達康", "after": "泡沫之後", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1061.69, "pos": 3, "before": "回推到", "from": "打抗", "to": "達康", "after": "泡沫", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 1099.01, "pos": 6, "before": "他們對於", "from": "槓桿型", "to": "放行", "after": "上就是", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音放行上指主管審核"}
 {"start": 1144.85, "pos": 3, "before": "台灣的", "from": "援遊政", "to": "原油正", "after": "額或是富", "source": "qwen:qwen/qwen3.8-27b", "note": "援遊政→原油正"}
 {"start": 1153.29, "pos": 5, "before": "以搞不好", "from": "TQEQ", "to": "TQQQ", "after": "有造一堆", "source": "qwen:qwen/qwen3.8-27b", "note": "TQEQ→TQQQ"}
 {"start": 1239.83, "pos": 8, "before": "PRO ", "from": "UDAO", "to": "UDOW", "after": " SOX", "source": "review", "note": "tier1c: ProShares UDOW"}
 {"start": 1273.29, "pos": 1, "before": "像", "from": "臺子", "to": "台指", "after": "鞋就只包", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 1337.51, "pos": 3, "before": "為什麼", "from": "", "to": "我們", "after": "不要去預", "source": "dual_asr:breeze25+qwen4+audit", "note": "「預知外」為誤聽，對照聽寫與上下文（前段談房貸預支未來購買力）確認原音為「預支未來」。"}
+{"start": 1337.51, "pos": 9, "before": "不要去預", "from": "知外", "to": "支未來", "after": "的購買力", "source": "dual_asr:breeze25+qwen4+audit", "note": "「預知外」為誤聽，對照聽寫與上下文（前段談房貸預支未來購買力）確認原音為「預支未來」。"}
 {"start": 1432.72, "pos": 4, "before": "融資 權", "from": "振", "to": "證", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "權振→權證"}
 {"start": 1443.4, "pos": 4, "before": "我就是用", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1483.07, "pos": 0, "before": "", "from": "我就是怕他一直買", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1487.69, "pos": 7, "before": "那個認知", "from": "期", "to": "其實", "after": "也是一樣", "source": "dual_asr:breeze25+qwen4+audit", "note": "認知期實為認知其實漏實"}
 {"start": 1505.01, "pos": 6, "before": "買了這個", "from": "胎子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子旗→台指期"}
 {"start": 1954.8, "pos": 10, "before": "現在就要", "from": "cape out", "to": "K砲", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "cape out→K砲 (term)"}
 {"start": 1956.02, "pos": 13, "before": "人會跑去", "from": "cape out", "to": "K砲", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "cape out→K砲 (term)"}
@@ -25,8 +39,10 @@
 {"start": 2165.52, "pos": 2, "before": "請問", "from": "艾", "to": "癌", "after": "大是否建", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2239.24, "pos": 2, "before": "請教", "from": "A", "to": "癌", "after": "大如何計", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 2285.78, "pos": 3, "before": "有幸請", "from": "A", "to": "癌", "after": "大開始", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
+{"start": 2503.44, "pos": 13, "before": "經每年在", "from": "還", "to": "緩", "after": "漲", "source": "dual_asr:breeze25+qwen4+audit", "note": "「還漲」語意不通，對照聽寫為「緩漲」（緩慢上漲），符合物價 slowly rising 的上下文。"}
 {"start": 2560.7, "pos": 4, "before": "在上一期", "from": "來", "to": "癌", "after": "大家講了", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2571.18, "pos": 5, "before": "是看到對", "from": "賬", "to": "帳", "after": "單之後", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2593.17, "pos": 5, "before": "為每次的", "from": "骨", "to": "股", "after": "災真的都", "source": "dual_asr:breeze25+qwen4+audit", "note": "「骨災」為「股災」的誤聽，上下文談股市崩盤給新人機會，對照聽寫亦為「股災」。"}
 {"start": 2716.35, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "五星吹一", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2724.89, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "這樣的方", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2726.37, "pos": 7, "before": "外想請教", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

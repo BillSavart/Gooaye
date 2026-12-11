@@ -1,10 +1,16 @@
 {"start": 129.94, "pos": 5, "before": "次看的 ", "from": "KIDO", "to": "起肚爛", "after": " 啦，", "source": "llm:qwen/qwen3.8-27b", "note": "KIDO→起肚爛 (term)"}
 {"start": 324.84, "pos": 7, "before": "已經擺明", "from": "瞭", "to": "了", "after": "知道自己", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 556.97, "pos": 5, "before": "後火燒本", "from": "正", "to": "陣", "after": "的時候，", "source": "git:bc19257"}
+{"start": 683.59, "pos": 15, "before": "很強烈的", "from": "imposed", "to": "impostor", "after": " syn", "source": "dual_asr:breeze25+qwen4+audit", "note": "impostor syndrome（冒牌者症候群）為固定專有名詞，現行逐字稿誤拼為 imposed。對照聽寫亦為 impostor。"}
+{"start": 768.96, "pos": 0, "before": "", "from": "", "to": "你們真的找錯人了，你們是要", "after": "找隔壁這", "source": "dual_asr:breeze25+qwen4+audit", "note": "現行逐字稿漏掉「你們真的找錯人了」及「你們是要」，對照聽寫明確包含這些語句。"}
 {"start": 828.06, "pos": 0, "before": "", "from": "都在講三的", "to": "講一堆", "after": "很好笑的", "source": "git:bc19257"}
+{"start": 1091.43, "pos": 0, "before": "", "from": "那所以", "to": "雖然", "after": "我們現在", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為轉折語氣（「雖然…可是…」），對照聽寫亦為「雖然」，現行逐字稿的「那所以」語意不通。"}
+{"start": 1099.61, "pos": 10, "before": "fty ", "from": "50", "to": "Fifty", "after": "的狀況不", "source": "dual_asr:breeze25+qwen4+audit", "note": "此處指1960-70年代美股『漂亮50』，非印度Nifty 50指數；對照聽寫亦為nifty fifty。"}
+{"start": 1101.41, "pos": 15, "before": "是比較沒", "from": "弱", "to": "落", "after": "一點的，", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論股權投資當時不受青睞，語意為『沒落』；對照聽寫亦為沒落。"}
 {"start": 1224.83, "pos": 0, "before": "", "from": "Octree", "to": "Oaktree", "after": "就是在做", "source": "qwen:qwen/qwen3.8-27b", "note": "Octree→Oaktree"}
 {"start": 1758.88, "pos": 2, "before": "因為", "from": "揮打", "to": "輝達", "after": "回省了嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1804.0, "pos": 0, "before": "", "from": "Jock Miller", "to": "Druckenmiller", "after": "就跟你講", "source": "llm:qwen/qwen3.8-27b", "note": "Jock Miller→Druckenmiller (proper_noun)"}
+{"start": 1866.64, "pos": 0, "before": "", "from": "問題", "to": "那等於", "after": "是我要預", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫此處為「那等於是我要預判你的預判」，現行逐字稿漏聽「等於是」且句首「問題是」應為「那」。"}
 {"start": 1873.02, "pos": 0, "before": "", "from": "Harmux", "to": "Howard Marks", "after": "稍微給了", "source": "qwen:qwen/qwen3.8-27b", "note": "Harmux→Howard Marks"}
 {"start": 2153.2, "pos": 15, "before": "施T加0", "from": "賬", "to": "帳", "after": "戶有錢才", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2269.58, "pos": 5, "before": "實能夠被", "from": "AIDA", "to": "癌大", "after": "唸到祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -19,6 +25,7 @@
 {"start": 2685.07, "pos": 0, "before": "", "from": "逃租引元", "to": "朱隱園", "after": "，", "source": "git:bc19257"}
 {"start": 2753.93, "pos": 3, "before": "還好有", "from": "挨", "to": "癌", "after": "大的陪伴", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2800.95, "pos": 2, "before": "什麼", "from": "neural link", "to": "Neuralink", "after": "直接插到", "source": "qwen:qwen/qwen3.8-27b", "note": "neural link→Neuralink"}
+{"start": 2811.97, "pos": 2, "before": "他說", "from": "諸", "to": "主", "after": "委您好，", "source": "dual_asr:breeze25+qwen4+audit", "note": "詞彙提示：主委為聽眾對主持人的稱呼，「諸委」為同音誤聽。"}
 {"start": 2976.24, "pos": 3, "before": "那想請", "from": "AIDA", "to": "癌大", "after": "建議，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2981.3, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 3120.13, "pos": 1, "before": "幣", "from": "權", "to": "圈", "after": "畢竟相較", "source": "qwen:qwen/qwen3.8-27b", "note": "幣權→幣圈"}

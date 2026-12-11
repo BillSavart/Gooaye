@@ -1,4 +1,6 @@
+{"start": 148.04, "pos": 7, "before": "了之後驚", "from": "聞了", "to": "為天人", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "「驚聞」非正確成語，對照聽寫「驚為天人」語音吻合且為常用成語。"}
 {"start": 218.58, "pos": 1, "before": "那", "from": "Transparting", "to": "Trainspotting", "after": "其實也差", "source": "git:bc19257"}
+{"start": 273.78, "pos": 3, "before": "那其他", "from": "鄉親", "to": "詳情", "after": "就自己看", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze-ASR 亦聽為「詳情」，語意為「其他細節請自行查看」，「鄉親」明顯誤聽。"}
 {"start": 325.01, "pos": 5, "before": "其實從我", "from": "古來", "to": "股癌", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 325.83, "pos": 1, "before": "我", "from": "古來", "to": "股癌", "after": "是一年前", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 333.19, "pos": 4, "before": "就是元大", "from": "元有正惡", "to": "原油正2", "after": "這個。", "source": "git:bc19257"}
@@ -8,6 +10,7 @@
 {"start": 433.57, "pos": 3, "before": "他是跟", "from": "淨", "to": "近", "after": "月期貨。", "source": "git:bc19257"}
 {"start": 438.69, "pos": 8, "before": "把他轉成", "from": "原", "to": "遠", "after": "月期貨。", "source": "git:bc19257"}
 {"start": 467.51, "pos": 3, "before": "他還從", "from": "3016", "to": "3.16", "after": "跌到2.", "source": "git:bc19257"}
+{"start": 780.37, "pos": 6, "before": "些人加入", "from": "國外", "to": "股癌", "after": "的Tel", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為 listeners joining the podcast's own Telegram group，對照聽寫「古萊的 telegram」即「股癌的 "}
 {"start": 950.71, "pos": 0, "before": "", "from": "證券", "to": "政權", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "證券→政權 (term)"}
 {"start": 1193.54, "pos": 2, "before": "就是", "from": "柱", "to": "駐", "after": "龍啊。", "source": "git:bc19257"}
 {"start": 1194.7, "pos": 2, "before": "豐達", "from": "克", "to": "科", "after": "啊。", "source": "git:bc19257"}
@@ -20,6 +23,8 @@
 {"start": 1393.25, "pos": 0, "before": "", "from": "耀悅", "to": "曜越", "after": "他也是純", "source": "git:bc19257"}
 {"start": 1416.63, "pos": 12, "before": "長很兇的", "from": "細", "to": "系", "after": "微有什麼", "source": "git:bc19257"}
 {"start": 1453.23, "pos": 2, "before": "他很", "from": "勤耐", "to": "青睞", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "勤耐→青睞 (term)"}
+{"start": 1483.23, "pos": 0, "before": "", "from": "", "to": "如果說你這時候才要進來追的，我", "after": "真的覺得", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確包含「如果說你這時候才要進來追的」整句，現行逐字稿漏聽，補回還原完整語意。"}
+{"start": 1543.23, "pos": 0, "before": "", "from": "一", "to": "暱", "after": "稱被使用", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「為什麼暱稱被使用」，上下文是讀眾提問時提到自己的暱稱，「一稱」明顯是同音誤聽。"}
 {"start": 1628.3, "pos": 1, "before": "那", "from": "玉龍", "to": "裕隆", "after": "呢。", "source": "git:bc19257"}
 {"start": 1781.68, "pos": 1, "before": "請", "from": "古來", "to": "股癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 1801.84, "pos": 4, "before": "這個三五", "from": "畫公主的", "to": "族化合物", "after": "。", "source": "git:bc19257"}

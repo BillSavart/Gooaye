@@ -4,7 +4,20 @@
 {"start": 99.56, "pos": 10, "before": "他也進來", "from": "秋口", "to": "Choco", "after": "幹你娘，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 444.28, "pos": 1, "before": "好", "from": "，那", "to": "的，", "after": "我們下次", "source": "review", "note": "tier1a: audio-verified hallucination fix"}
 {"start": 444.28, "pos": 5, "before": "的，我們", "from": "下次再見", "to": "", "after": "", "source": "review", "note": "tier1a: audio-verified hallucination fix"}
+{"start": 695.87, "pos": 4, "before": "很重要的", "from": "Virtual", "to": "virtue", "after": "，它當然", "source": "dual_asr:breeze25+qwen4+audit", "note": "修virtue並去多餘它"}
+{"start": 750.14, "pos": 6, "before": "一些東西", "from": "為他", "to": "餵它", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「為他」是「喂它」（餵給ChatGPT）的誤聽，上下文為吐槽ChatGPT時說『你有一些東西餵它』。"}
+{"start": 1073.56, "pos": 2, "before": "你要", "from": "撿", "to": "剪", "after": "卡是不是", "source": "dual_asr:breeze25+qwen4+audit", "note": "信用卡退卡應為剪卡"}
+{"start": 1073.56, "pos": 8, "before": "是不是，", "from": "那裡面可以", "to": "然後那邊跟你", "after": "講說不要", "source": "dual_asr:breeze25+qwen4+audit", "note": "信用卡退卡應為剪卡"}
+{"start": 1073.56, "pos": 18, "before": "講說不要", "from": "撿", "to": "剪", "after": "啦", "source": "dual_asr:breeze25+qwen4+audit", "note": "信用卡退卡應為剪卡"}
+{"start": 1078.74, "pos": 0, "before": "", "from": "", "to": "那", "after": "這個AI", "source": "dual_asr:breeze25+qwen4+audit", "note": "「倒」應為「導」（導入），對照聽寫一致。"}
+{"start": 1078.74, "pos": 3, "before": "那這個", "from": "", "to": " ", "after": "AI倒進", "source": "dual_asr:breeze25+qwen4+audit", "note": "「倒」應為「導」（導入），對照聽寫一致。"}
+{"start": 1078.74, "pos": 6, "before": "個 AI", "from": "倒", "to": " 導", "after": "進去之後", "source": "dual_asr:breeze25+qwen4+audit", "note": "「倒」應為「導」（導入），對照聽寫一致。"}
+{"start": 1078.74, "pos": 16, "before": "就不見了", "from": "", "to": "啦", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "「倒」應為「導」（導入），對照聽寫一致。"}
+{"start": 1238.45, "pos": 6, "before": "界上有誰", "from": "知道", "to": "是那種", "after": "超級聰明", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「有誰是那種」，現行逐字稿誤將「是那種」聽成「知道」。"}
 {"start": 1249.7, "pos": 15, "before": "為現在的", "from": "ChatGBT", "to": "ChatGPT", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "ChatGBT→ChatGPT"}
+{"start": 1284.64, "pos": 9, "before": "湯書籍，", "from": "", "to": "幹", "after": "你們要失", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「幹你們要失業了」，現行逐字稿漏掉髒話「幹」且句尾語氣詞不同。依規則不刪改髒話，應保留原音。"}
+{"start": 1284.64, "pos": 15, "before": "們要失業", "from": "啦", "to": "了", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「幹你們要失業了」，現行逐字稿漏掉髒話「幹」且句尾語氣詞不同。依規則不刪改髒話，應保留原音。"}
+{"start": 1474.01, "pos": 0, "before": "", "from": "收名因發人", "to": "Sol Mi Mi Fa Re", "after": "，可是我", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為音階Sol Mi Mi Fa Re"}
 {"start": 1579.14, "pos": 2, "before": "因為", "from": "ChatGBT", "to": "ChatGPT", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "ChatGBT→ChatGPT"}
 {"start": 1674.45, "pos": 30, "before": "東西就是", "from": "揮打", "to": "輝達", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1679.85, "pos": 2, "before": "因為", "from": "揮打", "to": "輝達", "after": "的晶片就", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
@@ -23,6 +36,7 @@
 {"start": 2567.92, "pos": 10, "before": "比較少看", "from": "果凍", "to": "國動", "after": "了", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}
 {"start": 2572.92, "pos": 5, "before": "之前我看", "from": "果凍", "to": "國動", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}
 {"start": 2581.06, "pos": 20, "before": "因為我上", "from": "果凍", "to": "國動", "after": "節目他就", "source": "llm:qwen/qwen3.8-27b", "note": "果凍→國動 (proper_noun)"}
+{"start": 2778.77, "pos": 6, "before": "門的時候", "from": "不想", "to": "必須", "after": "要帶一個", "source": "dual_asr:breeze25+qwen4+audit", "note": "依語境應為必須要帶"}
 {"start": 2914.31, "pos": 17, "before": "，像是華", "from": "晨", "to": "城", "after": "中興電都", "source": "git:bc19257"}
 {"start": 2976.51, "pos": 26, "before": "家推薦，", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2981.01, "pos": 12, "before": "就開始聽", "from": "愛", "to": "癌", "after": "大分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

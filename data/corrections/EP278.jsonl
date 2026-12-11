@@ -4,6 +4,7 @@
 {"start": 47.18, "pos": 29, "before": "代作品聯", "from": "越新", "to": "悅馨", "after": "，那是聯", "source": "git:bc19257"}
 {"start": 47.18, "pos": 44, "before": "旁規劃的", "from": "鳥", "to": "蔦", "after": "屋書店。", "source": "git:bc19257"}
 {"start": 54.72, "pos": 16, "before": "店，移植", "from": "戴", "to": "代", "after": "官山的鳥", "source": "git:bc19257"}
+{"start": 203.28, "pos": 1, "before": "那", "from": "我先", "to": "些人", "after": "想說幹你", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫明確為「那些人想說」，上下文指身邊的人覺得他能逗笑對方才能幫她工作。"}
 {"start": 1136.47, "pos": 0, "before": "", "from": "Gset", "to": "GSAT", "after": "這家公司", "source": "git:bc19257"}
 {"start": 1144.47, "pos": 1, "before": "像", "from": "Gset", "to": "GSAT", "after": ",", "source": "git:bc19257"}
 {"start": 1252.25, "pos": 9, "before": "個時代的", "from": "昌隆", "to": "長榮", "after": "的感覺，", "source": "llm:qwen/qwen3.8-27b", "note": "昌隆→長榮 (company)"}
@@ -24,6 +25,9 @@
 {"start": 2472.97, "pos": 10, "before": "去買儲蓄", "from": "銜", "to": "險", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲蓄銜→儲蓄險"}
 {"start": 2531.63, "pos": 2, "before": "然後", "from": "6108", "to": "006208", "after": ",", "source": "git:bc19257"}
 {"start": 2623.39, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2716.52, "pos": 0, "before": "", "from": "比如", "to": "不是", "after": "說什麼政", "source": "dual_asr:breeze25+qwen4+audit", "note": "「存貸」為幻覺／聽錯；對照聽寫明確為「蠢蛋」，且語意上承接前句「最聰明的人」形成對比。"}
+{"start": 2716.52, "pos": 9, "before": "政府都是", "from": "存貸", "to": "蠢蛋", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「存貸」為幻覺／聽錯；對照聽寫明確為「蠢蛋」，且語意上承接前句「最聰明的人」形成對比。"}
+{"start": 2740.18, "pos": 2, "before": "不過", "from": "存", "to": "純", "after": "電車的未", "source": "dual_asr:breeze25+qwen4+audit", "note": "「存電車」為誤聽，對照聽寫與語意皆為「純電車」（pure electric vehicle）"}
 {"start": 2899.3, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好棒棒，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2914.34, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "git:bc19257"}
 {"start": 2917.94, "pos": 3, "before": "想起來", "from": "AIDA", "to": "癌大", "after": "比較推薦", "source": "git:bc19257"}

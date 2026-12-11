@@ -1,17 +1,20 @@
 {"start": 207.21, "pos": 1, "before": "我", "from": "的", "to": "都會", "after": "被送肉，", "source": "git:bc19257"}
 {"start": 271.33, "pos": 3, "before": "好像是", "from": "Sagovia", "to": "Segovia", "after": ",", "source": "git:bc19257"}
+{"start": 625.78, "pos": 0, "before": "", "from": "把", "to": "%", "after": "我忘記，", "source": "dual_asr:breeze25+qwen4+audit", "note": "還原%並去換行重複"}
 {"start": 628.1, "pos": 4, "before": "也是創了", "from": "圈支", "to": "權值", "after": "股的一個", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
 {"start": 645.7, "pos": 5, "before": "為他要笑", "from": "Rehesting", "to": "Reed Hastings", "after": ",", "source": "git:bc19257"}
 {"start": 709.32, "pos": 3, "before": "很多的", "from": "城市", "to": "程式", "after": "單在互砍", "source": "git:bc19257"}
 {"start": 865.46, "pos": 3, "before": "一個是", "from": "Stringle", "to": "Strangle", "after": ",", "source": "git:bc19257"}
 {"start": 873.4, "pos": 5, "before": "個叫做勒", "from": "市", "to": "式", "after": "，", "source": "git:bc19257"}
 {"start": 891.68, "pos": 6, "before": "我今天的", "from": "旅業", "to": "履約", "after": "價是不一", "source": "git:bc19257"}
+{"start": 946.42, "pos": 11, "before": "實在實務", "from": "前，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+audit", "note": "避免與後段「上」重複"}
 {"start": 1017.38, "pos": 0, "before": "", "from": "旅", "to": "履", "after": "約價可能", "source": "git:bc19257"}
 {"start": 1019.16, "pos": 11, "before": "做成這個", "from": "熱市", "to": "勒式", "after": "的，", "source": "git:bc19257"}
 {"start": 1037.52, "pos": 11, "before": "打出爆擊", "from": "彈", "to": "單", "after": "的機會就", "source": "git:bc19257"}
 {"start": 1043.98, "pos": 14, "before": "大家說明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1058.3, "pos": 10, "before": "投資就買", "from": "ETS", "to": "ETF", "after": ",", "source": "git:bc19257"}
 {"start": 1118.12, "pos": 8, "before": "上來說是", "from": "複合", "to": "負和", "after": "市場，", "source": "git:bc19257"}
+{"start": 1276.14, "pos": 0, "before": "", "from": "", "to": "他們是同一家公司的東西，", "after": "我發現很", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫在「所以臉書跟Instagram跟WhatsApp」之後有「他們是同一家公司的東西」再進入「我發現很多人…」，現行逐字稿漏聽此句。"}
 {"start": 1366.1, "pos": 18, "before": "東西就是", "from": "REALS", "to": "Reels", "after": ",", "source": "git:bc19257"}
 {"start": 1369.28, "pos": 7, "before": "你有玩過", "from": "REALS", "to": "Reels", "after": ",", "source": "git:bc19257"}
 {"start": 2024.13, "pos": 8, "before": "五星吹捧", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}

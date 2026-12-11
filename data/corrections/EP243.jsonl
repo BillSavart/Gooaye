@@ -1,4 +1,8 @@
+{"start": 35.7, "pos": 7, "before": "五號之前", "from": "找", "to": "早", "after": "鳥再抽5", "source": "dual_asr:breeze25+qwen4+audit", "note": "「找鳥」為「早鳥」之誤聽，後文亦使用「早鳥加碼抽獎活動」。"}
+{"start": 40.22, "pos": 36, "before": "，消費滿", "from": "無比", "to": "5筆", "after": "就可以有", "source": "dual_asr:breeze25+qwen4+audit", "note": "「無比」為「5筆」之誤聽，語意上指消費筆數條件。"}
 {"start": 502.96, "pos": 3, "before": "像什麼", "from": "所得體", "to": "鎖跌停", "after": "賣不掉，", "source": "git:bc19257"}
+{"start": 669.45, "pos": 8, "before": "你沒有上", "from": "稅", "to": "述", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「上稅」為同音誤聽，對照聽寫與上下文語意均為「上述」。"}
+{"start": 671.17, "pos": 6, "before": "你是有上", "from": "訴", "to": "述", "after": "的問題，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「上訴」為同音誤聽，對照聽寫與上下文語意均為「上述」。"}
 {"start": 1024.21, "pos": 4, "before": "台灣兩大", "from": "圈支", "to": "權值", "after": "股的因素", "source": "git:bc19257"}
 {"start": 1130.29, "pos": 7, "before": "取消價格", "from": "責", "to": "折", "after": "讓，", "source": "git:bc19257"}
 {"start": 1138.47, "pos": 0, "before": "", "from": "承受", "to": "成熟", "after": "製程的大", "source": "git:bc19257"}
@@ -6,7 +10,12 @@
 {"start": 1194.15, "pos": 7, "before": "前分析過", "from": "翔", "to": "祥", "after": "碩譜瑞-", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 1270.47, "pos": 6, "before": "麼高通的", "from": "Agent2", "to": "8 Gen 2", "after": ",", "source": "git:bc19257"}
 {"start": 1349.19, "pos": 3, "before": "就如蔡", "from": "立", "to": "力", "after": "行講的，", "source": "git:bc19257"}
+{"start": 1410.44, "pos": 1, "before": "你", "from": "會", "to": "有沒有", "after": "發現金融", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示有「縮影」一詞及「你有沒有發現」的完整口語表達，現行逐字稿漏失。"}
+{"start": 1410.44, "pos": 18, "before": "型的大盤", "from": "", "to": "縮影", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫顯示有「縮影」一詞及「你有沒有發現」的完整口語表達，現行逐字稿漏失。"}
+{"start": 1519.28, "pos": 0, "before": "", "from": "強", "to": "搶", "after": "短的資金", "source": "dual_asr:breeze25+qwen4+audit", "note": "修搶短勿改成出鄉"}
 {"start": 1521.32, "pos": 7, "before": "五就跑去", "from": "卓伊", "to": "竹圍", "after": "港吃飯，", "source": "llm:qwen/qwen3.8-27b", "note": "卓伊港→竹圍港 (proper_noun)"}
+{"start": 1521.32, "pos": 0, "before": "", "from": "就", "to": "所以", "after": "禮拜五就", "source": "dual_asr:breeze25+qwen4+audit", "note": "竹圍漁港非竹園"}
+{"start": 1521.32, "pos": 10, "before": "跑去竹圍", "from": "", "to": "漁", "after": "港吃飯，", "source": "dual_asr:breeze25+qwen4+audit", "note": "竹圍漁港非竹園"}
 {"start": 1666.04, "pos": 11, "before": "做基礎的", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1774.32, "pos": 3, "before": "找到了", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1775.14, "pos": 3, "before": "沒想到", "from": "挨", "to": "癌", "after": "大竟然說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

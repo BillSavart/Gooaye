@@ -1,4 +1,8 @@
+{"start": 55.34, "pos": 20, "before": "AI音畫", "from": "值", "to": "質", "after": "強化，低", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為族繁不及備載"}
+{"start": 55.34, "pos": 42, "before": "邊框等等", "from": "逐番", "to": "族繁", "after": "不及倍窄", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為族繁不及備載"}
+{"start": 55.34, "pos": 46, "before": "族繁不及", "from": "倍窄", "to": "備載", "after": "，就等你", "source": "dual_asr:breeze25+qwen4+audit", "note": "應為族繁不及備載"}
 {"start": 73.48, "pos": 7, "before": "額外提供", "from": "骨骸", "to": "股癌", "after": "聽眾的福", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 360.76, "pos": 3, "before": "繼續打", "from": "CCT", "to": "世紀帝國", "after": "？", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為「電玩群組」，對照聽寫明確為「世紀帝國」（Age of Empires），Whisper 將此四字誤聽為 CCT。"}
 {"start": 624.71, "pos": 2, "before": "什麼", "from": "華", "to": "樺", "after": "漢，", "source": "qwen:qwen/qwen3.8-27b", "note": "華漢→樺漢"}
 {"start": 626.75, "pos": 3, "before": "或者說", "from": "真", "to": "臻", "after": "鼎，", "source": "qwen:qwen/qwen3.8-27b", "note": "真鼎→臻鼎"}
 {"start": 645.13, "pos": 9, "before": "種所謂的", "from": "稱收", "to": "成熟", "after": "製程，", "source": "qwen:qwen/qwen3.8-27b", "note": "稱收→成熟; 稱收製→成熟製; 稱收製程→成熟製程"}
@@ -6,6 +10,7 @@
 {"start": 711.09, "pos": 2, "before": "中美", "from": "晉", "to": "晶", "after": "集團其實", "source": "qwen:qwen/qwen3.8-27b", "note": "中美晉→中美晶"}
 {"start": 744.33, "pos": 0, "before": "", "from": "Crowstrike", "to": "CrowdStrike", "after": "開一個財", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
 {"start": 951.36, "pos": 2, "before": "拉到", "from": "2021", "to": "2022", "after": "的Q1,", "source": "git:bc19257"}
+{"start": 1120.74, "pos": 2, "before": "然後", "from": "乾媽", "to": "他媽的", "after": "整個人摔", "source": "dual_asr:breeze25+qwen4+audit", "note": "「乾媽」為「他媽」誤聽，對照聽寫一致；前文口語脈絡為髒話感嘆。"}
 {"start": 1401.08, "pos": 9, "before": "選擇權不", "from": "風險", "to": "興盛", "after": "，", "source": "git:bc19257"}
 {"start": 1618.98, "pos": 7, "before": "選擇權不", "from": "風險", "to": "興盛", "after": "，", "source": "git:bc19257"}
 {"start": 1678.59, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "不斷提醒", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
@@ -18,6 +23,7 @@
 {"start": 2159.78, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2169.18, "pos": 2, "before": "另外", "from": "愛", "to": "癌", "after": "大常說，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2182.32, "pos": 3, "before": "最後祝", "from": "愛", "to": "癌", "after": "大股票漲", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2324.58, "pos": 9, "before": "在科技島", "from": "族", "to": "讀", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "媒體名為科技島讀"}
 {"start": 2642.74, "pos": 5, "before": "是半路入", "from": "谷來", "to": "股癌", "after": "的小菜雞", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 2655.32, "pos": 2, "before": "將由", "from": "Jobby", "to": "Joby", "after": " Avi", "source": "qwen:qwen/qwen3.8-27b", "note": "Jobby Aviation→Joby Aviation; Jobby→Joby"}
 {"start": 2726.7, "pos": 1, "before": "定", "from": "義", "to": "翼", "after": "機跟旋翼", "source": "git:bc19257"}

@@ -15,14 +15,17 @@
 {"start": 1080.53, "pos": 6, "before": "的部分缺", "from": "掉", "to": "料", "after": "的狀況已", "source": "git:bc19257"}
 {"start": 1616.04, "pos": 10, "before": "一個就是", "from": "Rehasting", "to": "Reed Hastings", "after": ",", "source": "git:bc19257"}
 {"start": 1725.46, "pos": 4, "before": "但是因為", "from": "Hustin", "to": "Reed Hastings", "after": "他本人不", "source": "git:bc19257"}
+{"start": 1791.94, "pos": 0, "before": "", "from": "quotient", "to": "quarter on", "after": " qua", "source": "dual_asr:breeze25+qwen4+audit", "note": "QoQ非擴張quarter"}
 {"start": 1843.02, "pos": 9, "before": "更強勁的", "from": "K個人", "to": "CAGR", "after": "拿來給你", "source": "git:bc19257"}
 {"start": 1872.92, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號以增加", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1887.16, "pos": 1, "before": "就", "from": "說", "to": "是所謂的", "after": "基本面選", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「就是所謂的基本面選股」，現行逐字稿漏了「是所謂的」。"}
 {"start": 1893.36, "pos": 14, "before": "型或是動", "from": "人", "to": "能", "after": "，", "source": "git:bc19257"}
 {"start": 1897.64, "pos": 9, "before": "件型跟動", "from": "人", "to": "能", "after": "，", "source": "git:bc19257"}
 {"start": 1930.44, "pos": 10, "before": "到什麼上", "from": "尾", "to": "緯", "after": "投控拉一", "source": "qwen:qwen/qwen3.8-27b", "note": "上尾投控→上緯投控"}
 {"start": 1980.32, "pos": 5, "before": "巴菲特的", "from": "撲克下", "to": "波克夏", "after": "是否也有", "source": "git:bc19257"}
 {"start": 2104.03, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號自備2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2196.19, "pos": 7, "before": "來說像是", "from": "卡山卓", "to": "Cassandra", "after": "，", "source": "git:bc19257"}
+{"start": 2199.35, "pos": 1, "before": "大", "from": "麥", "to": "賣", "after": "空主角M", "source": "dual_asr:breeze25+qwen4+audit", "note": "電影名稱為《大賣空》(The Big Short)，「大麥空」為同音錯字。"}
 {"start": 2240.95, "pos": 6, "before": "人就是用", "from": "Leap Code", "to": "LEAPS Call", "after": ",", "source": "git:bc19257"}
 {"start": 2242.99, "pos": 1, "before": "裴", "from": "若曦", "to": "洛西", "after": "的老公不", "source": "git:bc19257"}
 {"start": 2325.1, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大獎的觀", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -34,3 +37,4 @@
 {"start": 2438.22, "pos": 2, "before": "就是", "from": "架頭", "to": "價投", "after": "宅，", "source": "git:bc19257"}
 {"start": 2440.68, "pos": 7, "before": "我身邊的", "from": "架頭", "to": "價投", "after": "宅，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2561.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號倒債", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2734.03, "pos": 2, "before": "搞不", "from": "定", "to": "好", "after": "跌掉5成", "source": "dual_asr:breeze25+qwen4+audit", "note": "原音為搞不好非趕快"}

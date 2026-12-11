@@ -4,6 +4,19 @@
 {"start": 79.64, "pos": 25, "before": "洗沐品牌", "from": "SENORIAN SAHOLIA", "to": "森歐黎漾 Saholia", "after": "連續三年", "source": "git:bc19257"}
 {"start": 88.0, "pos": 24, "before": "絲限定，", "from": "直徑", "to": "植淨", "after": "化30天", "source": "git:bc19257"}
 {"start": 88.0, "pos": 17, "before": "網購買，", "from": "國外", "to": "股癌", "after": "粉絲限定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 257.08, "pos": 6, "before": "只是去買", "from": "頂太風", "to": "鼎泰豐", "after": "外帶回來", "source": "dual_asr:manual_err_chunk", "note": "Breeze+context 鼎泰豐"}
+{"start": 257.08, "pos": 37, "before": "嘛，那個", "from": "頂太風", "to": "鼎泰豐", "after": "的盒子之", "source": "dual_asr:manual_err_chunk", "note": "Breeze+context 鼎泰豐"}
+{"start": 257.08, "pos": 133, "before": "為那就不", "from": "幹", "to": "干", "after": "別人的事", "source": "dual_asr:manual_err_chunk", "note": "不干別人的事"}
+{"start": 257.08, "pos": 180, "before": "方，他一", "from": "才", "to": "直在", "after": "發出聲音", "source": "dual_asr:manual_err_chunk", "note": "Breeze 一直在發出聲音"}
+{"start": 286.58, "pos": 8, "before": "我對一些", "from": "樹木", "to": "庶務", "after": "的事情，", "source": "dual_asr:manual_err_chunk", "note": "context 影印簽名庶務"}
+{"start": 286.58, "pos": 127, "before": "之前幫我", "from": "約我", "to": "岳母", "after": "辦健身房", "source": "dual_asr:manual_err_chunk", "note": "Breeze 岳母"}
+{"start": 286.58, "pos": 180, "before": "，你寫信", "from": "還", "to": "來就", "after": "可以取消", "source": "dual_asr:manual_err_chunk", "note": "Breeze 寫信來就可以取消"}
+{"start": 286.58, "pos": 214, "before": "麼護照，", "from": "證", "to": "正", "after": "反面銀本", "source": "dual_asr:manual_err_chunk", "note": "Breeze 影本"}
+{"start": 286.58, "pos": 217, "before": "，正反面", "from": "銀", "to": "影", "after": "本，要證", "source": "dual_asr:manual_err_chunk", "note": "Breeze 影本"}
+{"start": 316.02, "pos": 40, "before": "家講說，", "from": "羨慕功", "to": "謝孟恭", "after": "大頭症，", "source": "dual_asr:manual_err_chunk", "note": "主持人姓名 謝孟恭"}
+{"start": 316.02, "pos": 66, "before": "，是一直", "from": "", "to": "以", "after": "來就這樣", "source": "dual_asr:manual_err_chunk", "note": "Breeze 一直以來"}
+{"start": 316.02, "pos": 75, "before": "，我一直", "from": "", "to": "以", "after": "來做事就", "source": "dual_asr:manual_err_chunk", "note": "Breeze 一直以來"}
+{"start": 316.02, "pos": 207, "before": "30%再", "from": "跪", "to": "貴", "after": "上去，我", "source": "dual_asr:manual_err_chunk", "note": "Breeze 再貴上去"}
 {"start": 454.96, "pos": 23, "before": "一個那個", "from": "古埃", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 454.96, "pos": 50, "before": "下面那個", "from": "古埃", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 720.69, "pos": 15, "before": "邊有一個", "from": "骨牌", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

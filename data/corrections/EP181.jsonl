@@ -1,4 +1,7 @@
+{"start": 128.8, "pos": 23, "before": "很紅這個", "from": "優異", "to": "魷魚", "after": "遊戲，早", "source": "dual_asr:breeze25+qwen4+audit", "note": "優異實為魷魚遊戲"}
 {"start": 513.22, "pos": 7, "before": "今天呢就", "from": "美紅乾", "to": "沒紅幹", "after": "了。", "source": "llm:qwen/qwen3.8-27b", "note": "美紅乾→沒紅幹 (term)"}
+{"start": 768.16, "pos": 10, "before": "流的狀況", "from": "有", "to": "又很", "after": "差的話呢", "source": "dual_asr:breeze25+qwen4+audit", "note": "「有差」語意不通，對照聽寫為「又很差」，符合上下文語意（資金控管能力不足且現金流状况又很差）。"}
+{"start": 1236.37, "pos": 16, "before": "湊的供應", "from": "商", "to": "鏈", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文討論停電對產業鏈的影響，對照聽寫為「供應鏈」，語意更精確且兩份逐字稿前後文均指向 supply chain。"}
 {"start": 1297.05, "pos": 8, "before": "人可能也", "from": "贏", "to": "暈", "after": "了。", "source": "llm:qwen/qwen3.8-27b", "note": "贏了→暈了 (term)"}
 {"start": 1407.88, "pos": 13, "before": "什麼臺肥", "from": "新", "to": "興", "after": "農這種。", "source": "qwen:qwen/qwen3.8-27b", "note": "新農→興農"}
 {"start": 1487.54, "pos": 3, "before": "那今晚", "from": "眉骨", "to": "美股", "after": "又崩了快", "source": "qwen:qwen/qwen3.8-27b", "note": "眉骨→美股"}
@@ -6,6 +9,7 @@
 {"start": 1624.56, "pos": 0, "before": "", "from": "谷愛", "to": "股癌", "after": "谷愛我愛", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 1624.56, "pos": 2, "before": "股癌", "from": "谷愛", "to": "股癌", "after": "我愛你。", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 1626.3, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大美金匯", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1822.89, "pos": 1, "before": "那", "from": "愛到", "to": "癌大", "after": "你好先給", "source": "dual_asr:breeze25+qwen4+audit", "note": "「愛到」為「癌大」（主持人稱呼）的誤聽，對照聽寫「挨大」亦指向同一詞"}
 {"start": 1961.97, "pos": 14, "before": "說話好像", "from": "古矮", "to": "股癌", "after": "喔。", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 1976.23, "pos": 8, "before": "山區的和", "from": "越", "to": "悅", "after": "物理治療", "source": "llm:qwen/qwen3.8-27b", "note": "和越→和悅 (company)"}
 {"start": 1981.89, "pos": 3, "before": "如果古", "from": "矮", "to": "癌", "after": "大大因為", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
@@ -15,6 +19,7 @@
 {"start": 1997.27, "pos": 1, "before": "小", "from": "古矮", "to": "股癌", "after": "健康長大", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 1998.79, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "一直很乖", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2017.67, "pos": 3, "before": "欸這個", "from": "古矮", "to": "股癌", "after": "都沒有變", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
+{"start": 2057.79, "pos": 13, "before": "很幸運才", "from": "會這樣做", "to": "活下來的", "after": "。", "source": "dual_asr:breeze25+qwen4+audit", "note": "上下文為「一路槓桿上來的嗎」→「建議你不要槓桿」→「因為我自己很幸運才活下來」，語意連貫；現行逐字稿「才會這樣做」與前後文邏輯不符（前面剛說不要槓桿），對照聽寫"}
 {"start": 2068.63, "pos": 3, "before": "那你好", "from": "愛", "to": "癌", "after": "大可以說", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2075.81, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2215.67, "pos": 3, "before": "沒想到", "from": "挨", "to": "癌", "after": "大竟然8", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

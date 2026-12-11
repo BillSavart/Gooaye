@@ -1,6 +1,14 @@
+{"start": 74.74, "pos": 26, "before": "i，我們", "from": "是眾人", "to": "每次重音", "after": "都發說N", "source": "dual_asr:breeze25+qwen4+audit", "note": "發說應為發錯"}
+{"start": 74.74, "pos": 32, "before": "重音都發", "from": "說", "to": "錯，", "after": "Nanc", "source": "dual_asr:breeze25+qwen4+audit", "note": "發說應為發錯"}
+{"start": 87.68, "pos": 39, "before": " 也都是", "from": "摳", "to": "call ", "after": "在很漂亮", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze「call 在」為投資術語（買在好點位），現行「摳在」是同音誤聽。"}
 {"start": 98.86, "pos": 51, "before": "然後還有", "from": "Cross-Strike G", "to": "CrowdStrike", "after": " 加碼，", "source": "git:bc19257"}
+{"start": 110.82, "pos": 33, "before": "為今年的", "from": "視", "to": "市", "after": "況真的不", "source": "dual_asr:breeze25+qwen4+audit", "note": "「市況」為市場行情之意，Breeze 亦聽為「市況」，現行「視況」明顯錯字。"}
+{"start": 117.08, "pos": 5, "before": "以打比較", "from": "平均的", "to": "保守", "after": "，所以我", "source": "dual_asr:breeze25+qwen4+audit", "note": "Breeze「打比較保守」語意通順（市況不好→保守布局），現行「平均」為誤聽。"}
 {"start": 235.6, "pos": 9, "before": "ple ", "from": "Series X", "to": "Silicon", "after": ",", "source": "git:bc19257"}
+{"start": 236.36, "pos": 0, "before": "", "from": "在控制", "to": "這", "after": "部分是非", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「這部分是非常強勁的」，語意上指 Apple Silicon 這方面很強勁，「在控制部分」明顯是誤聽。"}
 {"start": 363.36, "pos": 24, "before": "are ", "from": "Social", "to": "收購", "after": " 的 A", "source": "llm:qwen/qwen3.8-27b", "note": "Square Social→Square 收購 (company)"}
+{"start": 442.38, "pos": 0, "before": "", "from": "他", "to": "", "after": "怎麼講，", "source": "dual_asr:breeze25+qwen4+audit", "note": "「他怎麼講」語意不通，對照聽寫與上下文均為「怎麼講」，「他」為幻覺插入"}
+{"start": 445.24, "pos": 1, "before": "你", "from": "知道", "to": "是要", "after": "一次買斷", "source": "dual_asr:breeze25+qwen4+audit", "note": "對照聽寫為「你是要一次買斷的話」，語意更通順且與後文銜接一致"}
 {"start": 491.6, "pos": 8, "before": "能就對於", "from": "Afront", "to": "Affirm", "after": " Kla", "source": "git:bc19257"}
 {"start": 803.22, "pos": 18, "before": "公使用了", "from": "Libco", "to": "LEAPs", "after": "去抄底M", "source": "git:bc19257"}
 {"start": 830.9, "pos": 11, "before": "度價內的", "from": "原理，", "to": "遠", "after": "", "source": "git:bc19257"}

@@ -20,6 +20,10 @@
 {"start": 1719.96, "pos": 9, "before": "次是加碼", "from": "Cross Strike", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1746.08, "pos": 3, "before": "就是說", "from": "韓系", "to": "含息", "after": "報酬整個", "source": "git:bc19257"}
 {"start": 1819.4, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "幹你娘愛", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2027.89, "pos": 0, "before": "", "from": "這些臺", "to": "之前那個台", "after": "語專精的", "source": "dual_asr:breeze25+qwen4+audit", "note": "正之前那個並用台字"}
+{"start": 2187.89, "pos": 5, "before": "說五星爆", "from": "炊", "to": "吹", "after": "主委報社", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"爆炊\"→\"爆吹\"（吹捧）、\"報社\"→\"爆射\"（推坑），為 Podcast 常見用法；對照聽寫亦為\"爆吹\"，前後文語境一致。"}
+{"start": 2187.89, "pos": 8, "before": "爆吹主委", "from": "報社", "to": "爆射", "after": "，", "source": "dual_asr:breeze25+qwen4+audit", "note": "\"爆炊\"→\"爆吹\"（吹捧）、\"報社\"→\"爆射\"（推坑），為 Podcast 常見用法；對照聽寫亦為\"爆吹\"，前後文語境一致。"}
+{"start": 2341.76, "pos": 0, "before": "", "from": "大家", "to": "再", "after": "看可以發", "source": "dual_asr:breeze25+qwen4+audit", "note": "「大家」與上下文語意不符，應為「再」；對照聽寫亦為「那看」→「再看」。"}
 {"start": 2393.1, "pos": 12, "before": "駛長得跟", "from": "挨", "to": "癌", "after": "大好像，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2452.81, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2498.31, "pos": 7, "before": "多買一點", "from": "穿參", "to": "傳產", "after": "股，", "source": "git:bc19257"}
