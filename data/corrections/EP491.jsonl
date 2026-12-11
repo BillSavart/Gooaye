@@ -1,4 +1,6 @@
+{"start": 147.8, "pos": 73, "before": "討論區開", "from": "", "to": "始", "after": "在講說什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「開在」語句不通，Breeze-ASR明確辨識為「開始在」，前後文「討論區開始在講說什麼」語意完整。"}
 {"start": 481.92, "pos": 28, "before": "大的估值", "from": "毛巾", "to": "錨點", "after": "，可是", "source": "llm:qwen/qwen3.8-27b", "note": "估值毛巾→估值錨點 (term)"}
+{"start": 553.72, "pos": 24, "before": "的資金大", "from": "子", "to": "師", "after": "呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大子」為「大師」之誤聽，上下文指聰明的資金操作者。"}
 {"start": 578.3, "pos": 14, "before": "以像什麼", "from": "Robotex", "to": "Robotaxi", "after": "的發表會", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 615.5, "pos": 21, "before": "WER,", "from": "PIMIC", "to": "PMIC", "after": "相關，或", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 626.44, "pos": 11, "before": "一定會有", "from": "治", "to": "資", "after": "安的風險", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
@@ -10,20 +12,30 @@
 {"start": 876.28, "pos": 11, "before": "系的一些", "from": "PIMIC", "to": "PMIC", "after": "業者", "source": "git:bc19257"}
 {"start": 889.52, "pos": 38, "before": "能像德州", "from": "一氣", "to": "儀器", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "德州一氣→德州儀器"}
 {"start": 912.6, "pos": 13, "before": "那時候矽", "from": "利捷615", "to": "力-KY", "after": "噴上去的", "source": "git:bc19257"}
+{"start": 916.26, "pos": 34, "before": "標價喊到", "from": "正", "to": "震", "after": "天高", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「震天高」為正確中文詞彙，與「正天高」同音但現行逐字稿明顯聽錯。"}
+{"start": 1156.28, "pos": 5, "before": "現在這種", "from": "CheckGPT-01", "to": "ChatGPT", "after": "，他可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "型號多餘，BRZ無-01"}
 {"start": 1172.54, "pos": 12, "before": "文貼到海", "from": "運店", "to": "韻電", "after": "，就是他", "source": "git:bc19257"}
 {"start": 1371.86, "pos": 5, "before": "有那種天", "from": "傳", "to": "賺", "after": "法師啊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1611.35, "pos": 1, "before": "去", "from": "耍", "to": "刷", "after": "怪什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「耍怪」應為「刷怪」（電玩術語），對照聽寫明確為「刷怪」。"}
 {"start": 2196.27, "pos": 19, "before": "有參加過", "from": "SARS", "to": "SaaS", "after": "跟成長股", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 2257.53, "pos": 8, "before": "去的像是", "from": "Pantier", "to": "Palantir", "after": "", "source": "git:bc19257"}
 {"start": 2260.25, "pos": 8, "before": "疊的像是", "from": "confluent", "to": "Confluent", "after": "所以其實", "source": "git:bc19257"}
+{"start": 2330.42, "pos": 1, "before": "波", "from": "頓", "to": "登", "after": "不設限的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Anthony Bourdain 的中文譯名通常為「波登」（如《波登不設限》），現行逐字稿誤為「波頓」。"}
 {"start": 2564.09, "pos": 10, "before": "念不到我", "from": "愛", "to": "癌", "after": "大萬歲", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2566.31, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我跟老", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2585.13, "pos": 9, "before": "了人希望", "from": "愛", "to": "癌", "after": "大可以跟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2591.11, "pos": 6, "before": "家也祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2610.88, "pos": 43, "before": "下來他不", "from": "知道", "to": "是要", "after": "逛out", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意邏輯修正：上下文是說兒子停下來不是為了逛outlet，而是要看消防隊"}
+{"start": 2610.88, "pos": 53, "before": "let他", "from": "只", "to": "是", "after": "要看消防", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意邏輯修正：上下文是說兒子停下來不是為了逛outlet，而是要看消防隊"}
 {"start": 2739.9, "pos": 8, "before": "號要結婚", "from": "瞭", "to": "了", "after": "如果上班", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2765.8, "pos": 20, "before": "命下週末", "from": "Gidol", "to": "(G)I-DLE", "after": "就要來台", "source": "git:bc19257"}
 {"start": 2778.8, "pos": 7, "before": "年爆看了", "from": "X把", "to": "aespa", "after": "的演唱會", "source": "git:bc19257"}
+{"start": 2857.64, "pos": 34, "before": "愛你下面", "from": "會", "to": "一位", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「下面一位」，是讀下一則留言的常用語；現行逐字稿「下面會」明顯誤聽。"}
 {"start": 2877.8, "pos": 9, "before": "推銷賀寶", "from": "福", "to": "芙", "after": "過期奶粉", "source": "qwen:qwen/qwen3.8-27b", "note": "賀寶福→賀寶芙"}
 {"start": 2943.03, "pos": 2, "before": "好做", "from": "來", "to": "癌", "after": "大在家射", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2950.89, "pos": 7, "before": "友劉胖豬", "from": "UNA", "to": "Yuna", "after": "在10月", "source": "dual_asr:breeze25+qwen4+pass2", "note": "UNA改Yuna、25次改歲"}
+{"start": 2950.89, "pos": 22, "before": "將滿25", "from": "次", "to": "歲大壽", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "UNA改Yuna、25次改歲"}
 {"start": 2993.75, "pos": 0, "before": "", "from": "壽星", "to": "受薪", "after": "階級來講", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 3096.64, "pos": 9, "before": "就不是給", "from": "壽星", "to": "受薪", "after": "階級買的", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
+{"start": 3103.9, "pos": 3, "before": "在資本", "from": "上", "to": "市場", "after": "獲利的人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「資本市場」，漏聽了「市場」"}
 {"start": 3193.52, "pos": 6, "before": "為什麼會", "from": "酌情", "to": "左傾", "after": "", "source": "git:bc19257"}

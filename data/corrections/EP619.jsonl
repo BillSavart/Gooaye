@@ -1,5 +1,13 @@
+{"start": 178.23, "pos": 0, "before": "", "from": "", "to": "那我基本上也算是一個這個兒子控，就是", "after": "老婆講什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫清楚顯示漏聽了「那我基本上也算是一個這個兒子控就是」及「很多時候因為」；同時「你知道老婆她就是想要抱怨嘛」應為「你知道說老婆她就是想要抱怨」。"}
+{"start": 178.23, "pos": 29, "before": "定會聽，", "from": "", "to": "很多時候因為", "after": "你知道老", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫清楚顯示漏聽了「那我基本上也算是一個這個兒子控就是」及「很多時候因為」；同時「你知道老婆她就是想要抱怨嘛」應為「你知道說老婆她就是想要抱怨」。"}
+{"start": 178.23, "pos": 38, "before": "為你知道", "from": "", "to": "說", "after": "老婆她就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫清楚顯示漏聽了「那我基本上也算是一個這個兒子控就是」及「很多時候因為」；同時「你知道老婆她就是想要抱怨嘛」應為「你知道說老婆她就是想要抱怨」。"}
+{"start": 178.23, "pos": 48, "before": "想要抱怨", "from": "嘛", "to": "", "after": "，她就想", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫清楚顯示漏聽了「那我基本上也算是一個這個兒子控就是」及「很多時候因為」；同時「你知道老婆她就是想要抱怨嘛」應為「你知道說老婆她就是想要抱怨」。"}
+{"start": 185.25, "pos": 16, "before": "面吃飯，", "from": "他", "to": "她", "after": "每次都跟", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在說老婆（媽媽）對外人講的話，應為女性「她」而非「他」。"}
+{"start": 300.28, "pos": 55, "before": "果你不是", "from": "成", "to": "陳", "after": "冠希，你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成→陳；來→去"}
+{"start": 300.28, "pos": 70, "before": "分到哪裡", "from": "來", "to": "去", "after": "啦。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成→陳；來→去"}
 {"start": 372.31, "pos": 23, "before": "去美國的", "from": "法馬", "to": "Pharma", "after": "上班，法", "source": "git:d43172a"}
 {"start": 372.31, "pos": 32, "before": "a上班，", "from": "法馬", "to": "Pharma", "after": "相關的公", "source": "git:d43172a"}
+{"start": 404.87, "pos": 17, "before": "一日變成", "from": "Colt", "to": "coach", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「不要變成邪教」，應為 coach（教練），非 Colt。"}
 {"start": 881.07, "pos": 5, "before": "家都不要", "from": "撥", "to": "博", "after": "通了，", "source": "qwen:qwen/qwen3.8-27b", "note": "撥通→博通"}
 {"start": 884.11, "pos": 3, "before": "或者說", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 885.87, "pos": 6, "before": "講說什麼", "from": "揮打", "to": "輝達", "after": "不行，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -12,11 +20,15 @@
 {"start": 1382.74, "pos": 0, "before": "", "from": "Kyper", "to": "Kyber", "after": " Sys", "source": "review", "note": "tier1c: NVIDIA Kyber rack"}
 {"start": 1391.3, "pos": 0, "before": "", "from": "耀", "to": "燿", "after": "華來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 1688.22, "pos": 2, "before": "這個", "from": "地軌微信", "to": "低軌衛星", "after": "相關的時", "source": "qwen:qwen/qwen3.8-27b", "note": "地軌微信→低軌衛星"}
+{"start": 1690.5, "pos": 0, "before": "", "from": "約", "to": "有一", "after": "家公司做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「約」為「有一」的誤聽，對照聽寫與語意均指向「有一家公司」。"}
+{"start": 1690.5, "pos": 6, "before": "家公司做", "from": "", "to": " ", "after": "Rout", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「約」為「有一」的誤聽，對照聽寫與語意均指向「有一家公司」。"}
 {"start": 1978.99, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1997.57, "pos": 3, "before": "可以跟", "from": "與其", "to": "雨琦", "after": "相遇，", "source": "llm:qwen/qwen3.8-27b", "note": "與其→雨琦 (proper_noun)"}
 {"start": 1999.65, "pos": 3, "before": "這個跟", "from": "與其", "to": "雨琦", "after": "相遇的話", "source": "llm:qwen/qwen3.8-27b", "note": "與其→雨琦 (proper_noun)"}
 {"start": 2006.79, "pos": 5, "before": "希望這個", "from": "親 옆", "to": "青埔", "after": "二寶爸，", "source": "review", "note": "tier1a: Breeze-ASR-25 audio-verified hangul fix"}
+{"start": 2246.18, "pos": 0, "before": "", "from": "DR2", "to": "RDR2", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為 RDR2，後文亦接 Red Dead Redemption，現行逐字稿漏掉首字母 R。"}
 {"start": 2285.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大還記得", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2389.72, "pos": 0, "before": "", "from": "", "to": "，連帶的也影響到很多非營利組織的捐款收入。", "after": "那最近才", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 2505.05, "pos": 8, "before": "前也是念", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 2507.85, "pos": 3, "before": "那個念", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 2508.73, "pos": 0, "before": "", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
@@ -24,6 +36,7 @@
 {"start": 2519.91, "pos": 10, "before": "pas跟", "from": "Cowas", "to": "CoWoS", "after": "一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 2800.81, "pos": 2, "before": "去網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2829.09, "pos": 5, "before": "近在研究", "from": "細廣", "to": "矽光", "after": "子", "source": "qwen:qwen/qwen3.8-27b", "note": "細廣子→矽光子"}
+{"start": 2876.95, "pos": 1, "before": "就", "from": "覺得", "to": "有機會", "after": "可以賺到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「就有機會可以賺到很多錢」，現行逐字稿漏掉「有機會」且「覺得」與原音不符。"}
 {"start": 2966.43, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "是什麼東", "source": "git:d43172a"}
 {"start": 2967.95, "pos": 7, "before": "來進來到", "from": "CPU", "to": "CPO", "after": "的話", "source": "git:d43172a"}
 {"start": 2979.99, "pos": 5, "before": "個光電共", "from": "縫裝CPU", "to": "封裝 CPO", "after": "", "source": "git:d43172a"}

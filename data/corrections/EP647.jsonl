@@ -1,18 +1,25 @@
 {"start": 468.27, "pos": 0, "before": "", "from": "他可能至少可以去摸到一點邊的", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 880.91, "pos": 8, "before": "國這邊的", "from": "C-DANCE", "to": "Seedance", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫'see dance'及上下文（中國AI影片模型）指向字節跳動的Seedance，非'C-DANCE'"}
+{"start": 882.43, "pos": 9, "before": "的一些文", "from": "聲", "to": "生", "after": "影的發展", "source": "dual_asr:breeze25+qwen4+pass2", "note": "字數有誤需修正"}
 {"start": 910.25, "pos": 8, "before": "直接對齊", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 911.71, "pos": 4, "before": "你看一下", "from": "Cloud", "to": "Claude", "after": "就知道", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 918.75, "pos": 9, "before": "前我們在", "from": "Enthropic", "to": "Anthropic", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 953.49, "pos": 0, "before": "", "from": "也挺中", "to": "聽眾", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「挺中」是「聽眾」的同音誤辨，對照聽寫明確為「聽眾」，且上下文語意完全吻合。"}
+{"start": 953.87, "pos": 8, "before": "很喜歡尬", "from": "捶", "to": "吹", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「尬捶」應為「尬吹」（意指過度吹捧），與前後文「中國人非常喜歡誇大」語意一致，對照聽寫亦為「尬吹」。"}
 {"start": 996.53, "pos": 5, "before": "現在看網", "from": "絡", "to": "路", "after": "上的一些", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1006.71, "pos": 8, "before": "可能去網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1265.01, "pos": 1, "before": "去", "from": "捐", "to": "gen", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講AI生成影片與版權問題，「去gen」即generate的縮寫口語用法，對照聽寫亦為gen。"}
 {"start": 1428.62, "pos": 4, "before": "傳統的廠", "from": "物", "to": "務", "after": "跟設備啦", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1595.0, "pos": 7, "before": "連什麼光", "from": "照", "to": "罩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1851.18, "pos": 5, "before": "是在光跟", "from": "CPU", "to": "CPO", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1869.28, "pos": 6, "before": "坡的一個", "from": "迴盪", "to": "回檔", "after": "之後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為股價回檔，且詞彙提示明確定義「回檔」；「迴盪」為同音誤聽。"}
 {"start": 1978.84, "pos": 5, "before": "之前聽過", "from": "臺通和和", "to": "台通何A", "after": "說", "source": "llm:qwen/qwen3.8-27b", "note": "臺通和和→台通何A (proper_noun)"}
 {"start": 2060.66, "pos": 0, "before": "", "from": "CPU細光紫", "to": "CPO矽光子", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; 細光紫→矽光子"}
 {"start": 2092.16, "pos": 1, "before": "那", "from": "CPU跟細光紙", "to": "CPO跟矽光子", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; 細光紙→矽光子"}
 {"start": 2097.16, "pos": 6, "before": "己都是買", "from": "CPU", "to": "CPO", "after": "相關的設", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2119.56, "pos": 3, "before": "像是像", "from": "Calflare", "to": "Cloudflare", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Calflare→Cloudflare"}
 {"start": 2127.38, "pos": 7, "before": "會去經過", "from": "Calflare", "to": "Cloudflare", "after": "的一個收", "source": "qwen:qwen/qwen3.8-27b", "note": "Calflare→Cloudflare"}
+{"start": 2180.42, "pos": 6, "before": "是從一些", "from": "C-Base", "to": "SaaS-based", "after": "的收費方", "source": "dual_asr:breeze25+qwen4+pass2", "note": "AI Agent 產業常見定價模式為 SaaS-based（按訂閱）轉 Result-based（按結果），語音上 SaaS 被誤聽為 C-Base。"}
 {"start": 2328.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2371.66, "pos": 3, "before": "那請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2374.54, "pos": 3, "before": "那祝福", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

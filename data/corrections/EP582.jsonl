@@ -5,7 +5,12 @@
 {"start": 43.94, "pos": 44, "before": "入優惠碼", "from": "gooay", "to": "gooaye", "after": "，購買獨", "source": "review", "note": "tier1c: promo code"}
 {"start": 43.94, "pos": 10, "before": "資訊欄的", "from": "鏈接", "to": "連結", "after": "，nor", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 58.48, "pos": 20, "before": "的說明與", "from": "鏈接", "to": "連結", "after": "。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 483.54, "pos": 7, "before": "就直接跟", "from": "他講", "to": "我", "after": "說，沒有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文是隔壁圓融的朋友對「我」說話替我緩頰，後文也寫「朋友把我圓掉」，故應為「跟我說」而非「跟他講說」。"}
 {"start": 667.5, "pos": 11, "before": "一個黃金", "from": "格", "to": "葛", "after": "。", "source": "git:a4277a0"}
+{"start": 774.4, "pos": 1, "before": "我", "from": "就往來就", "to": "們還是會", "after": "覺得說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「往來」為誤聽，對照聽寫與上下文均為「我們還是會」"}
+{"start": 981.78, "pos": 0, "before": "", "from": "因為這個我們的", "to": "反正他都先是一隻手捧一下川普的軟蛋，", "after": "川普總統", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 981.78, "pos": 22, "before": "川普總統", "from": "，", "to": "是英明很好什麼的，但這是因為他知道你們", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 1260.58, "pos": 15, "before": "o 2,", "from": "", "to": " 然後裡面的晶片是D1 D2,", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "NL改fix單行輸出"}
 {"start": 1311.28, "pos": 4, "before": "類似那種", "from": "Bielberg", "to": "Bill Burr", "after": "去模仿S", "source": "git:a4277a0"}
 {"start": 1336.8, "pos": 26, "before": "是用它的", "from": "Bar 9", "to": "8奈米", "after": "嘛，", "source": "review", "note": "tier1b: Samsung 8nm"}
 {"start": 1349.18, "pos": 8, "before": "應該是在", "from": "Wishbone", "to": "Wistron", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Wishbone→Wistron (company)"}
@@ -15,6 +20,8 @@
 {"start": 1541.14, "pos": 4, "before": "然後什麼", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1585.82, "pos": 1, "before": "那", "from": "Perna", "to": "Annapurna", "after": "其實也是", "source": "git:a4277a0"}
 {"start": 1689.11, "pos": 7, "before": "DIA跟", "from": "BRAKOM", "to": "Broadcom", "after": "的這個J", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKOM→Broadcom"}
+{"start": 1713.47, "pos": 5, "before": "以其實跟", "from": "HAWK", "to": "Huck", "after": "的說法是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文與對照聽寫均為 Huck（分析師），現行稿誤聽為 HAWK。"}
+{"start": 1814.91, "pos": 1, "before": "我", "from": "想", "to": "跟你講", "after": "你瞎看那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我跟你講」，現行逐字稿「我想」明顯誤聽。"}
 {"start": 1849.15, "pos": 10, "before": "什麼吊打", "from": "antropical", "to": "Anthropic", "after": "什麼的？", "source": "qwen:qwen/qwen3.8-27b", "note": "antropical→Anthropic"}
 {"start": 1859.03, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1862.39, "pos": 6, "before": "聽著也跟", "from": "艾", "to": "癌", "after": "大一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -23,6 +30,8 @@
 {"start": 1913.39, "pos": 5, "before": "最後詳情", "from": "猛攻", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 1957.39, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號類似L", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1968.89, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1991.7, "pos": 7, "before": "面這樣子", "from": "嫖配有", "to": "漂Pi", "after": "更好嗎，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漂配應為漂Pi(Pi車)"}
+{"start": 1991.7, "pos": 13, "before": "i更好嗎", "from": "，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漂配應為漂Pi(Pi車)"}
 {"start": 2167.49, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "想請教你", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2169.47, "pos": 5, "before": "請教一下", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2257.07, "pos": 3, "before": "就是有", "from": "吉", "to": "集", "after": "保，", "source": "qwen:qwen/qwen3.8-27b", "note": "吉保→集保"}
@@ -37,3 +46,4 @@
 {"start": 2579.06, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "開開心心", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2637.82, "pos": 2, "before": "謝謝", "from": "谷愛", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 2882.5, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號造精功", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2921.91, "pos": 6, "before": "小朋友的", "from": "撫", "to": "扶", "after": "養組織，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "法律用語為「扶養」而非「撫養」。"}

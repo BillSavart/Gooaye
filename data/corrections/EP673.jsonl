@@ -39,6 +39,9 @@
 {"start": 2165.23, "pos": 4, "before": "SK海力", "from": "是", "to": "士", "after": "8月要在", "source": "qwen:qwen/qwen3.8-27b", "note": "力是→力士"}
 {"start": 2168.27, "pos": 3, "before": "你認為", "from": "傑瑪", "to": "加碼", "after": "美光配置", "source": "git:d43172a"}
 {"start": 2176.57, "pos": 7, "before": "光有一些", "from": "報紙", "to": "部位", "after": "這樣的，", "source": "git:d43172a"}
+{"start": 2309.45, "pos": 3, "before": "人家拐", "from": "了", "to": "他", "after": "錢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為老婆被SPA詐騙，對照聽寫明確為「拐他錢」，現行逐字稿誤將「他」聽成「了」。"}
+{"start": 2326.75, "pos": 3, "before": "我就跟", "from": "他", "to": " ajuma ", "after": "說你現在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確辨識為 ajuma（人名），現行逐字稿誤聽為「他」，前文脈絡為在韓國與嚮導/仲介互動。"}
+{"start": 2363.38, "pos": 1, "before": "生", "from": "意", "to": "育", "after": "率也拉起", "source": "dual_asr:breeze25+qwen4+pass2", "note": "勝利率→生育率"}
 {"start": 2410.75, "pos": 15, "before": "ber ", "from": "Reunited", "to": "Array Unit", "after": "的一個縮", "source": "git:d43172a"}
 {"start": 2746.91, "pos": 4, "before": "最近從看", "from": "福利聯", "to": "芙莉蓮", "after": "有個感受", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 2753.95, "pos": 2, "before": "即便", "from": "福利聯", "to": "芙莉蓮", "after": "在遙遠的", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}

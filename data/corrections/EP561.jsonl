@@ -3,18 +3,26 @@
 {"start": 44.38, "pos": 24, "before": "常感謝前", "from": "面", "to": "源", "after": "老師除了", "source": "git:a4277a0"}
 {"start": 365.51, "pos": 31, "before": "就讓他打", "from": "Astrobar", "to": "Astro Bot", "after": ",", "source": "git:a4277a0"}
 {"start": 369.13, "pos": 15, "before": "他可以破", "from": "Astrobar", "to": "Astro Bot", "after": "的那個就", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar→Astro Bot"}
+{"start": 496.35, "pos": 31, "before": "有更多的", "from": "Rich", "to": "reach", "after": "跟成長性", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為行銷觸及率 reach，非 Rich；對照聽寫亦為 reach。"}
 {"start": 809.16, "pos": 3, "before": "有在撬", "from": "兵", "to": "丙", "after": "種資金的", "source": "git:a4277a0"}
 {"start": 933.6, "pos": 8, "before": "TSM的", "from": "CG位", "to": "C.C. Wei", "after": "，", "source": "git:a4277a0"}
+{"start": 977.4, "pos": 8, "before": "800多", "from": "左右", "to": "的時候就", "after": "覺得說看", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏「的時候」多「左右」"}
 {"start": 1215.12, "pos": 10, "before": "很多提早", "from": "poin", "to": "Pull-in", "after": ",", "source": "git:a4277a0"}
 {"start": 1224.56, "pos": 8, "before": "能是提早", "from": "poin", "to": "pull-in", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "poin→pull-in"}
 {"start": 1652.64, "pos": 10, "before": "置像什麼", "from": "Pantier", "to": "Palantir", "after": ",", "source": "git:a4277a0"}
 {"start": 1655.16, "pos": 3, "before": "或者說", "from": "Cloudstrike", "to": "CrowdStrike", "after": "什麼的，", "source": "git:a4277a0"}
 {"start": 1808.76, "pos": 14, "before": "是OK的", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1811.34, "pos": 9, "before": "其實那些", "from": "封", "to": "風", "after": "控都不夠", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 2000.88, "pos": 3, "before": "然後在", "from": "我這", "to": "那", "after": "邊打嘴炮", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「然後在那邊打嘴炮講說」；「在我這邊」→「在那邊」、「兩個」為幻覺，漏掉「講說」。"}
+{"start": 2000.88, "pos": 8, "before": "邊打嘴炮", "from": "兩個", "to": "講說", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「然後在那邊打嘴炮講說」；「在我這邊」→「在那邊」、「兩個」為幻覺，漏掉「講說」。"}
+{"start": 2001.82, "pos": 4, "before": "廢話我是", "from": "", "to": "媽的", "after": "鐵血教育", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「廢話我是媽的鐵血教育好不好」，現行逐字稿漏掉「媽的」。"}
+{"start": 2012.98, "pos": 0, "before": "", "from": "", "to": "就他應該會記得這些回憶，", "after": "就是有時", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「還蠻好的」與「有時候想想會發現」之間有「就他應該會記得這些回憶」，現行逐字稿漏聽此句。"}
 {"start": 2128.29, "pos": 3, "before": "他玩了", "from": "全政", "to": "權證", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "全政→權證"}
 {"start": 2273.77, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2292.79, "pos": 3, "before": "我想進", "from": "來", "to": "癌", "after": "大家的頻", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2334.85, "pos": 9, "before": "眾們以及", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2337.13, "pos": 1, "before": "及", "from": "秋哥", "to": "Choco", "after": "一家人，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「及 Choco」；此處指主持人的狗Choco，非「秋哥」。"}
+{"start": 2337.63, "pos": 1, "before": "祝", "from": "祖口", "to": "Choco", "after": "可以身體", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「可以身體健康」，主詞承接前句Choco；「祝祖口」為幻覺。"}
 {"start": 2522.71, "pos": 12, "before": "逛一下像", "from": "FREDZ", "to": "Threads", "after": "這樣子一", "source": "git:a4277a0"}
 {"start": 2527.65, "pos": 7, "before": "你要多看", "from": "FREDZ", "to": "Threads", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDZ→Threads"}
 {"start": 2670.15, "pos": 3, "before": "老公愛", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -23,3 +31,4 @@
 {"start": 2742.83, "pos": 7, "before": "住應該是", "from": "ANES", "to": "AGNES", "after": "吧，", "source": "llm:qwen/qwen3.8-27b", "note": "ANES→AGNES (proper_noun)"}
 {"start": 2949.72, "pos": 6, "before": "了快去玩", "from": "三三遠徵", "to": "33號遠征", "after": "隊，", "source": "git:a4277a0"}
 {"start": 2958.82, "pos": 6, "before": "來三三遠", "from": "徵", "to": "征", "after": "隊真的是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3026.93, "pos": 1, "before": "那", "from": "是", "to": "真的", "after": "蠻讚，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那真的蠻讚」，現行逐字稿漏了「真」字。"}

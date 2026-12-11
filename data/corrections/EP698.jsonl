@@ -1,24 +1,42 @@
+{"start": 86.64, "pos": 79, "before": "自己的通", "from": "行", "to": "勤", "after": "友人他們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文接「是通勤進來」，語意為住在東京搭車通勤的朋友；「通行」明顯誤聽。對照聽寫亦為「通勤友人」。"}
+{"start": 175.88, "pos": 14, "before": "很像網咖", "from": "之後", "to": "只是我", "after": "覺得比較", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「只是我覺得」，現行逐字稿誤聽為「之後覺得」，語意不通。"}
 {"start": 272.98, "pos": 8, "before": "看到了呃", "from": "Geraldo", "to": "Jared Leto", "after": "的名片他", "source": "git:d43172a"}
+{"start": 272.98, "pos": 47, "before": "一直冒冷", "from": "看", "to": "汗", "after": "人家問他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "反正把不改"}
+{"start": 467.47, "pos": 39, "before": "己看上的", "from": "機", "to": "幾", "after": "款遊戲嗯", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「機款」為「幾款」的誤聽，上下文語意及對照聽寫均確認原音為「幾款」。"}
+{"start": 495.15, "pos": 0, "before": "", "from": "還看到在嗎是什麼這種一般都不好玩", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺句，對照聽寫此處無對應語音；「什麼這種」實為前段末尾的尾巴，已在[488.37]段結束。"}
 {"start": 687.92, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "想說起來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 732.3, "pos": 9, "before": "貼了一篇", "from": "wccf tag", "to": "WCCFtech", "after": "", "source": "git:d43172a"}
+{"start": 735.14, "pos": 9, "before": "MD要去", "from": "轉", "to": "漲", "after": "價", "source": "dual_asr:breeze25+qwen4+pass2", "note": "轉價→漲價同音錯字"}
+{"start": 749.06, "pos": 13, "before": "些人會把", "from": "重點", "to": "他稱為", "after": "是意識流", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「把重點」語意不通，對照聽寫為「把他稱為」，上下文在描述聽眾稱其風格為意識流。"}
 {"start": 757.94, "pos": 16, "before": "是某一種", "from": "牽絲題", "to": "天書體", "after": "哦", "source": "git:d43172a"}
 {"start": 810.82, "pos": 2, "before": "會像", "from": "填", "to": "天", "after": "書", "source": "git:d43172a"}
 {"start": 872.7, "pos": 1, "before": "那", "from": "CC我也", "to": "C.C. Wei", "after": "自己提到", "source": "git:d43172a"}
 {"start": 897.76, "pos": 0, "before": "", "from": "AMS RP", "to": "MSRP", "after": "的參考價", "source": "git:d43172a"}
 {"start": 901.04, "pos": 2, "before": "因為", "from": "AMS RP", "to": "MSRP", "after": "就是一個", "source": "git:d43172a"}
 {"start": 924.7, "pos": 1, "before": "那", "from": "AMS RP", "to": "MSRP", "after": "不一定會", "source": "git:d43172a"}
+{"start": 957.02, "pos": 0, "before": "", "from": "7加11", "to": "其實現在實際", "after": "的價格是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「7加11」明顯為誤聽，對照聽寫與上下文語意一致為「其實現在實際」。"}
 {"start": 1038.06, "pos": 7, "before": "近也寫到", "from": "Darryl and Modi", "to": "Dario Amodei", "after": "的那一篇", "source": "git:d43172a"}
 {"start": 1160.12, "pos": 5, "before": "是CCL", "from": "的降軌", "to": " 降規", "after": "事件", "source": "git:d43172a"}
+{"start": 1250.78, "pos": 0, "before": "", "from": "或者甚至是外面的Storage Rack", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認此句僅出現一次，[1249.18]已含相同內容，[1250.78]為幻覺重複。"}
 {"start": 1357.38, "pos": 4, "before": "要用什麼", "from": "時音", "to": "石英", "after": "PTFE", "source": "git:d43172a"}
 {"start": 1373.54, "pos": 2, "before": "因為", "from": "CPU", "to": "CPO", "after": "它理論上", "source": "git:d43172a"}
 {"start": 1512.74, "pos": 8, "before": "那時候的", "from": "氣桶", "to": "棄銅", "after": "轉光", "source": "git:d43172a"}
+{"start": 1570.17, "pos": 5, "before": "就會導致", "from": "", "to": "這個", "after": "訊號的滅", "source": "dual_asr:breeze25+qwen4+pass2", "note": "蔑視不合理，應為衰減"}
+{"start": 1570.17, "pos": 10, "before": "個訊號的", "from": "滅失", "to": "衰減", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "蔑視不合理，應為衰減"}
+{"start": 1647.7, "pos": 10, "before": "新高附近", "from": "也只", "to": "怎麼", "after": "會轉空", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「也只會」語意不通，對照聽寫為「怎麼會」，上下文在質疑為何在新高附近喊空。"}
 {"start": 2052.39, "pos": 5, "before": "後以前在", "from": "FREDZ", "to": "Threads", "after": "上", "source": "git:d43172a"}
 {"start": 2053.85, "pos": 6, "before": "麼後來把", "from": "FREDZ", "to": "Threads", "after": "給刪掉", "source": "git:d43172a"}
+{"start": 2129.87, "pos": 4, "before": "好像說生", "from": "的時候", "to": "了之後", "after": "任務就完", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原句語意不通需修"}
 {"start": 2162.71, "pos": 5, "before": "我從戰士", "from": "九流", "to": "久留", "after": "美轉變為", "source": "git:d43172a"}
 {"start": 2268.3, "pos": 12, "before": "祝林口艾", "from": "斯", "to": "司", "after": "摩爾的", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}
 {"start": 2315.66, "pos": 5, "before": "正就是在", "from": "FRED", "to": "Threads", "after": "上面", "source": "git:d43172a"}
+{"start": 2357.48, "pos": 0, "before": "", "from": "這就", "to": "只", "after": "是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「只是」，語意銜接更合理"}
 {"start": 2428.98, "pos": 6, "before": "望他在艾", "from": "斯", "to": "司", "after": "摩爾可以", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}
 {"start": 2432.1, "pos": 5, "before": "看那個艾", "from": "斯", "to": "司", "after": "摩爾在林", "source": "qwen:qwen/qwen3.8-27b", "note": "艾斯摩爾→艾司摩爾"}
+{"start": 2477.03, "pos": 12, "before": "向處處不", "from": "淺", "to": "前", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「處處不前」為正確成語，「不淺」為同音誤聽"}
+{"start": 2483.55, "pos": 2, "before": "像是", "from": "Coby", "to": "Kobe", "after": "當初發起", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文指 Kobe 對後輩的期許與挑戰，非 Coby"}
+{"start": 2486.99, "pos": 0, "before": "", "from": "怪好", "to": "我", "after": "平常不會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我平常不會」，現行稿「怪好」明顯誤聽且語意不通"}
+{"start": 2652.78, "pos": 1, "before": "叫", "from": "人12時", "to": "room service", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「叫人12時」是語音辨識將英文 \"room service\" 誤聽為中文的錯誤，對照聽寫明確標註為 room service。"}
 {"start": 2870.6, "pos": 5, "before": "問您炒股", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2907.16, "pos": 3, "before": "但是在", "from": "Tag2", "to": "Take-Two", "after": " Int", "source": "git:d43172a"}
 {"start": 2910.1, "pos": 8, "before": "做波蘭蠢", "from": "魚", "to": "驢", "after": "", "source": "git:d43172a"}

@@ -1,5 +1,6 @@
 {"start": 0.31, "pos": 19, "before": "節目由神", "from": "舟", "to": "州", "after": "M贊助", "source": "git:a4277a0"}
 {"start": 101.31, "pos": 12, "before": "的部位的", "from": "封", "to": "風", "after": "控的條件", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 118.37, "pos": 0, "before": "", "from": "超做的", "to": "操作", "after": "好像A君", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「操作好像 A 君」，現行逐字稿漏掉「作」字且多了多餘的「超」，原文應為「操作好像A君就直接講說」。"}
 {"start": 207.53, "pos": 10, "before": "溢到像是", "from": "臺藥", "to": "台燿", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿"}
 {"start": 208.97, "pos": 5, "before": "是甚至是", "from": "蓮帽", "to": "聯茂", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "蓮帽→聯茂"}
 {"start": 210.23, "pos": 0, "before": "", "from": "蓮帽", "to": "聯茂", "after": "這個在地", "source": "qwen:qwen/qwen3.8-27b", "note": "蓮帽→聯茂"}
@@ -7,6 +8,8 @@
 {"start": 262.25, "pos": 5, "before": "是所有的", "from": "食音", "to": "石英", "after": "部之類的", "source": "qwen:qwen/qwen3.8-27b", "note": "食音→石英"}
 {"start": 266.39, "pos": 5, "before": "是像日東", "from": "訪", "to": "紡", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "日東訪→日東紡"}
 {"start": 270.79, "pos": 7, "before": "一個這個", "from": "一筆蛋", "to": "Ibiden", "after": "", "source": "git:a4277a0"}
+{"start": 450.39, "pos": 0, "before": "", "from": "哪隻", "to": "只是", "after": "就是什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「哪隻」語意不通，對照聽寫為「只是」，上下文為「但一定會發生，只是什麼時間」，語意完全吻合。"}
+{"start": 793.75, "pos": 4, "before": "你有注意", "from": "", "to": "到", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你有注意到」，漏了尾字「到」。"}
 {"start": 861.02, "pos": 3, "before": "那也跟", "from": "Andreal", "to": "Anduril", "after": "買了Au", "source": "git:a4277a0"}
 {"start": 861.02, "pos": 12, "before": "il買了", "from": "Auteus 600M-V", "to": "Altius-600M-V", "after": "", "source": "git:a4277a0"}
 {"start": 1000.12, "pos": 5, "before": "果說那個", "from": "Andreal", "to": "Anduril", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Andreal→Anduril"}
@@ -14,7 +17,10 @@
 {"start": 1022.98, "pos": 5, "before": "去拍那個", "from": "Andreal", "to": "Anduril", "after": " Ind", "source": "qwen:qwen/qwen3.8-27b", "note": "Andreal→Anduril"}
 {"start": 1027.46, "pos": 2, "before": "反正", "from": "Andreal", "to": "Anduril", "after": " Ind", "source": "qwen:qwen/qwen3.8-27b", "note": "Andreal→Anduril"}
 {"start": 1055.94, "pos": 2, "before": "所以", "from": "Palm of Lucky", "to": "Palmer Luckey", "after": "本人就跑", "source": "git:a4277a0"}
+{"start": 1065.66, "pos": 2, "before": "然後", "from": "周邊", "to": "最後面", "after": "飆到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[1068.30]出現「然後最後面」，且對照聽寫亦為「最後面」，「周邊」明顯誤聽。"}
+{"start": 1066.46, "pos": 3, "before": "我記得", "from": "1700018000USD", "to": "17000還18000 USD", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「17000 還 18000 US Dollar」，現行稿漏掉停頓與「還」字，導致數字黏在一起。"}
 {"start": 1230.22, "pos": 6, "before": "是台灣的", "from": "茂", "to": "貿", "after": "聯最主要", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 1401.3, "pos": 10, "before": "一個案例", "from": "歧視", "to": "啟示啦", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「案例歧視」語意不通，對照聽寫為「案例啟示」，符合上下文語意。"}
 {"start": 1484.34, "pos": 4, "before": "之前那個", "from": "利利", "to": "力麗", "after": "嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "利利→力麗"}
 {"start": 1547.82, "pos": 0, "before": "", "from": "Pay and Deal", "to": "Palantir", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Pay and Deal→Palantir (company)"}
 {"start": 1549.18, "pos": 0, "before": "", "from": "Pay and Deal", "to": "Palantir", "after": "在他上市", "source": "llm:qwen/qwen3.8-27b", "note": "Pay and Deal→Palantir (company)"}
@@ -30,6 +36,7 @@
 {"start": 1932.65, "pos": 5, "before": "最後拜託", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1955.76, "pos": 1, "before": "那", "from": "回答", "to": "輝達", "after": "確實是", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1957.54, "pos": 9, "before": "開始在拿", "from": "回答", "to": "輝達", "after": "到現在", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 2038.02, "pos": 0, "before": "", "from": "怪我", "to": "括號", "after": "是不是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「怪我」是「括號」的誤聽，前後文為 Melody謝 的旁註說明。"}
 {"start": 2245.96, "pos": 6, "before": "請教猛男", "from": "挨", "to": "癌", "after": "大對這檔", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2249.08, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2277.18, "pos": 5, "before": "像台灣的", "from": "玉山", "to": "御三", "after": "家", "source": "git:a4277a0"}

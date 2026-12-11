@@ -9,6 +9,7 @@
 {"start": 52.66, "pos": 49, "before": "專屬鏈接", "from": "Sally.com", "to": "Saily.com", "after": " sla", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 52.66, "pos": 89, "before": "優惠，讓", "from": "Sally", "to": "Saily", "after": "幫你解決", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 52.66, "pos": 47, "before": "欄的專屬", "from": "鏈接", "to": "連結", "after": "Sail", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 260.8, "pos": 5, "before": "師就說，", "from": "", "to": "沒有啦，小朋友都這樣，如果說他在小班就可以全部到右邊的話，那可能是外星人，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認此處有漏句，補回老師回應的完整內容。"}
 {"start": 340.92, "pos": 4, "before": "就是宏達", "from": "店", "to": "電", "after": "跟Goo", "source": "qwen:qwen/qwen3.8-27b", "note": "宏達店→宏達電"}
 {"start": 653.17, "pos": 4, "before": "就是王雪", "from": "龍", "to": "紅", "after": "或是他的", "source": "git:a4277a0"}
 {"start": 668.11, "pos": 5, "before": "現在可能", "from": "十步泥雨", "to": "時不我予", "after": "啊，", "source": "git:a4277a0"}
@@ -18,6 +19,7 @@
 {"start": 793.05, "pos": 5, "before": "可能在宏", "from": "大店", "to": "達電", "after": "這邊呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏大店→宏達電"}
 {"start": 853.36, "pos": 7, "before": "做一些電", "from": "靈", "to": "零", "after": "組件，", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
 {"start": 871.48, "pos": 3, "before": "用他的", "from": "Vibe", "to": "Vive", "after": "的品牌，", "source": "git:a4277a0"}
+{"start": 995.5, "pos": 8, "before": "繼續往上", "from": "傳", "to": "衝", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「傳」為同音誤聽，對照聽寫與語意皆指向「衝」（往上衝），符合上下文。"}
 {"start": 1063.44, "pos": 7, "before": "Z的老闆", "from": "Mark Andresen", "to": "Marc Andreessen", "after": ",", "source": "git:a4277a0"}
 {"start": 1179.16, "pos": 11, "before": "可能像是", "from": "Metalama", "to": "Meta Llama", "after": " 70B", "source": "git:a4277a0"}
 {"start": 1225.32, "pos": 0, "before": "", "from": "AIG", "to": "AI股", "after": ",", "source": "git:a4277a0"}
@@ -35,6 +37,7 @@
 {"start": 1675.76, "pos": 8, "before": "必用這個", "from": "臺子騎", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子騎→台指期"}
 {"start": 1686.7, "pos": 4, "before": "我會覺得", "from": "植樹騎或", "to": "指數期貨", "after": "去做短線", "source": "qwen:qwen/qwen3.8-27b", "note": "植樹騎或→指數期貨"}
 {"start": 1752.74, "pos": 0, "before": "", "from": "Wild", "to": "White", "after": " Des", "source": "git:a4277a0"}
+{"start": 1875.24, "pos": 5, "before": "心跳文學", "from": "社", "to": "的時候", "after": "被嚇到死", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「文學社」為誤聽，對照聽寫明確為「文學的時候」。"}
 {"start": 1948.92, "pos": 8, "before": "三輪機車", "from": "掛", "to": "括", "after": "號有冷氣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1952.46, "pos": 0, "before": "", "from": "氣泉", "to": "全加", "after": "蓋式，", "source": "llm:qwen/qwen3.8-27b", "note": "氣泉蓋式→全加蓋式 (term)"}
 {"start": 2062.76, "pos": 6, "before": "就要推薦", "from": "領", "to": "林", "after": "口的孫祺", "source": "llm:qwen/qwen3.8-27b", "note": "領口→林口 (general)"}

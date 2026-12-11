@@ -1,13 +1,18 @@
+{"start": 79.04, "pos": 39, "before": "就會有聳", "from": "見", "to": "肩", "after": "的問題。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「聳見」非詞彙，應為「聳肩」（肩膀上縮），對照聽寫明確為「聳肩」。"}
 {"start": 164.4, "pos": 28, "before": "國的什麼", "from": "Cold", "to": "Cult", "after": " Vin", "source": "llm:qwen/qwen3.8-27b", "note": "Cold Vineyard→Cult Vineyard (term)"}
 {"start": 176.6, "pos": 31, "before": "歡的是新", "from": "鎮", "to": "政", "after": "的某一個", "source": "git:d43172a"}
+{"start": 292.6, "pos": 6, "before": "就給我耳", "from": "機面面", "to": "提面命", "after": "幾個東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「耳機面面」為「耳提面命」（成語，意為懇切告誡）的語音誤聽，對照聽寫亦為相同讀音。"}
 {"start": 406.0, "pos": 0, "before": "", "from": "夢貢", "to": "孟恭", "after": "來啊，我", "source": "qwen:qwen/qwen3.8-27b", "note": "夢貢→孟恭"}
 {"start": 481.15, "pos": 46, "before": "在換成是", "from": "Monjaro", "to": "Mounjaro", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Monjaro→Mounjaro"}
 {"start": 520.47, "pos": 29, "before": "人家講說", "from": "Monjaro", "to": "Mounjaro", "after": "的藥效真", "source": "qwen:qwen/qwen3.8-27b", "note": "Monjaro→Mounjaro"}
 {"start": 530.49, "pos": 37, "before": "，所以打", "from": "Monjaro", "to": "Mounjaro", "after": "只打2.", "source": "qwen:qwen/qwen3.8-27b", "note": "Monjaro→Mounjaro"}
+{"start": 621.29, "pos": 54, "before": "目都是白", "from": "安", "to": "拿", "after": "啊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「白安」為同音誤聽，語意為「白白拿到」，對照聽寫確認原音為「白拿」。"}
+{"start": 627.87, "pos": 5, "before": "是有時間", "from": "做", "to": "軸", "after": "的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「軸」字"}
 {"start": 636.95, "pos": 28, "before": "，就像是", "from": "Marvel", "to": "Marvell", "after": "可能上去", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 717.25, "pos": 4, "before": "在什麼英", "from": "國", "to": "", "after": "", "source": "git:d43172a"}
 {"start": 717.93, "pos": 0, "before": "", "from": "你跳樓", "to": "特爾", "after": "噴個幾十", "source": "git:d43172a"}
 {"start": 742.87, "pos": 19, "before": "已經聊到", "from": "Humufix", "to": "Humufish", "after": "去了，那", "source": "review", "note": "tier1b: Google TPU v9 Humufish"}
+{"start": 969.16, "pos": 4, "before": "那你可以", "from": "初", "to": "粗", "after": "算出來他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「初算」→「粗算」，同音錯字修正"}
 {"start": 1037.46, "pos": 25, "before": "實你放在", "from": "AIP", "to": "AI peer", "after": "裡面", "source": "git:d43172a"}
 {"start": 1143.16, "pos": 28, "before": "很多新的", "from": "硬木的", "to": "新募的 ", "after": "ETF嘛", "source": "git:d43172a"}
 {"start": 1149.32, "pos": 4, "before": "超愛這種", "from": "著", "to": "主", "after": "動型ET", "source": "git:d43172a"}
@@ -23,7 +28,18 @@
 {"start": 1518.2, "pos": 24, "before": "那種什麼", "from": "Longshore", "to": "Long-Short", "after": "，大家應", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 1524.52, "pos": 14, "before": "你去空台", "from": "資", "to": "指", "after": "期，等於", "source": "git:d43172a"}
 {"start": 1528.76, "pos": 0, "before": "", "from": "X", "to": "", "after": "台積電以", "source": "git:d43172a"}
+{"start": 1860.4, "pos": 14, "before": "廢物啦，", "from": "現在", "to": "簡單", "after": "講是這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「簡單講是」，語意更通順且發音相近。"}
+{"start": 1910.29, "pos": 9, "before": "活中要忙", "from": "得多", "to": "的東西", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「西」，對照聽寫明確為「要忙的東西太多了」。"}
 {"start": 2089.76, "pos": 11, "before": "才開始聽", "from": "古來", "to": "股癌", "after": "的，老是", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2330.12, "pos": 7, "before": "超級喜歡", "from": "", "to": "，這個叫什麼Bluey", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處唸了「這個叫什麼Bluey」，現行逐字稿漏聽。"}
+{"start": 2338.48, "pos": 26, "before": "個是男生", "from": "就", "to": "結果", "after": "沒有，兩", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「結果沒有」，現行逐字稿漏聽「結果」。"}
+{"start": 2357.66, "pos": 26, "before": "會陪他玩", "from": "，然後他爸爸就會陪他玩，然後他爸爸就會陪他玩", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處僅出現一次「就會陪他玩」，現行逐字稿重複三次屬幻覺冗句。"}
+{"start": 2364.08, "pos": 26, "before": "的啊，虎", "from": "固", "to": "姑", "after": "婆是真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「虎姑婆」為台語童話角色名，現行逐字稿誤聽為「虎固婆」。"}
 {"start": 2448.05, "pos": 8, "before": "分享自己", "from": "骨骸", "to": "股癌", "after": "的觀察，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2457.81, "pos": 24, "before": "，他說祝", "from": "夢公", "to": "孟恭", "after": "家全家跟", "source": "qwen:qwen/qwen3.8-27b", "note": "夢公→孟恭"}
+{"start": 2560.07, "pos": 12, "before": "態是比較", "from": "平常", "to": "偏向", "after": "說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「平常」與上下文語意不通，對照聽寫為「偏向」，且「偏向說」更符合口語邏輯。"}
 {"start": 2619.17, "pos": 31, "before": "ePay", "from": "賬", "to": "帳", "after": "號就被停", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2655.03, "pos": 39, "before": "那已經是", "from": "累", "to": "類", "after": "現金了嘛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「等同現金」，應使用「類現金」而非「累現金」。對照聽寫亦為「類現金」（其輸出同音字）。"}
+{"start": 2849.44, "pos": 28, "before": "，就類似", "from": "方法", "to": "身", "after": "上某個洞", "source": "dual_asr:breeze25+qwen4+pass2", "note": "方法上→身上，語意修正"}
+{"start": 2945.11, "pos": 3, "before": "時間跟", "from": "她", "to": "我講", "after": "說，我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「時間跟我講說」，現行逐字稿漏了「跟我」、且「她」與「他」混淆。上下文語意：太太找他約中餐，所以是「跟我講說」。"}
+{"start": 2980.81, "pos": 13, "before": "前我們去", "from": "八月", "to": "峇裡", "after": "島的時候", "source": "dual_asr:breeze25+qwen4+pass2", "note": "八月島→峇里島，用台"}

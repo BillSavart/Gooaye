@@ -1,3 +1,8 @@
+{"start": 101.54, "pos": 43, "before": "路很快，", "from": "所以", "to": "也是會", "after": "掉線，這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「也是會掉線」，現行逐字稿「所以掉線」語意不通且與前後文不符。"}
+{"start": 252.86, "pos": 31, "before": "態，就是", "from": "媽", "to": "", "after": "你們一直", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「就是你們」，無「媽」字；現行逐字稿的「媽」為幻覺插入。"}
+{"start": 527.47, "pos": 0, "before": "", "from": "其實", "to": "結果", "after": "我在想說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「其實…有沒有」語意不通且與對照聽寫不符；原音應為「結果…怎麼可能」。"}
+{"start": 527.47, "pos": 11, "before": "hoco", "from": "有沒有", "to": "怎麼", "after": "可能是一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「其實…有沒有」語意不通且與對照聽寫不符；原音應為「結果…怎麼可能」。"}
+{"start": 529.53, "pos": 12, "before": "候他一直", "from": "頭停", "to": "偷聽", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「頭停」為誤聽，對照聽寫與上下文語意均指向「偷聽」。"}
 {"start": 598.69, "pos": 4, "before": "叫做海灣", "from": "事", "to": "實", "after": "業，", "source": "llm:qwen/qwen3.8-27b", "note": "海灣事業→海灣實業 (company)"}
 {"start": 600.47, "pos": 7, "before": "是找海灣", "from": "事", "to": "實", "after": "業空白，", "source": "llm:qwen/qwen3.8-27b", "note": "海灣事業→海灣實業 (company)"}
 {"start": 602.29, "pos": 2, "before": "可能", "from": "從屋", "to": "寵物", "after": "出國代辦", "source": "llm:qwen/qwen3.8-27b", "note": "從屋→寵物 (term)"}
@@ -13,6 +18,7 @@
 {"start": 1116.79, "pos": 8, "before": "我們去看", "from": "揮打", "to": "輝達", "after": "接下來的", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1140.45, "pos": 3, "before": "不只是", "from": "揮打", "to": "輝達", "after": "的本體在", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1161.19, "pos": 1, "before": "那", "from": "揮打", "to": "輝達", "after": "這份財報", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1213.09, "pos": 8, "before": "那種極高", "from": "盲目", "to": "毛利", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「盲目」為「毛利」之誤聽；後文[1216.25]即接「這個毛利我覺得高點應該差不多到了」，語意完全吻合。對照聽寫亦為「極高毛利的東西」。"}
 {"start": 1239.35, "pos": 14, "before": "己手上的", "from": "匯大", "to": "輝達", "after": "持股來講", "source": "qwen:qwen/qwen3.8-27b", "note": "匯大→輝達"}
 {"start": 1251.37, "pos": 2, "before": "其實", "from": "匯大", "to": "輝達", "after": "還是以我", "source": "qwen:qwen/qwen3.8-27b", "note": "匯大→輝達"}
 {"start": 1386.97, "pos": 2, "before": "像是", "from": "Power Auto Network", "to": "Palo Alto Networks", "after": ",", "source": "git:bc19257"}
@@ -26,6 +32,7 @@
 {"start": 1458.77, "pos": 18, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面的表", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1471.99, "pos": 1, "before": "那", "from": "Power Auto Network", "to": "Palo Alto Networks", "after": "下修，", "source": "qwen:qwen/qwen3.8-27b", "note": "Power Auto Network→Palo Alto Networks"}
 {"start": 1484.99, "pos": 15, "before": "ngs ", "from": "Code", "to": "Call", "after": "上面的說", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1609.21, "pos": 4, "before": "或是說銷", "from": "網", "to": "往", "after": "什麼樣，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「銷往」為正確用詞。"}
 {"start": 1618.86, "pos": 5, "before": "為我在法", "from": "術", "to": "說", "after": "會上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1671.44, "pos": 2, "before": "就像", "from": "子", "to": "資", "after": "安有很多", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}
 {"start": 1694.38, "pos": 2, "before": "而且", "from": "子", "to": "資", "after": "安我覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}
@@ -34,6 +41,7 @@
 {"start": 1719.06, "pos": 7, "before": "來當一個", "from": "子", "to": "資", "after": "安電腦，", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}
 {"start": 1730.62, "pos": 10, "before": "看到這些", "from": "子", "to": "資", "after": "安公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}
 {"start": 1769.46, "pos": 5, "before": "含說像是", "from": "PowerAuto Network", "to": "Palo Alto Networks", "after": "的CEO", "source": "qwen:qwen/qwen3.8-27b", "note": "PowerAuto Network→Palo Alto Networks"}
+{"start": 1821.64, "pos": 6, "before": "可能下次", "from": "擔", "to": "單", "after": "不給你之", "source": "dual_asr:breeze25+qwen4+pass2", "note": "脈絡為客戶因不滿而不下訂單，「單」指訂單；「擔」為同音誤聽。對照聽寫亦為「單」。"}
 {"start": 1933.9, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 1943.98, "pos": 3, "before": "我想請", "from": "Aida", "to": "癌大", "after": "住，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1960.34, "pos": 1, "before": "祝", "from": "Aida", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 祝Aida→祝癌大"}
@@ -47,6 +55,7 @@
 {"start": 2399.26, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2415.03, "pos": 10, "before": "外面看到", "from": "挨", "to": "癌", "after": "大想跟你", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2419.91, "pos": 6, "before": "外是要叫", "from": "挨", "to": "癌", "after": "大主委，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2541.07, "pos": 2, "before": "我都", "from": "幫", "to": "不知道", "after": "你們在抖", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「不」字，現行逐字稿漏掉導致語意相反"}
 {"start": 2572.45, "pos": 3, "before": "就像說", "from": "挨", "to": "癌", "after": "大就有點", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2575.55, "pos": 7, "before": "多人叫我", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2576.37, "pos": 7, "before": "覺得因為", "from": "骨骸", "to": "股癌", "after": "是節目的", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}

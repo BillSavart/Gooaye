@@ -1,12 +1,15 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 4.18, "pos": 42, "before": "超夯絕美", "from": "Logel", "to": "LOJEL", "after": " 前開擴", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 52.96, "pos": 19, "before": "，但是還", "from": "在用", "to": "是有限", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「還在用」語意不通，對照聽寫為「還是有限」，符合促銷文案語境（數量釋出但仍有限）。"}
 {"start": 57.5, "pos": 13, "before": "款超夯的", "from": "Logel", "to": "LOJEL", "after": "行李箱，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 57.5, "pos": 36, "before": "現在我們", "from": "國外", "to": "股癌", "after": "聽眾的優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 144.53, "pos": 145, "before": "前陣子的", "from": "發", "to": "法", "after": "說會，有", "source": "qwen:qwen/qwen3.8-27b", "note": "發說會→法說會"}
 {"start": 486.56, "pos": 1, "before": "法", "from": "術", "to": "說", "after": "會出來吹", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 644.06, "pos": 9, "before": "ttle", "from": " bus", "to": "", "after": "出去，", "source": "git:bc19257"}
 {"start": 736.76, "pos": 1, "before": "但", "from": "煙", "to": "研", "after": "華是很有", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}
+{"start": 967.02, "pos": 9, "before": "發展起來", "from": "終於", "to": "最後面", "after": "就是很可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「終於」明顯聽錯，對照聽寫為「最後面」，語意更合理。"}
+{"start": 994.14, "pos": 19, "before": "想要去唱", "from": "水", "to": "衰", "after": "的會講一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「唱水」為「唱衰」之誤聽，上下文語意明確。"}
 {"start": 1126.24, "pos": 8, "before": "目前PC", "from": "跟NVIDIA", "to": " 跟 NB", "after": "的狀況也", "source": "git:bc19257"}
 {"start": 1174.47, "pos": 11, "before": "50%的", "from": "K格", "to": "CAGR", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 1246.85, "pos": 13, "before": "在一些報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -20,6 +23,8 @@
 {"start": 1351.35, "pos": 12, "before": "口都在講", "from": "微", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
 {"start": 1365.67, "pos": 4, "before": "當然工業", "from": "復", "to": "富", "after": "聯後面他", "source": "qwen:qwen/qwen3.8-27b", "note": "工業復聯→工業富聯"}
 {"start": 1377.41, "pos": 1, "before": "像", "from": "微", "to": "緯", "after": "創這個跟", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
+{"start": 1391.97, "pos": 5, "before": "該也是高", "from": "紀律", "to": "機率", "after": "會看到會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「高紀律」語意不通，上下文在討論 H100 訂單轉移趨勢，「高機率」才是正確用語。"}
+{"start": 1394.33, "pos": 0, "before": "", "from": "算一下", "to": "雖然現在", "after": "市場上就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「算一下」與前後文語意不符；對照聽寫為「雖然現在」，銜接後句「有點類似戰隊」語意通順。"}
 {"start": 1465.85, "pos": 17, "before": "廣達技嘉", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1472.15, "pos": 2, "before": "當然", "from": "偽", "to": "緯", "after": "創是大家", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1473.59, "pos": 6, "before": "再來就是", "from": "紅白", "to": "鴻佰", "after": "可能比較", "source": "qwen:qwen/qwen3.8-27b", "note": "紅白→鴻佰"}
@@ -57,3 +62,4 @@
 {"start": 2660.13, "pos": 1, "before": "剛", "from": "來", "to": "癌", "after": "大分享一", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2749.66, "pos": 6, "before": "他回去當", "from": "回答", "to": "輝達", "after": "的PM嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2856.04, "pos": 9, "before": "家和萬事", "from": "心", "to": "興", "after": "是很正確", "source": "qwen:qwen/qwen3.8-27b", "note": "事心→世芯"}
+{"start": 2980.37, "pos": 5, "before": "後發現說", "from": "", "to": "他幹", "after": "就是一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「他幹就是」，現行逐字稿漏掉髒話口語詞。"}

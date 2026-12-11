@@ -3,15 +3,21 @@
 {"start": 35.86, "pos": 41, "before": "接當成是", "from": "合適", "to": "和室", "after": "椅在地面", "source": "git:bc19257"}
 {"start": 64.94, "pos": 0, "before": "", "from": "古愛", "to": "股癌", "after": "的聽眾坐", "source": "qwen:qwen/qwen3.8-27b", "note": "古愛→股癌"}
 {"start": 199.4, "pos": 22, "before": "是那個《", "from": "避", "to": "碧", "after": "血狂殺2", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
+{"start": 432.28, "pos": 3, "before": "不知道", "from": "為了去", "to": "繼續", "after": "吐槽新加", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ佐證繼續吐槽"}
+{"start": 432.28, "pos": 37, "before": "以解決。", "from": "", "to": "，就是我喜歡的東西，剛好就是可能全部在台灣都可以解決。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ佐證繼續吐槽"}
 {"start": 627.79, "pos": 2, "before": "但是", "from": "隻", "to": "只", "after": "看他的說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 922.79, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "下一季的", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 999.63, "pos": 0, "before": "", "from": "M-Core", "to": "Amkor", "after": "然後跟I", "source": "git:bc19257"}
 {"start": 1002.55, "pos": 9, "before": "台積電的", "from": "Coas", "to": "CoWoS", "after": "這樣的東", "source": "git:bc19257"}
 {"start": 1007.05, "pos": 2, "before": "可能", "from": "359", "to": "3奈米、5奈米", "after": "的東西，", "source": "git:bc19257"}
+{"start": 1059.61, "pos": 2, "before": "什麼", "from": "聯邦", "to": "健保", "after": "的抗議，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「健保的抗議」，與上下文（亞利桑那廠建設爭議）更吻合；「聯邦的抗議」語意不通。"}
+{"start": 1508.71, "pos": 5, "before": "以他們的", "from": "電壓Center", "to": "data center", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「電壓Center」為幻覺，對照聽寫與上下文皆為 data center（資料中心），語意完全吻合。"}
 {"start": 1704.27, "pos": 5, "before": "個是什麼", "from": "農", "to": "龍", "after": "發堂跑出", "source": "git:bc19257"}
 {"start": 1851.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1893.53, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號俄羅斯", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1902.63, "pos": 0, "before": "", "from": "骨牌", "to": "股癌", "after": "的單集現", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
+{"start": 2059.18, "pos": 0, "before": "", "from": "去", "to": "覺得自己死了算了，可是隻要我沒有那種奇怪的情緒", "after": "跑出來的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句修正情緒"}
+{"start": 2059.18, "pos": 29, "before": "來的時候", "from": "呢", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句修正情緒"}
 {"start": 2152.38, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2216.66, "pos": 11, "before": "水的肉圓", "from": "獸", "to": "壽", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "肉圓獸→肉圓壽 (proper_noun)"}
 {"start": 2222.94, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號湯家大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -35,3 +41,4 @@
 {"start": 2651.82, "pos": 2, "before": "讚嘆", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2706.7, "pos": 14, "before": "會被別人", "from": "診病", "to": "整併", "after": "，", "source": "git:bc19257"}
 {"start": 2739.46, "pos": 6, "before": "每週都有", "from": "骨骸", "to": "股癌", "after": "可以聽，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 2789.55, "pos": 2, "before": "但不", "from": "好就是", "to": "知道", "after": "市場就喜", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「但不知道市場」，現行「但不好就是市場」語句不通順且與上下文不符。"}

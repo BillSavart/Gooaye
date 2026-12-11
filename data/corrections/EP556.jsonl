@@ -14,11 +14,13 @@
 {"start": 170.88, "pos": 34, "before": "的那種解", "from": "放", "to": "法", "after": "。", "source": "git:a4277a0"}
 {"start": 182.24, "pos": 32, "before": "ket跟", "from": "Socam", "to": "SOCAMM", "after": "的一個解", "source": "qwen:qwen/qwen3.8-27b", "note": "Socam→SOCAMM"}
 {"start": 188.36, "pos": 11, "before": "在應該是", "from": "Postbomb", "to": "postponed", "after": "。", "source": "git:a4277a0"}
+{"start": 316.56, "pos": 0, "before": "", "from": "", "to": "其實你去看", "after": "哪個東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確包含「其實你去看」，現行逐字稿遺漏。"}
 {"start": 352.72, "pos": 8, "before": "幾乎就是", "from": "隻", "to": "只", "after": "會越來越", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 479.72, "pos": 8, "before": "看到一個", "from": "REC", "to": "Rack", "after": "伺服器長", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 484.42, "pos": 0, "before": "", "from": "PowerWeb", "to": "Power Whip", "after": "是長什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "PowerWeb→Power Whip"}
 {"start": 501.82, "pos": 3, "before": "你是用", "from": "SPAY", "to": "背", "after": "的，", "source": "git:a4277a0"}
 {"start": 503.94, "pos": 6, "before": "你就把它", "from": "SPAY", "to": "背", "after": "下來。", "source": "git:a4277a0"}
+{"start": 535.32, "pos": 1, "before": "你", "from": "中間也", "to": "就會", "after": "發現說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "中間也→就會同音誤聽"}
 {"start": 576.2, "pos": 2, "before": "是由", "from": "Tech Cruise", "to": "Ted Cruz", "after": "主持，", "source": "git:a4277a0"}
 {"start": 580.18, "pos": 2, "before": "有蘇", "from": "之鋒", "to": "姿丰", "after": "，", "source": "git:a4277a0"}
 {"start": 583.8, "pos": 3, "before": "然後跟", "from": "CoreRiff", "to": "CoreWeave", "after": "的高層都", "source": "git:a4277a0"}
@@ -27,6 +29,7 @@
 {"start": 978.04, "pos": 2, "before": "去跟", "from": "BRD", "to": "BYD", "after": "比的話，", "source": "git:a4277a0"}
 {"start": 986.6, "pos": 2, "before": "可是", "from": "BRD", "to": "BYD", "after": "只要40", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}
 {"start": 997.14, "pos": 4, "before": "那我就買", "from": "BRD", "to": "BYD", "after": "就好，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}
+{"start": 1148.2, "pos": 0, "before": "", "from": "他", "to": "在記者訪問那邊", "after": "所提到的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「在記者訪問那邊」，現行逐字稿漏聽此段。"}
 {"start": 1298.48, "pos": 16, "before": "所導致的", "from": "poin", "to": "pull-in", "after": ",", "source": "git:a4277a0"}
 {"start": 1321.4, "pos": 8, "before": "都拿一堆", "from": "臺子旗", "to": "台指期", "after": "空單，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1409.4, "pos": 2, "before": "就是", "from": "背身", "to": "貝森", "after": "特加是一", "source": "git:a4277a0"}

@@ -2,15 +2,22 @@
 {"start": 30.26, "pos": 57, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 41.08, "pos": 26, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 41.08, "pos": 51, "before": "優惠碼 ", "from": "gooay1", "to": "gooaye", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 48.62, "pos": 11, "before": "以獲得加", "from": "證、", "to": "贈", "after": "好禮，還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「加證」為「加贈」之誤聽，對照聽寫明確標註「加贈」。"}
 {"start": 174.39, "pos": 16, "before": "什麼，如", "from": "意糖", "to": "邑堂", "after": "吧。", "source": "git:bc19257"}
+{"start": 261.55, "pos": 13, "before": "，你有去", "from": "拿", "to": "哪", "after": "，幫我帶", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你有去哪」，與上下文（太太出門）一致，「去拿」為誤聽。"}
+{"start": 358.34, "pos": 4, "before": "就還是要", "from": "持值", "to": "只", "after": "適量，七", "source": "dual_asr:breeze25+qwen4+pass2", "note": "持值→只，BRZ多字"}
+{"start": 589.42, "pos": 3, "before": "或像我", "from": "們", "to": "嶽母", "after": "他們都知", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「我岳母」，語意更通順（岳母也知道這個名字）"}
 {"start": 647.5, "pos": 10, "before": "國的那個", "from": "Academy", "to": "Academi", "after": ",", "source": "git:bc19257"}
 {"start": 905.34, "pos": 0, "before": "", "from": "Privacy", "to": "Prigozhin", "after": ",", "source": "git:bc19257"}
 {"start": 936.82, "pos": 0, "before": "", "from": "普利格金", "to": "Prigozhin", "after": "應該也是", "source": "git:bc19257"}
 {"start": 1218.6, "pos": 15, "before": "ver ", "from": "Kager", "to": "CAGR", "after": "真的太好", "source": "git:bc19257"}
 {"start": 1330.6, "pos": 0, "before": "", "from": "Draken Miller", "to": "Stanley Druckenmiller", "after": "的一個訪", "source": "git:bc19257"}
 {"start": 1375.52, "pos": 8, "before": "以前聽到", "from": "Dracomere", "to": "Stanley Druckenmiller", "after": "這個說法", "source": "git:bc19257"}
+{"start": 1425.98, "pos": 9, "before": "的幾個股", "from": "優", "to": "友", "after": "討論，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「股優」為同音誤字，應為「股友」（投資朋友），對照聽寫明確為「股友」。"}
 {"start": 1583.22, "pos": 2, "before": "然後", "from": "Marvel", "to": "Marvell", "after": "嘛，", "source": "git:bc19257"}
 {"start": 1597.42, "pos": 1, "before": "那", "from": "Marvel", "to": "Marvell", "after": "可能就是", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1634.5, "pos": 2, "before": "我就", "from": "比較", "to": "是不要", "after": "特別把它", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文語意：癌大前面說「有在做市場就知道是哪三個」，接著應是「就是不要特別把它拉出來講」（不點名），而非「比較特別拉出來講」。Breeze聽寫與前後文一致。"}
+{"start": 1752.3, "pos": 4, "before": "可能過去", "from": "再", "to": "在", "after": "跟大家分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「再」應為「在」，對照聽寫亦為「在」，語意為『過去在跟大家分享』。"}
 {"start": 1805.86, "pos": 10, "before": "看我的對", "from": "賬", "to": "帳", "after": "單去做檢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1969.69, "pos": 5, "before": "覺得那個", "from": "Jack Miller", "to": "Druckenmiller", "after": "講的，", "source": "git:bc19257"}
 {"start": 1994.15, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

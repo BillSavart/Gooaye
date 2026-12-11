@@ -2,9 +2,16 @@
 {"start": 14.99, "pos": 16, "before": "的資料、", "from": "賬", "to": "帳", "after": "號密碼，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 45.83, "pos": 31, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 45.83, "pos": 50, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 45.83, "pos": 41, "before": "，或在結", "from": "賬", "to": "帳", "after": "的時候輸", "source": "dual_asr:breeze25+qwen4+pass2", "note": "繁體中文用「結帳」而非「結賬」。"}
+{"start": 52.51, "pos": 3, "before": "就能夠", "from": "想", "to": "享", "after": "獨家優惠", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「享（受）獨家優惠」，非「想」。"}
+{"start": 118.23, "pos": 25, "before": "開始，反", "from": "正", "to": "而", "after": "睡前會有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "大災問→大哉問"}
+{"start": 118.23, "pos": 34, "before": "很多的大", "from": "災", "to": "哉", "after": "問的出現", "source": "dual_asr:breeze25+qwen4+pass2", "note": "大災問→大哉問"}
 {"start": 164.13, "pos": 1, "before": "跟", "from": "Grak", "to": "Grok", "after": "的這個，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
+{"start": 231.49, "pos": 2, "before": "我們", "from": "只要有一個人", "to": "才會去珍惜這些事情", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「我們才會去珍惜這些事情」，現行逐字稿明顯誤聽。"}
 {"start": 475.99, "pos": 10, "before": "一些小鬼", "from": "谷", "to": "股", "after": "的組合，", "source": "git:d43172a"}
 {"start": 718.15, "pos": 12, "before": "本上像是", "from": "未", "to": "胃", "after": "納量無限", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 731.87, "pos": 0, "before": "", "from": "我", "to": "會不會", "after": "出不來。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「會不會出不來」，現行逐字稿漏掉疑問詞，語意不完整。"}
+{"start": 731.87, "pos": 6, "before": "會出不來", "from": "。", "to": "？", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「會不會出不來」，現行逐字稿漏掉疑問詞，語意不完整。"}
 {"start": 732.43, "pos": 11, "before": "一些這個", "from": "未", "to": "胃", "after": "納量的一", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 793.4, "pos": 4, "before": "因為你的", "from": "賬", "to": "帳", "after": "戶可能只", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 795.46, "pos": 3, "before": "那有些", "from": "賬", "to": "帳", "after": "戶可能是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -12,8 +19,10 @@
 {"start": 856.18, "pos": 11, "before": "注意每個", "from": "賬", "to": "帳", "after": "戶的那個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 865.76, "pos": 8, "before": "今天這個", "from": "賬", "to": "帳", "after": "戶也是算", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 870.02, "pos": 2, "before": "這個", "from": "賬", "to": "帳", "after": "戶如果嘎", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 944.92, "pos": 5, "before": "後再來，", "from": "", "to": "有可能是很簡單的事件，甚至有點到白痴的事件，就突然間政府", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句單行輸出"}
 {"start": 1159.16, "pos": 6, "before": "是在小鬼", "from": "谷", "to": "股", "after": "這邊呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1162.18, "pos": 7, "before": "往的小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 1346.98, "pos": 4, "before": "那未來的", "from": "Roll", "to": "Road", "after": " Map", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Roll Map」為「Road Map」語音誤辨識，對照聽寫明確標註 road map。"}
 {"start": 1501.79, "pos": 5, "before": "個今年小", "from": "股", "to": "鬼", "after": "股的表現", "source": "git:d43172a"}
 {"start": 1522.89, "pos": 7, "before": "會去丟對", "from": "賬", "to": "帳", "after": "單跟大家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1526.07, "pos": 4, "before": "就像丟對", "from": "賬", "to": "帳", "after": "單已經不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -21,6 +30,7 @@
 {"start": 1551.75, "pos": 5, "before": "像有一些", "from": "架頭", "to": "價投", "after": "窄，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 1588.65, "pos": 8, "before": "那些就是", "from": "隻", "to": "只", "after": "會看圖說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1625.63, "pos": 4, "before": "在這個小", "from": "哥哥", "to": "鬼股", "after": "部分呢，", "source": "git:d43172a"}
+{"start": 1770.79, "pos": 12, "before": "改變的，", "from": "", "to": "就像說", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「就像說如果之後出現…」，現行逐字稿漏掉「就像說」且前句尾詞被誤判。"}
 {"start": 1817.75, "pos": 2, "before": "我是", "from": "來", "to": "癌", "after": "大多年的", "source": "git:d43172a"}
 {"start": 1818.91, "pos": 14, "before": "始每集報", "from": "道", "to": "導", "after": "的投資小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1844.27, "pos": 3, "before": "那祝福", "from": "來", "to": "癌", "after": "大家聖誕", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -33,12 +43,18 @@
 {"start": 1919.32, "pos": 2, "before": "也祝", "from": "Aida", "to": "癌大", "after": "一家以及", "source": "git:d43172a"}
 {"start": 1937.02, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "git:d43172a"}
 {"start": 1947.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號當時長", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1965.16, "pos": 0, "before": "", "from": "", "to": "陪伴我通勤，", "after": "僅僅在我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正通行→通勤"}
+{"start": 1967.38, "pos": 0, "before": "", "from": "那需要夢", "to": "希望某某", "after": "可以用庫", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那需要夢」明顯聽錯，對照聽寫為「希望某某」，語意為聽眾祝願某位主播用庫洛米聲音唸祝福。"}
 {"start": 1975.1, "pos": 8, "before": "的聽眾跟", "from": "Aida", "to": "癌大", "after": "一家平安", "source": "git:d43172a"}
+{"start": 2237.18, "pos": 4, "before": "像我老婆", "from": "也", "to": "有一次", "after": "就很好笑", "source": "dual_asr:breeze25+qwen4+pass2", "note": "也就→有一次，Breeze與上下文一致"}
+{"start": 2244.12, "pos": 0, "before": "", "from": "叫", "to": "然後她就故意去抱一個比較", "after": "便宜的飼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行稿嚴重漏聽，Breeze還原完整語句"}
 {"start": 2249.88, "pos": 3, "before": "因為她", "from": "秋口", "to": "Choco", "after": "的東西她", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2446.97, "pos": 5, "before": "是要走入", "from": "聽", "to": "知", "after": "天命之年", "source": "dual_asr:breeze25+qwen4+pass2", "note": "典故應為知天命"}
 {"start": 2820.21, "pos": 5, "before": "位目前在", "from": "掛", "to": "括", "after": "號台灣分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2925.61, "pos": 12, "before": "OW就是", "from": "Web on Web", "to": "WoW", "after": ",", "source": "git:d43172a"}
 {"start": 2933.63, "pos": 9, "before": "Meta", "from": "嚴禁", "to": "眼鏡", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "Meta嚴禁→Meta眼鏡 (company)"}
 {"start": 2949.67, "pos": 8, "before": "會進展到", "from": "CoreOS L", "to": "CoWoS-L", "after": ",", "source": "git:d43172a"}
+{"start": 2951.73, "pos": 9, "before": "板裡面去", "from": "買", "to": "埋", "after": "電容，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "技術術語：在載板中「埋」入電容（embedded capacitor），非「買」電容。對照聽寫亦為「埋」。"}
 {"start": 2960.11, "pos": 5, "before": "要說跑去", "from": "Spill", "to": "SPIL", "after": "的話，", "source": "git:d43172a"}
 {"start": 2961.33, "pos": 1, "before": "那", "from": "Spill", "to": "SPIL", "after": "的Int", "source": "git:d43172a"}
 {"start": 2973.87, "pos": 3, "before": "到底力", "from": "氣", "to": "積", "after": "電這邊，", "source": "git:d43172a"}

@@ -5,8 +5,12 @@
 {"start": 47.04, "pos": 6, "before": "你用的是", "from": "Sally", "to": "Saily", "after": "超級方案", "source": "git:d43172a"}
 {"start": 56.72, "pos": 5, "before": "在要下載", "from": "Sally", "to": "Saily", "after": " APP", "source": "git:d43172a"}
 {"start": 75.4, "pos": 29, "before": "說像去大", "from": "陸格", "to": "魯閣", "after": "打擊訓練", "source": "qwen:qwen/qwen3.8-27b", "note": "大陸格→大魯閣"}
+{"start": 236.26, "pos": 4, "before": "馬上就會", "from": "上來", "to": "熟悉", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「熟悉」，上下文在講跑位學習後很快就能熟悉規則，語意更合理。但兩音相近，信心中等。"}
+{"start": 267.62, "pos": 4, "before": "反正就是", "from": "至於於人啊", "to": "自娛樂啦", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「至於於人」為誤聽，對照聽寫為「自娛樂」，語意為打球是自我娛樂，與前後文（快樂好朋友、比賽）一致。句尾語氣詞由「啊」改「啦」屬口語微調，保留現行亦可；此處以「啦"}
 {"start": 578.05, "pos": 7, "before": "西你去鎖", "from": "掌亭", "to": "漲停", "after": "隔天已經", "source": "llm:qwen/qwen3.8-27b", "note": "鎖掌亭→鎖漲停 (term)"}
 {"start": 698.51, "pos": 2, "before": "就是", "from": "MetaMuse", "to": "Meta Muse", "after": "。", "source": "git:d43172a"}
+{"start": 731.29, "pos": 0, "before": "", "from": "", "to": "雖然現在講到龍蝦", "after": "我應該是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句並改滿"}
+{"start": 731.29, "pos": 13, "before": "應該是會", "from": "蠻", "to": "滿", "after": "想笑的。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句並改滿"}
 {"start": 813.69, "pos": 7, "before": "就會跑到", "from": "1.21", "to": "1.2 億", "after": "去。", "source": "git:d43172a"}
 {"start": 821.65, "pos": 5, "before": "Meta", "from": "的MUSE", "to": " 的 Muse", "after": "在市場上", "source": "git:d43172a"}
 {"start": 932.04, "pos": 7, "before": "現在走到", "from": "GENETIC", "to": "Agentic", "after": " CPU", "source": "qwen:qwen/qwen3.8-27b", "note": "GENETIC CPU→Agentic"}
@@ -23,15 +27,28 @@
 {"start": 1462.24, "pos": 3, "before": "但是在", "from": "CPU", "to": "CPO", "after": "出來之前", "source": "git:d43172a"}
 {"start": 1495.24, "pos": 3, "before": "那一些", "from": "臺積", "to": "台系", "after": "廠商。", "source": "llm:qwen/qwen3.8-27b", "note": "臺積→台系 (term)"}
 {"start": 1518.28, "pos": 2, "before": "像是", "from": "CPU", "to": "CPO", "after": "的話。", "source": "git:d43172a"}
+{"start": 1521.4, "pos": 4, "before": "當光今天", "from": "角色", "to": "假設", "after": "已經非常", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽寫為「假設」，上下文語意（假設光通訊技術成熟）也完全吻合；「角色」在此語境不通。"}
 {"start": 1579.24, "pos": 7, "before": "天是走到", "from": "CPU", "to": "CPO", "after": "或是說L", "source": "git:d43172a"}
 {"start": 1579.24, "pos": 13, "before": "O或是說", "from": "LPU", "to": "LPO", "after": "的話。", "source": "git:d43172a"}
+{"start": 1630.46, "pos": 0, "before": "", "from": "總工", "to": "孟公", "after": "好。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽眾向主持人謝孟恭打招呼，「孟公」是固定稱呼，ASR 誤聽為「總工」。"}
+{"start": 1630.94, "pos": 4, "before": "我是先前", "from": "流", "to": "留", "after": "過言。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「之前留過言」，「流」應為「留」。"}
 {"start": 1715.5, "pos": 15, "before": "、祁安、", "from": "秋口", "to": "Choco", "after": "、孟熙、", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1809.77, "pos": 5, "before": "以他就說", "from": "挨大挨", "to": "癌大癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2308.57, "pos": 0, "before": "", "from": "就像", "to": "舉例來", "after": "說像運動", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「就像說像」明顯為誤聽，對照聽寫與上下文均指向「舉例來說像」；句尾「嘛」對照無此字，一併修正。"}
+{"start": 2308.57, "pos": 24, "before": "展很重要", "from": "嘛", "to": "", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「就像說像」明顯為誤聽，對照聽寫與上下文均指向「舉例來說像」；句尾「嘛」對照無此字，一併修正。"}
+{"start": 2392.05, "pos": 3, "before": "你去對", "from": "樣的情形", "to": "上去", "after": "發現說。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「對樣」為誤聽，Breeze-ASR 與上下文語意均指向「對上去」。"}
+{"start": 2470.64, "pos": 3, "before": "那時候", "from": "", "to": "我", "after": "老婆是愛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "搬起來→搬去台中；醒身→醒神"}
+{"start": 2470.64, "pos": 20, "before": "西想要搬", "from": "起來", "to": "去台中。但她後來就有點醒神了啦", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "搬起來→搬去台中；醒身→醒神"}
+{"start": 2474.2, "pos": 8, "before": "就有點醒", "from": "身", "to": "神", "after": "了啦。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「醒身」為誤聽，應為「醒神」。"}
 {"start": 2530.92, "pos": 12, "before": "孟恭還是", "from": "古來", "to": "股癌", "after": "推的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 2622.62, "pos": 0, "before": "", "from": "正型", "to": "盛行", "after": "就業機會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正型」為誤聽，對照聽寫與上下文語意均指向「盛行」（新加坡遊戲產業不盛行→就業機會不多）。"}
 {"start": 2635.52, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號笑。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2793.1, "pos": 11, "before": "的AI ", "from": "Slab", "to": "Slop", "after": "。", "source": "git:d43172a"}
+{"start": 2854.18, "pos": 3, "before": "甚至要", "from": "在網", "to": "再往", "after": "上都可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「網上」為「往上」之誤聽，語意為投資金額可以再提高"}
+{"start": 2861.86, "pos": 5, "before": "迎寫信到", "from": "infoatcalcidrusvc.com", "to": "info at calcidrusvc.com", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名拼字錯誤修正"}
 {"start": 2901.36, "pos": 28, "before": "容的這些", "from": "VCR", "to": "VC", "after": "或是一些", "source": "git:d43172a"}
 {"start": 2915.28, "pos": 10, "before": "去找這些", "from": "VCR", "to": "VC", "after": "。", "source": "git:d43172a"}
+{"start": 2948.52, "pos": 9, "before": "要繼續聊", "from": "", "to": "GTA", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：對照聽寫明確辨識出「聊 GTA」，且後文緊接日本阿嬤GTA話題，可確認原音含GTA。"}
 {"start": 2950.06, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有看過日", "source": "git:d43172a"}
 {"start": 2952.88, "pos": 5, "before": "衛上週看", "from": "AIDA", "to": "癌大", "after": "單手舉4", "source": "git:d43172a"}
 {"start": 2966.7, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "練了多久", "source": "git:d43172a"}

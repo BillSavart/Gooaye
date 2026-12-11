@@ -24,6 +24,7 @@
 {"start": 681.74, "pos": 13, "before": "我們在聊", "from": "揮打", "to": "輝達", "after": "伺服器，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 765.44, "pos": 8, "before": "面就會回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 804.12, "pos": 9, "before": "提到說在", "from": "COWAS", "to": "CoWoS", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS這→CoWoS這; COWAS這邊→CoWoS這邊; 在COWAS→在CoWoS; 在COWAS這→在CoWoS這; 在COWAS這邊→在CoWoS這邊"}
+{"start": 852.68, "pos": 7, "before": "I是一個", "from": "長途", "to": "常多", "after": "趨勢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「常多」為交易術語（長期看多），對照聽寫與上下文一致；「長途」為同音誤聽。"}
 {"start": 865.34, "pos": 15, "before": "公司叫做", "from": "佳", "to": "嘉", "after": "澤353", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 936.48, "pos": 9, "before": "部位是有", "from": "加責", "to": "嘉澤", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "加責→嘉澤"}
 {"start": 949.42, "pos": 2, "before": "因為", "from": "加責", "to": "嘉澤", "after": "本身估值", "source": "qwen:qwen/qwen3.8-27b", "note": "加責→嘉澤"}
@@ -46,6 +47,7 @@
 {"start": 1805.92, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好久不", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1818.68, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1848.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大平常會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2242.44, "pos": 2, "before": "不要", "from": "批", "to": "劈", "after": "腿，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「批腿」為同音誤聽，正確用詞為「劈腿」。"}
 {"start": 2277.97, "pos": 3, "before": "在低點", "from": "掛", "to": "括", "after": "號130", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2282.57, "pos": 6, "before": "心壓到華", "from": "服", "to": "孚", "after": "就一路3", "source": "qwen:qwen/qwen3.8-27b", "note": "華服→華孚"}
 {"start": 2290.65, "pos": 3, "before": "也希望", "from": "秋口", "to": "Choco", "after": "不要亂叫", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -62,7 +64,9 @@
 {"start": 2562.24, "pos": 5, "before": "是從EP", "from": "往", "to": "網", "after": "飛往天上", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}
 {"start": 2573.0, "pos": 0, "before": "", "from": "全職", "to": "權值", "after": "股像是A", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2592.55, "pos": 4, "before": "覺得不愛", "from": "洗", "to": "惜", "after": "羽毛，", "source": "llm:qwen/qwen3.8-27b", "note": "不愛洗羽毛→不愛惜羽毛 (term)"}
+{"start": 2753.6, "pos": 4, "before": "每10年", "from": "", "to": "2000年、", "after": "1990", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「2000年」，現行逐字稿漏聽。"}
 {"start": 2784.1, "pos": 2, "before": "請問", "from": "每", "to": "美", "after": "股指數投", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2812.14, "pos": 4, "before": "那另外請", "from": "AIDA", "to": "癌大", "after": "幫我跟誤", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2816.26, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2931.16, "pos": 4, "before": "他說感覺", "from": "挨", "to": "癌", "after": "大身體內", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2981.38, "pos": 0, "before": "", "from": "就會", "to": "我也", "after": "不會覺得", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「就會不會」語意不通，對照聽寫為「我也不會」且前後文一致。"}

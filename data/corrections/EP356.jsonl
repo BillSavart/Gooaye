@@ -1,9 +1,14 @@
+{"start": 112.48, "pos": 10, "before": "名字是《", "from": "You", "to": "It", "after": " Was", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，歌曲名修正。"}
+{"start": 112.48, "pos": 17, "before": "Was ", "from": "My", "to": "Made", "after": "》。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，歌曲名修正。"}
 {"start": 139.38, "pos": 16, "before": "廠，什麼", "from": "心", "to": "新", "after": "思科技啊", "source": "git:bc19257"}
 {"start": 202.44, "pos": 0, "before": "", "from": "那再來呢，可能有些就是，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 232.9, "pos": 0, "before": "", "from": "婚姻不濟", "to": "葷素不忌", "after": "啊，因為", "source": "git:bc19257"}
 {"start": 442.14, "pos": 6, "before": "多是直接", "from": "合業", "to": "荷葉", "after": "別人這麼", "source": "llm:qwen/qwen3.8-27b", "note": "合業→荷葉 (term)"}
 {"start": 646.98, "pos": 3, "before": "然後跟", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 672.08, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 820.55, "pos": 8, "before": "一樣先大", "from": "吊", "to": "屌", "after": "拉一頓，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大吊」為同音誤字，對照聽寫明確為「大屌」，屬常見台語髒話用法。"}
+{"start": 887.46, "pos": 0, "before": "", "from": "就算", "to": "因為最賺", "after": "錢的東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「就算」為「最賺」誤聽；「這一段」依對照聽寫與語意應為「這一端」。"}
+{"start": 887.46, "pos": 12, "before": "不在這一", "from": "段", "to": "端", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「就算」為「最賺」誤聽；「這一段」依對照聽寫與語意應為「這一端」。"}
 {"start": 1058.01, "pos": 5, "before": "這就像是", "from": "Dragon Miller", "to": "Stanley Druckenmiller", "after": "的故事，", "source": "git:bc19257"}
 {"start": 1059.99, "pos": 2, "before": "他在", "from": "打抗", "to": "達康", "after": "泡沫的時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1270.36, "pos": 5, "before": "他媽的拿", "from": "Unicor", "to": "Uniqlo", "after": "跑去跟C", "source": "qwen:qwen/qwen3.8-27b", "note": "Unicor→Uniqlo"}
@@ -35,6 +40,7 @@
 {"start": 2105.4, "pos": 7, "before": "們去玩國", "from": "劇", "to": "巨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "國劇→國巨"}
 {"start": 2141.0, "pos": 8, "before": "旺宏他做", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 2154.16, "pos": 15, "before": "用到一顆", "from": "Nord", "to": "NOR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
+{"start": 2167.74, "pos": 13, "before": "常優秀的", "from": "", "to": "企業家", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「企業家」，現行逐字稿漏掉"}
 {"start": 2230.03, "pos": 6, "before": "他是環球", "from": "經", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "環球經→環球晶"}
 {"start": 2231.51, "pos": 2, "before": "中美", "from": "經", "to": "晶", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中美經→中美晶"}
 {"start": 2272.19, "pos": 4, "before": "反正就是", "from": "泰山信教", "to": "台清交", "after": "其中一間", "source": "git:bc19257"}
@@ -42,12 +48,14 @@
 {"start": 2326.33, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2349.17, "pos": 8, "before": "老聽眾報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2355.93, "pos": 1, "before": "跟", "from": "挨", "to": "癌", "after": "大同年同", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2359.27, "pos": 0, "before": "", "from": "peko", "to": "Paco", "after": "怕字太多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽眾名稱應為Paco，非peko。對照聽寫亦為Paco。"}
 {"start": 2370.49, "pos": 2, "before": "個別", "from": "賬", "to": "帳", "after": "戶或是總", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2379.23, "pos": 3, "before": "我相信", "from": "挨", "to": "癌", "after": "大你的獲", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2399.55, "pos": 6, "before": "些猛男和", "from": "挨", "to": "癌", "after": "大相比，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2406.93, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大中肯的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2408.67, "pos": 6, "before": "也想知道", "from": "挨", "to": "癌", "after": "大和周邊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2639.93, "pos": 7, "before": "以貼個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2836.5, "pos": 0, "before": "", "from": "我真的", "to": "馬上", "after": "要還掉，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏詞「馬上」"}
 {"start": 2898.12, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安同是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2900.38, "pos": 3, "before": "想請教", "from": "愛", "to": "癌", "after": "大的金錢", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2909.84, "pos": 6, "before": "後也沒有", "from": "愛", "to": "癌", "after": "大那種賺", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

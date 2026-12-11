@@ -29,6 +29,7 @@
 {"start": 2119.53, "pos": 4, "before": "可能在電", "from": "工", "to": "供", "after": "或說散熱", "source": "qwen:qwen/qwen3.8-27b", "note": "電工→電供"}
 {"start": 2183.99, "pos": 5, "before": "後可能做", "from": "baseball", "to": "Baseboard", "after": "的廠商，", "source": "git:bc19257"}
 {"start": 2190.53, "pos": 4, "before": "然後做電", "from": "工", "to": "供", "after": "的廠商這", "source": "qwen:qwen/qwen3.8-27b", "note": "電工→電供"}
+{"start": 2190.53, "pos": 8, "before": "供的廠商", "from": "這些", "to": "其實是", "after": "重複的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這些」與「其實」語音相近但語意明顯不同；對照聽寫為「其實是重複的」，且上下文在列舉哪些供應鏈是重複的，用「其實」才合理。"}
 {"start": 2230.12, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大無安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2270.96, "pos": 2, "before": "相信", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2276.34, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

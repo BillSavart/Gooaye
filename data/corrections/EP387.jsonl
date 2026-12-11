@@ -3,6 +3,7 @@
 {"start": 79.05, "pos": 34, "before": "賣場還有", "from": "4期", "to": "47 ", "after": "折起的商", "source": "llm:qwen/qwen3.8-27b", "note": "4期折起→47 折起 (number)"}
 {"start": 205.47, "pos": 179, "before": "就是一種", "from": "封", "to": "風", "after": "控了啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 897.0, "pos": 7, "before": "一下什麼", "from": "MOSFET-553", "to": "MOSFET-五四三", "after": "小，", "source": "llm:qwen/qwen3.8-27b", "note": "553小→五四三小 (term)"}
+{"start": 1285.74, "pos": 3, "before": "反正老", "from": "實在在", "to": "子是來", "after": "工作的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「老實在在」為「老子是來」的誤辨；對照聽寫與上下文（員工從公司撈錢、勞資對立）均支持「老子是來工作的」。"}
 {"start": 1580.74, "pos": 0, "before": "", "from": "Ritz", "to": "REITs", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ritz→REITs"}
 {"start": 1748.86, "pos": 4, "before": "那時候烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1750.92, "pos": 4, "before": "那時候是", "from": "JPN", "to": "JPM", "after": "還哪一家", "source": "git:bc19257"}
@@ -11,6 +12,7 @@
 {"start": 2268.42, "pos": 2, "before": "想請", "from": "古埃", "to": "股癌", "after": "祝先生W", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2512.02, "pos": 3, "before": "為了跟", "from": "挨", "to": "癌", "after": "大的單，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2521.52, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大為我獻", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2569.93, "pos": 4, "before": "像我自己", "from": "現在", "to": "家就是", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「像我自己家就是」，現行逐字稿誤聽為「像我自己現在」，漏掉「家」且多了「在」。"}
 {"start": 2636.95, "pos": 2, "before": "如果", "from": "挨", "to": "癌", "after": "大拿了打", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2777.96, "pos": 0, "before": "", "from": "奇蹟", "to": "啟碁", "after": "，", "source": "git:bc19257"}
 {"start": 2779.84, "pos": 10, "before": "是不是用", "from": "奇蹟", "to": "啟碁", "after": "，", "source": "git:bc19257"}

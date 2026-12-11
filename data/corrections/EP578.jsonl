@@ -16,6 +16,7 @@
 {"start": 1084.7, "pos": 6, "before": "我們在估", "from": "Robotex", "to": "Robotaxi", "after": "市場的時", "source": "git:a4277a0"}
 {"start": 1103.58, "pos": 6, "before": "時為什麼", "from": "Cybercap", "to": "Cybercab", "after": "的價格可", "source": "git:a4277a0"}
 {"start": 1229.14, "pos": 0, "before": "", "from": "然後在外加媒體一定會幫忙，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1266.48, "pos": 6, "before": "很多時候", "from": "講", "to": "是這樣", "after": "就是你嘴", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ補漏字"}
 {"start": 1293.42, "pos": 12, "before": "像是魏哲", "from": "嘉", "to": "家", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 1421.33, "pos": 0, "before": "", "from": "Cybercap", "to": "Cybercab", "after": ",", "source": "git:a4277a0"}
 {"start": 1457.29, "pos": 4, "before": "五星吹捧", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -26,6 +27,8 @@
 {"start": 1664.62, "pos": 11, "before": "去爭一些", "from": "WIFE", "to": "Waifu", "after": " eng", "source": "git:a4277a0"}
 {"start": 1859.94, "pos": 4, "before": "現在除了", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1890.74, "pos": 4, "before": "新手爸媽", "from": "挨", "to": "癌", "after": "大好經歷", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2050.08, "pos": 4, "before": "下面一位", "from": "Momo Who Wei,", "to": "，呼喚", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Momo Who Wei」為幻覺，對照聽寫還原為「呼喚」"}
+{"start": 2262.91, "pos": 0, "before": "", "from": "愛您", "to": "安寧", "after": "！", "source": "dual_asr:breeze25+qwen4+pass2", "note": "留言者自介名稱為「安寧」，語音辨識誤聽為「愛您」。"}
 {"start": 2294.75, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2304.83, "pos": 10, "before": "都要聽著", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2309.17, "pos": 3, "before": "那想請", "from": "來", "to": "癌", "after": "大家祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -40,3 +43,4 @@
 {"start": 2841.43, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2853.05, "pos": 9, "before": "錯過任何", "from": "挨", "to": "癌", "after": "大的集數", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2885.37, "pos": 1, "before": "裡", "from": "麵", "to": "面", "after": "包含了棉", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2904.11, "pos": 4, "before": "那也祝福", "from": "竹北", "to": "這", "after": "一家平安", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「祝福這一家」，上下文無任何竹北相關內容，「竹北」疑為幻覺插入。"}

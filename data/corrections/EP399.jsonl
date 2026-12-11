@@ -6,12 +6,16 @@
 {"start": 289.82, "pos": 2, "before": "因為", "from": "Coplay", "to": "Coldplay", "after": "他是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
 {"start": 295.78, "pos": 26, "before": "都用國際", "from": "式和絃", "to": "四和弦", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "國際式和絃→國際四和弦 (term)"}
 {"start": 300.9, "pos": 12, "before": "an啊，", "from": "Coplay", "to": "Coldplay", "after": "啊，反正", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 437.99, "pos": 0, "before": "", "from": "是Made in China,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處無任何對應語音，前後文為「覺得非常的期待」直接接「先稍微講一下什麼叫Setlist」，中間的「是Made in China,」為幻覺插入。"}
+{"start": 594.81, "pos": 4, "before": "如果有唱", "from": "", "to": "他媽", "after": "Twis", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽髒話「他媽」，對照聽寫明確標出；依規則不刪改髒話。"}
 {"start": 699.61, "pos": 8, "before": "司他們在", "from": "發", "to": "法", "after": "說會裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "發說會→法說會"}
 {"start": 703.29, "pos": 4, "before": "開始在講", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
+{"start": 787.49, "pos": 2, "before": "像是", "from": "MDB", "to": "MDP", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze聽寫為MDP，且本集報告待確認標的亦列出MDB/NDP；對照上下文與音近判斷，應為MDP。"}
 {"start": 1149.26, "pos": 6, "before": "有注意到", "from": "Fortnite", "to": "Fortinet", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fortnite→Fortinet"}
 {"start": 1257.18, "pos": 5, "before": "以像這個", "from": "Foreignet", "to": "Fortinet", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Foreignet→Fortinet"}
 {"start": 1264.6, "pos": 2, "before": "因為", "from": "Foreignet", "to": "Fortinet", "after": "它的試戰", "source": "qwen:qwen/qwen3.8-27b", "note": "Foreignet→Fortinet"}
 {"start": 1272.6, "pos": 0, "before": "", "from": "SASI", "to": "SASE", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SASI→SaaS"}
+{"start": 1336.63, "pos": 0, "before": "", "from": "自然", "to": "資安", "after": "在未來應", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論資安產業（SASE、Fortinet），「自然」為同音誤聽。"}
 {"start": 1605.7, "pos": 6, "before": "票叫三商", "from": "加", "to": "家", "after": "購，", "source": "qwen:qwen/qwen3.8-27b", "note": "三商加購→三商家購"}
 {"start": 1714.44, "pos": 8, "before": "意到三商", "from": "加", "to": "家", "after": "購，", "source": "qwen:qwen/qwen3.8-27b", "note": "三商加購→三商家購"}
 {"start": 1785.04, "pos": 1, "before": "那", "from": "4P", "to": "Forward P/E", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
@@ -19,6 +23,7 @@
 {"start": 1869.68, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "對於帶嬰", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1871.58, "pos": 3, "before": "那另外", "from": "Ida", "to": "癌大", "after": "有提到E", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1876.84, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "可以聊他", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1903.2, "pos": 7, "before": "好說我們", "from": "做", "to": "坐", "after": "的那個位", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為飛機座位，「做的」應為「坐的」。對照聽寫亦為「坐」。"}
 {"start": 1905.1, "pos": 16, "before": "ess ", "from": "Mindset", "to": "Class", "after": ",", "source": "git:bc19257"}
 {"start": 2167.46, "pos": 8, "before": "前面講的", "from": "子", "to": "資", "after": "安，", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}
 {"start": 2169.2, "pos": 3, "before": "微軟的", "from": "子", "to": "資", "after": "安業務成", "source": "qwen:qwen/qwen3.8-27b", "note": "子安→資安"}

@@ -2,7 +2,13 @@
 {"start": 47.72, "pos": 29, "before": "易量證明", "from": "瞭", "to": "了", "after": "一切。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 129.62, "pos": 27, "before": "本身是像", "from": "Frez", "to": "Threads", "after": "的話，", "source": "git:d43172a"}
 {"start": 171.34, "pos": 16, "before": "能有點秋", "from": "後紮小", "to": "條", "after": "，", "source": "git:d43172a"}
+{"start": 171.34, "pos": 15, "before": "可能有點", "from": "秋條", "to": "囂張", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "秋條為誤聽"}
+{"start": 174.34, "pos": 15, "before": "同世界的", "from": "", "to": "人", "after": "，我們沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「人」字，對照聽寫為「不同世界的人」。"}
 {"start": 315.3, "pos": 4, "before": "就類似蒙", "from": "哥", "to": "格", "after": "講的，", "source": "git:d43172a"}
+{"start": 336.54, "pos": 0, "before": "", "from": "那為什麼", "to": "或是說", "after": "他認識我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那為什麼」與原音「或是說」不符；Breeze 聽寫及前後文語意（仿冒手法列舉）均支持「或是說」。"}
+{"start": 748.15, "pos": 0, "before": "", "from": "他", "to": "它", "after": "一定就會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談籌碼清洗，「洗一點」才是正確用語；主詞指涉前面討論的標的，用「它」。"}
+{"start": 748.15, "pos": 9, "before": "變得比較", "from": "喜", "to": "洗", "after": "一點，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談籌碼清洗，「洗一點」才是正確用語；主詞指涉前面討論的標的，用「它」。"}
+{"start": 770.89, "pos": 13, "before": "全部都關", "from": "儲", "to": "處", "after": "置，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「儲置」為「處置」之誤聽，語境指股票被交易所列入處置。"}
 {"start": 785.17, "pos": 2, "before": "像國", "from": "際", "to": "巨", "after": "如果再繼", "source": "git:d43172a"}
 {"start": 826.32, "pos": 0, "before": "", "from": "Pidmic ", "to": "PMIC、", "after": "Powe", "source": "git:d43172a"}
 {"start": 867.18, "pos": 8, "before": "是會看到", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
@@ -16,6 +22,7 @@
 {"start": 1251.54, "pos": 2, "before": "像是", "from": "公立", "to": "功率", "after": "半導體相", "source": "git:d43172a"}
 {"start": 1265.04, "pos": 0, "before": "", "from": "DM", "to": "Dylan", "after": " Pat", "source": "git:d43172a"}
 {"start": 1351.7, "pos": 3, "before": "它是用", "from": "在", "to": "載", "after": "板端，", "source": "qwen:qwen/qwen3.8-27b", "note": "在板→載板"}
+{"start": 1358.4, "pos": 0, "before": "", "from": "DRMOS", "to": "Driver MOS", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文明確使用「Driver MOS」，此處語音相同，現行逐字稿誤縮為 DRMOS。"}
 {"start": 1362.7, "pos": 12, "before": "一些什麼", "from": "彈", "to": "鉭", "after": "電容，", "source": "git:d43172a"}
 {"start": 1369.9, "pos": 9, "before": "麼有一些", "from": "旅店", "to": "鋁電", "after": "要用那種", "source": "git:d43172a"}
 {"start": 1434.96, "pos": 8, "before": "的變成是", "from": "惡工", "to": "二供", "after": "，", "source": "git:d43172a"}
@@ -30,6 +37,7 @@
 {"start": 2406.68, "pos": 4, "before": "那台股的", "from": "食音", "to": "石英", "after": "元件，", "source": "git:d43172a"}
 {"start": 2414.7, "pos": 3, "before": "就什麼", "from": "西", "to": "希", "after": "華嘛，", "source": "git:d43172a"}
 {"start": 2415.82, "pos": 7, "before": "另外一個", "from": "經濟", "to": "晶技", "after": "嘛，", "source": "git:d43172a"}
+{"start": 2420.06, "pos": 1, "before": "我", "from": "只", "to": "還", "after": "要強調，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意需「還是」才通順"}
 {"start": 2601.26, "pos": 5, "before": "時候就有", "from": "溢", "to": "議", "after": "價權了，", "source": "git:d43172a"}
 {"start": 2605.64, "pos": 2, "before": "那個", "from": "溢", "to": "議", "after": "價權是一", "source": "git:d43172a"}
 {"start": 2621.2, "pos": 9, "before": "導體導線", "from": "價", "to": "架", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架; 導線價，→導線架，"}

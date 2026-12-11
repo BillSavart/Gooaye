@@ -1,12 +1,19 @@
+{"start": 0.0, "pos": 29, "before": "er旺優", "from": "診", "to": "枕", "after": "贊助。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "品牌名應為「旺優枕」，後文[35.58]亦使用「旺優枕」可交叉驗證；「診」為誤聽。"}
+{"start": 4.22, "pos": 26, "before": "年的旺優", "from": "診", "to": "枕", "after": "，非常的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，品牌名應為「旺優枕」。"}
 {"start": 73.86, "pos": 0, "before": "", "from": "機箱", "to": "激賞", "after": "主委聽眾", "source": "llm:qwen/qwen3.8-27b", "note": "機箱→激賞 (term); 吳二喆→五二折 (term)"}
 {"start": 73.86, "pos": 6, "before": "主委聽眾", "from": "吳二喆", "to": "五二折", "after": "愛您優惠", "source": "llm:qwen/qwen3.8-27b", "note": "機箱→激賞 (term); 吳二喆→五二折 (term)"}
 {"start": 692.2, "pos": 3, "before": "你看，", "from": "回答", "to": "輝達", "after": "這個就是", "source": "llm:qwen/qwen3.8-27b", "note": "回答→輝達 (company)"}
+{"start": 719.78, "pos": 9, "before": "一個局面", "from": "", "to": "改變", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「局面改變」，現行逐字稿漏掉「改變」。"}
+{"start": 782.18, "pos": 0, "before": "", "from": "", "to": "以前我們在講這DUV的時候，", "after": "也是在講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示漏聽「以前我們在講這DUV的時候」；「艾斯姆爾」應為「艾斯摩爾」（ASML標準中文譯名，與本集報告一致）。"}
+{"start": 782.18, "pos": 19, "before": "是在講說", "from": "他", "to": "它", "after": "要去跟艾", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示漏聽「以前我們在講這DUV的時候」；「艾斯姆爾」應為「艾斯摩爾」（ASML標準中文譯名，與本集報告一致）。"}
+{"start": 782.18, "pos": 25, "before": "去跟艾斯", "from": "姆", "to": "摩", "after": "爾拉，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示漏聽「以前我們在講這DUV的時候」；「艾斯姆爾」應為「艾斯摩爾」（ASML標準中文譯名，與本集報告一致）。"}
 {"start": 835.28, "pos": 4, "before": "那可能在", "from": "臺", "to": "台", "after": "積的兩耐", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 973.86, "pos": 16, "before": "大的一個", "from": "頭", "to": "投", "after": "片生產方", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1047.94, "pos": 12, "before": "棒的一個", "from": "ERROR", "to": "ROE", "after": ",", "source": "git:bc19257"}
 {"start": 1050.0, "pos": 8, "before": "New ", "from": "Game", "to": "Market", "after": " Sha", "source": "git:bc19257"}
 {"start": 1166.74, "pos": 14, "before": "們最近在", "from": "ODN", "to": "ODM", "after": " OEM", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM"}
 {"start": 1239.82, "pos": 4, "before": "或是這些", "from": "ODN", "to": "ODM", "after": " OEM", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM"}
+{"start": 1299.06, "pos": 2, "before": "就是", "from": "Cohus S", "to": "CoWoS-S", "after": " Sin", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Cohus→CoWoS台積電封裝術語"}
 {"start": 1320.22, "pos": 17, "before": "放下一些", "from": "鵝", "to": "餌", "after": "，", "source": "git:bc19257"}
 {"start": 1458.05, "pos": 11, "before": "那種就是", "from": "Cowas", "to": "CoWoS", "after": " S的晶", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1530.85, "pos": 15, "before": "股或是說", "from": "臺值", "to": "台指", "after": "期裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺值期→台指期"}
@@ -14,8 +21,11 @@
 {"start": 1552.85, "pos": 16, "before": "原來都是", "from": "PIMIC", "to": "PMIC", "after": "的專家，", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC; 是PIMIC→是PMIC"}
 {"start": 1568.93, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "我文組剛", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1586.35, "pos": 3, "before": "不知道", "from": "AIDA", "to": "癌大", "after": "對於社會", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對; AIDA對於→癌大對於"}
+{"start": 1707.97, "pos": 14, "before": "一起被打", "from": "PPU", "to": "屁屁唷", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「PPU」為語音辨識誤聽，對照聽寫明確為「屁屁」，且上下文「被打屁股」語意通順。"}
 {"start": 1780.62, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大家講持", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1780.62, "pos": 11, "before": "要發可轉", "from": "載", "to": "債", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 可轉載→可轉債"}
+{"start": 1996.68, "pos": 4, "before": "想請問有", "from": "拘", "to": "居", "after": "留嗎？", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論外籍配偶申請文件，應為「居留證」而非「拘留」。對照聽寫亦標註為「居留證」。"}
+{"start": 1998.08, "pos": 1, "before": "有", "from": "拘", "to": "居", "after": "留證、有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「拘留證」應為「居留證」。"}
 {"start": 2085.96, "pos": 3, "before": "想請問", "from": "外大陸", "to": "I大如果", "after": "追求長期", "source": "git:bc19257"}
 {"start": 2117.52, "pos": 0, "before": "", "from": "然後或者是在美國這邊有一些什麼AOR,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2202.87, "pos": 10, "before": "利率可轉", "from": "在", "to": "債", "after": "購買超多", "source": "qwen:qwen/qwen3.8-27b", "note": "可轉在→可轉債"}
@@ -24,6 +34,7 @@
 {"start": 2599.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2601.76, "pos": 3, "before": "想知道", "from": "愛", "to": "癌", "after": "大累積財", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2620.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2852.94, "pos": 4, "before": "下面一位", "from": "2351++9", "to": "2351加加加揪", "after": "持股，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原口語符號讀法"}
 {"start": 2855.4, "pos": 9, "before": "定準時聽", "from": "夢工", "to": "孟恭", "after": "節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2879.96, "pos": 3, "before": "剛剛由", "from": "夢工", "to": "孟恭", "after": "為我們帶", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2891.66, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

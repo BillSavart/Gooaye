@@ -17,12 +17,14 @@
 {"start": 784.76, "pos": 9, "before": "到一些報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 806.2, "pos": 7, "before": "外面的報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 823.66, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "一下要一", "source": "git:bc19257"}
+{"start": 834.02, "pos": 1, "before": "就", "from": "覺得", "to": "舉例來", "after": "說你今天", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ與語境支持舉例來說"}
 {"start": 834.72, "pos": 3, "before": "有一股", "from": "回答", "to": "輝達", "after": "1000", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 842.18, "pos": 4, "before": "你有十股", "from": "回答", "to": "輝達", "after": "", "source": "git:bc19257"}
 {"start": 843.14, "pos": 6, "before": "你的一股", "from": "回答", "to": "輝達", "after": "", "source": "git:bc19257"}
 {"start": 1118.47, "pos": 7, "before": "ace ", "from": "Harper", "to": "Hopper", "after": "", "source": "git:bc19257"}
 {"start": 1140.07, "pos": 5, "before": "有電話會", "from": "里", "to": "裡", "after": "面的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1202.3, "pos": 3, "before": "一個是", "from": "FabricNet", "to": "Fabrinet", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "FabricNet→Fabrinet"}
+{"start": 1380.28, "pos": 2, "before": "奇怪", "from": "Coreweave", "to": "CoreWeave", "after": "那個東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "CoreWeave 是 AI 雲端公司，正確拼法為 CamelCase CoreWeave，Whisper 誤寫為全小寫 coreweave。"}
 {"start": 1425.62, "pos": 5, "before": "該也不是", "from": "Quadcon", "to": "Qualcomm", "after": "那個", "source": "git:bc19257"}
 {"start": 1426.76, "pos": 2, "before": "因為", "from": "Quadcon", "to": "Qualcomm", "after": "的AIP", "source": "git:bc19257"}
 {"start": 1447.14, "pos": 3, "before": "AI的", "from": "肋骨", "to": "類股", "after": "還是持續", "source": "git:bc19257"}

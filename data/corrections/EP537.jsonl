@@ -1,4 +1,6 @@
 {"start": 147.48, "pos": 82, "before": "是一些擬", "from": "搭", "to": "答", "after": "啊，也沒", "source": "llm:qwen/qwen3.8-27b", "note": "擬搭→擬答 (term)"}
+{"start": 193.26, "pos": 19, "before": "培訓機師", "from": "的時候", "to": "之後", "after": "呢，我就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「之後」，現行逐字稿誤聽為「時候」。"}
+{"start": 790.9, "pos": 4, "before": "你可以叫", "from": "Gurak", "to": "Grok", "after": "幫你做這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為請AI工具協助回測數據，Grok 為xAI的AI助手；Gurak 非已知工具名稱，兩份聽寫均指向同一AI產品名稱。"}
 {"start": 1189.62, "pos": 0, "before": "", "from": "GE200", "to": "GB200", "after": ",", "source": "git:a4277a0"}
 {"start": 1498.32, "pos": 24, "before": "檔的一個", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 1596.58, "pos": 3, "before": "開始有", "from": "全資", "to": "權值", "after": "股的ET", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
@@ -9,6 +11,7 @@
 {"start": 1894.54, "pos": 3, "before": "想請教", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1898.58, "pos": 3, "before": "特別是", "from": "經濟", "to": "景氣", "after": "，", "source": "git:a4277a0"}
 {"start": 1909.72, "pos": 4, "before": "我先祝福", "from": "艾", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2064.67, "pos": 0, "before": "", "from": "Grock", "to": "Grok", "after": "也會說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處指的是 xAI 的 AI 模型 Grok，非人名 Grock；前文 [2063.81] 同段亦應為 Grok"}
 {"start": 2326.19, "pos": 10, "before": "會找一些", "from": "攝", "to": "射", "after": "頻元件，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 2343.19, "pos": 7, "before": "知道它的", "from": "K格", "to": "CAGR", "after": "是多少，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 2399.98, "pos": 7, "before": "賽的只有", "from": "GC", "to": "ZS", "after": ",", "source": "git:a4277a0"}
@@ -19,3 +22,4 @@
 {"start": 2546.38, "pos": 11, "before": "類似那種", "from": "club mat", "to": "Club Med", "after": "似的，", "source": "git:a4277a0"}
 {"start": 2740.27, "pos": 2, "before": "像是", "from": "Belle", "to": "Bill", "after": " Bur", "source": "git:a4277a0"}
 {"start": 2740.27, "pos": 13, "before": "rr或是", "from": "Thiel", "to": "Theo", "after": " Von", "source": "git:a4277a0"}
+{"start": 2830.35, "pos": 0, "before": "", "from": "就", "to": "在飛機上面又把那個星際效應又再拿出來看一次看到", "after": "狂哭啊，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有漏句「在飛機上面又把那個星際效應又再拿出來看一次看到」，現行逐字稿直接跳到「就狂哭啊」，漏掉了看星際效應的情節描述。"}

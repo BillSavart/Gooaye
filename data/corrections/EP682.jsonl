@@ -1,6 +1,8 @@
 {"start": 80.64, "pos": 26, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "或在結帳", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
 {"start": 80.64, "pos": 44, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
+{"start": 293.66, "pos": 7, "before": "著把遊戲", "from": "統一", "to": "通關", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「統一」為「通關」誤聽，後文即說「當你通關之後」，語意完全吻合。"}
 {"start": 317.36, "pos": 9, "before": "了就是艾", "from": "亞", "to": "爾", "after": "登法環之", "source": "git:d43172a"}
+{"start": 425.42, "pos": 4, "before": "非常感謝", "from": "背狗", "to": "貝果", "after": "遊戲。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「Bagel 遊戲」，且本集報告明確提及《貝果遊戲》，「背狗」為 Whisper 誤聽。"}
 {"start": 507.88, "pos": 2, "before": "地方", "from": "捏軟", "to": "暖男", "after": "。", "source": "git:d43172a"}
 {"start": 562.78, "pos": 0, "before": "", "from": "按字C", "to": "Merci", "after": "。", "source": "git:d43172a"}
 {"start": 566.2, "pos": 0, "before": "", "from": "當可惜", "to": "Danke schön", "after": "。", "source": "git:d43172a"}
@@ -10,16 +12,21 @@
 {"start": 727.12, "pos": 5, "before": "能是像是", "from": "K3 Kimmy", "to": "Kimi", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "K3 Kimmy→Kimi (term)"}
 {"start": 732.92, "pos": 0, "before": "", "from": "K3 Kimmy", "to": "Kimi", "after": "這個事件", "source": "llm:qwen/qwen3.8-27b", "note": "K3 Kimmy→Kimi (term)"}
 {"start": 829.14, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "又破底了", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 986.38, "pos": 6, "before": "我讓我的", "from": "Fable 5", "to": "Claude", "after": "去跑的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze不符，僅補Claude"}
 {"start": 1051.38, "pos": 2, "before": "什麼", "from": "波", "to": "玻", "after": "纖布。", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
 {"start": 1052.12, "pos": 0, "before": "", "from": "Cube", "to": "Q布", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 1064.2, "pos": 7, "before": "是那時候", "from": "打抗", "to": "dot-com ", "after": "泡沫。", "source": "git:d43172a"}
+{"start": 1329.21, "pos": 17, "before": "不會有低", "from": "股", "to": "點", "after": "掉下來給", "source": "dual_asr:breeze25+qwen4+pass2", "note": "低股→低點，不補冗語"}
 {"start": 1376.73, "pos": 12, "before": "件或者說", "from": "LAB", "to": "類比", "after": "半導體。", "source": "git:d43172a"}
+{"start": 1439.07, "pos": 20, "before": "說韓國這", "from": "些人", "to": "類的", "after": "毛利率。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這些人」語意不通，上下文在談三星、美光等記憶體廠商的毛利率，「這類的」更合理。"}
 {"start": 1464.11, "pos": 4, "before": "像是魏哲", "from": "嘉", "to": "家", "after": "在自己台", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 1780.41, "pos": 0, "before": "", "from": "忠實話", "to": "中石化", "after": "殺小。", "source": "git:d43172a"}
 {"start": 1781.47, "pos": 2, "before": "那些", "from": "數", "to": "塑", "after": "化類股在", "source": "git:d43172a"}
 {"start": 1832.45, "pos": 0, "before": "", "from": "懵工", "to": "孟恭", "after": "你好。", "source": "qwen:qwen/qwen3.8-27b", "note": "懵工→孟恭"}
+{"start": 1835.11, "pos": 3, "before": "因為當", "from": "Pling", "to": "dumpling", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "笑話梗：水餃＝dumpling，去當鋪領「當」的東東是 dumpling（當＋dumpling）。Whisper 將英文 dumpling 聽成 Pling。"}
 {"start": 1840.33, "pos": 3, "before": "想請教", "from": "懵工", "to": "孟恭", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "懵工→孟恭"}
 {"start": 1843.53, "pos": 1, "before": "那", "from": "Parentier", "to": "Palantir", "after": "做的算是", "source": "git:d43172a"}
+{"start": 1848.81, "pos": 1, "before": "當", "from": "Pling", "to": "dumpling", "after": "那個應該", "source": "dual_asr:breeze25+qwen4+pass2", "note": "笑話謎底為「吃水餃要去哪裡領？當鋪」，因為 dumpling（水餃）；Whisper 將 dumpling 聽成 Pling，對照聽寫明確標出 dumpling"}
 {"start": 1857.57, "pos": 2, "before": "就是", "from": "Parentier", "to": "Palantir", "after": "的應用。", "source": "git:d43172a"}
 {"start": 1890.41, "pos": 9, "before": "tch嘎", "from": "掛", "to": "括", "after": "號已經不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1894.41, "pos": 12, "before": "26歲好", "from": "海", "to": "癌", "after": "寶。", "source": "git:d43172a"}
@@ -29,6 +36,7 @@
 {"start": 1950.21, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號小石頭", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1972.73, "pos": 5, "before": "哪都什麼", "from": "骨牌說骨牌", "to": "股癌說股癌", "after": "說。", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1981.19, "pos": 9, "before": "會說那個", "from": "骨牌", "to": "股癌", "after": "不是說什", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 2132.69, "pos": 5, "before": "思就是說", "from": "。", "to": "每個事情就一定會有它的正反兩面之類的。所以可能是我自己也要去學習啊大概這樣。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫還原漏詞「每個事情就一定會有」及段尾「大概這樣」，與後文[2137.47]銜接"}
 {"start": 2238.09, "pos": 2, "before": "哈囉", "from": "愛", "to": "癌", "after": "大好。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2254.95, "pos": 4, "before": "非常感謝", "from": "愛", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2256.35, "pos": 5, "before": "最後希望", "from": "愛", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -44,5 +52,6 @@
 {"start": 2689.67, "pos": 0, "before": "", "from": "Nichikon", "to": "Nichicon", "after": "我自己本", "source": "git:d43172a"}
 {"start": 2703.65, "pos": 1, "before": "像", "from": "Nichikon", "to": "Nichicon", "after": "的話", "source": "git:d43172a"}
 {"start": 2753.23, "pos": 6, "before": "那種德州", "from": "一氣", "to": "儀器", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "德州一氣→德州儀器"}
+{"start": 2818.01, "pos": 4, "before": "他可能看", "from": "了我們", "to": "好某", "after": "一個族群", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「看好某一個族群」，與上下文語意一致（聽眾看好某族群，癌大回說等集體表態）；現行逐字稿「看了我們一個族群」語意不通。"}
 {"start": 2846.33, "pos": 6, "before": "他有一堆", "from": "麥芽", "to": "賣壓", "after": "在那邊", "source": "git:d43172a"}
 {"start": 2926.61, "pos": 13, "before": "沒有開槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

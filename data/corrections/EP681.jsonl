@@ -9,11 +9,14 @@
 {"start": 70.6, "pos": 2, "before": "尼古", "from": "琴", "to": "清", "after": "戒巖噴霧", "source": "git:d43172a"}
 {"start": 70.6, "pos": 7, "before": "戒巖噴霧", "from": "胃", "to": "衛", "after": "部藥書字", "source": "git:d43172a"}
 {"start": 70.6, "pos": 10, "before": "霧衛部藥", "from": "書", "to": "輸", "after": "字第02", "source": "git:d43172a"}
+{"start": 83.58, "pos": 0, "before": "", "from": "就要", "to": "絕大", "after": "多數的聽", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「就要多數」為「絕大多數」之誤聽，對照聽寫與上下文均支持此修正。"}
 {"start": 100.68, "pos": 0, "before": "", "from": "貝", "to": "杯", "after": "狗遊戲", "source": "llm:qwen/qwen3.8-27b", "note": "貝狗遊戲→杯狗遊戲 (company)"}
 {"start": 164.36, "pos": 2, "before": "有像", "from": "古來", "to": "股癌", "after": "這樣子一", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 501.32, "pos": 2, "before": "你看", "from": "臺子", "to": "台指", "after": "家4萬多", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 503.34, "pos": 4, "before": "下一個回", "from": "答", "to": "檔", "after": "一定是很", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 639.44, "pos": 3, "before": "特別是", "from": "VRubin", "to": "Vera Rubin", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
+{"start": 641.82, "pos": 14, "before": "些事件要", "from": "纏著", "to": "產生", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "纏著→產生不通"}
+{"start": 644.54, "pos": 11, "before": "的去發表", "from": "Venus", "to": "Venice", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "AMD下一代伺服器平台代號為「Venice」，非「Venus」。"}
 {"start": 678.66, "pos": 7, "before": "們知道說", "from": "Trenium", "to": "Trainium", "after": "系列也是", "source": "qwen:qwen/qwen3.8-27b", "note": "Trenium→Trainium"}
 {"start": 696.7, "pos": 4, "before": "我有一些", "from": "架頭", "to": "價投", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 698.0, "pos": 1, "before": "但", "from": "架頭", "to": "價投", "after": "的東西不", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
@@ -22,6 +25,9 @@
 {"start": 947.12, "pos": 4, "before": "跟閃進去", "from": "臺子", "to": "台指", "after": "一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1000.5, "pos": 11, "before": "他應該是", "from": "Marvel", "to": "Marvell", "after": "的那一顆", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1003.14, "pos": 12, "before": "家分享說", "from": "Marvel", "to": "Marvell", "after": "有一顆叫", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1059.44, "pos": 0, "before": "", "from": "", "to": "因為這個對Google來講就是一個", "after": "可能自用", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽語句"}
+{"start": 1060.42, "pos": 2, "before": "就算", "from": "他", "to": "它", "after": "後面會拿", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「拿出來賣」，非「買」；Breeze 亦聽為「賣」。"}
+{"start": 1060.42, "pos": 9, "before": "會拿出來", "from": "買", "to": "賣", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「拿出來賣」，非「買」；Breeze 亦聽為「賣」。"}
 {"start": 1121.74, "pos": 5, "before": "後前面笑", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1275.88, "pos": 4, "before": "像模型商", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1373.72, "pos": 3, "before": "因為在", "from": "Agenti", "to": "Agentic", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Agenti AI→Agentic"}
@@ -35,6 +41,7 @@
 {"start": 1732.36, "pos": 0, "before": "", "from": "P1", "to": "P/E", "after": "倍數都是", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 1742.0, "pos": 0, "before": "", "from": "4P", "to": "Forward P/E", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 1742.48, "pos": 0, "before": "", "from": "P1", "to": "P/E", "after": " 孟恭你", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
+{"start": 1801.86, "pos": 6, "before": "大家在比", "from": "CK", "to": "誰可以", "after": "喊得更高", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「比CK」明顯是「比誰可」的誤聽，對照聽寫為「比誰可以喊得更高」"}
 {"start": 1870.64, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號都是兄", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1991.32, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "去嘎安", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2016.28, "pos": 4, "before": "祝推我聽", "from": "古來", "to": "股癌", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}

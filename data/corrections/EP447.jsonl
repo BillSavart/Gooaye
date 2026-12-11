@@ -2,6 +2,9 @@
 {"start": 266.41, "pos": 39, "before": "，可能在", "from": "地際", "to": "低基期", "after": "的時候，", "source": "llm:qwen/qwen3.8-27b", "note": "在地際→在低基期 (term); 旗子→氣勢 (term)"}
 {"start": 266.41, "pos": 46, "before": "的時候，", "from": "旗子", "to": "氣勢", "after": "差太大，", "source": "llm:qwen/qwen3.8-27b", "note": "在地際→在低基期 (term); 旗子→氣勢 (term)"}
 {"start": 275.55, "pos": 35, "before": "，這個回", "from": "答", "to": "檔", "after": "是回的真", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 347.93, "pos": 0, "before": "", "from": "那因為我們", "to": "有沒有", "after": "聽眾可能", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文明顯誤聽"}
+{"start": 347.93, "pos": 7, "before": "聽眾可能", "from": "會說，", "to": "二十幾歲也很少，？", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文明顯誤聽"}
+{"start": 629.71, "pos": 1, "before": "就", "from": "像", "to": "算", "after": "說像是現", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「就算說像是」，語意更合理：即使像Meta這種前景OK的公司，sentiment差時仍值得關注。"}
 {"start": 667.53, "pos": 5, "before": "者說那個", "from": "古來", "to": "股癌", "after": "家在買什", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 751.48, "pos": 1, "before": "那", "from": "美國", "to": "每股", "after": "盈餘是4", "source": "git:bc19257"}
 {"start": 932.2, "pos": 5, "before": "個可能是", "from": "隻", "to": "只", "after": "會超越汽", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -15,6 +18,7 @@
 {"start": 1654.08, "pos": 14, "before": "出來打臉", "from": "雷特", "to": "Reuters", "after": "，", "source": "git:bc19257"}
 {"start": 1738.84, "pos": 0, "before": "", "from": "然後比較小一點的車子，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1738.9, "pos": 0, "before": "", "from": "然後比較小一點的車子，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1748.8, "pos": 3, "before": "但其實", "from": "Raiders", "to": "Reuters", "after": "也沒有講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Raiders→Reuters，討論馬斯克與路透報導的脈絡，對照聽寫確認為 Reuters。"}
 {"start": 1786.88, "pos": 10, "before": "講年底的", "from": "GB羊擺", "to": "GB200", "after": "，", "source": "git:bc19257"}
 {"start": 1868.0, "pos": 4, "before": "但實際上", "from": "3050", "to": "3450", "after": "的故事，", "source": "llm:qwen/qwen3.8-27b", "note": "3050→3450 (ticker)"}
 {"start": 1884.32, "pos": 3, "before": "像那個", "from": "Marvel", "to": "Marvell", "after": "不就是嗎", "source": "git:bc19257"}

@@ -1,4 +1,6 @@
 {"start": 58.48, "pos": 2, "before": "夏普", "from": "471樓", "to": "四氣流", "after": "吹風機，", "source": "git:a4277a0"}
+{"start": 256.76, "pos": 0, "before": "", "from": "或", "to": "因為像那種匯兌其實有蠻多時候都", "after": "是有一些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「因為像那種匯兌其實」等內容，現行逐字稿漏掉，導致與後文「也是讓這些匯兌變得更加的困難」語意銜接不上。補回後上下文完整：匯兌有些神奇的限制→詐騙讓"}
+{"start": 305.88, "pos": 13, "before": "就是過年", "from": "加", "to": "一定", "after": "要空手，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「加要」明顯為「一定要」的誤聽，對照聽寫與語意皆支持「一定要」。"}
 {"start": 1029.65, "pos": 13, "before": "有很多的", "from": "poin", "to": "pull-in", "after": "嘛，", "source": "git:a4277a0"}
 {"start": 1039.35, "pos": 11, "before": "有提早去", "from": "poin", "to": "pull-in", "after": "一些東西", "source": "qwen:qwen/qwen3.8-27b", "note": "poin→pull-in"}
 {"start": 1060.85, "pos": 11, "before": "他有提早", "from": "poin", "to": "pull-in", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "poin→pull-in"}
@@ -12,6 +14,7 @@
 {"start": 1582.22, "pos": 3, "before": "好像是", "from": "GVT", "to": "GPT", "after": ",", "source": "git:a4277a0"}
 {"start": 1585.4, "pos": 14, "before": "體的一個", "from": "自駕", "to": "溢價", "after": "跟拿到高", "source": "llm:qwen/qwen3.8-27b", "note": "自駕→溢價 (term)"}
 {"start": 1722.28, "pos": 16, "before": "過我打開", "from": "Grak", "to": "Grok", "after": ",", "source": "git:a4277a0"}
+{"start": 1956.51, "pos": 4, "before": "台南寶貝", "from": "族", "to": "豬", "after": "第一次留", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「族」為「豬」的誤辨，對照聽寫為「寶貝豬」。"}
 {"start": 1995.72, "pos": 12, "before": "五星推爆", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1998.44, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2002.1, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大祝福我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

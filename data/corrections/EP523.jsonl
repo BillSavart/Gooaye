@@ -1,6 +1,8 @@
 {"start": 14.96, "pos": 22, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 58.12, "pos": 15, "before": "屬優惠碼", "from": "goo.aie", "to": "gooaye", "after": "，就可以", "source": "review", "note": "tier1c: promo code"}
 {"start": 58.12, "pos": 7, "before": "帳時輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 137.34, "pos": 0, "before": "", "from": "他", "to": "她", "after": "後來他也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講老婆，主詞應為「她」；對照聽寫與語意均支持「她後來才懂了」。"}
+{"start": 137.34, "pos": 3, "before": "她後來", "from": "他也", "to": "才", "after": "懂了嘛，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講老婆，主詞應為「她」；對照聽寫與語意均支持「她後來才懂了」。"}
 {"start": 232.48, "pos": 3, "before": "所以櫃", "from": "馬", "to": "買", "after": "還是直接", "source": "git:a4277a0"}
 {"start": 260.9, "pos": 12, "before": "那種PE", "from": "時", "to": " 10", "after": "啊，", "source": "git:a4277a0"}
 {"start": 490.61, "pos": 2, "before": "當個", "from": "baby的異", "to": "卑鄙的外", "after": "鄉人嘛，", "source": "git:a4277a0"}
@@ -37,7 +39,9 @@
 {"start": 875.2, "pos": 9, "before": "沒有辦法", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 913.09, "pos": 13, "before": "做生產跟", "from": "頭", "to": "投", "after": "片啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 929.81, "pos": 11, "before": "佔TSM", "from": "零售優格", "to": "營收一個", "after": "個位數的", "source": "git:a4277a0"}
+{"start": 1073.83, "pos": 0, "before": "", "from": "", "to": "反而是有講到說最嚴重的是要這樣子，", "after": "就是他直", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「反而是有講到說最嚴重的是要這樣子就是」這段口語過渡，現行逐字稿漏聽。"}
 {"start": 1081.21, "pos": 7, "before": "們不知道", "from": "回答", "to": "輝達", "after": "他們到底", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1094.47, "pos": 24, "before": "是不會有", "from": "風景", "to": "封禁", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「風景」為誤聽，對照聽寫與上下文語意均指向「封禁」（禁止/限制），符合AI算力管制主題。"}
 {"start": 1335.34, "pos": 14, "before": "就是證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1455.74, "pos": 12, "before": "一個新的", "from": "沉默", "to": "空頭", "after": "循環要下", "source": "git:a4277a0"}
 {"start": 1501.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大相信有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -51,12 +55,14 @@
 {"start": 1863.69, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大五星優", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1877.31, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大說日子", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1881.11, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1887.95, "pos": 0, "before": "", "from": "我們人", "to": "目前", "after": "的舒服程", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人→的明顯誤聽修正"}
 {"start": 1921.25, "pos": 2, "before": "他的", "from": "jodang", "to": "drawdown", "after": "是怎麼樣", "source": "git:a4277a0"}
 {"start": 2035.56, "pos": 18, "before": "在屏東大", "from": "五雲", "to": "武營", "after": "，", "source": "git:a4277a0"}
 {"start": 2060.4, "pos": 8, "before": "天從這個", "from": "C13洞", "to": "C-130", "after": "跳下來的", "source": "git:a4277a0"}
 {"start": 2181.64, "pos": 2, "before": "上次", "from": "來", "to": "癌", "after": "大家說的", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2206.2, "pos": 3, "before": "祝今年", "from": "挨", "to": "癌", "after": "大不吃黑", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2215.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "別鬧，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2309.46, "pos": 0, "before": "", "from": "乾", "to": "幹他", "after": "媽是發病", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「乾媽」為「幹他媽」的誤聽，對照聽寫明確標註為髒話，符合主持人說話風格。"}
 {"start": 2470.08, "pos": 15, "before": "用其他的", "from": "原", "to": "元", "after": "件來取代", "source": "llm:qwen/qwen3.8-27b", "note": "原件→元件 (term)"}
 {"start": 2570.94, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安聽你", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2581.44, "pos": 3, "before": "那也祝", "from": "艾", "to": "癌", "after": "大一家五", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

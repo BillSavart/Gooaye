@@ -3,6 +3,7 @@
 {"start": 20.1, "pos": 10, "before": "en 正", "from": "極", "to": "脊", "after": "坐墊是市", "source": "llm:qwen/qwen3.8-27b", "note": "正極→正脊 (term); 正極→正脊 (term)"}
 {"start": 20.1, "pos": 26, "before": "體型的正", "from": "極", "to": "脊", "after": "坐墊，他", "source": "llm:qwen/qwen3.8-27b", "note": "正極→正脊 (term); 正極→正脊 (term)"}
 {"start": 81.82, "pos": 3, "before": "即可享", "from": "國外", "to": "股癌", "after": "聽眾無二", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 584.52, "pos": 5, "before": "就覺得，", "from": "", "to": "我把這個事情弄完我就覺得蠻難過的我自己很難過因為", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有漏句，現行逐字稿僅保留「我就覺得」便跳至後段，漏失了中間關於難過的敘述。"}
 {"start": 706.0, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "講的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 841.82, "pos": 8, "before": "場裡面有", "from": "AGE", "to": "Edge", "after": "的人，", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 985.83, "pos": 4, "before": "輝達他在", "from": "CPU", "to": "CPO", "after": "的部分，", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -22,6 +23,7 @@
 {"start": 1699.38, "pos": 3, "before": "他們的", "from": "頭", "to": "投", "after": "片到生產", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1858.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大夢中開", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1859.92, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大年老，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2002.8, "pos": 0, "before": "", "from": "然後", "to": "我們要", "after": "顛覆長輩", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「我們要顛覆長輩」，現行逐字稿漏掉「我們要」。"}
 {"start": 2382.95, "pos": 13, "before": "一堆什麼", "from": "文資管", "to": "蚊子館", "after": "殺小的，", "source": "git:bc19257"}
 {"start": 2529.03, "pos": 7, "before": "麼什麼是", "from": "古來", "to": "股癌", "after": "的概念古", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2575.21, "pos": 7, "before": "是幹什麼", "from": "灰", "to": "輝", "after": "達也是我", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}

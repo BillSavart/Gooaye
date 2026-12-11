@@ -1,6 +1,7 @@
 {"start": 52.32, "pos": 10, "before": "一下這次", "from": "梅", "to": "美", "after": "東之旅的", "source": "git:a4277a0"}
 {"start": 52.32, "pos": 26, "before": "要去把大", "from": "骨祥", "to": "谷翔", "after": "平的球拿", "source": "git:a4277a0"}
 {"start": 70.42, "pos": 10, "before": "幾集，在", "from": "尖", "to": "緘", "after": "默期的狀", "source": "git:a4277a0"}
+{"start": 143.82, "pos": 60, "before": "你有沒有", "from": "嘗試", "to": "常識", "after": "啊，就好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在說不可能出來跟大家解釋，用「常識」語意更合理；對照聽寫一致為「常識」。"}
 {"start": 202.02, "pos": 19, "before": "超喜歡大", "from": "股香瓶", "to": "谷翔平", "after": "，而且這", "source": "git:a4277a0"}
 {"start": 234.0, "pos": 147, "before": "不是什麼", "from": "郭仲亮", "to": "辜仲諒", "after": "，是不是", "source": "git:a4277a0"}
 {"start": 234.0, "pos": 168, "before": "個球就一", "from": "一式", "to": "億四", "after": "啦，你說", "source": "llm:qwen/qwen3.8-27b", "note": "一一式→一億四 (number)"}
@@ -9,11 +10,13 @@
 {"start": 418.43, "pos": 111, "before": "，或者說", "from": "Baby", "to": "Babe", "after": " Rut", "source": "git:a4277a0"}
 {"start": 604.69, "pos": 89, "before": "去吃了在", "from": "菲爾達菲亞", "to": "Philadelphia", "after": "裡面的一", "source": "git:a4277a0"}
 {"start": 604.69, "pos": 110, "before": "餐廳叫做", "from": "布達坎", "to": "Buddakan", "after": "，那這個", "source": "git:a4277a0"}
+{"start": 634.32, "pos": 221, "before": "是對買方", "from": "超高興，然後他們就覺得很難吃，可是就還是配合他吃，然後配合他聊天，每個都超想睡覺，因為那個", "to": "抽，賣方的話如果你的東西夠稀有的話，甚至會把傭金貼給你，就除了你的商品的錢之外，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "去除幻覺重複句"}
 {"start": 767.68, "pos": 23, "before": "就像是我", "from": "院文", "to": "岳母", "after": "那時候跟", "source": "git:a4277a0"}
 {"start": 772.18, "pos": 20, "before": "那不就是", "from": "SixTONES", "to": "stones", "after": "，就是對", "source": "git:a4277a0"}
 {"start": 832.02, "pos": 29, "before": "是乾脆放", "from": "個牙", "to": "給它", "after": "套，就是", "source": "llm:qwen/qwen3.8-27b", "note": "放個牙套→放給它套 (term)"}
 {"start": 838.98, "pos": 21, "before": "乾脆就放", "from": "個牙", "to": "給它", "after": "套，因為", "source": "llm:qwen/qwen3.8-27b", "note": "放個牙套→放給它套 (term)"}
 {"start": 1084.1, "pos": 4, "before": "好，所以", "from": "回答", "to": "輝達", "after": "財報基本", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1093.78, "pos": 18, "before": "B會在哪", "from": "收", "to": "時候", "after": "出來，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「收」為誤聽，對照聽寫明確為「時候」，語意為 GB 何時發布。"}
 {"start": 1290.37, "pos": 12, "before": "我自己的", "from": "刺激", "to": "次級", "after": "市場的一", "source": "git:a4277a0"}
 {"start": 1364.37, "pos": 10, "before": "他的這個", "from": "賬", "to": "帳", "after": "目上的問", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1451.17, "pos": 10, "before": "些所謂的", "from": "Age", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
@@ -21,15 +24,19 @@
 {"start": 1791.35, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 1800.19, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以祝她", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
 {"start": 1805.89, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "用您最性", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 希望Aida→希望癌大; 望Aida→望癌大"}
+{"start": 1815.27, "pos": 9, "before": "她可以喜", "from": "貨", "to": "獲", "after": "女兒，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「喜貨」應為「喜獲」。"}
 {"start": 1833.57, "pos": 2, "before": "聽著", "from": "Aida", "to": "癌大", "after": "的聲音等", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
 {"start": 1842.75, "pos": 3, "before": "還有有", "from": "Aida", "to": "癌大", "after": "的福音B", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida的→癌大的"}
 {"start": 1866.77, "pos": 2, "before": "請問", "from": "每", "to": "美", "after": "股軟體一", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 1884.03, "pos": 13, "before": "t是我跟", "from": "pantier", "to": "Palantir", "after": "在差不多", "source": "git:a4277a0"}
 {"start": 1906.01, "pos": 1, "before": "以", "from": "pantier", "to": "Palantir", "after": "來講，", "source": "git:a4277a0"}
 {"start": 1914.17, "pos": 2, "before": "然後", "from": "pantier", "to": "Palantir", "after": "現在可能", "source": "git:a4277a0"}
+{"start": 1937.41, "pos": 0, "before": "", "from": "", "to": "或是說盤然後直接往下突破，", "after": "那在一兩", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確包含「或是說盤然後直接往下突破」整段語句，現行逐字稿遺漏。"}
+{"start": 1937.41, "pos": 18, "before": "在一兩天", "from": "", "to": "之", "after": "內站不回", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確包含「或是說盤然後直接往下突破」整段語句，現行逐字稿遺漏。"}
 {"start": 1949.79, "pos": 3, "before": "那時候", "from": "pantier", "to": "Palantir", "after": "剛上的時", "source": "git:a4277a0"}
 {"start": 1968.25, "pos": 12, "before": "去買這個", "from": "pantier", "to": "Palantir", "after": "的東西，", "source": "git:a4277a0"}
 {"start": 1977.05, "pos": 13, "before": "擇再去搞", "from": "leap call", "to": "LEAP Call", "after": ",", "source": "git:a4277a0"}
+{"start": 2052.38, "pos": 0, "before": "", "from": "譜", "to": "普", "after": "妹殺小的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「普妹」指外貌普通的女生，是常見網路用語；「譜妹」為同音誤聽。"}
 {"start": 2218.74, "pos": 7, "before": "是一個大", "from": "摘文", "to": "哉問", "after": "，", "source": "git:a4277a0"}
 {"start": 2320.06, "pos": 3, "before": "那去做", "from": "架頭", "to": "價投", "after": "的可能就", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 2353.04, "pos": 17, "before": "一些那種", "from": "架頭", "to": "價投", "after": "朋友爆炸", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}

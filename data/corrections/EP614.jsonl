@@ -1,7 +1,12 @@
 {"start": 60.28, "pos": 38, "before": "的折扣碼", "from": "GOOAY1666", "to": "GOOAYE666", "after": "，直接限", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 142.08, "pos": 114, "before": "子有在打", "from": "Astrobar", "to": "Astro Bot", "after": "，所以他", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar→Astro Bot"}
 {"start": 142.08, "pos": 140, "before": "的兒子玩", "from": "Astrobar", "to": "Astro Bot", "after": "，就他兒", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar→Astro Bot"}
+{"start": 142.08, "pos": 96, "before": "不多，就", "from": "童", "to": "同", "after": "年的，那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "童年的→同年的"}
+{"start": 171.76, "pos": 150, "before": "所以他來", "from": "親", "to": "請", "after": "我幫忙，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「親我」明顯聽錯，應為「請我」"}
+{"start": 171.76, "pos": 251, "before": "打那個龍", "from": "骨", "to": "鼓", "after": "啊，我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "龍骨→龍鼓（舞龍道具）；五龍五獅→舞龍舞獅隊，對照聽寫確認"}
+{"start": 171.76, "pos": 259, "before": "們是那種", "from": "五龍五獅", "to": "舞龍舞獅隊", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "龍骨→龍鼓（舞龍道具）；五龍五獅→舞龍舞獅隊，對照聽寫確認"}
 {"start": 357.54, "pos": 3, "before": "問那個", "from": "CheckGP", "to": "ChatGPT", "after": "的手法回", "source": "git:d43172a"}
+{"start": 357.54, "pos": 11, "before": "GPT的", "from": "手", "to": "說", "after": "法回來跟", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「check gpt 的說法」，語意上引用 ChatGPT 的建議用「說法」而非「手法」。"}
 {"start": 773.21, "pos": 11, "before": "像是那個", "from": "Pantheon", "to": "Palantir", "after": "的Boo", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 972.15, "pos": 0, "before": "", "from": "那當時跟大家講的一個說法，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1005.27, "pos": 16, "before": "大家聊到", "from": "微", "to": "緯", "after": "創的故事", "source": "git:d43172a"}
@@ -21,6 +26,7 @@
 {"start": 1611.66, "pos": 10, "before": "給其他的", "from": "瘋狂", "to": "封裝", "after": "廠去做，", "source": "git:d43172a"}
 {"start": 1669.53, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號嘴砲仔", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1682.79, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號是在哭", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1770.68, "pos": 10, "before": "逢場作戲", "from": "", "to": "一下", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「逢場作戲一下」，現行逐字稿漏掉「一下」。"}
 {"start": 1815.66, "pos": 6, "before": "蔡姬來報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1865.91, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "在11月", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1877.45, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "給我一個", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

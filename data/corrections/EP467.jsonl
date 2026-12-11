@@ -1,25 +1,35 @@
 {"start": 73.96, "pos": 26, "before": "時候輸入", "from": "谷", "to": "股", "after": "癌專屬的", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 73.96, "pos": 34, "before": "的折扣碼", "from": "谷", "to": "股", "after": "癌450", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 171.65, "pos": 5, "before": "文字小說", "from": "面在上面，", "to": "目前", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 625.42, "pos": 3, "before": "所以像", "from": "FREZ", "to": "Threads", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads"}
 {"start": 678.14, "pos": 4, "before": "你就不是", "from": "潮市中心", "to": "曹氏宗親", "after": "會的話，", "source": "llm:qwen/qwen3.8-27b", "note": "潮市中心會→曹氏宗親會 (term)"}
+{"start": 713.9, "pos": 0, "before": "", "from": "3F,", "to": "So FOF，", "after": "Fami", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 'signF family food and friend'，結合創業語境應為 FOF（FOF 概念），現行稿誤拆為 Foo & Friend。"}
+{"start": 713.9, "pos": 14, "before": "ily,", "from": "Foo &", "to": " Food and", "after": " Fri", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 'signF family food and friend'，結合創業語境應為 FOF（FOF 概念），現行稿誤拆為 Foo & Friend。"}
+{"start": 798.98, "pos": 3, "before": "只是你", "from": "們", "to": "有沒有", "after": "忘記你本", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「只是你有沒有忘記」，現行漏掉「有沒有」且「你們」應為「你有沒有」"}
 {"start": 1069.47, "pos": 13, "before": "訴你說它", "from": "Robotex", "to": "Robotaxi", "after": "要取消掉", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1085.51, "pos": 9, "before": "主要就是", "from": "隻", "to": "只", "after": "看它HB", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1101.55, "pos": 5, "before": "後美光的", "from": "炫耀", "to": "share ", "after": "掉，", "source": "git:bc19257"}
 {"start": 1107.55, "pos": 14, "before": "爆炸性的", "from": "毛巾", "to": "margin", "after": "去給它估", "source": "git:bc19257"}
+{"start": 1178.25, "pos": 12, "before": "ber ", "from": "E", "to": "Eats", "after": "或者說F", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Uber E 漏尾音 t → Uber Eats；Fu Panda → Foodpanda（品牌名）"}
+{"start": 1178.25, "pos": 19, "before": "s或者說", "from": "Fu Panda", "to": "Foodpanda", "after": "這種美食", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Uber E 漏尾音 t → Uber Eats；Fu Panda → Foodpanda（品牌名）"}
 {"start": 1453.56, "pos": 15, "before": "是在他的", "from": "Robotex", "to": "Robotaxi", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1468.16, "pos": 9, "before": "集聊到的", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1501.58, "pos": 18, "before": "zona", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1505.72, "pos": 3, "before": "走的是", "from": "N3a1", "to": "N3AE", "after": ",", "source": "git:bc19257"}
+{"start": 1538.58, "pos": 4, "before": "或是一些", "from": "公司", "to": "供應鏈", "after": "的結合也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論電動車供應鏈與TSM的合作關係，「供應鏈」比「公司」更符合語意且與對照聽寫一致。"}
 {"start": 1594.5, "pos": 5, "before": "者說期待", "from": "Robotex", "to": "Robotaxi", "after": "在台灣發", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1617.16, "pos": 6, "before": "他在後面", "from": "Robotex", "to": "Robotaxi", "after": " Del", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1628.02, "pos": 4, "before": "因為現在", "from": "Tranforce", "to": "TrendForce", "after": "有發出一", "source": "git:bc19257"}
 {"start": 1641.74, "pos": 4, "before": "我們在信", "from": "華", "to": "驊", "after": "這邊的說", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1644.86, "pos": 10, "before": "9也就是", "from": "微影", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1670.98, "pos": 0, "before": "", "from": "大", "to": "那你也知道他", "after": "家估值就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確包含「那你也知道他家」，現行逐字稿遺漏此段語音。"}
 {"start": 1702.7, "pos": 1, "before": "在", "from": "DAO", "to": "Dell", "after": "這邊也是", "source": "git:bc19257"}
+{"start": 1725.24, "pos": 19, "before": "面性的缺", "from": "物", "to": "貨的話", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「缺物」為「缺貨」誤聽，且漏掉「的話」使句意不完整"}
 {"start": 1776.38, "pos": 15, "before": "age跟", "from": "NAND App", "to": "NetApp", "after": ",", "source": "git:bc19257"}
 {"start": 1938.66, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "沒料，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1939.6, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "笨的，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2106.04, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2326.48, "pos": 9, "before": "能第二季", "from": "決定", "to": "已經", "after": "刷了那種", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「決定」為誤聽，對照聽寫與語意皆指向「已經」（第二季已刷完全年績效紀錄）"}
 {"start": 2464.78, "pos": 6, "before": "上你知道", "from": "環球圈", "to": "黃仁勳", "after": "AI產品", "source": "git:bc19257"}
 {"start": 2564.94, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2590.86, "pos": 2, "before": "也請", "from": "夢工", "to": "孟恭", "after": "大安解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

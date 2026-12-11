@@ -1,19 +1,36 @@
 {"start": 51.5, "pos": 26, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 51.5, "pos": 45, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 297.08, "pos": 235, "before": "他就硬要", "from": "，啊，我說什麼", "to": "拗說", "after": "，我們可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 清楚聽出「硬要拗說什麼」，現行稿漏掉「拗說」二字，導致語句不完整。"}
+{"start": 444.54, "pos": 91, "before": "這種流浪", "from": "東", "to": "動物", "after": "或是小朋", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「流浪東」語意不通，對照聽寫為「流浪動物」，且上下文即在談流浪狗與捐款。"}
+{"start": 692.51, "pos": 0, "before": "", "from": "因為", "to": "所以", "after": "這個台積", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Whisper幻覺重複三次；對照聽寫此處為「所以這個撿便宜的時間段還真的蠻短的」，語意連貫且與前文漲停話題銜接。"}
+{"start": 692.51, "pos": 4, "before": "所以這個", "from": "台積電漲停", "to": "撿便宜", "after": "的時間是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Whisper幻覺重複三次；對照聽寫此處為「所以這個撿便宜的時間段還真的蠻短的」，語意連貫且與前文漲停話題銜接。"}
+{"start": 692.51, "pos": 10, "before": "宜的時間", "from": "是很", "to": "段還真的蠻", "after": "短的啊，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Whisper幻覺重複三次；對照聽寫此處為「所以這個撿便宜的時間段還真的蠻短的」，語意連貫且與前文漲停話題銜接。"}
+{"start": 692.51, "pos": 17, "before": "的蠻短的", "from": "啊，因為這個台積電漲停的時間是很短的啊，因為這個台積電漲停的時間是很短的啊，", "to": "。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Whisper幻覺重複三次；對照聽寫此處為「所以這個撿便宜的時間段還真的蠻短的」，語意連貫且與前文漲停話題銜接。"}
+{"start": 702.09, "pos": 22, "before": "時間段，", "from": "減", "to": "撿", "after": "到很多的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「減到」明顯聽錯，上下文為撿便宜的語境，對照聽寫亦為「撿到」。"}
+{"start": 702.09, "pos": 67, "before": "就已經有", "from": "適合", "to": "試著", "after": "去抄底啊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「適合」語意不通，對照聽寫為「試著」，符合下跌過程中嘗試抄底的語境。"}
+{"start": 721.63, "pos": 67, "before": "可能會在", "from": "無日限", "to": "五日線", "after": "左右啦，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
 {"start": 992.52, "pos": 117, "before": "是在這個", "from": "回答", "to": "輝達", "after": "這邊，你", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1054.1, "pos": 15, "before": "息就會先", "from": "疊", "to": "跌", "after": "一波，但", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為股價下跌，對照聽寫亦為「跌」"}
+{"start": 1054.1, "pos": 75, "before": "嘛，但有", "from": "疊", "to": "跌", "after": "過的標的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為已經下跌過的標的，對照聽寫亦為「跌」"}
+{"start": 1054.1, "pos": 175, "before": "，反正有", "from": "疊", "to": "跌", "after": "過應該就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，語脈為跌價後利空影響減弱"}
 {"start": 1084.02, "pos": 196, "before": "以像最近", "from": "臺大店", "to": "台達電", "after": "或者說，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺大店→台達電"}
+{"start": 1084.02, "pos": 8, "before": "這邊考察", "from": "微增", "to": "為真", "after": "，就是說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
 {"start": 1114.02, "pos": 0, "before": "", "from": "廣", "to": "光", "after": "寶出來講", "source": "llm:qwen/qwen3.8-27b", "note": "廣寶→光寶 (company)"}
 {"start": 1171.54, "pos": 61, "before": "或者說在", "from": "BRAKON", "to": "Broadcom", "after": "這裡，大", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; BRAKON這→Broadcom這"}
 {"start": 1241.84, "pos": 30, "before": "邊掌握了", "from": "零化銀", "to": "磷化銦", "after": "基板，算", "source": "qwen:qwen/qwen3.8-27b", "note": "零化銀→磷化銦"}
 {"start": 1261.5, "pos": 19, "before": "就卡你的", "from": "零化銀", "to": "磷化銦", "after": "或是有的", "source": "qwen:qwen/qwen3.8-27b", "note": "零化銀→磷化銦"}
 {"start": 1410.6, "pos": 0, "before": "", "from": "所以可能等到他們自己的廠商，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1438.8, "pos": 5, "before": "再來最近", "from": "Parentier", "to": "Palantir", "after": "也開了一", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
+{"start": 1499.72, "pos": 4, "before": "我們比較", "from": "常常", "to": "像是雜食", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「我們比較像是雜食」，現行逐字稿漏掉「像是雜食」，語意上呼應後文台股只追電子股題材的對比。"}
 {"start": 1510.76, "pos": 7, "before": "最近看到", "from": "Paymentier", "to": "Palantir", "after": "直接整個", "source": "qwen:qwen/qwen3.8-27b", "note": "Paymentier→Palantir"}
 {"start": 1647.72, "pos": 6, "before": "可能像是", "from": "Parentier", "to": "Palantir", "after": "或是像C", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; 是Parentier→是Palantir"}
 {"start": 1672.64, "pos": 4, "before": "那所以像", "from": "Parentier", "to": "Palantir", "after": "這個財報", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; 像Parentier→像Palantir"}
 {"start": 1737.62, "pos": 5, "before": "我覺得像", "from": "Parentier", "to": "Palantir", "after": "就是扮演", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; 像Parentier→像Palantir"}
 {"start": 1767.26, "pos": 7, "before": "會覺得像", "from": "Parentier", "to": "Palantir", "after": "這份財報", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; 像Parentier→像Palantir"}
+{"start": 1812.68, "pos": 7, "before": "月被殺到", "from": "", "to": "他媽", "after": "一個暈頭", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回髒話與漏字「開始」"}
+{"start": 1812.68, "pos": 13, "before": "一個暈頭", "from": "", "to": "開始", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回髒話與漏字「開始」"}
 {"start": 2397.32, "pos": 4, "before": "就是說在", "from": "臺", "to": "台", "after": "積開了一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2441.24, "pos": 3, "before": "所以當", "from": "臺", "to": "台", "after": "積一開始", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2535.08, "pos": 11, "before": "到的各數", "from": "", "to": "據", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「各數」漏字，對照聽寫明確為「各數據」；且下一段開頭「數據或是說…」也呼應此處應有完整「數據」一詞。"}
 {"start": 2627.77, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號10分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2807.93, "pos": 12, "before": "了我一則", "from": "FRED", "to": "Threads", "after": "文，", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}

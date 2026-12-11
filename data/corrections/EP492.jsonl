@@ -27,10 +27,12 @@
 {"start": 1245.92, "pos": 12, "before": "PT或是", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1247.96, "pos": 2, "before": "或是", "from": "Proplexity", "to": "Perplexity", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Proplexity→Perplexity"}
 {"start": 1319.2, "pos": 7, "before": "之後就是", "from": "隻", "to": "只", "after": "買得到5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1468.4, "pos": 7, "before": "注意就是", "from": "面", "to": "目前", "after": "在記憶體", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"面在\"為誤聽，對照聽寫明確為\"目前在\"，語意上\"目前在記憶體產業\"才通順。"}
 {"start": 1486.52, "pos": 1, "before": "那", "from": "43", "to": "DDR4 跟 DDR3", "after": "或是說N", "source": "llm:qwen/qwen3.8-27b", "note": "43→DDR4 跟 DDR3 (term)"}
 {"start": 1569.02, "pos": 10, "before": "會多一個", "from": "PIMIC", "to": "PMIC", "after": ",", "source": "git:bc19257"}
 {"start": 1570.4, "pos": 2, "before": "所以", "from": "PIMIC", "to": "PMIC", "after": "可能就是", "source": "git:bc19257"}
 {"start": 1572.18, "pos": 4, "before": "就是這個", "from": "PowerManager IC", "to": "PMIC", "after": "就是一個", "source": "git:bc19257"}
+{"start": 1698.1, "pos": 14, "before": "是對的，", "from": "", "to": "至少我們現在用事後論回頭看就是這個選擇是對的，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句，BRZ吻合"}
 {"start": 1718.1, "pos": 12, "before": "enol", "from": "的一個", "to": " ", "after": "飛線，", "source": "git:bc19257"}
 {"start": 1876.82, "pos": 3, "before": "他說陳", "from": "靜才", "to": "進財", "after": "要還錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 1879.6, "pos": 1, "before": "陳", "from": "靜才", "to": "進財", "after": "快還錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
@@ -38,5 +40,7 @@
 {"start": 2263.98, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大用肌肉", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2356.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號9月2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2381.6, "pos": 5, "before": "想問每次", "from": "挨", "to": "癌", "after": "大Q&A", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2477.88, "pos": 19, "before": "是那種像", "from": "要", "to": "一來我", "after": "就會有一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「像一來我就會」，現行逐字稿「像要就會」明顯聽錯"}
 {"start": 2507.44, "pos": 0, "before": "", "from": "或是說有很多的變動，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 2659.91, "pos": 0, "before": "", "from": "完全把他", "to": "把你們把它", "after": "幹走，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "完全→把你們，BRZ吻合"}
 {"start": 2787.51, "pos": 13, "before": "在隔壁的", "from": "頂颱風", "to": "鼎泰豐", "after": "外帶的袋", "source": "qwen:qwen/qwen3.8-27b", "note": "頂颱風→鼎泰豐"}

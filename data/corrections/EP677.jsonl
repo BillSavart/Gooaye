@@ -1,3 +1,4 @@
+{"start": 523.92, "pos": 12, "before": "會越來越", "from": "多", "to": "好了", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「越來越好了」，現行逐字稿漏了「好了」且誤將句尾截斷。"}
 {"start": 688.93, "pos": 4, "before": "那可是像", "from": "公", "to": "功", "after": "率元件的", "source": "qwen:qwen/qwen3.8-27b", "note": "公率元件→功率元件"}
 {"start": 699.23, "pos": 4, "before": "所以就算", "from": "公", "to": "功", "after": "率元件可", "source": "qwen:qwen/qwen3.8-27b", "note": "公率元件→功率元件"}
 {"start": 766.69, "pos": 10, "before": "sla、", "from": "Parentier", "to": "Palantir", "after": "或是加密", "source": "git:d43172a"}
@@ -18,14 +19,28 @@
 {"start": 1336.7, "pos": 21, "before": "像中國的", "from": "聖紅", "to": "勝宏科技", "after": "是有持續", "source": "git:d43172a"}
 {"start": 1342.12, "pos": 17, "before": "是會搭配", "from": "VR", "to": "Vera", "after": " Rub", "source": "git:d43172a"}
 {"start": 1348.9, "pos": 39, "before": "ra會到", "from": "飛嗎", "to": "Feynman", "after": "", "source": "git:d43172a"}
+{"start": 1359.74, "pos": 0, "before": "", "from": "鹽", "to": "言", "after": "調或是一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鹽調」為聽錯，語境為產業消息/言調，對照聽寫亦為「言調」。"}
 {"start": 1408.32, "pos": 23, "before": "HBM啊", "from": "SoulCam", "to": "SOCAMM", "after": "", "source": "git:d43172a"}
+{"start": 1492.36, "pos": 9, "before": "竟還是做", "from": "原", "to": "言", "after": "調的啦所", "source": "dual_asr:breeze25+qwen4+pass2", "note": "僅改原調→言調"}
 {"start": 1558.0, "pos": 7, "before": "erK在", "from": "飛門", "to": "Feynman", "after": "搞不好我", "source": "git:d43172a"}
 {"start": 1564.6, "pos": 42, "before": "他還會在", "from": "飛門", "to": "Feynman", "after": "登場那我", "source": "git:d43172a"}
 {"start": 1580.3, "pos": 28, "before": "者說什麼", "from": "poing", "to": "pull-in", "after": "什麼的", "source": "llm:qwen/qwen3.8-27b", "note": "poing→pull-in (term)"}
+{"start": 1678.76, "pos": 2, "before": "所以", "from": "就在", "to": "舉例來", "after": "說像我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「所以舉例來說」，現行逐字稿漏聽「舉例」。"}
+{"start": 1685.52, "pos": 18, "before": "放大資金", "from": "他", "to": "那", "after": "可能就功", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→那，補嘛"}
+{"start": 1685.52, "pos": 24, "before": "能就功率", "from": "", "to": "嘛", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→那，補嘛"}
+{"start": 1689.02, "pos": 7, "before": "元件的話", "from": "加", "to": "現在", "after": "蠻多進入", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「加」應為「現在」；「修整」在股市技術分析語境下應為「修正」。"}
+{"start": 1689.02, "pos": 14, "before": "多進入修", "from": "整", "to": "正", "after": "至少還在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「加」應為「現在」；「修整」在股市技術分析語境下應為「修正」。"}
+{"start": 1693.82, "pos": 0, "before": "", "from": "假如", "to": "簡單", "after": "說我在A", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「簡單說我在 AI」，現行逐字稿「假如說」應為「簡單說」，「AIO」應為「AI」。"}
+{"start": 1693.82, "pos": 5, "before": "單說我在", "from": "AIO", "to": "AI", "after": "我這麼多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「簡單說我在 AI」，現行逐字稿「假如說」應為「簡單說」，「AIO」應為「AI」。"}
 {"start": 1791.56, "pos": 37, "before": "是已經在", "from": "封", "to": "風", "after": "控了他們", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 1889.44, "pos": 0, "before": "", "from": "大錢", "to": "放大前", "after": "的族群然", "source": "dual_asr:breeze25+qwen4+pass2", "note": "十幾→十日、心→新"}
+{"start": 1889.44, "pos": 17, "before": "五日跟十", "from": "幾", "to": "日以", "after": "上的族群", "source": "dual_asr:breeze25+qwen4+pass2", "note": "十幾→十日、心→新"}
+{"start": 1889.44, "pos": 31, "before": "都持續攻", "from": "心", "to": "新", "after": "高的話我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "十幾→十日、心→新"}
 {"start": 1918.7, "pos": 1, "before": "嗨", "from": "夢工", "to": "孟恭", "after": "大家", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1933.2, "pos": 6, "before": "各位想被", "from": "夢工", "to": "孟恭", "after": "起卡缸的", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 1946.2, "pos": 2, "before": "下面", "from": "為realin", "to": "一位 real lean", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文[1924.12]有「下面為哀真實獵人」，此處結構相同應為「下面一位 real lean」。現行稿「下面為realin」漏聽了「一位」且 realin 拼錯"}
 {"start": 1947.52, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大您好大", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2100.2, "pos": 8, "before": "知道這樣", "from": "川普專", "to": "算不算", "after": "留言成功", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認原音為「算不算留言成功了」，現行逐字稿漏聽。"}
 {"start": 2123.78, "pos": 2, "before": "那做", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2282.78, "pos": 33, "before": "家講說烏", "from": "鴉", "to": "俄", "after": "戰爭啊那", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 2307.86, "pos": 0, "before": "", "from": "40", "to": "4", "after": "歲左右吧", "source": "git:d43172a"}
@@ -35,8 +50,10 @@
 {"start": 2428.99, "pos": 16, "before": "個都在說", "from": "治", "to": "資", "after": "安全部要", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
 {"start": 2432.75, "pos": 19, "before": "手上是有", "from": "Cross track", "to": "CrowdStrike", "after": "", "source": "git:d43172a"}
 {"start": 2438.85, "pos": 13, "before": "去看這些", "from": "治", "to": "資", "after": "安股全部", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
+{"start": 2449.61, "pos": 11, "before": "是對市場", "from": "", "to": "才不是一定是對的市場他媽", "after": "超常犯錯", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字與髒話"}
 {"start": 2469.95, "pos": 12, "before": "講說這些", "from": "治", "to": "資", "after": "安要去死", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
 {"start": 2469.95, "pos": 26, "before": "面下這些", "from": "治", "to": "資", "after": "安全部都", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
+{"start": 2475.99, "pos": 40, "before": "節目一直", "from": "", "to": "以", "after": "來的概念", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「以」，對照聽寫明確為「一直以來的概念」。"}
 {"start": 2487.83, "pos": 15, "before": "啦難怪你", "from": "BP", "to": "BB", "after": " Rat", "source": "git:d43172a"}
 {"start": 2536.73, "pos": 29, "before": "來跑進去", "from": "CPU", "to": "CPO", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2540.09, "pos": 3, "before": "那現在", "from": "CPU", "to": "CPO", "after": "我覺得都", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -44,3 +61,8 @@
 {"start": 2548.55, "pos": 0, "before": "", "from": "CrossTry", "to": "CrowdStrike", "after": "跟Clo", "source": "git:d43172a"}
 {"start": 2552.61, "pos": 23, "before": "上的話那", "from": "CPU", "to": "CPO", "after": "開始軟掉", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2561.67, "pos": 26, "before": "因為前面", "from": "CPU", "to": "CPO", "after": "搭車搭到", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 2695.43, "pos": 21, "before": "的地方跟", "from": "你", "to": "人家", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為「不會到奇怪的地方跟人家交流」，Breeze 亦聽為「跟人家」。"}
+{"start": 2895.5, "pos": 8, "before": "天雖然我", "from": "家", "to": "現在", "after": "盡量也不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我家」明顯是「我現在」的誤聽，對照聽寫與語意皆為「我現在盡量也不去找」。"}
+{"start": 2897.7, "pos": 7, "before": "掉的聊天", "from": "有", "to": "因為我", "after": "發現說我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有發現說」漏聽了「因為我」，對照聽寫為「因為我發現說」。"}
+{"start": 2897.7, "pos": 33, "before": "受不了我", "from": "", "to": "家受不了我", "after": "有家庭要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「我家受不了」，且「什麼的」應為「或什麼的」。"}
+{"start": 2897.7, "pos": 43, "before": "家庭要顧", "from": "", "to": "或", "after": "什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「我家受不了」，且「什麼的」應為「或什麼的」。"}

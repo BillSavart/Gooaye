@@ -1,18 +1,32 @@
+{"start": 321.21, "pos": 1, "before": "好", "from": "酷", "to": " cool ", "after": "的東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "來賓為中英夾雜語境，對照聽寫亦標記為 cool；「好酷」是同音听錯。"}
+{"start": 392.69, "pos": 0, "before": "", "from": "企業", "to": "氣候", "after": "的預判什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「氣候的預判」，且後文 Enterprise 樓層展示與 NVIDIA 相關內容吻合，「企業」明顯為誤聽。"}
 {"start": 403.67, "pos": 6, "before": "伺服器的", "from": "RAC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 405.15, "pos": 13, "before": "網路的報", "from": "道", "to": "導", "after": "裡面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 480.05, "pos": 7, "before": "看到這個", "from": "開盤", "to": "Kyber", "after": "", "source": "git:a4277a0"}
 {"start": 503.85, "pos": 0, "before": "", "from": "CyberRacks", "to": "Kyber Racks", "after": "的話", "source": "git:a4277a0"}
+{"start": 603.58, "pos": 3, "before": "那個正", "from": "膠", "to": "交", "after": "結構是還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "證交錯，應為正交"}
+{"start": 623.4, "pos": 8, "before": "稱為是正", "from": "膠", "to": "交", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "正膠→正交(orthogonal)"}
 {"start": 642.3, "pos": 4, "before": "就是那個", "from": "Overplast跟Flywire", "to": "Overpass 與 Flyover", "after": "", "source": "git:a4277a0"}
 {"start": 700.42, "pos": 4, "before": "應該是生", "from": "意的", "to": "益", "after": "", "source": "git:a4277a0"}
 {"start": 701.22, "pos": 2, "before": "然後", "from": "惡工", "to": "二供", "after": "可能是R", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 778.92, "pos": 6, "before": "在做IC", "from": "甲", "to": "載", "after": "板的廠商", "source": "git:a4277a0"}
+{"start": 790.98, "pos": 2, "before": "這個", "from": "Rex", "to": "racks", "after": "如果最後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出 racks 為伺服器機櫃，Rex 為誤聽"}
+{"start": 829.5, "pos": 20, "before": "ise ", "from": "Rex", "to": "Racks", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Rex → Racks，對照聽寫與詞彙提示均確認為 racks（伺服器機櫃）"}
 {"start": 869.4, "pos": 9, "before": "新的這個", "from": "Cyber Rex", "to": "Kyber Rack", "after": "裡面", "source": "git:a4277a0"}
 {"start": 873.22, "pos": 1, "before": "在", "from": "Computery", "to": "Compute tray", "after": "", "source": "git:a4277a0"}
+{"start": 874.08, "pos": 10, "before": "的那一塊", "from": "Mid-Plan", "to": "Midplane", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Kyber Rack 機箱中的中板術語為 Midplane，兩份 ASR 皆誤聽。"}
 {"start": 882.26, "pos": 1, "before": "那", "from": "Enfino", "to": "Amphenol", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enfino→Amphenol"}
+{"start": 892.64, "pos": 16, "before": "ry的主", "from": "廠", "to": "場", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「主廠」應為「主場」，對照聽寫一致且語意正確。"}
 {"start": 1199.12, "pos": 12, "before": "一個比較", "from": "sullow", "to": "subtle", "after": "", "source": "git:a4277a0"}
 {"start": 1307.81, "pos": 8, "before": "果說可以", "from": "未扣的", "to": "餵 code ", "after": "給他", "source": "git:a4277a0"}
 {"start": 1652.94, "pos": 6, "before": "他最新的", "from": "Cloud的", "to": "Claude ", "after": "模型又出", "source": "git:a4277a0"}
 {"start": 1812.3, "pos": 3, "before": "你去問", "from": "Grak", "to": "Grok", "after": "或是問G", "source": "git:a4277a0"}
+{"start": 1985.18, "pos": 5, "before": "啦 那這", "from": "幾個", "to": "集的", "after": "問題", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為讀者提問環節，Breeze 聽寫為「這集的問題」，語意更吻合。"}
+{"start": 2014.06, "pos": 7, "before": "用川普的", "from": "雲袍", "to": "語音炮", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「雲袍」為「語音炮」之誤聽，對照聽寫明確為「川普的語音炮」"}
+{"start": 2028.11, "pos": 1, "before": "大", "from": "圓", "to": "原則", "after": "就是千萬", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大圓」為「大原則」的誤聽，對照聽寫明確為「大原則」。"}
+{"start": 2030.31, "pos": 10, "before": "的一個大", "from": "圓", "to": "原則", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「大圓」應為「大原則」。"}
+{"start": 2053.03, "pos": 10, "before": "住這個大", "from": "圓", "to": "原則", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已出現「大圓」亦為誤聽，對照聽寫兩處均為「大原則」。"}
+{"start": 2054.29, "pos": 11, "before": "顯著的下", "from": "來", "to": "降", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「下降」，語意更完整且語音吻合。"}
 {"start": 2098.81, "pos": 1, "before": "玩", "from": "胎子棋", "to": "台指期", "after": "算是指數", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子棋→台指期"}
 {"start": 2106.13, "pos": 4, "before": "我之前玩", "from": "胎子棋", "to": "台指期", "after": "都是", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子棋→台指期"}
 {"start": 2111.35, "pos": 2, "before": "也把", "from": "賬", "to": "帳", "after": "戶的錢都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -33,8 +47,12 @@
 {"start": 2292.04, "pos": 4, "before": "然後看到", "from": "元", "to": "遠", "after": "月期貨的", "source": "git:a4277a0"}
 {"start": 2313.62, "pos": 9, "before": "像最近的", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2390.28, "pos": 4, "before": "要給人家", "from": "督賣", "to": "堵麥", "after": "的", "source": "llm:qwen/qwen3.8-27b", "note": "督賣→堵麥 (term)"}
+{"start": 2581.3, "pos": 0, "before": "", "from": "製作", "to": "就是說", "after": "那個平衡", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「製作」與上下文語意不符，對照聽寫為「就是說」，且語境在談如何拿捏 discipline 的平衡。"}
+{"start": 2644.12, "pos": 1, "before": "收", "from": "價", "to": "假的", "after": "那個悶感", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「收價」為誤聽，前後文談當兵收假返家的感受，對照聽寫確認為「收假的」。"}
 {"start": 2737.66, "pos": 0, "before": "", "from": "Endor", "to": "Andor", "after": "", "source": "git:a4277a0"}
 {"start": 2739.54, "pos": 0, "before": "", "from": "Endor", "to": "Andor", "after": "是不是", "source": "git:a4277a0"}
 {"start": 2769.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得留", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2774.9, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2851.08, "pos": 2, "before": "對了", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2966.33, "pos": 0, "before": "", "from": "實在", "to": "只是她", "after": "是可愛動", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「實在是」為「只是她是」的語音誤聽，上下文語意及對照聽寫均可確認。"}
+{"start": 3049.12, "pos": 2, "before": "所以", "from": "", "to": "所謂的", "after": "小羔羊真", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「所謂的小羔羊」，現行逐字稿漏聽「所謂」。"}

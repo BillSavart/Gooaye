@@ -7,19 +7,26 @@
 {"start": 89.86, "pos": 9, "before": "款很讚的", "from": "補溫", "to": "捕蚊", "after": "燈，我們", "source": "git:d43172a"}
 {"start": 279.32, "pos": 0, "before": "", "from": "赫姆斯", "to": "荷姆茲", "after": "海峽與伊", "source": "git:d43172a"}
 {"start": 314.64, "pos": 3, "before": "或像是", "from": "T.L. Vaughn", "to": "Theo Von", "after": "在他們的", "source": "git:d43172a"}
+{"start": 344.38, "pos": 8, "before": "可能就會", "from": "一", "to": "貽", "after": "笑大方，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「貽笑大方」為固定成語，兩個 ASR 模型一致確認。"}
+{"start": 349.38, "pos": 25, "before": "你不知道", "from": "", "to": "就 bigger picture ", "after": "為什麼我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze-ASR 明確聽出「bigger picture」，現行逐字稿漏聽；前後文語意吻合。"}
 {"start": 420.34, "pos": 33, "before": "啊或什麼", "from": "呼吸", "to": "胡塞", "after": "組織之類", "source": "git:d43172a"}
 {"start": 544.0, "pos": 25, "before": "也相信烏", "from": "鴉", "to": "俄", "after": "戰爭不會", "source": "git:d43172a"}
 {"start": 549.82, "pos": 18, "before": "有猜對烏", "from": "鴉", "to": "俄", "after": "戰爭打不", "source": "git:d43172a"}
+{"start": 620.86, "pos": 25, "before": "一些標的", "from": "那算了", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那算了」為幻覺插入，對照聽寫此處無此語句，且與後文[631.40]「但我自己還是會去看這個股票的型態」銜接時語意不通。刪除後語句完整：「把注意力放在CPU相關"}
 {"start": 645.78, "pos": 0, "before": "", "from": "佳", "to": "嘉", "after": "澤他就是", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 772.06, "pos": 9, "before": "今天走到", "from": "Gentic", "to": "Agentic", "after": " AI去", "source": "qwen:qwen/qwen3.8-27b", "note": "Gentic AI→Agentic"}
 {"start": 806.7, "pos": 21, "before": "論或是說", "from": "Gentic", "to": "Agentic", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Gentic AI→Agentic"}
+{"start": 829.48, "pos": 8, "before": "階段我們", "from": "", "to": "不", "after": "確定未來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「不」字，且語意上「不確定未來可能翻轉」才合理。"}
 {"start": 851.48, "pos": 7, "before": "來是什麼", "from": "ESSD", "to": "eSSD", "after": "", "source": "git:d43172a"}
 {"start": 853.1, "pos": 5, "before": "果沒想到", "from": "CSSD", "to": "cSSD", "after": "可能在某", "source": "git:d43172a"}
 {"start": 853.1, "pos": 30, "before": "後是超越", "from": "ESSD", "to": "eSSD", "after": "", "source": "git:d43172a"}
+{"start": 928.56, "pos": 24, "before": "就是你看", "from": "", "to": "得", "after": "太早", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口吃微調，僅補「得」字"}
 {"start": 1018.42, "pos": 30, "before": "DGX ", "from": "Robin", "to": "Rubin", "after": " NVL", "source": "git:d43172a"}
 {"start": 1018.42, "pos": 40, "before": "NVL8", "from": "", "to": " ", "after": "的", "source": "git:d43172a"}
 {"start": 1023.14, "pos": 0, "before": "", "from": "HOSCPU", "to": "Host CPU", "after": "上面的是", "source": "git:d43172a"}
+{"start": 1065.38, "pos": 21, "before": "過去可能", "from": "機器", "to": "基期", "after": "很低就狗", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語音同音，上下文為股票基期低，非「機器」"}
 {"start": 1101.23, "pos": 16, "before": "面也就是", "from": "Hyperscalary", "to": "Hyperscalers", "after": "", "source": "git:d43172a"}
+{"start": 1128.65, "pos": 42, "before": "慮的一個", "from": "加碼", "to": "重點", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文語意為「估值不是考量的重點，先以題材佈局」，對照聽寫亦為「重點」。"}
 {"start": 1205.25, "pos": 32, "before": "邊有兩家", "from": "旅場", "to": "鋁廠", "after": "被炸到了", "source": "git:d43172a"}
 {"start": 1213.43, "pos": 8, "before": "們注意到", "from": "旅", "to": "鋁", "after": "價開始去", "source": "git:d43172a"}
 {"start": 1213.43, "pos": 23, "before": "個新高那", "from": "旅", "to": "鋁", "after": "價的一個", "source": "git:d43172a"}
@@ -37,6 +44,8 @@
 {"start": 1621.43, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "有被取過", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1627.18, "pos": 27, "before": "笑那請問", "from": "AIDA", "to": "癌大", "after": "如果是你", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1745.42, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號用周杰", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1944.92, "pos": 16, "before": "理解就是", "from": "師比獸", "to": "施比受", "after": "更有福你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「施比受更有福」，ASR 誤聽為「師比獸」。"}
+{"start": 2106.8, "pos": 32, "before": "他在炫富", "from": "就", "to": "結果", "after": "那也不是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「結果那也不是」，語意上「結果」承接前句轉折更合理。"}
 {"start": 2203.35, "pos": 6, "before": "節目就是", "from": "古來", "to": "股癌", "after": "認證的邊", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2232.31, "pos": 12, "before": "只想聽聽", "from": "AIDA", "to": "癌大", "after": "提點這種", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2240.77, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號以下M", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -44,9 +53,15 @@
 {"start": 2546.71, "pos": 3, "before": "那想聽", "from": "來", "to": "癌", "after": "大家用當", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2546.71, "pos": 23, "before": "故事舉例", "from": "掛", "to": "括", "after": "號單純選", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2565.49, "pos": 3, "before": "那想聽", "from": "來", "to": "癌", "after": "大家完整", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2595.98, "pos": 9, "before": "是用這個", "from": "MVL", "to": "MRVL", "after": "的一個方", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論 Marvell 後段相關，MVL 為 MRVL（Marvell ticker）的誤聽。"}
 {"start": 2628.26, "pos": 6, "before": "知道你的", "from": "Dongo", "to": "Dongle", "after": "可能是用", "source": "git:d43172a"}
+{"start": 2712.84, "pos": 31, "before": "家不知道", "from": "撞", "to": "賺", "after": "個灰頭土", "source": "dual_asr:breeze25+qwen4+pass2", "note": "鏈→臉且動詞有誤"}
+{"start": 2712.84, "pos": 36, "before": "個灰頭土", "from": "鏈", "to": "臉", "after": "之類的像", "source": "dual_asr:breeze25+qwen4+pass2", "note": "鏈→臉且動詞有誤"}
 {"start": 2720.38, "pos": 0, "before": "", "from": "瓶蓋", "to": "蘋概", "after": "鼓的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 2720.38, "pos": 2, "before": "蘋概", "from": "鼓", "to": "股", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概; 蘋概鼓→蘋概股"}
 {"start": 2741.42, "pos": 3, "before": "亂買法", "from": "輪", "to": "人", "after": "亂買", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 2769.42, "pos": 0, "before": "", "from": "感愛你喔現在", "to": "趕快留", "after": "在我自己", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「趕快留在」，現行逐字稿「感愛你喔現在」明顯誤聽，語意上回答錢包位置應為「留」在口袋。"}
+{"start": 2797.98, "pos": 20, "before": "那另外推", "from": "格", "to": "個", "after": "香香的p", "source": "dual_asr:breeze25+qwen4+pass2", "note": "僅修推格→推個"}
 {"start": 2863.08, "pos": 6, "before": "或是說像", "from": "Marvel", "to": "Marvell", "after": "的後段那", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2961.22, "pos": 4, "before": "是假的我", "from": "就", "to": "覺得", "after": "簡單很多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「覺得」，對照聽寫明確含此二字"}
 {"start": 2981.3, "pos": 0, "before": "", "from": "卡山卓者", "to": "Cassandra", "after": "我就注意", "source": "git:d43172a"}

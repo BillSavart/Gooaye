@@ -10,6 +10,7 @@
 {"start": 889.98, "pos": 0, "before": "", "from": "Flectronic", "to": "Flextronics", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Flectronic→Flextronics"}
 {"start": 904.22, "pos": 8, "before": "能是一些", "from": "OSET", "to": "OSAT ", "after": "廠", "source": "git:a4277a0"}
 {"start": 906.04, "pos": 4, "before": "因為這些", "from": "OSET", "to": "OSAT ", "after": "廠也是台", "source": "git:a4277a0"}
+{"start": 975.2, "pos": 8, "before": "國自己的", "from": "Celestic", "to": "Celestica", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名 Celestica 拼寫錯誤，少了尾音 a；對照聽寫與上下文均指向同一間美國伺服器代工廠 Celestica。"}
 {"start": 1125.34, "pos": 9, "before": "一大堆的", "from": "尊傑", "to": "撙節", "after": "", "source": "git:a4277a0"}
 {"start": 1128.2, "pos": 2, "before": "那個", "from": "Dodge", "to": "DOGE", "after": " Dep", "source": "git:a4277a0"}
 {"start": 1341.35, "pos": 2, "before": "那個", "from": "金", "to": "晶", "after": "片要磕1", "source": "qwen:qwen/qwen3.8-27b", "note": "金片→晶片"}
@@ -29,6 +30,7 @@
 {"start": 2054.68, "pos": 2, "before": "當時", "from": "愛", "to": "癌", "after": "大與麗莎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2068.12, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大喜歡哪", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2257.66, "pos": 6, "before": "有看到網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2328.26, "pos": 1, "before": "你", "from": "Selling man", "to": " sell in May and", "after": " go ", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「sell in May and go away」是常見股市諺語，後文也提到 go away，現行逐字稿明顯聽錯。"}
 {"start": 2620.62, "pos": 8, "before": "晚的軟體", "from": "骨", "to": "股", "after": "一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "軟體骨→軟體股"}
 {"start": 2666.39, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "股價這幾", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 2703.75, "pos": 1, "before": "那", "from": "臺", "to": "台", "after": "積倒是例", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

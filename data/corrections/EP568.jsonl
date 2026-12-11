@@ -9,8 +9,10 @@
 {"start": 305.09, "pos": 5, "before": "子有財沒", "from": "褲", "to": "庫", "after": "，", "source": "git:a4277a0"}
 {"start": 318.87, "pos": 5, "before": "是這個有", "from": "褲", "to": "庫", "after": "沒財嘛，", "source": "git:a4277a0"}
 {"start": 321.41, "pos": 5, "before": "是有財沒", "from": "褲", "to": "庫", "after": "嘛，", "source": "git:a4277a0"}
+{"start": 456.53, "pos": 6, "before": "這種人，", "from": "", "to": "你覺得他媽的可以給出你什麼樣的人生建議，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「就是這種人」與「你花一堆時間在滑 threads」之間有完整一句「你覺得他媽的可以給出你什麼樣的人生建議」，現行逐字稿明顯漏聽此句。前後文語意連貫："}
 {"start": 459.21, "pos": 7, "before": "時間在滑", "from": "fretz", "to": "Threads", "after": ",", "source": "git:a4277a0"}
 {"start": 651.61, "pos": 3, "before": "就像是", "from": "Jerry", "to": "Jordan", "after": " Pet", "source": "review", "note": "tier1b: Jordan Peterson"}
+{"start": 696.72, "pos": 13, "before": "是會去掰", "from": "繞", "to": "撈", "after": "的人，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「掰繞」為誤聽，對照聽寫確認為「掰撈」（台語，意為編造、拗理由），符合上下文語意。"}
 {"start": 709.64, "pos": 9, "before": "想要去做", "from": "臺子", "to": "台指", "after": "期，", "source": "git:a4277a0"}
 {"start": 712.42, "pos": 7, "before": "想要去做", "from": "臺子", "to": "台指", "after": "期，", "source": "git:a4277a0"}
 {"start": 715.46, "pos": 6, "before": "什麼要做", "from": "臺子", "to": "台指", "after": "期呢？", "source": "git:a4277a0"}
@@ -24,6 +26,9 @@
 {"start": 1791.52, "pos": 3, "before": "那個劍", "from": "心", "to": "星", "after": "不是上P", "source": "git:a4277a0"}
 {"start": 1804.78, "pos": 3, "before": "那還有", "from": "Astrobar", "to": "Astro Bot", "after": ",", "source": "git:a4277a0"}
 {"start": 1805.56, "pos": 0, "before": "", "from": "Astrobar", "to": "Astro Bot", "after": "是一個喝", "source": "git:a4277a0"}
+{"start": 1905.96, "pos": 3, "before": "這個要", "from": "讓部隊", "to": "用那種部對", "after": "的聲音，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「部隊」語意不通，對照聽寫為「部對」（模仿對），且 1905.96–1910.64 約 5 秒空白的感嘆詞「一喔一喔一喔一喔」被漏聽。"}
+{"start": 1905.96, "pos": 12, "before": "的聲音，", "from": "", "to": "一喔一喔一喔一喔，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「部隊」語意不通，對照聽寫為「部對」（模仿對），且 1905.96–1910.64 約 5 秒空白的感嘆詞「一喔一喔一喔一喔」被漏聽。"}
+{"start": 2075.18, "pos": 5, "before": "果能夠協", "from": "調一下", "to": "助", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "協調改協助合語境"}
 {"start": 2227.34, "pos": 8, "before": "大聲播放", "from": "古來", "to": "股癌", "after": "EP56", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2233.18, "pos": 2, "before": "請問", "from": "矮", "to": "癌", "after": "大我該怎", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2289.58, "pos": 11, "before": "我早日在", "from": "風", "to": "楓", "after": "之谷懷舊", "source": "git:a4277a0"}
@@ -44,3 +49,4 @@
 {"start": 2810.1, "pos": 2, "before": "愛你", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2895.8, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號共用胎", "source": "git:a4277a0"}
 {"start": 2903.86, "pos": 2, "before": "高層", "from": "刺蝕", "to": "次時", "after": "，", "source": "git:a4277a0"}
+{"start": 3070.66, "pos": 0, "before": "", "from": "所以", "to": "可是", "after": "多的是，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為轉折（可是），非因果（所以）；對照聽寫明確為「可是」。"}

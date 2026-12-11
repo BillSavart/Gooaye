@@ -25,8 +25,13 @@
 {"start": 1137.96, "pos": 5, "before": "是因為在", "from": "Brotcon", "to": "Broadcom", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
 {"start": 1141.64, "pos": 2, "before": "因為", "from": "Brotcon", "to": "Broadcom", "after": "這次特別", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
 {"start": 1152.26, "pos": 5, "before": "麼講就是", "from": "Brotcon", "to": "Broadcom", "after": "的高層都", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
+{"start": 1276.78, "pos": 5, "before": "多的一個", "from": "Cos", "to": "CoWoS", "after": "產能，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "本集主題涉及 CoWoS 先進封裝產能，現行稿「Cos」為聽錯漏字，應還原為已校對詞庫中的 CoWoS。"}
+{"start": 1298.94, "pos": 10, "before": "願意再去", "from": "Cos S", "to": "CoWoS-S", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論 CoWoS 先進封裝，「Cos S」為 CoWoS-S（CoWoS 第一代封装技術）的誤聽還原。"}
 {"start": 1373.32, "pos": 9, "before": "應該就是", "from": "BRAKON", "to": "Broadcom", "after": "去跟Go", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; 就是BRAKON→就是Broadcom; 是BRAKON→是Broadcom"}
 {"start": 1376.58, "pos": 4, "before": "然後賣給", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1379.26, "pos": 13, "before": "會賣整個", "from": "reg", "to": "rack", "after": "的sol", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語音為 rack（機架），Whisper 誤聽為 reg。上下文討論的是整機櫃方案 sold as a rack solution。"}
+{"start": 1382.28, "pos": 7, "before": "會賣整個", "from": "reg", "to": "rack", "after": "的sol", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，reg → rack。"}
+{"start": 1384.8, "pos": 5, "before": "當然在後", "from": "段", "to": "端", "after": "的代工廠", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語音為「後端」，Whisper 誤聽為「後段」。"}
 {"start": 1439.86, "pos": 7, "before": "己就是猜", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1443.1, "pos": 6, "before": "覺得就是", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1444.04, "pos": 4, "before": "那如果是", "from": "Enthropic", "to": "Anthropic", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
@@ -49,11 +54,15 @@
 {"start": 2004.06, "pos": 7, "before": "時間線的", "from": "古埃", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2011.22, "pos": 2, "before": "以前", "from": "愛", "to": "癌", "after": "大遊戲時", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2022.32, "pos": 3, "before": "可以聽", "from": "愛", "to": "癌", "after": "大更多關", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2343.49, "pos": 1, "before": "你", "from": "", "to": "搞不好就是少跑了一兩個景點之類的所以", "after": "整體算下", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有漏句「你搞不好就是少跑了一兩個景點之类的所以」，現行逐字稿直接跳過至「你整體算下來」，與後文語意銜接（多花車費換取不用搬東西的輕鬆）完全吻"}
 {"start": 2360.91, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2379.57, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大可以給", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2385.85, "pos": 1, "before": "祝", "from": "海", "to": "癌", "after": "大一家一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2760.06, "pos": 2, "before": "下面", "from": "一位，", "to": "會", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「下面會為什麼這兩個留言重複了」，現行逐字稿誤判為「下面一位」與後文[2764.23]形成幻覺重複。原音應為「下面會」接續後文「為什麼這兩個留言重"}
 {"start": 2773.85, "pos": 9, "before": "的語音報", "from": "道", "to": "導", "after": "說，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2791.21, "pos": 3, "before": "知道用", "from": "臺子旗", "to": "台指期", "after": "轉倉的做", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 2900.52, "pos": 0, "before": "", "from": "", "to": "我覺得比較變態，", "after": "那我們祝", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 2900.52, "pos": 12, "before": "那我們祝", "from": "他", "to": "她", "after": "生日快樂", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 2907.82, "pos": 7, "before": "考為什麼", "from": "愛", "to": "癌", "after": "大可以在", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2911.3, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大分享很", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2916.4, "pos": 6, "before": "聽到一集", "from": "愛", "to": "癌", "after": "大有提到", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

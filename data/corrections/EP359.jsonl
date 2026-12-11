@@ -1,5 +1,7 @@
 {"start": 0.0, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 33.7, "pos": 5, "before": "入補骨脂", "from": "分", "to": "酚", "after": "，有A醇", "source": "git:bc19257"}
+{"start": 199.45, "pos": 23, "before": "真的覺得", "from": "每查", "to": "沒差", "after": "這也不是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「每查」→「沒差」、「隱私作用」→「隱私或什麼的」，對照聽寫與上下文語意完全吻合。"}
+{"start": 199.45, "pos": 33, "before": "什麼隱私", "from": "作用", "to": "或什麼的", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「每查」→「沒差」、「隱私作用」→「隱私或什麼的」，對照聽寫與上下文語意完全吻合。"}
 {"start": 298.02, "pos": 24, "before": "講說什麼", "from": "受", "to": "獸", "after": "控嘛", "source": "git:bc19257"}
 {"start": 337.95, "pos": 7, "before": "點在研究", "from": "受", "to": "獸", "after": "控的東西", "source": "git:bc19257"}
 {"start": 460.98, "pos": 2, "before": "那些", "from": "受", "to": "獸", "after": "控相關的", "source": "git:bc19257"}
@@ -7,6 +9,8 @@
 {"start": 551.13, "pos": 18, "before": "盤會到萬", "from": "期", "to": "七", "after": "", "source": "git:bc19257"}
 {"start": 555.95, "pos": 4, "before": "現在身邊", "from": "某", "to": "猛", "after": "男朋友也", "source": "git:bc19257"}
 {"start": 555.95, "pos": 17, "before": "得會到萬", "from": "期", "to": "七", "after": "，其實大", "source": "git:bc19257"}
+{"start": 560.89, "pos": 6, "before": "大盤在萬", "from": "期", "to": "七", "after": "，那年初", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「萬期」應為「萬七」。"}
+{"start": 590.95, "pos": 0, "before": "", "from": "接下", "to": "舉例", "after": "來說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「舉例來說」，語意銜接更合理（引出貿易戰的例子），且語音相近。"}
 {"start": 887.03, "pos": 23, "before": "國這邊整", "from": "芯", "to": "新", "after": "機市場非", "source": "git:bc19257"}
 {"start": 917.03, "pos": 29, "before": "接去換整", "from": "芯", "to": "新", "after": "機，所以", "source": "git:bc19257"}
 {"start": 1017.35, "pos": 1, "before": "那", "from": "端", "to": "短影", "after": "音下單的", "source": "review", "note": "tier1b: short video"}
@@ -15,7 +19,9 @@
 {"start": 1159.64, "pos": 10, "before": "得小米的", "from": "Fantom", "to": " momentum", "after": "是最好的", "source": "git:bc19257"}
 {"start": 1211.04, "pos": 24, "before": "多人應該", "from": "時隨之", "to": "食髓知", "after": "味", "source": "git:bc19257"}
 {"start": 1413.68, "pos": 0, "before": "", "from": "錠毛", "to": "定錨", "after": "的效應，", "source": "qwen:qwen/qwen3.8-27b", "note": "錠毛→定錨"}
+{"start": 1427.46, "pos": 0, "before": "", "from": "他已", "to": "我曾", "after": "經買過這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為第一人稱敘述自己以前買過的便宜價格，「他已經」明顯聽錯，應為「我曾經」。"}
 {"start": 1497.94, "pos": 3, "before": "煞氣A", "from": "夢攻", "to": "孟恭", "after": "我老公，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢攻→孟恭"}
+{"start": 1617.04, "pos": 39, "before": "抓著蟑螂", "from": "虛", "to": "鬚", "after": "亂甩的狠", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為抓著蟑螂的鬚來甩，「虛」為同音誤字，應為「鬚」。對照聽寫亦為「鬚亂甩」。"}
 {"start": 1743.48, "pos": 19, "before": "錢就丟到", "from": "Parentier", "to": "Palantir", "after": "，然後也", "source": "git:bc19257"}
 {"start": 1743.48, "pos": 2, "before": "我的", "from": "揮打", "to": "輝達", "after": "暴漲，當", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1757.82, "pos": 26, "before": "是一些法", "from": "輪", "to": "人", "after": "圈的朋友", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
@@ -29,6 +35,7 @@
 {"start": 2135.5, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "我老大感", "source": "git:bc19257"}
 {"start": 2135.5, "pos": 7, "before": "老大感謝", "from": "AIDA", "to": "癌大", "after": "", "source": "git:bc19257"}
 {"start": 2159.2, "pos": 17, "before": "業，想問", "from": "AIDA", "to": "癌大", "after": "這種投資", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2191.99, "pos": 1, "before": "刮", "from": "翼", "to": "腋", "after": "毛啊，或", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論體毛處理，「腋毛」為正確用詞；Whisper 同音誤聽為「翼毛」。對照聽寫亦為「腋毛」。"}
 {"start": 2222.15, "pos": 5, "before": "有供應鏈", "from": "AGE", "to": "Edge", "after": "的人做美", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 2289.36, "pos": 0, "before": "", "from": "韓錫", "to": "含息", "after": "報酬", "source": "git:bc19257"}
 {"start": 2356.68, "pos": 5, "before": "上市或是", "from": "新", "to": "興", "after": "櫃的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
@@ -37,9 +44,14 @@
 {"start": 2426.18, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2449.54, "pos": 29, "before": "久，還蒙", "from": "挨", "to": "癌", "after": "大開市", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2455.6, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大操作順", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2479.54, "pos": 12, "before": "來說就是", "from": "寒", "to": "含", "after": "息的報酬", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「寒息」為同音誤聽，語境為債券ETF的「含息報酬」（total return including interest），對照聽寫「韓息」亦為 hán xī 同音異"}
 {"start": 2573.18, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "除了可樂", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2657.81, "pos": 9, "before": "拜託選我", "from": "愛", "to": "癌", "after": "大您好我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2667.45, "pos": 18, "before": "愛聽希望", "from": "愛", "to": "癌", "after": "大可以", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2684.17, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2761.13, "pos": 28, "before": "是兩位數", "from": "付", "to": "負", "after": "報酬的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「不甘心」「認賠出清」，語意應為兩位數『負』報酬，非『付』報酬。"}
 {"start": 2783.39, "pos": 1, "before": "下", "from": "關", "to": "灌", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "下關→下灌 (term)"}
 {"start": 2799.95, "pos": 10, "before": "釋懷還請", "from": "挨", "to": "癌", "after": "大指點", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2840.44, "pos": 11, "before": "難的我持", "from": "想起", "to": "相反意見", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我持想起」明顯聽錯，對照聽寫為「我持相反意見」，語意完全吻合。"}
+{"start": 2843.5, "pos": 33, "before": "人家拿去", "from": "延伸", "to": "衍生", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「延伸」應為「衍生」，對照聽寫一致，語意更精確。"}
+{"start": 2847.28, "pos": 3, "before": "反正你", "from": "講得中的話講得都三流啦", "to": "說的都是對我說的都錯", "after": "我講我自", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿明顯聽錯，對照聽寫「你說的都是对我说的都错」語意通順且與前後文一致。"}

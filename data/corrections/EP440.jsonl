@@ -1,9 +1,14 @@
 {"start": 194.46, "pos": 14, "before": "東西叫做", "from": "Turniti", "to": "Terme di", "after": " Sat", "source": "review", "note": "tier1c: Terme di Saturnia Italy"}
+{"start": 231.34, "pos": 10, "before": "rbnb", "from": ",", "to": "，發現", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「發現」，對照聽寫與下一段「就變新世界」文意吻合。"}
+{"start": 517.57, "pos": 16, "before": "真的到超", "from": "生", "to": "深", "after": "，然後會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文『交情也不是說真的到超生』語意不通，應為『超深』"}
 {"start": 668.21, "pos": 16, "before": "近在那個", "from": "FREZ", "to": "Threads", "after": "上面就看", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面"}
 {"start": 672.29, "pos": 28, "before": "了一個對", "from": "賬", "to": "帳", "after": "單，就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 688.31, "pos": 15, "before": "上低能兒", "from": "子", "to": "真的", "after": "很多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原音為「低能兒真的很多」，現行誤聽為「低能兒子很多」。"}
 {"start": 923.35, "pos": 1, "before": "就", "from": "新", "to": "欣", "after": "興景碩跟", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興"}
 {"start": 951.73, "pos": 7, "before": "場健康的", "from": "K格", "to": "CAGR", "after": "又可以被", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 1002.25, "pos": 43, "before": "可能在法", "from": "術", "to": "說", "after": "會裡面看", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 1014.09, "pos": 26, "before": "家都不要", "from": "支持", "to": "這隻", "after": "股票，瘋", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不要支持股票」語意不通，對照聽寫為「不要這隻股票了」，上下文是衝上去的股票被拋售，語意完全吻合。"}
+{"start": 1014.09, "pos": 30, "before": "這隻股票", "from": "", "to": "了", "after": "，瘋狂賣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不要支持股票」語意不通，對照聽寫為「不要這隻股票了」，上下文是衝上去的股票被拋售，語意完全吻合。"}
 {"start": 1042.21, "pos": 4, "before": "最近的信", "from": "華", "to": "驊", "after": "其實就是", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1166.09, "pos": 9, "before": "幾顆一個", "from": "RAC", "to": "Rack", "after": "，然後現", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 1166.09, "pos": 28, "before": "幾顆一個", "from": "RAC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
@@ -16,13 +21,24 @@
 {"start": 1486.79, "pos": 34, "before": "又是採用", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1498.01, "pos": 17, "before": "片去生產", "from": "Cowas", "to": "CoWoS", "after": "，一樣的", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1498.01, "pos": 12, "before": "是幫微軟", "from": "頭", "to": "投", "after": "片去生產", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS; 頭片→投片"}
+{"start": 1513.71, "pos": 38, "before": "聊到那個", "from": "Riotto", "to": "Rialto", "after": " Bri", "source": "dual_asr:breeze25+qwen4+pass2", "note": "威尼斯橋樑名稱為 Rialto Bridge，兩份聽寫一致確認。"}
+{"start": 1525.45, "pos": 4, "before": "就像這個", "from": "Riotto", "to": "Rialto", "after": " Bri", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，第二處拼錯。"}
 {"start": 1532.31, "pos": 0, "before": "", "from": "EC2G", "to": "1C2G", "after": "的", "source": "llm:qwen/qwen3.8-27b", "note": "EC2G→1C2G (term)"}
+{"start": 1627.72, "pos": 0, "before": "", "from": "最", "to": "諸位安", "after": "安我不是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「最安」→「諸位安安」與後文[1635.76]主委會投票給誰及對照聽寫一致；「主委穿越」應為「諸位穿越」（此處語境是問候聽眾而非主委自己）"}
+{"start": 1627.72, "pos": 15, "before": "I，相信", "from": "主委", "to": "諸位", "after": "穿越過去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「最安」→「諸位安安」與後文[1635.76]主委會投票給誰及對照聽寫一致；「主委穿越」應為「諸位穿越」（此處語境是問候聽眾而非主委自己）"}
+{"start": 1632.36, "pos": 0, "before": "", "from": "癌症", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺；後文[1632.90]已有「母親永和芳老師2月15號生日快樂」，此處「癌症」為誤聽殘留"}
 {"start": 1632.9, "pos": 0, "before": "", "from": "五分", "to": "", "after": "母親永和", "source": "git:bc19257"}
+{"start": 1670.94, "pos": 0, "before": "", "from": "八鍋潑阿", "to": "背骨仔", "after": "還是八鍋", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文討論台語罵人話「背骨仔／背狗仔」，此處為同一詞的重複問句，現行逐字稿明顯聽錯。"}
+{"start": 1670.94, "pos": 5, "before": "骨仔還是", "from": "八鍋潑阿", "to": "背狗仔", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文討論台語罵人話「背骨仔／背狗仔」，此處為同一詞的重複問句，現行逐字稿明顯聽錯。"}
+{"start": 1672.9, "pos": 33, "before": "但聽說是", "from": "八鍋潑阿", "to": "背骨仔", "after": "才是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "八鍋潑阿改背骨仔，保留原句"}
+{"start": 1679.0, "pos": 5, "before": "的，不是", "from": "八鍋", "to": "狗仔", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「不是不會顧（狗仔）」，語意為確認正確說法是背骨仔、不是背狗仔。"}
 {"start": 2091.69, "pos": 12, "before": "了，感謝", "from": "AIDA", "to": "癌大", "after": "每週分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2091.69, "pos": 24, "before": "內容，藉", "from": "AIDA", "to": "癌大", "after": "金口祝3", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2108.95, "pos": 14, "before": "書之外，", "from": "AIDA", "to": "癌大", "after": "有後悔的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
+{"start": 2112.91, "pos": 0, "before": "", "from": "主", "to": "足", "after": "以影響人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「足以」，「關好」不確定"}
 {"start": 2115.51, "pos": 3, "before": "那二，", "from": "AIDA", "to": "癌大", "after": "有什麼人", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2122.23, "pos": 40, "before": "像幹他的", "from": "賬", "to": "帳", "after": "戶", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2461.72, "pos": 26, "before": "再回全職", "from": "文", "to": "問", "after": "，因為真", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「回答全職相關的問題」，非「全職文章」。對照聽寫亦為「全職問」，且後文提到「不想回」呼應的是回答問題。"}
 {"start": 2482.68, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大有用付", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2482.68, "pos": 28, "before": "？那請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2492.38, "pos": 8, "before": "Lisa", "from": "挨", "to": "癌", "after": "大諾亞全", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -31,6 +47,7 @@
 {"start": 2644.55, "pos": 21, "before": "大對於宏", "from": "傑", "to": "捷", "after": "科股價超", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
 {"start": 2644.55, "pos": 16, "before": "，想知道", "from": "愛", "to": "癌", "after": "大對於宏", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科; 愛大→癌大"}
 {"start": 2650.14, "pos": 0, "before": "", "from": "文貌", "to": "穩懋", "after": "的分析或", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌的→穩懋的"}
+{"start": 2688.97, "pos": 0, "before": "", "from": "就像", "to": "舉例來", "after": "說什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ一致，語意更合理"}
 {"start": 2700.47, "pos": 14, "before": "再講說宏", "from": "傑", "to": "捷", "after": "科", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
 {"start": 2702.91, "pos": 1, "before": "跟", "from": "文貌", "to": "穩懋", "after": "，其實我", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科; 文貌→穩懋; 文貌，→穩懋，"}
 {"start": 2702.91, "pos": 39, "before": "說就是宏", "from": "傑", "to": "捷", "after": "科吃到了", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科; 文貌→穩懋; 文貌，→穩懋，"}
@@ -38,3 +55,5 @@
 {"start": 2713.15, "pos": 4, "before": "狀況是比", "from": "文貌", "to": "穩懋", "after": "好一點，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2713.15, "pos": 16, "before": "還是相信", "from": "文貌", "to": "穩懋", "after": "在後面是", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 2790.23, "pos": 5, "before": "望有幸請", "from": "挨", "to": "癌", "after": "大來嘗鮮", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2833.09, "pos": 0, "before": "", "from": "", "to": "雖然看起來好像跟", "after": "HBM有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「雖然看起來好像跟」及「一點」，對照聽寫清楚包含這些詞語，補回後語意完整：「他講那個VHM嘛，雖然看起來好像跟HBM有一點像」。"}
+{"start": 2833.09, "pos": 12, "before": "HBM有", "from": "", "to": "一", "after": "點像，概", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「雖然看起來好像跟」及「一點」，對照聽寫清楚包含這些詞語，補回後語意完整：「他講那個VHM嘛，雖然看起來好像跟HBM有一點像」。"}

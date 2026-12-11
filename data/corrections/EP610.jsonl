@@ -13,19 +13,25 @@
 {"start": 549.34, "pos": 15, "before": "講得出來", "from": "COWAS", "to": "CoWoS", "after": "發生什麼", "source": "git:d43172a"}
 {"start": 566.4, "pos": 26, "before": "do啊，", "from": "SteraLabs", "to": "Astera Labs", "after": ",", "source": "git:d43172a"}
 {"start": 665.84, "pos": 14, "before": "ve或是", "from": "Navius", "to": "Nebius", "after": ",", "source": "git:d43172a"}
+{"start": 879.42, "pos": 3, "before": "那大部", "from": "分", "to": "位", "after": "買回來的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大部分」應為「大部位」（大倉位），交易術語，對照聽寫明確為「大部位」。"}
 {"start": 1018.0, "pos": 12, "before": "最近那個", "from": "生威", "to": "森崴", "after": "能源的事", "source": "git:d43172a"}
 {"start": 1134.46, "pos": 5, "before": "能是矽晶", "from": "園", "to": "圓", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "矽晶園→矽晶圓"}
+{"start": 1261.56, "pos": 0, "before": "", "from": "", "to": "他們也其實有相關的一些散熱的 solution，", "after": "它是類似", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示在「MCL 的一個規劃」與「它是類似於像是 MCL」之間有「他們也其實有相關的一些散熱的 solution」這句話，現行逐字稿漏掉了。"}
 {"start": 1264.26, "pos": 10, "before": "ing ", "from": "Coal", "to": "Cold", "after": " Pla", "source": "git:d43172a"}
 {"start": 1312.16, "pos": 4, "before": "還是用 ", "from": "Coal", "to": "Cold", "after": " Pla", "source": "git:d43172a"}
 {"start": 1363.48, "pos": 5, "before": "後有一天", "from": "偽", "to": "緯", "after": "創自己是", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1565.72, "pos": 2, "before": "想請", "from": "來", "to": "癌", "after": "大家從科", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1625.1, "pos": 10, "before": "這個夢想", "from": "都", "to": "可不", "after": "可以，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「夢想可不可以」，語意上是在問能不能買這個夢想（投資方向），「都可以」語意不通。"}
 {"start": 1858.42, "pos": 1, "before": "最", "from": "愛", "to": "癌", "after": "大家以及", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1870.76, "pos": 0, "before": "", "from": "Arca5566", "to": "阿卡5566", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "留言者帳號名，Breeze 聽寫為「阿卡5566」，Whisper 誤拼為 Arca。"}
+{"start": 1872.12, "pos": 0, "before": "", "from": "Arca56", "to": "阿卡56", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，帳號名應為「阿卡56」。"}
 {"start": 2074.74, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2163.6, "pos": 10, "before": "M觀點的", "from": "Mula", "to": "Miula", "after": "就很不錯", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula; 的Mula→的Miula; 點的Mula→點的Miula"}
 {"start": 2171.08, "pos": 5, "before": "是台股的", "from": "Polson", "to": "Paulson", "after": ",", "source": "git:d43172a"}
 {"start": 2172.48, "pos": 4, "before": "也就是定", "from": "毛", "to": "錨", "after": "的，", "source": "git:d43172a"}
 {"start": 2384.28, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "派來的敦", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2401.22, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號女兒，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2460.28, "pos": 9, "before": "定比你低", "from": "優", "to": "喔", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「低優」為誤聽，對照聽寫與上下文語意均為語助詞「低喔」。"}
 {"start": 2574.76, "pos": 5, "before": "那時候李", "from": "一", "to": "毅", "after": "誠跟我講", "source": "qwen:qwen/qwen3.8-27b", "note": "一誠→毅誠"}
 {"start": 2644.44, "pos": 16, "before": "貝女兒的", "from": "角質架", "to": "腳趾甲", "after": "，", "source": "git:d43172a"}
 {"start": 2751.06, "pos": 5, "before": "聯跟華邦", "from": "店", "to": "電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "華邦店→華邦電"}
@@ -39,6 +45,7 @@
 {"start": 2925.93, "pos": 1, "before": "一", "from": "拳", "to": "詮", "after": "最近在噴", "source": "qwen:qwen/qwen3.8-27b", "note": "一拳→一詮"}
 {"start": 2931.89, "pos": 3, "before": "其實一", "from": "拳", "to": "詮", "after": "有蠻多題", "source": "qwen:qwen/qwen3.8-27b", "note": "一拳→一詮"}
 {"start": 2946.05, "pos": 0, "before": "", "from": "Gentech", "to": "Jentech", "after": "在做什麼", "source": "git:d43172a"}
+{"start": 2970.64, "pos": 0, "before": "", "from": "其實", "to": "我跟我爸溝通分析", "after": "他怎樣也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「我跟我爸溝通分析」，與上下文（爸爸不聽膝蓋開刀→倔強遺傳）語意吻合；現行稿的「其實」明顯誤聽。"}
 {"start": 2979.42, "pos": 4, "before": "這個真的", "from": "Nangang", "to": "硬頸", "after": ",", "source": "git:d43172a"}
 {"start": 2980.74, "pos": 7, "before": "客家話講", "from": "Nangang", "to": "硬頸", "after": ",", "source": "git:d43172a"}
 {"start": 2988.82, "pos": 7, "before": "媽媽不是", "from": "Nangang", "to": "硬頸", "after": ",", "source": "git:d43172a"}

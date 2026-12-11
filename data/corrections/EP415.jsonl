@@ -1,4 +1,7 @@
+{"start": 556.34, "pos": 14, "before": "還是不準", "from": "的", "to": "了", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不準的」語意不完整，對照聽寫為「不準了」，且與後文「就會變這樣」銜接更通順。"}
 {"start": 625.82, "pos": 4, "before": "就是偏法", "from": "輪", "to": "人", "after": "白賽這一", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
+{"start": 896.86, "pos": 5, "before": "是去賭說", "from": "Fed", "to": "fat", "after": " tai", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Fed tail」為聽錯，原音應為 fat tail（肥尾），是金融統計術語，與上下文一致。"}
+{"start": 1005.18, "pos": 0, "before": "", "from": "就", "to": "然後看這個策略適不", "after": "適合你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「然後看這個策略適不適合你」，現行逐字稿漏掉前半且把疑問句誤記為肯定句。"}
 {"start": 1110.46, "pos": 7, "before": "他盤中拉", "from": "40", "to": "4", "after": "%", "source": "llm:qwen/qwen3.8-27b", "note": "拉40%→拉4% (number)"}
 {"start": 1120.26, "pos": 7, "before": "換到隔日", "from": "重建", "to": "沖", "after": "來接手", "source": "git:bc19257"}
 {"start": 1147.2, "pos": 13, "before": "去做一個", "from": "封孔", "to": "風控", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "封孔→風控"}
@@ -7,8 +10,11 @@
 {"start": 1309.8, "pos": 10, "before": "把他鎖住", "from": "所長庭", "to": "鎖漲停", "after": "", "source": "git:bc19257"}
 {"start": 1435.38, "pos": 1, "before": "鎖", "from": "掌亭", "to": "漲停", "after": "的又進來", "source": "git:bc19257"}
 {"start": 1564.48, "pos": 5, "before": "一定就是", "from": "蛤蜊蟲", "to": "隔日沖", "after": "", "source": "git:bc19257"}
+{"start": 1863.1, "pos": 5, "before": "己拿手在", "from": "手", "to": "行的東西", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「在手」為「在行的東西」誤聽，補回漏字"}
 {"start": 1911.26, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以幫", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1917.1, "pos": 4, "before": "愛您也愛", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1985.92, "pos": 4, "before": "你一定會", "from": "哀悼", "to": "挨刀", "after": "這件事情", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「哀悼」語意不通，對照聽寫為「挨刀」（被砍、被攻擊），與「拋頭露面」的上下文完全吻合。"}
+{"start": 2000.22, "pos": 1, "before": "講", "from": "的那一天也", "to": "難聽點", "after": "真的是這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那一天」與上下文語意不通，對照聽寫明確為「難聽點」，且「講難聽點真的是這樣」語意完整。"}
 {"start": 2120.48, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2121.54, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大得第一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2125.8, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的回應", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -18,6 +24,8 @@
 {"start": 2143.84, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大用酸民", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2176.13, "pos": 0, "before": "", "from": "金星客", "to": "晶心科", "after": "有什麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "金星客→晶心科"}
 {"start": 2204.95, "pos": 2, "before": "其實", "from": "金星客", "to": "晶心科", "after": "最大的一", "source": "git:bc19257"}
+{"start": 2410.47, "pos": 1, "before": "我", "from": "早以前", "to": "知道有些人", "after": "會講說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我知道有些人會講說」，語音差距大且後文提到Joker等例子，現行稿明顯聽錯。"}
+{"start": 2509.07, "pos": 3, "before": "現在我", "from": "爸爸他們", "to": "不知道有沒有", "after": "少年隊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與前後文確認原音為「現在我不知道有沒有少年隊」，現行逐字稿「我爸爸他們」明顯誤聽。"}
 {"start": 2617.8, "pos": 1, "before": "請", "from": "海", "to": "癌", "after": "大做個公", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2632.2, "pos": 1, "before": "請", "from": "海", "to": "癌", "after": "大用溫柔", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2709.76, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

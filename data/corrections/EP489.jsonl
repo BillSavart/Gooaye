@@ -3,7 +3,9 @@
 {"start": 83.04, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "全系列洗", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 96.26, "pos": 12, "before": "網購買，", "from": "國外", "to": "股癌", "after": "粉絲限定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 96.26, "pos": 5, "before": "喜至森歐", "from": "里昂", "to": "黎漾", "after": "官網購買", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 233.7, "pos": 1, "before": "我", "from": "曾經", "to": "只能夠", "after": "說就是這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我只能夠說」，語音更吻合；上下文為回應聽眾覺得他變了的質疑，用「我只能夠說」語氣更合理。"}
 {"start": 422.08, "pos": 3, "before": "那個大", "from": "胃肌肉膜", "to": "衛·吉爾摩", "after": "都已經七", "source": "git:bc19257"}
+{"start": 777.58, "pos": 7, "before": "就變成那", "from": "樣", "to": "個惡龍", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認原音為「然後你就變成那個惡龍」，現行逐字稿漏聽了「那個惡龍」。"}
 {"start": 807.88, "pos": 4, "before": "那這個金", "from": "高坡", "to": "阿波羅", "after": "也蠻屌的", "source": "git:bc19257"}
 {"start": 810.02, "pos": 5, "before": "也是看報", "from": "道", "to": "導", "after": "才知道說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1137.54, "pos": 6, "before": "就問你像", "from": "Pedro Singer", "to": "Pat Gelsinger", "after": "跟你講說", "source": "git:bc19257"}
@@ -14,6 +16,7 @@
 {"start": 1327.38, "pos": 29, "before": "四十倍的", "from": "4P", "to": "Forward P/E", "after": "以上，", "source": "git:bc19257"}
 {"start": 1362.86, "pos": 9, "before": "en2的", "from": "A-Core", "to": "8-Core", "after": " CPU", "source": "git:bc19257"}
 {"start": 1365.24, "pos": 12, "before": "iola", "from": "", "to": " APU", "after": "的一個N", "source": "git:bc19257"}
+{"start": 1495.98, "pos": 3, "before": "他買的", "from": "股市", "to": "故事", "after": "是什麼，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「他買的故事是什麼」，語意更合理"}
 {"start": 1854.87, "pos": 11, "before": "別人在玩", "from": "火", "to": "活", "after": "俠傳，", "source": "git:bc19257"}
 {"start": 1859.83, "pos": 2, "before": "第三", "from": "箱", "to": "香", "after": "跟夏侯蘭", "source": "git:bc19257"}
 {"start": 1866.89, "pos": 7, "before": "我在夏侯", "from": "縣", "to": "線", "after": "的某個劇", "source": "git:bc19257"}
@@ -22,6 +25,7 @@
 {"start": 2124.28, "pos": 2, "before": "祝福", "from": "艾", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2131.52, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2139.58, "pos": 4, "before": "但是希望", "from": "艾", "to": "癌", "after": "大用溫暖", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2322.74, "pos": 4, "before": "搞不好有", "from": "時候", "to": "朝一日", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「搞不好有朝一日」，語意更貼切：未來有一天像有些人去笑客家人。"}
 {"start": 2435.06, "pos": 5, "before": "如果你的", "from": "Millenia", "to": "瑪蓮妮亞", "after": "公仔活過", "source": "git:bc19257"}
 {"start": 2555.78, "pos": 5, "before": "根本就是", "from": "隻", "to": "只", "after": "想要逃避", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2970.75, "pos": 4, "before": "績效大爆", "from": "色", "to": "射", "after": "，", "source": "review", "note": "tier1b: Gooaye slang"}

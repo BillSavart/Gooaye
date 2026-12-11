@@ -1,15 +1,21 @@
 {"start": 3.0, "pos": 0, "before": "", "from": "贊", "to": "綻", "after": "雅贊助", "source": "git:bc19257"}
 {"start": 3.78, "pos": 4, "before": "冰島馬和", "from": "秋口", "to": "Choco", "after": "有什麼共", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 3.78, "pos": 54, "before": "怕痛、怕", "from": "跪", "to": "貴", "after": "、怕看醫", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽寫為「怕貴」，語境為整牙的顧慮（怕痛、怕貴），「跪」為同音誤聽。"}
+{"start": 13.38, "pos": 53, "before": "可以做到", "from": "軍醫", "to": "均一", "after": "價收費的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽寫為「均一價」，且後文提到只有兩種方案定價（7.2萬輕矯正、12萬全口矯正），正是均一價制。"}
 {"start": 64.16, "pos": 9, "before": "資訊欄的", "from": "骨骸", "to": "股癌", "after": "專屬評估", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 79.08, "pos": 23, "before": "加碼抽馬", "from": "萊摩", "to": "來貘", "after": "聯名富士", "source": "git:bc19257"}
 {"start": 91.56, "pos": 23, "before": "信每天跟", "from": "秋口", "to": "Choco", "after": "一樣快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 195.88, "pos": 5, "before": "主辦方就", "from": "否則嘛，", "to": "佛心", "after": "賣便宜讓", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「否則嘛」為語音辨識錯誤，對照聽寫明確為「佛心」，語意為主辦方佛心賣便宜，前後文一致。"}
+{"start": 195.88, "pos": 10, "before": "心賣便宜", "from": "", "to": "，", "after": "讓大家搶", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「否則嘛」為語音辨識錯誤，對照聽寫明確為「佛心」，語意為主辦方佛心賣便宜，前後文一致。"}
 {"start": 401.99, "pos": 8, "before": "可以看到", "from": "Coplay", "to": "Coldplay", "after": "本人，所", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 411.37, "pos": 0, "before": "", "from": "", "to": "反而", "after": "搖滾區是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「反而」，語意上「反而」強調搖滾區比看臺票還便宜的對比語氣，現行稿漏聽。"}
 {"start": 504.89, "pos": 0, "before": "", "from": "星雲", "to": "辛耘", "after": "是怎麼樣", "source": "git:bc19257"}
 {"start": 506.23, "pos": 3, "before": "那還是", "from": "紅樹", "to": "弘塑", "after": "是怎麼樣", "source": "git:bc19257"}
 {"start": 651.45, "pos": 2, "before": "什麼", "from": "COWAS", "to": "CoWoS", "after": "全部被他", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 652.83, "pos": 3, "before": "你要找", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 662.19, "pos": 10, "before": "搶到可能", "from": "無奈", "to": "5奈米", "after": "以下的產", "source": "git:bc19257"}
 {"start": 699.14, "pos": 0, "before": "", "from": "DIRE HP", "to": "Dell、HPE", "after": "的一個競", "source": "git:bc19257"}
+{"start": 958.81, "pos": 3, "before": "去要求", "from": "Power", "to": "Powell", "after": "去做一些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處語境為 Trump 要求聯準會主席調整貨幣政策，Power 應為 Powell（Jerome Powell）。對照聽寫亦標註為 Powell。"}
 {"start": 1165.33, "pos": 14, "before": "很多碳化", "from": "系", "to": "矽", "after": "的類股，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
 {"start": 1169.07, "pos": 7, "before": "可能碳化", "from": "系", "to": "矽", "after": "的領頭羊", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
 {"start": 1171.51, "pos": 5, "before": "olf,", "from": "Wolfsby", "to": "Wolfspeed", "after": ",", "source": "git:bc19257"}
@@ -17,6 +23,7 @@
 {"start": 1177.67, "pos": 2, "before": "像是", "from": "ONST", "to": "ON、ST", "after": ",", "source": "git:bc19257"}
 {"start": 1196.21, "pos": 2, "before": "那狼", "from": "數", "to": "速", "after": "的話可能", "source": "git:bc19257"}
 {"start": 1206.13, "pos": 8, "before": "這個碳化", "from": "系", "to": "矽", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "碳化系→碳化矽"}
+{"start": 1361.41, "pos": 0, "before": "", "from": "地位rayray8484", "to": "第一位 RayRay 8484", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "地位→第一位誤聽"}
 {"start": 1363.39, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "的AMD", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 他說AIDA→他說癌大; 說AIDA→說癌大"}
 {"start": 1365.29, "pos": 4, "before": "一想請問", "from": "AIDA", "to": "癌大", "after": "在買進一", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1374.83, "pos": 1, "before": "二", "from": "AIDA", "to": "癌大", "after": "在選擇股", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -24,8 +31,11 @@
 {"start": 1511.91, "pos": 12, "before": "算是投資", "from": "文", "to": "聞", "after": "人，", "source": "git:bc19257"}
 {"start": 1577.91, "pos": 3, "before": "感謝您", "from": "揮打", "to": "輝達", "after": "中有回到", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1725.05, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號王好處", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1786.25, "pos": 0, "before": "", "from": "", "to": "那", "after": "可能未來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「AIS」為誤聽，對照聽寫與上下文（工業電腦路口應用）確認原音為「AI 時代」。"}
+{"start": 1786.25, "pos": 6, "before": "能未來在", "from": "AIS", "to": " AI 時代", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「AIS」為誤聽，對照聽寫與上下文（工業電腦路口應用）確認原音為「AI 時代」。"}
 {"start": 1869.79, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的懶覺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1871.61, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2215.62, "pos": 5, "before": "們就要拆", "from": "貨", "to": "夥", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講合作關係的底線與終止，「拆夥」才是正確用詞；「拆貨」為同音誤聽。"}
 {"start": 2247.18, "pos": 8, "before": "們講的最", "from": "獨副", "to": "毒婦", "after": "人心，", "source": "llm:qwen/qwen3.8-27b", "note": "最獨副人心→最毒婦人心 (term)"}
 {"start": 2436.09, "pos": 3, "before": "謝謝祝", "from": "來", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2497.25, "pos": 2, "before": "看起", "from": "來", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

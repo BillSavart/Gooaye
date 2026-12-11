@@ -1,4 +1,5 @@
 {"start": 84.22, "pos": 11, "before": "種一些龍", "from": "蝦", "to": "舌蘭", "after": "跟仙人掌", "source": "git:d43172a"}
+{"start": 219.76, "pos": 6, "before": "我問這個", "from": "", "to": "老師", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有「老師」一詞，現行逐字稿漏聽。"}
 {"start": 364.71, "pos": 1, "before": "是", "from": "達值", "to": "鉭質", "after": "電容", "source": "git:d43172a"}
 {"start": 391.91, "pos": 2, "before": "什麼", "from": "春", "to": "村", "after": "田 佑電", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 391.91, "pos": 8, "before": " 佑電 ", "from": "TTK", "to": "TDK", "after": "", "source": "review", "note": "tier1c: TDK MLCC"}
@@ -9,6 +10,7 @@
 {"start": 591.69, "pos": 4, "before": "強茂 德", "from": "維", "to": "微", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "德維→德微"}
 {"start": 592.69, "pos": 3, "before": "臺瓣 ", "from": "鵬城", "to": "朋程", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
 {"start": 619.07, "pos": 3, "before": "以前是", "from": "菲利普", "to": "飛利浦", "after": "半導體", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 711.21, "pos": 0, "before": "", "from": "", "to": "目前看起來", "after": "就是這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「目前看起來就是這樣子一個狀態」，現行逐字稿漏掉了「目前看起來」。"}
 {"start": 809.55, "pos": 4, "before": "然後或是", "from": "Anselme Vichet", "to": "onsemi、Vishay", "after": "", "source": "review", "note": "tier1c: onsemi & Vishay"}
 {"start": 813.73, "pos": 2, "before": "像德", "from": "維", "to": "微", "after": "就是Di", "source": "qwen:qwen/qwen3.8-27b", "note": "德維→德微"}
 {"start": 817.31, "pos": 3, "before": "或是說", "from": "鵬城", "to": "朋程", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "鵬城→朋程"}
@@ -22,13 +24,22 @@
 {"start": 1415.18, "pos": 4, "before": "所以像是", "from": "Cowas", "to": "CoWoS", "after": "的S", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1443.22, "pos": 0, "before": "", "from": "Cowas", "to": "CoWoS", "after": "這樣的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1470.42, "pos": 2, "before": "這個", "from": "Cowas", "to": "CoWoS", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1520.02, "pos": 0, "before": "", "from": "我們", "to": "什麼", "after": "有哪一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「說什麼有哪一個supplier」，現行漏聽了「什麼」且多了「我們」。"}
 {"start": 1534.62, "pos": 3, "before": "然後跟", "from": "Spiel", "to": "SPIL", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Spiel→SPIL"}
 {"start": 1535.58, "pos": 5, "before": "後或者是", "from": "Amcorn", "to": "Amkor", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Amcorn→Amkor"}
+{"start": 1569.86, "pos": 1, "before": "他", "from": "Interpose加了", "to": "interposer下的", "after": "良率", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論 CoWoS/封裝，「interposer 下的良率」才是正確技術用語；Whisper 將 interposer 聽成 Interpose、下的聽成加"}
 {"start": 1617.92, "pos": 6, "before": "搭配一個", "from": "C-CAP", "to": "SiCap", "after": "", "source": "git:d43172a"}
 {"start": 1621.78, "pos": 6, "before": "會有一個", "from": "C-CAP", "to": "SiCap", "after": "", "source": "git:d43172a"}
+{"start": 1649.34, "pos": 6, "before": "一些相關", "from": "Supply", "to": "supplier", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze明確聽為\"supplier\"，語意上指供應商，\"Supply\"不完整。"}
+{"start": 1709.4, "pos": 1, "before": "跟", "from": "HGC", "to": "HDD", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「HGC」非正確術語，對照聽寫與上下文（NAND、AI Server 儲存）確認原音為 HDD"}
+{"start": 1775.84, "pos": 6, "before": "後面就是", "from": "HPN4", "to": "HBM4", "after": "嘛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論 HBM3E/HBM4 記憶體規格，HPN4 為誤聽。前文 [1773.58] HPN3E 亦應為 HBM3E（不在可修改範圍）。"}
 {"start": 1811.04, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1817.64, "pos": 5, "before": "年初改為", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 1864.36, "pos": 4, "before": "可能都是", "from": "離啦啦", "to": "零零落落", "after": "的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「離啦啦」非正常中文詞彙，對照聽寫為「零零落落」，形容掛單稀少零散，語意完全吻合。"}
+{"start": 1877.68, "pos": 6, "before": "一些衍生", "from": "健康", "to": "性商", "after": "品的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "應為衍生性商品"}
+{"start": 2302.58, "pos": 2, "before": "就上", "from": "機", "to": "集", "after": "才剛聊到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「上機」為同音誤聽，前後文與對照聽寫均為「上集」（指前一集節目）。"}
 {"start": 2634.5, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 2663.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號要我爸", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2688.1, "pos": 8, "before": "們有什麼", "from": "弟友", "to": " deal ", "after": "之類的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「弟友」是英文「deal」被中文語音辨識模型誤聽為同音中文字，對照聽寫明確標註為 deal。"}
 {"start": 2908.04, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號要預約", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2922.38, "pos": 5, "before": "需要考慮", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}

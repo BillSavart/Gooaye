@@ -5,6 +5,7 @@
 {"start": 1555.89, "pos": 1, "before": "說", "from": "王菲", "to": "網飛", "after": "有在砍一", "source": "qwen:qwen/qwen3.8-27b", "note": "王菲→網飛"}
 {"start": 1645.09, "pos": 0, "before": "", "from": "王菲", "to": "網飛", "after": "就是，", "source": "qwen:qwen/qwen3.8-27b", "note": "王菲→網飛"}
 {"start": 1686.33, "pos": 18, "before": "的部位是", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch,→Impinj,; Inpinch→Impinj"}
+{"start": 1689.07, "pos": 11, "before": "FID ", "from": "Tech Chip", "to": "tag chip", "after": "的一個公", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Impinj 是做 RFID tag chip 的公司，「Tech」為聽錯，對照聽寫明確為 tag。"}
 {"start": 1692.13, "pos": 11, "before": "越了恩智", "from": "普", "to": "浦", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "智普→智浦"}
 {"start": 1696.05, "pos": 11, "before": "的什麼元", "from": "泰", "to": "太", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
 {"start": 1700.71, "pos": 5, "before": "實跟這個", "from": "Inpinch", "to": "Impinj", "after": "比他就是", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch→Impinj; 個Inpinch→個Impinj"}
@@ -18,6 +19,7 @@
 {"start": 2411.6, "pos": 2, "before": "他說", "from": "挨大挨", "to": "癌大癌", "after": "大但但大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2413.79, "pos": 1, "before": "那", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2453.01, "pos": 7, "before": "是說這個", "from": "揮打", "to": "輝達", "after": "的庫存太", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 2453.01, "pos": 18, "before": "是編預算", "from": "的", "to": "大部分應該這樣講", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「大部分」且後文[2456.83]直接接「就是記憶體跟這個顯卡呢」語意通順；現行逐字稿漏掉「大部分」，且標點斷句與上下文不符。"}
 {"start": 2468.53, "pos": 2, "before": "只是", "from": "揮打", "to": "輝達", "after": "他沒有對", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 2477.97, "pos": 1, "before": "那", "from": "揮打", "to": "輝達", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 2480.13, "pos": 7, "before": "的Top", "from": "帶", "to": " die", "after": "做出來，", "source": "llm:qwen/qwen3.8-27b", "note": "Top帶→Top die (term)"}
@@ -34,6 +36,9 @@
 {"start": 2575.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號631", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2592.78, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號歐洲有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2771.96, "pos": 1, "before": "得", "from": "骨骸", "to": "股癌", "after": "的患者會", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 2829.36, "pos": 0, "before": "", "from": "老師", "to": "", "after": "之前也留", "source": "dual_asr:breeze25+qwen4+pass2", "note": "老師為幻覺，留→留言"}
+{"start": 2829.36, "pos": 4, "before": "之前也留", "from": "", "to": "言", "after": "過，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "老師為幻覺，留→留言"}
+{"start": 2830.62, "pos": 6, "before": "已經好久", "from": "沒", "to": "我們來", "after": "念一下，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「我們來」，對照聽寫可確認原音。"}
 {"start": 2846.62, "pos": 9, "before": "超超上上", "from": "千", "to": "籤", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "超超上上千→超超上上籤 (term)"}
 {"start": 2955.69, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2971.61, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -16,6 +16,7 @@
 {"start": 1098.92, "pos": 10, "before": "廠就是雙", "from": "紅", "to": "鴻", "after": "的去做這", "source": "git:bc19257"}
 {"start": 1098.92, "pos": 23, "before": "，只是雙", "from": "紅", "to": "鴻", "after": "拿到認真", "source": "git:bc19257"}
 {"start": 1143.02, "pos": 0, "before": "", "from": "靜默式的夜", "to": "浸沒式液", "after": "冷", "source": "git:bc19257"}
+{"start": 1274.84, "pos": 11, "before": "近的民眾", "from": "kidolan", "to": "氣到爛", "after": "，大家告", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「kidolan」為語音辨識錯誤，對照聽寫明確為「氣到爛」（附近的民眾氣到爛），語意通順。"}
 {"start": 1296.16, "pos": 16, "before": "去推這種", "from": "季末式的夜", "to": "浸沒式液", "after": "冷，是因", "source": "git:bc19257"}
 {"start": 1342.76, "pos": 41, "before": "向水冷用", "from": "co-play", "to": "cold plate", "after": "的方式", "source": "git:d43172a"}
 {"start": 1503.06, "pos": 26, "before": "績來看，", "from": "揮打", "to": "輝達", "after": "可能是", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -46,6 +47,7 @@
 {"start": 2365.3, "pos": 2, "before": "一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:bc19257"}
 {"start": 2370.88, "pos": 39, "before": "去做一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2396.24, "pos": 19, "before": "一些小鬼", "from": "谷", "to": "股", "after": "自己買到", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 2403.88, "pos": 29, "before": "，我想說", "from": "", "to": "幹", "after": "老子都沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「我想說幹老子」，現行逐字稿漏掉髒話「幹」。依規則不刪改髒話，應補回。"}
 {"start": 2418.06, "pos": 8, "before": "用很多的", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2418.06, "pos": 23, "before": "op，那", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2425.7, "pos": 21, "before": "容，但是", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
@@ -54,10 +56,12 @@
 {"start": 2492.59, "pos": 26, "before": "謝謝你，", "from": "愛", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2495.79, "pos": 34, "before": "期，感謝", "from": "愛", "to": "癌", "after": "大的節目", "source": "git:bc19257"}
 {"start": 2709.53, "pos": 4, "before": "A波他說", "from": "挨大挨大挨", "to": "癌大癌大癌", "after": "大，可以", "source": "git:bc19257"}
+{"start": 2754.43, "pos": 0, "before": "", "from": "", "to": "是在這個航空股上面，", "after": "但一般", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 2789.21, "pos": 19, "before": "都三流，", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2792.27, "pos": 20, "before": "e，感謝", "from": "AIDA", "to": "癌大", "after": "眾多金句", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2804.09, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "說最近行", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2814.47, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "回覆", "source": "git:bc19257"}
+{"start": 2815.47, "pos": 2, "before": "最後", "from": "來帶", "to": "癌大", "after": "一家平安", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「最後挨大一家平安喜樂」，此處「挨大」即「癌大」（稱呼主持人），現行逐字稿「來帶」為幻覺誤聽。"}
 {"start": 2862.51, "pos": 19, "before": "，想請問", "from": "AIDA", "to": "癌大", "after": "有沒有聽", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2862.51, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "哥哥好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA有→癌大有"}
 {"start": 2874.47, "pos": 5, "before": "部串聯起", "from": "來", "to": "癌", "after": "大家一起", "source": "git:bc19257"}

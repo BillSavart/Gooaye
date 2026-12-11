@@ -1,8 +1,14 @@
+{"start": 163.84, "pos": 63, "before": "就不確定", "from": "我會", "to": "有沒有", "after": "驗過，或", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文語意為「還在驗證階段，不確定有沒有驗過」，對照聽寫亦為「有沒有驗過」，現行逐字稿「我會驗過」明顯誤聽。"}
 {"start": 301.59, "pos": 0, "before": "", "from": "", "to": "大立", "after": "光的量率", "source": "git:bc19257"}
 {"start": 301.59, "pos": 4, "before": "大立光的", "from": "量率的", "to": "良率", "after": "狀況怎麼", "source": "git:bc19257"}
 {"start": 332.44, "pos": 40, "before": "司，就是", "from": "負責", "to": "阜爾", "after": "運通啊，", "source": "git:bc19257"}
 {"start": 346.26, "pos": 0, "before": "", "from": "鎮魚", "to": "振宇", "after": "五金，那", "source": "qwen:qwen/qwen3.8-27b", "note": "鎮魚五金→振宇五金"}
+{"start": 508.3, "pos": 21, "before": "己可以對", "from": "付他", "to": "你自己負責", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「對付他」語意不通且與上下文矛盾；Breeze 清楚聽出「對你自己負責」，呼應前後文「要對自己負責」的主題。"}
+{"start": 645.59, "pos": 5, "before": "然如果是", "from": "存", "to": "純", "after": "現股不會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "暴走→抱著修正"}
+{"start": 645.59, "pos": 12, "before": "不會持續", "from": "暴走", "to": "抱著的話", "after": "的話，不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "暴走→抱著修正"}
+{"start": 679.95, "pos": 5, "before": "DD他的", "from": "joltdown", "to": "那個drawdown", "after": "是拉到四", "source": "dual_asr:breeze25+qwen4+pass2", "note": "joltdown 為誤聽，原文應為「那個 drawdown」，與 MDD（最大回撤）語境一致。"}
 {"start": 734.77, "pos": 25, "before": "了蠻多的", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 758.67, "pos": 6, "before": "的動作，", "from": "然後不然", "to": "包含", "after": "像是ca", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「然後不然」語意不通，對照聽寫為「包含像是」，前後文在列舉市場事件，語意吻合。"}
 {"start": 779.47, "pos": 11, "before": "現一個回", "from": "答", "to": "檔", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 980.99, "pos": 17, "before": "到25以", "from": "上", "to": "下", "after": "，他就直", "source": "llm:qwen/qwen3.8-27b", "note": "以上→以下 (term)"}
 {"start": 1166.13, "pos": 0, "before": "", "from": "Soka", "to": "塑膠", "after": "的那種溜", "source": "git:bc19257"}
@@ -14,8 +20,11 @@
 {"start": 1613.04, "pos": 34, "before": "麼訊號轉", "from": "Longshore", "to": "Long-Short", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 1622.17, "pos": 10, "before": "我算是有", "from": "Longshore", "to": "Long-Short", "after": "，可是我", "source": "qwen:qwen/qwen3.8-27b", "note": "Longshore→Long-Short"}
 {"start": 2052.56, "pos": 13, "before": "就是那個", "from": "依賴哥國父", "to": "伊萊哥", "after": "的一個觀", "source": "git:bc19257"}
+{"start": 2095.98, "pos": 0, "before": "", "from": "A級", "to": "古來第一集", "after": "開頭的聲", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「A級」為「古來」（股癌）的語音誤辨，對照聽寫明確標註「古來第一集」，且詞彙提示指出此為常見誤辨模式。"}
 {"start": 2105.0, "pos": 18, "before": "了，謝謝", "from": "AIDA", "to": "癌大", "after": " EP4", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2185.98, "pos": 6, "before": "好，記得", "from": "均贏", "to": "軍營", "after": "的狗過得", "source": "llm:qwen/qwen3.8-27b", "note": "均贏→軍營 (term)"}
+{"start": 2331.64, "pos": 7, "before": "啊或什麼", "from": "都", "to": "有的", "after": "沒有，記", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口語常說「什麼有的沒有」，現行逐字稿漏聽了中間的「有的」。"}
+{"start": 2331.64, "pos": 31, "before": "這樣跟我", "from": "說", "to": "兒子講", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「跟我說」語意不通，對照聽寫為「跟我兒子講」，前後文在講爸爸跟兒子的對話。"}
 {"start": 2358.0, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2358.0, "pos": 22, "before": "的話題，", "from": "艾", "to": "癌", "after": "大相信輪", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2394.64, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大會希望", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

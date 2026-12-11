@@ -4,28 +4,39 @@
 {"start": 542.47, "pos": 2, "before": "大家", "from": "看久變", "to": "Joeman", "after": "上傳一個", "source": "git:bc19257"}
 {"start": 606.49, "pos": 0, "before": "", "from": "酒麵", "to": "Joeman", "after": "算是用一", "source": "git:bc19257"}
 {"start": 1109.78, "pos": 11, "before": "概念股半", "from": "瓶蓋", "to": "蘋概", "after": "股都在動", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1144.52, "pos": 1, "before": "可", "from": "這邊", "to": "是會", "after": "發現說這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「可是會發現說這些 model 呢」，現行逐字稿「可這邊發現說」明顯誤聽。"}
+{"start": 1144.52, "pos": 13, "before": "odel", "from": "", "to": "呢，", "after": "他們其實", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「可是會發現說這些 model 呢」，現行逐字稿「可這邊發現說」明顯誤聽。"}
 {"start": 1220.11, "pos": 6, "before": "很多這種", "from": "瓶蓋", "to": "蘋概", "after": "股或手機", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
+{"start": 1272.67, "pos": 7, "before": "就是一個", "from": "SPY", "to": "spike", "after": "上去之後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論手機晶片拉貨與擠單，非講ETF SPY；對照聽寫為 spike（尖峰），語意為價格衝高後回落"}
 {"start": 1334.65, "pos": 8, "before": "朋友去法", "from": "術", "to": "說", "after": "會裡面有", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1391.66, "pos": 11, "before": "像是什麼", "from": "PCMB", "to": "PC、MB", "after": "手機MC", "source": "git:bc19257"}
 {"start": 1455.5, "pos": 2, "before": "就是", "from": "Huck", "to": "Hock", "after": "被問到說", "source": "qwen:qwen/qwen3.8-27b", "note": "是Huck→是Hock"}
 {"start": 1642.33, "pos": 13, "before": "維持他的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
+{"start": 1686.89, "pos": 2, "before": "然後", "from": "MOM", "to": "mone", "after": "比較少的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為估值與動能，mone（momentum）比 MOM 更合理"}
 {"start": 1720.41, "pos": 2, "before": "什麼", "from": "K格45", "to": "CAGR45", "after": "%之類，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 1753.33, "pos": 7, "before": "個都要秤", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1753.33, "pos": 6, "before": "每個都要", "from": "秤", "to": "蹭", "after": "輝達，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講公司故意在攤位放NVIDIA partner來「蹭」輝達名氣，非「秤」。對照聽寫亦為「蹭」。"}
+{"start": 1755.39, "pos": 11, "before": "次博通的", "from": "HAK", "to": "Huck", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "CEO名應為Huck Tan"}
 {"start": 1875.21, "pos": 0, "before": "", "from": "Brockhub", "to": "Broadcom", "after": "自己是手", "source": "git:bc19257"}
 {"start": 1883.79, "pos": 6, "before": "在之前的", "from": "Early Scores", "to": "Earnings Call", "after": "也講說，", "source": "git:bc19257"}
 {"start": 1913.45, "pos": 6, "before": "們自己的", "from": "MTI", "to": "MTIA", "after": ",", "source": "git:bc19257"}
 {"start": 1921.31, "pos": 8, "before": "垂直式的", "from": "RAC", "to": "Rack", "after": "的一個架", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 1927.41, "pos": 11, "before": "tem跟", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
+{"start": 1935.37, "pos": 7, "before": "注意到像", "from": "AUKUS", "to": "Orcus", "after": "這樣的一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "微軟 Orcus 是真實存在的垂直式機櫃伺服器平台產品，AUKUS 是英美澳安全協議，語境完全不符。對照聽寫亦標為 Orcus。"}
 {"start": 1937.55, "pos": 3, "before": "垂直式", "from": "RAC", "to": "Rack", "after": "的伺服器", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 1984.87, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "是一個很", "source": "git:bc19257"}
 {"start": 1989.19, "pos": 9, "before": "ASIC", "from": "裝潢", "to": "狀況", "after": "非常好，", "source": "llm:qwen/qwen3.8-27b", "note": "裝潢→狀況 (term)"}
 {"start": 2158.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大樂不樂", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2162.35, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號如電商", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2308.43, "pos": 4, "before": "就是不爽", "from": "表", "to": "不要", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「表」為「不要」的誤聽，對照聽寫與上下文語意完全吻合。"}
+{"start": 2310.65, "pos": 2, "before": "不爽", "from": "表", "to": "不要", "after": "幹，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「表」應為「不要」。"}
 {"start": 2340.65, "pos": 4, "before": "他跟一般", "from": "壽星", "to": "受薪", "after": "的主管階", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪"}
 {"start": 2458.72, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2481.22, "pos": 4, "before": "那最後用", "from": "秋口", "to": "Choco", "after": "的聲音祝", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2484.12, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "有什麼聲", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2484.94, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "就是", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2496.52, "pos": 9, "before": "話一些小", "from": "鬼", "to": "股", "after": "啊，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講台股持股標的，「小股」指小型股票；對照聽寫亦為「小股」。"}
+{"start": 2527.2, "pos": 25, "before": "1%1%", "from": "0%幾", "to": "0.7", "after": "%這樣子", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「0.7%」，現行誤聽為「0%幾%」。"}
 {"start": 2646.6, "pos": 7, "before": "股有一個", "from": "投", "to": "頭", "after": "的公司本", "source": "git:bc19257"}
 {"start": 2740.76, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大念我，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2741.38, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

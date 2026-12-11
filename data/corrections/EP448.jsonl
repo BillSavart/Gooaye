@@ -1,4 +1,5 @@
 {"start": 180.24, "pos": 11, "before": "眾那種水", "from": "安", "to": "岸", "after": "第一排的", "source": "llm:qwen/qwen3.8-27b", "note": "水安→水岸 (term)"}
+{"start": 363.8, "pos": 8, "before": "哪個東西", "from": "tap", "to": "take", "after": " out", "source": "dual_asr:breeze25+qwen4+pass2", "note": "硬體製造流程中 take out（領出/取出）為正確用語；Breeze 聽寫亦為 take out，Whisper 誤聽為 tap out。"}
 {"start": 766.68, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦的單，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 767.78, "pos": 2, "before": "當然", "from": "志", "to": "智", "after": "邦也不是", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 809.4, "pos": 5, "before": "為這東西", "from": "揮打", "to": "輝達", "after": "有些是不", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -19,6 +20,8 @@
 {"start": 1319.34, "pos": 2, "before": "所以", "from": "換肉", "to": "算 ROI ", "after": "不好就是", "source": "git:bc19257"}
 {"start": 1494.6, "pos": 8, "before": "掉了一些", "from": "揮打", "to": "輝達", "after": "的蛋，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1506.04, "pos": 3, "before": "因為在", "from": "揮打", "to": "輝達", "after": "這邊是他", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1637.8, "pos": 8, "before": "一群瘋狗", "from": "的隊伍", "to": "就對了", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「一群瘋狗就對了」，語意通順；「瘋狗的隊伍」明顯誤聽。"}
+{"start": 1890.22, "pos": 4, "before": "從本來在", "from": "Asia", "to": "Azure", "after": "裡面是6", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為微軟AI產品revenue佔比，應指Azure而非Asia。"}
 {"start": 1999.42, "pos": 9, "before": "一直聽到", "from": "谷愛", "to": "股癌", "after": "的節目，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 2011.52, "pos": 2, "before": "感謝", "from": "谷愛", "to": "股癌", "after": "這個節目", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 2183.25, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大優質的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -33,6 +36,7 @@
 {"start": 2532.26, "pos": 4, "before": "那謝謝孟", "from": "宮", "to": "恭", "after": "大佬的分", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
 {"start": 2534.26, "pos": 3, "before": "希望孟", "from": "宮", "to": "恭", "after": "跟聽友們", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2631.1, "pos": 2, "before": "祝福", "from": "秋口", "to": "Choco", "after": "健康，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2698.02, "pos": 0, "before": "", "from": "我心", "to": "有幸", "after": "被唸到，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我心」為「有幸」之誤聽，前後文語意完全吻合。"}
 {"start": 2713.18, "pos": 11, "before": "東賣老搶", "from": "牌修", "to": "排休", "after": "了，", "source": "llm:qwen/qwen3.8-27b", "note": "搶牌修→搶排休 (term)"}
 {"start": 2749.12, "pos": 9, "before": "有時候是", "from": "宣佈有疾", "to": "先不要急", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "宣佈有疾→先不要急 (term)"}
 {"start": 2828.26, "pos": 2, "before": "感謝", "from": "挨大挨", "to": "癌大癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
@@ -41,3 +45,4 @@
 {"start": 2840.14, "pos": 7, "before": "說我的聯", "from": "店", "to": "電", "after": "買了十幾", "source": "qwen:qwen/qwen3.8-27b", "note": "聯店→聯電"}
 {"start": 2852.86, "pos": 3, "before": "太聰明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2853.42, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
+{"start": 2920.2, "pos": 16, "before": "nge ", "from": "Trading", "to": "Traded", "after": " Fun", "source": "dual_asr:breeze25+qwen4+pass2", "note": "ETF全名為 Exchange Traded Fund，非 Exchange Trading Fund。對照聽寫亦為 traded fund。"}

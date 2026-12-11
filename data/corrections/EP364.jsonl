@@ -4,10 +4,14 @@
 {"start": 207.04, "pos": 6, "before": "小哥哥艾", "from": "裡", "to": "理", "after": "", "source": "git:bc19257"}
 {"start": 208.68, "pos": 1, "before": "那", "from": "皮塔哥哥", "to": "Peeta 葛格", "after": "", "source": "git:bc19257"}
 {"start": 225.52, "pos": 1, "before": "那", "from": "皮塔哥哥", "to": "Peeta 葛格", "after": "這場呢", "source": "git:bc19257"}
+{"start": 265.72, "pos": 4, "before": "然後覺得", "from": "上", "to": "幹這場", "after": "比賽真是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認有「幹」字，且「上」為「場」的誤聽。"}
 {"start": 318.22, "pos": 1, "before": "就", "from": "退職", "to": "Toyz", "after": "去打他的", "source": "qwen:qwen/qwen3.8-27b", "note": "退職→Toyz"}
 {"start": 329.88, "pos": 8, "before": "家和萬事", "from": "心", "to": "興", "after": "的一個秘", "source": "qwen:qwen/qwen3.8-27b", "note": "事心→世芯"}
+{"start": 340.08, "pos": 0, "before": "", "from": "大家", "to": "我們待會", "after": "要來排班", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我們待會要來排班啊」，現行逐字稿漏了「我們」、誤將「待會」聽成「大家」，且句尾缺「啊」。"}
+{"start": 340.08, "pos": 8, "before": "要來排班", "from": "", "to": "啊", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我們待會要來排班啊」，現行逐字稿漏了「我們」、誤將「待會」聽成「大家」，且句尾缺「啊」。"}
 {"start": 358.6, "pos": 2, "before": "那個", "from": "Toys", "to": "Toyz", "after": "看起來真", "source": "git:bc19257"}
 {"start": 363.68, "pos": 7, "before": "面跑去吃", "from": "豆", "to": "毒", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "吃豆→吃毒 (term)"}
+{"start": 417.27, "pos": 2, "before": "就看", "from": "起來說", "to": "得出", "after": "來他很秋", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「就看得出來他很秋」，與上下文語意一致"}
 {"start": 426.06, "pos": 7, "before": "過他在網", "from": "絡", "to": "路", "after": "上的一些", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 443.1, "pos": 3, "before": "那反而", "from": "退職", "to": "Toyz", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "退職→Toyz"}
 {"start": 499.08, "pos": 6, "before": "後來他吃", "from": "豆", "to": "毒", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "吃豆→吃毒 (term)"}
@@ -30,12 +34,14 @@
 {"start": 998.5, "pos": 11, "before": "去開一個", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1001.14, "pos": 6, "before": "如果你的", "from": "Fresh", "to": "Threads", "after": "不想用", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
 {"start": 1002.42, "pos": 2, "before": "你把", "from": "Fresh", "to": "Threads", "after": "刪除掉的", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 1013.06, "pos": 0, "before": "", "from": "主客博", "to": "祖克伯", "after": "說這個是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為 Meta/Threads 用戶數，「主客博」應為「祖克伯」（Zuckerberg）之誤聽。"}
 {"start": 1087.6, "pos": 9, "before": "如果去滑", "from": "FRED", "to": "Threads", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}
 {"start": 1139.88, "pos": 2, "before": "那在", "from": "Fresh", "to": "Threads", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
 {"start": 1156.16, "pos": 5, "before": "是我覺得", "from": "Fresh", "to": "Threads", "after": "有待加強", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
 {"start": 1314.04, "pos": 4, "before": "像是可能", "from": "Thil Vaughn", "to": "Theo Von", "after": "的內容", "source": "git:bc19257"}
 {"start": 1338.72, "pos": 0, "before": "", "from": "Frez", "to": "Threads", "after": "有可能會", "source": "qwen:qwen/qwen3.8-27b", "note": "Frez→Threads"}
 {"start": 1433.65, "pos": 7, "before": "直接拉到", "from": "Fresh", "to": "Threads", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
+{"start": 1599.44, "pos": 6, "before": "你可以講", "from": "flats跟youtube", "to": "Threads跟YouTube", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，\"flats\"應為Threads。"}
 {"start": 1627.4, "pos": 2, "before": "就是", "from": "FREDs", "to": "Threads", "after": "平台我怎", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDs→Threads"}
 {"start": 1920.42, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好幫", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1927.84, "pos": 8, "before": "回答合作", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -2,17 +2,24 @@
 {"start": 13.96, "pos": 11, "before": "fe十月", "from": "貝", "to": "被", "after": "自己也在", "source": "qwen:qwen/qwen3.8-27b", "note": "十月貝→十月被"}
 {"start": 23.06, "pos": 2, "before": "十月", "from": "貝", "to": "被", "after": "不用裝被", "source": "qwen:qwen/qwen3.8-27b", "note": "十月貝→十月被"}
 {"start": 46.22, "pos": 9, "before": "輸了我們", "from": "古來", "to": "股癌", "after": "專屬的優", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 206.9, "pos": 1, "before": "那", "from": "在", "to": "這", "after": "這個飯店", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「威士廳」為幻覺／聽錯，應為「威士忌」（大溪威士忌為知名飯店）。對照聽寫亦多出重複的「這」。"}
+{"start": 206.9, "pos": 12, "before": "大溪威士", "from": "廳啊", "to": "忌", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「威士廳」為幻覺／聽錯，應為「威士忌」（大溪威士忌為知名飯店）。對照聽寫亦多出重複的「這」。"}
+{"start": 233.98, "pos": 5, "before": "可是他的", "from": "收納", "to": "sauna", "after": "是還蠻不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為社區設施介紹（球池、泳池、跑步機），對照聽寫明確為「sauna」，「收納」為同音誤聽。"}
 {"start": 781.78, "pos": 10, "before": "是一種地", "from": "形", "to": "心", "after": "引力啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "地形引力→地心引力"}
 {"start": 798.08, "pos": 27, "before": "ngs ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 883.86, "pos": 21, "before": "ngs ", "from": "Code", "to": "Call", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 924.0, "pos": 21, "before": "西就是基", "from": "底", "to": "板", "after": "跟載板，", "source": "git:d43172a"}
 {"start": 933.8, "pos": 15, "before": "估值的定", "from": "毛", "to": "錨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨; 定毛，→定錨，"}
+{"start": 1087.7, "pos": 12, "before": "那種回檔", "from": "都", "to": "很多人", "after": "在那邊唉", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「很多」，對照聽寫明確包含此二字。"}
 {"start": 1192.2, "pos": 3, "before": "也就是", "from": "Cedial", "to": "Citadel", "after": "的老闆，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cedial→Citadel"}
+{"start": 1357.4, "pos": 16, "before": "供的這些", "from": "Seeds", "to": "seats", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論航空座位與票價，原音應為 seats（座位），非 Seeds。"}
 {"start": 1370.26, "pos": 3, "before": "長榮、", "from": "新", "to": "星", "after": "宇、華航", "source": "qwen:qwen/qwen3.8-27b", "note": "新宇→星宇"}
+{"start": 1384.08, "pos": 8, "before": "是買那種", "from": "Low Cost Carry", "to": "low cost carrier", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文誤將 carrier 聽成 Carry，對照聽寫與航空業語境均確認應為 low cost carrier（低成本航空公司）。"}
 {"start": 1556.74, "pos": 0, "before": "", "from": "Javon's", "to": "Jevons", "after": " Par", "source": "review", "note": "tier1c: Jevons Paradox"}
 {"start": 1578.98, "pos": 4, "before": "不然說像", "from": "Gentech", "to": "Agentic", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Gentech AI→Agentic; Gentech→Agentic"}
 {"start": 1805.84, "pos": 14, "before": "und ", "from": "Deliverage", "to": "Deleverage", "after": ",", "source": "review", "note": "tier1c: Hedge Fund Deleverage"}
 {"start": 2432.6, "pos": 2, "before": "那我", "from": "雅", "to": "亞", "after": "安哥牙齒", "source": "llm:qwen/qwen3.8-27b", "note": "雅安哥→亞安哥 (proper_noun)"}
+{"start": 2432.6, "pos": 0, "before": "", "from": "那我亞安哥", "to": "如果", "after": "牙齒都健", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那我亞安哥」為幻覺，對照聽寫此處無此語句，原音應為「如果」。"}
 {"start": 2633.4, "pos": 3, "before": "我像大", "from": "股香瓶", "to": "谷翔平", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "大股香瓶→大谷翔平; 股香瓶→谷翔平"}
 {"start": 2799.28, "pos": 3, "before": "小龜頭", "from": "夢工", "to": "孟恭", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2940.3, "pos": 2, "before": "想問", "from": "夢工", "to": "孟恭", "after": "蛋，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

@@ -2,6 +2,10 @@
 {"start": 37.66, "pos": 37, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 37.66, "pos": 61, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 151.87, "pos": 27, "before": "是你在打", "from": "戲", "to": "系", "after": "籃的感覺", "source": "llm:qwen/qwen3.8-27b", "note": "打戲籃→打系籃 (term)"}
+{"start": 242.44, "pos": 45, "before": "來洗你的", "from": "高", "to": "睪", "after": "丸的好不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「高丸」為「睪丸」的同音誤聽，breeze 聽寫明確為「睪丸」，且上下文（Bidet 清洗功能）完全吻合。"}
+{"start": 248.76, "pos": 8, "before": "在上面洗", "from": "高", "to": "睪", "after": "丸的，他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「高丸」應為「睪丸」。"}
+{"start": 505.82, "pos": 14, "before": "整個裝潢", "from": "家", "to": "加", "after": "買下來也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「家」應為「加」，語意為裝潢加上買房子的費用。"}
+{"start": 622.96, "pos": 13, "before": "在這邊搞", "from": "雞", "to": "基", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為哈德良皇后的歷史古蹟，原音為「搞基」而非「搞雞」。"}
 {"start": 947.14, "pos": 2, "before": "原來", "from": "色蘭都", "to": "瑟蘭督", "after": "伊長得這", "source": "git:bc19257"}
 {"start": 1094.53, "pos": 3, "before": "會比在", "from": "VisionPool", "to": "Vision Pro", "after": "上面好一", "source": "git:bc19257"}
 {"start": 1096.99, "pos": 6, "before": "首先就是", "from": "VisionPool", "to": "Vision Pro", "after": "如同很多", "source": "git:bc19257"}
@@ -17,6 +21,7 @@
 {"start": 1450.6, "pos": 8, "before": "覺得就是", "from": "Arculus", "to": "Oculus", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus,→Oculus,; Arculus→Oculus"}
 {"start": 1492.86, "pos": 2, "before": "你把", "from": "Nav", "to": "Knob", "after": "轉到一個", "source": "git:bc19257"}
 {"start": 1595.14, "pos": 6, "before": "個是可能", "from": "Arculus", "to": "Oculus", "after": "需要花好", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
+{"start": 1678.0, "pos": 7, "before": "一句劉德", "from": "英", "to": "音", "after": "之前有提", "source": "dual_asr:breeze25+qwen4+pass2", "note": "台積電副董事長為「劉德音」，非「劉德英」。對照聽寫亦誤讀為相同音，但正確人名可確認。"}
 {"start": 1827.12, "pos": 4, "before": "要嘛就是", "from": "Mela", "to": "Meta", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Mela→Meta"}
 {"start": 1928.4, "pos": 10, "before": "然已經比", "from": "Arculus", "to": "Oculus", "after": "好上很多", "source": "qwen:qwen/qwen3.8-27b", "note": "Arculus→Oculus"}
 {"start": 1964.24, "pos": 2, "before": "最近", "from": "回答", "to": "輝達", "after": "一直噴，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -27,6 +32,9 @@
 {"start": 2020.32, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2025.56, "pos": 4, "before": "強力推薦", "from": "愛", "to": "癌", "after": "大欣賞，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2049.96, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2277.37, "pos": 11, "before": "己左邊高", "from": "碗", "to": "玩", "after": "來交換的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「高玩」=高端玩家，與上下文（用遊戲時間換設備）吻合；「高碗」為同音誤聽。"}
+{"start": 2279.73, "pos": 2, "before": "就是", "from": "我", "to": "", "after": "希望有在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有在日有」明顯聽錯，對照聽寫為「有時候還有」，語意通順。"}
+{"start": 2279.73, "pos": 5, "before": "是希望有", "from": "在日", "to": "時候還", "after": "有這樣子", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有在日有」明顯聽錯，對照聽寫為「有時候還有」，語意通順。"}
 {"start": 2434.89, "pos": 6, "before": "一些那種", "from": "Kyrosoft", "to": "Kairosoft", "after": "的遊戲，", "source": "git:bc19257"}
 {"start": 2697.91, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "固定的分", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2699.31, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "新年快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

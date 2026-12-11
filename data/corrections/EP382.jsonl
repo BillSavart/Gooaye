@@ -1,8 +1,13 @@
 {"start": 0.0, "pos": 19, "before": "節目由拜", "from": "爾", "to": "耳", "after": "力度生贊", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
+{"start": 657.64, "pos": 2, "before": "甚至", "from": "媽", "to": "是幫它", "after": "洗個手之", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「媽」誤聽為「幫它」"}
+{"start": 680.74, "pos": 1, "before": "就", "from": "因為", "to": "你會", "after": "發現說其", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「因為發現」→「你會發現」（對照聽寫一致）；「經歷」→「體驗」（上下文為生活體驗，且與後文「追求生活體驗」呼應）"}
+{"start": 680.74, "pos": 16, "before": "生活上的", "from": "經歷", "to": "體驗", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「因為發現」→「你會發現」（對照聽寫一致）；「經歷」→「體驗」（上下文為生活體驗，且與後文「追求生活體驗」呼應）"}
+{"start": 747.68, "pos": 4, "before": "他玩那個", "from": "X8", "to": "Xbox", "after": " Gam", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「X8」為「Xbox」的誤聽，對照聽寫明確標註為 Xbox Game Pass。"}
 {"start": 783.22, "pos": 3, "before": "就像說", "from": "COWAS", "to": "CoWoS", "after": "的頭片，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 783.22, "pos": 9, "before": "WoS的", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 頭片→投片"}
 {"start": 787.34, "pos": 2, "before": "一片", "from": "COWAS", "to": "CoWoS", "after": "就是in", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 810.42, "pos": 8, "before": "年他們的", "from": "COWAS", "to": "CoWoS", "after": "需求是5", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 的COWAS→的CoWoS"}
+{"start": 814.46, "pos": 5, "before": "怎麼可以", "from": "那麼", "to": "讓它", "after": "飆到這麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「讓它」被誤聽為「那麼」，對照聽寫與語意皆為「讓它」。"}
 {"start": 818.2, "pos": 16, "before": "用下的是", "from": "COWAS", "to": "CoWoS", "after": " S的技", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 822.54, "pos": 3, "before": "它使用", "from": "COWAS", "to": "CoWoS", "after": " L,", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 833.28, "pos": 3, "before": "你看這", "from": "COWAS", "to": "CoWoS", "after": "數量就是", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
@@ -17,10 +22,12 @@
 {"start": 1267.39, "pos": 4, "before": "就是假設", "from": "揮打", "to": "輝達", "after": "ERRO", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1292.39, "pos": 8, "before": "可以拿到", "from": "揮打", "to": "輝達", "after": "的財報數", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達; 揮打的→輝達的"}
 {"start": 1296.17, "pos": 0, "before": "", "from": "CoreWeave", "to": "CoWoS", "after": " Int", "source": "review", "note": "tier1c: CoWoS Interposer"}
+{"start": 1301.19, "pos": 5, "before": "是有一個", "from": "", "to": " Semi Analysis", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「semi analysis」，現行漏字，補回公司名以銜接後文「他有在台北辦一個Symposium」。"}
 {"start": 1572.59, "pos": 4, "before": "但我不是", "from": "揮打", "to": "輝達", "after": "到PR部", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1577.49, "pos": 5, "before": "是說因為", "from": "揮打", "to": "輝達", "after": "畢竟是我", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1579.61, "pos": 4, "before": "所以當然", "from": "揮打", "to": "輝達", "after": "有發生什", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1674.87, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "真的變成", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1701.05, "pos": 3, "before": "因為你", "from": "媽", "to": "沒辦法", "after": "認賊作父", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「你媽」明顯為語音辨識誤聽，對照聽寫為「沒辦法」，且語意上「沒辦法認賊作父」才合理。"}
 {"start": 1803.14, "pos": 1, "before": "祝", "from": "秋口", "to": "Choco", "after": "和大家的", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1879.86, "pos": 2, "before": "最近", "from": "PPT古板飛繩", "to": "PTT 股版菲神", "after": "出書了，", "source": "git:bc19257"}
 {"start": 1959.98, "pos": 2, "before": "那權", "from": "政", "to": "證", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
@@ -29,6 +36,8 @@
 {"start": 1974.52, "pos": 12, "before": "像一些權", "from": "政", "to": "證", "after": "商他們找", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 1982.86, "pos": 3, "before": "這個權", "from": "政", "to": "證", "after": "可以做的", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
 {"start": 2035.24, "pos": 17, "before": "股期跟權", "from": "政", "to": "證", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "權政→權證"}
+{"start": 2101.19, "pos": 0, "before": "", "from": "前", "to": "下", "after": "面這個土", "source": "dual_asr:breeze25+qwen4+pass2", "note": "李玉芬→李毓芬，前面→下面"}
+{"start": 2101.19, "pos": 7, "before": "個土城李", "from": "玉", "to": "毓", "after": "芬，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "李玉芬→李毓芬，前面→下面"}
 {"start": 2107.66, "pos": 2, "before": "他說", "from": "艾", "to": "癌", "after": "大安最近", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2130.72, "pos": 2, "before": "希望", "from": "艾", "to": "癌", "after": "大祝我9", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2168.66, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -39,6 +48,7 @@
 {"start": 2203.36, "pos": 3, "before": "發現到", "from": "艾", "to": "癌", "after": "大會持續", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2221.04, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2224.64, "pos": 2, "before": "相信", "from": "艾", "to": "癌", "after": "大會不會", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2481.48, "pos": 0, "before": "", "from": "他", "to": "你說不定", "after": "有很多想", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「說不定」，現行逐字稿漏聽。"}
 {"start": 2564.92, "pos": 9, "before": "是廣達跟", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2566.3, "pos": 8, "before": "有買廣達", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2567.82, "pos": 4, "before": "但是看到", "from": "偽", "to": "緯", "after": "創今年前", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}

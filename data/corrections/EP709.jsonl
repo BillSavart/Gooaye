@@ -5,14 +5,18 @@
 {"start": 1068.88, "pos": 5, "before": "後要去買", "from": "Amthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 1077.74, "pos": 2, "before": "什麼", "from": "Amthropic", "to": "Anthropic", "after": "的內部人", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 1083.06, "pos": 2, "before": "所以", "from": "Amthropic", "to": "Anthropic", "after": "下什麼掉", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
+{"start": 1133.38, "pos": 1, "before": "是", "from": "市場", "to": "史", "after": "上最大的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為\"史上最大\"，現行漏聽\"史上\"且\"市場上\"與原音不符。"}
+{"start": 1135.22, "pos": 8, "before": "300多", "from": "億", "to": "頁", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文\"這個頁裡面\"確認應為\"頁\"而非\"億\"。"}
 {"start": 1145.64, "pos": 2, "before": "或是", "from": "DARIAL MODY", "to": "DARIO AMODEI", "after": "的一些內", "source": "llm:qwen/qwen3.8-27b", "note": "DARIAL MODY→DARIO AMODEI (proper_noun)"}
 {"start": 1385.69, "pos": 2, "before": "付給", "from": "Enthropic", "to": "Anthropic", "after": "的錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
 {"start": 1402.11, "pos": 1, "before": "用", "from": "Cloud", "to": "Claude", "after": " Cod", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1615.89, "pos": 4, "before": "你看整個", "from": "Enthropic", "to": "Anthropic", "after": "的這些員", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
 {"start": 1745.33, "pos": 4, "before": "特別是下", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1785.33, "pos": 6, "before": "演過太多", "from": "詞", "to": "次", "after": "了，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「詞」為誤聽，對照聽寫與上下文均為「次」。"}
 {"start": 1802.89, "pos": 1, "before": "害", "from": "夢工", "to": "孟恭", "after": "拍謝，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1810.39, "pos": 2, "before": "其實", "from": "夢工", "to": "孟恭", "after": "提到，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1814.09, "pos": 3, "before": "可以請", "from": "夢工", "to": "孟恭", "after": "分享盤中", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2108.03, "pos": 2, "before": "或是", "from": "搜", "to": "設", "after": "一些通知", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「搜」應為「設」（設定通知），對照聽寫明確為「設一些通知」。"}
 {"start": 2111.61, "pos": 3, "before": "親愛的", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2123.52, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2151.2, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
@@ -26,4 +30,7 @@
 {"start": 2500.39, "pos": 2, "before": "也祝", "from": "夢工", "to": "孟恭", "after": "一家與各", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2516.97, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "我又來問", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2518.89, "pos": 2, "before": "介紹", "from": "cleo", "to": "Kaleo", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "cleo→Kaleo (proper_noun)"}
+{"start": 2690.44, "pos": 9, "before": "可能會去", "from": "佔", "to": "站", "after": "一些賣房", "source": "dual_asr:breeze25+qwen4+pass2", "note": "賣房→賣方，但佔→站有誤"}
+{"start": 2690.44, "pos": 13, "before": "站一些賣", "from": "房", "to": "方", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "賣房→賣方，但佔→站有誤"}
+{"start": 2775.41, "pos": 11, "before": "論天命論", "from": "則", "to": "之類", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「則」為「之類」的同音誤聽，語意上「宿命論、天命論之類」才通順"}
 {"start": 3007.37, "pos": 2, "before": "客家", "from": "猛攻", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}

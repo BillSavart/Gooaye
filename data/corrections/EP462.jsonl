@@ -1,13 +1,16 @@
 {"start": 0.0, "pos": 33, "before": "生技五倍", "from": "漁遊", "to": "魚油", "after": "贊助。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 10.06, "pos": 0, "before": "", "from": "サイゴノカイコクです。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺：Breeze-ASR 無對應日文，後文直接接續魚油廣告詞，此段為 Whisper 憑空生成。"}
 {"start": 14.78, "pos": 3, "before": "王者的", "from": "漁遊", "to": "魚油", "after": "五倍漁遊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 14.78, "pos": 7, "before": "魚油五倍", "from": "漁遊", "to": "魚油", "after": "五倍強化", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 18.8, "pos": 2, "before": "五倍", "from": "漁遊", "to": "魚油", "after": "世界首發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 48.4, "pos": 4, "before": "開啟人生", "from": "2點零下", "to": "2.0現在", "after": "只要18", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「2點零下」為「2.0 現在」的語音誤辨識，對照聽寫確認原音為「2.0 現在只要1830」。"}
 {"start": 52.52, "pos": 17, "before": "就送五倍", "from": "漁遊", "to": "魚油", "after": "隨身包。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 114.58, "pos": 14, "before": "接力像是", "from": "都比", "to": "Adobe", "after": "射上去。", "source": "git:bc19257"}
 {"start": 118.58, "pos": 0, "before": "", "from": "柏", "to": "博", "after": "通那柏通", "source": "git:bc19257"}
 {"start": 118.58, "pos": 3, "before": "博通那", "from": "柏", "to": "博", "after": "通也是準", "source": "git:bc19257"}
 {"start": 120.68, "pos": 1, "before": "那", "from": "柏", "to": "博", "after": "通也是直", "source": "git:bc19257"}
 {"start": 122.72, "pos": 14, "before": "的權值像", "from": "臺", "to": "台", "after": "積跟發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 163.4, "pos": 2, "before": "然後", "from": "拿下", "to": "現在", "after": "可能就變", "source": "dual_asr:breeze25+qwen4+pass2", "note": "拿下→現在，BRZ用「它」"}
 {"start": 194.56, "pos": 5, "before": "像是最近", "from": "紋", "to": "變", "after": "壓器之亂", "source": "review", "note": "tier1b: transformer"}
 {"start": 196.82, "pos": 4, "before": "到底這個", "from": "紋", "to": "變", "after": "壓器一顆", "source": "review", "note": "tier1b: transformer"}
 {"start": 238.88, "pos": 69, "before": "達或是說", "from": "偽", "to": "緯", "after": "創集團、", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
@@ -18,19 +21,30 @@
 {"start": 379.59, "pos": 29, "before": "主打就是", "from": "Two-Face", "to": "Two-Phase", "after": "的Imm", "source": "review", "note": "tier1b: Two-Phase Immersion"}
 {"start": 444.49, "pos": 11, "before": "主要晶片", "from": "Roman", "to": "Roadmap", "after": "像是In", "source": "git:bc19257"}
 {"start": 481.49, "pos": 14, "before": "AMD的", "from": "始終幫Tensorwave", "to": "死忠幫 TensorWave", "after": "。", "source": "git:bc19257"}
+{"start": 535.55, "pos": 8, "before": "覺得像是", "from": "Two-Face或Single-Face", "to": "two-phase或single-phase", "after": "的機會可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為AI散熱（水冷/浸沒式），Two-Face/Single-Face應為two-phase/single-phase（兩相/單相浸沒式冷卻技術）。"}
+{"start": 573.99, "pos": 7, "before": "不知道在", "from": "戴爾韋", "to": "Delaware", "after": "這邊的法", "source": "dual_asr:breeze25+qwen4+pass2", "note": "地名誤聽修正"}
+{"start": 682.68, "pos": 12, "before": "什麼拿到", "from": "抓那片", "to": "之後就可以", "after": "馬上把它", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「抓到那片」為幻覺，對照聽寫為「拿到之後就可以」；句尾「賭」實為下一段起首。"}
+{"start": 682.68, "pos": 21, "before": "馬上把它", "from": "賭。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「抓到那片」為幻覺，對照聽寫為「拿到之後就可以」；句尾「賭」實為下一段起首。"}
 {"start": 862.84, "pos": 0, "before": "", "from": "那個真的要等到你看到他營收獲利或他的那種產品大量在路上跑。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 899.42, "pos": 15, "before": "k提到說", "from": "Cathy Witt的Archivex", "to": "Cathie Wood的ARK Invest", "after": "在市場上", "source": "git:bc19257"}
 {"start": 910.64, "pos": 22, "before": "sha ", "from": "Kinney", "to": "Keeney", "after": "所寫的。", "source": "git:bc19257"}
+{"start": 1055.78, "pos": 16, "before": "為啦我們", "from": "是不是", "to": "甚至", "after": "不用等到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「是不是」語意不通，對照聽寫為「甚至」，前後文邏輯更順暢"}
 {"start": 1149.68, "pos": 6, "before": "sla ", "from": "in 4SD2023", "to": "FSD 2023", "after": "年的一個", "source": "git:bc19257"}
+{"start": 1149.68, "pos": 29, "before": "0單位是", "from": "千", "to": "1000", "after": "個Mil", "source": "dual_asr:breeze25+qwen4+pass2", "note": "千個→1000個"}
 {"start": 1237.32, "pos": 32, "before": "在大概是", "from": "78%", "to": "18% ", "after": "左右拉到", "source": "git:bc19257"}
 {"start": 1344.7, "pos": 14, "before": "針對他的", "from": "Robotex", "to": "Robotaxi", "after": "跟Aut", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1495.04, "pos": 169, "before": "容易透過", "from": "付", "to": "複", "after": "委託手續", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1495.04, "pos": 202, "before": "容易透過", "from": "付", "to": "複", "after": "委託手續", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 1584.1, "pos": 128, "before": "發生反正", "from": "", "to": "它", "after": "發生的對", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「它」，對照聽寫明確為「反正它發生了對」"}
+{"start": 1584.1, "pos": 131, "before": "正它發生", "from": "的", "to": "了", "after": "對那你就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「它」，對照聽寫明確為「反正它發生了對」"}
 {"start": 1615.76, "pos": 126, "before": "人生不是", "from": "隻", "to": "只", "after": "做一次交", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1645.46, "pos": 147, "before": "爸的兒子", "from": "挨", "to": "癌", "after": "大好本人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1806.28, "pos": 8, "before": "想問一下", "from": "挨", "to": "癌", "after": "大美股看", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1813.36, "pos": 5, "before": "另外想問", "from": "挨", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1818.32, "pos": 7, "before": "那種洩血", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1907.48, "pos": 3, "before": "太現實", "from": "了", "to": "之類的嗎", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補齊問句尾"}
+{"start": 1915.12, "pos": 2, "before": "謝謝", "from": "還大叔", "to": "癌大祝", "after": "你全家永", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「還大叔」為「癌大祝」的誤聽；「超歸百歲」應為「超過一百歲」。對照聽寫確認原音。"}
+{"start": 1915.12, "pos": 14, "before": "健康到超", "from": "歸", "to": "過一", "after": "百歲", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「還大叔」為「癌大祝」的誤聽；「超歸百歲」應為「超過一百歲」。對照聽寫確認原音。"}
 {"start": 1992.24, "pos": 12, "before": "真相購買", "from": "回答", "to": "輝達", "after": "晶片", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2003.24, "pos": 5, "before": "恩讚嘆有", "from": "艾", "to": "癌", "after": "大的存在", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2242.18, "pos": 14, "before": "在鴻海跟", "from": "力訊", "to": "立訊精密", "after": "這邊做", "source": "git:bc19257"}

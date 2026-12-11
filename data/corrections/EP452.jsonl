@@ -1,7 +1,11 @@
+{"start": 138.94, "pos": 8, "before": "要的熱門", "from": "物品", "to": "股", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「熱門股」，上下文討論股票標的，「物品」明顯是同音誤辨。"}
 {"start": 263.34, "pos": 13, "before": "這個小鬼", "from": "谷", "to": "股", "after": "裡面當然", "source": "git:bc19257"}
 {"start": 321.4, "pos": 32, "before": "候，小鬼", "from": "鬼", "to": "股", "after": "表現也是", "source": "git:bc19257"}
+{"start": 387.5, "pos": 20, "before": "，因為我", "from": "家", "to": "想要", "after": "可能多幾", "source": "dual_asr:breeze25+qwen4+pass2", "note": "我家→想要；溜→撩"}
+{"start": 387.5, "pos": 33, "before": "可以溝嘎", "from": "溜", "to": "撩", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "我家→想要；溜→撩"}
 {"start": 404.36, "pos": 15, "before": "早在買小", "from": "櫃", "to": "鬼股", "after": "的時候，", "source": "git:bc19257"}
 {"start": 410.62, "pos": 31, "before": "好有賣小", "from": "櫃鼓", "to": "鬼股", "after": "嘛對不對", "source": "git:bc19257"}
+{"start": 483.94, "pos": 4, "before": "然後最後", "from": "沒有", "to": "面會", "after": "發現說為", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「沒有發現」語意不通，上下文為「到最後才會發現不開心的原因」；對照聽寫「最後面會發現」與前後文一致。"}
 {"start": 878.24, "pos": 9, "before": "己的小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 885.62, "pos": 5, "before": "後在小鬼", "from": "谷", "to": "股", "after": "上面也是", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1095.66, "pos": 2, "before": "這些", "from": "LA模型", "to": "LLM", "after": "比較像是", "source": "git:bc19257"}
@@ -20,6 +24,7 @@
 {"start": 2162.33, "pos": 4, "before": "我就是以", "from": "全", "to": "群", "after": "聯為主，", "source": "git:bc19257"}
 {"start": 2207.71, "pos": 4, "before": "老聽眾愛", "from": "愛", "to": "癌", "after": "大鄉親，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2222.85, "pos": 5, "before": "以這邊請", "from": "愛", "to": "癌", "after": "大幫我跟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2237.27, "pos": 0, "before": "", "from": "坐在路上痛哀，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "兩份聽寫均無法對應此句，且與上下文（客家話求婚台詞）語意不合，判斷為幻覺。"}
 {"start": 2410.6, "pos": 3, "before": "想請教", "from": "愛", "to": "癌", "after": "大對30", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2413.84, "pos": 3, "before": "先謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2540.91, "pos": 13, "before": "能要這個", "from": "壽星", "to": "受薪", "after": "階級去做", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}

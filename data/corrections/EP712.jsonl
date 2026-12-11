@@ -1,3 +1,5 @@
+{"start": 84.42, "pos": 10, "before": "做搭配，", "from": "", "to": "哇靠他媽", "after": "第一次吃", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認有「哇靠他媽」口語感嘆詞被漏聽；「覺得」應為「就是」"}
+{"start": 84.42, "pos": 28, "before": "個搭配，", "from": "覺得", "to": "就是", "after": "這個co", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認有「哇靠他媽」口語感嘆詞被漏聽；「覺得」應為「就是」"}
 {"start": 194.42, "pos": 34, "before": "就跑去在", "from": "黃", "to": "皇", "after": "居的周圍", "source": "git:d43172a"}
 {"start": 264.98, "pos": 7, "before": "分享那種", "from": "獨樹國", "to": "毒樹果實", "after": "理論啦。", "source": "llm:qwen/qwen3.8-27b", "note": "獨樹國→毒樹果實 (term)"}
 {"start": 491.76, "pos": 9, "before": "陣子那個", "from": "同", "to": "銅", "after": "退光景，", "source": "llm:qwen/qwen3.8-27b", "note": "同退光景→銅退光進 (term)"}
@@ -18,13 +20,19 @@
 {"start": 1834.95, "pos": 6, "before": "這也是紅", "from": "武邪", "to": "舞鞋", "after": "的陰謀嗎", "source": "git:d43172a"}
 {"start": 1841.47, "pos": 6, "before": "一款叫做", "from": "尼", "to": "妮", "after": "姬的手遊", "source": "git:d43172a"}
 {"start": 1844.97, "pos": 11, "before": "30抽紅", "from": "連", "to": "蓮", "after": "260抽", "source": "git:d43172a"}
+{"start": 1927.69, "pos": 2, "before": "那不", "from": "小心", "to": "是要去", "after": "講那種恐", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「給大家小建議」後接「不是要去講恐怖故事」，語意才通順；「不小心講」不合邏輯。對照聽寫亦支持此讀法。"}
 {"start": 1933.41, "pos": 7, "before": "一位臺服", "from": "猛工", "to": "孟恭", "after": "大師，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 1964.85, "pos": 11, "before": "三角洲的", "from": "夢工", "to": "孟恭", "after": "行列！", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2023.09, "pos": 5, "before": "為他每次", "from": "往", "to": "網", "after": "飛往地上", "source": "qwen:qwen/qwen3.8-27b", "note": "往飛→網飛"}
 {"start": 2043.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大單大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2119.36, "pos": 13, "before": "定是很機", "from": "外", "to": "歪", "after": "或什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「機歪」為台語常用詞，意為刁鑽難搞；對照聽寫亦為「機歪」，現行逐字稿誤聽為同音的「機外」。"}
 {"start": 2156.3, "pos": 2, "before": "安安", "from": "夢工", "to": "孟恭", "after": "可以藉由", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2322.54, "pos": 8, "before": "這樣子有", "from": "阻礙", "to": "做愛", "after": "嗎，", "source": "git:d43172a"}
 {"start": 2622.28, "pos": 2, "before": "但是", "from": "隻", "to": "只", "after": "想跟你說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2761.83, "pos": 5, "before": "是像這種", "from": "夢裡", "to": "鬼島", "after": "的東西他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "夢裡→鬼島、把我→他媽的"}
+{"start": 2761.83, "pos": 11, "before": "的東西他", "from": "把", "to": "媽的", "after": "我處理殺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "夢裡→鬼島、把我→他媽的"}
+{"start": 2786.11, "pos": 0, "before": "", "from": "他同時在社會上表現很好的人，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處無重複句，現行稿多出一段幻覺重複。"}
+{"start": 2855.74, "pos": 16, "before": "很貴的包", "from": "子", "to": "之類", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"包子\"為幻覺，對照聽寫為\"包之類\"，語意為\"很貴的包之類的\""}
 {"start": 2927.4, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "git:d43172a"}
 {"start": 2937.44, "pos": 5, "before": "謝謝祝福", "from": "AIDA", "to": "癌大", "after": "一家健康", "source": "git:d43172a"}
 {"start": 3054.2, "pos": 5, "before": "聽了那個", "from": "Plantier", "to": "Palantir", "after": "的電話會", "source": "git:d43172a"}

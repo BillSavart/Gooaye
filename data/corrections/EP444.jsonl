@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 21, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 663.62, "pos": 14, "before": "到說，我", "from": "現在", "to": "之前", "after": "有在關注", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「之前」，現行逐字稿誤為「現在」，語意相反。"}
 {"start": 700.5, "pos": 13, "before": "前我跑去", "from": "煙花", "to": "研華", "after": "參訪的時", "source": "git:bc19257"}
 {"start": 741.9, "pos": 13, "before": "據，像是", "from": "Clana", "to": "Klarna", "after": "都已經有", "source": "git:bc19257"}
 {"start": 898.61, "pos": 11, "before": "，那這裡", "from": "麵", "to": "面", "after": "包含一些", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -8,6 +9,7 @@
 {"start": 1179.18, "pos": 47, "before": "我去押注", "from": "Marvel", "to": "Marvell", "after": "的一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1211.12, "pos": 4, "before": "就是有在", "from": "Marvel", "to": "Marvell", "after": "的報告裡", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1214.2, "pos": 20, "before": "家在講說", "from": "Marvel", "to": "Marvell", "after": " and", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1221.98, "pos": 12, "before": "CPU ", "from": "unbased", "to": "arm based", "after": "的，所以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Marvell 與 Google 合作的客製化晶片為 ARM 架構，「unbased」是「arm based」的誤聽。"}
 {"start": 1325.84, "pos": 14, "before": "eta的", "from": "MTI2", "to": "MTIA", "after": " Art", "source": "git:bc19257"}
 {"start": 1388.1, "pos": 10, "before": "從最早是", "from": "HAK", "to": "Hock Tan", "after": "出來跟大", "source": "git:bc19257"}
 {"start": 1464.68, "pos": 30, "before": "tel的", "from": "高低", "to": "Gaudi ", "after": "4一樣", "source": "git:bc19257"}
@@ -22,6 +24,8 @@
 {"start": 1684.62, "pos": 26, "before": "子打進去", "from": "揮打", "to": "輝達", "after": "裡面嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1698.08, "pos": 45, "before": "然後他的", "from": "文貌", "to": "穩懋", "after": "是", "source": "git:bc19257"}
 {"start": 1805.96, "pos": 2, "before": "全餐", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1810.74, "pos": 33, "before": "產生還是", "from": "婆婦", "to": "剖腹", "after": "呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論自然產vs剖腹產，「婆婦」為「剖腹」誤聽。"}
+{"start": 1816.3, "pos": 19, "before": "成就超越", "from": "了", "to": "老爸", "after": "，非常謝", "source": "dual_asr:breeze25+qwen4+pass2", "note": "祝孩子未來成就超越老爸，漏聽「老爸」。"}
 {"start": 1865.96, "pos": 6, "before": "我會紅，", "from": "挨", "to": "癌", "after": "大懶叫大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2004.96, "pos": 48, "before": "續，只有", "from": "古來", "to": "股癌", "after": "可以讓我", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2024.98, "pos": 23, "before": "能夠聽到", "from": "古來", "to": "股癌", "after": "大大的聲", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}

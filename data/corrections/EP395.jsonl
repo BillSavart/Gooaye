@@ -1,8 +1,11 @@
 {"start": 103.02, "pos": 26, "before": "以及DJ", "from": "乳泥", "to": " 汝妮", "after": "一起身體", "source": "git:bc19257"}
+{"start": 172.66, "pos": 0, "before": "", "from": "又", "to": "幹有夠", "after": "衰小", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句：對照聽寫此處為「隔壁幹有夠衰小」，現行逐字稿遺漏了「幹有夠」三個字。"}
 {"start": 378.48, "pos": 0, "before": "", "from": "去給予", "to": "集雨水", "after": "的一些設", "source": "git:bc19257"}
 {"start": 847.9, "pos": 27, "before": "去看一下", "from": "Harmux", "to": "Howard Marks", "after": "他最新的", "source": "qwen:qwen/qwen3.8-27b", "note": "Harmux→Howard Marks"}
 {"start": 927.36, "pos": 7, "before": "三個月的", "from": "Trading", "to": "Trailing", "after": " Bas", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
+{"start": 1022.66, "pos": 16, "before": "注意到在", "from": "Low End Rate", "to": "long end rates", "after": "這邊的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Low End Rate」是誤聽，上下文討論美債利率持續拉高，應為 long end rates（長端利率），對照聽寫確認。"}
 {"start": 1175.13, "pos": 11, "before": "定，像日", "from": "揚", "to": "央", "after": "現在正在", "source": "llm:qwen/qwen3.8-27b", "note": "日揚→日央 (term)"}
+{"start": 1468.03, "pos": 5, "before": "灣的房貸", "from": "就", "to": "居然", "after": "說拉到什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "就→居然同音錯字"}
 {"start": 1621.17, "pos": 10, "before": "如果這個", "from": "CRS", "to": "CLS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CRS→CLS"}
 {"start": 1646.19, "pos": 2, "before": "美超", "from": "尾", "to": "微", "after": "大家對他", "source": "qwen:qwen/qwen3.8-27b", "note": "美超尾→美超微; 超尾→超微"}
 {"start": 1687.87, "pos": 0, "before": "", "from": "微影", "to": "緯穎", "after": "這邊去做", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
@@ -11,6 +14,9 @@
 {"start": 1696.97, "pos": 21, "before": "嬉笑入罵", "from": "微影", "to": "緯穎", "after": "嘛那沒關", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1696.97, "pos": 28, "before": "那沒關係", "from": "微影", "to": "緯穎", "after": "的這個營", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1715.49, "pos": 12, "before": "去看一下", "from": "微影", "to": "緯穎", "after": "的營收就", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 1891.49, "pos": 8, "before": "幻影旅團", "from": "媽", "to": "", "after": "超屌然後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「媽」為多餘幻覺字；「這邊發現」對照應為「就會發現」；「有這個蟻人」漏了「會發現說」；「可能有別的東西」漏了「又」。"}
+{"start": 1891.49, "pos": 12, "before": "超屌然後", "from": "這邊", "to": "就會", "after": "發現說有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「媽」為多餘幻覺字；「這邊發現」對照應為「就會發現」；「有這個蟻人」漏了「會發現說」；「可能有別的東西」漏了「又」。"}
+{"start": 1891.49, "pos": 30, "before": "上面可能", "from": "", "to": "又", "after": "有別的東", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「媽」為多餘幻覺字；「這邊發現」對照應為「就會發現」；「有這個蟻人」漏了「會發現說」；「可能有別的東西」漏了「又」。"}
 {"start": 2020.53, "pos": 21, "before": "就要抓大", "from": "於", "to": "魚", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "抓大於→抓大魚 (term)"}
 {"start": 2071.87, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大你好想", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2138.43, "pos": 0, "before": "", "from": "P1", "to": "P/E", "after": "潮到一個", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
@@ -19,6 +25,10 @@
 {"start": 2473.26, "pos": 5, "before": "年開始跟", "from": "挨", "to": "癌", "after": "大之前一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2489.3, "pos": 7, "before": "空想請問", "from": "挨", "to": "癌", "after": "大當初是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2489.3, "pos": 20, "before": "服的呢祝", "from": "挨", "to": "癌", "after": "大好人一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2691.38, "pos": 22, "before": "健健康康", "from": "好像沒有", "to": "下面", "after": "這個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「下面這個」，現行逐字稿明顯誤聽。"}
+{"start": 2696.06, "pos": 25, "before": "前在中華", "from": "店", "to": "電", "after": "年薪大概", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文「年薪80萬」與中華電信員工身份吻合，對照聽寫亦為「中華電」。"}
+{"start": 2714.82, "pos": 0, "before": "", "from": "出來帶", "to": "祝阿達", "after": "一家健康", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字、去除冗語"}
+{"start": 2714.82, "pos": 16, "before": "上乖乖睡", "from": "後", "to": "，", "after": "當然去做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字、去除冗語"}
 {"start": 2912.38, "pos": 3, "before": "或者說", "from": "臺", "to": "台", "after": "積啊那你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2934.24, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2946.5, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大戒指很", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

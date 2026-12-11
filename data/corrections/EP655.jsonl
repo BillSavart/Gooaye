@@ -23,6 +23,8 @@
 {"start": 1164.36, "pos": 2, "before": "像是", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1222.22, "pos": 15, "before": "EL或是", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1323.98, "pos": 3, "before": "其實像", "from": "古來", "to": "股癌", "after": "這種節目", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1400.28, "pos": 2, "before": "然後", "from": "最後面", "to": "說那邊", "after": "可能人家", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「金手道」為幻覺/聽錯，對照聽寫「也有經手到之類」語意通順，指在市場中介經手交易。"}
+{"start": 1400.28, "pos": 11, "before": "人家剛好", "from": "有金手道", "to": "也有經手到", "after": "之類，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「金手道」為幻覺/聽錯，對照聽寫「也有經手到之類」語意通順，指在市場中介經手交易。"}
 {"start": 1406.56, "pos": 10, "before": "國去拿大", "from": "股香瓶", "to": "谷翔平", "after": "球的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "大股香瓶→大谷翔平; 股香瓶→谷翔平"}
 {"start": 1465.14, "pos": 10, "before": "市場派裡", "from": "麵", "to": "面", "after": "人士，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1613.04, "pos": 4, "before": "那不知道", "from": "猛宮", "to": "孟恭", "after": "這種療癒", "source": "qwen:qwen/qwen3.8-27b", "note": "猛宮→孟恭"}
@@ -33,6 +35,8 @@
 {"start": 2217.24, "pos": 7, "before": "一下那個", "from": "Nuforten", "to": "Nuvoton", "after": ",", "source": "git:d43172a"}
 {"start": 2234.62, "pos": 2, "before": "看到", "from": "杏華", "to": "信驊", "after": "破萬，", "source": "git:d43172a"}
 {"start": 2235.5, "pos": 3, "before": "覺得說", "from": "Nuforten", "to": "Nuvoton", "after": "也可以看", "source": "git:d43172a"}
+{"start": 2273.22, "pos": 8, "before": "買出來的", "from": "1050", "to": "0050前50", "after": "大就是被", "source": "dual_asr:breeze25+qwen4+pass2", "note": "1050誤聽且漏「前」"}
+{"start": 2445.92, "pos": 0, "before": "", "from": "就是", "to": "那也沒有什麼", "after": "故事好講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「那也沒有什麼故事好講啦」，現行逐字稿漏掉「沒有什麼」導致語意相反。"}
 {"start": 2448.2, "pos": 12, "before": "蘆洲K報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2640.59, "pos": 0, "before": "", "from": "Marvel CPU", "to": "Marvell CPO", "after": "就都是大", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; Marvel→Marvell"}
 {"start": 2693.81, "pos": 5, "before": "至去買正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
@@ -45,4 +49,5 @@
 {"start": 2872.37, "pos": 15, "before": "的動漫給", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2883.63, "pos": 3, "before": "那知道", "from": "夢工", "to": "孟恭", "after": "也很愛，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2895.17, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "作為一個", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2927.1, "pos": 4, "before": "有一點年", "from": "輕", "to": "紀之後", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「年輕」與上下文語意矛盾（需要歷練才看得懂的作品），對照聽寫為「年紀之後」，且後句「在第一季之後看會覺得特別有味道」也呼應「之後」。"}
 {"start": 2929.88, "pos": 11, "before": "第一季的", "from": "福利點", "to": "芙莉蓮", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "福利點→芙莉蓮 (proper_noun)"}

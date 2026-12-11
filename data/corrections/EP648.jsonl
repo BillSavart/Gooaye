@@ -8,8 +8,10 @@
 {"start": 120.9, "pos": 8, "before": "0送你修", "from": "理", "to": "麗", "after": "可，可定", "source": "git:d43172a"}
 {"start": 128.78, "pos": 8, "before": "00送你", "from": "King有", "to": "KINYO", "after": "多功能兩", "source": "git:d43172a"}
 {"start": 158.46, "pos": 4, "before": "因為我的", "from": "LegVil", "to": "Leqvio", "after": "打下去之", "source": "git:d43172a"}
+{"start": 173.44, "pos": 15, "before": "於絕大多", "from": "順", "to": "數人", "after": "已經是O", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「絕大多順」明顯缺字漏句，對照聽寫為「絕大多數人」。"}
 {"start": 182.34, "pos": 6, "before": "因為我有", "from": "LP小A", "to": "Lp(a)", "after": ",", "source": "git:d43172a"}
 {"start": 184.22, "pos": 6, "before": "是所謂的", "from": "子", "to": "脂", "after": "蛋白，", "source": "git:d43172a"}
+{"start": 201.2, "pos": 3, "before": "很容易", "from": "離", "to": "罹", "after": "癌什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「離癌」為同音誤字，正確用詞應為「罹癌」（罹患癌症），對照聽寫亦為相同語音。"}
 {"start": 290.22, "pos": 10, "before": "看看瘦瘦", "from": "貞", "to": "針", "after": "？", "source": "git:d43172a"}
 {"start": 293.92, "pos": 12, "before": "人打瘦瘦", "from": "貞", "to": "針", "after": "，", "source": "git:d43172a"}
 {"start": 295.5, "pos": 7, "before": "務打瘦瘦", "from": "貞", "to": "針", "after": "，", "source": "git:d43172a"}
@@ -20,11 +22,13 @@
 {"start": 999.09, "pos": 7, "before": "買了蠻多", "from": "MARVEL", "to": "Marvell", "after": ",", "source": "git:d43172a"}
 {"start": 1001.41, "pos": 1, "before": "就", "from": "MARVEL", "to": "Marvell", "after": "在後面應", "source": "git:d43172a"}
 {"start": 1005.39, "pos": 9, "before": "戰它都是", "from": "鯊魚", "to": "鎩羽", "after": "而歸，", "source": "git:d43172a"}
+{"start": 1084.09, "pos": 0, "before": "", "from": "然後如果昨天的狀態是急殺，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "與[1081.67]完全重複的幻覺句；對照聽寫此處為「那接著收一個很長的下眼線」，而後文[1084.33]已含該句，故應刪除。"}
 {"start": 1238.48, "pos": 14, "before": "稍微有回", "from": "答", "to": "檔", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1372.8, "pos": 6, "before": "是在什麼", "from": "詩詩", "to": "濕式", "after": "製程，", "source": "git:d43172a"}
 {"start": 1374.12, "pos": 4, "before": "或是一些", "from": "COWAS", "to": "CoWoS", "after": "的設備股", "source": "git:d43172a"}
 {"start": 1405.6, "pos": 14, "before": "要去挑戰", "from": "COWAS", "to": "CoWoS", "after": "的一種封", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 1418.94, "pos": 3, "before": "所以像", "from": "COWAS", "to": "CoWoS", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
+{"start": 1419.76, "pos": 9, "before": "3.3個", "from": "radical", "to": "reticle", "after": " siz", "source": "dual_asr:breeze25+qwen4+pass2", "note": "reticle size（光罩尺寸）是半導體封裝標準術語，後文1421.58也解釋為「光罩尺寸」；Breeze聽寫同樣辨識為 reticle size。radi"}
 {"start": 1421.58, "pos": 7, "before": ".3個光", "from": "照", "to": "罩", "after": "尺寸，", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1437.82, "pos": 10, "before": "有辦法在", "from": "COWAS", "to": "CoWoS", "after": "上面去做", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 在COWAS→在CoWoS"}
 {"start": 1441.4, "pos": 5, "before": "們就轉去", "from": "EMIP", "to": "EMIB", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "EMIP→EMIB"}
@@ -33,6 +37,7 @@
 {"start": 1462.49, "pos": 0, "before": "", "from": "EMIP", "to": "EMIB", "after": "就變成是", "source": "qwen:qwen/qwen3.8-27b", "note": "EMIP→EMIB"}
 {"start": 1473.01, "pos": 5, "before": "後去搭配", "from": "EMIP", "to": "EMIB", "after": "去做出來", "source": "qwen:qwen/qwen3.8-27b", "note": "EMIP→EMIB"}
 {"start": 1546.63, "pos": 7, "before": "近去考察", "from": "CPU", "to": "CPO", "after": "也注意到", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1569.35, "pos": 9, "before": "最後面的", "from": "1", "to": "E", "after": "是沒有達", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論P/E ratio中的E（盈餘），語音辨識誤將'E'聽為數字'1'"}
 {"start": 1579.99, "pos": 10, "before": "會是用在", "from": "Gas", "to": "Glass", "after": " Car", "source": "git:d43172a"}
 {"start": 1636.89, "pos": 3, "before": "所以像", "from": "CPU", "to": "CPO", "after": "也是大家", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1673.9, "pos": 5, "before": "們有一個", "from": "Corpos", "to": "CoPoS", "after": ",", "source": "git:d43172a"}
@@ -41,6 +46,7 @@
 {"start": 1738.28, "pos": 3, "before": "然後看", "from": "TSA", "to": "TSM", "after": "有沒有哪", "source": "git:d43172a"}
 {"start": 1769.44, "pos": 7, "before": "是透過燒", "from": "石", "to": "蝕", "after": "的方式，", "source": "git:d43172a"}
 {"start": 1774.98, "pos": 6, "before": "透過濕式", "from": "石", "to": "蝕", "after": "刻的方式", "source": "git:d43172a"}
+{"start": 1809.9, "pos": 0, "before": "", "from": "其他", "to": "現在", "after": "都是太貴", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「其他」與上下文語意不符，對照聽寫為「現在都是太貴」，且前文談價格昂貴，語意一致。"}
 {"start": 1862.06, "pos": 6, "before": "是像超級", "from": "錶鼓", "to": "飆股", "after": "三太子，", "source": "llm:qwen/qwen3.8-27b", "note": "超級錶鼓三太子→超級飆股三太子 (term)"}
 {"start": 1926.02, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2178.9, "pos": 2, "before": "像是", "from": "Parentier", "to": "Palantir", "after": ",Clo", "source": "git:d43172a"}
@@ -49,6 +55,8 @@
 {"start": 2409.0, "pos": 5, "before": "多數是給", "from": "Cloud", "to": "Claude", "after": "去寫，", "source": "git:d43172a"}
 {"start": 2420.36, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號去日本", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2580.02, "pos": 1, "before": "定", "from": "毛", "to": "錨", "after": "等，", "source": "qwen:qwen/qwen3.8-27b", "note": "定毛→定錨"}
+{"start": 2765.25, "pos": 2, "before": "幹，", "from": "gay", "to": "假", "after": "掰，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談單身對有孩子的感受，「假掰」意為裝態作秀，與語音及語境完全吻合；Breeze 亦聽為「假掰」。"}
+{"start": 2766.29, "pos": 12, "before": "麼孩子控", "from": "制", "to": "之類", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「孩子控之類」指這類人；Breeze 聽為「孩子控之類」，現行稿誤將「控之類」拆為「控制」。"}
 {"start": 2865.51, "pos": 4, "before": "他要去搞", "from": "TerraFab", "to": "TeraFab", "after": ",", "source": "git:d43172a"}
 {"start": 2905.55, "pos": 7, "before": "加他是有", "from": "填", "to": "減", "after": "損，", "source": "git:d43172a"}
 {"start": 2912.09, "pos": 8, "before": "都擔心他", "from": "Terraflap", "to": "TeraFab", "after": "的財務問", "source": "git:d43172a"}

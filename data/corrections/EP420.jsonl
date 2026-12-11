@@ -8,6 +8,8 @@
 {"start": 205.8, "pos": 1, "before": "那", "from": "陽", "to": "揚", "after": "明光不一", "source": "qwen:qwen/qwen3.8-27b", "note": "陽明光→揚明光"}
 {"start": 207.56, "pos": 2, "before": "但是", "from": "預金", "to": "玉晶", "after": "光就是穩", "source": "qwen:qwen/qwen3.8-27b", "note": "預金光→玉晶光"}
 {"start": 230.74, "pos": 13, "before": "知道說那", "from": "預金", "to": "玉晶", "after": "光營收會", "source": "qwen:qwen/qwen3.8-27b", "note": "預金光→玉晶光"}
+{"start": 391.95, "pos": 0, "before": "", "from": "一直", "to": "漲漲漲漲", "after": "漲，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示此處為口語結巴重複「漲漲漲漲漲」，現行逐字稿濃縮成「一直漲」漏掉了原始語音。"}
+{"start": 470.27, "pos": 0, "before": "", "from": "幹麥我被供，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺句。對照聽寫此處無對應語音，且後文[471.19]已正確接續 Fan Out Panel Level Packaging。"}
 {"start": 475.91, "pos": 24, "before": "那種什麼", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 597.89, "pos": 5, "before": "以在導線", "from": "價", "to": "架", "after": "這邊可能", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}
 {"start": 676.75, "pos": 4, "before": "因為這個", "from": "FLPLP", "to": "FOPLP", "after": "的一個滲", "source": "qwen:qwen/qwen3.8-27b", "note": "FLPLP→FOPLP"}
@@ -17,7 +19,9 @@
 {"start": 704.63, "pos": 8, "before": "看到這個", "from": "COWAS", "to": "CoWoS", "after": "的封裝所", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 715.59, "pos": 1, "before": "那", "from": "COWAS", "to": "CoWoS", "after": "就是供不", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 716.97, "pos": 15, "before": "也有一個", "from": "FLPLP", "to": "FOPLP", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "FLPLP→FOPLP"}
+{"start": 920.66, "pos": 0, "before": "", "from": "我幫你", "to": "包含", "after": "說像是可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我幫你說」語意不通且與上下文不符；對照聽寫為「包含說」，符合前後文語句邏輯。"}
 {"start": 923.72, "pos": 12, "before": "高的一個", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 一個Kager→一個CAGR; 個Kager→個CAGR"}
+{"start": 950.42, "pos": 8, "before": "判斷它的", "from": "capacity", "to": "capex", "after": "應該不會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文「沒有要花出這麼多的錢」明確指資本支出 capex，非產能 capacity。"}
 {"start": 973.2, "pos": 3, "before": "那針對", "from": "COWAS", "to": "CoWoS", "after": "的部分，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 984.16, "pos": 3, "before": "廣達跟", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1025.36, "pos": 9, "before": "發展性的", "from": "Selestika", "to": "Celestica", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Selestika→Celestica"}
@@ -59,6 +63,7 @@
 {"start": 1295.95, "pos": 6, "before": "前我們在", "from": "微", "to": "緯", "after": "創看到的", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
 {"start": 1519.59, "pos": 1, "before": "買", "from": "臺", "to": "台", "after": "積就是臺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1519.59, "pos": 5, "before": "台積就是", "from": "臺", "to": "台", "after": "積本來就", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1544.57, "pos": 21, "before": "有一些上", "from": "秀", "to": "修", "after": "的機會，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為「上修的機會」，Breeze 亦聽為「上修」。"}
 {"start": 1549.59, "pos": 5, "before": "者說這個", "from": "星球", "to": "實際", "after": "的東西其", "source": "llm:qwen/qwen3.8-27b", "note": "星球的東西→實際的東西 (term)"}
 {"start": 1568.46, "pos": 2, "before": "然後", "from": "COWAS", "to": "CoWoS", "after": " SOI", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1718.44, "pos": 2, "before": "感恩", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
@@ -68,6 +73,7 @@
 {"start": 1736.64, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1748.48, "pos": 5, "before": "105是", "from": "文貌", "to": "穩懋", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌，→穩懋，; 是文貌→是穩懋"}
 {"start": 1749.98, "pos": 7, "before": "6是宏捷", "from": "克", "to": "科", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏捷克→宏捷科"}
+{"start": 2085.46, "pos": 0, "before": "", "from": "I don't know,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺插入，對照聽寫此處無對應語句。"}
 {"start": 2085.92, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2086.36, "pos": 2, "before": "感謝", "from": "艾", "to": "癌", "after": "大分享優", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2097.9, "pos": 2, "before": "想請", "from": "艾", "to": "癌", "after": "大用金牌", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

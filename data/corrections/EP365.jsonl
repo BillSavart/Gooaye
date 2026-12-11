@@ -1,5 +1,6 @@
 {"start": 355.71, "pos": 5, "before": "後從那個", "from": "魯伊", "to": "汝矣", "after": "島，這個", "source": "git:bc19257"}
 {"start": 355.71, "pos": 59, "before": "反正就是", "from": "Handay", "to": "The Hyundai", "after": " Seo", "source": "git:bc19257"}
+{"start": 445.35, "pos": 0, "before": "", "from": "但是誤", "to": "光是悟", "after": "到價格的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "但是誤到→光是悟到"}
 {"start": 698.33, "pos": 27, "before": "定拿到了", "from": "揮打", "to": "輝達", "after": "的H系列", "source": "git:bc19257"}
 {"start": 741.91, "pos": 33, "before": "很差，那", "from": "PIMIC POWER", "to": "PMIC", "after": "也沒有太", "source": "git:bc19257"}
 {"start": 761.89, "pos": 4, "before": "那不然說", "from": "COWAS", "to": "CoWoS", "after": "的機臺數", "source": "git:bc19257"}
@@ -8,16 +9,23 @@
 {"start": 820.01, "pos": 11, "before": "意到這個", "from": "COWAS", "to": "CoWoS", "after": "的數字呢", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 835.89, "pos": 22, "before": "啦，一個", "from": "揮打", "to": "輝達", "after": "的DGX", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 852.6, "pos": 40, "before": "就是等到", "from": "揮打", "to": "輝達", "after": "爸爸，", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達"}
+{"start": 866.76, "pos": 39, "before": "觀念其實", "from": "沒", "to": "我們也", "after": "講過很多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫有「我們也」，現行逐字稿漏詞。"}
 {"start": 903.02, "pos": 56, "before": "就直接看", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 910.04, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "的上次開", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1091.38, "pos": 26, "before": "，就像說", "from": "微影", "to": "緯穎", "after": "，或者說", "source": "git:bc19257"}
 {"start": 1249.24, "pos": 9, "before": "很唬爛的", "from": "COWAS", "to": "CoWoS", "after": "數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 的COWAS→的CoWoS"}
+{"start": 1357.79, "pos": 12, "before": "成一個血", "from": "汗，", "to": "海，你知道嗎，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "血汗→血海，補回口語"}
 {"start": 1429.3, "pos": 3, "before": "我們在", "from": "COWAS", "to": "CoWoS", "after": "這邊有注", "source": "git:bc19257"}
 {"start": 1439.72, "pos": 7, "before": "台灣兩個", "from": "私事", "to": "濕", "after": "製程的廠", "source": "git:bc19257"}
 {"start": 1471.38, "pos": 10, "before": "拖一堆的", "from": "COWAS", "to": "CoWoS", "after": "的製程，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 的COWAS→的CoWoS"}
 {"start": 1487.6, "pos": 4, "before": "然後外加", "from": "AMCORE", "to": "Amkor", "after": "的一個產", "source": "git:bc19257"}
+{"start": 1559.54, "pos": 1, "before": "像", "from": "我現在過", "to": "有些人會", "after": "去引用說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示原音為「像有些人會去引用說」，現行逐字稿「像我現在過去引用說」明顯辨識錯誤。"}
 {"start": 1673.8, "pos": 6, "before": "部拉回來", "from": "付", "to": "複", "after": "委託做，", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1676.72, "pos": 2, "before": "因為", "from": "付", "to": "複", "after": "委託就變", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
+{"start": 1749.82, "pos": 1, "before": "你", "from": "有", "to": "以為我", "after": "時間很多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文語意一致，現行逐字稿明顯聽錯。"}
+{"start": 1784.02, "pos": 5, "before": "正你住一", "from": "間就", "to": "起", "after": "一定會吵", "source": "dual_asr:breeze25+qwen4+pass2", "note": "住一起＋補回漏句"}
+{"start": 1784.02, "pos": 8, "before": "一起一定", "from": "", "to": "就", "after": "會吵架，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "住一起＋補回漏句"}
+{"start": 1784.02, "pos": 13, "before": "會吵架，", "from": "", "to": "只能夠說準備好吵架然後要快樂的吵架吵完之後還是一家人。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "住一起＋補回漏句"}
 {"start": 1841.54, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大無安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1867.34, "pos": 2, "before": "還請", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1868.28, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大彈吉他", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -34,9 +42,11 @@
 {"start": 2373.09, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2387.99, "pos": 1, "before": "陳", "from": "靜才", "to": "進財", "after": "還錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2389.91, "pos": 3, "before": "我在陳", "from": "靜才", "to": "進財", "after": "的股票上", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
+{"start": 2411.89, "pos": 0, "before": "", "from": "你", "to": "真的", "after": "會發現說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「真的會發現說」，現行逐字稿漏聽「真的」且多餘一個「你」。"}
 {"start": 2421.27, "pos": 3, "before": "所以陳", "from": "靜才", "to": "進財", "after": "的股票，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2423.61, "pos": 1, "before": "聯", "from": "貿", "to": "茂", "after": "，", "source": "git:bc19257"}
 {"start": 2424.57, "pos": 0, "before": "", "from": "文貿", "to": "穩懋", "after": "，", "source": "git:bc19257"}
 {"start": 2430.71, "pos": 7, "before": "跑去什麼", "from": "臺光店", "to": "台光電", "after": "，", "source": "git:bc19257"}
 {"start": 2432.01, "pos": 0, "before": "", "from": "臺耀", "to": "台燿", "after": "，", "source": "git:bc19257"}
 {"start": 2433.83, "pos": 6, "before": "只要做聯", "from": "貿", "to": "茂", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聯貿→聯茂"}
+{"start": 2764.45, "pos": 0, "before": "", "from": "你", "to": "雖然有些人聽會聽不下去他就是", "after": "想要去做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回遺漏前段文字"}

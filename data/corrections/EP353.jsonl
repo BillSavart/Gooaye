@@ -2,6 +2,7 @@
 {"start": 54.7, "pos": 22, "before": "費領取橘", "from": "蟲", "to": "寵", "after": "、橘化身", "source": "git:bc19257"}
 {"start": 63.06, "pos": 11, "before": "下，宇峻", "from": "澳聽", "to": "奧汀", "after": "算少數台", "source": "git:bc19257"}
 {"start": 84.82, "pos": 3, "before": "同時在", "from": "古來", "to": "股癌", "after": "粉專的留", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 147.82, "pos": 9, "before": "我來說是", "from": "符合我自己的健康", "to": "浮雲啦", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「符合我自己的健康」語意不通，對照聽寫為「浮雲啦」（浮雲＝身外之物），前後文談體重與飲食態度完全吻合。"}
 {"start": 459.08, "pos": 8, "before": "量的可能", "from": "胎質", "to": "台指", "after": "期胎質選", "source": "qwen:qwen/qwen3.8-27b", "note": "胎質期→台指期"}
 {"start": 569.74, "pos": 4, "before": "那還是說", "from": "打抗", "to": "達康", "after": "泡沫爆掉", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 944.64, "pos": 4, "before": "可是那個", "from": "PV", "to": "P/E", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
@@ -10,6 +11,8 @@
 {"start": 1039.54, "pos": 0, "before": "", "from": "CATHYWOOD", "to": "Cathie Wood", "after": ",", "source": "review", "note": "tier1c: Cathie Wood"}
 {"start": 1064.34, "pos": 1, "before": "從", "from": "偽", "to": "緯", "after": "創這邊給", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1197.84, "pos": 9, "before": "大立光跟", "from": "鬱金", "to": "玉晶", "after": "光去廝殺", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
+{"start": 1230.64, "pos": 0, "before": "", "from": "需要說", "to": "舉例來說，", "after": "Open", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽的舉例來說"}
+{"start": 1230.64, "pos": 19, "before": "家的AI", "from": ",", "to": "，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽的舉例來說"}
 {"start": 1468.37, "pos": 3, "before": "宏碩跟", "from": "星雲", "to": "辛耘", "after": "的法說，", "source": "git:bc19257"}
 {"start": 1468.37, "pos": 0, "before": "", "from": "宏碩", "to": "弘塑", "after": "跟辛耘的", "source": "llm:qwen/qwen3.8-27b", "note": "宏碩→弘塑 (company)"}
 {"start": 1572.29, "pos": 7, "before": "麼一千個", "from": "吉蘭", "to": "捷安", "after": "特，", "source": "llm:qwen/qwen3.8-27b", "note": "吉蘭特→捷安特 (company)"}
@@ -44,6 +47,7 @@
 {"start": 2675.42, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2676.02, "pos": 7, "before": "實我聽過", "from": "AIDA", "to": "癌大", "after": "分享，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2681.66, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2681.66, "pos": 0, "before": "", "from": "癌", "to": "我長", "after": "大之後，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我長大之後」，語意為長大後覺得跟爸媽沒話聊，與上下文一致；「癌大之後」語意不通。"}
 {"start": 2685.1, "pos": 3, "before": "想知道", "from": "AIDA", "to": "癌大", "after": "都跟媽媽", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2687.88, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "會自顧自", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
 {"start": 2689.8, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "關於活在", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

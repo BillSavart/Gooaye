@@ -1,5 +1,9 @@
+{"start": 82.8, "pos": 24, "before": "tify", "from": "一下", "to": "現在", "after": "不用密碼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文一致：聽眾告知Spotify現在不用密碼了，現行稿「一下…勒」為誤聽。"}
+{"start": 82.8, "pos": 30, "before": "不用密碼", "from": "勒", "to": "了耶", "after": "？", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文一致：聽眾告知Spotify現在不用密碼了，現行稿「一下…勒」為誤聽。"}
 {"start": 581.05, "pos": 9, "before": "得特別的", "from": "悖", "to": "悲", "after": "觀，", "source": "llm:qwen/qwen3.8-27b", "note": "悖觀→悲觀 (term)"}
+{"start": 718.21, "pos": 14, "before": "裡面都是", "from": "媽", "to": "", "after": "內建5G", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「媽」為幻覺多餘字，對照聽寫無此字。"}
 {"start": 781.07, "pos": 6, "before": "插了兩張", "from": "灰", "to": "輝", "after": "達的小顯", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
+{"start": 1198.6, "pos": 1, "before": "你", "from": "會", "to": "有沒有", "after": "發現難賺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你有沒有發現」，語氣為反問，與前文「你會發現你就很難賺錢了」的陳述形成對比，現行逐字稿誤將反問句改為陳述句。"}
 {"start": 1462.05, "pos": 3, "before": "那有些", "from": "明細", "to": "免洗", "after": "手遊，", "source": "git:bc19257"}
 {"start": 1609.07, "pos": 2, "before": "那在", "from": "臺", "to": "台", "after": "積在其他", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1638.75, "pos": 9, "before": "採用這些", "from": "AGE", "to": "Edge", "after": "的AI ", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
@@ -11,6 +15,9 @@
 {"start": 1734.04, "pos": 3, "before": "它也是", "from": "AGE", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1755.12, "pos": 0, "before": "", "from": "AGE", "to": "Edge", "after": "元年才是", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1773.24, "pos": 8, "before": "帶動這些", "from": "AGE", "to": "Edge", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
+{"start": 1844.2, "pos": 2, "before": "就是", "from": "", "to": "直", "after": "上到那種", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「直上到那種」，現行逐字稿漏掉「直」字。"}
+{"start": 1866.0, "pos": 0, "before": "", "from": "地位", "to": "query ", "after": "3749", "source": "dual_asr:breeze25+qwen4+pass2", "note": "地位→query誤聽"}
+{"start": 1866.0, "pos": 14, "before": "2477", "from": ",", "to": "，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "地位→query誤聽"}
 {"start": 1890.32, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號學長學", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1901.96, "pos": 5, "before": "問一下果", "from": "來", "to": "癌", "after": "大大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1974.88, "pos": 5, "before": "一定是把", "from": "維", "to": "胃", "after": "納量塞到", "source": "git:bc19257"}

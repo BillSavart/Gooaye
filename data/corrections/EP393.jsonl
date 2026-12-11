@@ -1,7 +1,9 @@
 {"start": 0.0, "pos": 20, "before": "目由簡單", "from": "簡單", "to": "", "after": "贊助。", "source": "git:bc19257"}
+{"start": 151.12, "pos": 28, "before": "大家都是", "from": "別", "to": "比較不要", "after": "的。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「別的」語意不通，對照聽寫為「比較不要的」，上下文在說土狗不受歡迎、不想要，語意完全吻合。"}
 {"start": 472.99, "pos": 3, "before": "就只有", "from": "揮打", "to": "輝達", "after": "一家。", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 474.03, "pos": 14, "before": "點在霸凌", "from": "揮打", "to": "輝達", "after": "一家。", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 479.99, "pos": 11, "before": "只會鎖到", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達"}
+{"start": 495.13, "pos": 16, "before": "TEL的", "from": "高低II", "to": "Gaudi 2", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「高低II」為「Gaudi 2」的語音誤聽，對照聽寫亦還原為Intel相關產品，且本集報告明確提及Intel Gaudi 2。"}
 {"start": 811.35, "pos": 2, "before": "像是", "from": "CoreWeb", "to": "CoreWeave", "after": ",", "source": "git:bc19257"}
 {"start": 888.79, "pos": 4, "before": "本來在法", "from": "輪", "to": "人", "after": "圈的共識", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 977.33, "pos": 2, "before": "這個", "from": "柏", "to": "博", "after": "通就是蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "柏通→博通"}
@@ -18,11 +20,13 @@
 {"start": 1062.17, "pos": 5, "before": "除了這個", "from": "柏", "to": "博", "after": "通之外，", "source": "qwen:qwen/qwen3.8-27b", "note": "柏通→博通"}
 {"start": 1064.75, "pos": 7, "before": "TK或是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1080.14, "pos": 10, "before": "的他一個", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
+{"start": 1139.9, "pos": 7, "before": "說本來的", "from": "Kager50", "to": "CAGR 50", "after": "%", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Kager為CAGR誤聽，後文已正確出現CAGR"}
 {"start": 1143.34, "pos": 2, "before": "那叫", "from": "Kager", "to": "CAGR", "after": "就是下修", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}
 {"start": 1144.72, "pos": 4, "before": "但是這個", "from": "Kager", "to": "CAGR", "after": "並不是說", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 個Kager→個CAGR"}
 {"start": 1667.76, "pos": 7, "before": "地那什麼", "from": "Kishinei", "to": "Chișinău", "after": ",", "source": "git:bc19257"}
 {"start": 1669.74, "pos": 0, "before": "", "from": "蝦多啊", "to": "瞎透了", "after": "，", "source": "git:bc19257"}
 {"start": 1676.3, "pos": 4, "before": "你的那個", "from": "Mordovan", "to": "Moldovan", "after": " roo", "source": "git:bc19257"}
+{"start": 2025.5, "pos": 14, "before": "會被課高", "from": "而", "to": "額", "after": "所得稅，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「課高而」為漏字錯聽，對照聽寫明確為「課高額所得稅」。"}
 {"start": 2410.2, "pos": 6, "before": "中的新幣", "from": "掛", "to": "括", "after": "號捐款跑", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2415.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號RUS", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2797.56, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大午安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -1,13 +1,18 @@
+{"start": 236.01, "pos": 0, "before": "", "from": "你做", "to": "他們給", "after": "出來的f", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「他們給出來的 feedback」，現行逐字稿誤將主詞聽成「你」、動詞聽成「做出來」。"}
+{"start": 407.51, "pos": 8, "before": "就只知道", "from": "M&M", "to": "Eminem", "after": "嘛，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講饒舌歌手（阿姆、50 Cent），對照聽寫清楚辨識為 Eminem；M&M 是糖果品牌，明顯誤聽。"}
 {"start": 414.91, "pos": 7, "before": "歡打遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 416.11, "pos": 2, "before": "遊戲", "from": "網", "to": "王", "after": "卡其實也", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 419.27, "pos": 14, "before": "會玩遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 584.99, "pos": 9, "before": "對AI ", "from": "Service", "to": "Server", "after": "的一些豁", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談關稅與硬體供應鏈豁免，應為 AI Server 而非 AI Service。"}
 {"start": 1040.0, "pos": 8, "before": "些人去追", "from": "Quast", "to": "Quanta", "after": "端的數字", "source": "llm:qwen/qwen3.8-27b", "note": "Quast→Quanta (company)"}
 {"start": 1049.56, "pos": 9, "before": "供應鏈以", "from": "泰國", "to": "台股", "after": "來講的話", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 1052.2, "pos": 7, "before": "像智邦、", "from": "茂", "to": "貿", "after": "聯、高技", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1078.42, "pos": 3, "before": "它叫做", "from": "Total", "to": "In-Row", "after": " Hea", "source": "git:a4277a0"}
 {"start": 1204.39, "pos": 11, "before": "k裡面去", "from": "Coplate", "to": "Cold Plate", "after": "散熱之後", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplate→Cold Plate"}
+{"start": 1213.33, "pos": 0, "before": "", "from": "我也在", "to": "是不會再", "after": "搭配一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文語意為「一般是不會再搭配」，對照聽寫一致；現行逐字稿「我也在搭配」明顯聽錯。"}
 {"start": 1279.87, "pos": 2, "before": "就像", "from": "ABC", "to": "AVC", "after": "啦，", "source": "git:a4277a0"}
 {"start": 1295.09, "pos": 5, "before": "後去委外", "from": "頭", "to": "投", "after": "片之外呢", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1311.25, "pos": 3, "before": "它本身", "from": "之外呢", "to": "是不便宜的", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「不便宜的」，誤將語音辨識為「之外」。對照聽寫明確顯示「它本身是不便宜的」，且與後文「假設我用整套的東西可能在套用在我們Data Center裡面"}
 {"start": 1353.4, "pos": 19, "before": "最新模型", "from": "Grog4", "to": "Grok 4", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog4→Grok"}
 {"start": 1356.68, "pos": 3, "before": "那現在", "from": "Grog4", "to": "Grok 4", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog4→Grok"}
 {"start": 1359.88, "pos": 4, "before": "那如果是", "from": "Grog4", "to": "Grok 4", "after": " Hea", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog4→Grok"}
@@ -17,6 +22,7 @@
 {"start": 1452.16, "pos": 0, "before": "", "from": "Grog4", "to": "Grok 4", "after": "要稍微想", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog4→Grok"}
 {"start": 1454.78, "pos": 6, "before": "再來其實", "from": "Grog", "to": "Grok", "after": "系列，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
 {"start": 1606.23, "pos": 2, "before": "那像", "from": "Grag", "to": "Grok", "after": "如果可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Grag→Grok"}
+{"start": 1635.15, "pos": 7, "before": "可能比較", "from": "簡單", "to": "機敏的資訊", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「簡單」明顯為誤聽，對照聽寫還原為「機敏的資訊」，語意與上下文一致。"}
 {"start": 1645.43, "pos": 10, "before": "的去使用", "from": "Grag4", "to": "Grok 4", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "Grag4→Grok"}
 {"start": 1725.5, "pos": 5, "before": "能就像說", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1787.14, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大當初覺", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -24,6 +30,7 @@
 {"start": 1800.14, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1931.83, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1940.73, "pos": 3, "before": "那請問", "from": "愛", "to": "癌", "after": "大青少年", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1982.67, "pos": 1, "before": "我", "from": "", "to": "以前小時候很愛所以我爸", "after": "就會買一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原漏句：對照聽寫明確包含「我以前小時候很愛所以」及「我爸」，現行逐字稿遺漏此段。"}
 {"start": 2034.39, "pos": 0, "before": "", "from": "Astrobar", "to": "Astro Bot", "after": "最新的把", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar→Astro Bot"}
 {"start": 2202.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2208.71, "pos": 3, "before": "那希望", "from": "愛", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -33,12 +40,16 @@
 {"start": 2251.15, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2311.69, "pos": 7, "before": "2是大井", "from": "蹦", "to": "泵", "after": "浦嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "大井蹦浦→大井泵浦"}
 {"start": 2328.87, "pos": 4, "before": "那像大井", "from": "蹦", "to": "泵", "after": "浦，", "source": "qwen:qwen/qwen3.8-27b", "note": "大井蹦浦→大井泵浦"}
+{"start": 2450.84, "pos": 2, "before": "安安", "from": "", "to": "，謝", "after": "謝寶貝，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「謝謝宝贝」，現行逐字稿漏了「谢谢」的第二个字且多了「安」。结合上下文是听众留言感谢主播，应为「安安，谢谢宝贝」。"}
 {"start": 2516.46, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "的投資公", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2525.76, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2532.72, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "以下理解", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2544.1, "pos": 0, "before": "", "from": "V88", "to": "V8P", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文列舉 TPU 代號序列 V6/V7/V8，對照聽寫明確為 v8p，V88 非合理代號。"}
 {"start": 2545.14, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "解惑愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2606.46, "pos": 7, "before": "留言安安", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2648.88, "pos": 3, "before": "相信有", "from": "來", "to": "癌", "after": "大的祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2677.7, "pos": 0, "before": "", "from": "付Panda", "to": "foodpanda", "after": "跟Ube", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名錯誤，對照聽寫與上下文均為 foodpanda"}
+{"start": 2686.1, "pos": 1, "before": "欸", "from": "阿", "to": "癌", "after": "大你知道", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「阿大」應為「癌大」（對謝孟恭的常見稱呼），同音誤判。"}
 {"start": 2776.21, "pos": 6, "before": "聽眾來報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2798.93, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2836.57, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}

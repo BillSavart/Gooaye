@@ -1,12 +1,40 @@
 {"start": 15.36, "pos": 18, "before": "泰證券，", "from": "每", "to": "美", "after": "股ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 15.36, "pos": 3, "before": "別以為", "from": "付", "to": "複", "after": "委託手續", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託; 每股→美股"}
 {"start": 21.64, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股定期定", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 39.2, "pos": 9, "before": "以前透過", "from": "諸位", "to": "主委", "after": "的專屬連", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出「主委」是聽眾對主持人的稱呼，語音相同但現行稿誤判為「諸位」。"}
+{"start": 45.12, "pos": 2, "before": "連結", "from": "文方", "to": "我們會放", "after": "在資訊欄", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「文方在」明顯為誤聽，對照聽寫「我們會放在」與前後文語意完全吻合。"}
+{"start": 47.42, "pos": 21, "before": "真的覺得", "from": "金皮麗靜", "to": "精疲力盡", "after": "啊，真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 47.42, "pos": 30, "before": "，真的是", "from": "金皮麗靜", "to": "精疲力盡", "after": "啊，我好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 295.41, "pos": 6, "before": "來當然我", "from": "", "to": "有", "after": "聽信聽眾", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「殘言」明顯為「傳言」之誤聽，對照聽寫一致。"}
+{"start": 295.41, "pos": 12, "before": "信聽眾的", "from": "殘", "to": "傳", "after": "言啦，就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「殘言」明顯為「傳言」之誤聽，對照聽寫一致。"}
+{"start": 322.32, "pos": 24, "before": "還是什麼", "from": "Live", "to": "Light", "after": " Fla", "source": "dual_asr:breeze25+qwen4+pass2", "note": "可樂口味應為 Light Flavor，非 Live Flavor。"}
+{"start": 322.32, "pos": 79, "before": "，還是說", "from": "素", "to": "速", "after": "食店的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「素食店」為「速食店」之誤聽，語境為不同通路的可樂。"}
+{"start": 322.32, "pos": 95, "before": "我就是媽", "from": "", "to": "的", "after": "每個地方", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字，對照聽寫為「媽的每個地方都喝」。"}
+{"start": 381.48, "pos": 7, "before": "這邊天氣", "from": "好", "to": "很冷", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文「所以什麼東西冷冷的都很好喝」明確指天氣冷，現行逐字稿漏聽「很冷」。"}
+{"start": 443.54, "pos": 0, "before": "", "from": "", "to": "現在每個人都裝鐵窗，", "after": "那對小偷", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 在此處有「現在每個人都裝鐵窗」，Whisper 漏聽此句。上下文語意完整需要此句銜接。"}
+{"start": 443.54, "pos": 117, "before": "能把那種", "from": "正式", "to": "政治", "after": "人物，那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正式人物」明顯為「政治人物」的誤聽，Breeze 正確辨識為「政治人物」。"}
+{"start": 443.54, "pos": 152, "before": "掛出來，", "from": "看", "to": "幹", "after": "他每個都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 有「幹他每個都他媽超級幹醜的」，Whisper 漏聽語助詞「幹」及髒話「他媽」。"}
+{"start": 443.54, "pos": 157, "before": "他每個都", "from": "", "to": "他媽", "after": "超級幹醜", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 有「幹他每個都他媽超級幹醜的」，Whisper 漏聽語助詞「幹」及髒話「他媽」。"}
+{"start": 443.54, "pos": 168, "before": "，把這些", "from": "正式", "to": "政治", "after": "人物扛棒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正式人物」應為「政治人物」，且 Breeze 有「的」字。"}
+{"start": 443.54, "pos": 172, "before": "政治人物", "from": "", "to": "的", "after": "扛棒都拆", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正式人物」應為「政治人物」，且 Breeze 有「的」字。"}
+{"start": 443.54, "pos": 216, "before": "些什麼亂", "from": "天", "to": "停車的啊", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「亂天」明顯截斷，Breeze 辨識為「亂停車的啊」，與後文（人行道盆栽、路霸）語境一致。"}
+{"start": 505.56, "pos": 68, "before": "，不知道", "from": "怎", "to": "為什", "after": "麼這麼多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「不知道為什麼這麼多人」，現行稿漏了「麼」字。"}
+{"start": 594.2, "pos": 59, "before": "阿摩尼亞", "from": "油", "to": "也會", "after": "開始散掉", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「ammonia 也會開始散掉」，現行逐字稿誤將「也」聽成「油」。"}
+{"start": 594.2, "pos": 106, "before": "敗的鯊魚", "from": "", "to": "乾", "after": "，幹，我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「腐敗的鯊魚乾」，漏聽了「乾」字。"}
+{"start": 610.76, "pos": 55, "before": "我的期待", "from": "概", "to": "給", "after": "很高，所", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「期待蓋很高」，即「期待給很高」，現行逐字稿誤聽為「概」。"}
 {"start": 678.61, "pos": 164, "before": "，未來的", "from": "Kager", "to": "CAGR", "after": "可能還是", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 770.59, "pos": 164, "before": "變成一堆", "from": "知難", "to": "汁男", "after": "，全部在", "source": "llm:qwen/qwen3.8-27b", "note": "知難→汁男 (term)"}
 {"start": 831.73, "pos": 51, "before": "，因為大", "from": "全職", "to": "權值", "after": "我本來想", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 1070.97, "pos": 131, "before": "一個垃圾", "from": "痕跡", "to": "成績", "after": "，你想說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 1100.77, "pos": 157, "before": "該是一個", "from": "搭", "to": "打", "after": "底的結束", "source": "dual_asr:breeze25+qwen4+pass2", "note": "財經用語為「打底」（築底），非「搭底」"}
 {"start": 1160.47, "pos": 129, "before": "伺服器在", "from": "Bonecos", "to": "BOM cost", "after": "上面差不", "source": "git:bc19257"}
 {"start": 1190.45, "pos": 13, "before": "可能價格", "from": "Bonecos", "to": "BOM cost", "after": "變高大家", "source": "git:bc19257"}
+{"start": 1220.45, "pos": 5, "before": "市場上面", "from": "斜", "to": "血", "after": "賺一頓的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同一集區段內\"血賺一頓\"的第二次出現，對照聽寫亦指向相同語句。"}
 {"start": 1305.45, "pos": 11, "before": "馬遜這邊", "from": "Anna Perna", "to": "Annapurna", "after": "也是有大", "source": "git:bc19257"}
+{"start": 1404.0, "pos": 23, "before": "沒有關係", "from": "算", "to": "雖然", "after": "他媽的A", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文一致：「雖然」被誤聽為「算」、「AMD槓桿」應為「AMD幹」（髒話），「我上一單買了100」漏了「只」字。"}
+{"start": 1404.0, "pos": 31, "before": "的AMD", "from": "槓桿", "to": "幹", "after": "我上一單", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文一致：「雖然」被誤聽為「算」、「AMD槓桿」應為「AMD幹」（髒話），「我上一單買了100」漏了「只」字。"}
+{"start": 1404.0, "pos": 37, "before": "上一單買", "from": "", "to": "只買", "after": "了100", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文一致：「雖然」被誤聽為「算」、「AMD槓桿」應為「AMD幹」（髒話），「我上一單買了100」漏了「只」字。"}
+{"start": 1409.04, "pos": 15, "before": "是我的一", "from": "系列", "to": "些", "after": "想法", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「一些想法」，現行逐字稿多出「一列」屬幻覺。"}
 {"start": 1412.34, "pos": 22, "before": "5274", "from": "信華", "to": " 信驊", "after": "那信華他", "source": "git:bc19257"}
 {"start": 1412.34, "pos": 30, "before": "信華他的", "from": "BNC", "to": "BMC", "after": "晶片在全", "source": "git:bc19257"}
 {"start": 1412.34, "pos": 27, "before": "信驊那信", "from": "華", "to": "驊", "after": "他的BM", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
@@ -19,14 +47,23 @@
 {"start": 1497.0, "pos": 15, "before": "經開出來", "from": "瞭", "to": "了", "after": "然後後面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1681.5, "pos": 2, "before": "PA", "from": "色屏", "to": "射頻", "after": "他最大的", "source": "qwen:qwen/qwen3.8-27b", "note": "色屏→射頻"}
 {"start": 1825.26, "pos": 4, "before": "想要請教", "from": "挨", "to": "癌", "after": "大有關交", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1873.04, "pos": 7, "before": "線很多人", "from": "覺得", "to": "就會", "after": "把部位剪", "source": "dual_asr:breeze25+qwen4+pass2", "note": "剪→減、覺得→就會"}
+{"start": 1873.04, "pos": 12, "before": "會把部位", "from": "剪", "to": "減", "after": "掉不一定", "source": "dual_asr:breeze25+qwen4+pass2", "note": "剪→減、覺得→就會"}
+{"start": 1873.04, "pos": 24, "before": "可是開始", "from": "剪", "to": "減", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "剪→減、覺得→就會"}
+{"start": 1876.68, "pos": 15, "before": "的季線拉", "from": "走", "to": "出來", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「拉走」→「拉出來」依對照聽寫修正"}
 {"start": 1905.92, "pos": 10, "before": "制器就像", "from": "Jack Miller", "to": "Stanley Druckenmiller", "after": "講的", "source": "git:bc19257"}
 {"start": 1947.28, "pos": 8, "before": "人他說嗨", "from": "愛", "to": "癌", "after": "大幾個非", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1955.1, "pos": 1, "before": "做", "from": "愛", "to": "癌", "after": "大Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1986.3, "pos": 1, "before": "那", "from": "失憶", "to": "世紀", "after": "帝國最喜", "source": "git:bc19257"}
 {"start": 1986.3, "pos": 16, "before": "哥德可以", "from": "緊", "to": "狂", "after": "噴", "source": "git:bc19257"}
+{"start": 1989.02, "pos": 8, "before": "無腦緊噴", "from": "雷", "to": "累", "after": "到大後期", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「雷到」→「累到」（同音）；「雅寶」→「壓爆」（同音錯字）；段尾漏「這就是我…路數」，對照聽寫與後文[1994.16]「路數然後下面這個」吻合。"}
+{"start": 1989.02, "pos": 23, "before": "濟把人家", "from": "雅寶這個", "to": "壓爆這就是我", "after": "最喜歡的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「雷到」→「累到」（同音）；「雅寶」→「壓爆」（同音錯字）；段尾漏「這就是我…路數」，對照聽寫與後文[1994.16]「路數然後下面這個」吻合。"}
+{"start": 1989.02, "pos": 35, "before": "歡的一個", "from": "", "to": "路數", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「雷到」→「累到」（同音）；「雅寶」→「壓爆」（同音錯字）；段尾漏「這就是我…路數」，對照聽寫與後文[1994.16]「路數然後下面這個」吻合。"}
 {"start": 2063.38, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大GG也", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 艾大→癌大"}
 {"start": 2063.38, "pos": 10, "before": "大那想請", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大; 艾大→癌大"}
+{"start": 2072.16, "pos": 16, "before": "言的勾勾", "from": "最", "to": "主委", "after": "您好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「最」為「主」之誤聽，後文多次出現「勾勾」稱呼且詞彙提示明確指出「主委」為 listeners 對主持人的稱呼。"}
 {"start": 2112.51, "pos": 14, "before": "沒有理由", "from": "艾", "to": "癌", "after": "大苗栗頂", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2112.51, "pos": 24, "before": "立地正氣", "from": "難", "to": "男", "after": "苗栗出好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在稱讚苗栗男兒頂天立地，「正氣男」才合理；「難」語意不通。對照聽寫亦為「正氣男」。"}
 {"start": 2120.73, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大推坑", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2122.27, "pos": 15, "before": "母好正氣", "from": "掛", "to": "括", "after": "號小我兩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2130.35, "pos": 19, "before": "以來以為", "from": "艾", "to": "癌", "after": "大說", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -34,7 +71,18 @@
 {"start": 2144.71, "pos": 2, "before": "之前", "from": "9man", "to": "Joeman", "after": "廣告啊其", "source": "git:bc19257"}
 {"start": 2144.71, "pos": 13, "before": "告啊其實", "from": "9man", "to": "Joeman", "after": "那個廣告", "source": "git:bc19257"}
 {"start": 2197.77, "pos": 43, "before": "麼他要弄", "from": "SPEC", "to": "SPAC", "after": "去募款", "source": "git:bc19257"}
+{"start": 2314.75, "pos": 19, "before": "不認同我", "from": "傻小的", "to": "三小", "after": "那沒關係", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「傻小的」為聽錯，原音應為台語髒話「三小」（什麼鬼），前後文「你可能會不認同三小」語意通順。"}
 {"start": 2336.29, "pos": 6, "before": "能不喜歡", "from": "酒麵", "to": "Joeman", "after": "他就說你", "source": "git:bc19257"}
+{"start": 2408.45, "pos": 16, "before": "理那想問", "from": "主委", "to": "如果", "after": "遇到這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「如果遇到」而非「主委遇到」，上下文是轉述來信內容，非稱呼主持人。"}
+{"start": 2672.27, "pos": 0, "before": "", "from": "", "to": "像因為這個", "after": "夏天冬天", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字並改骨癌"}
+{"start": 2672.27, "pos": 18, "before": "座都已經", "from": "股", "to": "骨", "after": "癌末期", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字並改骨癌"}
+{"start": 2677.01, "pos": 0, "before": "", "from": "", "to": "癌大安", "after": "小妹弟是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行漏聽大量文字：「小妹弟是」→「癌大安小妹第一次」、「聽到節目」→「聽癌大節目」。"}
+{"start": 2677.01, "pos": 5, "before": "大安小妹", "from": "弟是", "to": "第一次", "after": "留言兩年", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行漏聽大量文字：「小妹弟是」→「癌大安小妹第一次」、「聽到節目」→「聽癌大節目」。"}
+{"start": 2677.01, "pos": 14, "before": "兩年前聽", "from": "到", "to": "癌大", "after": "節目但聽", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行漏聽大量文字：「小妹弟是」→「癌大安小妹第一次」、「聽到節目」→「聽癌大節目」。"}
+{"start": 2781.14, "pos": 8, "before": "要壓哪一", "from": "隻", "to": "支", "after": "再生醫療", "source": "dual_asr:breeze25+qwen4+pass2", "note": "量詞改支補有字"}
+{"start": 2781.14, "pos": 13, "before": "再生醫療", "from": "幾隻", "to": "有幾支", "after": "你要壓哪", "source": "dual_asr:breeze25+qwen4+pass2", "note": "量詞改支補有字"}
+{"start": 2781.14, "pos": 21, "before": "要壓哪一", "from": "隻", "to": "支", "after": "啊你真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "量詞改支補有字"}
 {"start": 2842.03, "pos": 3, "before": "也謝謝", "from": "來", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2930.47, "pos": 0, "before": "", "from": "", "to": "像因為", "after": "這個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「像因為這個拳頭比肝硬」，現行逐字稿漏掉「像因為」，僅保留「這個」與後文重複。"}
 {"start": 2931.37, "pos": 18, "before": "的運動員", "from": "來", "to": "癌", "after": "大選我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2952.39, "pos": 19, "before": "裡那祝福", "from": "來", "to": "癌", "after": "大運動都", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

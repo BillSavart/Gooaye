@@ -1,4 +1,6 @@
 {"start": 48.72, "pos": 27, "before": "，下午被", "from": "秋口", "to": "Choco", "after": "溜完之後", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 163.8, "pos": 80, "before": "可能比較", "from": "平常", "to": "偏向", "after": "是一個紓", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「比較偏向是一個紓壓的感覺」，現行逐字稿誤將「偏向」聽為「平常」。"}
+{"start": 303.37, "pos": 54, "before": "，就川普", "from": "對外", "to": "突然", "after": "要做什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「川普突然要做什麼」，與上下文語意一致（突然間不知道、突然要做什麼），「對外」為誤聽。"}
 {"start": 325.81, "pos": 32, "before": "現在可能", "from": "頭", "to": "投", "after": "片數字的", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 349.25, "pos": 11, "before": "可能是走", "from": "COWAS", "to": "CoWoS", "after": "，後面可", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 349.25, "pos": 41, "before": "是你知道", "from": "COWAS", "to": "CoWoS", "after": ",OK,", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
@@ -10,8 +12,11 @@
 {"start": 1112.54, "pos": 12, "before": "右是賣給", "from": "AmpliPick", "to": "Anthropic", "after": ",", "source": "review", "note": "tier1b: Anthropic 1M TPU"}
 {"start": 1494.88, "pos": 2, "before": "那在", "from": "凱霞", "to": "鎧俠", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "凱霞→鎧俠"}
 {"start": 1520.16, "pos": 3, "before": "然後在", "from": "加", "to": "稼", "after": "動率方面", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
+{"start": 1638.32, "pos": 7, "before": "要去看到", "from": "他", "to": "她", "after": "不幸福，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處「他」指代前女友，應為「她」。對照聽寫亦用「她」，語意更精確。"}
 {"start": 1787.46, "pos": 4, "before": "像現在的", "from": "Solar", "to": "Sora", "after": "已經很多", "source": "git:d43172a"}
+{"start": 1895.51, "pos": 1, "before": "我", "from": "心", "to": "林", "after": "口的好鄰", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「心口」非地名，前後文與對照聽寫均指向雙北地名「林口」。"}
 {"start": 2280.43, "pos": 3, "before": "那也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2348.65, "pos": 0, "before": "", "from": "", "to": "那個效果", "after": "會比你找", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認有「那個效果」，現行漏聽。"}
 {"start": 2449.28, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2449.7, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大婚後，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2462.76, "pos": 5, "before": "問如果是", "from": "愛", "to": "癌", "after": "大被這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -20,6 +25,7 @@
 {"start": 2469.04, "pos": 6, "before": "灰達以及", "from": "Patrick", "to": "Palantir", "after": "的看法，", "source": "git:d43172a"}
 {"start": 2469.04, "pos": 2, "before": "放空", "from": "灰", "to": "輝", "after": "達以及P", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 2471.28, "pos": 3, "before": "那謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2641.54, "pos": 7, "before": "非常慶幸", "from": "還有多多", "to": "它都", "after": "解決，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「還有多多」為誤聽，對照聽寫與上下文語意均指向「它都解決」。"}
 {"start": 2653.46, "pos": 1, "before": "但", "from": "Parentier", "to": "Palantir", "after": "的話，", "source": "git:d43172a"}
 {"start": 2691.42, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2702.54, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大以及地", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

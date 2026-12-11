@@ -11,11 +11,15 @@
 {"start": 577.05, "pos": 210, "before": "，就躲到", "from": "盛虧股", "to": "聖盔谷", "after": "裡面去，", "source": "git:d43172a"}
 {"start": 577.05, "pos": 221, "before": "然後躲到", "from": "臺子", "to": "台指", "after": "期裡面去", "source": "git:d43172a"}
 {"start": 606.73, "pos": 70, "before": "西跑進去", "from": "臺子", "to": "台指", "after": "期裡面，", "source": "git:d43172a"}
+{"start": 664.85, "pos": 131, "before": "指數裡面", "from": "滿", "to": "蠻多", "after": "東西可能", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「蛮」，對照聽寫明確為「蠻多東西」。"}
+{"start": 694.21, "pos": 90, "before": "，呃，動", "from": "人", "to": "能", "after": "的東西，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「动人」為誤聽，上下文談股票族群，對照聽寫為「動能的東西」。"}
 {"start": 938.53, "pos": 132, "before": "人其實要", "from": "熟練", "to": "收斂", "after": "下去，就", "source": "git:d43172a"}
 {"start": 968.53, "pos": 136, "before": "是認為說", "from": "臺", "to": "台", "after": "積跟NV", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1058.48, "pos": 81, "before": "一些什麼", "from": "臺子", "to": "台指", "after": "，或是T", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1147.24, "pos": 40, "before": "就開始補", "from": "貼", "to": "跌", "after": "啦，就大", "source": "git:d43172a"}
 {"start": 1147.24, "pos": 57, "before": "族群就補", "from": "貼", "to": "跌", "after": "嘛，那其", "source": "git:d43172a"}
+{"start": 1147.24, "pos": 0, "before": "", "from": "", "to": "矽晶圓跟載板一樣，", "after": "就是全市", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「矽晶圓跟載板一樣」，現行逐字稿漏接，導致語意不連貫。上下文在講特定族群被視為避風港後補跌，補回可還原原意。"}
+{"start": 1147.24, "pos": 18, "before": "都知道說", "from": "他", "to": "它", "after": "是避風港", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「矽晶圓跟載板一樣」，現行逐字稿漏接，導致語意不連貫。上下文在講特定族群被視為避風港後補跌，補回可還原原意。"}
 {"start": 1263.22, "pos": 24, "before": "每天就是", "from": "隻", "to": "只", "after": "會跌，然", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1283.11, "pos": 43, "before": "是著重於", "from": "Argentic", "to": "Agentic", "after": " AI的", "source": "git:d43172a"}
 {"start": 1289.09, "pos": 1, "before": "那", "from": "Argentic", "to": "Agentic", "after": " AI方", "source": "git:d43172a"}
@@ -26,10 +30,12 @@
 {"start": 1464.75, "pos": 10, "before": "個，呃，", "from": "SuperPath", "to": "SuperPOD", "after": "或是一個", "source": "llm:qwen/qwen3.8-27b", "note": "SuperPath→SuperPOD (term)"}
 {"start": 1485.49, "pos": 4, "before": "特別是在", "from": "Agentive", "to": "Agentic", "after": " Wor", "source": "qwen:qwen/qwen3.8-27b", "note": "Agentive→Agentic"}
 {"start": 1567.39, "pos": 2, "before": "或是", "from": "Agenti", "to": "Agentic", "after": " AI的", "source": "git:d43172a"}
+{"start": 2038.02, "pos": 1, "before": "我", "from": "一定", "to": "是不可能", "after": "會選她的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文邏輯：前面已說一定選老婆，此處應為「不可能會選她」，現行逐字稿漏聽了「不…可能」。"}
 {"start": 2050.9, "pos": 2, "before": "有個", "from": "降卸", "to": "醬蟹", "after": "啊，", "source": "git:d43172a"}
 {"start": 2108.64, "pos": 14, "before": "太多人當", "from": "盛虧股", "to": "聖盔谷", "after": "，", "source": "git:d43172a"}
 {"start": 2142.98, "pos": 7, "before": "有拿什麼", "from": "偽", "to": "緯", "after": "創跟偽贏", "source": "git:d43172a"}
 {"start": 2142.98, "pos": 10, "before": "麼緯創跟", "from": "偽贏", "to": "緯穎", "after": "的，", "source": "git:d43172a"}
+{"start": 2196.6, "pos": 6, "before": "自己手動", "from": "提", "to": " key ", "after": "上去，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講手動把期貨淨值輸入現金區，'key上去'（鍵入）比'提上去'更精確且與對照聽寫一致"}
 {"start": 2268.28, "pos": 5, "before": "大家分享", "from": "Hallmarks", "to": "Howard Marks", "after": "的一個M", "source": "git:d43172a"}
 {"start": 2271.28, "pos": 4, "before": "那為什麼", "from": "Hallmarks", "to": "Howard Marks", "after": ",", "source": "git:d43172a"}
 {"start": 2393.32, "pos": 5, "before": "沒有什麼", "from": "打抗", "to": "達康", "after": "泡沫，", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}

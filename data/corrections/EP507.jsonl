@@ -3,6 +3,7 @@
 {"start": 116.04, "pos": 9, "before": "都已經是", "from": "地獄五城", "to": "低於五成", "after": "了，這蠻", "source": "git:a4277a0"}
 {"start": 156.36, "pos": 34, "before": "錢趴進去", "from": "圈支", "to": "權值", "after": "股臺積這", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
 {"start": 156.36, "pos": 37, "before": "去權值股", "from": "臺", "to": "台", "after": "積這樣，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 176.1, "pos": 0, "before": "", "from": "有一個持股那個名字跟我的名字有點像，我就買一下", "to": "就跟買菜一樣，就在那邊亂點", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前句重複誤帶入需替換"}
 {"start": 229.56, "pos": 10, "before": "看的那個", "from": "Manskin", "to": "Måneskin", "after": "也是，就", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 237.94, "pos": 18, "before": "你去看完", "from": "福利聯", "to": "芙莉蓮", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 344.6, "pos": 22, "before": "幹什麼在", "from": "講油", "to": "神遊", "after": "啊，", "source": "llm:qwen/qwen3.8-27b", "note": "講油→神遊 (term)"}
@@ -13,11 +14,14 @@
 {"start": 1437.74, "pos": 12, "before": "ty或是", "from": "Cloud", "to": "Claude", "after": "或是Ch", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude; Proplexity→Perplexity"}
 {"start": 1479.72, "pos": 6, "before": "直接去問", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1480.6, "pos": 2, "before": "或是", "from": "Proplexity", "to": "Perplexity", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Proplexity→Perplexity"}
+{"start": 1490.06, "pos": 10, "before": "果是要用", "from": "Searchbot", "to": "search bar", "after": "的話，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為 search bar，上下文指使用搜尋列搜尋，Searchbot 為誤聽。"}
 {"start": 1659.82, "pos": 0, "before": "", "from": "孤嗨小高揚", "to": "股海小羔羊", "after": "，", "source": "git:a4277a0"}
 {"start": 1661.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大堅持抽", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1664.54, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號歐美3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1678.0, "pos": 7, "before": "集有提到", "from": "O-IN", "to": "All-in", "after": "的友人，", "source": "git:a4277a0"}
 {"start": 1678.0, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號上集有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1816.75, "pos": 6, "before": "是客家小", "from": "草", "to": "炒", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「客家小炒」，客家小炒是知名客家菜餚，前後文「豆乾小草」「豆乾小炒」也佐證應為小炒而非小草。"}
+{"start": 1817.79, "pos": 10, "before": "的客家小", "from": "草", "to": "炒", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，對照聽寫為「客家小炒」，菜名應為小炒。"}
 {"start": 1880.81, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1898.05, "pos": 3, "before": "那謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2097.76, "pos": 3, "before": "新粉報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -25,6 +29,9 @@
 {"start": 2117.46, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大聲音怎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2118.74, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2127.28, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大用愉悅", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2574.02, "pos": 2, "before": "想請", "from": "你做一個", "to": "主委", "after": "用肌肉猛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「想請主委用肌肉馬達的聲音祝」；「猛男→馬達」兩份一致，「做一個→主委」符合詞彙提示，「住→祝」補回漏字。"}
+{"start": 2574.02, "pos": 7, "before": "委用肌肉", "from": "猛男", "to": "馬達", "after": "的聲音住", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「想請主委用肌肉馬達的聲音祝」；「猛男→馬達」兩份一致，「做一個→主委」符合詞彙提示，「住→祝」補回漏字。"}
+{"start": 2574.02, "pos": 12, "before": "達的聲音", "from": "住", "to": "祝", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「想請主委用肌肉馬達的聲音祝」；「猛男→馬達」兩份一致，「做一個→主委」符合詞彙提示，「住→祝」補回漏字。"}
 {"start": 2656.59, "pos": 5, "before": "謝爸開著", "from": "Panty而", "to": "Palantir", "after": "帶我射到", "source": "git:a4277a0"}
 {"start": 2659.03, "pos": 13, "before": "兵的時候", "from": "文藏", "to": "蚊帳", "after": "那件事情", "source": "llm:qwen/qwen3.8-27b", "note": "文藏→蚊帳 (term)"}
 {"start": 2664.01, "pos": 7, "before": "後我覺得", "from": "sharp", "to": "Shopify", "after": "有很多表", "source": "llm:qwen/qwen3.8-27b", "note": "sharp→Shopify (company)"}

@@ -1,6 +1,11 @@
 {"start": 0.05, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 108.27, "pos": 5, "before": "雖然說，", "from": "啊，", "to": "", "after": "像我們的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「家裡就是有我嘛 A君」，現行逐字稿在「像我們的」後即截斷，漏掉了家庭成員列舉。"}
+{"start": 108.27, "pos": 9, "before": "像我們的", "from": "", "to": "家裡就是有我嘛、A君", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「家裡就是有我嘛 A君」，現行逐字稿在「像我們的」後即截斷，漏掉了家庭成員列舉。"}
+{"start": 142.69, "pos": 0, "before": "", "from": "", "to": "然後對你笑的時候你要說哇好棒喔，", "after": "就家長應", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「家長應該都這樣子」前有「然後對你笑的時候你要說哇好棒喔」，現行逐字稿漏聽此句。"}
 {"start": 386.13, "pos": 128, "before": "會教他看", "from": "Frez,Frez", "to": "Threads,Threads", "after": "上面一堆", "source": "git:a4277a0"}
 {"start": 416.13, "pos": 12, "before": "，或者說", "from": "樹林", "to": "數理", "after": "能力強不", "source": "llm:qwen/qwen3.8-27b", "note": "樹林→數理 (term)"}
+{"start": 416.13, "pos": 143, "before": "是那種就", "from": "雅兮", "to": "亞裔", "after": "家長期待", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講家長期待，Breeze 聽寫為「亞系」即「亞裔」，語音相同。"}
+{"start": 416.13, "pos": 154, "before": "那種什麼", "from": "樹林啊，或者", "to": "數理或是", "after": "邏輯的天", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「樹林」為「數理」之誤聽；Breeze 明確聽寫為「數理或是邏輯的天賦」。"}
 {"start": 522.07, "pos": 7, "before": "的美股跟", "from": "臺子", "to": "台指", "after": "的夜盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 679.13, "pos": 5, "before": "像說像是", "from": "Calflare", "to": "Cloudflare", "after": ",", "source": "git:a4277a0"}
 {"start": 681.15, "pos": 0, "before": "", "from": "Calflare", "to": "Cloudflare", "after": "就算是開", "source": "git:a4277a0"}
@@ -15,11 +20,14 @@
 {"start": 856.45, "pos": 4, "before": "我們叫網", "from": "絡", "to": "路", "after": "的新規則", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 857.63, "pos": 9, "before": "們在看網", "from": "絡", "to": "路", "after": "的時候，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 992.41, "pos": 5, "before": "當然這個", "from": "Coffee人", "to": "Cloudflare", "after": "呢，", "source": "git:a4277a0"}
+{"start": 1121.01, "pos": 0, "before": "", "from": "其實", "to": "然後最後面才真正的開花結果，我覺得那個曲線會", "after": "長得有點", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「然後最後面才真正的開花結果」「我覺得那個曲線會」等語句，現行逐字稿漏聽。"}
 {"start": 1175.09, "pos": 16, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面有一", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1212.59, "pos": 20, "before": "地把這個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 1242.35, "pos": 7, "before": "設的一些", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "git:a4277a0"}
+{"start": 1376.23, "pos": 0, "before": "", "from": "", "to": "昨天晚上夜盤的一個表現，我們就講說就當下公佈，", "after": "立刻的一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「後續像什麼」與「立刻的一個市場的反應」之間有漏聽的語句，還原後語意更完整：不講夜盤表現，只講當下公佈後的即時市場反應。"}
 {"start": 1589.32, "pos": 14, "before": "到大量的", "from": "賬", "to": "帳", "after": "號出來跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1603.08, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上講出來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2197.68, "pos": 7, "before": "散戶甩下", "from": "之後", "to": "車", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「甩下車」，語意更合理（把散戶甩下車＝洗出散戶），現行逐字稿「甩下之後」明顯聽錯。"}
 {"start": 2390.31, "pos": 1, "before": "長", "from": "龍航臺", "to": "榮航太", "after": "，", "source": "git:a4277a0"}
 {"start": 2419.81, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大棒我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2428.55, "pos": 3, "before": "老公是", "from": "古來", "to": "股癌", "after": "的忠實粉", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
@@ -29,6 +37,7 @@
 {"start": 2645.62, "pos": 14, "before": "位寶寶跟", "from": "秋口", "to": "Choco", "after": "身體健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2762.64, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2773.68, "pos": 3, "before": "那希望", "from": "Aida", "to": "癌大", "after": "可以祝她", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
+{"start": 2775.56, "pos": 0, "before": "", "from": "Vela", "to": "微辣", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處及前後多次出現「微辣」，為聽眾名稱，Whisper誤聽為Vela。"}
 {"start": 2784.36, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2808.36, "pos": 11, "before": "明太跟精", "from": "彩", "to": "材", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "精彩→精材"}
 {"start": 2808.36, "pos": 8, "before": "有說是明", "from": "太", "to": "泰", "after": "跟精材，", "source": "qwen:qwen/qwen3.8-27b", "note": "明太→明泰; 精彩→精材"}

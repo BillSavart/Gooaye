@@ -4,7 +4,9 @@
 {"start": 344.8, "pos": 15, "before": " CEO", "from": "", "to": " ", "after": "跑來台灣", "source": "git:a4277a0"}
 {"start": 354.1, "pos": 0, "before": "", "from": "KPAC", "to": "Capex", "after": "上修或什", "source": "git:a4277a0"}
 {"start": 364.14, "pos": 11, "before": "始會看到", "from": "GP", "to": "GB", "after": "的Ram", "source": "llm:qwen/qwen3.8-27b", "note": "GP→GB (term)"}
+{"start": 581.56, "pos": 6, "before": "是那是人", "from": "是", "to": "設，", "after": "不是，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ無此段且缺逗號"}
 {"start": 830.96, "pos": 7, "before": "甚至像是", "from": "臺博", "to": "台玻", "after": "之類的，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺博→台玻"}
+{"start": 1153.62, "pos": 21, "before": "證的申請", "from": "羈押", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一些羈押訂單」是後文1159.78段的開頭，被錯誤插入此句尾；依對照聽寫與語意，此處應止於「申請」。"}
 {"start": 1229.5, "pos": 10, "before": "是之前在", "from": "兩六", "to": "II-VI", "after": "啦，", "source": "review", "note": "tier1b: Coherent former name II-VI"}
 {"start": 1233.08, "pos": 21, "before": "ngs ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1254.2, "pos": 19, "before": "ngs ", "from": "Code", "to": "Call", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
@@ -29,14 +31,19 @@
 {"start": 2165.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大未來，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2174.64, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2198.26, "pos": 4, "before": "他真的是", "from": "寶獨師叔", "to": "飽讀詩書", "after": "啊，", "source": "git:a4277a0"}
+{"start": 2214.66, "pos": 3, "before": "那這個", "from": "咒", "to": "Joe", "after": "的導演，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談論小島秀夫與電影導演，對照聽寫明確辨識為 Joe 的導演，現行逐字稿「咒」為同音誤聽。"}
 {"start": 2453.76, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積長青長", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2723.16, "pos": 5, "before": "，這個是", "from": "我的Dream", "to": "什麼小的", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[2723.80]已有「這是什麼小的」，且對照聽寫此處為「這個是什麼小的」，現行逐字稿第二句明顯誤判。"}
 {"start": 2760.99, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大願意出", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2764.73, "pos": 4, "before": "首先感謝", "from": "愛", "to": "癌", "after": "大願意出", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2767.53, "pos": 2, "before": "想請", "from": "愛", "to": "癌", "after": "大用最愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2782.01, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2794.59, "pos": 4, "before": "最後祝福", "from": "愛", "to": "癌", "after": "大全家大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2834.71, "pos": 0, "before": "", "from": "", "to": "Hi Melody 蟹 aka 巧虎蟹，", "after": "我們巧虎", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏聽專名及量詞"}
+{"start": 2834.71, "pos": 29, "before": "寶貝不是", "from": "只", "to": "隻", "after": "有直男專", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏聽專名及量詞"}
 {"start": 2847.15, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號公生球", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2904.11, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "出版初始", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2908.27, "pos": 2, "before": "想請", "from": "AIDA", "to": "癌大", "after": "祝被我一", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
+{"start": 2919.15, "pos": 1, "before": "夢", "from": "多娜", "to": "夢大", "after": "您好，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽眾稱呼主持人為「夢夢大」（孟恭大的台語發音），對照聽寫一致，現行逐字稿明顯誤辨。"}
 {"start": 2925.07, "pos": 2, "before": "就是", "from": "火", "to": "活", "after": "俠傳，", "source": "git:a4277a0"}
 {"start": 2925.89, "pos": 1, "before": "那", "from": "火", "to": "活", "after": "俠傳是一", "source": "git:a4277a0"}

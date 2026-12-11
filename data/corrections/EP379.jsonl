@@ -1,3 +1,6 @@
+{"start": 53.06, "pos": 8, "before": "獲得波羅", "from": "那", "to": "納", "after": "書展首獎", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「波羅納書展首獎得主林妍恩老師」；現行稿「波羅那」錯字、「得獎。」漏掉得主姓名且句讀錯誤。"}
+{"start": 53.06, "pos": 14, "before": "展首獎得", "from": "獎。", "to": "主林妍恩老師，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「波羅納書展首獎得主林妍恩老師」；現行稿「波羅那」錯字、「得獎。」漏掉得主姓名且句讀錯誤。"}
+{"start": 56.48, "pos": 7, "before": "藝術家謝", "from": "怡", "to": "宜", "after": "婷老師精", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「謝宜婷」，現行稿「怡」應為「宜」。"}
 {"start": 85.4, "pos": 3, "before": "宮藤新", "from": "義", "to": "一", "after": "的心靈偵", "source": "git:bc19257"}
 {"start": 212.87, "pos": 4, "before": "那是之前", "from": "農", "to": "龍", "after": "年一堆人", "source": "git:bc19257"}
 {"start": 422.26, "pos": 8, "before": "研究遊戲", "from": "網", "to": "王", "after": "卡一樣，", "source": "git:bc19257"}
@@ -8,16 +11,27 @@
 {"start": 763.1, "pos": 8, "before": "驊，像是", "from": "佳", "to": "嘉", "after": "澤，然後", "source": "git:bc19257"}
 {"start": 763.1, "pos": 18, "before": "是可能像", "from": "劍", "to": "健", "after": "策這樣子", "source": "git:bc19257"}
 {"start": 893.74, "pos": 15, "before": "，他整個", "from": "Bone", "to": "BOM", "after": " Cos", "source": "git:bc19257"}
+{"start": 935.98, "pos": 14, "before": "AI伺服", "from": "", "to": "器", "after": "，因為他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：「AI伺服」後缺「器」字，對照聽寫與上下文語意均為「AI伺服器」。"}
 {"start": 956.16, "pos": 19, "before": "在吹那個", "from": "BlueFell", "to": "BlueField", "after": " DPU", "source": "git:bc19257"}
 {"start": 965.94, "pos": 16, "before": "前去收購", "from": "Melanox", "to": "Mellanox", "after": "的Sma", "source": "git:bc19257"}
 {"start": 1025.94, "pos": 32, "before": "像那個信", "from": "華", "to": "驊", "after": "的BMC", "source": "git:bc19257"}
+{"start": 1025.94, "pos": 0, "before": "", "from": "他", "to": "不過Nomura", "after": "發出來之", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「早就要知道」與「發出來之後」間有 Nomura（野村），現行稿漏掉。Nomura 為分析師報告發布者，語意合理。"}
 {"start": 1055.94, "pos": 48, "before": "器他不是", "from": "隻", "to": "只", "after": "會插GP", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1055.94, "pos": 0, "before": "", "from": "他", "to": "AI伺服器", "after": "裡面會用", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「AI 伺服器裡面」，現行稿誤聽為「他裡面」。上下文在討論 AI 伺服器內部的元件配置，語意更精確。"}
 {"start": 1110.52, "pos": 43, "before": "覺得那個", "from": "農業", "to": "傳統", "after": "伺服器，", "source": "git:bc19257"}
 {"start": 1115.94, "pos": 2, "before": "然後", "from": "Mura", "to": " Nomura", "after": "的報告應", "source": "git:bc19257"}
+{"start": 1184.7, "pos": 9, "before": "構那種被", "from": "尬", "to": "軋", "after": "空手的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「軋空」為金融術語（short squeeze），「尬」為同音誤字。對照聽寫亦為「軋空手」。"}
+{"start": 1192.42, "pos": 13, "before": "得法人他", "from": "扣", "to": " call ", "after": "的時間點", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「扣」為英文 call（出具報告/喊價）的同音誤聽。法人圈常用術語，對照聽寫亦標記為 call。"}
+{"start": 1192.42, "pos": 28, "before": "超準的，", "from": "扣", "to": "call ", "after": "一個這個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「扣」為英文 call（出具報告/喊價）的同音誤聽。法人圈常用術語，對照聽寫亦標記為 call。"}
+{"start": 1199.32, "pos": 33, "before": "候基本面", "from": "算", "to": "雖然", "after": "是，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「算是」為誤聽；對照聽寫與後文 [1205.98] 上下文一致應為「雖然是」。"}
 {"start": 1334.1, "pos": 17, "before": "AND跟", "from": "DRAMD", "to": "DRAM", "after": "的一個發", "source": "git:bc19257"}
+{"start": 1334.1, "pos": 27, "before": "個發展，", "from": "回", "to": "那之後我們可能就針對NAND跟DRAM的一個發展，會", "after": "去做更多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "possession確為誤聽"}
+{"start": 1334.1, "pos": 58, "before": "做更多的", "from": "possession", "to": "剖析", "after": "，那也在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "possession確為誤聽"}
+{"start": 1334.1, "pos": 85, "before": "常感謝，", "from": "", "to": "，那也在一個朋友身上，他跟我分享，我覺得非常感謝，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "possession確為誤聽"}
 {"start": 1366.64, "pos": 44, "before": "個消費大", "from": "忌", "to": "季", "after": "，那最主", "source": "llm:qwen/qwen3.8-27b", "note": "消費大忌→消費大季 (term)"}
 {"start": 1376.38, "pos": 6, "before": "一些地方", "from": "BOB", "to": "爸爸", "after": "朋友就傳", "source": "llm:qwen/qwen3.8-27b", "note": "地方BOB→地方爸爸 (term)"}
 {"start": 1415.98, "pos": 58, "before": "是看他的", "from": "當購", "to": "Dongle", "after": "，就是轉", "source": "git:bc19257"}
+{"start": 1595.87, "pos": 31, "before": "，所以像", "from": "今天", "to": "之前", "after": "跟大家分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「之前」，上下文指先前集數已分享的標的，非「今天」。"}
 {"start": 1671.86, "pos": 3, "before": "他說，", "from": "愛", "to": "癌", "after": "大安，好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1761.1, "pos": 48, "before": "行，感謝", "from": "AIDA", "to": "癌大", "after": "製作優質", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1761.1, "pos": 18, "before": "那一段，", "from": "AIDA", "to": "癌大", "after": "笑到黑菇", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
@@ -25,11 +39,17 @@
 {"start": 1775.88, "pos": 11, "before": "樂，謝謝", "from": "AIDA", "to": "癌大", "after": "，失戀地", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1791.24, "pos": 0, "before": "", "from": "古埃提阿姆", "to": "股癌 Ti amo", "after": "留言測試", "source": "git:bc19257"}
 {"start": 1808.18, "pos": 130, "before": "0，請問", "from": "古埃", "to": "股癌", "after": "提阿姆之", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 1846.09, "pos": 13, "before": "工作是夠", "from": "文件", "to": "穩健", "after": "的話，特", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「文件」語意不通，對照聽寫為「穩健」且上下文（公務員、穩定工作）完全吻合。"}
 {"start": 1869.29, "pos": 46, "before": "能有那種", "from": "T0", "to": "提領", "after": "的一個壓", "source": "git:bc19257"}
 {"start": 1933.99, "pos": 23, "before": "經習慣聽", "from": "AIDA", "to": "癌大", "after": "的聲音，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1938.29, "pos": 16, "before": "顯感受到", "from": "AIDA", "to": "癌大", "after": "變得柔和", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1943.73, "pos": 3, "before": "很謝謝", "from": "AIDA", "to": "癌大", "after": "能夠讓我", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 1943.73, "pos": 28, "before": "分享，做", "from": "AIDA", "to": "癌大", "after": "美式辣起", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
+{"start": 2054.97, "pos": 29, "before": "司的基本", "from": "名", "to": "面", "after": "根本不瞭", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「基本名」為「基本面」之誤聽，對照聽寫明確為「基本面」，且上下文討論公司基本面分析，語義完全吻合。"}
+{"start": 2279.06, "pos": 6, "before": "樣，下面", "from": "一", "to": "有", "after": "位全家氣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "iPhone→i粉修正"}
+{"start": 2279.06, "pos": 17, "before": "，他說我", "from": "才iPhone", "to": "是i粉", "after": "，我全家", "source": "dual_asr:breeze25+qwen4+pass2", "note": "iPhone→i粉修正"}
+{"start": 2279.06, "pos": 25, "before": "我全家都", "from": "iPhone", "to": "i粉", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "iPhone→i粉修正"}
+{"start": 2283.86, "pos": 28, "before": "口都忠實", "from": "到iPhone,", "to": "的i粉", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「到」→「的」；「iPhone」→「i粉」，與上文一致"}
 {"start": 2292.22, "pos": 4, "before": "那想請問", "from": "愛", "to": "癌", "after": "大，您之", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2295.4, "pos": 23, "before": "，那希望", "from": "愛", "to": "癌", "after": "大祝他平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2299.82, "pos": 3, "before": "也希望", "from": "愛", "to": "癌", "after": "大祝太太", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -42,3 +62,4 @@
 {"start": 2849.4, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大家編大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2879.24, "pos": 2, "before": "這個", "from": "炎", "to": "研", "after": "華狀況怎", "source": "qwen:qwen/qwen3.8-27b", "note": "炎華→研華"}
 {"start": 3069.32, "pos": 4, "before": "看到你在", "from": "2014Call", "to": "Take-Two Call", "after": "裡面提到", "source": "git:bc19257"}
+{"start": 3184.73, "pos": 0, "before": "", "from": "就", "to": "所以我", "after": "很討厭自", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「所以我很討厭自己」，與上下文語意一致。"}

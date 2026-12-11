@@ -1,7 +1,11 @@
 {"start": 85.44, "pos": 13, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "或在結帳", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
 {"start": 85.44, "pos": 31, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
 {"start": 98.04, "pos": 84, "before": "的話可能", "from": "編輯", "to": "邊際", "after": "效益是有", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
+{"start": 228.3, "pos": 30, "before": "電話會議", "from": "交到", "to": "叫阿", "after": "天，一去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「交到天」語意不通，對照聽寫為「叫阿天」，應指某人的電話會議。"}
+{"start": 234.48, "pos": 33, "before": "，你去找", "from": "公", "to": "工", "after": "讀生可能", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「公讀生」為錯字，正確詞彙為「工讀生」。"}
+{"start": 375.54, "pos": 21, "before": "，有一個", "from": "Homani County", "to": "Domaine Conti", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Domaine為正確法文拼法"}
 {"start": 752.64, "pos": 2, "before": "一個", "from": "表弟", "to": "標的", "after": "你在那邊", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 811.52, "pos": 5, "before": "你就要想", "from": "像準說", "to": "到什麼時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「想像準說」語意不通且非口語慣用表達；對照聽寫為「想到什麼時候」，與後文「多頭的時候你也是跑贏大盤、空頭的時候你也會跌贏大盤」的比較邏輯完全吻合。"}
 {"start": 863.88, "pos": 3, "before": "搞不好", "from": "Gentree", "to": "Jane Street", "after": "這個Q又", "source": "llm:qwen/qwen3.8-27b", "note": "Gentree→Jane Street (company)"}
 {"start": 964.39, "pos": 2, "before": "這個", "from": "BioHong", "to": "Bill Hwang", "after": ",", "source": "git:d43172a"}
 {"start": 985.37, "pos": 17, "before": "a或什麼", "from": "Parentier", "to": "Palantir", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; Parentier的→Palantir的"}
@@ -16,11 +20,16 @@
 {"start": 1464.58, "pos": 1, "before": "像", "from": "聖", "to": "勝", "after": "宏這邊，", "source": "llm:qwen/qwen3.8-27b", "note": "聖宏→勝宏 (company)"}
 {"start": 1617.32, "pos": 0, "before": "", "from": "公立原", "to": "功率元", "after": "件的狀況", "source": "qwen:qwen/qwen3.8-27b", "note": "公立原→功率元"}
 {"start": 1687.94, "pos": 10, "before": "恐慌亂殺", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 1704.96, "pos": 13, "before": "是進入到", "from": "脆皮一", "to": "trade PE ", "after": "階段的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「脆皮一階段」為幻覺誤聽，原文應為「trade PE 階段」（本益比交易階段），與循環類股語境一致。"}
 {"start": 1762.64, "pos": 2, "before": "像廠", "from": "物", "to": "務", "after": "算是休息", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1765.48, "pos": 3, "before": "其實廠", "from": "物", "to": "務", "after": "已經有點", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1905.34, "pos": 4, "before": "我好想看", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2000.74, "pos": 6, "before": "當時的烏", "from": "鴉", "to": "俄", "after": "戰爭評估", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 2002.94, "pos": 9, "before": "回頭看烏", "from": "鴉", "to": "俄", "after": "戰爭跟全", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 2061.7, "pos": 2, "before": "所以", "from": "向下", "to": "像現在", "after": "根本就還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「向下」為誤聽，對照聽寫與語意均為「像現在」"}
+{"start": 2238.2, "pos": 4, "before": "績效大爆", "from": "色", "to": "炸", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"大爆色\"非慣用語，對照聽寫為\"大爆炸\"，且祝福語境下\"績效大爆炸\"才合理。"}
+{"start": 2456.34, "pos": 0, "before": "", "from": "", "to": "我相信血壓的部分", "after": "應該不是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「我相信血壓的部分」，現行逐字稿漏聽此句。"}
+{"start": 2777.4, "pos": 5, "before": "且盤面有", "from": "所謂", "to": "時候會", "after": "是錯的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「盤面有時候會是錯的」，語意更合理；現行「有所謂是錯的」明顯聽錯。"}
 {"start": 2848.6, "pos": 8, "before": "人請直上", "from": "玉", "to": "御", "after": "匾峰，", "source": "llm:qwen/qwen3.8-27b", "note": "玉匾峰→御匾峰 (proper_noun)"}
 {"start": 2853.06, "pos": 3, "before": "收費的", "from": "汐", "to": "戲", "after": "水區，", "source": "llm:qwen/qwen3.8-27b", "note": "汐水區→戲水區 (term)"}
 {"start": 2970.84, "pos": 13, "before": "去講被動", "from": "員間", "to": "元件", "after": "的基本面", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}

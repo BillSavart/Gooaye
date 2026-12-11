@@ -5,28 +5,70 @@
 {"start": 66.58, "pos": 31, "before": "ye下載", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; Sally→Saily"}
 {"start": 70.86, "pos": 7, "before": "時候輸入", "from": "gooay1", "to": "gooaye", "after": " eSI", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
 {"start": 74.6, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": " eSI", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 357.5, "pos": 10, "before": "。你坐在", "from": "樹上", "to": "書房裡面", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「樹上」為誤聽，前後文談電腦風扇聲音，應為「書房裡面」。對照聽寫可確認原音。"}
+{"start": 388.98, "pos": 7, "before": "然覺得。", "from": "因為", "to": "原來", "after": "我的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「原來我的生活品質可以是這樣子的」，語意更通順；現行逐字稿「因為我的」明顯聽錯。"}
+{"start": 395.5, "pos": 15, "before": "。特別是", "from": "現在", "to": "家裡", "after": "有很多那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「特別是家裡有很多那種聲音敏感」，與後文「你在家裡其實你也是很吵」「那個壓力來源可能是來自於你的家裡」語境一致；現行逐字稿「現在」明顯聽錯。"}
+{"start": 524.32, "pos": 19, "before": "這個方向", "from": "拆", "to": "猜", "after": "的機率稍", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「拆」語意不通，對照聽寫與上下文均為「猜」（往某個方向猜），屬同音誤辨。"}
 {"start": 701.86, "pos": 37, "before": "些是那種", "from": "臺子棋", "to": "台指期", "after": "狂幹。然", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
 {"start": 709.86, "pos": 18, "before": "是有去撿", "from": "臺子棋", "to": "台指期", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
+{"start": 765.36, "pos": 17, "before": "看這個盤", "from": "位", "to": "會", "after": "這樣長代", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漲正確但長→漲漏改"}
+{"start": 765.36, "pos": 20, "before": "盤會這樣", "from": "長", "to": "漲", "after": "代表說一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漲正確但長→漲漏改"}
+{"start": 769.76, "pos": 10, "before": "很反骨說", "from": "等下", "to": "人家", "after": "在追的時", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「等下在追」語意不通，對照聽寫為「人家在追」，指別人追高時我們不一定要反著賣，前後文吻合。"}
 {"start": 1056.13, "pos": 24, "before": "會過。烏", "from": "鴉", "to": "俄", "after": "戰爭一開", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1181.19, "pos": 37, "before": "外電的報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1292.83, "pos": 54, "before": "有個幾百", "from": "Rex", "to": " Racks", "after": "之類的。", "source": "git:d43172a"}
 {"start": 1329.51, "pos": 0, "before": "", "from": "Grok", "to": "、Groq", "after": "他們本來", "source": "git:d43172a"}
 {"start": 1370.67, "pos": 69, "before": "3在搭配", "from": "Cowas R", "to": "CoWoS-R", "after": "的一個做", "source": "git:d43172a"}
+{"start": 1370.67, "pos": 27, "before": "東西。那", "from": "ER到底", "to": "一樣的道理", "after": "在這個L", "source": "dual_asr:breeze25+qwen4+pass2", "note": "ER→道理（同音誤聽）；我們也是→目前是（對照確認語意更通順且語音相近）"}
+{"start": 1370.67, "pos": 43, "before": "四代呢。", "from": "我們也", "to": "目前", "after": "是傳說可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "ER→道理（同音誤聽）；我們也是→目前是（對照確認語意更通順且語音相近）"}
 {"start": 1381.25, "pos": 3, "before": "雖然用", "from": "Cowas R", "to": "CoWoS-R", "after": "這個是大", "source": "git:d43172a"}
+{"start": 1396.33, "pos": 26, "before": "猜說是會", "from": "斷", "to": "端", "after": "LPU出", "source": "dual_asr:breeze25+qwen4+pass2", "note": "斷→端（前文用「端LPU」）；平常→偏向（同音誤聽）；直瞎→現在（明顯誤聽）"}
+{"start": 1396.33, "pos": 39, "before": "PU本來", "from": "平常", "to": "偏向", "after": "是一個韓", "source": "dual_asr:breeze25+qwen4+pass2", "note": "斷→端（前文用「端LPU」）；平常→偏向（同音誤聽）；直瞎→現在（明顯誤聽）"}
+{"start": 1396.33, "pos": 51, "before": "題材。那", "from": "直瞎", "to": "現在", "after": "看起來就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "斷→端（前文用「端LPU」）；平常→偏向（同音誤聽）；直瞎→現在（明顯誤聽）"}
+{"start": 1527.16, "pos": 33, "before": "恐怖。他", "from": "就", "to": "會", "after": "開始去撿", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「他會開始去減」，現行稿的「他就開始去撿嘛」語意不通且與上下文（主力不玩、覺得恐怖）不符，應為「減」（減倉）。"}
+{"start": 1527.16, "pos": 37, "before": "會開始去", "from": "撿嘛", "to": "減", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「他會開始去減」，現行稿的「他就開始去撿嘛」語意不通且與上下文（主力不玩、覺得恐怖）不符，應為「減」（減倉）。"}
+{"start": 1537.5, "pos": 31, "before": "股來講。", "from": "雅", "to": "亞", "after": "股真的漲", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「雅股」為「亞股」（亞洲股市）之誤聽，上下文在比較美股與亞洲市場漲幅。"}
 {"start": 1692.38, "pos": 9, "before": "太提議的", "from": "Kianu", "to": "Keanu", "after": "。掛號基", "source": "git:d43172a"}
 {"start": 1692.38, "pos": 15, "before": "anu。", "from": "掛", "to": "括", "after": "號基努李", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1696.92, "pos": 0, "before": "", "from": "Kianu", "to": "Keanu", "after": "。那意為", "source": "git:d43172a"}
 {"start": 1696.92, "pos": 9, "before": "。那意為", "from": "三", "to": "山", "after": "中的微風", "source": "git:d43172a"}
+{"start": 1756.92, "pos": 1, "before": "你", "from": "英文名字", "to": "可能", "after": "叫什麼孟", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正句子並補回髒話"}
+{"start": 1756.92, "pos": 30, "before": "nie。", "from": "", "to": "之類。幹你娘殺小。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正句子並補回髒話"}
+{"start": 1794.36, "pos": 5, "before": "可是你娶", "from": "Kiano", "to": "Keanu", "after": "的話。就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已建立張基亞→Keanu的邏輯，Breeze一致為Keanu；'壓力感很大'漏了'應該'"}
+{"start": 1794.36, "pos": 22, "before": "心中壓力", "from": "感", "to": "應該", "after": "很大吧。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已建立張基亞→Keanu的邏輯，Breeze一致為Keanu；'壓力感很大'漏了'應該'"}
+{"start": 1794.36, "pos": 30, "before": "吧。因為", "from": "Kiano", "to": "Keanu", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已建立張基亞→Keanu的邏輯，Breeze一致為Keanu；'壓力感很大'漏了'應該'"}
+{"start": 1798.16, "pos": 11, "before": "長得不像", "from": "Kiano", "to": "Keanu", "after": "。沒有我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名修正，想說保留"}
+{"start": 1798.16, "pos": 50, "before": "個超級帥", "from": "", "to": "的", "after": "。大家都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名修正，想說保留"}
+{"start": 1798.16, "pos": 61, "before": "知道這個", "from": "Kiano", "to": "Keanu", "after": "就是那個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名修正，想說保留"}
+{"start": 1798.16, "pos": 70, "before": "就是那個", "from": "Kiano", "to": "Keanu", "after": " Ree", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名修正，想說保留"}
 {"start": 1817.36, "pos": 41, "before": "芽雪雨四", "from": "秋口", "to": "Choco", "after": "。一家六", "source": "git:d43172a"}
+{"start": 1847.15, "pos": 27, "before": "節目。像", "from": "剪", "to": "撿", "after": "破衣服當", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「撿破衣服」，語意明確。"}
 {"start": 1883.99, "pos": 30, "before": "以順便請", "from": "海", "to": "癌", "after": "大推薦一", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1883.99, "pos": 36, "before": "推薦一款", "from": "諾亞", "to": "我", "after": "愛玩的遊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「諾亞」明顯是 ASR 幻覺，對照聽寫此處語音為「我」，上下文「請癌大推薦一款我愛玩的遊戲嗎」完全合理。"}
+{"start": 1953.21, "pos": 31, "before": "MK大大", "from": "幕", "to": "目", "after": "前最快樂", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「目前」，語意上「目前最快樂的事」才合理。"}
+{"start": 1962.43, "pos": 30, "before": "業論文都", "from": "完成", "to": "能夠寫出來", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文漏尾，Breeze吻合"}
 {"start": 2018.89, "pos": 6, "before": "太太是在", "from": "志", "to": "智", "after": "邦那一位", "source": "git:d43172a"}
+{"start": 2056.77, "pos": 24, "before": "就是那種", "from": "藍膠", "to": "懶覺", "after": "很大的人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「藍膠」為同音錯字，上下文為成人笑話，應為「懶覺」。"}
+{"start": 2056.77, "pos": 46, "before": "太高的人", "from": "藍膠", "to": "懶覺", "after": "一般比較", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「藍膠」為同音錯字，上下文為成人笑話，應為「懶覺」。"}
+{"start": 2056.77, "pos": 68, "before": "比較大的", "from": "藍膠", "to": "懶覺", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「藍膠」為同音錯字，上下文為成人笑話，應為「懶覺」。"}
 {"start": 2080.39, "pos": 15, "before": "是其實養", "from": "秋口", "to": "Choco", "after": "之前我是", "source": "git:d43172a"}
+{"start": 2088.27, "pos": 26, "before": "什麼都不", "from": "緊", "to": "精", "after": "。這就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「什麼都一點、什麼都不精通」，Breeze 亦聽為相近音；「不緊」明顯誤聽。"}
+{"start": 2108.75, "pos": 39, "before": "做到90", "from": "分", "to": "到", "after": "100分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 明確聽出「90到100分」，現行稿漏掉連接詞「到」。"}
+{"start": 2303.8, "pos": 1, "before": "我", "from": "都還", "to": "當然", "after": "是不會把", "source": "dual_asr:breeze25+qwen4+pass2", "note": "說實→說死同音錯字"}
+{"start": 2303.8, "pos": 9, "before": "會把話說", "from": "實", "to": "死", "after": "。對你現", "source": "dual_asr:breeze25+qwen4+pass2", "note": "說實→說死同音錯字"}
+{"start": 2368.16, "pos": 6, "before": "他們就會", "from": "踢", "to": "提", "after": "啊。那個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「踢」為同音誤聽，語意為「提到籌碼相關話題」，對照聽寫亦為「提」。"}
+{"start": 2501.22, "pos": 54, "before": "實心意有", "from": "道", "to": "到", "after": "就好。你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "有道→有到；句尾修正"}
+{"start": 2501.22, "pos": 67, "before": "強迫自己", "from": "一定", "to": "你", "after": "要怎麼捐", "source": "dual_asr:breeze25+qwen4+pass2", "note": "有道→有到；句尾修正"}
+{"start": 2501.22, "pos": 73, "before": "怎麼捐獻", "from": "", "to": "或什麼", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "有道→有到；句尾修正"}
 {"start": 2617.42, "pos": 4, "before": "陳建良。", "from": "挨", "to": "癌", "after": "大您好。", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2640.92, "pos": 24, "before": "了。希望", "from": "挨", "to": "癌", "after": "大會喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2662.71, "pos": 3, "before": "那希望", "from": "挨", "to": "癌", "after": "大可以以", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2667.37, "pos": 18, "before": "。那也祝", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2667.37, "pos": 49, "before": "PS看到", "from": "上", "to": "尚", "after": "凡", "source": "qwen:qwen/qwen3.8-27b", "note": "上凡→尚凡; 挨大→癌大"}
+{"start": 2735.15, "pos": 6, "before": "拿下一些", "from": "試戰", "to": "市佔", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「市佔」，語意為拿下市場佔有率，「試戰」明顯誤聽。"}
 {"start": 2741.85, "pos": 23, "before": "宮廟主委", "from": "德", "to": "", "after": "諾羅當場", "source": "llm:qwen/qwen3.8-27b", "note": "德諾羅→諾羅 (term)"}
+{"start": 2764.66, "pos": 0, "before": "", "from": "然後說希望他早日健康大家也遠離諾羅", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此句與 [2755.00] 段末完全重複，屬幻覺；後文 [2765.36] 已無縫接續「那另外想請孟恭斷跟觀音斷」，刪除後語意通順。"}
+{"start": 2810.26, "pos": 26, "before": "個國外的", "from": "鼠焰", "to": "俗語", "after": "忘記怎麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「國外的俗語」才合理，「鼠焰」非詞彙，對照聽寫亦為「俗言」（同音），原意應為「俗語」。"}
 {"start": 2854.08, "pos": 0, "before": "", "from": "蒙公", "to": "孟恭", "after": "家", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 2870.0, "pos": 5, "before": "藏這次的", "from": "初", "to": "出", "after": "框版遊戲", "source": "git:d43172a"}
 {"start": 2870.0, "pos": 10, "before": "框版遊戲", "from": "網", "to": "王", "after": "卡目前最", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
@@ -34,6 +76,7 @@
 {"start": 2875.2, "pos": 4, "before": "那就想請", "from": "蒙公", "to": "孟恭", "after": "幫我祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 2887.9, "pos": 4, "before": "我覺得新", "from": "鎮", "to": "政", "after": "的那個什", "source": "git:d43172a"}
 {"start": 2887.9, "pos": 10, "before": "那個什麼", "from": "羊奶", "to": "陽乃", "after": "鳥還蠻不", "source": "git:d43172a"}
+{"start": 2957.32, "pos": 10, "before": "會收那個", "from": "出", "to": "粗", "after": "框卡不是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「粗框卡」，上下文在討論卡片收藏與稀有度，「粗框卡」為合理卡牌術語。"}
 {"start": 3016.88, "pos": 8, "before": "看一下東", "from": "鎮", "to": "證", "after": "指數的位", "source": "qwen:qwen/qwen3.8-27b", "note": "東鎮指數→東證指數"}
 {"start": 3050.64, "pos": 25, "before": "現在這些", "from": "粗寬", "to": "出框", "after": "卡可以炒", "source": "git:d43172a"}
 {"start": 3067.6, "pos": 12, "before": "道說這個", "from": "粗寬", "to": "出框", "after": "卡大家喜", "source": "git:d43172a"}

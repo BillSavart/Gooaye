@@ -2,12 +2,14 @@
 {"start": 3.84, "pos": 12, "before": "eld ", "from": "新牛頓", "to": "犀牛盾", "after": " iPh", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 15.96, "pos": 0, "before": "", "from": "Solid 5", "to": "SolidSuit", "after": " 防摔背", "source": "git:bc19257"}
 {"start": 75.6, "pos": 16, "before": "壺，享有", "from": "谷愛", "to": "股癌", "after": "專屬的限", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
+{"start": 320.88, "pos": 15, "before": "怎麼會變", "from": "", "to": "成", "after": "一個首富", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「成」，對照聽寫明確為「變成一個首富」"}
 {"start": 684.91, "pos": 3, "before": "然後智", "from": "益", "to": "易", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "智益→智易"}
 {"start": 917.35, "pos": 15, "before": "%的一個", "from": "Kegel", "to": "CAGR", "after": ",", "source": "git:bc19257"}
 {"start": 921.97, "pos": 7, "before": "10%的", "from": "Kegel", "to": "CAGR", "after": ",", "source": "git:bc19257"}
 {"start": 923.47, "pos": 8, "before": "50% ", "from": "Kegel", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kegel,→CAGR,; Kegel→CAGR"}
 {"start": 924.95, "pos": 10, "before": "10% ", "from": "Kegel", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kegel,→CAGR,; Kegel→CAGR"}
 {"start": 1829.0, "pos": 1, "before": "像", "from": "Alithea", "to": "Aletheia", "after": "的報告是", "source": "git:bc19257"}
+{"start": 1960.5, "pos": 0, "before": "", "from": "諸位", "to": "主委", "after": "你好，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出「主委」為聽眾對主持人的稱呼；後文[1963.52]的「諸位有遇過」也應連動改為「主委有遇過」。"}
 {"start": 2132.12, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "開市臺，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2145.2, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大一句你", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2148.5, "pos": 1, "before": "聽", "from": "挨", "to": "癌", "after": "大的人生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

@@ -10,6 +10,7 @@
 {"start": 545.68, "pos": 4, "before": "那你的人", "from": "質", "to": "資", "after": "主管，", "source": "git:a4277a0"}
 {"start": 596.12, "pos": 4, "before": "那前陣子", "from": "JBO", "to": "J-Pow", "after": "講完話，", "source": "git:a4277a0"}
 {"start": 689.06, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 717.9, "pos": 2, "before": "就是", "from": "", "to": "這次", "after": "股市可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「這次股市」，現行逐字稿漏聽「次」字。"}
 {"start": 819.67, "pos": 8, "before": "2345", "from": "志", "to": "智", "after": "邦，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 826.35, "pos": 9, "before": "中類奇蹟", "from": "志", "to": "智", "after": "邦，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 826.35, "pos": 7, "before": "就是中類", "from": "奇蹟", "to": "啟碁", "after": "智邦，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁; 志邦→智邦"}
@@ -20,6 +21,9 @@
 {"start": 1204.0, "pos": 2, "before": "那像", "from": "奇蹟", "to": "啟碁", "after": "呢，", "source": "git:a4277a0"}
 {"start": 1215.86, "pos": 6, "before": "個就是由", "from": "奇蹟", "to": "啟碁", "after": "去Sup", "source": "git:a4277a0"}
 {"start": 1309.04, "pos": 2, "before": "像中", "from": "繼續", "to": "際旭", "after": "創可能是", "source": "git:a4277a0"}
+{"start": 1442.62, "pos": 3, "before": "因為臺", "from": "穀市場", "to": "股", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "去幻覺殘留"}
+{"start": 1556.26, "pos": 10, "before": "對它距離", "from": "", "to": "了嗎", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫有「了嗎」，現行逐字稿漏掉。"}
+{"start": 1557.88, "pos": 0, "before": "", "from": "鼓", "to": "谷", "after": "底30%", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鼓底」為錯字，應為「谷底」。"}
 {"start": 1587.5, "pos": 2, "before": "開始", "from": "往", "to": "網", "after": "通去轉，", "source": "qwen:qwen/qwen3.8-27b", "note": "往通→網通"}
 {"start": 1627.82, "pos": 5, "before": "後最後就", "from": "來", "to": "癌", "after": "大家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1734.79, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -33,8 +37,12 @@
 {"start": 2125.87, "pos": 2, "before": "如電", "from": "工", "to": "供", "after": "之類的，", "source": "git:a4277a0"}
 {"start": 2142.97, "pos": 1, "before": "電", "from": "工", "to": "供", "after": "，", "source": "git:a4277a0"}
 {"start": 2149.05, "pos": 7, "before": "們針對電", "from": "工", "to": "供", "after": "的一個拆", "source": "git:a4277a0"}
+{"start": 2159.43, "pos": 7, "before": "經知道要", "from": "靠", "to": " call ", "after": "什麼東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「call」，符合來賓中英夾雜口吻"}
+{"start": 2204.67, "pos": 0, "before": "", "from": "很多", "to": "我那時候", "after": "支持的人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字我那時候"}
 {"start": 2434.89, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2515.29, "pos": 0, "before": "", "from": "我媽，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺片段。對照聽寫在「就是我跟你拼的」之後直接接續的是後文[2516.05]「我死了都沒差那種」，並無「我媽」對應語音。此段與後文時間重疊（2515.29 < "}
 {"start": 2584.68, "pos": 5, "before": "強迫我打", "from": "extro bar", "to": "Astro Bot", "after": "給他看，", "source": "git:a4277a0"}
+{"start": 2628.3, "pos": 0, "before": "", "from": "他們", "to": "我非常喜歡", "after": "的一個廚", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「他們」為誤聽，前後文在說 Anthony Bourdain 是主持人／美食節目名人，非某團體的廚師；對照聽寫「我非常喜歡的一個廚師」語意通順且與上下文一致。"}
 {"start": 2744.58, "pos": 0, "before": "", "from": "說不定是你的選擇一直都是錯的，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2812.53, "pos": 3, "before": "那也祝", "from": "愛", "to": "癌", "after": "大麗莎，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2814.47, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

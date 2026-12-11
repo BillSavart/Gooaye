@@ -1,10 +1,15 @@
+{"start": 50.64, "pos": 7, "before": "有同品牌", "from": "吸引", "to": "輕量", "after": "兩用手提", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「吸引兩用」語意不通，應為保溫杯型號名稱（如輕量兩用）；「在影片後可以收到」與對照聽寫「在這邊推薦給所有需要的朋友們」不符，現行稿明顯辨識有誤。"}
+{"start": 50.64, "pos": 23, "before": "惠中，在", "from": "影片後可以收到", "to": "這邊推薦給", "after": "所有需要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「吸引兩用」語意不通，應為保溫杯型號名稱（如輕量兩用）；「在影片後可以收到」與對照聽寫「在這邊推薦給所有需要的朋友們」不符，現行稿明顯辨識有誤。"}
 {"start": 70.26, "pos": 11, "before": "有看到大", "from": "股", "to": "谷", "after": "翔平的球", "source": "llm:qwen/qwen3.8-27b", "note": "大股→大谷 (proper_noun)"}
 {"start": 74.9, "pos": 7, "before": "是中信的", "from": "菇", "to": "辜", "after": "董，還是", "source": "llm:qwen/qwen3.8-27b", "note": "菇董→辜董 (proper_noun); 優勢→優式 (company)"}
 {"start": 74.9, "pos": 35, "before": "道說是優", "from": "勢", "to": "式", "after": "的劉董啦", "source": "llm:qwen/qwen3.8-27b", "note": "菇董→辜董 (proper_noun); 優勢→優式 (company)"}
 {"start": 554.06, "pos": 1, "before": "在", "from": "Type", "to": "台股", "after": "方面還是", "source": "git:bc19257"}
 {"start": 824.72, "pos": 11, "before": "年相關的", "from": "頭", "to": "投", "after": "片量，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 1040.83, "pos": 3, "before": "在後續", "from": "他", "to": "它", "after": "一定會做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「逐漸的成熟」，與前後文（玩家被擠出、留在場內長期耕耘）語境一致；「做到」在此語意不通。"}
+{"start": 1040.83, "pos": 7, "before": "它一定會", "from": "做到", "to": "逐漸的成熟", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「逐漸的成熟」，與前後文（玩家被擠出、留在場內長期耕耘）語境一致；「做到」在此語意不通。"}
 {"start": 1601.16, "pos": 15, "before": "ck去轉", "from": "營", "to": "盈", "after": "，", "source": "git:bc19257"}
 {"start": 1735.56, "pos": 2, "before": "廣大", "from": "iPhone", "to": "癌粉", "after": "點紐約地", "source": "git:bc19257"}
+{"start": 1749.24, "pos": 8, "before": "有聽過，", "from": "待會", "to": "大家可以", "after": "聽看看，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文是推薦听众去聽紐約地鐵这首歌，'大家'比'待会'更合理且与对照听写一致。"}
 {"start": 2212.09, "pos": 2, "before": "都會", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2248.33, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2269.65, "pos": 3, "before": "那也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -15,5 +20,6 @@
 {"start": 2640.5, "pos": 2, "before": "一口", "from": "臺子旗", "to": "台指期", "after": "嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2644.12, "pos": 8, "before": "動性的謝", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2918.24, "pos": 0, "before": "", "from": "Saporo", "to": "Sapporo", "after": " Bee", "source": "review", "note": "tier1c: Sapporo Beer"}
+{"start": 3027.86, "pos": 7, "before": "弄死活該", "from": "", "to": "，但其實黃牛的行為就是某種程度的商業行為", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "NL改單行補漏句"}
 {"start": 3239.35, "pos": 3, "before": "因為像", "from": "呂蘇葉", "to": "旅宿業", "after": "也是這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}
 {"start": 3248.25, "pos": 5, "before": "們看這個", "from": "呂蘇葉", "to": "旅宿業", "after": "黃牛", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}

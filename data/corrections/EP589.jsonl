@@ -25,6 +25,7 @@
 {"start": 1634.73, "pos": 3, "before": "想問問", "from": "挨", "to": "癌", "after": "大養Ch", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1644.83, "pos": 5, "before": "老婆還在", "from": "賭", "to": "讀", "after": "博，", "source": "git:a4277a0"}
 {"start": 1858.25, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大的兩個", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1911.95, "pos": 9, "before": "它稱為是", "from": "台灣", "to": "Taiwan或什麼", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「稱為是Taiwan或什麼」，現行逐字稿漏掉「或什麼」。"}
 {"start": 1951.27, "pos": 2, "before": "就用", "from": "TOTO", "to": "偷偷", "after": "的啦，", "source": "llm:qwen/qwen3.8-27b", "note": "TOTO→偷偷 (term)"}
 {"start": 1957.33, "pos": 4, "before": "就怎麼樣", "from": "TOTO", "to": "偷偷", "after": "進去啊，", "source": "llm:qwen/qwen3.8-27b", "note": "TOTO→偷偷 (term)"}
 {"start": 2018.97, "pos": 11, "before": "此的最佳", "from": "基歐", "to": "績優", "after": "骨，", "source": "qwen:qwen/qwen3.8-27b", "note": "基歐→績優"}
@@ -37,6 +38,7 @@
 {"start": 2278.09, "pos": 2, "before": "也祝", "from": "竹尾", "to": "主委", "after": "一家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尾→主委"}
 {"start": 2311.93, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大大帥哥", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2341.65, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家人永", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2407.43, "pos": 8, "before": "得初學者", "from": "", "to": "的重點就是你要先有辦法市場的題材要可以抓到", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「的重點就是你要先有辦法市場的題材要可以抓到」，現行逐字稿漏聽此句。"}
 {"start": 2500.34, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2522.96, "pos": 2, "before": "想借", "from": "愛", "to": "癌", "after": "大的金口", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2571.56, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦噴，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
@@ -47,4 +49,6 @@
 {"start": 2723.14, "pos": 2, "before": "不是", "from": "挨", "to": "癌", "after": "大驚嘆號", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2736.7, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2740.82, "pos": 5, "before": "利繼續聽", "from": "挨", "to": "癌", "after": "大愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2864.96, "pos": 0, "before": "", "from": "", "to": "可是我嶽母來就是兩三天就幫我換浴巾的，", "after": "然後即便", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句並修簡體字"}
+{"start": 2864.96, "pos": 25, "before": "即便是我", "from": "才", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句並修簡體字"}
 {"start": 2944.48, "pos": 1, "before": "玩", "from": "泥雞", "to": "妮姬", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}

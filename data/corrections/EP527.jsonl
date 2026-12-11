@@ -1,7 +1,17 @@
 {"start": 5.24, "pos": 0, "before": "", "from": "才生", "to": "財神", "after": "到，登登", "source": "dual_asr:breeze25+audio", "note": "財神到 song"}
 {"start": 5.24, "pos": 11, "before": "登登登，", "from": "才生", "to": "財神", "after": "到，登登", "source": "dual_asr:breeze25+audio", "note": "財神到 song"}
 {"start": 5.24, "pos": 21, "before": "登登登，", "from": "才生", "to": "財神", "after": "到我家大", "source": "dual_asr:breeze25+audio", "note": "財神到 song"}
+{"start": 105.1, "pos": 2, "before": "這邊", "from": "聽完之後，小朋友們", "to": "回收一下好了，那", "after": "，這邊先", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「這邊回收一下好了那」，現行逐字稿明顯聽錯。"}
+{"start": 120.59, "pos": 78, "before": "想說去走", "from": "村", "to": "春", "after": "啊，去走", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「走春」，春節走春為正確用法。"}
+{"start": 120.59, "pos": 95, "before": "啊，然後", "from": "這邊", "to": "突然", "after": "發現說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「突然發現」與「蠻冷門」，語意更通順。"}
+{"start": 120.59, "pos": 111, "before": "為可能會", "from": "滿", "to": "蠻", "after": "冷門的景", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「突然發現」與「蠻冷門」，語意更通順。"}
+{"start": 150.29, "pos": 175, "before": "我老婆的", "from": "座位", "to": "左後輪", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「左後輪」，且後文亦提及「擼到左後輪」，現行逐字稿「座位」明顯聽錯。"}
+{"start": 181.27, "pos": 16, "before": "直接擼到", "from": "走", "to": "左", "after": "後輪，就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「走後輪」為誤聽，對照聽寫與上下文均為「左後輪」。"}
+{"start": 181.27, "pos": 77, "before": "在做，做", "from": "", "to": "左", "after": "迴轉，這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「做左迴轉」，與前文「外線」「對向車子迴轉」的情境吻合。"}
+{"start": 181.27, "pos": 165, "before": "所以方向", "from": "能力", "to": "燈也", "after": "打錯，然", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「方向能力」明顯誤聽，對照聽寫為「方向燈也打錯」。"}
+{"start": 211.55, "pos": 67, "before": "庸一點，", "from": "因", "to": "應", "after": "注意而未", "source": "dual_asr:breeze25+qwen4+pass2", "note": "法律用語為「應注意而未注意」，對照聽寫一致。"}
 {"start": 241.26, "pos": 35, "before": "l X ", "from": "Play", "to": "Plaid", "after": "，因為他", "source": "git:a4277a0"}
+{"start": 271.26, "pos": 189, "before": "說我們談", "from": "到的DL", "to": "好的deal事實上", "after": "是這樣，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "DL為誤聽，還原deal"}
 {"start": 391.14, "pos": 203, "before": "在跟你講", "from": "deep sea", "to": "DeepSeek", "after": ",", "source": "git:a4277a0"}
 {"start": 391.14, "pos": 85, "before": "向的能量", "from": "非常", "to": "分享", "after": "給大家解", "source": "dual_asr:manual_err_chunk", "note": "Breeze 分享給大家"}
 {"start": 391.14, "pos": 90, "before": "享給大家", "from": "解決", "to": "", "after": "，希望大", "source": "dual_asr:manual_err_chunk", "note": "Breeze 分享給大家"}
@@ -13,6 +23,10 @@
 {"start": 627.04, "pos": 27, "before": "個5萬顆", "from": "HG100", "to": "H100", "after": "你把它換", "source": "git:a4277a0"}
 {"start": 648.48, "pos": 21, "before": "是把這個", "from": "KPAC", "to": "CAPEX", "after": "數字拿進", "source": "git:a4277a0"}
 {"start": 656.5, "pos": 16, "before": "是美國的", "from": "CSPR", "to": "CSP", "after": "，他們去", "source": "git:a4277a0"}
+{"start": 793.2, "pos": 31, "before": "都可以去", "from": "哄", "to": "紅", "after": "幹，那反", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「哄幹」→「紅幹」（網路用語，意為吐槽/酸）；「瞎扁」→「瞎貶」（貶低之意），與對照聽寫一致。"}
+{"start": 793.2, "pos": 40, "before": "過來說瞎", "from": "扁", "to": "貶", "after": "的，就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「哄幹」→「紅幹」（網路用語，意為吐槽/酸）；「瞎扁」→「瞎貶」（貶低之意），與對照聽寫一致。"}
+{"start": 804.4, "pos": 1, "before": "瞎", "from": "扁", "to": "貶", "after": "的呢，其", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「瞎扁」→「瞎貶」。"}
+{"start": 806.36, "pos": 4, "before": "他可以去", "from": "哄", "to": "紅", "after": "幹的一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "哄幹→紅幹，保留口語"}
 {"start": 854.76, "pos": 7, "before": "加他也在", "from": "RAL", "to": "RL", "after": "上面有去", "source": "llm:qwen/qwen3.8-27b", "note": "RAL→RL (term)"}
 {"start": 880.4, "pos": 32, "before": "，前面是", "from": "Lama", "to": "Llama", "after": "的東西嘛", "source": "git:a4277a0"}
 {"start": 880.4, "pos": 63, "before": "k他是在", "from": "Lama", "to": "Llama", "after": "上面去B", "source": "git:a4277a0"}
@@ -29,6 +43,7 @@
 {"start": 1590.64, "pos": 0, "before": "", "from": "Have", "to": "Half", "after": " As ", "source": "git:a4277a0"}
 {"start": 1600.42, "pos": 12, "before": "分享小鬼", "from": "谷", "to": "股", "after": "的策略，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1604.74, "pos": 14, "before": "量的小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 1878.44, "pos": 10, "before": "去研究的", "from": "", "to": "這些事情就是強力溝通那沒有效的話可能要分手搞不好就會是一個選項可是我覺得其實你現在比較偏向是", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿在[1878.44]到[1883.70]之間有大段漏句，對照聽寫顯示中間有「這些事情就是強力溝通那沒有效的話可能要分手搞不好就會是一個選項可是我覺得其"}
 {"start": 1941.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2089.99, "pos": 8, "before": "就是在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2091.73, "pos": 0, "before": "", "from": "林富平", "to": "零負評", "after": "超好的單", "source": "git:a4277a0"}
@@ -43,8 +58,11 @@
 {"start": 2274.81, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大開釋", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2413.03, "pos": 4, "before": "中國的報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2494.91, "pos": 0, "before": "", "from": "刺激", "to": "次級", "after": "市場", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
+{"start": 2547.17, "pos": 0, "before": "", "from": "好像", "to": "現在", "after": "一堆人會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「現在一堆人」，語意上「現在」才合理。"}
 {"start": 2587.99, "pos": 4, "before": "那最後祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2605.05, "pos": 7, "before": "給所有的", "from": "iPhone", "to": "i粉", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「iPhone」在此語境不通，應為「i粉」（Apple 粉絲），對照聽寫亦標為 i 粉。"}
 {"start": 2651.23, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2760.77, "pos": 0, "before": "", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2881.96, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2896.22, "pos": 2, "before": "懇請", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2923.99, "pos": 0, "before": "", "from": "這個這個", "to": "不是啦", "after": "這個妹妹", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「不是啦這個妹妹」，現行逐字稿明顯聽錯。"}

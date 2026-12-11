@@ -1,5 +1,8 @@
+{"start": 170.54, "pos": 0, "before": "", "from": "然後不然", "to": "包含", "after": "像是說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「包含像是說」，語意上列舉奇怪事情時用「包含」更合理；「然後不然」語意不通。"}
 {"start": 260.95, "pos": 3, "before": "那設備", "from": "藏物", "to": "廠務", "after": "最近都開", "source": "qwen:qwen/qwen3.8-27b", "note": "藏物→廠務"}
 {"start": 267.27, "pos": 8, "before": "那種設備", "from": "藏物", "to": "廠務", "after": "相關的東", "source": "qwen:qwen/qwen3.8-27b", "note": "藏物→廠務"}
+{"start": 425.99, "pos": 12, "before": "入那麼多", "from": "，", "to": "嗎，我覺得你是需要有一點這樣的能力", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原，去換行"}
+{"start": 596.47, "pos": 0, "before": "", "from": "", "to": "雖然他們最後面還是打贏了但", "after": "就是有些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「雖然他們最後面還是打贏了但」，現行逐字稿漏聽此句。"}
 {"start": 665.35, "pos": 14, "before": "設備跟廠", "from": "物", "to": "務", "after": "去試看看", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 752.85, "pos": 7, "before": "去把它的", "from": "CPU", "to": "CPO", "after": " sca", "source": "git:d43172a"}
 {"start": 752.85, "pos": 19, "before": "e up", "from": "跟", "to": " 跟 ", "after": "scal", "source": "git:d43172a"}
@@ -7,7 +10,10 @@
 {"start": 1189.99, "pos": 0, "before": "", "from": "然後最後面就要65%,75%,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1281.11, "pos": 0, "before": "", "from": "如果美國這邊他們要去加強電力的建制，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1294.83, "pos": 5, "before": "至什麼鋁", "from": "礦", "to": "框", "after": "之類的，", "source": "git:d43172a"}
+{"start": 1400.37, "pos": 9, "before": "是故意把", "from": "電話中心", "to": " data center ", "after": "蓋在核能", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談 AWS 資料中心選址，Breeze 聽寫為 data center，「電話中心」明顯是同音誤辨。"}
+{"start": 1483.39, "pos": 3, "before": "這個華", "from": "晨", "to": "城", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論變壓器與重電族群，且本集報告提及標的包含「華城 1519」，「華晨」（汽車品牌）明顯為誤聽。"}
 {"start": 1586.91, "pos": 2, "before": "這個", "from": "Parley Haberty", "to": "Chamath Palihapitiya", "after": ",", "source": "git:d43172a"}
+{"start": 1748.87, "pos": 5, "before": "為最大的", "from": "supply", "to": "supplier", "after": "直接被拔", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為\"supplier\"，語意上指最大的供應商被拔掉（如中國廠商），比泛稱supply更精確且符合上下文。"}
 {"start": 1833.51, "pos": 1, "before": "嗨", "from": "猛公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 1855.71, "pos": 0, "before": "", "from": "蒙公", "to": "孟恭", "after": "大爺大好", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 1944.35, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -17,11 +23,14 @@
 {"start": 2044.99, "pos": 6, "before": "看站回去", "from": "無", "to": "五", "after": "日線時事", "source": "qwen:qwen/qwen3.8-27b", "note": "無日線→五日線"}
 {"start": 2048.27, "pos": 2, "before": "因為", "from": "無", "to": "五", "after": "日線時事", "source": "qwen:qwen/qwen3.8-27b", "note": "無日線→五日線"}
 {"start": 2132.33, "pos": 1, "before": "欸", "from": "猛公", "to": "孟恭", "after": "關於個股", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 2162.39, "pos": 0, "before": "", "from": "我覺得來說", "to": "就", "after": "像是我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我覺得來說」明顯聽錯，對照聽寫為「就像是」，語意更通順且與前後文一致。"}
 {"start": 2164.43, "pos": 5, "before": "們知道說", "from": "春天", "to": "村田", "after": "有漲價嘛", "source": "llm:qwen/qwen3.8-27b", "note": "春天→村田 (company)"}
 {"start": 2165.69, "pos": 3, "before": "那雖然", "from": "春天", "to": "村田", "after": "漲價，", "source": "llm:qwen/qwen3.8-27b", "note": "春天→村田 (company)"}
 {"start": 2197.95, "pos": 0, "before": "", "from": "8086", "to": "8046", "after": ",", "source": "git:d43172a"}
 {"start": 2209.11, "pos": 5, "before": "者透過法", "from": "輪", "to": "人", "after": "業務去約", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2230.15, "pos": 9, "before": "on用的", "from": "Adaptive", "to": "aiDAPTIV+", "after": "在記憶體", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
+{"start": 2230.15, "pos": 2, "before": "請問", "from": "Fison", "to": "群聯", "after": "用的ai", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Fison」為「群聯(Phison)」的誤聽；「區域」明顯是「缺貨」的誤聽，對照聽寫與上下文語意一致。"}
+{"start": 2230.15, "pos": 19, "before": "在記憶體", "from": "區域", "to": "缺貨", "after": "的背景之", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Fison」為「群聯(Phison)」的誤聽；「區域」明顯是「缺貨」的誤聽，對照聽寫與上下文語意一致。"}
 {"start": 2241.03, "pos": 11, "before": "享說這個", "from": "Adaptive", "to": "aiDAPTIV+", "after": "的解方，", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 2255.49, "pos": 5, "before": "不是這個", "from": "Adaptive", "to": "aiDAPTIV+", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 2266.55, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -35,6 +44,7 @@
 {"start": 2578.68, "pos": 2, "before": "像是", "from": "SCR", "to": "Astera", "after": " Lab", "source": "git:d43172a"}
 {"start": 2723.86, "pos": 4, "before": "然後再來", "from": "669", "to": "6269", "after": ",", "source": "git:d43172a"}
 {"start": 2724.7, "pos": 0, "before": "", "from": "669", "to": "6269", "after": "的話他上", "source": "git:d43172a"}
+{"start": 2746.22, "pos": 11, "before": "都在關注", "from": "DiA Center", "to": "data center", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論水冷/data center，對照聽寫亦為 data center，Whisper 明顯誤聽。"}
 {"start": 2755.76, "pos": 2, "before": "在做", "from": "平", "to": "蘋", "after": "概股的時", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 2770.06, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "有沒有想", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2773.56, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號目前看", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

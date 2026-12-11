@@ -4,6 +4,7 @@
 {"start": 232.28, "pos": 13, "before": "只要寫到", "from": "艾謝", "to": "愛榭", "after": "克，就是", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
 {"start": 269.74, "pos": 20, "before": "受到太多", "from": "植栽", "to": "指責", "after": "還是怎樣", "source": "llm:qwen/qwen3.8-27b", "note": "植栽→指責 (term)"}
 {"start": 318.96, "pos": 0, "before": "", "from": "那如果說你不是一個蠢材的話，你會開始抓到一些pattern。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 394.08, "pos": 5, "before": "們也會幫", "from": "忙你扣", "to": "你 call ", "after": "公司喔。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "扣→call，語感修正"}
 {"start": 446.62, "pos": 21, "before": "只要那隻", "from": "表弟", "to": "標的", "after": "連續漲兩", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 599.54, "pos": 16, "before": "身就地方", "from": "顯大", "to": "賢達", "after": "啦。", "source": "git:bc19257"}
 {"start": 618.77, "pos": 16, "before": "更長喔，", "from": "艾謝", "to": "愛榭", "after": "克。", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭; 艾謝克→愛榭克"}
@@ -11,10 +12,13 @@
 {"start": 717.15, "pos": 4, "before": "那我也聽", "from": "艾謝", "to": "愛榭", "after": "哥講說，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾謝→愛榭"}
 {"start": 1061.04, "pos": 12, "before": "切入普羅", "from": "多斯", "to": "大眾", "after": "，", "source": "git:bc19257"}
 {"start": 1257.03, "pos": 1, "before": "看", "from": "波", "to": "博", "after": "通有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "波通→博通"}
+{"start": 1331.89, "pos": 0, "before": "", "from": "那另外一個就是FAST LCD,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此句與前文 [1323.29] 的「然後另外一個就是FAST LCD」完全重複，對照聽寫在此時間點無此語句，屬幻覺插入。"}
 {"start": 1367.43, "pos": 4, "before": "是我們的", "from": "鬱金", "to": "玉晶", "after": "光在做，", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 1370.21, "pos": 7, "before": "是什麼高", "from": "尾", "to": "偉", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "高尾→高偉 (company)"}
 {"start": 1371.35, "pos": 6, "before": "要嘛就是", "from": "鬱金", "to": "玉晶", "after": "光，", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 1421.47, "pos": 6, "before": "轉移在上", "from": "古極速", "to": "個集數", "after": "應該有跟", "source": "git:bc19257"}
+{"start": 1591.05, "pos": 2, "before": "我們", "from": "", "to": "的", "after": "顯卡可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿「跑A」為截斷錯誤，對照聽寫還原完整語句為「跑AI什麼的」"}
+{"start": 1591.05, "pos": 10, "before": "以拿來跑", "from": "A", "to": "AI什麼的", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿「跑A」為截斷錯誤，對照聽寫還原完整語句為「跑AI什麼的」"}
 {"start": 1794.19, "pos": 0, "before": "", "from": "心碎小透", "to": "薪水小偷", "after": "的事情，", "source": "git:bc19257"}
 {"start": 1836.75, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1837.01, "pos": 8, "before": "推薦一個", "from": "福利聯", "to": "芙莉蓮", "after": "的合作商", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
@@ -31,6 +35,7 @@
 {"start": 2398.69, "pos": 7, "before": "明絕頂的", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2565.23, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2582.29, "pos": 3, "before": "想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
+{"start": 2625.33, "pos": 2, "before": "然後", "from": "", "to": "and ", "after": "do t", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 shut up and do the job，現行逐字稿漏掉 and。"}
 {"start": 2686.65, "pos": 1, "before": "大", "from": "五", "to": "武", "after": "營，", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 2687.15, "pos": 1, "before": "大", "from": "五", "to": "武", "after": "營好像拆", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 2688.31, "pos": 10, "before": "在屏東大", "from": "五", "to": "武", "after": "營訓練的", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}

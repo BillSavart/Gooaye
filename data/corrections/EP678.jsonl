@@ -4,6 +4,7 @@
 {"start": 60.2, "pos": 23, "before": "優惠代碼", "from": "gooay1", "to": "gooaye", "after": "，或是透", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 60.2, "pos": 4, "before": "現在下載", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily; gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 60.2, "pos": 51, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "，向eS", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 160.26, "pos": 22, "before": "可能是會", "from": "自", "to": "致", "after": "災的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「致災」為颱風術語（致災性），對照聽寫亦為「致災」，現行逐字稿誤聽為「自災」。"}
 {"start": 278.94, "pos": 8, "before": "不是有在", "from": "演繹", "to": "研議", "after": "說，", "source": "git:d43172a"}
 {"start": 335.28, "pos": 7, "before": "交所這種", "from": "臺域", "to": "台股", "after": "大賭場，", "source": "git:d43172a"}
 {"start": 339.42, "pos": 6, "before": "不要再去", "from": "展演", "to": "延後收盤", "after": "時間了，", "source": "git:d43172a"}
@@ -13,6 +14,7 @@
 {"start": 688.1, "pos": 26, "before": "er這個", "from": "GWAS", "to": "GW ", "after": "數是很高", "source": "git:d43172a"}
 {"start": 707.74, "pos": 9, "before": "出的這個", "from": "VRuby", "to": "Vera Rubin", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VRuby→Vera Rubin"}
 {"start": 736.08, "pos": 10, "before": "算是一個", "from": "Sexy Back", "to": "Slap back", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Sexy Back→Slap back (term)"}
+{"start": 736.08, "pos": 10, "before": "算是一個", "from": "Slap back", "to": "pushback", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在談 Michael Burry 質疑折舊作帳，主持人說「這就是一個 pushback（反駁）」語意最合理；Slap back 非常見用法。Breeze "}
 {"start": 947.73, "pos": 11, "before": "我們在講", "from": "鬼", "to": "緯", "after": "創的時候", "source": "git:d43172a"}
 {"start": 958.89, "pos": 8, "before": "部買在水", "from": "安", "to": "岸", "after": "第一排，", "source": "git:d43172a"}
 {"start": 1288.89, "pos": 7, "before": "注意到說", "from": "Scythe", "to": "SiPh", "after": ",", "source": "git:d43172a"}
@@ -38,5 +40,9 @@
 {"start": 2070.09, "pos": 6, "before": "你說導線", "from": "價", "to": "架", "after": "在基本面", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}
 {"start": 2077.91, "pos": 15, "before": "一些導線", "from": "價", "to": "架", "after": "相關的標", "source": "qwen:qwen/qwen3.8-27b", "note": "導線價→導線架"}
 {"start": 2096.75, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大分享人", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2537.22, "pos": 0, "before": "", "from": "我覺得", "to": "就像", "after": "說你在加", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「就像說」而非「我覺得說」，現行逐字稿聽錯。"}
 {"start": 2754.48, "pos": 9, "before": "要像那個", "from": "Petro", "to": "Pedro", "after": " Pas", "source": "git:d43172a"}
 {"start": 2772.5, "pos": 6, "before": "後來發現", "from": "Laloubis", "to": "Lalou Bize", "after": ",", "source": "git:d43172a"}
+{"start": 3039.13, "pos": 3, "before": "除非有", "from": "時候", "to": "朝一日", "after": "我爸媽可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "埋→拜同音錯字"}
+{"start": 3039.13, "pos": 14, "before": "能自己也", "from": "埋", "to": "拜", "after": "進去那邊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "埋→拜同音錯字"}
+{"start": 3100.19, "pos": 2, "before": "所以", "from": "我從", "to": "某個程度", "after": "上就回應", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我從上」明顯聽錯，對照聽寫為「某個程度上」"}

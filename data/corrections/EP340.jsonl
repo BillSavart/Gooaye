@@ -2,9 +2,14 @@
 {"start": 13.1, "pos": 12, "before": "馬卡由米", "from": "洪", "to": "鴻", "after": "生醫專業", "source": "qwen:qwen/qwen3.8-27b", "note": "洪生醫→鴻生醫; 米洪→米鴻"}
 {"start": 50.9, "pos": 1, "before": "米", "from": "洪", "to": "鴻", "after": "不僅通過", "source": "qwen:qwen/qwen3.8-27b", "note": "米洪→米鴻"}
 {"start": 74.78, "pos": 2, "before": "那米", "from": "洪生意", "to": "鴻生醫", "after": "在上次的", "source": "git:bc19257"}
+{"start": 227.18, "pos": 12, "before": "能假設上", "from": "來其實", "to": "一集是", "after": "他第一次", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「假設上一集是他第一次聽」，語意更完整合理。"}
+{"start": 233.86, "pos": 0, "before": "", "from": "或許", "to": "有些人", "after": "會覺得我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「悲爛」為聽錯，應為「北爛」（台語髒話）；主詞與受詞也對應錯誤。"}
+{"start": 233.86, "pos": 7, "before": "會覺得我", "from": "們很悲", "to": "很北", "after": "爛，但我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「悲爛」為聽錯，應為「北爛」（台語髒話）；主詞與受詞也對應錯誤。"}
+{"start": 320.7, "pos": 6, "before": "大家狂笑", "from": "說", "to": "的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「然後大家狂笑的時候他自己也笑了」，現行逐字稿漏掉「的時候」且多出一個「說」字。"}
 {"start": 944.68, "pos": 1, "before": "後", "from": "麵", "to": "面", "after": "人家翻倍", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 980.08, "pos": 2, "before": "假設", "from": "JODON", "to": "drawdown", "after": "是50%", "source": "git:bc19257"}
 {"start": 1043.88, "pos": 2, "before": "它的", "from": "joltdown", "to": "drawdown", "after": "可能會升", "source": "git:bc19257"}
+{"start": 1246.51, "pos": 4, "before": "就是可能", "from": "周圍", "to": "之後", "after": "看到回檔", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「周圍」與上下文語意不通，對照聽寫為「之後」，意即之後（股價）會看到回檔，邏輯合理。"}
 {"start": 1292.77, "pos": 2, "before": "像是", "from": "Uptem的", "to": "Optane ", "after": "Memo", "source": "git:bc19257"}
 {"start": 1297.59, "pos": 0, "before": "", "from": "Risk 5", "to": "RISC-V", "after": ",", "source": "git:bc19257"}
 {"start": 1321.57, "pos": 0, "before": "", "from": "Safari Pits", "to": "Sapphire Rapids", "after": ",", "source": "git:bc19257"}
@@ -63,4 +68,5 @@
 {"start": 2835.53, "pos": 13, "before": "直接把定", "from": "貓", "to": "錨", "after": "的東西翻", "source": "qwen:qwen/qwen3.8-27b", "note": "定貓→定錨"}
 {"start": 2850.99, "pos": 4, "before": "這個什麼", "from": "同波", "to": "銅箔", "after": "基板怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "同波基板→銅箔基板"}
 {"start": 2852.95, "pos": 3, "before": "裡面的", "from": "波", "to": "玻", "after": "纖布要抽", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
+{"start": 3035.51, "pos": 8, "before": "麼老一輩", "from": "子", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「老一輩」，無「子」字"}
 {"start": 3054.85, "pos": 6, "before": "我們臺的", "from": "駐州", "to": "主軸", "after": "就是這樣", "source": "llm:qwen/qwen3.8-27b", "note": "駐州→主軸 (term)"}

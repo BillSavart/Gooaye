@@ -1,4 +1,5 @@
 {"start": 2.0, "pos": 2, "before": "和喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 59.56, "pos": 18, "before": "從宜蘭的", "from": "焦西", "to": "礁溪", "after": "老爺住了", "source": "dual_asr:breeze25+qwen4+pass2", "note": "宜蘭地名「礁溪」被誤聽為「焦西」，對照聽寫明確為「礁溪老爺」"}
 {"start": 430.13, "pos": 3, "before": "那因為", "from": "回答", "to": "輝達", "after": "的這個盤", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 474.96, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "直接抹掉", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 502.4, "pos": 6, "before": "發現這個", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -11,6 +12,8 @@
 {"start": 961.42, "pos": 3, "before": "你看到", "from": "慧", "to": "輝", "after": "達的毛利", "source": "qwen:qwen/qwen3.8-27b", "note": "慧達→輝達"}
 {"start": 973.36, "pos": 4, "before": "身為一個", "from": "慧", "to": "輝", "after": "達的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "慧達→輝達"}
 {"start": 1093.98, "pos": 7, "before": "實都是有", "from": "回答", "to": "輝達", "after": "的符值，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1118.84, "pos": 2, "before": "但是", "from": "我們也曾經是", "to": "每次你當", "after": "傻屌，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿此句為幻覺重複（與前一句完全相同），對照聽寫還原為「但是每次你當傻屌之後」，且後文 [1119.04] 正是「但是每次你當傻屌之後」，語意連貫。"}
+{"start": 1118.84, "pos": 8, "before": "你當傻屌", "from": "", "to": "之後", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿此句為幻覺重複（與前一句完全相同），對照聽寫還原為「但是每次你當傻屌之後」，且後文 [1119.04] 正是「但是每次你當傻屌之後」，語意連貫。"}
 {"start": 1122.54, "pos": 1, "before": "那", "from": "回答", "to": "輝達", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1155.08, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "也是市面", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1390.12, "pos": 0, "before": "", "from": "惠", "to": "輝", "after": "達是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
@@ -20,12 +23,14 @@
 {"start": 1503.46, "pos": 8, "before": "個是因為", "from": "回答", "to": "輝達", "after": "的產品本", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1528.9, "pos": 8, "before": "才會殺到", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1582.63, "pos": 8, "before": "上游就是", "from": "揮打", "to": "輝達", "after": "他們去壓", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1605.39, "pos": 4, "before": "可能不行", "from": "覺得", "to": "就會再", "after": "往下修，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「就會再往下修」，現行逐字稿「覺得往下修」明顯誤聽"}
 {"start": 1787.61, "pos": 3, "before": "那當然", "from": "回答", "to": "輝達", "after": "的橫向競", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1837.25, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大有瑞士", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1837.25, "pos": 7, "before": "瑞士銀行", "from": "賬", "to": "帳", "after": "戶嗎？", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1839.29, "pos": 1, "before": "辦", "from": "賬", "to": "帳", "after": "戶有什麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1840.77, "pos": 10, "before": "可以辦個", "from": "賬", "to": "帳", "after": "戶當紀念", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1885.69, "pos": 12, "before": "士的銀行", "from": "賬", "to": "帳", "after": "戶，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1895.73, "pos": 2, "before": "那邊", "from": "GGYY", "to": "雞雞歪歪", "after": "什麼要印", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原口語並保留正確簽名"}
 {"start": 1919.99, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大當初認", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1929.53, "pos": 2, "before": "想起", "from": "愛", "to": "癌", "after": "大的住Y", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1934.15, "pos": 1, "before": "像", "from": "愛", "to": "癌", "after": "大偶像匹", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -43,6 +48,7 @@
 {"start": 2321.82, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "一家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2410.44, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有一堆", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2412.98, "pos": 5, "before": "後最後做", "from": "挨", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2539.84, "pos": 0, "before": "", "from": "這", "to": "老師", "after": "有做功課", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這」與「老師」在語音上易混淆；Breeze 聽寫為「老師有做功課」，且上下文為主播回答提問者問題前的稱呼，語意更合理。"}
 {"start": 2814.25, "pos": 3, "before": "他說陳", "from": "靜才", "to": "進財", "after": "還我錢，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2815.79, "pos": 0, "before": "", "from": "A", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}
 {"start": 2829.05, "pos": 1, "before": "求", "from": "A", "to": "癌", "after": "大開見面", "source": "qwen:qwen/qwen3.8-27b", "note": "A大→癌大"}

@@ -1,11 +1,21 @@
 {"start": 530.62, "pos": 0, "before": "", "from": "他覺得一些components,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 553.96, "pos": 2, "before": "你就", "from": "這樣", "to": "盡量的", "after": "去縮圈，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「盡量的」，現行逐字稿漏詞。"}
 {"start": 655.64, "pos": 4, "before": "我們是在", "from": "Metrics", "to": "Matrix", "after": "裡面，", "source": "git:bc19257"}
+{"start": 704.21, "pos": 1, "before": "像", "from": "覺得", "to": "你剛才", "after": "說美國的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「像你剛才說」，與上下文語意一致（回應對方提問），Whisper 誤聽。"}
 {"start": 912.94, "pos": 8, "before": "對黃仁勳", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
+{"start": 996.44, "pos": 7, "before": "我們在上", "from": "一", "to": "集的上上", "after": "集跟大家", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確說「上集的上上集」，與現行逐字稿「上一集」不同，應還原。"}
+{"start": 1072.49, "pos": 3, "before": "可能是", "from": "", "to": "以", "after": "一個20", "source": "dual_asr:breeze25+qwen4+pass2", "note": "數字修正並補回以字"}
+{"start": 1072.49, "pos": 6, "before": "是以一個", "from": "2028", "to": "20.28", "after": " 20%", "source": "dual_asr:breeze25+qwen4+pass2", "note": "數字修正並補回以字"}
+{"start": 1245.82, "pos": 3, "before": "最差的", "from": "bare", "to": "bear", "after": " cas", "source": "dual_asr:breeze25+qwen4+pass2", "note": "金融術語應為 bear case（熊市情境），非 bare case；對照聽寫明確標註 bear case。"}
 {"start": 1358.38, "pos": 4, "before": "對於一些", "from": "架頭", "to": "價投", "after": "者最喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 1381.26, "pos": 14, "before": "接下來的", "from": "美", "to": "每", "after": "季，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「美季」為同音誤聽，後文語意明確指向「每季」。"}
 {"start": 1550.88, "pos": 4, "before": "或是這個", "from": "Crosstripe", "to": "CrowdStrike", "after": ",", "source": "git:bc19257"}
 {"start": 1657.06, "pos": 8, "before": "到的這個", "from": "PV", "to": "P/E", "after": "是10倍", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
+{"start": 1775.2, "pos": 8, "before": "後應該是", "from": "OI is", "to": "all eyes", "after": " on ", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"OI is on\" 為 \"all eyes on\"（眾所矚目）的語音誤辨識，對照聽寫與上下文均可確認。"}
+{"start": 1778.74, "pos": 10, "before": "可能都是", "from": "OI is", "to": "all eyes", "after": " on ", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，\"OI is on\" 應為 \"all eyes on\"。"}
 {"start": 1784.5, "pos": 21, "before": "去討論合", "from": "幣", "to": "併", "after": "，", "source": "git:bc19257"}
 {"start": 1928.34, "pos": 4, "before": "他的那個", "from": "variation", "to": "valuation", "after": "掉下去，", "source": "git:bc19257"}
+{"start": 2253.09, "pos": 4, "before": "他可能就", "from": "好友", "to": "還會有", "after": "下一次，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「好友」為誤聽，對照聽寫與上下文語意均指向「還會有」。"}
 {"start": 2492.42, "pos": 0, "before": "", "from": "登記", "to": "括號", "after": "以下不一", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
 {"start": 2497.32, "pos": 9, "before": "是不是在", "from": "銀座6", "to": "GINZA SIX", "after": "的一個店", "source": "git:bc19257"}
 {"start": 2500.54, "pos": 0, "before": "", "from": "金扎西", "to": "GINZA SIX", "after": "庭聖 B", "source": "git:bc19257"}

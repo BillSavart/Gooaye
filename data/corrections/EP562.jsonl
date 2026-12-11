@@ -1,14 +1,18 @@
 {"start": 240.74, "pos": 56, "before": "000 ", "from": "REC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 247.5, "pos": 52, "before": "000 ", "from": "REC", "to": "Rack", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 284.86, "pos": 33, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，我", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 284.86, "pos": 5, "before": "12K的", "from": "Round", "to": "Run", "after": " Rat", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Round Rate」為誤聽，財經術語應為 Run Rate（年化營收速率），對照聽寫亦標記為 run rate。"}
 {"start": 403.56, "pos": 7, "before": "沒有用到", "from": "COWAS", "to": "CoWoS", "after": "的封裝，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 411.74, "pos": 22, "before": "800到", "from": "1Mg", "to": "1M 顆", "after": "左右，", "source": "llm:qwen/qwen3.8-27b", "note": "1Mg→1M 顆 (term)"}
 {"start": 416.54, "pos": 42, "before": "出一些特", "from": "貴", "to": "規", "after": "的產品，", "source": "llm:qwen/qwen3.8-27b", "note": "特貴→特規 (term)"}
 {"start": 427.4, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面這次", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 548.4, "pos": 16, "before": "0的一個", "from": "RAMPUB,", "to": "然後搭配GB200跟300的一個RAMP UP,,", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "RAMP UP為正確術語"}
 {"start": 690.44, "pos": 8, "before": "貼到這個", "from": "Amthropic", "to": "Anthropic", "after": "的CEO", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 721.54, "pos": 7, "before": "來其他的", "from": "Amthropic", "to": "Anthropic", "after": "的研究員", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
 {"start": 757.34, "pos": 11, "before": "不是只有", "from": "Amthropic", "to": "Anthropic", "after": "的這個，", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
+{"start": 760.52, "pos": 0, "before": "", "from": "Darryl", "to": "Dario", "after": "是這樣講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Anthropic 執行長為 Dario Amodei，對照聽寫亦標註 Dario，現行逐字稿誤聽為 Darryl。"}
 {"start": 771.74, "pos": 7, "before": "面應該是", "from": "隻", "to": "只", "after": "會持續的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1137.3, "pos": 7, "before": "就是像是", "from": "Darryl", "to": "Dario", "after": "講的一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論 AI 對就業衝擊，指 Anthropic CEO Dario Amodei；Breeze 亦聽為 Dario。"}
 {"start": 1312.85, "pos": 2, "before": "這個", "from": "PV", "to": "P/E", "after": " Rat", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
 {"start": 1328.09, "pos": 6, "before": "最早那種", "from": "微", "to": "緯", "after": "創跟廣大", "source": "qwen:qwen/qwen3.8-27b", "note": "微創→緯創"}
 {"start": 1328.09, "pos": 10, "before": "緯創跟廣", "from": "大", "to": "達", "after": "在噴的時", "source": "qwen:qwen/qwen3.8-27b", "note": "廣大→廣達; 微創→緯創"}
@@ -20,6 +24,8 @@
 {"start": 1722.05, "pos": 9, "before": "帝全家及", "from": "秋口", "to": "Choco", "after": "平安身體", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1744.63, "pos": 7, "before": "挨挨挨挨", "from": "挨", "to": "癌", "after": "大生日快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1747.37, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1838.74, "pos": 5, "before": "那我們祝", "from": "他", "to": "她", "after": "這個生日", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→她，保留口語"}
+{"start": 1838.74, "pos": 14, "before": "快樂唷，", "from": "", "to": "，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→她，保留口語"}
 {"start": 1937.68, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大幫我跟", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1946.32, "pos": 3, "before": "也預祝", "from": "來", "to": "癌", "after": "大6月6", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1948.62, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -28,12 +34,14 @@
 {"start": 2031.5, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2124.84, "pos": 2, "before": "直到", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2134.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大職男", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2359.17, "pos": 4, "before": "就是這個", "from": "Plasma", "to": "placebo", "after": " eff", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文剛提到「安慰劑效應」，此處講的顯然是 placebo effect（安慰劑效應），對照聽寫也確認是 placebo effect。Whisper 誤聽為 P"}
 {"start": 2396.88, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2407.64, "pos": 2, "before": "想請", "from": "挨", "to": "癌", "after": "大幫忙祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2415.82, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大生日快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2495.6, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2511.5, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大有興趣", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2611.63, "pos": 4, "before": "那也恭喜", "from": "來", "to": "癌", "after": "大榮生二", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2694.9, "pos": 1, "before": "你", "from": "這個", "to": "是不是", "after": "在操縱市", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽是不是"}
 {"start": 2856.43, "pos": 5, "before": "去買什麼", "from": "00632", "to": "00632R", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "00632→00632R (ticker)"}
 {"start": 2857.75, "pos": 8, "before": "我去做空", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2896.26, "pos": 10, "before": "自研的玄", "from": "界", "to": "戒", "after": "O1,", "source": "llm:qwen/qwen3.8-27b", "note": "玄界→玄戒 (term)"}

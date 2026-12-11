@@ -5,6 +5,7 @@
 {"start": 514.11, "pos": 110, "before": "現在看到", "from": "垃圾", "to": "拉積", "after": "盤其實有", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 692.27, "pos": 221, "before": "別是最近", "from": "垃圾", "to": "拉積", "after": "盤嘛，所", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 772.75, "pos": 42, "before": "K，太陽", "from": "柚店，春", "to": "誘電，村", "after": "田，其實", "source": "git:a4277a0"}
+{"start": 813.69, "pos": 217, "before": "用太早去", "from": "探", "to": "擔", "after": "心，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「探心」為「擔心」的語音誤聽，上下文語意完全吻合。"}
 {"start": 958.52, "pos": 5, "before": "為可能在", "from": "Enapurna", "to": "Annapurna", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enapurna→Annapurna"}
 {"start": 960.56, "pos": 2, "before": "或是", "from": "Empherapics", "to": "Anthropic", "after": "這邊呢，", "source": "git:a4277a0"}
 {"start": 967.8, "pos": 1, "before": "那", "from": "Woodoo", "to": "無獨有偶", "after": "在大概一", "source": "git:a4277a0"}
@@ -21,11 +22,14 @@
 {"start": 1285.69, "pos": 3, "before": "要去吹", "from": "普", "to": "譜", "after": "瑞，", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1286.57, "pos": 7, "before": "硬要去踩", "from": "翔", "to": "祥", "after": "碩的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
 {"start": 1290.21, "pos": 4, "before": "就不是跟", "from": "翔", "to": "祥", "after": "碩直接競", "source": "qwen:qwen/qwen3.8-27b", "note": "翔碩→祥碩"}
+{"start": 1380.89, "pos": 9, "before": "的時刻，", "from": "", "to": "市場上多半就是會有一些壞消息，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「市場上多半就是會有一些壞消息」，現行逐字稿漏聽此句。"}
 {"start": 1436.85, "pos": 2, "before": "美股", "from": "挨", "to": "癌", "after": "大覺得新", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1453.63, "pos": 2, "before": "就是", "from": "文貌", "to": "穩懋", "after": "的啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "就是文貌→就是穩懋; 文貌→穩懋; 文貌的→穩懋的; 是文貌→是穩懋"}
 {"start": 1467.15, "pos": 7, "before": "者是像是", "from": "文貌", "to": "穩懋", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌，→穩懋，; 是文貌→是穩懋"}
 {"start": 1468.19, "pos": 2, "before": "什麼", "from": "生化家", "to": "砷化鎵", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "生化家→砷化鎵"}
 {"start": 1544.44, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大午安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1584.32, "pos": 5, "before": "不是不行", "from": "之類", "to": "，真", "after": "的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口語微調不該改"}
+{"start": 1584.32, "pos": 9, "before": "，真的，", "from": "", "to": "風險就很大，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口語微調不該改"}
 {"start": 1666.12, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不夠擔", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1681.8, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1960.58, "pos": 8, "before": "想要幫我", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
@@ -38,6 +42,7 @@
 {"start": 2288.09, "pos": 6, "before": "來說被動", "from": "員間", "to": "元件", "after": "這一波什", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 2312.65, "pos": 12, "before": "本的被動", "from": "員間", "to": "元件", "after": "巨頭的股", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 2360.99, "pos": 5, "before": "己就是叫", "from": "架頭", "to": "價投", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
+{"start": 2394.95, "pos": 0, "before": "", "from": "", "to": "八爺爺都說要吃得跟小孩一樣", "after": "才活得久", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「八爺爺都說要吃得跟小孩一樣」，現行逐字稿漏聽此句。"}
 {"start": 2530.32, "pos": 4, "before": "像我覺得", "from": "漢訓", "to": "撼訊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訓→撼訊"}
 {"start": 2531.74, "pos": 0, "before": "", "from": "漢訓", "to": "撼訊", "after": "那時候在", "source": "qwen:qwen/qwen3.8-27b", "note": "漢訓→撼訊"}
 {"start": 2574.66, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號還沒有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

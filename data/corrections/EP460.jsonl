@@ -1,20 +1,37 @@
 {"start": 39.16, "pos": 14, "before": "立即享有", "from": "包", "to": "8", "after": "折獨家優", "source": "git:bc19257"}
 {"start": 109.72, "pos": 0, "before": "", "from": "那其實真的是非常感謝大家有注意到小弟的生日啊，那也有一些快樂好朋友們，就是有要邀我吃飯啊，或是說要送我東西什麼的。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 234.28, "pos": 12, "before": "什麼高壓", "from": "癢", "to": "氧", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「高壓癢」為同音錯字，正確醫療用語為「高壓氧」（高壓氧治療），對照聽寫亦確認為「高壓氧」。"}
 {"start": 387.24, "pos": 5, "before": "後做出了", "from": "RAC", "to": "RAG", "after": "", "source": "git:bc19257"}
 {"start": 388.84, "pos": 2, "before": "其實", "from": "RAC", "to": "RAG", "after": "就是有點", "source": "git:bc19257"}
 {"start": 417.96, "pos": 5, "before": "而不管是", "from": "RAC", "to": "RAG", "after": "或是em", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 510.44, "pos": 4, "before": "不然像是", "from": "Cloud", "to": "Claude", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 514.58, "pos": 2, "before": "像是", "from": "Mistro", "to": "Mistral", "after": "", "source": "git:bc19257"}
+{"start": 547.56, "pos": 9, "before": "果是去問", "from": "checkGPT", "to": "ChatGPT", "after": "的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處語境為詢問AI訂票，應為ChatGPT而非checkGPT。"}
+{"start": 549.72, "pos": 7, "before": "要去高雄", "from": "連", "to": "蓮", "after": "池潭", "source": "dual_asr:breeze25+qwen4+pass2", "note": "高雄著名景點為「蓮池潭」，非「連池潭」。"}
+{"start": 704.6, "pos": 4, "before": "有像當紅", "from": "柵子機", "to": "炸子雞", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "只修成語保留口語"}
+{"start": 706.14, "pos": 7, "before": "臺放的是", "from": "e老", "to": "Elon", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「e老」為「Elon」（馬斯克）之誤聽，對照聽寫亦確認原音為 Elon。"}
 {"start": 1040.71, "pos": 7, "before": "外一個是", "from": "Brixie", "to": "Breeze", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "Brixie→Breeze (term)"}
 {"start": 1048.17, "pos": 3, "before": "然後有", "from": "Mistralog", "to": "Mistral", "after": "", "source": "git:bc19257"}
 {"start": 1049.47, "pos": 1, "before": "有", "from": "Enthropic Cloud", "to": "Anthropic Claude", "after": " 3", "source": "git:bc19257"}
 {"start": 1092.53, "pos": 0, "before": "", "from": "Operon", "to": "Oberon", "after": "它是一個", "source": "git:bc19257"}
+{"start": 1182.25, "pos": 4, "before": "他有一堆", "from": "中", "to": "終", "after": "端裝置", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「中端」為同音誤聽，語意應為「終端裝置」（end-user devices），對照聽寫亦為「終端裝置」。"}
+{"start": 1271.08, "pos": 4, "before": "要去投入", "from": "到Kapex", "to": "大量CAPEX", "after": "做這樣的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回大量並修CAPEX"}
+{"start": 1392.32, "pos": 5, "before": "必須要去", "from": "串", "to": "try", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 try，語意為「去 try 某個模型」，非「串」。"}
+{"start": 1675.89, "pos": 10, "before": "們接下來", "from": "GQ", "to": "Q&A", "after": "的部分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "來賓說的是Q&A（發音近似GQ），現行逐字稿誤聽為GQ，應還原為Q&A。"}
 {"start": 1703.99, "pos": 5, "before": "是在他的", "from": "BOMBDIS", "to": "BOM list", "after": "上面", "source": "git:bc19257"}
 {"start": 1793.21, "pos": 7, "before": "FII跟", "from": "Ingresys", "to": "Ingrasys", "after": "", "source": "git:bc19257"}
 {"start": 1797.03, "pos": 7, "before": "FII ", "from": "Ingresys", "to": "Ingrasys", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Ingresys→Ingrasys"}
 {"start": 1817.45, "pos": 5, "before": "部都是在", "from": "TSN", "to": "TSMC", "after": "這邊", "source": "git:bc19257"}
+{"start": 1887.93, "pos": 5, "before": "覺得先從", "from": "saleside", "to": "sell-side", "after": "報告開始", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語音為 sell-side（賣方），現行逐字稿誤聽為 saleside，非正確金融術語拼法。"}
+{"start": 1896.41, "pos": 8, "before": "手的航海", "from": "", "to": "會不會", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「會不會」，且與後句「卡掉」構成完整問句；現行逐字稿漏聽。"}
+{"start": 1905.79, "pos": 10, "before": "以提早過", "from": "長", "to": "想要過", "after": "的生活", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「過長」明顯聽錯，對照聽寫為「想要過」，語意吻合。"}
+{"start": 1975.01, "pos": 3, "before": "不知道", "from": "愛到我們", "to": "癌大有沒有", "after": "去過", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「愛到我們」為誤聽，對照聽寫與上下文均為「癌大有沒有」。"}
+{"start": 1975.87, "pos": 4, "before": "聖保祿大", "from": "戰行", "to": "殿", "after": "下面的N", "source": "dual_asr:breeze25+qwen4+pass2", "note": "地名方向對但譯名有誤"}
+{"start": 2015.75, "pos": 4, "before": "可以去簽", "from": "位", "to": "我", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「簽位」為誤聽，對照聽寫與上下文語意均指向「簽我」（去簽她的胸部），邏輯更合理。"}
+{"start": 2225.66, "pos": 0, "before": "", "from": "它的進", "to": "我的淨", "after": "值", "source": "dual_asr:breeze25+qwen4+pass2", "note": "進值→淨值，但主詞需改"}
 {"start": 2296.52, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2375.05, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "諾亞一家", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2597.53, "pos": 2, "before": "然後", "from": "這邊", "to": "突然", "after": "發現說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「突然發現說」，且上下文語意（越活越自己→突然發現不屬於我）支持此修正。"}
 {"start": 2625.47, "pos": 2, "before": "拜託", "from": "愛", "to": "癌", "after": "大指點迷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2626.57, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2631.75, "pos": 3, "before": "不知道", "from": "愛", "to": "癌", "after": "大是要這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

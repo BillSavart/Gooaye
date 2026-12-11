@@ -1,6 +1,9 @@
 {"start": 70.56, "pos": 11, "before": "開了卡米", "from": "蒂", "to": "地", "after": "的股東會", "source": "git:a4277a0"}
 {"start": 106.74, "pos": 30, "before": "點像是雙", "from": "麵", "to": "面", "after": "人。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 203.78, "pos": 47, "before": "藝人像是", "from": "Belle", "to": "Bill", "after": " Bur", "source": "git:a4277a0"}
+{"start": 211.18, "pos": 6, "before": "再來像是", "from": "Thea Wong,Thea Wong", "to": "Theo Von, Theo Von", "after": "我也是很", "source": "dual_asr:breeze25+qwen4+pass2", "note": "喜劇演員名修正"}
+{"start": 492.12, "pos": 0, "before": "", "from": "最後變成", "to": "你就會", "after": "發現說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你就會發現說」，與上下文語意一致（評論社會事件→你就會發現翻車），現行稿明顯誤辨。"}
+{"start": 776.82, "pos": 4, "before": "當下可能", "from": "先", "to": "有些人", "after": "講說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有些人講說」，與上下文語意一致（指某些人覺得那只是受精卵），「先講說」明顯是誤聽。"}
 {"start": 961.5, "pos": 3, "before": "應該是", "from": "Bisite", "to": "Buy-side", "after": "或是一些", "source": "git:a4277a0"}
 {"start": 976.22, "pos": 10, "before": "伺服器的", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,; 的RAC,→的Rack,; 的RAC→的Rack"}
 {"start": 1113.7, "pos": 14, "before": "上都有華", "from": "晨", "to": "城", "after": "，", "source": "git:a4277a0"}
@@ -10,14 +13,17 @@
 {"start": 1384.63, "pos": 3, "before": "以英飛", "from": "聯", "to": "凌", "after": "來講，", "source": "git:a4277a0"}
 {"start": 1431.1, "pos": 8, "before": "也是有做", "from": "powerwhip", "to": "Power Whip", "after": ",", "source": "git:a4277a0"}
 {"start": 1434.38, "pos": 4, "before": "就是電源", "from": "邊", "to": "鞭", "after": "，", "source": "git:a4277a0"}
+{"start": 1557.67, "pos": 19, "before": "S或是說", "from": "operated", "to": "operating", "after": " mar", "source": "dual_asr:breeze25+qwen4+pass2", "note": "財經術語 operating margin（營業利潤率），對照聽寫一致，Whisper 誤聽為 operated。"}
 {"start": 1895.21, "pos": 2, "before": "感謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
 {"start": 1895.81, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 2266.39, "pos": 4, "before": "健康平安", "from": "秋口", "to": "Choco", "after": "繼續幹您", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2371.11, "pos": 4, "before": "想祝桃園", "from": "Andre Liu", "to": "Andrew", "after": "工作順利", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「Andrew」無「Liu」；「Andre」拼字亦不正確，應為 Andrew。"}
 {"start": 2397.56, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "買他媽右", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2526.52, "pos": 10, "before": "了供應商", "from": "俊", "to": "竣", "after": "邦KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "俊邦→竣邦"}
 {"start": 2544.44, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號老闆娘", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2556.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號年報寫", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2616.6, "pos": 7, "before": "一個什麼", "from": "俊", "to": "竣", "after": "邦KY,", "source": "qwen:qwen/qwen3.8-27b", "note": "俊邦→竣邦"}
+{"start": 2632.36, "pos": 11, "before": "隨著營收", "from": "上", "to": "成長率", "after": "下降，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「成」，對照聽寫明確為「營收成長率下降」。"}
 {"start": 2702.14, "pos": 7, "before": "體的整個", "from": "Kager", "to": "CAGR", "after": "五年的一", "source": "git:a4277a0"}
 {"start": 2727.02, "pos": 4, "before": "就是反正", "from": "受", "to": "壽", "after": "險，", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}
 {"start": 2742.94, "pos": 2, "before": "很多", "from": "受", "to": "壽", "after": "險在賣東", "source": "qwen:qwen/qwen3.8-27b", "note": "受險→壽險"}

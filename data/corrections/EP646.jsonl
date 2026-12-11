@@ -3,6 +3,7 @@
 {"start": 276.66, "pos": 6, "before": "都說什麼", "from": "源泰", "to": "元太", "after": "的電子紙", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
 {"start": 332.66, "pos": 4, "before": "我都是拿", "from": "CPU", "to": "CPO", "after": "或是光設", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 460.51, "pos": 12, "before": "一個這個", "from": "產物", "to": "廠務", "after": "相關的股", "source": "llm:qwen/qwen3.8-27b", "note": "產物→廠務 (term)"}
+{"start": 542.61, "pos": 0, "before": "", "from": "我", "to": "像", "after": "現在朋友", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「像現在朋友跟我推一些東西」，且後文[543.89]接「昨天也有朋友私訊我跟我推東西」語意連貫；「我現在」明顯誤辨。"}
 {"start": 775.05, "pos": 6, "before": "一些什麼", "from": "lonely", "to": "long-only", "after": " fun", "source": "llm:qwen/qwen3.8-27b", "note": "lonely funds→long-only funds (term)"}
 {"start": 979.13, "pos": 5, "before": "者是一些", "from": "搬", "to": "板", "after": "卡廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "搬卡→板卡; 搬卡廠→板卡廠"}
 {"start": 1023.44, "pos": 12, "before": "那些什麼", "from": "Chief", "to": "Chip", "after": " Ven", "source": "llm:qwen/qwen3.8-27b", "note": "Chief Vendor→Chip Vendor (term)"}

@@ -1,11 +1,14 @@
 {"start": 55.98, "pos": 17, "before": "資，不再", "from": "骨骸", "to": "股海", "after": "茫茫，詳", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 331.48, "pos": 26, "before": "它稱為是", "from": "Tetra Prison", "to": "Tetraprism", "after": " Cam", "source": "git:bc19257"}
 {"start": 412.2, "pos": 21, "before": " to ", "from": "Tetra Prison", "to": "Tetraprism", "after": " Cam", "source": "git:bc19257"}
+{"start": 765.29, "pos": 8, "before": "D1晶片", "from": "", "to": "做成一個Tile", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽的做成一個Tile"}
 {"start": 776.45, "pos": 9, "before": "說他要在", "from": "Polo Auto", "to": "Palo Alto", "after": "去弄7個", "source": "git:bc19257"}
 {"start": 792.73, "pos": 2, "before": "透過", "from": "InfoSol", "to": "InFO-SoW", "after": "的方式把", "source": "git:bc19257"}
+{"start": 851.81, "pos": 11, "before": "GPU ", "from": "BOXX", "to": "box", "after": "就等於說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「BOXX」為誤聽，應為「box」（BOX），與前文 DGX A100 BOX 一致。"}
 {"start": 873.21, "pos": 33, "before": "GPU ", "from": "BOXX", "to": "Box", "after": ",", "source": "git:bc19257"}
 {"start": 995.83, "pos": 8, "before": "alo ", "from": "Auto", "to": "Alto", "after": "那邊去搞", "source": "git:bc19257"}
 {"start": 1154.17, "pos": 5, "before": "他東西是", "from": "Automany", "to": "Autonomy", "after": ",", "source": "git:bc19257"}
+{"start": 1334.73, "pos": 4, "before": "先跟你賭", "from": "做", "to": "之後有", "after": "一個上修", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「賭做一個」語意不通，對照聽寫為「賭之後有一個」，前後文（先上修→猜中）也吻合。"}
 {"start": 1388.07, "pos": 13, "before": "人家在喊", "from": "回答", "to": "輝達", "after": "喊很屌的", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1543.47, "pos": 6, "before": "我也相信", "from": "多久", "to": "Dojo", "after": "，", "source": "git:bc19257"}
 {"start": 1574.69, "pos": 0, "before": "", "from": "多久", "to": "Dojo ", "after": "電腦它真", "source": "git:bc19257"}
@@ -15,9 +18,11 @@
 {"start": 1813.16, "pos": 4, "before": "尻槍要聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2077.13, "pos": 5, "before": "以送去吉", "from": "德", "to": "的", "after": "堡，", "source": "git:bc19257"}
 {"start": 2257.45, "pos": 6, "before": "看到英國", "from": "博明漢", "to": "伯明罕", "after": "破產的新", "source": "git:bc19257"}
+{"start": 2467.48, "pos": 1, "before": "你", "from": "慢慢", "to": "幫你", "after": "找一個白", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你幫你找一個白人的演」，語意上「你幫你找一個白人演」比「你慢慢找一個白人演」更符合上下文邏輯（不要說黑人故事卻幫他找白人來演）"}
 {"start": 2471.68, "pos": 4, "before": "明明就是", "from": "喪", "to": "尚", "after": "氣，", "source": "git:bc19257"}
 {"start": 2472.28, "pos": 0, "before": "", "from": "喪", "to": "尚", "after": "氣是我們", "source": "git:bc19257"}
 {"start": 2659.67, "pos": 4, "before": "他說感恩", "from": "愛", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2661.21, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2790.83, "pos": 6, "before": "麼很多人", "from": "終於", "to": "最後面", "after": "會走回家", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「終於」聽錯，對照聽寫與後文均為「最後面」"}
 {"start": 2845.52, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "愛您，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2902.86, "pos": 2, "before": "一個", "from": "Dinsam", "to": "Dim Sum", "after": "一個Su", "source": "git:bc19257"}

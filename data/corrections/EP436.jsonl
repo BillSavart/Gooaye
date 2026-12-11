@@ -11,6 +11,7 @@
 {"start": 522.54, "pos": 0, "before": "", "from": "Princepe", "to": "Principe", "after": " di ", "source": "llm:qwen/qwen3.8-27b", "note": "Princepe→Principe (proper_noun)"}
 {"start": 642.49, "pos": 12, "before": "後面要被", "from": "揮打", "to": "輝達", "after": "的GB2", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 653.69, "pos": 15, "before": "博通像是", "from": "Marvel", "to": "Marvell", "after": "，其實在", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 762.45, "pos": 0, "before": "", "from": "但是", "to": "就說要搶單", "after": "那個單都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「就說要搶單」存在於現行逐字稿中，屬漏句還原。"}
 {"start": 770.69, "pos": 25, "before": "去養一個", "from": "惡工", "to": "二供", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供; 惡工，→二供，"}
 {"start": 777.25, "pos": 10, "before": "帶光這邊", "from": "頭", "to": "投", "after": "片也是嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 777.25, "pos": 25, "before": "東西都在", "from": "臺", "to": "台", "after": "積這邊做", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

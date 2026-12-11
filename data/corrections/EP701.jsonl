@@ -1,5 +1,8 @@
 {"start": 62.18, "pos": 15, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "或在結帳", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye"}
 {"start": 62.18, "pos": 45, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即想", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; gooay1→gooaye"}
+{"start": 89.54, "pos": 6, "before": "先是進入", "from": "前段時間", "to": "七月的時候", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「首先是進入七月的時候」，且後文緊接討論7月崩殺，「前段時間」明顯誤聽。"}
+{"start": 154.92, "pos": 7, "before": "差不多到", "from": "7", "to": "七", "after": "月的下半", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「七月的下半週」，現行逐字稿語序異常（「之後」多餘）。"}
+{"start": 154.92, "pos": 12, "before": "月的下半", "from": "之後", "to": "週", "after": "呢，就有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「七月的下半週」，現行逐字稿語序異常（「之後」多餘）。"}
 {"start": 192.42, "pos": 22, "before": "壓了一個", "from": "BRAKON", "to": "Broadcom", "after": "，那BR", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 192.42, "pos": 32, "before": "om，那", "from": "BRAKON", "to": "Broadcom", "after": "後來就爆", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 221.12, "pos": 41, "before": "起來的是", "from": "廣", "to": "光", "after": "通嘛。", "source": "llm:qwen/qwen3.8-27b", "note": "廣通→光通 (term)"}
@@ -7,6 +10,9 @@
 {"start": 239.54, "pos": 8, "before": "一些當然", "from": "廣", "to": "光", "after": "通還有蠻", "source": "llm:qwen/qwen3.8-27b", "note": "廣通→光通 (term)"}
 {"start": 261.08, "pos": 24, "before": "是差不多", "from": "廣", "to": "光", "after": "通是今年", "source": "llm:qwen/qwen3.8-27b", "note": "廣通→光通 (term)"}
 {"start": 274.06, "pos": 7, "before": "來就進入", "from": "廣", "to": "光", "after": "通嘛，所", "source": "llm:qwen/qwen3.8-27b", "note": "廣通→光通 (term)"}
+{"start": 418.31, "pos": 0, "before": "", "from": "", "to": "本來跟你講說是要在2020年，", "after": "然後一直", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確包含「本來跟你講說是要在2020年」，上下文為馬斯克產品延期（Roadster），Whisper漏聽此句。"}
+{"start": 514.96, "pos": 0, "before": "", "from": "在我們", "to": "這種", "after": "在科技尖", "source": "dual_asr:breeze25+qwen4+pass2", "note": "在我們聽錯"}
+{"start": 516.12, "pos": 7, "before": "會有點搞", "from": "偷", "to": "頭", "after": "的東西，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「搞偷」為聽錯，對照聽寫為「搞頭」（有搞頭＝有意義、有趣），符合上下文語意。"}
 {"start": 691.01, "pos": 4, "before": "跟晶片的", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 702.91, "pos": 18, "before": "到的一些", "from": "頭", "to": "投", "after": "片量，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 759.71, "pos": 11, "before": "nAI的", "from": "Hardpanel", "to": "Jalapeño", "after": "呢，", "source": "git:d43172a"}
@@ -19,6 +25,7 @@
 {"start": 908.4, "pos": 8, "before": "似就是像", "from": "open way", "to": "open-weight", "after": " mod", "source": "git:d43172a"}
 {"start": 1186.08, "pos": 4, "before": "就以前法", "from": "輪", "to": "人", "after": "圈他們有", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 1421.76, "pos": 2, "before": "這個", "from": "常", "to": "廠", "after": "務相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "常務→廠務"}
+{"start": 1653.32, "pos": 0, "before": "", "from": "", "to": "了然後等到他下次敢碰", "after": "的時候你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「了然後等到他下次敢碰」，現行逐字稿漏聽此段，導致語意不連貫。"}
 {"start": 1935.04, "pos": 8, "before": "家四口和", "from": "秋口", "to": "Choco", "after": "一切平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2116.72, "pos": 16, "before": "說十字笛", "from": "猛攻", "to": "孟恭", "after": "會入手嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2116.72, "pos": 13, "before": "爾達傳說", "from": "十字", "to": "時之", "after": "笛孟恭會", "source": "llm:qwen/qwen3.8-27b", "note": "十字笛→時之笛 (term)"}

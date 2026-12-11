@@ -1,10 +1,13 @@
+{"start": 59.22, "pos": 28, "before": "館滿千折", "from": "擺", "to": "百", "after": "，買越多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "促銷用語為「滿千折百」，語音辨識誤聽為「折擺」。"}
 {"start": 76.0, "pos": 29, "before": "正就是在", "from": "Alderman", "to": "Elden", "after": " Rin", "source": "llm:qwen/qwen3.8-27b", "note": "Alderman Ring→Elden Ring (proper_noun)"}
 {"start": 76.0, "pos": 16, "before": "的是那個", "from": "Medicav", "to": "Maliketh", "after": "，反正就", "source": "review", "note": "tier1b: Elden Ring Maliketh"}
+{"start": 383.08, "pos": 11, "before": "多學長姐", "from": "這樣", "to": "講", "after": "的，就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「很多學長姐講的」，現行逐字稿漏掉「講的」且多了「這」，語意上「學長姐講的」才通順。"}
 {"start": 717.52, "pos": 16, "before": "要拿來做", "from": "FLPLP", "to": "FOPLP", "after": ",", "source": "git:bc19257"}
 {"start": 721.36, "pos": 8, "before": "是拿來做", "from": "COWAS S", "to": "CoWoS-S", "after": "封裝的，", "source": "git:bc19257"}
 {"start": 723.54, "pos": 4, "before": "所以針對", "from": "COWAS", "to": "CoWoS", "after": "的一些供", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 773.76, "pos": 10, "before": "居然說以", "from": "新覆", "to": "興富", "after": "發來講，", "source": "git:bc19257"}
 {"start": 783.4, "pos": 2, "before": "因為", "from": "現代零", "to": "限貸令", "after": "雖然後面", "source": "git:bc19257"}
+{"start": 947.15, "pos": 6, "before": "在未來的", "from": "EPF", "to": "EPS growth", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論 EPS 成長性，對照聽寫明確為「EPS growth」，現行逐字稿「EPF」為誤聽。"}
 {"start": 959.95, "pos": 11, "before": "較偏向說", "from": "架頭", "to": "價投", "after": "的角度在", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 991.15, "pos": 15, "before": "要去做合", "from": "幣", "to": "併", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "合幣→合併"}
 {"start": 1067.92, "pos": 0, "before": "", "from": "GB200DN", "to": "GB200 Delay", "after": "的一個狀", "source": "git:bc19257"}
@@ -12,6 +15,7 @@
 {"start": 1141.24, "pos": 6, "before": "你要知道", "from": "回答", "to": "輝達", "after": "Trad", "source": "git:bc19257"}
 {"start": 1161.26, "pos": 1, "before": "他", "from": "回答", "to": "輝達", "after": "所吃掉大", "source": "git:bc19257"}
 {"start": 1188.28, "pos": 2, "before": "只是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1243.3, "pos": 0, "before": "", "from": "那實戰完", "to": "當然", "after": "這個投入", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那實戰完」為幻覺，對照聽寫此處語音為「當然」，上下文語意一致。"}
 {"start": 1376.0, "pos": 2, "before": "欸，", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 1378.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大覺得臺", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1378.14, "pos": 4, "before": "癌大覺得", "from": "臺", "to": "台", "after": "積買在3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -21,19 +25,24 @@
 {"start": 1445.75, "pos": 1, "before": "嗨", "from": "挨", "to": "癌", "after": "大昂昂，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1507.85, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1567.45, "pos": 11, "before": "家分享的", "from": "Odari Jeep", "to": "烏達里家", "after": ",", "source": "git:bc19257"}
+{"start": 1600.79, "pos": 2, "before": "因為", "from": "真", "to": "增", "after": "味醬蟹的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "店名同音錯字"}
 {"start": 1604.13, "pos": 9, "before": "有烏達里", "from": "加", "to": "家", "after": "可以跟他", "source": "git:bc19257"}
 {"start": 1861.28, "pos": 0, "before": "", "from": "然後還碰到上1000,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1913.63, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號大概是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1953.57, "pos": 13, "before": "它全部都", "from": "配", "to": " pay ", "after": "回去之類", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 pay 回去，台股癌常用英文 pay 表示賠回/吐回，非「配」。"}
 {"start": 2075.36, "pos": 5, "before": "是有些有", "from": "Foley hedge", "to": "Fully hedged", "after": ",", "source": "git:bc19257"}
 {"start": 2103.8, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2123.44, "pos": 9, "before": "聲音壓在", "from": "地上，", "to": "——God where the fuck did you guys go——", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「壓在地上」語意不通；對照聽寫此處為狗叫聲觸發的英文髒話插入，Whisper 誤識為中文。"}
 {"start": 2137.84, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大一家健", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2187.0, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號蹦蛙老", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2188.4, "pos": 0, "before": "", "from": "idea", "to": "癌大", "after": "你好，", "source": "git:bc19257"}
 {"start": 2189.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號上次沒", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2229.72, "pos": 3, "before": "像什麼", "from": "皮塔哥哥", "to": "Peeta葛格", "after": "啊，", "source": "review", "note": "tier1b: Peeta Gege"}
 {"start": 2717.32, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2730.92, "pos": 2, "before": "我從", "from": "來", "to": "頭到尾", "after": "都沒有陪", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我從頭到尾都沒有」，現行逐字稿漏了「頭到尾」三個字。"}
 {"start": 2775.94, "pos": 8, "before": "人認為說", "from": "Cloud", "to": "Claude", "after": "是比較好", "source": "git:bc19257"}
 {"start": 2779.1, "pos": 11, "before": "用比較多", "from": "Cloud", "to": "Claude", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
+{"start": 2792.24, "pos": 7, "before": "辦法回答", "from": "", "to": "你", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「回答你」，現行漏字。"}
 {"start": 2804.26, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2820.34, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝他", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2823.56, "pos": 2, "before": "也祝", "from": "AIDA", "to": "癌大", "after": "一切順心", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

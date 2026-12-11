@@ -1,15 +1,25 @@
+{"start": 106.36, "pos": 14, "before": "屬活動是", "from": "9-12", "to": "只到12", "after": "月6號，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "9-12月不合理，應為隻有到"}
+{"start": 106.36, "pos": 47, "before": "加入立即", "from": "想", "to": "享", "after": "歡迎禮還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫「加入立即享歡迎禮」，語意為新朋友加入即享有歡迎禮。"}
+{"start": 181.38, "pos": 28, "before": "然後我們", "from": "就", "to": "竟然", "after": "在那邊吃", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「然後我們竟然在那邊吃醋了」，漏聽「竟然」。"}
 {"start": 474.12, "pos": 39, "before": "後是住在", "from": "Mayburn", "to": "Maybourne", "after": "喔，就是", "source": "git:a4277a0"}
+{"start": 778.14, "pos": 9, "before": "加妥善的", "from": "影響", "to": "應用", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「影響」在此語境不通，對照聽寫為「應用」，且前後文討論鏡頭數量增加以讓視覺辨識功能更好，「應用」語意完全吻合。"}
 {"start": 793.9, "pos": 18, "before": "New ", "from": "GameShare", "to": "Game Changer", "after": "之外，也", "source": "llm:qwen/qwen3.8-27b", "note": "New GameShare→New Game Changer (term)"}
 {"start": 817.2, "pos": 2, "before": "那在", "from": "MacBook", "to": "美股", "after": "方面呢", "source": "git:a4277a0"}
+{"start": 1018.76, "pos": 7, "before": "就有一個", "from": "形式", "to": "行銷專員", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「形式」為誤聽，前後文討論行銷專員工作外包，對照聽寫確認原音為「行銷專員」。"}
 {"start": 1055.98, "pos": 10, "before": "a自己推", "from": "Lama", "to": "Llama", "after": "推這麼辛", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 1105.9, "pos": 13, "before": "家分享的", "from": "Klana", "to": "Klarna", "after": "去使用這", "source": "qwen:qwen/qwen3.8-27b", "note": "Klana→Klarna"}
 {"start": 1116.36, "pos": 4, "before": "因為在像", "from": "Klana", "to": "Klarna", "after": "這樣的一", "source": "qwen:qwen/qwen3.8-27b", "note": "Klana→Klarna"}
 {"start": 1230.58, "pos": 27, "before": "發言上，", "from": "Petri", "to": "Sundar Pichai", "after": "就是有提", "source": "git:a4277a0"}
 {"start": 1252.4, "pos": 5, "before": "再來就是", "from": "SurfaceNow", "to": "ServiceNow", "after": "，他們去", "source": "qwen:qwen/qwen3.8-27b", "note": "SurfaceNow→ServiceNow"}
 {"start": 1273.52, "pos": 0, "before": "", "from": "Cloud", "to": "Claude", "after": "或是說", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
+{"start": 1344.94, "pos": 1, "before": "像", "from": "阿琪", "to": "是", "after": "你去Go", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「阿琪」為幻覺插入，對照聽寫此處無此詞，原音應為「像是你去」。"}
+{"start": 1576.24, "pos": 17, "before": "高，那個", "from": "Chain", "to": "Churn", "after": " Rat", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論黏著度與客戶留存，正確術語為 Churn Rate（客戶流失率），非 Chain Rate。"}
 {"start": 1622.22, "pos": 3, "before": "那像是", "from": "Quadcom", "to": "Qualcomm", "after": "的一些晶", "source": "qwen:qwen/qwen3.8-27b", "note": "Quadcom→Qualcomm"}
 {"start": 1622.22, "pos": 25, "before": "晶片或是", "from": "Quadcom", "to": "Qualcomm", "after": "的筆電", "source": "qwen:qwen/qwen3.8-27b", "note": "Quadcom→Qualcomm"}
+{"start": 1673.44, "pos": 47, "before": "大的一個", "from": "CAM", "to": "capex", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談模型Provider扛大量資本支出，Breeze-ASR確認原音為capex，Whisper誤聽為CAM。"}
 {"start": 1835.62, "pos": 16, "before": "好難搞，", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1912.71, "pos": 5, "before": "中美村哲", "from": "偉", "to": "瑋", "after": "的女兒谷", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「谷谷」應為人名「鼓鼓」（對照聽寫一致）；「哲偉」→「哲瑋」為人名用字修正。"}
+{"start": 1912.71, "pos": 9, "before": "瑋的女兒", "from": "谷谷", "to": "鼓鼓", "after": "要健康長", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「谷谷」應為人名「鼓鼓」（對照聽寫一致）；「哲偉」→「哲瑋」為人名用字修正。"}
 {"start": 1947.1, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大，您好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1949.56, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，男", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 1963.5, "pos": 7, "before": "大，希望", "from": "艾", "to": "癌", "after": "大可以跟", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
@@ -28,9 +38,17 @@
 {"start": 2365.92, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2375.08, "pos": 21, "before": "1億想問", "from": "愛", "to": "癌", "after": "大身為投", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2391.0, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大用川普", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2426.76, "pos": 10, "before": "老闆然後", "from": "進行", "to": "經營", "after": "下去然後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「經營下去」，與上下文（生意經營）一致；現行逐字稿誤聽為「進行下去」。"}
+{"start": 2457.56, "pos": 8, "before": "號是我們", "from": "羅", "to": "蘿", "after": "拉小朋友", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[2460.12]已用「蘿拉」，對照聽寫亦為「蘿拉」，應統一為草字頭版本。"}
+{"start": 2554.1, "pos": 0, "before": "", "from": "那就", "to": "最後", "after": "想要麻煩", "source": "dual_asr:breeze25+qwen4+pass2", "note": "那就→最後合理，去多餘改動"}
+{"start": 2554.1, "pos": 26, "before": "婆辛苦了", "from": "", "to": "，", "after": "一回生二", "source": "dual_asr:breeze25+qwen4+pass2", "note": "那就→最後合理，去多餘改動"}
+{"start": 2554.1, "pos": 33, "before": "生二回熟", "from": "", "to": "，", "after": "未來我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "那就→最後合理，去多餘改動"}
+{"start": 2607.56, "pos": 1, "before": "那", "from": "周遭", "to": "之後要", "after": "轉職也很", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那之後要轉職也很困難」，現行「周遭」與「之後」語音相近但意思不同，依上下文（薪水上去→之後轉職困難）應為「之後」。"}
 {"start": 2613.32, "pos": 3, "before": "王QQ", "from": "國愛", "to": "股癌", "after": "你好我是", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
 {"start": 2613.32, "pos": 15, "before": "請祝我爸", "from": "掛", "to": "括", "after": "號土城巨", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2621.68, "pos": 40, "before": "土城虎哥", "from": "國愛", "to": "股癌", "after": "你好我是", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
 {"start": 2661.63, "pos": 21, "before": "興趣而已", "from": "掛", "to": "括", "after": "號太簡單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2670.79, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號像小弟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2793.49, "pos": 25, "before": "可以直接", "from": "recode", "to": "recall", "after": "說我剛剛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「直接在腦中 recalls 畫面」，Breeze-ASR 亦聽為 recall；recode（重新編碼）語意不通。"}
 {"start": 2868.35, "pos": 26, "before": "在此推薦", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2969.85, "pos": 4, "before": "好啦那這", "from": "期影片", "to": "集", "after": "就到這邊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "本節目為 Podcast 音訊，非影片；對照聽寫亦為「集」，判斷 Whisper 誤聽。"}

@@ -1,6 +1,10 @@
 {"start": 152.52, "pos": 63, "before": "嘛，因為", "from": "BUGLY", "to": "巴克萊", "after": "出來嘴蘋", "source": "git:bc19257"}
 {"start": 170.44, "pos": 34, "before": "我就是，", "from": "泰國", "to": "台股", "after": "這邊可能", "source": "git:bc19257"}
 {"start": 447.41, "pos": 7, "before": "天才想到", "from": "Cigar Rose", "to": "Sigur Rós", "after": "的演唱會", "source": "git:bc19257"}
+{"start": 490.17, "pos": 2, "before": "退伍", "from": "的時候", "to": "之後我", "after": "要做什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「退伍之後我要做什麼」，現行逐字稿「時候」與「我」均有偏差。"}
+{"start": 546.78, "pos": 17, "before": "話，那大", "from": "傢", "to": "家", "after": "什麼東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大傢」為異體字，應統一為現行詞庫標準「大家」。"}
+{"start": 723.98, "pos": 10, "before": "生的時間", "from": "裡面", "to": "點", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「時間點」，現行逐字稿漏聽尾音「點」誤為「裡面」。"}
+{"start": 728.48, "pos": 8, "before": "面的題材", "from": "載", "to": "", "after": "真的很多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "仔仍屬推測不改寫"}
 {"start": 743.02, "pos": 11, "before": "聊到的原", "from": "項", "to": "相", "after": "嘛，", "source": "git:bc19257"}
 {"start": 744.82, "pos": 0, "before": "", "from": "322期", "to": "原相", "after": "，", "source": "git:bc19257"}
 {"start": 1083.06, "pos": 3, "before": "或者說", "from": "PME", "to": "PMIC", "after": "相關的東", "source": "git:bc19257"}
@@ -21,6 +25,7 @@
 {"start": 1537.62, "pos": 6, "before": "在去調查", "from": "PIMIC", "to": "PMIC", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 1542.54, "pos": 5, "before": "含說各個", "from": "PIMIC", "to": "PMIC", "after": "他應用的", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC; 個PIMIC→個PMIC"}
 {"start": 1650.52, "pos": 2, "before": "就是", "from": "Siri", "to": "矽力-KY", "after": ",", "source": "git:bc19257"}
+{"start": 1680.08, "pos": 11, "before": "一些額外", "from": "影響", "to": "的機會", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「額外的機會」，且後文提到6415吃下更多市場、獲得認可，語意為正向機會而非影響。"}
 {"start": 1705.26, "pos": 11, "before": "會討論金", "from": "利", "to": "麗", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "金利→金麗; 金利科→金麗科"}
 {"start": 1707.04, "pos": 1, "before": "金", "from": "利", "to": "麗", "after": "科可能差", "source": "qwen:qwen/qwen3.8-27b", "note": "金利→金麗; 金利科→金麗科"}
 {"start": 1761.94, "pos": 5, "before": "是最近在", "from": "拼命", "to": "PMIC", "after": "市場的一", "source": "git:bc19257"}
@@ -39,3 +44,5 @@
 {"start": 2570.38, "pos": 6, "before": "說我遊戲", "from": "網", "to": "王", "after": "卡", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2579.56, "pos": 0, "before": "", "from": "歌集啦", "to": "哥吉拉", "after": "", "source": "git:bc19257"}
 {"start": 2639.6, "pos": 2, "before": "吹吹", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 3078.92, "pos": 2, "before": "他就", "from": "病", "to": "是比你", "after": "更快", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認原音為「他就是比你更快」，「病更快」為明顯誤聽。"}
+{"start": 3079.74, "pos": 3, "before": "可能是", "from": "城市膽", "to": "程式單", "after": "什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「城市膽」應為「程式單」（程式交易單），語意與上下文吻合。"}

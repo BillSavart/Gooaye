@@ -7,6 +7,13 @@
 {"start": 85.31, "pos": 10, "before": "ye下載", "from": "Sally", "to": "Saily", "after": " App", "source": "git:d43172a"}
 {"start": 85.31, "pos": 32, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，就能享", "source": "git:d43172a"}
 {"start": 92.97, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": " eSI", "source": "git:d43172a"}
+{"start": 218.05, "pos": 23, "before": "之後就去", "from": "選", "to": "學", "after": "理工科，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「選」與「學」同音誤聽，上下文為描述朋友成長歷程（念書→學理工科→進竹科），用「學」更合理。"}
+{"start": 300.13, "pos": 1, "before": "高", "from": "成績", "to": "層自己", "after": "的想法之", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「高成績」語意不通，對照聽寫為「高層自己的想法」，上下文在討論學校體制與家長想法，「高層」合理。"}
+{"start": 532.47, "pos": 8, "before": "寓大樓，", "from": "只要", "to": "可是它的", "after": "公寓大樓", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「只要」應為「可是它的」，對照聽寫可確認。"}
+{"start": 562.21, "pos": 25, "before": "灣類比，", "from": "這", "to": "只是", "after": "我覺得跟", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「只是我覺得」，語意更合理（承接前句後轉折），且「這」「只」在口語中易混淆。"}
+{"start": 581.09, "pos": 19, "before": "大的房子", "from": "都", "to": "你", "after": "會覺得說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你會覺得說」，現行逐字稿誤將「你」聽為「都」。"}
+{"start": 678.82, "pos": 23, "before": "，或者說", "from": "Special", "to": "SpaceX", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前後文談火箭、傳送門，對照聽寫亦為SpaceX，詞彙提示確認"}
+{"start": 685.0, "pos": 18, "before": "西班牙只", "from": "有", "to": "要", "after": "兩個小時", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「只要」，語意更合理（只要兩小時就沒問題）"}
 {"start": 907.82, "pos": 6, "before": "這次才要", "from": "越", "to": "月", "after": "線嘛，然", "source": "git:d43172a"}
 {"start": 909.9, "pos": 5, "before": "果說這個", "from": "越", "to": "月", "after": "線的低點", "source": "git:d43172a"}
 {"start": 918.64, "pos": 41, "before": "那我覺得", "from": "帝國", "to": "低軌", "after": "衛星就是", "source": "git:d43172a"}
@@ -18,6 +25,7 @@
 {"start": 1002.18, "pos": 2, "before": "這些", "from": "E-Boo", "to": "E布", "after": "的，然後", "source": "git:d43172a"}
 {"start": 1026.44, "pos": 19, "before": "誰是要給", "from": "耀", "to": "燿", "after": "華，誰是", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 耀華→燿華"}
 {"start": 1026.44, "pos": 25, "before": "，誰是給", "from": "星星", "to": "欣興", "after": "，誰是給", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 耀華→燿華"}
+{"start": 1041.16, "pos": 1, "before": "轉", "from": "落", "to": "弱", "after": "的話，那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「轉弱」，上下文語意為盤變好時資金從弱勢股流出，「轉弱」正確。"}
 {"start": 1195.32, "pos": 19, "before": "說他就是", "from": "低", "to": "遞", "after": "延，因為", "source": "git:d43172a"}
 {"start": 1195.32, "pos": 46, "before": "還是會走", "from": "Coplay", "to": "Cold Plate", "after": "的一個方", "source": "git:d43172a"}
 {"start": 1203.0, "pos": 10, "before": "散熱之王", "from": "建設", "to": "健策", "after": "的話，大", "source": "git:d43172a"}
@@ -26,10 +34,12 @@
 {"start": 1271.72, "pos": 21, "before": "所以其實", "from": "架頭", "to": "價投", "after": "出手的機", "source": "git:d43172a"}
 {"start": 1279.2, "pos": 16, "before": "說自己在", "from": "架頭", "to": "價投", "after": "，可是你", "source": "git:d43172a"}
 {"start": 1301.41, "pos": 65, "before": "他有那個", "from": "Gini", "to": "Genie", "after": "", "source": "git:d43172a"}
+{"start": 1499.31, "pos": 50, "before": "體公司是", "from": "擺出來的", "to": "白痴", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「擺出來的」語意不通，對照聽寫為「白痴」，且上下文「不要覺得這些軟體公司是白痴→他們不會用AI→他們也在用AI」邏輯完整。"}
 {"start": 1527.49, "pos": 13, "before": "他不只是", "from": "SEEDS", "to": "seats", "after": "", "source": "git:d43172a"}
 {"start": 1541.69, "pos": 7, "before": "本來是賣", "from": "SEEDS", "to": "seats", "after": "，所以你", "source": "git:d43172a"}
 {"start": 1568.99, "pos": 8, "before": "只是賣你", "from": "SEEDS", "to": "seats", "after": "，我還賣", "source": "git:d43172a"}
 {"start": 1599.38, "pos": 11, "before": "以去賣你", "from": "SEEDS", "to": "seats", "after": "，那同時", "source": "git:d43172a"}
+{"start": 1654.4, "pos": 4, "before": "CSP建", "from": "制機", "to": "置潮", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "建制機為幻覺，補回潮字"}
 {"start": 1667.18, "pos": 8, "before": "階段，那", "from": "Parenting", "to": "Palantir", "after": "剛剛開一", "source": "git:d43172a"}
 {"start": 1874.18, "pos": 0, "before": "", "from": "Notebook LN", "to": "NotebookLM", "after": "或什麼，", "source": "git:d43172a"}
 {"start": 1987.46, "pos": 4, "before": "Nofi", "from": "夢工", "to": "孟恭", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
@@ -44,8 +54,14 @@
 {"start": 2145.4, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2151.4, "pos": 15, "before": "、安哥、", "from": "秋口", "to": "Choco", "after": "平安健康", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2164.59, "pos": 1, "before": "紅", "from": "顏錄筆", "to": "眼露比", "after": "就會上了", "source": "review", "note": "tier1b: Ruby Red Eyes game"}
+{"start": 2257.72, "pos": 9, "before": "後爬之前", "from": "覺得", "to": "就沒有任何", "after": "風險風險", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「爬之前就沒有任何風險」，現行逐字稿漏掉了「就沒有任何」，且從語意來看，是在批評那些嘲笑別人的人自己做事前也從不考虑風險。"}
+{"start": 2496.03, "pos": 10, "before": "店面不是", "from": "都會", "to": "很多人", "after": "說比7-", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「很多人說比7-11多」，現行逐字稿漏聽了「人說」，語意上「不是很多人都說」更合理。"}
+{"start": 2535.91, "pos": 24, "before": "我們也祝", "from": "Fall", "to": "Four", "after": "新年快樂", "source": "dual_asr:breeze25+qwen4+pass2", "note": "改對但漏字需補"}
 {"start": 2720.2, "pos": 39, "before": "的東京入", "from": "路", "to": "鹿", "after": "拉麵", "source": "llm:qwen/qwen3.8-27b", "note": "入路→入鹿 (proper_noun)"}
+{"start": 2854.73, "pos": 8, "before": "K能夠祝", "from": "彥", "to": "豔", "after": "珠2月4", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名，對照聽寫為「豔珠」，現行逐字稿誤為「彥珠」。"}
+{"start": 2858.83, "pos": 8, "before": "福壽與天", "from": "啟", "to": "齊", "after": "，慶賀你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "生日歌歌詞應為「福壽與天齊」，非「天啟」。"}
 {"start": 2986.69, "pos": 31, "before": "什麼戴森", "from": "華", "to": "球", "after": "之類的是", "source": "git:d43172a"}
 {"start": 2997.81, "pos": 9, "before": "快，掛號", "from": "挨", "to": "癌", "after": "大放假，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2997.81, "pos": 7, "before": "假愉快，", "from": "掛", "to": "括", "after": "號癌大放", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3117.92, "pos": 4, "before": "我算是跟", "from": "Mark Andresen", "to": "Marc Andreessen", "after": "在訪問裡", "source": "dual_asr:breeze25+qwen4+pass2", "note": "a16z創辦人為Marc Andreessen，兩個ASR模型均聽成相近音但拼錯"}
 {"start": 3136.5, "pos": 3, "before": "就像是", "from": "Payant", "to": "Palantir", "after": "也為什麼", "source": "git:d43172a"}

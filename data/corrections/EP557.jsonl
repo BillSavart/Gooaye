@@ -27,6 +27,8 @@
 {"start": 1080.18, "pos": 11, "before": "000多", "from": "REX", "to": "racks", "after": ",", "source": "git:a4277a0"}
 {"start": 1084.28, "pos": 3, "before": "一個說", "from": "18000REX", "to": "18000 racks", "after": ",", "source": "git:a4277a0"}
 {"start": 1085.86, "pos": 8, "before": "000多", "from": "REX", "to": "racks", "after": ",", "source": "git:a4277a0"}
+{"start": 1092.54, "pos": 3, "before": "那就是", "from": "250REX", "to": "250 racks", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文均在討論 racks（伺服器機櫃），「REX」為誤聽。"}
+{"start": 1093.72, "pos": 4, "before": "那如果是", "from": "250REX", "to": "250 racks", "after": "的話，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「REX」應為「racks」。"}
 {"start": 1103.62, "pos": 5, "before": "000多", "from": "REX", "to": "racks", "after": "的話，", "source": "git:a4277a0"}
 {"start": 1109.08, "pos": 5, "before": "果今天是", "from": "18000REX", "to": "18000 racks", "after": ",", "source": "git:a4277a0"}
 {"start": 1118.2, "pos": 5, "before": "000多", "from": "REX", "to": "racks", "after": "的話，", "source": "git:a4277a0"}
@@ -34,10 +36,13 @@
 {"start": 1127.56, "pos": 8, "before": "000多", "from": "REX", "to": "racks", "after": "要直接在", "source": "git:a4277a0"}
 {"start": 1139.9, "pos": 1, "before": "做", "from": "Trade", "to": "tray", "after": "什麼散熱", "source": "git:a4277a0"}
 {"start": 1142.16, "pos": 8, "before": "000多", "from": "REX", "to": "racks", "after": "就有這樣", "source": "git:a4277a0"}
+{"start": 1152.74, "pos": 4, "before": "那如果是", "from": "250REX", "to": "250 racks", "after": "的話就還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論AI伺服器機櫃數量，REX為racks誤聽"}
 {"start": 1263.24, "pos": 19, "before": "000到", "from": "3000RMB時", "to": "3000 racks 之", "after": "間，", "source": "git:a4277a0"}
+{"start": 1307.46, "pos": 1, "before": "你", "from": "那時候", "to": "為什麼", "after": "不要，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「明明可以賺更多錢」的反問句，對照聽寫明確為「你為什麼不要」，現行逐字稿誤聽。"}
 {"start": 1335.48, "pos": 16, "before": "00多個", "from": "REX", "to": "racks", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
 {"start": 1338.36, "pos": 27, "before": "r當成是", "from": "REX", "to": "racks", "after": "來算的話", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
 {"start": 1349.52, "pos": 8, "before": "是數百臺", "from": "REX", "to": "racks", "after": "的一個出", "source": "qwen:qwen/qwen3.8-27b", "note": "REX→racks"}
+{"start": 1422.54, "pos": 5, "before": "類似每次", "from": "很少", "to": "你知道", "after": "就是追最", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「很少」明顯為誤聽，對照聽寫與上下文均為口語插入詞「你知道」。"}
 {"start": 1434.52, "pos": 6, "before": "也有一些", "from": "005年", "to": "0050", "after": "的東西，", "source": "git:a4277a0"}
 {"start": 1546.66, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1571.5, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大最近失", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -45,6 +50,7 @@
 {"start": 1821.34, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2126.52, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2133.14, "pos": 2, "before": "聽了", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2160.8, "pos": 9, "before": "到都會在", "from": "翠", "to": "Twitter ", "after": "分享筆記", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「翠」是「Twitter」的誤聽，對照聽寫明確辨識為 Twitter。"}
 {"start": 2405.18, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你知道", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2426.43, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2431.08, "pos": 1, "before": "有", "from": "愛", "to": "癌", "after": "大的生活", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

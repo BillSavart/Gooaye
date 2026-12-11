@@ -5,9 +5,12 @@
 {"start": 68.88, "pos": 4, "before": "百年道場", "from": "菲利普", "to": "飛利浦", "after": "首次在臺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 84.02, "pos": 0, "before": "", "from": "Jeddy 結", "to": "Jetdy 潔", "after": "地武士", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 85.16, "pos": 20, "before": "台預購，", "from": "菲利普", "to": "飛利浦", "after": "更提供兩", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 506.84, "pos": 8, "before": "能就是在", "from": "石", "to": "屎", "after": "尿堆中，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「石尿」為「屎尿」的誤聽，語意上屎尿堆才合理。"}
+{"start": 516.68, "pos": 0, "before": "", "from": "然後最後面才發現，他們在下面待了十個小時。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺句。對照聽寫此處無此語句；且前文[506.84]已說「待很久，八九十個小時」，此處再說「待了十個小時」前後矛盾，為辨識模型幻覺生成的重複句。"}
 {"start": 545.08, "pos": 9, "before": "一個水下", "from": "計時", "to": "技師", "after": "。", "source": "git:bc19257"}
 {"start": 788.38, "pos": 2, "before": "所以", "from": "Borscher", "to": "Bullshit", "after": " Rad", "source": "git:bc19257"}
 {"start": 831.02, "pos": 11, "before": "就會去往", "from": "臺子", "to": "台指", "after": "期靠攏。", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 844.72, "pos": 10, "before": "盤都沒有", "from": "切換", "to": "其他變化", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「切換」語音與上下文不符，對照聽寫為「其他變化」，且後文接「美股期貨跟日韓股市都沒有太大變化」語意一致。"}
 {"start": 918.24, "pos": 4, "before": "你有在做", "from": "long show", "to": "long-short", "after": "配置。", "source": "git:bc19257"}
 {"start": 999.02, "pos": 7, "before": "可能就拿", "from": "胎子旗", "to": "台指期", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子旗→台指期"}
 {"start": 1005.62, "pos": 7, "before": "空一倍的", "from": "胎子旗", "to": "台指期", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子旗→台指期"}
@@ -15,11 +18,13 @@
 {"start": 1070.1, "pos": 7, "before": "脆先空個", "from": "胎子旗", "to": "台指期", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子旗→台指期"}
 {"start": 1082.46, "pos": 6, "before": "去空一個", "from": "胎子旗", "to": "台指期", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子旗→台指期"}
 {"start": 1083.74, "pos": 10, "before": "的部位跟", "from": "胎子旗", "to": "台指期", "after": "是蠻類似", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子旗→台指期"}
+{"start": 1136.01, "pos": 13, "before": "把部位降", "from": "起來", "to": "下來的話", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "降起來→降下來"}
 {"start": 1172.05, "pos": 0, "before": "", "from": "胎子", "to": "台指", "after": "期也可以", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子期→台指期"}
 {"start": 1210.65, "pos": 9, "before": "族群期或", "from": "胎子", "to": "台指", "after": "期。", "source": "qwen:qwen/qwen3.8-27b", "note": "胎子期→台指期"}
 {"start": 1248.25, "pos": 6, "before": "天如果是", "from": "OE", "to": "All-in", "after": "進去。", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 1407.58, "pos": 2, "before": "可能", "from": "揮打", "to": "輝達", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1424.5, "pos": 0, "before": "", "from": "帶", "to": "代", "after": "工廠在那", "source": "qwen:qwen/qwen3.8-27b", "note": "帶工廠→代工廠"}
+{"start": 1437.8, "pos": 10, "before": "dry ", "from": "Server是", "to": "Service", "after": "一家公司", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Server→Service，IFS即Integrated Foundry Service；同時刪除多餘的「是」以貼近語音"}
 {"start": 1441.88, "pos": 3, "before": "專業的", "from": "Fabulous", "to": "Fabless", "after": "公司的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1467.8, "pos": 3, "before": "我相信", "from": "Joss Inger", "to": "Pat Gelsinger", "after": "應該是會", "source": "git:bc19257"}
 {"start": 1555.96, "pos": 10, "before": "台積電的", "from": "頭", "to": "投", "after": "片之類的", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
@@ -29,6 +34,8 @@
 {"start": 2146.1, "pos": 2, "before": "然後", "from": "色屏", "to": "射頻", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "色屏→射頻"}
 {"start": 2166.16, "pos": 3, "before": "所以小", "from": "硅谷", "to": "鬼股", "after": "嘛。", "source": "git:bc19257"}
 {"start": 2172.44, "pos": 11, "before": "買一些小", "from": "硅谷", "to": "鬼股", "after": "？", "source": "qwen:qwen/qwen3.8-27b", "note": "小硅谷→小鬼股"}
+{"start": 2172.44, "pos": 3, "before": "那現在", "from": "為什麼", "to": "我準備", "after": "去買一些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為自我敘述而非提問，對照聽寫一致為「我準備去買」"}
+{"start": 2172.44, "pos": 13, "before": "些小鬼股", "from": "？", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為自我敘述而非提問，對照聽寫一致為「我準備去買」"}
 {"start": 2210.47, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安最近", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2291.75, "pos": 5, "before": "為了節省", "from": "AIDA", "to": "癌大", "after": "的時間。", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2314.25, "pos": 4, "before": "你可以找", "from": "ACAT", "to": "ACATS", "after": "。", "source": "git:bc19257"}
@@ -50,5 +57,6 @@
 {"start": 2855.22, "pos": 1, "before": "像", "from": "偽", "to": "緯", "after": "創就是真", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2884.18, "pos": 4, "before": "可是你說", "from": "偽", "to": "緯", "after": "創。", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2889.26, "pos": 7, "before": "去一直講", "from": "偽", "to": "緯", "after": "創很好。", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 2930.48, "pos": 0, "before": "", "from": "你也不希望聽假話嗎？", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此句與[2923.92]完全重複，對照聽寫在該時間點無此語句，屬幻覺殘留。"}
 {"start": 3013.5, "pos": 8, "before": "對你來說", "from": "瞭", "to": "了", "after": "解AI是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3033.32, "pos": 6, "before": "能都是公", "from": "安", "to": "關", "after": "公司洗出", "source": "git:bc19257"}

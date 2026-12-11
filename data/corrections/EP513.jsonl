@@ -1,10 +1,14 @@
 {"start": 179.26, "pos": 32, "before": "大家都是", "from": "隻", "to": "只", "after": "想要把工", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 179.26, "pos": 62, "before": "正這不是", "from": "有", "to": "我的", "after": "公司嘛，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「反正這不是我的公司嘛」，現行逐字稿漏了「我的」。"}
+{"start": 473.32, "pos": 0, "before": "", "from": "兩個人", "to": "夢想", "after": "擺在一起", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談「過往體驗成為回憶的一部分，跟當時的夢想擺在一起」，對照聽寫一致為「夢想」，「兩個人」明顯誤聽。"}
 {"start": 665.52, "pos": 35, "before": "H&M,", "from": "Picturely", "to": "Pictory", "after": "", "source": "git:a4277a0"}
+{"start": 665.52, "pos": 31, "before": "sia,", "from": "H&M", "to": "黑箭", "after": ",Pic", "source": "dual_asr:breeze25+qwen4+pass2", "note": "H&M 是幻覺，對照聽寫為「黑箭」即 HeyGen（AI 影片生成公司），符合上下文。"}
 {"start": 669.94, "pos": 13, "before": "men,", "from": "Flicky", "to": "Fliki", "after": "，一堆東", "source": "git:a4277a0"}
 {"start": 1411.28, "pos": 16, "before": "早，今天", "from": "Cloud", "to": "Claude", "after": "做什麼東", "source": "git:a4277a0"}
 {"start": 1492.56, "pos": 24, "before": "兒，請問", "from": "愛", "to": "癌", "after": "大跟Li", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1601.33, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大用哆啦", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1606.5, "pos": 38, "before": "愛，推薦", "from": "愛", "to": "癌", "after": "大一定要", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1645.08, "pos": 1, "before": "照", "from": "鼠", "to": "屬", "after": "羊，第二", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"照屬羊\"是正確用詞（一胎照書養的變體說法），對照聽寫亦為\"屬\"，Whisper誤聽為\"鼠\"。"}
 {"start": 1809.78, "pos": 14, "before": "吧，感謝", "from": "AIDA", "to": "癌大", "after": "不論在哪", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1825.94, "pos": 7, "before": "下，一聽", "from": "AIDA", "to": "癌大", "after": "主要是配", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1837.04, "pos": 9, "before": "ISA跟", "from": "AIDA", "to": "癌大", "after": "照顧下好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -15,10 +19,18 @@
 {"start": 2072.97, "pos": 3, "before": "那預祝", "from": "矮", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2087.07, "pos": 38, "before": "到，就叫", "from": "Vanchi", "to": "Venchi", "after": "", "source": "git:a4277a0"}
 {"start": 2093.11, "pos": 0, "before": "", "from": "Vanchi", "to": "Venchi", "after": "就吃得到", "source": "git:a4277a0"}
+{"start": 2107.55, "pos": 29, "before": "跟可能對", "from": "Gelato", "to": "絕大多數人", "after": "來講，就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在談連鎖店滿足多數人需求，「對絕大多數人來講」語意合理；「Gelato來講」在此處語不通。兩份聽寫差異為同音混淆（gelato vs 絕大多數），但此處語"}
+{"start": 2302.04, "pos": 27, "before": "要把自己", "from": "鋪", "to": "暴露", "after": "在一些你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鋪在」語意不通，對照聽寫為「暴露」，且上下文為避免處於不喜歡的人的環境，語意吻合。"}
 {"start": 2385.59, "pos": 6, "before": "的擺脫泥", "from": "鬧", "to": "淖", "after": "，繼續媽", "source": "review", "note": "tier1b: quagmire"}
 {"start": 2392.91, "pos": 0, "before": "", "from": "蕭明慧", "to": "小迷妹", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "蕭明慧→小迷妹 (term)"}
 {"start": 2395.99, "pos": 5, "before": "我選我，", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2521.63, "pos": 19, "before": "目幫助入", "from": "稅", "to": "睡", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze-ASR確認原音為「入睡」，「入稅」為同音誤聽。"}
+{"start": 2524.77, "pos": 46, "before": "客家話祝", "from": "阿", "to": "他", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze-ASR確認原音為「祝他」，指該位朋友。"}
 {"start": 2607.57, "pos": 12, "before": "本面研究", "from": "架頭", "to": "價投", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 2615.69, "pos": 0, "before": "", "from": "", "to": "所以", "after": "當沖是一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「所以」及修正「一些人」"}
+{"start": 2615.69, "pos": 7, "before": "沖是一個", "from": "", "to": "這", "after": "真的是從", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「所以」及修正「一些人」"}
+{"start": 2615.69, "pos": 21, "before": "個做法，", "from": "", "to": "那", "after": "當然可能", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「所以」及修正「一些人」"}
+{"start": 2615.69, "pos": 27, "before": "然可能對", "from": "現在", "to": "一些人", "after": "來講很刺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「所以」及修正「一些人」"}
 {"start": 2683.61, "pos": 19, "before": "有研究的", "from": "架頭", "to": "價投", "after": "，然後就", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 2731.71, "pos": 12, "before": "在IG跟", "from": "FREDZ", "to": "Threads", "after": "上面滑過", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDZ→Threads"}
 {"start": 2766.31, "pos": 20, "before": "為了老黃", "from": "GB100", "to": "GB200", "after": "拼出貨，", "source": "llm:qwen/qwen3.8-27b", "note": "GB100→GB200 (term)"}

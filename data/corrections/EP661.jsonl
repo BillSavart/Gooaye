@@ -24,11 +24,14 @@
 {"start": 1077.63, "pos": 18, "before": "要去退出", "from": "OS", "to": "OS-CON", "after": ",", "source": "git:d43172a"}
 {"start": 1087.95, "pos": 9, "before": "pon ", "from": "Chemical", "to": "Chemi-Con", "after": ",", "source": "git:d43172a"}
 {"start": 1103.41, "pos": 10, "before": "些被動硬", "from": "件", "to": "體", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1103.41, "pos": 9, "before": "一些被動", "from": "硬體", "to": "元件", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「硬體」為誤聽；上下文與後文均在討論被動元件（電容、標準品等），對照聽寫亦為「被動元件」。"}
 {"start": 1128.93, "pos": 7, "before": "只知道說", "from": "HPN", "to": "HBM", "after": "是超級好", "source": "git:d43172a"}
 {"start": 1137.21, "pos": 9, "before": "贏最香的", "from": "HPN", "to": "HBM", "after": ",", "source": "git:d43172a"}
 {"start": 1159.97, "pos": 1, "before": "像", "from": "CPU", "to": "CPO", "after": "我們會持", "source": "git:d43172a"}
+{"start": 1362.25, "pos": 2, "before": "就是", "from": "以覺得", "to": "舉例來", "after": "說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文錯但修正有多餘字"}
 {"start": 1363.85, "pos": 0, "before": "", "from": "零", "to": "聯", "after": "電我自己", "source": "git:d43172a"}
 {"start": 1370.17, "pos": 9, "before": "自己在法", "from": "術", "to": "說", "after": "會，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 1416.53, "pos": 0, "before": "", "from": "去", "to": "或自", "after": "幹一個E", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「或自幹一個 ETF 之類」，現行逐字稿漏了「自」且「去」應為「或」。"}
 {"start": 1442.81, "pos": 0, "before": "", "from": "藏物", "to": "廠務", "after": "股漢堂他", "source": "git:d43172a"}
 {"start": 1442.81, "pos": 4, "before": "廠務股漢", "from": "堂", "to": "唐", "after": "他開了他", "source": "git:d43172a"}
 {"start": 1445.53, "pos": 4, "before": "那我覺得", "from": "藏物", "to": "廠務", "after": "應該是，", "source": "git:d43172a"}
@@ -37,8 +40,10 @@
 {"start": 1457.59, "pos": 2, "before": "因為", "from": "盛輝", "to": "聖暉", "after": "他可能做", "source": "git:d43172a"}
 {"start": 1472.25, "pos": 1, "before": "漢", "from": "堂", "to": "唐", "after": "開出來的", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 1484.41, "pos": 11, "before": "己的這個", "from": "圈子", "to": "權值", "after": "股王，", "source": "git:d43172a"}
+{"start": 1507.49, "pos": 8, "before": "經交易在", "from": "他4PER", "to": "它 forward PER ", "after": "是10倍", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「4PER」為漏聽，對照聽寫為 forwardper（forward PER），指前瞻本益比。"}
 {"start": 1691.2, "pos": 7, "before": "們覺得說", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
 {"start": 1779.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號判斷謠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1887.74, "pos": 1, "before": "那", "from": "Media Tech", "to": "MediaTek", "after": "也是嘛，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聯發科英文名稱為 MediaTek（一個詞），現行逐字稿誤拆為 Media Tech。對照聽寫亦辨識為 media tag/tag 等相近音，上下文討論台積電與"}
 {"start": 2016.92, "pos": 6, "before": "前的什麼", "from": "coop", "to": "CoWoP", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "coop→CoWoP"}
 {"start": 2215.15, "pos": 2, "before": "像是", "from": "智", "to": "致", "after": "茂，", "source": "qwen:qwen/qwen3.8-27b", "note": "智茂→致茂"}
 {"start": 2216.81, "pos": 0, "before": "", "from": "君", "to": "均", "after": "豪，", "source": "qwen:qwen/qwen3.8-27b", "note": "君豪→均豪"}
@@ -56,6 +61,8 @@
 {"start": 2461.09, "pos": 1, "before": "國", "from": "金化雙劍", "to": "精化、雙鍵", "after": "，", "source": "git:d43172a"}
 {"start": 2464.07, "pos": 1, "before": "那", "from": "撥線", "to": "玻纖", "after": "布，", "source": "git:d43172a"}
 {"start": 2541.65, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2662.51, "pos": 7, "before": "覺得大家", "from": "這樣", "to": "盡量", "after": "不要去把", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「盡量」，語意更合理：呼籲 listeners 盡量不要把想法放到自己生活中。"}
 {"start": 2681.07, "pos": 6, "before": "我之前在", "from": "FREZ", "to": "Threads", "after": "上面，", "source": "git:d43172a"}
 {"start": 2688.81, "pos": 9, "before": "要是收聽", "from": "古來", "to": "股癌", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2832.13, "pos": 5, "before": "也是腰斬", "from": "韌培", "to": "認賠", "after": "後，", "source": "llm:qwen/qwen3.8-27b", "note": "韌培→認賠 (term)"}
+{"start": 2973.45, "pos": 0, "before": "", "from": "所以", "to": "不是說", "after": "我就去買", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「我不是說我就去買」，現行漏掉「不是說」導致語意反轉。原文為反諷語氣：高通AIPC剛出的時候（我）又不是說就去買、就去抬。"}

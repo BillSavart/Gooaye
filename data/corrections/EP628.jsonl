@@ -1,6 +1,9 @@
 {"start": 60.92, "pos": 17, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
 {"start": 60.92, "pos": 48, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，就可以", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
+{"start": 114.54, "pos": 9, "before": "天都跟你", "from": "說，", "to": "在一起24小時，你在玩", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「跟你在一起24小時」整句，且缺「你在玩」使下文「傳說對決」無動詞銜接。"}
+{"start": 117.5, "pos": 29, "before": "公在旁邊", "from": "誰誰量", "to": "色色亮亮", "after": "，你覺得", "source": "dual_asr:breeze25+qwen4+pass2", "note": "誰誰量為幻覺，還原正確詞"}
 {"start": 374.1, "pos": 20, "before": "公司的法", "from": "術", "to": "說", "after": "會什麼，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 907.42, "pos": 8, "before": "台積電的", "from": "capacity", "to": "capex", "after": "可以影響", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論的是資本支出流向（錢到底會往哪跑），對照聽寫亦為 capex；capacity（產能）在此語境不合。"}
 {"start": 977.46, "pos": 3, "before": "有蠻多", "from": "船廠", "to": "傳產", "after": "也很光速", "source": "git:d43172a"}
 {"start": 1141.6, "pos": 6, "before": "說像魏哲", "from": "嘉", "to": "家", "after": "的一些說", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 1250.14, "pos": 10, "before": "他就把它", "from": "飛燒", "to": "phase out", "after": "掉，", "source": "review", "note": "產能 phase out 同音誤辨"}
@@ -23,6 +26,7 @@
 {"start": 1719.91, "pos": 6, "before": "為設備廠", "from": "物", "to": "務", "after": "是市場的", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1748.41, "pos": 9, "before": "些設備廠", "from": "物", "to": "務", "after": "殺人，", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1788.91, "pos": 1, "before": "嗨", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 1937.03, "pos": 0, "before": "", "from": "", "to": "所以我覺得快樂這個東西的來源有很多，花錢是一種，但", "after": "你把它變", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示在「我才不要」與「你把它變得太狹隘了」之間有漏聽的語句。"}
 {"start": 1945.51, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大經驗，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1947.71, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1990.29, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大一家身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

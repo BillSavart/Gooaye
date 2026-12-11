@@ -3,7 +3,9 @@
 {"start": 45.32, "pos": 48, "before": "本青森青", "from": "巖", "to": "研", "after": "蘋果汁都", "source": "llm:qwen/qwen3.8-27b", "note": "青森青巖→青森青研 (company)"}
 {"start": 60.22, "pos": 23, "before": "喝青森青", "from": "巖", "to": "研", "after": "蘋果汁加", "source": "llm:qwen/qwen3.8-27b", "note": "青森青巖→青森青研 (company)"}
 {"start": 142.74, "pos": 10, "before": "昨天跑去", "from": "振", "to": "正", "after": "成集團，", "source": "git:bc19257"}
+{"start": 148.18, "pos": 17, "before": "威一下，", "from": "就點頭", "to": "一下就", "after": "衝個人數", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「点头」為幻覺詞，對照聽寫此處無對應語音；依上下文與對照聽寫還原為「一下」。"}
 {"start": 366.9, "pos": 41, "before": "是什麼伊", "from": "朗罵什麼", "to": "隆·馬斯克", "after": "他老爸在", "source": "git:bc19257"}
+{"start": 696.22, "pos": 59, "before": "己的一個", "from": "字", "to": "自", "after": "介的話，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「字介」為聽錯，對照聽寫與上下文語意均為「自介」（自我介紹）。"}
 {"start": 1079.25, "pos": 29, "before": "會用這種", "from": "button up", "to": "bottom-up", "after": "的方式，", "source": "git:bc19257"}
 {"start": 1104.57, "pos": 26, "before": "單價算上", "from": "COWAS", "to": "CoWoS", "after": "他要投的", "source": "git:bc19257"}
 {"start": 1116.19, "pos": 18, "before": "，並且是", "from": "Bit", "to": "Beat", "after": "上一個財", "source": "git:bc19257"}

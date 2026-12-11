@@ -1,12 +1,15 @@
 {"start": 12.26, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat"}
 {"start": 15.94, "pos": 22, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 60.8, "pos": 10, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 503.03, "pos": 19, "before": "情的果汁", "from": "劑", "to": "機", "after": "在那邊。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「果汁機」才是正確詞彙（blender），對照聽寫亦為「果汁機」"}
 {"start": 537.35, "pos": 18, "before": "ons ", "from": "Jimbar", "to": "Jimbaran", "after": "，或者說", "source": "review", "note": "tier1c: Four Seasons Jimbaran"}
 {"start": 537.35, "pos": 60, "before": "ons ", "from": "Jimbar", "to": "Jimbaran", "after": "，他是一", "source": "review", "note": "tier1c: Four Seasons Jimbaran"}
 {"start": 770.73, "pos": 10, "before": "是有網站", "from": "PCOM.NET", "to": "PConline", "after": "，他是有", "source": "llm:qwen/qwen3.8-27b", "note": "PCOM.NET→PConline (company)"}
 {"start": 872.55, "pos": 13, "before": "來越聰明", "from": "瞭", "to": "了", "after": "，發現說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 939.15, "pos": 0, "before": "", "from": "Extra", "to": "Astro", "after": " Bot", "source": "git:bc19257"}
 {"start": 975.71, "pos": 8, "before": "戲他是由", "from": "Fireworks", "to": "Firewalk", "after": " Stu", "source": "git:bc19257"}
+{"start": 1140.45, "pos": 3, "before": "那只是", "from": "嚇", "to": "現在", "after": "人家真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「嚇」為「現」之誤聽；「在的遊戲」語意不通，對照聽寫與上下文均為「的遊戲」。"}
+{"start": 1140.45, "pos": 25, "before": "政治正確", "from": "在", "to": "", "after": "的遊戲，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「嚇」為「現」之誤聽；「在的遊戲」語意不通，對照聽寫與上下文均為「的遊戲」。"}
 {"start": 1496.79, "pos": 6, "before": "rry,", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
 {"start": 1496.79, "pos": 28, "before": "樂嗎？祝", "from": "AIDA", "to": "癌大", "after": "身體健康", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA可→癌大可; AIDA可以→癌大可以"}
 {"start": 1502.77, "pos": 33, "before": "了，請問", "from": "AIDA", "to": "癌大", "after": "林口推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -29,14 +32,18 @@
 {"start": 1660.26, "pos": 12, "before": "太，感謝", "from": "愛", "to": "癌", "after": "大節目讓", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1660.26, "pos": 30, "before": "題，他跟", "from": "愛", "to": "癌", "after": "大一樣思", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1672.46, "pos": 4, "before": "那推薦給", "from": "愛", "to": "癌", "after": "大跟Li", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1679.22, "pos": 8, "before": "幾天有聽", "from": "總工", "to": "眾跟我", "after": "講說最新", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「總工」明顯誤辨，對照聽寫為「聽眾跟我講說」，語意更通順且符合上下文。"}
 {"start": 1872.04, "pos": 11, "before": "午休播放", "from": "骨骸", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 1938.66, "pos": 6, "before": "在個性上", "from": "講", "to": "假設", "after": "，這有一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「假設」，與後文「有一些那種比較奇怪的地方」語意更通順"}
 {"start": 1969.62, "pos": 8, "before": "躲貓貓，", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1975.64, "pos": 0, "before": "", "from": "中時", "to": "忠實", "after": "粉絲", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「中時」與上下文不符，對照聽寫為「忠實粉絲」，語意完全吻合。"}
 {"start": 1980.54, "pos": 12, "before": "生日，請", "from": "愛", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1980.54, "pos": 32, "before": "樂，也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1991.46, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大唸我，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1991.46, "pos": 5, "before": "大唸我，", "from": "掛", "to": "括", "after": "號淋浴展", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1993.46, "pos": 24, "before": "，還想請", "from": "愛", "to": "癌", "after": "大幫我用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2012.36, "pos": 4, "before": "謝謝讚嘆", "from": "愛", "to": "癌", "after": "大，不是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2143.99, "pos": 33, "before": "，請你用", "from": "筒", "to": "統", "after": "神的聲音", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「統神」是知名實況主，Breeze 亦聽為「統神」，Whisper 誤為「筒神」。"}
 {"start": 2281.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2419.62, "pos": 2, "before": "看起", "from": "來", "to": "癌", "after": "大家用猛", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2423.5, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大全家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -46,9 +53,11 @@
 {"start": 2471.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大個性跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2482.1, "pos": 2, "before": "吹吹", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2499.48, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2532.42, "pos": 2, "before": "那個", "from": "苦", "to": "quick", "after": "不對的時", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「苦」為英文 quick 的誤聽，對照聽寫明確標註為 quick，且前文 [2531.46] 的「只要那個苦」也同樣是 quick 的誤聽（但不在可修改範圍內）"}
 {"start": 2690.66, "pos": 3, "before": "癌寶報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2691.5, "pos": 2, "before": "推薦", "from": "MADC", "to": "癌大", "after": "", "source": "git:bc19257"}
 {"start": 2692.32, "pos": 2, "before": "一個", "from": "", "to": " ", "after": "YT頻道", "source": "git:bc19257"}
 {"start": 2692.32, "pos": 5, "before": "個 YT", "from": "", "to": " ", "after": "頻道", "source": "git:bc19257"}
 {"start": 2721.64, "pos": 4, "before": "他有在聽", "from": "古", "to": "股", "after": "癌", "source": "qwen:qwen/qwen3.8-27b", "note": "古癌→股癌"}
 {"start": 2753.5, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號中心法", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2881.6, "pos": 0, "before": "", "from": "沒", "to": "這邊", "after": "有觀察到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「所以我這邊有觀察到一個現象」，語意上也是肯定句（後面舉例說明該現象），Whisper 誤將「有」聽成「沒有」。"}

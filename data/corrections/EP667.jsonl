@@ -13,6 +13,7 @@
 {"start": 822.74, "pos": 6, "before": "然實際的", "from": "共同", "to": "貢獻", "after": "性呢，", "source": "llm:qwen/qwen3.8-27b", "note": "共同性→貢獻性 (term)"}
 {"start": 839.14, "pos": 5, "before": "只是你說", "from": "Mario", "to": "Marvell", "after": "這樣子噴", "source": "git:d43172a"}
 {"start": 843.3, "pos": 1, "before": "那", "from": "Mario", "to": "Marvell", "after": "算是我自", "source": "git:d43172a"}
+{"start": 843.3, "pos": 21, "before": "了好幾次", "from": "核", "to": "的", "after": "標的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"核標的\"為漏字錯誤，原音應為\"次的標的\"（好幾次的投資標的），對照聽寫可確認。"}
 {"start": 860.46, "pos": 9, "before": "程度上的", "from": "E反應", "to": "已反映", "after": "，", "source": "git:d43172a"}
 {"start": 900.38, "pos": 7, "before": "外一個是", "from": "側", "to": "車", "after": "用，", "source": "llm:qwen/qwen3.8-27b", "note": "側用→車用 (term)"}
 {"start": 1125.88, "pos": 0, "before": "", "from": "市值", "to": "汐止", "after": "跟南港不", "source": "git:d43172a"}
@@ -21,6 +22,8 @@
 {"start": 1248.86, "pos": 5, "before": "現在可能", "from": "Marvel", "to": "Marvell", "after": "這邊在c", "source": "git:d43172a"}
 {"start": 1372.7, "pos": 9, "before": "DIA跟", "from": "Marvel", "to": "Marvell", "after": ",", "source": "git:d43172a"}
 {"start": 1435.44, "pos": 3, "before": "就是當", "from": "Open Cloud", "to": "OpenClaw", "after": "剛出來的", "source": "llm:qwen/qwen3.8-27b", "note": "Open Cloud→OpenClaw (term)"}
+{"start": 1435.44, "pos": 3, "before": "就是當", "from": "OpenClaw", "to": "OpenCloud", "after": "剛出來的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為開源AI模型發布話題，Whisper聽成OpenClaw、Breeze聽成open cloud，兩者皆非標準名稱；還原為OpenCloud最符合語境。"}
+{"start": 1468.3, "pos": 9, "before": "ata ", "from": "lag", "to": "lake", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為 Snowflake / Data Lake，對照聽寫亦為 data lake"}
 {"start": 1536.72, "pos": 7, "before": "終端裝置", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1601.6, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "家，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1710.0, "pos": 5, "before": "恭去搞黃", "from": "人", "to": "仁", "after": "勳點石沉", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
@@ -41,6 +44,7 @@
 {"start": 2549.73, "pos": 4, "before": "所以想問", "from": "夢工", "to": "孟恭", "after": "出國玩的", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2549.73, "pos": 15, "before": "候會想念", "from": "秋口", "to": "Choco", "after": "嗎，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 秋口→Choco"}
 {"start": 2554.85, "pos": 2, "before": "然後", "from": "夢工", "to": "孟恭", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2807.45, "pos": 0, "before": "", "from": "實在", "to": "真的還", "after": "蠻高興的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「真的還蠻高興的」，與上下文語意一致；「實在」明顯為誤聽。"}
 {"start": 2837.07, "pos": 8, "before": "是一大堆", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
 {"start": 2838.15, "pos": 3, "before": "跟被動", "from": "連接", "to": "元件", "after": "嘛，", "source": "git:d43172a"}
 {"start": 2848.54, "pos": 4, "before": "你看他連", "from": "時事", "to": "十日", "after": "線都沒有", "source": "git:d43172a"}

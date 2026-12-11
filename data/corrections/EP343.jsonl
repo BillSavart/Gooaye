@@ -1,10 +1,12 @@
 {"start": 68.22, "pos": 61, "before": "入，可以", "from": "向國外", "to": "享股癌", "after": "聽眾無二", "source": "llm:qwen/qwen3.8-27b", "note": "向國外聽眾無二折→享股癌聽眾五二折 (term)"}
 {"start": 68.22, "pos": 66, "before": "股癌聽眾", "from": "無", "to": "五", "after": "二折的一", "source": "llm:qwen/qwen3.8-27b", "note": "向國外聽眾無二折→享股癌聽眾五二折 (term)"}
 {"start": 246.32, "pos": 12, "before": "heo ", "from": "Vong", "to": "Von", "after": "的脫口秀", "source": "git:bc19257"}
+{"start": 282.03, "pos": 24, "before": "話，講很", "from": "悖然", "to": "北爛", "after": "的幹話，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文[251.96]同字，對照聽寫為「北爛」，屬台語國語化口語，非「悖然」。"}
 {"start": 338.79, "pos": 4, "before": "不是什麼", "from": "古I", "to": "股癌", "after": "什麼小的", "source": "qwen:qwen/qwen3.8-27b", "note": "古I→股癌"}
 {"start": 338.79, "pos": 21, "before": "人傢什麼", "from": "古I", "to": "股癌", "after": "什麼，那", "source": "qwen:qwen/qwen3.8-27b", "note": "古I→股癌"}
 {"start": 470.85, "pos": 10, "before": "八成的人", "from": "活", "to": "裁", "after": "掉，", "source": "git:bc19257"}
 {"start": 607.35, "pos": 2, "before": "那種", "from": "絕青work", "to": "覺青 woke", "after": " kid", "source": "git:bc19257"}
+{"start": 1093.14, "pos": 4, "before": "像我在上", "from": "一", "to": "集還上上", "after": "集有聊到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「上集還上上集」，且前文提到「前面幾集就講了」，支持多集說法。"}
 {"start": 1098.04, "pos": 3, "before": "現在郭", "from": "敏琪", "to": "明錤", "after": "就把它寫", "source": "git:bc19257"}
 {"start": 1103.96, "pos": 11, "before": "eta在", "from": "微影", "to": "緯穎", "after": "有砍單，", "source": "git:bc19257"}
 {"start": 1110.6, "pos": 3, "before": "講到的", "from": "微影", "to": "緯穎", "after": "有Los", "source": "git:bc19257"}
@@ -20,7 +22,10 @@
 {"start": 1752.31, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會用財", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1757.27, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大對於這", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1759.63, "pos": 2, "before": "另外", "from": "愛", "to": "癌", "after": "大會想去", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1833.33, "pos": 0, "before": "", "from": "創辦人", "to": "那川普、", "after": "Rach", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏詞且多餘詞"}
+{"start": 1833.33, "pos": 10, "before": "chel", "from": ",", "to": "，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏詞且多餘詞"}
 {"start": 2198.86, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2346.85, "pos": 3, "before": "你在幹", "from": "啥很", "to": "什麼", "after": "小啦，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你在幹什麼小啦」，現行逐字稿漏了「什麼」的「什」字。"}
 {"start": 2405.02, "pos": 7, "before": "把我們當", "from": "秋口", "to": "Choco", "after": "幹，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2406.68, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大要怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2412.74, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -37,7 +42,9 @@
 {"start": 2566.92, "pos": 1, "before": "做", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2567.32, "pos": 2, "before": "麗莎", "from": "秋口", "to": "Choco", "after": "諾亞一家", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2848.07, "pos": 2, "before": "聽子", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2870.45, "pos": 0, "before": "", "from": "可以", "to": "被", "after": "身邊的朋", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「可以」為誤聽，對照聽寫與上下文語意均為「被」。"}
 {"start": 2985.53, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "的幽默跟", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2991.53, "pos": 3, "before": "如果是", "from": "AIDA", "to": "癌大", "after": "會選擇放", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA會→癌大會"}
+{"start": 3007.45, "pos": 0, "before": "", "from": "", "to": "希望癌大可以祝我", "after": "婚禮順利", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句，海大改癌大"}
 {"start": 3008.53, "pos": 3, "before": "最後祝", "from": "AIDA", "to": "愛大", "after": "好人一家", "source": "git:bc19257"}
 {"start": 3008.53, "pos": 3, "before": "最後祝", "from": "愛", "to": "癌", "after": "大好人一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

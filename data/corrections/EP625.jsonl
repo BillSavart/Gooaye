@@ -1,5 +1,7 @@
 {"start": 26.72, "pos": 3, "before": "像是元", "from": "泰", "to": "太", "after": "威剛跟麥", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
 {"start": 61.86, "pos": 40, "before": "ne有給", "from": "骨牌", "to": "股癌", "after": "聽眾一個", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 78.62, "pos": 46, "before": "在使用追", "from": "蹤", "to": "溯", "after": "工學Ba", "source": "dual_asr:breeze25+qwen4+pass2", "note": "品牌名應為「追溯工學」，兩份聽寫一致確認。"}
+{"start": 141.68, "pos": 0, "before": "", "from": "因為", "to": "那之前可能也會", "after": "在家裡玩", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「那之前可能也會」，現行逐字稿漏掉且「因為」語意不連貫。"}
 {"start": 315.04, "pos": 3, "before": "有什麼", "from": "建設", "to": "健策", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "建設→健策"}
 {"start": 315.8, "pos": 0, "before": "", "from": "茂", "to": "貿", "after": "聯啊，", "source": "git:d43172a"}
 {"start": 318.58, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦啊，", "source": "git:d43172a"}
@@ -13,9 +15,14 @@
 {"start": 446.66, "pos": 5, "before": "反而只有", "from": "臺光店", "to": "台光電", "after": "在跌，", "source": "git:d43172a"}
 {"start": 465.56, "pos": 3, "before": "很多法", "from": "輪", "to": "人", "after": "圈的人或", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 500.27, "pos": 4, "before": "就是像是", "from": "Lumenton", "to": "Lumentum", "after": "或者說C", "source": "qwen:qwen/qwen3.8-27b", "note": "Lumenton→Lumentum"}
+{"start": 500.27, "pos": 15, "before": "m或者說", "from": "Coheren", "to": "Coherent", "after": "在過去是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名拼寫錯誤，應為Coherent（光通訊大廠），漏了字母t。對照聽寫亦為coherent。"}
+{"start": 514.19, "pos": 20, "before": "S的一個", "from": "", "to": "使用", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "句尾漏字。對照聽寫明確有「使用」二字，且文意需要（降低OCS的使用量），現行逐字稿明顯截斷。"}
+{"start": 525.91, "pos": 13, "before": "比較小的", "from": "Pod", "to": "Port", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "交換器語境應為Port"}
+{"start": 721.7, "pos": 21, "before": "ied,", "from": "", "to": " 就是它要qualified之後的東西才可以", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 727.14, "pos": 28, "before": "個整合的", "from": "RAC", "to": "Rack", "after": "之間的連", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 754.92, "pos": 1, "before": "是", "from": "Pfison", "to": "Phison", "after": ",", "source": "git:d43172a"}
 {"start": 755.86, "pos": 1, "before": "那", "from": "Pfison", "to": "Phison", "after": "是誰？", "source": "git:d43172a"}
+{"start": 936.49, "pos": 0, "before": "", "from": "不然", "to": "包含", "after": "像是HB", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在說明熱資料放在寸土寸金的地方，語意為「包含」而非轉折的「不然」。對照聽寫亦為「包含像是」。"}
 {"start": 954.29, "pos": 12, "before": "CPX ", "from": "Prefail", "to": "Prefill", "after": ",", "source": "review", "note": "tier1c: NVIDIA CPX Prefill"}
 {"start": 956.35, "pos": 10, "before": "他去買下", "from": "Grok", "to": "Groq", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
 {"start": 1238.99, "pos": 6, "before": "你像這個", "from": "TPU的", "to": "DPU 的 ", "after": "Stor", "source": "git:d43172a"}
@@ -23,6 +30,7 @@
 {"start": 1265.47, "pos": 6, "before": "來先拿到", "from": "跨", "to": " Qual", "after": "的人，", "source": "git:d43172a"}
 {"start": 1283.53, "pos": 11, "before": "他需要去", "from": "跨", "to": " Qual", "after": "的話，", "source": "git:d43172a"}
 {"start": 1285.39, "pos": 8, "before": "不需要去", "from": "跨", "to": " Qual", "after": "，", "source": "git:d43172a"}
+{"start": 1331.09, "pos": 0, "before": "", "from": "我覺得", "to": "就", "after": "大家還在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「就大家」，與後文語境一致；現行逐字稿「我覺得」明顯聽錯。"}
 {"start": 1339.99, "pos": 9, "before": "了一個跟", "from": "Grok", "to": "Groq", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Grok→Groq"}
 {"start": 1378.55, "pos": 18, "before": "討論這個", "from": "Bluefield TPU", "to": "BlueField DPU", "after": ",", "source": "git:d43172a"}
 {"start": 1387.29, "pos": 0, "before": "", "from": "Bluefield TPU", "to": "BlueField DPU", "after": "應該會是", "source": "git:d43172a"}

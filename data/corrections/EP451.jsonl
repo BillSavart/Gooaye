@@ -12,22 +12,30 @@
 {"start": 1052.55, "pos": 8, "before": "363上", "from": "犬", "to": "詮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "上犬→上詮"}
 {"start": 1061.45, "pos": 6, "before": "能就是在", "from": "FEBRON", "to": "Fabrinet", "after": "這部分不", "source": "qwen:qwen/qwen3.8-27b", "note": "FEBRON→Fabrinet"}
 {"start": 1093.65, "pos": 9, "before": "可以看到", "from": "FEBRON", "to": "Fabrinet", "after": "在它的產", "source": "qwen:qwen/qwen3.8-27b", "note": "FEBRON→Fabrinet"}
+{"start": 1109.19, "pos": 0, "before": "", "from": "ENFONO", "to": "Amphenol", "after": "的話就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名與拼字修正"}
+{"start": 1109.19, "pos": 12, "before": "的話就是", "from": "Cottridge", "to": "cartridge", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名與拼字修正"}
 {"start": 1122.99, "pos": 7, "before": "些所謂的", "from": "揮打", "to": "輝達", "after": "大禮包，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 1145.47, "pos": 8, "before": "更新一下", "from": "AVERTIV", "to": "Vertiv", "after": "的CDU", "source": "dual_asr:breeze25+qwen4+pass2", "note": "AVERTIV→Vertiv，詞彙提示確認美股VRT；Breeze亦辨識為Vertiv。"}
 {"start": 1148.07, "pos": 6, "before": "U，然後", "from": "FARBITNET的CPU", "to": "Fabrinet的CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; FARBITNET→Fabrinet"}
 {"start": 1151.19, "pos": 4, "before": "以及像是", "from": "AMPHENOL的CUTTRAGE,", "to": "Amphenol 的 Cartridge", "after": "", "source": "git:bc19257"}
 {"start": 1153.23, "pos": 2, "before": "以及", "from": "通", "to": "銅", "after": "線，", "source": "git:bc19257"}
+{"start": 1293.93, "pos": 13, "before": "ogic", "from": "帶", "to": " die", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論 HBM logic die 的封裝堆疊，「Logic帶」是「Logic die」的誤聽。"}
 {"start": 1723.0, "pos": 7, "before": "GV蹲到", "from": "追尖", "to": "椎間", "after": "盤突出打", "source": "llm:qwen/qwen3.8-27b", "note": "追尖盤→椎間盤 (term)"}
 {"start": 1745.12, "pos": 2, "before": "他說", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1922.04, "pos": 5, "before": "中國的康", "from": "熙", "to": "希", "after": "通訊，", "source": "git:bc19257"}
+{"start": 1947.5, "pos": 1, "before": "像", "from": "", "to": "大家跟", "after": "中國切割", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「大家跟」，現行逐字稿漏聽。"}
 {"start": 2031.49, "pos": 8, "before": "五星節目", "from": "骨骸", "to": "股癌", "after": "的同時，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2048.55, "pos": 2, "before": "祝福", "from": "來", "to": "癌", "after": "大績效報", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2285.32, "pos": 11, "before": "西變得更", "from": "期", "to": "奇", "after": "貨可居，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"奇貨可居\"為固定成語，意為囤積居奇、待價而沽，與上下文供給卡住導致價格推升的語境完全吻合。"}
 {"start": 2387.9, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "居然是F", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2391.32, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2401.62, "pos": 2, "before": "想問", "from": "AIDA", "to": "癌大", "after": "有預估2", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2441.84, "pos": 4, "before": "然後再是", "from": "FIA", "to": "FII", "after": ",", "source": "git:bc19257"}
 {"start": 2444.64, "pos": 10, "before": "能要去推", "from": "FIA", "to": "FII", "after": "的話會比", "source": "git:bc19257"}
+{"start": 2606.79, "pos": 12, "before": "可以叫我", "from": "下", "to": "現在", "after": "去掃地，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「叫我現在去掃地」，現行逐字稿漏聽「現在」。"}
 {"start": 2847.47, "pos": 4, "before": "很少聽到", "from": "愛", "to": "癌", "after": "大提到華", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2866.31, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大有受過", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2882.57, "pos": 0, "before": "", "from": "TZ Back", "to": "Tizzy Bac", "after": "啊，", "source": "git:bc19257"}
 {"start": 2883.37, "pos": 5, "before": "是說什麼", "from": "Merry", "to": "Mary", "after": " See", "source": "git:bc19257"}
 {"start": 2883.37, "pos": 14, "before": "See ", "from": "Your", "to": "the", "after": " Fut", "source": "git:bc19257"}
+{"start": 2974.88, "pos": 0, "before": "", "from": "那不是叫紅色啊，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺句。對照聽寫此處無任何對應語音，且後文直接接「完全講不出來」，語意連貫，此句為憑空生成。"}

@@ -3,6 +3,11 @@
 {"start": 82.66, "pos": 13, "before": "貴的去安", "from": "泰作", "to": "太歲", "after": "就對了。", "source": "llm:qwen/qwen3.8-27b", "note": "安泰作→安太歲 (term)"}
 {"start": 85.42, "pos": 1, "before": "全", "from": "管", "to": "館", "after": "無低銷，", "source": "llm:qwen/qwen3.8-27b", "note": "全管無低銷→全館無低消 (term)"}
 {"start": 85.42, "pos": 4, "before": "全館無低", "from": "銷", "to": "消", "after": "，全部9", "source": "llm:qwen/qwen3.8-27b", "note": "全管無低銷→全館無低消 (term)"}
+{"start": 221.36, "pos": 2, "before": "雖然", "from": "他背上", "to": "它 based on ", "after": "的一個小", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「背上」是「based on」的語音誤辨識，中英夾雜常見用法"}
+{"start": 439.36, "pos": 6, "before": "天要爸爸", "from": "爸爸爸爸", "to": "媽媽", "after": "看，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「爸爸媽媽看」，語意上小孩要求父母看才合理，現行逐字稿誤重複。"}
+{"start": 767.43, "pos": 0, "before": "", "from": "他", "to": "它", "after": "算是一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "進展→競爭同音錯字"}
+{"start": 767.43, "pos": 7, "before": "一個比較", "from": "進展的股票", "to": "競爭的領域", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "進展→競爭同音錯字"}
+{"start": 994.85, "pos": 6, "before": "是註定給", "from": "他", "to": "人家", "after": "殺掉，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「給人家殺掉」，與上下文一致。"}
 {"start": 1025.17, "pos": 6, "before": "在之後的", "from": "COWAS", "to": "CoWoS", "after": "的底面有", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 的COWAS→的CoWoS"}
 {"start": 1027.51, "pos": 0, "before": "", "from": "COWAS", "to": "CoWoS", "after": "的底面下", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 1032.31, "pos": 11, "before": "只是去降", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
@@ -20,9 +25,16 @@
 {"start": 1322.12, "pos": 27, "before": "uid的", "from": "EU", "to": "1U", "after": "的架構，", "source": "review", "note": "tier1b: 1U Liquid-to-Liquid"}
 {"start": 1638.74, "pos": 3, "before": "然後像", "from": "林", "to": "凌", "after": "華跟鴻海", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}
 {"start": 1644.02, "pos": 0, "before": "", "from": "有", "to": "友", "after": "通就是有", "source": "qwen:qwen/qwen3.8-27b", "note": "有通→友通"}
+{"start": 1665.44, "pos": 7, "before": "看了一下", "from": "Jackson", "to": "Jetson", "after": "目前的一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Jackson改Jetson；頭→圖"}
+{"start": 1665.44, "pos": 20, "before": "一個預設", "from": "頭", "to": "圖", "after": "畫，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Jackson改Jetson；頭→圖"}
 {"start": 1753.66, "pos": 2, "before": "然後", "from": "麵", "to": "面", "after": "包都是那", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1990.78, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大早，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2008.56, "pos": 2, "before": "懇請", "from": "挨", "to": "癌", "after": "大姐或跟", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2008.56, "pos": 4, "before": "懇請癌大", "from": "姐或", "to": "解惑", "after": "跟指導，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「癌大姐或」為幻覺；對照聽寫明確為「解惑跟指導」，語意通順且符合上下文。"}
 {"start": 2009.56, "pos": 3, "before": "二，請", "from": "挨", "to": "癌", "after": "大可以分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2013.92, "pos": 4, "before": "那最後請", "from": "挨", "to": "癌", "after": "大用主委", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2693.4, "pos": 6, "before": "去鎖一些", "from": "trading", "to": "trailing", "after": " sto", "source": "qwen:qwen/qwen3.8-27b", "note": "trading→trailing"}
+{"start": 2700.8, "pos": 3, "before": "就是我", "from": "家", "to": "現在要", "after": "緊盯供應", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我現在要緊盯供應鏈」，現行逐字稿漏了「在」且「家」與「要」語音不符"}
+{"start": 2798.96, "pos": 0, "before": "", "from": "他", "to": "新", "after": "手駕駛，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：「新手駕駛」被誤聽為「他手駕駛」，對照聽寫明確為「新手駕駛」"}
+{"start": 2925.6, "pos": 0, "before": "", "from": "他", "to": "她", "after": "在大輪上", "source": "dual_asr:breeze25+qwen4+pass2", "note": "大輪→大倫，他→她"}
+{"start": 2925.6, "pos": 3, "before": "她在大", "from": "輪", "to": "倫", "after": "上班，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "大輪→大倫，他→她"}

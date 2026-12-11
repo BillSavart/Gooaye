@@ -1,9 +1,11 @@
 {"start": 0.15, "pos": 19, "before": "節目由米", "from": "紅", "to": "鴻", "after": "生醫贊助", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻; 紅生醫→鴻生醫"}
 {"start": 10.09, "pos": 7, "before": "你吃過米", "from": "紅", "to": "鴻", "after": "的刷碼卡", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 258.9, "pos": 8, "before": "賣西班牙", "from": "Cherry", "to": "churros", "after": "", "source": "git:a4277a0"}
+{"start": 265.1, "pos": 4, "before": "他做的超", "from": "絞食", "to": "好吃", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "絞食→好吃，去冗字"}
 {"start": 267.24, "pos": 9, "before": "最喜歡的", "from": "Valour", "to": "Valor", "after": "", "source": "git:a4277a0"}
 {"start": 269.04, "pos": 7, "before": "家店做的", "from": "Cherry", "to": "churros", "after": "", "source": "git:a4277a0"}
 {"start": 433.82, "pos": 5, "before": "只是後來", "from": "騎完", "to": "崎頂", "after": "夜市好像", "source": "llm:qwen/qwen3.8-27b", "note": "騎完夜市→崎頂夜市 (proper_noun)"}
+{"start": 515.82, "pos": 5, "before": "許可以把", "from": "盈", "to": "那個營", "after": "利功能打", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「盈利」→「營利」（FB monetization 功能名稱），對照聽寫亦為「營利」；同時補回漏聽的「那個」。"}
 {"start": 660.88, "pos": 5, "before": "個禮拜像", "from": "偽", "to": "緯", "after": "創的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 663.6, "pos": 2, "before": "其實", "from": "偽", "to": "緯", "after": "創這個故", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 743.52, "pos": 4, "before": "像是這種", "from": "紅白", "to": "鴻佰", "after": "", "source": "git:a4277a0"}
@@ -20,15 +22,23 @@
 {"start": 897.42, "pos": 8, "before": "阿勇就是", "from": "偽", "to": "緯", "after": "創", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 914.46, "pos": 3, "before": "鴻海 ", "from": "偽", "to": "緯", "after": "創跟廣達", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 986.76, "pos": 10, "before": "017 ", "from": "齊鴻", "to": "奇鋐", "after": "所去供應", "source": "qwen:qwen/qwen3.8-27b", "note": "齊鴻→奇鋐"}
+{"start": 1076.24, "pos": 14, "before": "lay跟", "from": "地緣", "to": "遞延", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「地緣」為誤聽，對照聽寫及上下文語意均指向「遞延」（推遲之意），與 Rubin on track、不要 delay 的語境一致。"}
 {"start": 1082.28, "pos": 6, "before": "200、", "from": "GP300", "to": "GB300", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "GP300→GB300"}
 {"start": 1082.28, "pos": 0, "before": "", "from": "GP200", "to": "GB200", "after": "、GB3", "source": "review", "note": "tier1c: NVIDIA GB200"}
 {"start": 1317.21, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1351.03, "pos": 1, "before": "散", "from": "掉", "to": "播說", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「散播說我現在很爽」，現行逐字稿漏聽了「播說」二字。"}
+{"start": 1547.63, "pos": 3, "before": "你早期", "from": "這", "to": "怎", "after": "麼累積嗎", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意上「怎麼累積」才通順，對照聽寫亦為「怎麼」。"}
+{"start": 1548.47, "pos": 0, "before": "", "from": "剛好P4", "to": "關我屁事", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「我需要在意你的績效」之後接「關我屁事」，語意完全吻合；Whisper 明顯聽錯。"}
+{"start": 1550.31, "pos": 2, "before": "所以", "from": "到底", "to": "一樣", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze截斷，道理無據"}
+{"start": 1698.45, "pos": 8, "before": "本不確定", "from": "有沒有", "to": "會不會", "after": "到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「會不會到」，語意更合理：不確定股價是否會到達目標價。"}
 {"start": 1723.75, "pos": 8, "before": "做一個多", "from": "礦", "to": "空", "after": "配置", "source": "llm:qwen/qwen3.8-27b", "note": "多礦→多空 (term)"}
 {"start": 1951.75, "pos": 2, "before": "怪我", "from": "挨", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1998.7, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "爾任城", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2041.04, "pos": 2, "before": "我愛", "from": "艾", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2041.6, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大現在可", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2081.17, "pos": 3, "before": "可以請", "from": "艾", "to": "癌", "after": "大幫我恭", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2127.87, "pos": 0, "before": "", "from": "會不會", "to": "我有沒有", "after": "能力去負", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我有沒有能力」，現行漏聽了「有」字，補回後語意更完整。"}
+{"start": 2133.05, "pos": 0, "before": "", "from": "會不會", "to": "我有沒有", "after": "能力去找", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「我有沒有能力」，現行逐字稿漏聽了「有」與「有無」的結構。"}
 {"start": 2194.07, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2196.35, "pos": 2, "before": "希望", "from": "Ida", "to": "癌大", "after": "可以做我", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2200.49, "pos": 4, "before": "另外想借", "from": "Ida", "to": "癌大", "after": "用美國電", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -48,6 +58,7 @@
 {"start": 2678.38, "pos": 10, "before": "co會叫", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2689.78, "pos": 11, "before": "o而叫他", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2693.68, "pos": 3, "before": "所以叫", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2735.15, "pos": 2, "before": "那不", "from": "然", "to": "知道為", "after": "什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那不然什麼」語意不通且與前後文無法銜接；對照聽寫為「那不知道為什麼」，語音相近（那不知/那不然），後文「因為我跟大家分享過」正好承接「不知道為什麼」。"}
 {"start": 2803.47, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大能夠祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2805.91, "pos": 9, "before": "苦了也祝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2965.32, "pos": 5, "before": "時候金像", "from": "店", "to": "電", "after": "十幾塊的", "source": "qwen:qwen/qwen3.8-27b", "note": "金像店→金像電"}

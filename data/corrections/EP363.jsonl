@@ -1,3 +1,4 @@
+{"start": 251.28, "pos": 28, "before": "百萬了，", "from": "我", "to": "老子", "after": "都不出門", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「老子都不出門」，現行逐字稿漏掉「老子」，補回以還原語意。"}
 {"start": 718.03, "pos": 7, "before": "剛才看到", "from": "9man", "to": "Joeman", "after": "千集集有", "source": "review", "note": "tier1b: Joeman"}
 {"start": 1112.85, "pos": 4, "before": "但是它的", "from": "PoE", "to": "PUE", "after": "效果是最", "source": "git:bc19257"}
 {"start": 1348.57, "pos": 4, "before": "就是什麼", "from": "生化家", "to": "砷化鎵", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "生化家→砷化鎵"}
@@ -7,6 +8,7 @@
 {"start": 1574.06, "pos": 4, "before": "後來轉院", "from": "靈活腸根", "to": "林口長庚", "after": "才發現是", "source": "git:bc19257"}
 {"start": 1766.11, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "愛你妹他", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1769.83, "pos": 2, "before": "上次", "from": "來", "to": "癌", "after": "大你說希", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1854.95, "pos": 5, "before": "我相信有", "from": "時候", "to": "朝一日", "after": "也會有很", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有朝一日」，語意上指未來終會變多，與上下文吻合；現行稿「有時候」明顯聽錯。"}
 {"start": 1960.47, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安安想", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1981.33, "pos": 10, "before": "的部分用", "from": "付", "to": "複", "after": "委託的方", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 1983.47, "pos": 3, "before": "不曉得", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -33,6 +35,7 @@
 {"start": 2588.25, "pos": 3, "before": "謝謝做", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2616.59, "pos": 2, "before": "他說", "from": "AIDA", "to": "癌大", "after": "你好", "source": "git:bc19257"}
 {"start": 2630.23, "pos": 10, "before": "F只有買", "from": "BOXLK", "to": "VOO、XLK", "after": "跟SMH", "source": "llm:qwen/qwen3.8-27b", "note": "BOXLK→VOO、XLK (ticker)"}
+{"start": 2644.75, "pos": 9, "before": "歡不能夠", "from": "知習", "to": "窒息", "after": "的東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「知習」為明顯誤聽，對照聽寫及上下文（黃金無法產生利益＝令人窒息）確認原音為「窒息」。"}
 {"start": 2709.58, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大開創優", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2725.06, "pos": 5, "before": "後最後祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2778.52, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "大大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}

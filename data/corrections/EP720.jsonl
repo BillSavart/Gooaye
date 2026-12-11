@@ -93,6 +93,8 @@
 {"start": 1253.84, "pos": 6, "before": "道像我一", "from": "陣子的", "to": "些那種", "after": "長輩", "source": "review", "note": "音檔確認：一些那種長輩"}
 {"start": 1284.66, "pos": 4, "before": "可是如果", "from": "記", "to": "寄", "after": "過來是什", "source": "review", "note": "同音誤辨"}
 {"start": 1302.06, "pos": 10, "before": "很高的權", "from": "利", "to": "力", "after": "", "source": "review", "note": "對應後句 clearance 權限"}
+{"start": 1307.88, "pos": 2, "before": "可是", "from": "必須得", "to": "比如", "after": "說那就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處語音為「可是…比如說那就是時代啦」，現行逐字稿「必須得說」為幻覺插入，非原音。"}
+{"start": 1307.88, "pos": 10, "before": "就是時代", "from": "", "to": "啦", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處語音為「可是…比如說那就是時代啦」，現行逐字稿「必須得說」為幻覺插入，非原音。"}
 {"start": 1337.18, "pos": 7, "before": "你就是要", "from": "作弊上管", "to": "坐壁上觀", "after": "", "source": "review", "note": "成語誤辨"}
 {"start": 1341.98, "pos": 6, "before": "節目畢竟", "from": "下", "to": "現在", "after": "是五六年", "source": "review", "note": "快速口語「現在」誤辨"}
 {"start": 1363.38, "pos": 4, "before": "你把可能", "from": "自然", "to": "資安", "after": "預算開上", "source": "review", "note": "資安同音誤辨"}
@@ -160,6 +162,7 @@
 {"start": 1992.74, "pos": 6, "before": "就是怕光", "from": "角", "to": "腳", "after": "的", "source": "review", "note": "俗語誤辨"}
 {"start": 2002.62, "pos": 3, "before": "都只聽", "from": "的", "to": "The ", "after": "Happ", "source": "review", "note": "音檔確認歌名"}
 {"start": 2004.9, "pos": 1, "before": "那", "from": "時候", "to": "首", "after": "是一個", "source": "review", "note": "音檔確認：那首是一個"}
+{"start": 2027.26, "pos": 2, "before": "這個", "from": "祁", "to": "齊", "after": "安是非常", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論小朋友玩具與idol，對照聽寫為「齊安」，現行逐字稿「祁安」為同音誤字。"}
 {"start": 2041.82, "pos": 3, "before": "可是終", "from": "於", "to": "有", "after": "一天你會", "source": "review", "note": "音檔確認：終有一天"}
 {"start": 2072.46, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好", "source": "review", "note": "主持人暱稱"}
 {"start": 2073.34, "pos": 4, "before": "第11次", "from": "流言不言", "to": "留言目前", "after": "的美股", "source": "review", "note": "同音誤辨"}
@@ -203,6 +206,7 @@
 {"start": 2393.18, "pos": 8, "before": "有沒有上", "from": "臺子公", "to": "台指空", "after": "單", "source": "review", "note": "技術分析與期貨用語"}
 {"start": 2398.8, "pos": 3, "before": "要去配", "from": "Long Show", "to": "Long-Short", "after": "", "source": "review", "note": "多空策略術語"}
 {"start": 2419.2, "pos": 3, "before": "會去上", "from": "臺之", "to": "台指", "after": "空", "source": "review", "note": "台指期放空"}
+{"start": 2421.54, "pos": 1, "before": "我", "from": "那", "to": "的媽的 ", "after": "4萬1 ", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「媽的」，對照聽寫與上下文口語風格一致"}
 {"start": 2436.72, "pos": 4, "before": "外資未平", "from": "常", "to": "倉", "after": "當避險看", "source": "review", "note": "期貨用語"}
 {"start": 2445.2, "pos": 3, "before": "其實很", "from": "懸", "to": "玄", "after": "在於說", "source": "review", "note": "同音誤辨"}
 {"start": 2452.0, "pos": 5, "before": "後都好像", "from": "賽友歧視", "to": "煞有其事", "after": "嘛", "source": "review", "note": "成語誤辨"}

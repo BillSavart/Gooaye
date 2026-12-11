@@ -4,7 +4,9 @@
 {"start": 25.92, "pos": 1, "before": "修", "from": "理", "to": "麗", "after": "可這罐A", "source": "qwen:qwen/qwen3.8-27b", "note": "修理可→修麗可"}
 {"start": 83.72, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "專屬的連", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 325.76, "pos": 7, "before": "我本來是", "from": "隻", "to": "只", "after": "想要自己", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 428.28, "pos": 7, "before": "實我知道", "from": "", "to": "爸", "after": "爸媽媽他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：「爸媽媽」應為「爸爸媽媽」"}
 {"start": 662.3, "pos": 13, "before": "文週像是", "from": "Hi-Test Coyote", "to": "Hiatus Kaiyote", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Hi-Test Coyote→Hiatus Kaiyote (proper_noun)"}
+{"start": 816.94, "pos": 0, "before": "", "from": "", "to": "但如果你今天是去選股票的、你是去選到一些櫃買股票的，或是一些，", "after": "甚至是中", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句去除多餘的"}
 {"start": 823.42, "pos": 2, "before": "你的", "from": "禁止", "to": "淨值", "after": "是持續的", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
 {"start": 951.95, "pos": 10, "before": "有一個回", "from": "答", "to": "檔", "after": "會殺到大", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1026.91, "pos": 13, "before": "rks跟", "from": "Corvo", "to": "Qorvo", "after": "去做合併", "source": "qwen:qwen/qwen3.8-27b", "note": "Corvo→Qorvo"}
@@ -21,10 +23,12 @@
 {"start": 1161.74, "pos": 5, "before": "是他合併", "from": "Covo", "to": "Qorvo", "after": "的時候由", "source": "qwen:qwen/qwen3.8-27b", "note": "Covo→Qorvo"}
 {"start": 1185.9, "pos": 5, "before": "是中國的", "from": "攝", "to": "射", "after": "頻廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1235.75, "pos": 8, "before": "當然這個", "from": "Antropic", "to": "Anthropic", "after": "的一個擴", "source": "qwen:qwen/qwen3.8-27b", "note": "Antropic→Anthropic"}
+{"start": 1341.23, "pos": 2, "before": "像空", "from": "袋", "to": "單的 hedging 啊", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「空袋」為聽錯，對照聽寫與上下文（避險操作）確認原音為「空單的 hedging」。"}
 {"start": 1371.85, "pos": 2, "before": "把它", "from": "入澳", "to": "rule out ", "after": "掉，", "source": "git:d43172a"}
 {"start": 1501.73, "pos": 5, "before": "下面一位", "from": "夢工", "to": "孟恭", "after": "我瞎工，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1569.38, "pos": 4, "before": "剛好選到", "from": "麥", "to": "邁", "after": "達特，", "source": "qwen:qwen/qwen3.8-27b", "note": "麥達特→邁達特"}
 {"start": 1578.58, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大解惑。", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 1585.0, "pos": 6, "before": "事業兩得", "from": "益", "to": "意", "after": "啦，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「兩得意」為固定成語，對照聽寫亦為「兩得意」，現行逐字稿誤聽為「得益」。"}
 {"start": 1644.32, "pos": 3, "before": "像什麼", "from": "Cross-Strike", "to": "CrowdStrike", "after": "之類的，", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 2091.72, "pos": 3, "before": "其他的", "from": "Eton", "to": "Eaton", "after": ",MU,", "source": "llm:qwen/qwen3.8-27b", "note": "Eton→Eaton (company)"}
 {"start": 2097.88, "pos": 6, "before": "股三成在", "from": "臺", "to": "台", "after": "積，臺達", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -45,6 +49,7 @@
 {"start": 2495.56, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2495.56, "pos": 4, "before": "癌大安，", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2509.06, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2539.44, "pos": 13, "before": "能會很感", "from": "激", "to": "謝它有", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "感激改感謝並補漏字"}
 {"start": 2706.86, "pos": 9, "before": "非常喜歡", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2771.37, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2984.43, "pos": 3, "before": "那請問", "from": "來", "to": "癌", "after": "大會怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

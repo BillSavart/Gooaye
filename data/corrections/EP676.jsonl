@@ -1,7 +1,13 @@
+{"start": 270.2, "pos": 22, "before": "哪裡有雷", "from": "J", "to": "，就", "after": "，但反正", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意不通需修正"}
+{"start": 470.52, "pos": 0, "before": "", "from": "蠻差", "to": "他長大", "after": "一點會發", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「蠻差一點」與上下文語意不通；對照聽寫為「他長大一點會發生什麼事情」，且後文接「像我兒子現在四五歲」正好銜接孩子成長話題。"}
+{"start": 470.52, "pos": 8, "before": "點會發生", "from": "這種", "to": "什麼", "after": "事情。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「蠻差一點」與上下文語意不通；對照聽寫為「他長大一點會發生什麼事情」，且後文接「像我兒子現在四五歲」正好銜接孩子成長話題。"}
+{"start": 509.8, "pos": 11, "before": "個地方有", "from": "承諾", "to": " commitment", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽寫為 commitment，上下文講租房/住宿不需長期承諾，原音應為英文詞。"}
+{"start": 934.3, "pos": 9, "before": "開始出現", "from": "VTIME", "to": "lead time", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談零組件缺貨與漲價，原音為 lead time（交期拉長），Whisper 誤聽為 VTIME。"}
 {"start": 1131.66, "pos": 3, "before": "或者說", "from": "晉緣店", "to": "京元電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "晉緣店→京元電"}
 {"start": 1241.78, "pos": 3, "before": "不管是", "from": "Encore", "to": "Amkor", "after": ",", "source": "git:d43172a"}
 {"start": 1242.76, "pos": 2, "before": "或是", "from": "濾", "to": "日月", "after": "光那樣的", "source": "review", "note": "tier1b: ASE Technology"}
 {"start": 1408.46, "pos": 8, "before": "像是一些", "from": "炎掉", "to": "研調", "after": "的單位，", "source": "qwen:qwen/qwen3.8-27b", "note": "一些炎掉→一些研調; 些炎掉→些研調; 炎掉→研調"}
+{"start": 1475.3, "pos": 5, "before": "後去模仿", "from": "Rios", "to": "Reels", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Meta的短影音產品為Reels，\"Rios\"為誤聽。"}
 {"start": 1921.19, "pos": 2, "before": "掛號", "from": "封", "to": "風", "after": "控回檔時", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 1921.19, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號風控回", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1928.19, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -14,4 +20,5 @@
 {"start": 2701.76, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號資訊來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2713.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號月格局", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2735.26, "pos": 4, "before": "我們不是", "from": "隻", "to": "只", "after": "去聊說成", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2775.34, "pos": 0, "before": "", "from": "沒", "to": "我們也", "after": "有注意到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補主詞且肯定否定相反"}
 {"start": 2877.36, "pos": 4, "before": "一堆還在", "from": "Block on", "to": "Backlog", "after": "上面，", "source": "llm:qwen/qwen3.8-27b", "note": "Block on→Backlog (term)"}

@@ -1,6 +1,7 @@
 {"start": 51.4, "pos": 5, "before": "超快充亮", "from": "眼", "to": "顏", "after": "乳防曬不", "source": "git:d43172a"}
 {"start": 58.08, "pos": 1, "before": "酒", "from": "破", "to": "粕", "after": "潔顏油超", "source": "git:d43172a"}
 {"start": 97.04, "pos": 12, "before": "的一位天", "from": "傳", "to": "賺", "after": "法師，之", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 221.56, "pos": 0, "before": "", "from": "殺", "to": "三", "after": "小，吃東", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「三小」是常見台語髒話用語，現行逐字稿誤聽為「殺小」。Breeze 的「傻小」亦為同音誤讀。"}
 {"start": 719.47, "pos": 18, "before": "資金是在", "from": "儲", "to": "處", "after": "置股裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 723.55, "pos": 11, "before": "20分鐘", "from": "儲", "to": "處", "after": "置股裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 945.29, "pos": 17, "before": "rio ", "from": "Sammotti", "to": "Amodei", "after": ",", "source": "review", "note": "tier1c: Dario Amodei"}
@@ -12,12 +13,14 @@
 {"start": 1239.64, "pos": 12, "before": "、廣達、", "from": "維", "to": "緯", "after": "穎，", "source": "qwen:qwen/qwen3.8-27b", "note": "維穎→緯穎"}
 {"start": 1270.62, "pos": 2, "before": "當然", "from": "彈", "to": "鉭", "after": "電，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈電→鉭電"}
 {"start": 1363.38, "pos": 4, "before": "因為它裡", "from": "麵", "to": "面", "after": "包的，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1370.56, "pos": 13, "before": "這麼高的", "from": "爬數", "to": "一個password", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「爬數」為明顯誤聽，對照聽寫為 password（密碼），符合語境。"}
 {"start": 1497.54, "pos": 11, "before": "家叫什麼", "from": "Teams", "to": "Atlassian", "after": ",", "source": "git:d43172a"}
 {"start": 1499.82, "pos": 2, "before": "其實", "from": "Teams", "to": "Atlassian", "after": "先跳上去", "source": "git:d43172a"}
 {"start": 1501.22, "pos": 0, "before": "", "from": "Alesian", "to": "Atlassian", "after": "他先跳上", "source": "git:d43172a"}
 {"start": 1519.14, "pos": 12, "before": "西都鎖住", "from": "儲", "to": "處", "after": "置股，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 1572.96, "pos": 0, "before": "", "from": "Cloudstrike", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudstrike→CrowdStrike"}
 {"start": 1647.94, "pos": 12, "before": "nAI跟", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1659.58, "pos": 3, "before": "本來是", "from": "Cbase", "to": "seat base", "after": "的計費方", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Cbase→seed base但BRZ亦錯"}
 {"start": 1763.72, "pos": 6, "before": "會發現說", "from": "編輯", "to": "邊際", "after": "效應遞減", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 1869.96, "pos": 9, "before": "的這些硬", "from": "件", "to": "體", "after": "有多強，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1887.3, "pos": 0, "before": "", "from": "Cloud", "to": "Claude", "after": "的模型，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
@@ -37,5 +40,8 @@
 {"start": 2567.38, "pos": 0, "before": "", "from": "春", "to": "村", "after": "田宣佈要", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 2679.42, "pos": 14, "before": "eff ", "from": "Poole", "to": "Pu", "after": "吧，", "source": "git:d43172a"}
 {"start": 2681.82, "pos": 1, "before": "郭", "from": "敏奇", "to": "明錤", "after": "，", "source": "git:d43172a"}
+{"start": 2778.28, "pos": 2, "before": "現在", "from": "哪一", "to": "台", "after": "大從疫情", "source": "dual_asr:breeze25+qwen4+pass2", "note": "哪一大→台大，正體用台"}
+{"start": 2778.28, "pos": 12, "before": "始聽節目", "from": "面", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "哪一大→台大，正體用台"}
 {"start": 2788.22, "pos": 4, "before": "想之前我", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2803.02, "pos": 8, "before": "買一個次", "from": "加", "to": "佳", "after": "的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「次加」為「次佳」（次好的）之誤聽，上下文在談論買設備等級，對照聽寫亦為「次佳」。"}
 {"start": 2875.73, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大的拖鞋", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}

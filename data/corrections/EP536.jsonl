@@ -42,6 +42,7 @@
 {"start": 2404.06, "pos": 9, "before": "羅績效大", "from": "報社", "to": "暴射", "after": "", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 / Gooaye slang"}
 {"start": 2482.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大我好癢", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2483.38, "pos": 2, "before": "各位", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2483.38, "pos": 0, "before": "", "from": "各位", "to": "", "after": "癌大你好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原正確問候而非刪除"}
 {"start": 2495.34, "pos": 5, "before": "說他有吃", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2499.02, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大開始", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2527.68, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

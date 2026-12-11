@@ -1,11 +1,36 @@
+{"start": 79.04, "pos": 9, "before": "專屬獎品", "from": "", "to": "碼", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「碼」字，與福利碼對應"}
+{"start": 80.36, "pos": 56, "before": "，我挺你", "from": "有效", "to": "。有需要", "after": "的朋友們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "有效→有需要加句讀"}
+{"start": 105.62, "pos": 12, "before": "上次去看", "from": "COPLAY", "to": "Coldplay的時候", "after": "好很多。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "COPLAY→Coldplay"}
+{"start": 358.15, "pos": 34, "before": "own ", "from": "to", "to": "in", "after": " the", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與後文可確認原音為 'down in the ocean with you'；現行稿的 'to the ocean' 及多出的 'down down d"}
+{"start": 358.15, "pos": 46, "before": "cean", "from": ", down down down", "to": "", "after": " wit", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與後文可確認原音為 'down in the ocean with you'；現行稿的 'to the ocean' 及多出的 'down down d"}
+{"start": 365.37, "pos": 41, "before": "的，因為", "from": "我還有", "to": "後來問我", "after": "朋友，朋", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ誤聽，原句已通順"}
+{"start": 443.85, "pos": 42, "before": "較對像是", "from": "COPLAY", "to": "Coldplay", "after": "嘛，一樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已用 COPLAY 但正確拼法為 Coldplay，對照聽寫亦確認"}
+{"start": 486.35, "pos": 37, "before": "很難聽，", "from": "人家", "to": "可是他", "after": "唱得越唱", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「可是他唱得越唱越好聽」，語意才通順"}
 {"start": 528.47, "pos": 41, "before": "ran,", "from": "Terra", "to": "Taylor", "after": " Swi", "source": "review", "note": "tier1a: Taylor Swift"}
 {"start": 528.47, "pos": 69, "before": "的好朋友", "from": "Terra", "to": "Taylor", "after": " Swi", "source": "review", "note": "tier1a: Taylor Swift"}
 {"start": 546.33, "pos": 55, "before": "坡的那個", "from": "Manskin", "to": "Måneskin", "after": "喔，所以", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 546.33, "pos": 79, "before": "，就如果", "from": "Manskin", "to": "Måneskin", "after": "有到你的", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 559.96, "pos": 81, "before": "什麼的，", "from": "Manskin", "to": "Måneskin", "after": "他們一定", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 636.65, "pos": 181, "before": "，那個對", "from": "賬", "to": "帳", "after": "單怎麼樣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 636.65, "pos": 156, "before": "子，然後", "from": "", "to": "就是那種財經台平常不會這樣子然後", "after": "搞得很像", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「很像古崖」與「搞得很像」之間有「就是那種財經臺平常不會這樣子」，現行逐字稿漏接。但因時間戳跨度大，此筆不列入。"}
+{"start": 696.2, "pos": 86, "before": "樣，所以", "from": "對，就是大表", "to": "大家不要", "after": "覺得這是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大表」顯然是「大家」「大不了」的誤辨，語意完全不通。"}
+{"start": 696.2, "pos": 97, "before": "是什麼大", "from": "表", "to": "不了", "after": "的事情，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大表」顯然是「大家」「大不了」的誤辨，語意完全不通。"}
 {"start": 726.2, "pos": 144, "before": "看到什麼", "from": "古埃", "to": "股癌", "after": "某一集的", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 773.28, "pos": 19, "before": "去糾結，", "from": "絕對是", "to": "舉例來", "after": "說像今天", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「絕對是說」與「今天」均為誤辨，對照聽寫為「舉例來說像之前」。"}
+{"start": 773.28, "pos": 24, "before": "例來說像", "from": "今天", "to": "之前", "after": "有人幫我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「絕對是說」與「今天」均為誤辨，對照聽寫為「舉例來說像之前」。"}
+{"start": 845.98, "pos": 31, "before": "麼多個分", "from": "項", "to": "享", "after": "，那裡面", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「分享」，指社群上的分享文，非「分項」。"}
+{"start": 845.98, "pos": 86, "before": "了，所以", "from": "這樣", "to": "盡量", "after": "還是要以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「盡量」，語意更合理。"}
+{"start": 845.98, "pos": 98, "before": "本體為主", "from": "啦", "to": "", "after": "，所以像", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「盡量」，語意更合理。"}
+{"start": 845.98, "pos": 226, "before": "有些聽眾", "from": "人", "to": "也有", "after": "跟我講這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行稿「我就直接順手回答，所以這邊也稍微交代一下啦」為幻覺重複（前文已出現過），對照聽寫還原為正確語句。"}
+{"start": 845.98, "pos": 245, "before": "微在節目", "from": "中，然後我就直接順手回答，所以這邊也稍微交代", "to": "的開頭也跟大家說明", "after": "一下啦，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行稿「我就直接順手回答，所以這邊也稍微交代一下啦」為幻覺重複（前文已出現過），對照聽寫還原為正確語句。"}
+{"start": 845.98, "pos": 256, "before": "說明一下", "from": "啦", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行稿「我就直接順手回答，所以這邊也稍微交代一下啦」為幻覺重複（前文已出現過），對照聽寫還原為正確語句。"}
+{"start": 935.54, "pos": 198, "before": "區的一個", "from": "Sales Network,", "to": "sales deck，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「sales deck」（業務簡報），非「Sales Network」。"}
+{"start": 935.54, "pos": 18, "before": "年有蠻多", "from": "尊", "to": "整", "after": "潔的計畫", "source": "dual_asr:breeze25+qwen4+pass2", "note": "尊潔確為錯誤，改整潔"}
+{"start": 995.54, "pos": 0, "before": "", "from": "那需要", "to": "所以有注意到", "after": "這樣一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿「那需要」明顯漏聽，對照聽寫還原為「所以有注意到」。"}
+{"start": 995.54, "pos": 12, "before": "一個趨勢", "from": "啊", "to": "就是說", "after": "，就是說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿「那需要」明顯漏聽，對照聽寫還原為「所以有注意到」。"}
 {"start": 1174.92, "pos": 3, "before": "就像是", "from": "蕭", "to": "像", "after": "歐巴馬開", "source": "llm:qwen/qwen3.8-27b", "note": "蕭歐巴馬→像歐巴馬 (proper_noun)"}
+{"start": 1204.92, "pos": 41, "before": "能夠說奧", "from": "布", "to": "步", "after": "啦，反正", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「奧步」為商業競爭中不正當手段的常用詞，對照聽寫亦確認發音為 ào bù。"}
+{"start": 1234.0, "pos": 53, "before": "一個雲端", "from": "拖", "to": "託", "after": "管啦，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「雲端託管」為正確用法，「拖管」為同音錯字。"}
 {"start": 1263.84, "pos": 0, "before": "", "from": "那這樣一來呢，就是如果今天我在我的節目裡面放入廣告的話，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1635.36, "pos": 8, "before": "接下來的", "from": "揮打", "to": "輝達", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1668.14, "pos": 4, "before": "就是假設", "from": "揮打", "to": "輝達", "after": "這個Ob", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -15,6 +40,7 @@
 {"start": 1828.99, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大散播幸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1967.38, "pos": 3, "before": "然後跟", "from": "雅德克", "to": "亞德客", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "雅德克→亞德客"}
 {"start": 2005.48, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "我子宮，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2024.42, "pos": 11, "before": "也都是要", "from": "交", "to": "叫", "after": "店員把卡", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「交店員」語意不通，上下文為請店員拿卡，應為「叫店員」。對照聽寫亦為「叫」。"}
 {"start": 2031.6, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我知道", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2037.78, "pos": 5, "before": "是去準備", "from": "演藝獸", "to": "研究所", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "演藝獸→研究所 (term)"}
 {"start": 2098.38, "pos": 6, "before": "要去準備", "from": "演藝獸", "to": "研究所", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "演藝獸→研究所 (term)"}
@@ -27,3 +53,4 @@
 {"start": 2857.36, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大一家大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2867.69, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安不知", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2876.55, "pos": 11, "before": "的朋友借", "from": "掛", "to": "括", "after": "號騙了一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3053.84, "pos": 1, "before": "那", "from": "時候", "to": "為什麼", "after": "你不去找", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「你真的要借錢…你今天敢去借錢…然後你真的有心要還的話，那為什麼你不去找銀行借錢」，語意連貫；對照聽寫亦為「那為什麼」。"}

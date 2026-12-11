@@ -1,11 +1,17 @@
+{"start": 66.46, "pos": 6, "before": "股票也不", "from": "用", "to": "要忘了", "after": "投資自己", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿語意相反（「不用」≠「不要忘了」），對照聽寫明確為「也不要忘了投資自己的健康」，且前後文語境為鼓勵投資人兼顧健康。"}
 {"start": 106.0, "pos": 23, "before": "他以前是", "from": "Huish", "to": "Twitch", "after": "的創辦人", "source": "git:d43172a"}
+{"start": 142.98, "pos": 7, "before": "公開的遊", "from": "玩活動", "to": "戲", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在談論遊戲公司（蕭南資本投資標的），對照聽寫為「一個未公開的遊戲獲得巨大的成功在海外」，Whisper 誤將「遊戲」聽成「遊玩活動」。"}
 {"start": 144.36, "pos": 23, "before": "的遊戲，", "from": "Rubenite", "to": "Rubinite", "after": "。", "source": "git:d43172a"}
 {"start": 194.0, "pos": 5, "before": "以其實在", "from": "刺激", "to": "次級", "after": "市場裡面", "source": "git:d43172a"}
 {"start": 217.96, "pos": 8, "before": "為我們在", "from": "刺激", "to": "次級", "after": "市場已經", "source": "git:d43172a"}
 {"start": 254.13, "pos": 13, "before": "跟本來在", "from": "刺激", "to": "次級", "after": "市場做的", "source": "git:d43172a"}
 {"start": 413.31, "pos": 2, "before": "這個", "from": "Suspocalypse", "to": "SaaSpocalypse", "after": "", "source": "git:d43172a"}
+{"start": 671.08, "pos": 5, "before": "以像我們", "from": "向來", "to": "蕭南", "after": "資本在做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "笑談非正名，應為蕭南"}
 {"start": 701.4, "pos": 17, "before": "，像是赤", "from": "足", "to": "燭", "after": "", "source": "git:d43172a"}
 {"start": 916.0, "pos": 15, "before": "生的那個", "from": "腸胃", "to": "長尾", "after": "就是非常", "source": "git:d43172a"}
+{"start": 1005.18, "pos": 36, "before": "前是講說", "from": "Anchor", "to": "Ankle", "after": " Bit", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文為 Broadcom CEO Hock Tan 經典語錄「ankle biters」，指咬腳踝的小嘍囉。"}
+{"start": 1011.72, "pos": 1, "before": "就", "from": "是", "to": "", "after": "你們這些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與後文[1013.84]「角角」均確認原音為「咬我的腳」，非「搖滾」。"}
+{"start": 1011.72, "pos": 13, "before": "後面那邊", "from": "搖滾", "to": "咬我的腳", "after": "的那種", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與後文[1013.84]「角角」均確認原音為「咬我的腳」，非「搖滾」。"}
 {"start": 1060.14, "pos": 47, "before": "c，因為", "from": "Ionwood", "to": "Ironwood", "after": "一堆是S", "source": "qwen:qwen/qwen3.8-27b", "note": "Ionwood→Ironwood"}
 {"start": 1113.14, "pos": 5, "before": "軟明年的", "from": "KPAC", "to": "CapEx", "after": "就會開很", "source": "git:d43172a"}
 {"start": 1255.18, "pos": 0, "before": "", "from": "Acid", "to": "ASIC ", "after": "晶片的強", "source": "git:d43172a"}
@@ -13,10 +19,15 @@
 {"start": 1363.25, "pos": 1, "before": "像", "from": "Vidya", "to": "NVIDIA", "after": "前陣子不", "source": "qwen:qwen/qwen3.8-27b", "note": "Vidya→NVIDIA"}
 {"start": 1439.3, "pos": 30, "before": "到那個.", "from": "com", "to": "Broadcom ", "after": "的股價沒", "source": "git:d43172a"}
 {"start": 1745.14, "pos": 0, "before": "", "from": "Pantheon", "to": "Palantir", "after": "或是", "source": "git:d43172a"}
+{"start": 1873.86, "pos": 0, "before": "", "from": "那", "to": "好大概這樣", "after": "稍微跟大", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「好大概這樣」與「現在」，對照聽寫可確認原音。"}
+{"start": 1873.86, "pos": 16, "before": "一下自己", "from": "家的", "to": "現在", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「好大概這樣」與「現在」，對照聽寫可確認原音。"}
 {"start": 1878.04, "pos": 8, "before": "傑軒，孟", "from": "宮", "to": "恭", "after": "Chik", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 1882.62, "pos": 3, "before": "感謝孟", "from": "宮", "to": "恭", "after": "提供這麼", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
+{"start": 1929.07, "pos": 41, "before": "我在美國", "from": "Albago", "to": "Avago", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Broadcom 前身公司名 Avago，兩邊聽寫一致。"}
 {"start": 2085.9, "pos": 33, "before": "跌破四萬", "from": "航", "to": "喊", "after": "空的開課", "source": "git:d43172a"}
 {"start": 2154.8, "pos": 9, "before": "些產業的", "from": "Age", "to": "Edge", "after": "，像那個", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 2173.22, "pos": 4, "before": "你在那種", "from": "Fresh", "to": "Threads", "after": "上面或是", "source": "qwen:qwen/qwen3.8-27b", "note": "Fresh→Threads"}
 {"start": 2377.02, "pos": 13, "before": "不是說為", "from": "瞭", "to": "了", "after": "解這件事", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2399.47, "pos": 2, "before": "就是", "from": "", "to": "我", "after": "兒子在路", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我兒子」，現行漏掉「兒」字。"}
+{"start": 2404.33, "pos": 25, "before": "不然我們", "from": "消息", "to": "下去", "after": "接爸爸，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「消息」明顯聽錯，前後文與對照均為「下去接爸爸」。"}
 {"start": 2911.28, "pos": 11, "before": "口祝福，", "from": "決絕期", "to": "九月七", "after": "號生日的", "source": "llm:qwen/qwen3.8-27b", "note": "決絕期號→九月七號 (number)"}

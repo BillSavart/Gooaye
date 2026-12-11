@@ -1,17 +1,24 @@
 {"start": 0.02, "pos": 29, "before": "家用體脂", "from": "劑", "to": "計", "after": "贊助。", "source": "llm:qwen/qwen3.8-27b", "note": "體脂劑→體脂計 (term)"}
 {"start": 5.0, "pos": 7, "before": "整天在算", "from": "KEGGER", "to": "CAGR", "after": "、算負利", "source": "qwen:qwen/qwen3.8-27b", "note": "KEGGER→CAGR"}
 {"start": 56.66, "pos": 6, "before": "換個小腳", "from": "筒", "to": "桶", "after": "，運動後", "source": "llm:qwen/qwen3.8-27b", "note": "小腳筒→小腳桶 (term)"}
+{"start": 91.36, "pos": 3, "before": "所以有", "from": "在", "to": "朝一日", "after": "如果可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有在」語句不通，對照聽寫為「有朝一日」，漏聽了「朝」。"}
+{"start": 625.14, "pos": 12, "before": "記憶應該", "from": "是啊", "to": "還OK", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「還OK」，語意上三四歲後的記憶『還OK』比『是啊』更合理且符合口語習慣。"}
 {"start": 888.85, "pos": 6, "before": "去看一下", "from": "Clana", "to": "Klarna", "after": "的股價，", "source": "qwen:qwen/qwen3.8-27b", "note": "Clana→Klarna"}
 {"start": 890.55, "pos": 5, "before": "如果說像", "from": "Clana", "to": "Klarna", "after": "講的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Clana→Klarna"}
 {"start": 907.07, "pos": 6, "before": "能是因為", "from": "Clana", "to": "Klarna", "after": "他本身的", "source": "qwen:qwen/qwen3.8-27b", "note": "Clana→Klarna"}
 {"start": 1185.31, "pos": 1, "before": "像", "from": "Cross-Strike", "to": "CrowdStrike", "after": "我覺得也", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1186.93, "pos": 2, "before": "因為", "from": "Cross-Strike", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1237.45, "pos": 3, "before": "就像是", "from": "CrossRide", "to": "CrowdStrike", "after": "或是Pa", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 1252.31, "pos": 8, "before": "花錢找別", "from": "的", "to": "人", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「找別人」，與上下文語意一致（花錢找別人做）。"}
 {"start": 1267.45, "pos": 1, "before": "以", "from": "CrossRide", "to": "CrowdStrike", "after": "來說我是", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1346.61, "pos": 7, "before": "可能像是", "from": "CrossStrike", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 1562.17, "pos": 0, "before": "", "from": "我覺得他", "to": "就像", "after": "說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「就像說」，與前後文語意一致；「他說」明顯誤聽。"}
+{"start": 1842.57, "pos": 0, "before": "", "from": "他", "to": "之前", "after": "在吹MC", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「之前在吹 mcp」，現行逐字稿漏掉「之前」。"}
 {"start": 2056.75, "pos": 2, "before": "但聽", "from": "古來", "to": "股癌", "after": "多年，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2227.08, "pos": 5, "before": "我的老婆", "from": "EC", "to": "easy", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「EC」為語音辨識錯誤，對照聽寫明確為「easy」，應為人名"}
 {"start": 2345.5, "pos": 0, "before": "", "from": "福利聯", "to": "芙莉蓮", "after": "辦的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 2578.51, "pos": 2, "before": "就是", "from": "每", "to": "美", "after": "股我是像", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2678.11, "pos": 0, "before": "", "from": "那希望你們全家全家健康平安，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2713.25, "pos": 4, "before": "我在那個", "from": "骨牌", "to": "股癌", "after": "這邊有聽", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2883.5, "pos": 3, "before": "好喜歡", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 3042.0, "pos": 1, "before": "就", "from": "剛好", "to": "他媽的，幹我", "after": "屁事，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「就他媽的幹我屁事」，現行稿漏掉髒話且「剛好」為誤聽。"}

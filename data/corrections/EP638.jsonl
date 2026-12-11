@@ -12,8 +12,13 @@
 {"start": 973.94, "pos": 8, "before": "22的烏", "from": "鴉", "to": "俄", "after": "戰爭，那", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 983.14, "pos": 13, "before": "是因為烏", "from": "鴉", "to": "俄", "after": "戰爭還是", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1060.55, "pos": 15, "before": "是會在報", "from": "道", "to": "導", "after": "雜誌上面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1143.49, "pos": 16, "before": "然後大家", "from": "，不然", "to": "包含", "after": "說什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「包含」，語意更通順"}
+{"start": 1176.39, "pos": 30, "before": "啊，那他", "from": "家", "to": "現在", "after": "最新要拿", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「他家」明顯為誤聽，對照聽寫為「他現在」，語意與上下文均吻合。"}
+{"start": 1265.13, "pos": 45, "before": "不下去就", "from": "談", "to": "彈", "after": "嘛，很多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為跌深反彈，應為「彈」非「談」"}
+{"start": 1271.49, "pos": 29, "before": "票他媽跌", "from": "要", "to": "到", "after": "爛掉，突", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫一致為「跌到爛掉」"}
 {"start": 1372.84, "pos": 10, "before": "反正就是", "from": "Cloud", "to": "Claude", "after": " Cod", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 1439.68, "pos": 59, "before": "有的一個", "from": "表弟", "to": "標的", "after": "，已經持", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 1552.84, "pos": 0, "before": "", "from": "有溢", "to": "最有議", "after": "價權的東", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字「最」"}
 {"start": 1640.94, "pos": 0, "before": "", "from": "Crowstrike", "to": "CrowdStrike", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
 {"start": 1641.44, "pos": 0, "before": "", "from": "Crowstrike", "to": "CrowdStrike", "after": "他的很多", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
 {"start": 1646.0, "pos": 23, "before": "會掛一個", "from": "Crowstrike", "to": "CrowdStrike", "after": "的app", "source": "qwen:qwen/qwen3.8-27b", "note": "Crowstrike→CrowdStrike"}
@@ -24,7 +29,9 @@
 {"start": 2135.36, "pos": 1, "before": "幸", "from": "挨", "to": "癌", "after": "大跟我一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2195.66, "pos": 7, "before": "是不知道", "from": "SRLAB", "to": "ALAB", "after": "在跌什麼", "source": "llm:qwen/qwen3.8-27b", "note": "SRLAB→ALAB (company)"}
 {"start": 2224.3, "pos": 15, "before": "去暗示說", "from": "SRLAB", "to": "ALAB", "after": "一定會噴", "source": "llm:qwen/qwen3.8-27b", "note": "SRLAB→ALAB (company)"}
+{"start": 2324.99, "pos": 28, "before": "敗的東西", "from": "", "to": "，有時候會有成功的東西", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「失敗的東西」後有「有时候会有成功的东西」一句，現行逐字稿漏掉。但因無法確定漏句的精確時間戳，此筆建議人工確認。"}
 {"start": 2361.33, "pos": 12, "before": "覺得說像", "from": "Pentier", "to": "Palantir", "after": "，現在大", "source": "qwen:qwen/qwen3.8-27b", "note": "Pentier→Palantir; 像Pentier→像Palantir"}
+{"start": 2361.33, "pos": 36, "before": "不好的標", "from": "題", "to": "的", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文均在討論投資「標的」，前文亦用「單一標的」，「標題」為同音誤聽。"}
 {"start": 2382.47, "pos": 22, "before": "eap ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 2387.41, "pos": 10, "before": "eap ", "from": "Code", "to": "Call", "after": "全部變歸", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 2439.8, "pos": 3, "before": "彭爾，", "from": "懵公", "to": "孟恭", "after": "你好，我", "source": "qwen:qwen/qwen3.8-27b", "note": "懵公→孟恭"}
@@ -37,6 +44,8 @@
 {"start": 2509.77, "pos": 40, "before": "這麼重，", "from": "掛", "to": "括", "after": "號7成", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2515.83, "pos": 13, "before": "該聽夢裡", "from": "蒙宮", "to": "孟恭", "after": "的建議嗎", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙宮→孟恭"}
 {"start": 2540.95, "pos": 2, "before": "那以", "from": "連", "to": "聯", "after": "電來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
+{"start": 2565.89, "pos": 22, "before": "我反而錯", "from": "對", "to": "了", "after": "，因為反", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「錯對」→「錯了」（語音真相）；「景氣選擇」→「景氣循環股」（上下文為投資標的分類，且後文談聯電是否會噴，符合景氣循環股語境）"}
+{"start": 2565.89, "pos": 33, "before": "這個景氣", "from": "選擇", "to": "循環股", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「錯對」→「錯了」（語音真相）；「景氣選擇」→「景氣循環股」（上下文為投資標的分類，且後文談聯電是否會噴，符合景氣循環股語境）"}
 {"start": 2570.81, "pos": 3, "before": "說不定", "from": "連", "to": "聯", "after": "電後面就", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 2601.37, "pos": 14, "before": "跟大家講", "from": "連", "to": "聯", "after": "電也被笑", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 2601.37, "pos": 33, "before": "年報酬，", "from": "連", "to": "聯", "after": "電是跑硬", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
@@ -50,3 +59,6 @@
 {"start": 2778.38, "pos": 3, "before": "那聽到", "from": "挨", "to": "癌", "after": "大從孟恭", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2796.4, "pos": 4, "before": "那最後祝", "from": "挨", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2838.4, "pos": 28, "before": "麼不買海", "from": "域", "to": "運", "after": "，你為什", "source": "llm:qwen/qwen3.8-27b", "note": "海域→海運 (company)"}
+{"start": 2899.06, "pos": 0, "before": "", "from": "老爸", "to": "沒辦法", "after": "真的把你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確顯示此處為「沒辦法真的幫你帶來 alpha」，現行逐字稿誤將前句尾與本句合併且遺漏關鍵否定詞。"}
+{"start": 2899.06, "pos": 5, "before": "辦法真的", "from": "把", "to": "幫", "after": "你帶來A", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確顯示此處為「沒辦法真的幫你帶來 alpha」，現行逐字稿誤將前句尾與本句合併且遺漏關鍵否定詞。"}
+{"start": 2899.06, "pos": 9, "before": "幫你帶來", "from": "", "to": " ", "after": "Alph", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確顯示此處為「沒辦法真的幫你帶來 alpha」，現行逐字稿誤將前句尾與本句合併且遺漏關鍵否定詞。"}

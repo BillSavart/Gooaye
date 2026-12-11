@@ -3,6 +3,9 @@
 {"start": 31.12, "pos": 11, "before": "就都是用", "from": "Sally", "to": "Saily", "after": "，出發前", "source": "git:d43172a"}
 {"start": 38.38, "pos": 5, "before": "外他們的", "from": "Sally", "to": "Saily", "after": "超級方案", "source": "git:d43172a"}
 {"start": 57.44, "pos": 4, "before": "現在下載", "from": "Sally", "to": "Saily", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 268.42, "pos": 8, "before": "實在各位", "from": "", "to": "當爸爸的環境裡面，這個", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原截斷句並銜接後文"}
+{"start": 298.42, "pos": 14, "before": "，過什麼", "from": "都", "to": "有的", "after": "沒有的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「過什麼有的沒有的」，現行逐字稿語序相反，屬明顯听錯"}
+{"start": 529.1, "pos": 12, "before": "他吐說你", "from": "要不要拿", "to": "他媽的哪", "after": "個小朋友", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「你要不要拿個」語意不通，對照聽寫為「你他媽的哪個」，配合上下文（心中想吐但沒說出口）更合理。"}
 {"start": 761.4, "pos": 6, "before": "出狀況塞", "from": "臺紙", "to": "台指", "after": "塞臺積，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 761.4, "pos": 9, "before": "塞台指塞", "from": "臺", "to": "台", "after": "積，就是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 780.62, "pos": 19, "before": "麼高通瑞", "from": "譽", "to": "昱", "after": "還是說什", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞譽→瑞昱"}
@@ -12,19 +15,34 @@
 {"start": 1069.4, "pos": 4, "before": "那不管是", "from": "Pantier", "to": "Palantir", "after": "在開了財", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantier→Palantir"}
 {"start": 1094.86, "pos": 28, "before": "們也算是", "from": "犯", "to": "泛", "after": "軟體股了", "source": "qwen:qwen/qwen3.8-27b", "note": "犯軟體股→泛軟體股"}
 {"start": 1205.02, "pos": 45, "before": "什麼矽晶", "from": "園", "to": "圓", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "矽晶園→矽晶圓"}
+{"start": 1221.56, "pos": 27, "before": "都是要補", "from": "疊啦", "to": "跌", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "股市用語「補跌」，非「補疊」；對照聽寫亦為補跌。"}
+{"start": 1227.58, "pos": 12, "before": "微的回歸", "from": "瓶頸", "to": "平靜", "after": "嘛至少蠻", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為市場回歸平靜，非「瓶頸」；對照聽寫亦為平靜。"}
 {"start": 1256.32, "pos": 23, "before": "料像這個", "from": "零化銀", "to": "磷化銦", "after": "的材料我", "source": "git:d43172a"}
 {"start": 1256.32, "pos": 34, "before": "們知道說", "from": "零化銀", "to": "磷化銦", "after": "基板之下", "source": "git:d43172a"}
 {"start": 1290.8, "pos": 13, "before": "我們也是", "from": "隻", "to": "只", "after": "會跟大家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1316.32, "pos": 8, "before": "拉好幾根", "from": "掌鈴", "to": "漲停", "after": "接著直接", "source": "dual_asr:breeze25+qwen4+pass2", "note": "股市術語「漲停」被誤聽為「掌鈴」，上下文與對照聽寫均確認為漲停。"}
+{"start": 1316.32, "pos": 0, "before": "", "from": "剛剛", "to": "短短", "after": "幾天拉好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「短短幾天」，語意更合理（短時間內連拉漲停），但兩者音近，信心中等。"}
 {"start": 1456.88, "pos": 6, "before": "是晶圓或", "from": "宅版", "to": "載板", "after": "裡面的那", "source": "qwen:qwen/qwen3.8-27b", "note": "宅版→載板"}
 {"start": 1520.16, "pos": 0, "before": "", "from": "PowerX", "to": "Power Rack", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "PowerX→Power Rack (term)"}
+{"start": 1520.16, "pos": 0, "before": "", "from": "Power Rack", "to": "power rail", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為電源解決方案（power shelf / power rail），Breeze 聽寫亦指向 power rail，非 power rack。"}
 {"start": 1526.32, "pos": 14, "before": "或者像是", "from": "BVU", "to": "BBU", "after": "", "source": "git:d43172a"}
+{"start": 1751.54, "pos": 0, "before": "", "from": "拿", "to": "", "after": "去攻新高", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字，原音應為「去攻新高」"}
 {"start": 1799.98, "pos": 10, "before": "性的改變", "from": "夢工", "to": "孟恭", "after": "都怎麼調", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1819.2, "pos": 12, "before": "去看他的", "from": "adaptive", "to": "aiDAPTIV+", "after": "其實我是", "source": "llm:qwen/qwen3.8-27b", "note": "adaptive→aiDAPTIV+ (term)"}
 {"start": 1910.26, "pos": 7, "before": "強的什麼", "from": "細菁", "to": "矽晶", "after": "圓嘛沖嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "細菁圓→矽晶圓"}
+{"start": 1944.0, "pos": 14, "before": " to ", "from": "start", "to": "stop", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在談全買科技股的風險與何時該停，語意為 when to stop；對照聽寫亦確認。Whisper 誤聽 start/stop。"}
 {"start": 2085.46, "pos": 10, "before": "過去炒的", "from": "CPU", "to": "CPO", "after": "後來發現", "source": "git:d43172a"}
 {"start": 2085.46, "pos": 31, "before": "需要一些", "from": "Parkable", "to": "Pluggable", "after": "的東西", "source": "git:d43172a"}
 {"start": 2125.74, "pos": 0, "before": "", "from": "Vixel", "to": "VCSEL", "after": "去做堆疊", "source": "git:d43172a"}
+{"start": 2224.1, "pos": 33, "before": "被講就是", "from": "", "to": "可能摸", "after": "摸鼻子手", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文一致，原意為「被念就摸摸鼻子走掉」"}
+{"start": 2224.1, "pos": 39, "before": "摸摸鼻子", "from": "手吊子", "to": "走掉之類", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文一致，原意為「被念就摸摸鼻子走掉」"}
 {"start": 2284.15, "pos": 13, "before": "種可能買", "from": "臺", "to": "台", "after": "積的他五", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2292.43, "pos": 3, "before": "這個買", "from": "臺", "to": "台", "after": "積就覺得", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2388.57, "pos": 0, "before": "", "from": "", "to": "baby chica ", "after": "林北真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽baby chica"}
 {"start": 2415.99, "pos": 13, "before": "怎麼知道", "from": "善", "to": "散", "after": "熱要挑這", "source": "qwen:qwen/qwen3.8-27b", "note": "善熱→散熱"}
 {"start": 2420.99, "pos": 0, "before": "", "from": "建設", "to": "健策", "after": "是一個", "source": "git:d43172a"}
+{"start": 2424.81, "pos": 0, "before": "", "from": "MCL", "to": "MLCC", "after": "被人家放", "source": "dual_asr:breeze25+qwen4+pass2", "note": "MCL非正確縮寫，上下文為被動元件/功率元件族群，應為MLCC；「講價就下」語意不通，對照聽寫顯示原音為「降價結果殺一萬塊」。"}
+{"start": 2424.81, "pos": 30, "before": "過利空說", "from": "MV要講價就下1", "to": "MLCC要降價結果殺一", "after": "萬塊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "MCL非正確縮寫，上下文為被動元件/功率元件族群，應為MLCC；「講價就下」語意不通，對照聽寫顯示原音為「降價結果殺一萬塊」。"}
+{"start": 2486.59, "pos": 28, "before": "孩子呱呱", "from": "最低", "to": "墜地", "after": "的抱在手", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「呱呱墜地」為出生之固定成語，語音與上下文均確認。"}
+{"start": 2994.79, "pos": 1, "before": "大", "from": "樓", "to": "頭", "after": "貼真的有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大頭貼」（個人頭像照片）被誤聽為「大樓貼」，對照聽寫與後文皆為「大頭貼」。"}
+{"start": 2994.79, "pos": 10, "before": "夠怪他大", "from": "樓", "to": "頭", "after": "貼是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大頭貼」（個人頭像照片）被誤聽為「大樓貼」，對照聽寫與後文皆為「大頭貼」。"}

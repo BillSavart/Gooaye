@@ -1,3 +1,4 @@
+{"start": 163.6, "pos": 115, "before": "是一定會", "from": "落", "to": "烙", "after": "賽。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「烙賽」為網路常用語（台語國音譯字），對照聽寫亦標記為「烙賽」，現行逐字稿「落賽」為同音誤字。"}
 {"start": 177.0, "pos": 53, "before": "遊，那種", "from": "泥雞", "to": "妮姬", "after": "，每次要", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}
 {"start": 565.23, "pos": 4, "before": "那最近在", "from": "Fres", "to": "Threads", "after": "上面，", "source": "qwen:qwen/qwen3.8-27b", "note": "Fres→Threads"}
 {"start": 1184.75, "pos": 9, "before": "講說什麼", "from": "稀", "to": "洗", "after": "產地嗎，", "source": "llm:qwen/qwen3.8-27b", "note": "稀產地→洗產地 (term)"}
@@ -5,9 +6,12 @@
 {"start": 1425.07, "pos": 4, "before": "像是可能", "from": "BRACOM", "to": "Broadcom", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1429.85, "pos": 5, "before": "後或者說", "from": "SAMTECH", "to": "Semtech", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SAMTECH→Semtech"}
 {"start": 1431.37, "pos": 0, "before": "", "from": "LUMENTON", "to": "Lumentum", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "LUMENTON→Lumentum"}
+{"start": 1585.88, "pos": 10, "before": "系相關的", "from": "國家", "to": "廠商一定注意到", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽且刪誤插"}
+{"start": 1631.84, "pos": 1, "before": "就", "from": "覺得", "to": "舉例來", "after": "說像現在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「就舉例來說」，上下文是在舉例說明VR遞延等情況，「就覺得說」語意不通且與前後文不符。"}
 {"start": 1730.2, "pos": 9, "before": "下面的達", "from": "法", "to": "發", "after": "，", "source": "git:d43172a"}
 {"start": 1812.16, "pos": 15, "before": "戳出一臺", "from": "EUVZ", "to": "EUV", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EUVZ→EUV (term)"}
 {"start": 1882.52, "pos": 7, "before": "海外也有", "from": "炎掉", "to": "研調", "after": "發，", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
+{"start": 2099.04, "pos": 1, "before": "疊", "from": "窗", "to": "床", "after": "架屋去槓", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「疊床架屋」誤聽為「疊窗架屋」。Breeze 同樣輸出「疊窗架屋」屬同音誤判，但正確成語為「疊床架屋」（比喻層層堆疊、重複繁複）。"}
 {"start": 2194.4, "pos": 12, "before": "要好好的", "from": "優好", "to": "有孝", "after": "你的爸爸", "source": "git:d43172a"}
 {"start": 2197.66, "pos": 3, "before": "那這個", "from": "優好", "to": "有孝", "after": "，", "source": "git:d43172a"}
 {"start": 2266.12, "pos": 9, "before": "給你什麼", "from": "P1", "to": "P/E", "after": "成數，", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
@@ -15,3 +19,5 @@
 {"start": 2734.74, "pos": 7, "before": "然就是像", "from": "菇皮", "to": "孤僻", "after": "的老闆，", "source": "git:d43172a"}
 {"start": 2736.22, "pos": 4, "before": "送我一袋", "from": "菇皮", "to": "孤僻", "after": "，", "source": "git:d43172a"}
 {"start": 2736.96, "pos": 8, "before": "整天在穿", "from": "菇皮", "to": "孤僻", "after": "，", "source": "git:d43172a"}
+{"start": 3059.63, "pos": 11, "before": "察一下大", "from": "午", "to": "武", "after": "營裡面一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "屏東特戰訓練營區名稱為「大武營」，現行逐字稿誤聽為「大午營」"}
+{"start": 3210.95, "pos": 5, "before": "確實在大", "from": "尾", "to": "武營", "after": "有蠻多這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出「大武營」為屏東國軍特戰訓練營區，與上下文夜宿军营的故事完全吻合；Breeze 聽寫亦為「大武營」。"}

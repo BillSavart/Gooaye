@@ -5,22 +5,39 @@
 {"start": 86.2, "pos": 0, "before": "", "from": "鏈接", "to": "連結", "after": "放在資訊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 112.12, "pos": 66, "before": "抄了幾單", "from": "臺子棋", "to": "台指期", "after": "，然後現", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
 {"start": 112.12, "pos": 128, "before": "，無槓有", "from": "陷阱", "to": "現金", "after": "，所以對", "source": "llm:qwen/qwen3.8-27b", "note": "無槓有陷阱→無槓有現金 (term)"}
+{"start": 138.76, "pos": 24, "before": "要再去跑", "from": "", "to": "半馬了", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「跑半馬了」，且後文[142.12]接續「辦嘛了（半馬了）」可互相印證，現行逐字稿漏掉「半馬了」。"}
 {"start": 255.38, "pos": 95, "before": "是好像是", "from": "打抗", "to": "達康", "after": "泡沫以來", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
+{"start": 285.38, "pos": 154, "before": "關稅小板", "from": "板", "to": "塊", "after": "拿出來之", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「小板板」應為「小板塊」（板塊）；「迭亭」為「跌停」誤聽；「樂門股」應為「熱門股」。對照聽寫與上下文均一致。"}
+{"start": 285.38, "pos": 167, "before": "連續三根", "from": "迭亭", "to": "跌停", "after": "嘛，主要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「小板板」應為「小板塊」（板塊）；「迭亭」為「跌停」誤聽；「樂門股」應為「熱門股」。對照聽寫與上下文均一致。"}
+{"start": 285.38, "pos": 175, "before": "主要都是", "from": "樂", "to": "熱", "after": "門股三根", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「小板板」應為「小板塊」（板塊）；「迭亭」為「跌停」誤聽；「樂門股」應為「熱門股」。對照聽寫與上下文均一致。"}
+{"start": 285.38, "pos": 180, "before": "門股三根", "from": "迭亭", "to": "跌停", "after": "啊，那大", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「小板板」應為「小板塊」（板塊）；「迭亭」為「跌停」誤聽；「樂門股」應為「熱門股」。對照聽寫與上下文均一致。"}
 {"start": 405.42, "pos": 170, "before": "，為什麼", "from": "穿不", "to": "川普", "after": "會破產，", "source": "llm:qwen/qwen3.8-27b", "note": "穿不會破產→川普會破產 (term)"}
 {"start": 856.85, "pos": 3, "before": "後面回", "from": "答", "to": "檔", "after": "也就很大", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 986.86, "pos": 7, "before": "在CP拆", "from": "解", "to": "借", "after": "是要", "source": "git:d43172a"}
 {"start": 1188.34, "pos": 0, "before": "", "from": "打抗", "to": "達康", "after": "泡沫那時", "source": "qwen:qwen/qwen3.8-27b", "note": "打抗→達康"}
 {"start": 1194.44, "pos": 0, "before": "", "from": "桂谷建金", "to": "貴古賤今", "after": "了，年輕", "source": "git:d43172a"}
 {"start": 1457.7, "pos": 0, "before": "", "from": "匯", "to": "輝", "after": "達是一個", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
+{"start": 1795.24, "pos": 6, "before": "有辦法去", "from": "擒勒", "to": "箝制", "after": "別人，或", "source": "dual_asr:breeze25+qwen4+pass2", "note": "擒勒→箝制，非標準詞"}
+{"start": 1846.56, "pos": 1, "before": "跌", "from": "生", "to": "深", "after": "的東西，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論估值倍數掉到很低，應為「跌深」而非「跌生」"}
+{"start": 1850.78, "pos": 0, "before": "", "from": "罪文", "to": "最穩", "after": "的，那就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[1857.98]同樣出現「罪文的」，對照聽寫為「最穩的」，語意為去報最穩的商品"}
 {"start": 1889.48, "pos": 3, "before": "某一種", "from": "cathedrists", "to": "catalysts", "after": "，催化了", "source": "git:d43172a"}
 {"start": 2059.57, "pos": 8, "before": "說我那個", "from": "臺子旗", "to": "台指期", "after": "真的買的", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 2126.85, "pos": 15, "before": "真的就是", "from": "輸", "to": "書", "after": "到用時方", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「書到用時方恨少」，ASR 誤聽為「輸到用時方很少」。"}
+{"start": 2126.85, "pos": 20, "before": "到用時方", "from": "很", "to": "恨", "after": "少", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「書到用時方恨少」，ASR 誤聽為「輸到用時方很少」。"}
+{"start": 2190.21, "pos": 11, "before": "rage", "from": " a ", "to": "還有", "after": "woma", "source": "dual_asr:breeze25+qwen4+pass2", "note": "a→還的同音誤聽"}
 {"start": 2273.49, "pos": 2, "before": "那請", "from": "挨", "to": "癌", "after": "大給我信", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2342.5, "pos": 11, "before": "台股還是", "from": "掙", "to": "正", "after": "報酬，這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正報酬」為投資術語（positive return），對照聽寫亦為「正報酬」，「掙」為同音誤聽。"}
 {"start": 2403.04, "pos": 2, "before": "其實", "from": "令尹", "to": "0050", "after": "在過去繳", "source": "git:d43172a"}
 {"start": 2503.74, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號超中二", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2601.52, "pos": 3, "before": "這樣子", "from": "疊", "to": "的", "after": "原本只是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「疊」為「的」誤聽；漏「現」字；句尾多餘「一下」與「了」不符語意，對照稿為「現在已經快失禁了」。"}
+{"start": 2601.52, "pos": 10, "before": "只是失眠", "from": "一下", "to": "現在", "after": "已經快失", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「疊」為「的」誤聽；漏「現」字；句尾多餘「一下」與「了」不符語意，對照稿為「現在已經快失禁了」。"}
+{"start": 2604.16, "pos": 10, "before": "用SOS", "from": "了", "to": "嗎", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "句尾語氣詞「了」應為「嗎」，對照稿明確為問句。"}
+{"start": 2635.7, "pos": 0, "before": "", "from": "但", "to": "如果資產", "after": "是一路上", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「如果資產是」，導致語意斷裂；對照聽寫與後文「你一輩子是追不上前面的人的」完美銜接。"}
 {"start": 2768.68, "pos": 7, "before": "月潭有被", "from": "吹腳", "to": "追繳", "after": "嗎", "source": "git:d43172a"}
 {"start": 2775.46, "pos": 3, "before": "我覺得", "from": "吹腳", "to": "追繳", "after": "信一定有", "source": "git:d43172a"}
 {"start": 2780.88, "pos": 8, "before": "類似那個", "from": "賬", "to": "帳", "after": "戶裡面的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2843.64, "pos": 6, "before": "確實單一", "from": "賬", "to": "帳", "after": "戶收到要", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2849.68, "pos": 6, "before": "忘記日月", "from": "談", "to": "潭是", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "月談→月潭＋補「是」"}
 {"start": 2970.59, "pos": 2, "before": "那孟", "from": "宮", "to": "恭", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 3025.87, "pos": 5, "before": "那時候天", "from": "傳", "to": "賺", "after": "法師他最", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3065.63, "pos": 4, "before": "但後來天", "from": "傳", "to": "賺", "after": "法師的發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -1,14 +1,22 @@
 {"start": 377.0, "pos": 5, "before": "是跑去摸", "from": "秋口", "to": "Choco", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 464.7, "pos": 0, "before": "", "from": "夢的", "to": "某種", "after": "程度上，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「夢的程度」語意不通，對照聽寫為「某種程度上」，前後文（想念他們時戴上重看）完全吻合。"}
 {"start": 546.48, "pos": 5, "before": "種硬體的", "from": "毛巾", "to": "母雞", "after": "啦", "source": "llm:qwen/qwen3.8-27b", "note": "毛巾→母雞 (term)"}
 {"start": 583.22, "pos": 1, "before": "像", "from": "毛巾", "to": "母雞", "after": "的角色", "source": "llm:qwen/qwen3.8-27b", "note": "毛巾→母雞 (term)"}
 {"start": 632.58, "pos": 3, "before": "那這個", "from": "Adaptive", "to": "aiDAPTIV+", "after": "方案是什", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 764.66, "pos": 9, "before": "型就像說", "from": "Lama", "to": "Llama", "after": "模型可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 773.56, "pos": 3, "before": "甚至是", "from": "HPM", "to": "HBM", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "HPM→HBM"}
+{"start": 810.4, "pos": 36, "before": "的部分就", "from": "要", "to": "應該", "after": "說我是要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「SPAC」為幻覺，上下文談的是規格(spec)；「就要說」依對照聽寫應為「就應該說」。"}
+{"start": 810.4, "pos": 44, "before": "是要知道", "from": "SPAC", "to": "的spec", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「SPAC」為幻覺，上下文談的是規格(spec)；「就要說」依對照聽寫應為「就應該說」。"}
 {"start": 837.4, "pos": 8, "before": "講說三個", "from": "RAC", "to": "Rack", "after": "之類的吧", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 910.62, "pos": 0, "before": "", "from": "林", "to": "凌", "after": "華他拿林", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}
 {"start": 910.62, "pos": 4, "before": "凌華他拿", "from": "林", "to": "凌", "after": "華的", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}
+{"start": 920.68, "pos": 14, "before": "西就想要", "from": "整反就", "to": "反正就是", "after": "是一個比", "source": "dual_asr:breeze25+qwen4+pass2", "note": "整反為反正之誤聽"}
+{"start": 920.68, "pos": 34, "before": "GPU啦", "from": "", "to": "一個比較稍微便宜一點的GPU啦", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "整反為反正之誤聽"}
 {"start": 999.78, "pos": 5, "before": "像說像是", "from": "臺", "to": "台", "after": "積像是發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1002.5, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積我不知", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1082.46, "pos": 4, "before": "然後碰一", "from": "筆指揮", "to": "鼻子灰", "after": "才發現自", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「碰一鼻子灰」是正確成語，Whisper 聽錯為「碰一筆指揮」。"}
+{"start": 1184.0, "pos": 9, "before": "群聯還是", "from": "沙", "to": "啥", "after": "小的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「沙小」是「啥小」（三小）的誤聽，此處語意為「不知道你是群聯的還是什麼小小的（不重要的人）」，應修正為「啥小」。"}
+{"start": 1295.46, "pos": 13, "before": "格應該要", "from": "值", "to": "止", "after": "穩那只是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「值穩」為誤聽，原意是價格「止穩」（止跌回穩），對照聽寫確認為「止穩」。"}
 {"start": 1511.44, "pos": 1, "before": "高", "from": "谷希", "to": "股息", "after": "ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
 {"start": 1540.58, "pos": 6, "before": "熱門的高", "from": "谷希", "to": "股息", "after": "的ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
 {"start": 1542.42, "pos": 4, "before": "那這些高", "from": "谷希", "to": "股息", "after": "ETF的", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
@@ -18,6 +26,8 @@
 {"start": 1623.32, "pos": 41, "before": "是這些高", "from": "谷希", "to": "股息", "after": "的表地在", "source": "qwen:qwen/qwen3.8-27b", "note": "高谷希→高股息"}
 {"start": 1826.76, "pos": 11, "before": "是經濟的", "from": "儲存", "to": "櫥窗", "after": "啊", "source": "git:bc19257"}
 {"start": 1830.22, "pos": 26, "before": "供應鏈狂", "from": "瘸", "to": "缺", "after": "啊", "source": "llm:qwen/qwen3.8-27b", "note": "狂瘸→狂缺 (term)"}
+{"start": 1924.52, "pos": 10, "before": "託罵醒我", "from": "追", "to": "主委", "after": "好想分享", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出「主委」是聽眾對主持人的稱呼，Breeze 亦聽為「主委」。"}
+{"start": 1929.7, "pos": 0, "before": "", "from": "愛媚", "to": "曖昧", "after": "對象結束", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「愛媚」為同音誤聽，Breeze 正確辨識為「曖昧」。"}
 {"start": 1945.4, "pos": 13, "before": "生去夜唱", "from": "掛", "to": "括", "after": "號男生是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1961.14, "pos": 5, "before": "茫交易宅", "from": "愛", "to": "癌", "after": "大您好想", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1969.0, "pos": 2, "before": "方式", "from": "掛", "to": "括", "after": "號動能問", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -25,6 +35,7 @@
 {"start": 2296.41, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安希望", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2479.8, "pos": 9, "before": "留言想問", "from": "AIDA", "to": "癌大", "after": "尿尿完的", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2486.38, "pos": 12, "before": "候我知道", "from": "AIDA", "to": "癌大", "after": "家裡有免", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2619.79, "pos": 4, "before": "所以一般", "from": "來說", "to": "分散其實是為了去避免風險", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「分散其實是為了去避免風險」，僅留「所以一般來說」語意不完整；對照聽寫還原完整句意且與上下文邏輯一致。"}
 {"start": 2652.48, "pos": 4, "before": "準備謝謝", "from": "來", "to": "癌", "after": "大家在每", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2656.36, "pos": 3, "before": "可以請", "from": "來", "to": "癌", "after": "大家用金", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2659.92, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大今年績", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

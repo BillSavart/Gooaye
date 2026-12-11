@@ -1,6 +1,10 @@
 {"start": 0.02, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier1b: sponsor legal name"}
 {"start": 4.8, "pos": 5, "before": "家敲碗的", "from": "莫", "to": "墨", "after": "子行動電", "source": "git:bc19257"}
+{"start": 81.96, "pos": 7, "before": "幹你們是", "from": "丟高了", "to": "中邪", "after": "嗎，新聞", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「丟高了」語意不通，對照聽寫「中邪嗎」符合上下文（看到超導體新聞太多、被問概念股），且音近。"}
 {"start": 151.84, "pos": 20, "before": "去跟那個", "from": "C-Money", "to": "CMoney", "after": "的老闆聊", "source": "git:bc19257"}
+{"start": 170.14, "pos": 28, "before": "後開始幹", "from": "屌", "to": "譙", "after": "，然後那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「幹譙」為閩南語罵人之意；「討論區」非「討論局」。"}
+{"start": 170.14, "pos": 36, "before": "那個討論", "from": "局", "to": "區", "after": "就開始每", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「幹譙」為閩南語罵人之意；「討論區」非「討論局」。"}
+{"start": 170.14, "pos": 47, "before": "在那邊幹", "from": "屌", "to": "譙", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「幹譙」為閩南語罵人之意；「討論區」非「討論局」。"}
 {"start": 626.62, "pos": 9, "before": "問什麼超", "from": "倒", "to": "導", "after": "體，", "source": "qwen:qwen/qwen3.8-27b", "note": "倒體→導體"}
 {"start": 629.88, "pos": 3, "before": "什麼超", "from": "倒", "to": "導", "after": "體改變人", "source": "qwen:qwen/qwen3.8-27b", "note": "倒體→導體"}
 {"start": 642.28, "pos": 7, "before": "可能有超", "from": "倒", "to": "導", "after": "體，", "source": "qwen:qwen/qwen3.8-27b", "note": "倒體→導體"}
@@ -51,3 +55,5 @@
 {"start": 3007.13, "pos": 3, "before": "那之後", "from": "挨", "to": "癌", "after": "大手想像", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 3041.43, "pos": 25, "before": "大家講說", "from": "KID AI", "to": "Kid A", "after": "有一首歌", "source": "git:bc19257"}
 {"start": 3150.85, "pos": 7, "before": "前你去上", "from": "Roxy9", "to": "Roxy 99", "after": ",", "source": "git:bc19257"}
+{"start": 3150.85, "pos": 6, "before": "以前你去", "from": "上", "to": "那種 ", "after": "Roxy", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「上Roxy 99」為聽錯，對照聽寫還原為「那種 Roxy night night」（夜店名），語境與前後文吻合。"}
+{"start": 3150.85, "pos": 14, "before": "oxy ", "from": "99", "to": "night night", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「上Roxy 99」為聽錯，對照聽寫還原為「那種 Roxy night night」（夜店名），語境與前後文吻合。"}

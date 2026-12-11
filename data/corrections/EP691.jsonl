@@ -3,11 +3,16 @@
 {"start": 12.3, "pos": 2, "before": "選擇", "from": "菲利普", "to": "飛利浦", "after": "很大的原", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 23.78, "pos": 13, "before": "可以升級", "from": "菲利普", "to": "飛利浦", "after": "旗艦9系", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 63.1, "pos": 23, "before": "9系，送", "from": "菲利普", "to": "飛利浦", "after": "智能音波", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 75.54, "pos": 1, "before": "全", "from": "款在想", "to": "館再享", "after": "滿萬送千", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「全館在想(再享)滿萬送千」，品牌廣告片語，現行稿「全款在想」明顯聽錯。"}
+{"start": 79.36, "pos": 1, "before": "那", "from": "學校", "to": "有需要的", "after": "朋友可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那有需要的朋友」，現行稿「學校朋友」語意不通且與上下文不符。"}
 {"start": 163.2, "pos": 11, "before": "是在定山", "from": "西", "to": "溪", "after": "啊，小村", "source": "git:d43172a"}
 {"start": 163.2, "pos": 15, "before": "溪啊，小", "from": "村", "to": "樽", "after": "，還是雜", "source": "git:d43172a"}
 {"start": 163.2, "pos": 19, "before": "樽，還是", "from": "雜黃", "to": "札幌", "after": "，就是直", "source": "git:d43172a"}
+{"start": 234.68, "pos": 9, "before": "答的方式", "from": "跟他", "to": "應該是", "after": "說，就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「應該是說」，現行逐字稿漏聽此處口語填充詞。"}
+{"start": 614.74, "pos": 4, "before": "希望林口", "from": "子朋友", "to": "這邊不要被吹到爆掉", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 774.72, "pos": 7, "before": "今天就是", "from": "Amodi Dario", "to": "Dario Amodei", "after": ",", "source": "git:d43172a"}
 {"start": 815.6, "pos": 5, "before": "們想要去", "from": "貝格", "to": "杯葛", "after": "資料中心", "source": "git:d43172a"}
+{"start": 1054.77, "pos": 9, "before": "好幾年前", "from": "有", "to": "就跟你", "after": "講說AI", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「就跟你講說」，現行逐字稿漏聽「跟你」且「有」誤聽。"}
 {"start": 1160.83, "pos": 7, "before": "人喜歡看", "from": "Frez", "to": "Threads", "after": ",", "source": "git:d43172a"}
 {"start": 1161.95, "pos": 5, "before": "是我覺得", "from": "Frez", "to": "Threads", "after": "其實也不", "source": "git:d43172a"}
 {"start": 1168.28, "pos": 3, "before": "只是在", "from": "Frez", "to": "Threads", "after": "上面的怪", "source": "git:d43172a"}
@@ -15,6 +20,8 @@
 {"start": 1175.46, "pos": 6, "before": "在我去看", "from": "Frez", "to": "Threads", "after": ",", "source": "git:d43172a"}
 {"start": 1220.48, "pos": 4, "before": "然後像是", "from": "晶石", "to": "金十", "after": "，", "source": "git:d43172a"}
 {"start": 1275.48, "pos": 8, "before": "天真的讓", "from": "Enthropic", "to": "Anthropic", "after": "去掌握世", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1438.18, "pos": 6, "before": "說像是那", "from": "奧格里森", "to": "些 algorithm ", "after": "的優化，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那奧格里森」是「那些 algorithm」的語音誤辨識，上下文為社群媒體背後的AI驅動演算法優化。"}
+{"start": 1551.73, "pos": 12, "before": "很認真去", "from": "Chain", "to": "train", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論訓練AI模型，Breeze-ASR 聽寫為 train，Chain 是同音誤聽。"}
 {"start": 1799.47, "pos": 14, "before": "ley ", "from": "Drucker-Meier", "to": "Druckenmiller", "after": "講的，", "source": "git:d43172a"}
 {"start": 1897.14, "pos": 15, "before": "有點那種", "from": "possible", "to": "placebo", "after": " eff", "source": "git:d43172a"}
 {"start": 2052.64, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "猛男你好", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

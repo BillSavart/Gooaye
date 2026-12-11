@@ -1,7 +1,13 @@
 {"start": 37.76, "pos": 7, "before": "們資訊欄", "from": "國外", "to": "股癌", "after": "專屬的連", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 37.76, "pos": 21, "before": "輸入我們", "from": "國外", "to": "股癌", "after": "的專屬代", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 83.02, "pos": 12, "before": "就是這樣", "from": "行", "to": "形塑而成的", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字但保留口語"}
 {"start": 84.86, "pos": 0, "before": "", "from": "所以你講話的習慣就是這樣行，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 267.78, "pos": 95, "before": "友會亂學", "from": "一張", "to": "髒", "after": "話，然後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一張話」明顯是「髒話」的誤聽，前後文都在討論小孩說髒話。"}
+{"start": 267.78, "pos": 102, "before": "然後他講", "from": "這張", "to": "髒", "after": "話的時候", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一張話」明顯是「髒話」的誤聽，前後文都在討論小孩說髒話。"}
 {"start": 297.78, "pos": 71, "before": "然後看到", "from": "秋冠", "to": "Choco", "after": "就說fu", "source": "git:bc19257"}
+{"start": 313.86, "pos": 65, "before": "開始就心", "from": "理", "to": "禮", "after": "貌運動啦", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「心理貌」應為「心禮貌」（內心禮貌的縮寫），對照聽寫與後文均支持此修正。"}
+{"start": 313.86, "pos": 75, "before": "那其實心", "from": "理", "to": "禮", "after": "貌運動我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「心理貌」應為「心禮貌」（內心禮貌的縮寫），對照聽寫與後文均支持此修正。"}
+{"start": 313.86, "pos": 97, "before": "當年我戒", "from": "嚴", "to": "菸", "after": "戒很多次", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「戒嚴」應為「戒菸」，前後文在談論改掉壞習慣的類比。"}
 {"start": 598.44, "pos": 81, "before": "不是什麼", "from": "90", "to": "九、十", "after": "位數，是", "source": "git:bc19257"}
 {"start": 743.44, "pos": 61, "before": "一點，那", "from": "安芝普", "to": "恩智浦", "after": "跟英菲林", "source": "git:bc19257"}
 {"start": 743.44, "pos": 66, "before": "智浦跟英", "from": "菲林", "to": "飛凌", "after": "，還有德", "source": "qwen:qwen/qwen3.8-27b", "note": "英菲林→英飛凌"}
@@ -9,18 +15,22 @@
 {"start": 999.53, "pos": 28, "before": "，像是在", "from": "COWAS", "to": "CoWoS", "after": "之外，在", "source": "git:bc19257"}
 {"start": 1007.15, "pos": 27, "before": "，像是在", "from": "COWAS", "to": "CoWoS", "after": "之外，在", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 在COWAS→在CoWoS"}
 {"start": 1007.31, "pos": 25, "before": "入了，那", "from": "灰", "to": "輝", "after": "達在後面", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
+{"start": 1155.08, "pos": 0, "before": "", "from": "比如", "to": "或是", "after": "在聊Im", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「或是在聊」，與前面「FOPLP」構成選擇語句更合理。"}
 {"start": 1181.54, "pos": 11, "before": "人在討論", "from": "CPU", "to": "CPO", "after": "", "source": "git:bc19257"}
 {"start": 1183.48, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "在過去幾", "source": "git:bc19257"}
 {"start": 1243.14, "pos": 6, "before": "是在一些", "from": "OSET", "to": "OSAT", "after": "跟接人代", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1288.74, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上到處的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1414.96, "pos": 5, "before": "我看到網", "from": "絡", "to": "路", "after": "上人家分", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1447.02, "pos": 9, "before": "鏈的一些", "from": "check", "to": "track", "after": "上面", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為追蹤供應鏈狀態，應為 track 而非 check"}
 {"start": 1637.28, "pos": 9, "before": "7的那種", "from": "CPU", "to": "CPO", "after": "", "source": "git:bc19257"}
 {"start": 1800.45, "pos": 3, "before": "就像是", "from": "Panetti的", "to": "Palantir 的 ", "after": "Onto", "source": "git:bc19257"}
 {"start": 1908.37, "pos": 4, "before": "原來你買", "from": "回答", "to": "輝達", "after": "的原因是", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1915.15, "pos": 3, "before": "就像我", "from": "家", "to": "現在", "after": "軟體這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我現在軟體」，現行漏聽了「在」字"}
 {"start": 2175.02, "pos": 3, "before": "來謝孟", "from": "宮", "to": "恭", "after": "找孟宮", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
 {"start": 2175.02, "pos": 6, "before": "孟恭找孟", "from": "宮", "to": "恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 謝孟宮→謝孟恭"}
 {"start": 2211.12, "pos": 5, "before": "說別再叫", "from": "挨", "to": "癌", "after": "大了", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2213.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有看過", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2385.62, "pos": 3, "before": "他是有", "from": "在", "to": "朝一日", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「朝一日」，對照聽寫明確為「他是有朝一日我得罪他的話」。"}
 {"start": 2442.48, "pos": 7, "before": "叫做皮諾", "from": "球", "to": "丘", "after": "", "source": "git:bc19257"}
 {"start": 2496.86, "pos": 3, "before": "收到的", "from": "臺", "to": "台", "after": "積120", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2507.88, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積120", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

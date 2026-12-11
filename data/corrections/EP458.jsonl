@@ -1,10 +1,15 @@
 {"start": 95.58, "pos": 8, "before": "呢，就是", "from": "大力", "to": "Dua Lipa", "after": "跑來台灣", "source": "llm:qwen/qwen3.8-27b", "note": "大力→Dua Lipa (proper_noun)"}
 {"start": 100.58, "pos": 46, "before": "我剛好滑", "from": "端", "to": "抖", "after": "音的時候", "source": "review", "note": "tier1b: Douyin"}
 {"start": 100.58, "pos": 12, "before": "歌手叫宋", "from": "語綺", "to": "雨琦", "after": "，然後後", "source": "review", "note": "tier1b: Yuqi"}
+{"start": 321.96, "pos": 13, "before": "到大盤大", "from": "盤", "to": "跌的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「大跌的時」，對照聽寫明確為「看到大盤大跌的時候」。"}
 {"start": 383.56, "pos": 12, "before": "很多小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 482.86, "pos": 12, "before": "會做小鬼", "from": "谷", "to": "股", "after": "的朋友，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 500.4, "pos": 2, "before": "把你", "from": "的功", "to": "動", "after": "能的東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「功能」應為「動能」，上下文在討論交易策略中的動能操作，對照聽寫亦為「動能」。"}
+{"start": 1178.51, "pos": 12, "before": "就是一個", "from": "Dell", "to": "Data", "after": " Cen", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Dell Center」為語音辨識誤聽，原文語意為資料中心（Data Center）業務獨強，與上下文及其他業務表現對比一致。"}
+{"start": 1214.85, "pos": 3, "before": "可以在", "from": "Dell", "to": "Data", "after": " Cen", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論AVGO在ASIC/資料中心的業務表現，\"Dell Center\"為\"Data Center\"誤聽。"}
 {"start": 1218.11, "pos": 3, "before": "反之在", "from": "Marvel", "to": "Marvell", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1219.83, "pos": 9, "before": "有來自於", "from": "Anapurna", "to": "Annapurna", "after": "這邊的很", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
+{"start": 1228.37, "pos": 3, "before": "然後在", "from": "Dell", "to": "Data", "after": " Cen", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，此處亦為\"Data Center\"誤聽為\"Dell Center\"。"}
 {"start": 1285.71, "pos": 9, "before": "什麼廣達", "from": "微銀", "to": "緯穎", "after": "買，", "source": "qwen:qwen/qwen3.8-27b", "note": "微銀→緯穎"}
 {"start": 1309.61, "pos": 10, "before": "在過去的", "from": "揮打", "to": "輝達", "after": "的地方，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1408.62, "pos": 4, "before": "不管是在", "from": "DAO", "to": "Dell", "after": "或是HP", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
@@ -13,6 +18,7 @@
 {"start": 1522.87, "pos": 4, "before": "包含說在", "from": "DAO", "to": "Dell", "after": "跟HPE", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
 {"start": 1527.65, "pos": 8, "before": "市場對於", "from": "DAO", "to": "Dell", "after": "的預期非", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
 {"start": 1594.81, "pos": 0, "before": "", "from": "星星錦", "to": "欣興景", "after": "碩南電，", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興; 錦碩→景碩"}
+{"start": 1612.43, "pos": 9, "before": "司的基本", "from": "原因", "to": "面", "after": "不好，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「基本原因」明顯為語音辨識錯誤，對照聽寫為「基本面」，且上下文在討論公司基本面好壞的評估面向。"}
 {"start": 1796.66, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大隊近期", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1801.46, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "拆股後有", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1842.92, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "拆股會不", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}

@@ -13,13 +13,18 @@
 {"start": 1015.89, "pos": 5, "before": "後或者是", "from": "Wave on Wave", "to": "Wafer-on-Wafer", "after": "的一個堆", "source": "git:d43172a"}
 {"start": 1021.67, "pos": 4, "before": "是著重在", "from": "通螺", "to": "銅鑼", "after": "這一邊，", "source": "git:d43172a"}
 {"start": 1023.37, "pos": 5, "before": "現在因為", "from": "通螺", "to": "銅鑼", "after": "廠已經被", "source": "git:d43172a"}
+{"start": 1176.35, "pos": 2, "before": "哪次", "from": "的", "to": "嗎這", "after": "不一樣，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「嗎」，原音為反問句「哪次嗎？這不一樣？」，與上下文語意一致。"}
 {"start": 1185.59, "pos": 5, "before": "像是IC", "from": "宅版", "to": "載板", "after": "也是，", "source": "git:d43172a"}
 {"start": 1231.94, "pos": 4, "before": "這些景氣", "from": "懸崖", "to": "循環", "after": "股在過往", "source": "git:d43172a"}
 {"start": 1258.38, "pos": 12, "before": "一些景氣", "from": "懸崖", "to": "循環", "after": "股的大潮", "source": "git:d43172a"}
+{"start": 1307.58, "pos": 6, "before": "你很扼腕", "from": "說", "to": "的時候", "after": "為什麼你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「的時候」，現行逐字稿漏詞。"}
 {"start": 1317.6, "pos": 8, "before": "一個大牛", "from": "車", "to": "股", "after": "突然間的", "source": "git:d43172a"}
+{"start": 1507.08, "pos": 4, "before": "那些大資", "from": "", "to": "金", "after": "什麼遊國", "source": "dual_asr:breeze25+qwen4+pass2", "note": "遊國→有國，補資金"}
+{"start": 1507.08, "pos": 7, "before": "資金什麼", "from": "遊", "to": "有", "after": "國的大頭", "source": "dual_asr:breeze25+qwen4+pass2", "note": "遊國→有國，補資金"}
 {"start": 1514.52, "pos": 6, "before": "說有些人", "from": "肥瘦子", "to": "胖手指", "after": "之類的，", "source": "git:d43172a"}
 {"start": 1608.96, "pos": 2, "before": "或是", "from": "刺激", "to": "次級", "after": "市場的股", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
 {"start": 1676.44, "pos": 8, "before": "你喊這個", "from": "實住", "to": "死豬", "after": "價，", "source": "git:d43172a"}
+{"start": 2141.29, "pos": 10, "before": "爸爸喜歡", "from": "紋", "to": "蚊", "after": "香蛙，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "寶可夢角色名應為「蚊香蛙」而非「紋香蛙」"}
 {"start": 2204.52, "pos": 11, "before": "恭跟觀音", "from": "大學", "to": "老大", "after": "許願，", "source": "git:d43172a"}
 {"start": 2211.84, "pos": 4, "before": "還請觀音", "from": "大學", "to": "老大", "after": "保佑考試", "source": "git:d43172a"}
 {"start": 2238.86, "pos": 1, "before": "叫", "from": "土", "to": "吐", "after": "司利，", "source": "git:d43172a"}
@@ -36,3 +41,5 @@
 {"start": 2756.68, "pos": 1, "before": "那", "from": "艾", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2759.88, "pos": 3, "before": "比如說", "from": "零化銀", "to": "磷化銦", "after": "", "source": "git:d43172a"}
 {"start": 2769.4, "pos": 8, "before": "術跟公司", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2781.44, "pos": 0, "before": "", "from": "六月四號", "to": "一定會說", "after": "生日快樂", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「一定會說生日快樂」，現行逐字稿的「六月四號」明顯誤聽。"}
+{"start": 2782.5, "pos": 0, "before": "", "from": "永", "to": "又", "after": "愛你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「又愛你」，現行逐字稿「永愛你」為誤聽。"}

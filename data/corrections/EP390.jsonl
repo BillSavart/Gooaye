@@ -8,11 +8,19 @@
 {"start": 189.28, "pos": 24, "before": "，像那個", "from": "CRS", "to": "CLS", "after": ",Cel", "source": "git:bc19257"}
 {"start": 208.68, "pos": 29, "before": "了，然後", "from": "回答", "to": "輝達", "after": "終於重新", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 208.68, "pos": 2, "before": "什麼", "from": "Marvel", "to": "Marvell", "after": "連續疊了", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell; 回答→輝達"}
+{"start": 208.68, "pos": 11, "before": "ll連續", "from": "疊", "to": "跌", "after": "了兩個多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為股票下跌後反彈，對照聽寫亦為「跌」，「疊」明顯誤聽。"}
+{"start": 219.16, "pos": 80, "before": "本面是有", "from": "H", "to": "edge", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有 edge」，語意為基本面有優勢，Whisper 誤聽為字母 H。"}
+{"start": 239.68, "pos": 0, "before": "", "from": "", "to": "因為其實應該要把它全部吃完，", "after": "但是我沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句修正吃/遲到"}
+{"start": 239.68, "pos": 19, "before": "是我沒有", "from": "遲", "to": "吃", "after": "到，那馬", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句修正吃/遲到"}
+{"start": 239.68, "pos": 146, "before": "人都是大", "from": "掌", "to": "漲", "after": "之後跑出", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為股票大漲後出來邀功，對照聽寫亦為「大漲」，「大掌」為誤聽。"}
+{"start": 333.3, "pos": 10, "before": "天會跟我", "from": "提", "to": "講", "after": "這個，就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫一致為「跟我講」「有跟他講過」；現行漏「有」、動詞不同。"}
+{"start": 333.3, "pos": 21, "before": "為過去我", "from": "", "to": "有", "after": "跟他講過", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫一致為「跟我講」「有跟他講過」；現行漏「有」、動詞不同。"}
 {"start": 738.55, "pos": 4, "before": "那個小鬼", "from": "谷", "to": "股", "after": "今年績效", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 791.97, "pos": 9, "before": "你就是要", "from": "嘻嘻", "to": "吸吸", "after": "拋拋拋，", "source": "llm:qwen/qwen3.8-27b", "note": "嘻嘻→吸吸 (term)"}
 {"start": 795.87, "pos": 7, "before": "能對不要", "from": "嘻嘻", "to": "吸吸", "after": "拋拋，", "source": "llm:qwen/qwen3.8-27b", "note": "嘻嘻→吸吸 (term)"}
 {"start": 797.35, "pos": 4, "before": "那我不要", "from": "嘻嘻", "to": "吸吸", "after": "拋拋拋的", "source": "llm:qwen/qwen3.8-27b", "note": "嘻嘻→吸吸 (term)"}
 {"start": 800.45, "pos": 11, "before": "會覺得要", "from": "嘻嘻", "to": "吸吸", "after": "拋拋拋，", "source": "llm:qwen/qwen3.8-27b", "note": "嘻嘻→吸吸 (term)"}
+{"start": 1006.23, "pos": 9, "before": "這個營收", "from": "carry", "to": "carried", "after": " awa", "source": "dual_asr:breeze25+qwen4+pass2", "note": "英文慣用語為 carried away（受沖昏頭），對照聽寫亦確認過去分詞形式。"}
 {"start": 1077.33, "pos": 2, "before": "那像", "from": "偽", "to": "緯", "after": "創呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1083.23, "pos": 1, "before": "那", "from": "偽", "to": "緯", "after": "創你的營", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1110.07, "pos": 2, "before": "所以", "from": "偽", "to": "緯", "after": "創的營收", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -49,6 +57,7 @@
 {"start": 2193.87, "pos": 2, "before": "如果", "from": "挨", "to": "癌", "after": "大覺得我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2195.39, "pos": 2, "before": "拜託", "from": "挨", "to": "癌", "after": "大大聲的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2293.63, "pos": 13, "before": "050正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
+{"start": 2347.69, "pos": 11, "before": "多人回測", "from": "", "to": "會講說", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示「回測」後有「會講說」，現行逐字稿漏掉"}
 {"start": 2436.33, "pos": 17, "before": "能這個正", "from": "額", "to": "二", "after": "的ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2528.15, "pos": 7, "before": "個韋森愛", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2529.95, "pos": 6, "before": "五星推推", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

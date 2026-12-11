@@ -1,3 +1,6 @@
+{"start": 119.2, "pos": 25, "before": "他靠這個", "from": "練才", "to": "斂財", "after": "啊，那其", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「練才」非詞，對照聽寫為「斂財」（靠斂財），語意完全吻合。"}
+{"start": 188.97, "pos": 1, "before": "那", "from": "自", "to": "只是", "after": "我的認知", "source": "dual_asr:breeze25+qwen4+pass2", "note": "自我→只是誤聽"}
+{"start": 351.38, "pos": 23, "before": "掉。所以", "from": "就要", "to": "舉例來", "after": "說我今天", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「所以舉例來說」，與後文「他找不到我可能沒有收的東西」的举例說明語境一致；現行逐字稿「就要說」明顯誤聽。"}
 {"start": 399.84, "pos": 39, "before": "朋友去買", "from": "星", "to": "鈊", "after": "象。因為", "source": "git:bc19257"}
 {"start": 406.26, "pos": 16, "before": "那你就買", "from": "星", "to": "鈊", "after": "象。你沒", "source": "qwen:qwen/qwen3.8-27b", "note": "星象→鈊象"}
 {"start": 406.26, "pos": 34, "before": "那你就買", "from": "星", "to": "鈊", "after": "象。然後", "source": "qwen:qwen/qwen3.8-27b", "note": "星象→鈊象"}
@@ -33,10 +36,12 @@
 {"start": 1192.57, "pos": 0, "before": "", "from": "星塘", "to": "新唐", "after": "的毛巾呢", "source": "qwen:qwen/qwen3.8-27b", "note": "星塘→新唐"}
 {"start": 1197.51, "pos": 13, "before": "茂達、矽", "from": "蒂", "to": "力-KY", "after": "或什麼的", "source": "git:bc19257"}
 {"start": 1197.51, "pos": 24, "before": "的。其實", "from": "PIMIC", "to": "PMIC", "after": "都還沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
+{"start": 1290.35, "pos": 24, "before": "他已經摸", "from": "進去", "to": "到", "after": "30。摸", "source": "dual_asr:breeze25+qwen4+pass2", "note": "摸到30為口語用法"}
 {"start": 1394.14, "pos": 3, "before": "那小鬼", "from": "谷", "to": "股", "after": "的地方就", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1503.86, "pos": 26, "before": "長媽媽。", "from": "掛", "to": "括", "after": "號第三次", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1522.4, "pos": 22, "before": "萬的房。", "from": "掛", "to": "括", "after": "號和先生", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1535.8, "pos": 21, "before": "為寶爸。", "from": "矮", "to": "癌", "after": "大。以我", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1576.32, "pos": 17, "before": "去投的話", "from": "這樣", "to": "盡量", "after": "不要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「幫他存起來拿去投資」的建議，語意應為「盡量不要」而非「這樣不要」。對照聽寫與前後文一致支持此判斷。"}
 {"start": 1642.94, "pos": 140, "before": "就是媽的", "from": "人質意見", "to": "仁至義盡", "after": "你還能夠", "source": "dual_asr:manual_err_chunk", "note": "成語 仁至義盡"}
 {"start": 1642.94, "pos": 167, "before": "3661", "from": "祝", "to": "主委", "after": "安安我上", "source": "dual_asr:manual_err_chunk", "note": "QA稱呼 主委安安"}
 {"start": 1672.92, "pos": 32, "before": "了上週聽", "from": "有", "to": "友", "after": "提供的網", "source": "dual_asr:manual_err_chunk", "note": "聽友"}
@@ -57,6 +62,16 @@
 {"start": 2052.38, "pos": 2, "before": "明天", "from": "才嫁婚", "to": "來呷薰", "after": "", "source": "git:bc19257"}
 {"start": 2117.04, "pos": 2, "before": "覺得", "from": "骨骸", "to": "股海", "after": "血海無涯", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2124.06, "pos": 8, "before": "服且欣賞", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2154.18, "pos": 10, "before": "要上迷宮", "from": "販", "to": "飯", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「迷宮販」為錯字，應為Netflix動畫《迷宮飯》"}
 {"start": 2163.43, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號第九次", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2210.7, "pos": 7, "before": "送我福利", "from": "", "to": "品", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「送我福利園」，上下文是特斯拉員工送公司福利品，現行逐字稿漏了「品」字。"}
+{"start": 2311.96, "pos": 2, "before": "然後", "from": "最後面", "to": "中間", "after": "也發現說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「中間」，語境指過程中領悟，非結尾"}
+{"start": 2384.77, "pos": 6, "before": "後來就是", "from": "馬上", "to": "媽的", "after": "藤條上來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「馬上」語意不通，對照聽寫為「媽的」（髒話），符合上下文被扁的情境。"}
+{"start": 2404.35, "pos": 4, "before": "就是今天", "from": "講說", "to": "假設", "after": "是我什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「講說」為誤聽，對照聽寫與語意皆為「假設」。"}
+{"start": 2501.09, "pos": 0, "before": "", "from": "他那天", "to": "談談，因為", "after": "吵架的時", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 2501.87, "pos": 6, "before": "他嘴這個", "from": "", "to": "他搞不好可以他媽嘴你十條東西然後", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行稿漏掉「他搞不好可以他媽嘴你十條東西然後」整句，對照聽寫可確認原音。"}
+{"start": 2674.12, "pos": 2, "before": "然後", "from": "在", "to": "這些", "after": "原始的股", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那這些原始的股票裡面」，現行漏了「這些」。"}
+{"start": 2696.04, "pos": 13, "before": "內線什麼", "from": "效果", "to": "小的", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「效果」明顯為誤聽，對照聽寫為「小的」（小道消息），語意完全吻合。"}
 {"start": 2833.74, "pos": 9, "before": "直在霸凌", "from": "新", "to": "星", "after": "爺", "source": "git:bc19257"}
 {"start": 2835.78, "pos": 2, "before": "然後", "from": "新", "to": "星", "after": "爺想把他", "source": "git:bc19257"}
+{"start": 2978.43, "pos": 7, "before": "就是要像", "from": "心", "to": "星", "after": "爺一樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「心爺」為同音誤聽，應為「星爺」（周星馳），對照聽寫亦指向此人物。"}

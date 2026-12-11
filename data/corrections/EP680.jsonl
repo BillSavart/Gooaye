@@ -1,5 +1,7 @@
 {"start": 0.0, "pos": 19, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 186.46, "pos": 3, "before": "是那個", "from": "Magzilla", "to": "Mechazilla", "after": "，就是最", "source": "git:d43172a"}
+{"start": 262.88, "pos": 0, "before": "", "from": "接下來說", "to": "", "after": "之前有跟", "source": "dual_asr:breeze25+qwen4+pass2", "note": "刪口語、補FSD chip"}
+{"start": 262.88, "pos": 17, "before": "跟AI6", "from": ",", "to": "的FSD chip，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "刪口語、補FSD chip"}
 {"start": 327.88, "pos": 14, "before": "去走那種", "from": "NPA", "to": "NPI", "after": ",", "source": "git:d43172a"}
 {"start": 556.6, "pos": 11, "before": "&A跟法", "from": "術", "to": "說", "after": "會的公司", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 670.38, "pos": 6, "before": "tel的", "from": "e-MIB-T", "to": "EMIB-T", "after": ",", "source": "git:d43172a"}
@@ -22,6 +24,7 @@
 {"start": 1487.05, "pos": 0, "before": "", "from": "波仙", "to": "玻纖", "after": "布，", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙布→玻纖布"}
 {"start": 1512.29, "pos": 10, "before": "個平均的", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:d43172a"}
 {"start": 1547.05, "pos": 7, "before": "以去把P", "from": "", "to": "/E", "after": " Rat", "source": "git:d43172a"}
+{"start": 1640.91, "pos": 4, "before": "其實蠻多", "from": "到", "to": "那種", "after": "打到什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「到打到」語意不通，對照聽寫為「那種打到」，符合上下文語境。"}
 {"start": 1643.63, "pos": 2, "before": "那個", "from": "JODON", "to": "Drawdown", "after": "都是在5", "source": "git:d43172a"}
 {"start": 1699.17, "pos": 2, "before": "所以", "from": "穿頭褲", "to": "川普", "after": "他是沒有", "source": "git:d43172a"}
 {"start": 1712.2, "pos": 2, "before": "外加", "from": "穿頭褲", "to": "川普", "after": "他現在沒", "source": "git:d43172a"}
@@ -36,3 +39,4 @@
 {"start": 2429.7, "pos": 5, "before": "虐待我的", "from": "寄", "to": "繼", "after": "母與季節", "source": "git:d43172a"}
 {"start": 2429.7, "pos": 8, "before": "的繼母與", "from": "季節", "to": "繼姐", "after": "，", "source": "git:d43172a"}
 {"start": 2433.14, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號反轉惡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3010.87, "pos": 0, "before": "", "from": "", "to": "但是一些基礎的，或是當他跟他阿公在一起的時候，", "after": "那他去講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含此句，現行逐字稿漏聽。"}

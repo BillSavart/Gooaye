@@ -6,6 +6,7 @@
 {"start": 114.6, "pos": 15, "before": "住什麼新", "from": "樓", "to": "羅", "after": "飯店。", "source": "git:bc19257"}
 {"start": 181.54, "pos": 3, "before": "那那個", "from": "斜廣", "to": "血管", "after": "要比較小", "source": "git:bc19257"}
 {"start": 383.09, "pos": 37, "before": "它當成是", "from": "以", "to": "已", "after": "反應啊。", "source": "git:bc19257"}
+{"start": 434.05, "pos": 46, "before": "天又把你", "from": "尬", "to": "搞", "after": "到噴死。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「尬到」為誤聽，語意應為「搞到」（被搞到），對照聽寫一致。"}
 {"start": 542.26, "pos": 54, "before": "怎麼還沒", "from": "說", "to": "梭", "after": "啊？你怎", "source": "git:bc19257"}
 {"start": 542.26, "pos": 62, "before": "怎麼不敢", "from": "說", "to": "梭", "after": "啊？", "source": "git:bc19257"}
 {"start": 656.4, "pos": 21, "before": "美國的大", "from": "極簡", "to": "基建", "after": "，", "source": "git:bc19257"}
@@ -28,6 +29,7 @@
 {"start": 1521.03, "pos": 6, "before": "是X1的", "from": "Orient", "to": "Oryon", "after": ",", "source": "git:bc19257"}
 {"start": 1524.83, "pos": 13, "before": "面有多少", "from": "TopStick", "to": "TOPS ", "after": "的算力，", "source": "git:bc19257"}
 {"start": 1546.81, "pos": 6, "before": "可能就是", "from": "隻", "to": "只", "after": "用那一顆", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1592.51, "pos": 4, "before": "就像整個", "from": "足球，", "to": "族群都在噴的時候，代表", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 1622.17, "pos": 7, "before": "覺得那種", "from": "低", "to": "第一", "after": "層思考的", "source": "git:bc19257"}
 {"start": 1795.58, "pos": 0, "before": "", "from": "離人", "to": "理論", "after": "上如果可", "source": "git:bc19257"}
 {"start": 1924.48, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大家對於", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

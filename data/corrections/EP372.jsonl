@@ -3,6 +3,7 @@
 {"start": 133.1, "pos": 10, "before": "能使用股", "from": "息", "to": "期", "after": "的話，很", "source": "git:bc19257"}
 {"start": 133.1, "pos": 29, "before": "，因為股", "from": "息", "to": "期", "after": "的做法是", "source": "git:bc19257"}
 {"start": 286.4, "pos": 18, "before": "跌6%，", "from": "回答", "to": "輝達", "after": "直接一天", "source": "git:bc19257"}
+{"start": 338.0, "pos": 17, "before": "你才可以", "from": "凹", "to": "熬", "after": "過去，這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「靠家人朋友熬過難關」，對照聽寫亦為「熬過去」，現行逐字稿誤將「熬」聽為「凹」。"}
 {"start": 641.21, "pos": 15, "before": "拜也看了", "from": "澳門", "to": "奧本", "after": "海默，我", "source": "git:bc19257"}
 {"start": 738.31, "pos": 2, "before": "但奧", "from": "巴", "to": "本", "after": "海默他就", "source": "git:bc19257"}
 {"start": 824.21, "pos": 14, "before": "猜測說是", "from": "MI32", "to": "MI300", "after": ",", "source": "git:bc19257"}
@@ -15,9 +16,11 @@
 {"start": 1181.8, "pos": 6, "before": "你要去買", "from": "平", "to": "蘋", "after": "概股，", "source": "qwen:qwen/qwen3.8-27b", "note": "平概股→蘋概股"}
 {"start": 1262.95, "pos": 6, "before": "要去做空", "from": "平蓋", "to": "蘋概", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "平蓋股→蘋概股"}
 {"start": 1404.39, "pos": 2, "before": "就是", "from": "micro LED", "to": "Micro OLED", "after": "的那一塊", "source": "git:bc19257"}
+{"start": 1812.0, "pos": 3, "before": "大家說", "from": "我們", "to": "好不好", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我們」與前後文語意不通；對照聽寫為「好不好」，符合口語反問語氣。"}
 {"start": 1950.64, "pos": 3, "before": "本身從", "from": "揮打", "to": "輝達", "after": "下跌的時", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 2095.56, "pos": 1, "before": "那", "from": "回答", "to": "輝達", "after": "的供應鏈", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2208.74, "pos": 4, "before": "你會不會", "from": "走", "to": "揍", "after": "急伺候呢", "source": "git:bc19257"}
+{"start": 2484.55, "pos": 15, "before": "ne那麼", "from": "醜", "to": "臭", "after": "我不知道", "source": "dual_asr:breeze25+qwen4+pass2", "note": "大麻相關話題，原文應為「臭」而非「醜」"}
 {"start": 2529.51, "pos": 6, "before": "我會講說", "from": "週幾次後", "to": "家法伺候", "after": "，", "source": "git:bc19257"}
 {"start": 2546.11, "pos": 4, "before": "下面這個", "from": "朱北普旭", "to": "竹北朴敘", "after": "俊，", "source": "git:bc19257"}
 {"start": 2635.22, "pos": 4, "before": "然後這個", "from": "樸旭靖", "to": "竹北朴敘俊", "after": "，", "source": "git:bc19257"}
@@ -31,3 +34,4 @@
 {"start": 2890.12, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大久不見", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2905.57, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大根岳父", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2905.57, "pos": 4, "before": "想起癌大", "from": "根", "to": "跟", "after": "岳父的故", "source": "llm:qwen/qwen3.8-27b", "note": "癌大根岳父→癌大跟岳父 (term)"}
+{"start": 3026.18, "pos": 0, "before": "", "from": "符", "to": "扶", "after": "輪社什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「符輪社」為國際服務組織 Rotary Club 的中文名「扶輪社」之誤聽。"}

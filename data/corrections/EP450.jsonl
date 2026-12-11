@@ -30,10 +30,13 @@
 {"start": 2527.87, "pos": 2, "before": "還請", "from": "來", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2537.71, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "天天開心", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2579.03, "pos": 0, "before": "", "from": "銀索", "to": "營所", "after": "稅扣上去", "source": "git:bc19257"}
+{"start": 2584.45, "pos": 0, "before": "", "from": "因為", "to": "然後", "after": "給人家抓", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「那給人家抓到真的會直接 bbq」，現行逐字稿的「因為...就會」與語音不符。"}
+{"start": 2584.45, "pos": 7, "before": "人家抓到", "from": "就", "to": "真的", "after": "會直接B", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「那給人家抓到真的會直接 bbq」，現行逐字稿的「因為...就會」與語音不符。"}
 {"start": 2675.2, "pos": 21, "before": "邊做他的", "from": "XDU", "to": "CDU", "after": ",", "source": "git:bc19257"}
 {"start": 2719.55, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大如果你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2724.79, "pos": 5, "before": "惱已久判", "from": "愛", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2726.65, "pos": 4, "before": "另外許願", "from": "愛", "to": "癌", "after": "大上臺通", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2893.32, "pos": 4, "before": "他真的是", "from": "", "to": "sociopath, ", "after": "psyc", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示講者說了兩個詞 sociopath 和 psychopath，現行逐字稿漏掉了 sociopath。"}
 {"start": 2941.02, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大有玩過", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2957.99, "pos": 12, "before": "是把黃子", "from": "教", "to": "佼", "after": "的臺BA", "source": "git:bc19257"}
 {"start": 2998.57, "pos": 6, "before": "各個社群", "from": "FREDZ", "to": "Threads", "after": ",", "source": "git:bc19257"}

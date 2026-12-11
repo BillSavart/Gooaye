@@ -1,4 +1,5 @@
 {"start": 106.48, "pos": 11, "before": "導讀的周", "from": "清", "to": "欽", "after": "華，嫌抗", "source": "git:bc19257"}
+{"start": 205.82, "pos": 0, "before": "", "from": "然後在網上爬之後呢，你就會變成是大家攻擊的對象。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處無對應語句，[205.04]已含相同語意；「在網上爬」為幻覺殘留，應刪除。"}
 {"start": 557.54, "pos": 5, "before": "後像是周", "from": "千", "to": "欽", "after": "華問我說", "source": "git:bc19257"}
 {"start": 978.97, "pos": 8, "before": "、新漢、", "from": "奇洋", "to": "其陽", "after": "、瑞西電", "source": "git:bc19257"}
 {"start": 978.97, "pos": 12, "before": "其陽、瑞", "from": "西", "to": "祺", "after": "電通，", "source": "git:bc19257"}
@@ -21,11 +22,15 @@
 {"start": 1976.73, "pos": 5, "before": "開那些光", "from": "照", "to": "罩", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 1994.27, "pos": 18, "before": "的這個光", "from": "照", "to": "罩", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 2128.83, "pos": 4, "before": "最後請問", "from": "挨", "to": "癌", "after": "大哪裡有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2202.54, "pos": 0, "before": "", "from": "要", "to": "他", "after": "發現就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要發現」為誤聽，對照聽寫與上下文主詞均為「他」，還原為「他發現他就是這樣子」。"}
+{"start": 2202.54, "pos": 3, "before": "他發現", "from": "", "to": "他", "after": "就是這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要發現」為誤聽，對照聽寫與上下文主詞均為「他」，還原為「他發現他就是這樣子」。"}
+{"start": 2253.15, "pos": 1, "before": "你", "from": "遠", "to": "以為", "after": "在浪費生", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「你遠在」明顯為「你以為」之誤聽"}
 {"start": 2309.11, "pos": 3, "before": "什麼富", "from": "士", "to": "世", "after": "達，", "source": "git:bc19257"}
 {"start": 2309.73, "pos": 0, "before": "", "from": "趙力", "to": "兆利", "after": "，", "source": "git:bc19257"}
 {"start": 2454.14, "pos": 11, "before": "t最愛聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2469.56, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2661.31, "pos": 1, "before": "關", "from": "普", "to": "埔", "after": "特區已經", "source": "git:bc19257"}
+{"start": 2778.29, "pos": 5, "before": "等到你有", "from": "種", "to": "的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有種」為誤聽，對照聽寫與上下文語意均指向「有的時候」。"}
 {"start": 2826.09, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2826.73, "pos": 9, "before": "的《藏送", "from": "福利熊", "to": "芙莉蓮", "after": "》，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利熊→顧立雄"}
 {"start": 2841.23, "pos": 12, "before": "圍推薦給", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}

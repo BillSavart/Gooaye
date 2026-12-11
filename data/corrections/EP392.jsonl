@@ -1,5 +1,6 @@
 {"start": 85.0, "pos": 5, "before": "在就透過", "from": "國外", "to": "股癌", "after": "專屬的報", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 85.0, "pos": 12, "before": "屬的報名", "from": "鏈接", "to": "連結", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 287.67, "pos": 9, "before": "年紀之後", "from": "", "to": " 你就突然發現時間過得超級快", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句，去除換行"}
 {"start": 405.38, "pos": 10, "before": "從那個五", "from": "穀", "to": "股", "after": "收容所撿", "source": "git:bc19257"}
 {"start": 408.42, "pos": 5, "before": "是他去五", "from": "穀", "to": "股", "after": "收容所打", "source": "git:bc19257"}
 {"start": 513.7, "pos": 3, "before": "相較於", "from": "丘狗", "to": "Choco", "after": "", "source": "git:bc19257"}
@@ -12,6 +13,7 @@
 {"start": 1043.22, "pos": 7, "before": "一部分是", "from": "臺", "to": "台", "after": "積跟發哥", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1058.94, "pos": 1, "before": "像", "from": "臺子旗", "to": "台指期", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1070.5, "pos": 1, "before": "但", "from": "臺子企", "to": "台指期", "after": "呢", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
+{"start": 1079.24, "pos": 0, "before": "", "from": "就像", "to": "舉例來", "after": "說在美國", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「舉例來說」，語音差距大且後文語意更通順"}
 {"start": 1104.0, "pos": 12, "before": "會擠進去", "from": "臺子", "to": "台指", "after": "期裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1106.6, "pos": 5, "before": "以導致說", "from": "臺子", "to": "台指", "after": "期會有這", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 1126.88, "pos": 3, "before": "我覺得", "from": "臺子旗", "to": "台指期", "after": "來講", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
@@ -31,6 +33,8 @@
 {"start": 2099.54, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大祝我1", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2116.06, "pos": 2, "before": "導致", "from": "肝炎", "to": "乾眼", "after": "症", "source": "git:bc19257"}
 {"start": 2312.24, "pos": 3, "before": "你分泌", "from": "內線", "to": "腺體", "after": "的地方有", "source": "git:bc19257"}
+{"start": 2465.79, "pos": 2, "before": "這個", "from": "加瓦卡", "to": "腳仔腳", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺還原為正確詞"}
+{"start": 2467.17, "pos": 0, "before": "", "from": "尿", "to": "這個腳", "after": "仔腳", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認原音為「這個腳仔腳」，現行逐字稿誤聽為「尿仔腳」。"}
 {"start": 2533.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2539.71, "pos": 2, "before": "接著", "from": "架頭", "to": "價投", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 2551.37, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

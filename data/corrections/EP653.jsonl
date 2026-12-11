@@ -1,11 +1,19 @@
 {"start": 89.06, "pos": 15, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 89.06, "pos": 46, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 269.18, "pos": 18, "before": "天跑去車", "from": "居", "to": "聚", "after": "，你不覺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「車聚」指车友聚会，對照聽寫一致為「車聚」，現行逐字稿誤為「車居」。"}
+{"start": 278.46, "pos": 26, "before": "天吃和牛", "from": "牛", "to": "你", "after": "也會吃膩", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「和牛」後多餘一個「牛」字，對照聽寫為「和牛你也會吃膩」。"}
+{"start": 365.44, "pos": 16, "before": "，美國的", "from": "報告", "to": "不知道", "after": "叫什麼，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「美國的不知道叫什麼」，與前後文「可能不知道什麼」「新世界嗎」的語境一致，講者表達的是忘記名稱而非指稱報告。"}
+{"start": 570.46, "pos": 8, "before": "後面走一", "from": "招", "to": "遭", "after": "也不一定", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一招」誤聽，語意為「走一遭」（走一遍），Breeze 亦轉為「走一遭」。"}
 {"start": 803.88, "pos": 4, "before": "就是你說", "from": "臺紙", "to": "台指", "after": "上去的肉", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 889.02, "pos": 10, "before": "到的一些", "from": "Quartz", "to": "CoWoS", "after": "片數的話", "source": "review", "note": "tier1b: CoWoS"}
 {"start": 958.42, "pos": 2, "before": "這個", "from": "Mandai", "to": "Main die", "after": "是由Go", "source": "llm:qwen/qwen3.8-27b", "note": "Mandai→Main die (term)"}
 {"start": 973.46, "pos": 13, "before": "由發哥的", "from": "Surges的", "to": "SerDes 的 ", "after": "IP", "source": "git:d43172a"}
+{"start": 1041.6, "pos": 9, "before": "下一代的", "from": "Humufish", "to": "Humphish", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聯發科晶片代號拼錯"}
+{"start": 1090.89, "pos": 1, "before": "我", "from": "以為我", "to": "有", "after": "在東西可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我以為」明顯聽錯，對照聽寫為「我有在」，語意為『如果有東西可以私下 pass 給大家』，前後文邏輯一致。"}
 {"start": 1102.29, "pos": 8, "before": "沒有看到", "from": "普", "to": "博", "after": "通對應的", "source": "qwen:qwen/qwen3.8-27b", "note": "普通→博通"}
 {"start": 1147.33, "pos": 12, "before": "去討論在", "from": "災辦", "to": "載板", "after": "裡面的I", "source": "qwen:qwen/qwen3.8-27b", "note": "災辦→載板"}
+{"start": 1278.95, "pos": 0, "before": "", "from": "所以", "to": "有時候", "after": "你壓多你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有時候你壓多你還是會被嚇到」，現行漏了「時候」且「還是」誤為「還會」。"}
+{"start": 1278.95, "pos": 8, "before": "壓多你還", "from": "", "to": "是", "after": "會被嚇到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有時候你壓多你還是會被嚇到」，現行漏了「時候」且「還是」誤為「還會」。"}
 {"start": 1295.81, "pos": 14, "before": "在的一個", "from": "頭", "to": "投", "after": "片數字", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1593.63, "pos": 2, "before": "就是", "from": "春", "to": "村", "after": "田、佑電", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 1593.63, "pos": 8, "before": "、佑電、", "from": "TTK", "to": "TDK", "after": "", "source": "review", "note": "tier1c: TDK MLCC"}
@@ -15,12 +23,17 @@
 {"start": 1686.17, "pos": 9, "before": "猛男生要", "from": "掛", "to": "括", "after": "號在前面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1688.65, "pos": 2, "before": "但你", "from": "掛", "to": "括", "after": "號之後", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1746.01, "pos": 1, "before": "像", "from": "Nomentum", "to": "Lumentum", "after": "跟Coh", "source": "git:d43172a"}
+{"start": 1969.61, "pos": 1, "before": "像", "from": "就像", "to": "舉例來", "after": "說在過去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「像舉例來說」，現行逐字稿「像就像說」明顯聽錯。"}
+{"start": 2016.09, "pos": 2, "before": "那一", "from": "開始", "to": "樣", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze-ASR 聽寫為「那一樣」，前後文語意（我每次在回答股票問題的時候→都喜歡講一句話）支持「那一樣」（同樣地），而非「那一開始」。"}
+{"start": 2043.67, "pos": 8, "before": "面提到說", "from": "", "to": "像這個伊朗事件我是怎麼樣看，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 2103.81, "pos": 3, "before": "或是像", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2105.29, "pos": 6, "before": "第三次遠", "from": "徵", "to": "征", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2106.33, "pos": 11, "before": "面兩次遠", "from": "徵", "to": "征", "after": "的錢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2113.09, "pos": 6, "before": "最早去買", "from": "Marvel", "to": "Marvell", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 2603.62, "pos": 10, "before": "接給人家", "from": "摳", "to": " call ", "after": "走", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為 covered call 策略，「摳走」是「call 走」的誤聽"}
 {"start": 2676.04, "pos": 1, "before": "喂", "from": "夢公", "to": "孟恭", "after": "主", "source": "qwen:qwen/qwen3.8-27b", "note": "夢公→孟恭"}
 {"start": 2703.24, "pos": 1, "before": "嗨", "from": "夢公", "to": "孟恭", "after": "大哥", "source": "qwen:qwen/qwen3.8-27b", "note": "夢公→孟恭"}
+{"start": 2800.54, "pos": 6, "before": "6285", "from": "起機", "to": "啟碁", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名錯字修正"}
 {"start": 2804.24, "pos": 7, "before": "ceX的", "from": "Sarling", "to": "Starlink", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "Sarling→Starlink"}
 {"start": 2824.56, "pos": 0, "before": "", "from": "MACO", "to": "Mako", "after": "你做一堆", "source": "qwen:qwen/qwen3.8-27b", "note": "MACO→Mako"}
 {"start": 2827.04, "pos": 4, "before": "結果後來", "from": "MACO", "to": "Mako", "after": "直接快速", "source": "qwen:qwen/qwen3.8-27b", "note": "MACO→Mako"}

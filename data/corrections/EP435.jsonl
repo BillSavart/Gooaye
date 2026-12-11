@@ -1,5 +1,8 @@
 {"start": 73.52, "pos": 6, "before": "加碼再送", "from": "MOB100", "to": "mo幣100", "after": "塊。", "source": "git:bc19257"}
+{"start": 81.38, "pos": 2, "before": "詳細", "from": "情緒", "to": "資訊", "after": "你可以在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「情緒」明顯為「資訊」之誤聽，前後文皆在說優惠活動的詳細內容與連結。"}
+{"start": 176.2, "pos": 0, "before": "", "from": "因為這個地方就是一個很安全的地方。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺句：對照聽寫無此句，且與[172.86]「冰島更是一個很安全的地方」語意完全重複，原音應直接銜接至[177.48]「就是構成非常的簡單」。"}
 {"start": 190.3, "pos": 10, "before": "他那什麼", "from": "Alenda", "to": "Arlanda", "after": " Exp", "source": "git:bc19257"}
+{"start": 380.27, "pos": 2, "before": "然後", "from": "我終於", "to": "最後你", "after": "沒有想到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我終於」與上下文語意不通（前面說派車載你，後面轉折應為「最後沒想到是老闆自己來載」），對照聽寫明確為「然後最後你沒有想到」。"}
 {"start": 386.13, "pos": 11, "before": "oss的", "from": "鄉親", "to": "廂型", "after": "車過來，", "source": "git:bc19257"}
 {"start": 510.88, "pos": 11, "before": "way ", "from": "and Nashville", "to": "in a nutshell", "after": "裡面，", "source": "git:bc19257"}
 {"start": 512.64, "pos": 9, "before": "是你去搭", "from": "Fuel", "to": "Fjord", "after": "的渡輪，", "source": "git:bc19257"}
@@ -7,6 +10,7 @@
 {"start": 840.06, "pos": 4, "before": "孟恭或是", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 858.04, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "下一代產", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 886.72, "pos": 14, "before": "FIA跟", "from": "紅白", "to": "鴻海", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "紅白→鴻海 (company)"}
+{"start": 955.4, "pos": 8, "before": "代號都很", "from": "急", "to": "奇怪", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「每個他媽的那個代號都很奇怪」，上下文在抱怨產品線複雜、代號難懂，「很急」語意不通，應為「很奇怪」。"}
 {"start": 1111.64, "pos": 6, "before": "之前去發", "from": "哥", "to": "", "after": "哥參訪的", "source": "review", "note": "tier1b: MediaTek"}
 {"start": 1296.88, "pos": 5, "before": "接去採用", "from": "靜默", "to": "浸沒", "after": "式，", "source": "git:bc19257"}
 {"start": 1312.2, "pos": 1, "before": "那", "from": "Single Face跟Two Face", "to": "Single-phase跟Two-phase", "after": "都有人使", "source": "git:bc19257"}
@@ -15,11 +19,13 @@
 {"start": 1387.32, "pos": 3, "before": "那除了", "from": "Coplate", "to": "Cold Plate", "after": "之外，", "source": "git:bc19257"}
 {"start": 1425.58, "pos": 9, "before": "old加", "from": "Coplate", "to": "Cold Plate", "after": "就是幾千", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplate→Cold Plate"}
 {"start": 1529.06, "pos": 5, "before": "台灣的奇", "from": "鴻", "to": "鋐", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇鴻→奇鋐"}
+{"start": 1530.18, "pos": 18, "before": "ter跟", "from": "Kuwait", "to": "CoolIt", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Kuwait（科威特）與散熱語境完全不符，對照聽寫為 CoolIt，且後文再次出現 CoolerMaster/CoolIt 可交叉驗證。"}
 {"start": 1576.76, "pos": 1, "before": "高", "from": "REC", "to": "Rack", "after": "數的，", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 1583.06, "pos": 8, "before": "惠的一些", "from": "華規", "to": "滑軌", "after": "廠商跟機", "source": "git:bc19257"}
 {"start": 1710.12, "pos": 1, "before": "在", "from": "匯", "to": "輝", "after": "達這邊其", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
 {"start": 1734.02, "pos": 1, "before": "但", "from": "匯", "to": "輝", "after": "達的產品", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
 {"start": 1754.0, "pos": 3, "before": "那其實", "from": "匯", "to": "輝", "after": "達複雜的", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
+{"start": 1767.72, "pos": 0, "before": "", "from": "", "to": "幹", "after": "我一直以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認此處有髒話「幹」，現行逐字稿漏掉"}
 {"start": 1848.98, "pos": 11, "before": "服器整個", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
 {"start": 1854.28, "pos": 16, "before": "錢還是被", "from": "揮打", "to": "輝達", "after": "賺走，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1901.94, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
@@ -33,6 +39,7 @@
 {"start": 2032.78, "pos": 3, "before": "能夠讓", "from": "秋口", "to": "Choco", "after": "來你的麥", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2040.58, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "現在不在", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2043.68, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "在瑞典，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2045.94, "pos": 1, "before": "那", "from": "早", "to": "不知道", "after": "就之後有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那不知道就之後」，現行逐字稿「那早就之後」明顯聽錯語音。"}
 {"start": 2050.9, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2058.72, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2062.68, "pos": 14, "before": "50%買", "from": "VO", "to": "VOO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}

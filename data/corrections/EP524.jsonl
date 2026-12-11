@@ -8,10 +8,12 @@
 {"start": 749.48, "pos": 9, "before": "是做這個", "from": "PowerPimic", "to": "PMIC", "after": "的，", "source": "git:a4277a0"}
 {"start": 1079.66, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的一個財", "source": "git:a4277a0"}
 {"start": 1090.16, "pos": 1, "before": "以", "from": "回答", "to": "輝達", "after": "來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1173.51, "pos": 10, "before": "開出來是", "from": "bid", "to": "beat", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論財報超出預期（beat），Breeze 亦聽為 beat，「bid」為明顯誤聽。"}
 {"start": 1239.94, "pos": 11, "before": "入的營收", "from": "Kager", "to": "CAGR", "after": "是50%", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; Kager是→CAGR是"}
 {"start": 1247.42, "pos": 14, "before": "了5年的", "from": "Kager", "to": "CAGR", "after": "是45%", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; Kager是→CAGR是; 的Kager→的CAGR"}
 {"start": 1260.52, "pos": 5, "before": "套它給的", "from": "Kager", "to": "CAGR", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
 {"start": 1278.56, "pos": 6, "before": "體營收的", "from": "Kager", "to": "CAGR", "after": "是給一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; Kager是→CAGR是; 的Kager→的CAGR"}
+{"start": 1327.38, "pos": 9, "before": "有些人會", "from": "Low", "to": " lose share", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論市佔率變化，\"lose share\"（失去份額）才是正確用語，Whisper 誤聽為 \"Low\"。"}
 {"start": 1389.02, "pos": 3, "before": "5年的", "from": "K格", "to": "CAGR", "after": "啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 1418.9, "pos": 10, "before": "的5年的", "from": "K格", "to": "CAGR", "after": "這麼高，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 1481.66, "pos": 8, "before": "是去針對", "from": "COWAS", "to": "CoWoS", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
@@ -24,6 +26,7 @@
 {"start": 1763.58, "pos": 6, "before": "我能夠跟", "from": "古來", "to": "股癌", "after": "一樣幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1765.62, "pos": 3, "before": "台灣的", "from": "青年", "to": "氫能", "after": "可能比較", "source": "git:a4277a0"}
 {"start": 1828.24, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大安安，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1876.18, "pos": 0, "before": "", "from": "那這樣", "to": "盡量", "after": "不要再撞", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「盡量」，語境為祝願出國安全，非「那這樣」。"}
 {"start": 1882.0, "pos": 0, "before": "", "from": "SAPNOTICA", "to": "Subnautica", "after": "戴耳機玩", "source": "git:a4277a0"}
 {"start": 2102.79, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好久沒", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2111.91, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -45,3 +48,4 @@
 {"start": 2929.6, "pos": 2, "before": "也祝", "from": "AIDA", "to": "癌大", "after": "一家人健", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2933.74, "pos": 3, "before": "然後跟", "from": "INFRONTIA", "to": "Inferentia", "after": ",", "source": "git:a4277a0"}
 {"start": 2960.04, "pos": 3, "before": "就成如", "from": "HUK在EARNINGS CODE", "to": "Hock Tan 在 Earnings Call", "after": "裡面，", "source": "git:a4277a0"}
+{"start": 2960.04, "pos": 1, "before": "就", "from": "成", "to": "誠", "after": "如Hoc", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「成如」為「誠如」之誤聽，對照聽寫亦標記為「誠如」。"}

@@ -6,9 +6,22 @@
 {"start": 102.76, "pos": 11, "before": "有搭配著", "from": "Stating", "to": "Statin", "after": "的藥物在", "source": "git:a4277a0"}
 {"start": 102.76, "pos": 30, "before": "是開一個", "from": "副", "to": "複", "after": "方，也就", "source": "git:a4277a0"}
 {"start": 118.3, "pos": 42, "before": "後只要靠", "from": "Lacovil", "to": "Leqvio", "after": "，就是這", "source": "git:a4277a0"}
+{"start": 357.5, "pos": 0, "before": "", "from": "", "to": "那這也不是要去指控說", "after": "所以哪一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人眼→冷眼，補回漏句"}
+{"start": 357.5, "pos": 29, "before": "西不一定", "from": "", "to": "是", "after": "真的，我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人眼→冷眼，補回漏句"}
+{"start": 357.5, "pos": 40, "before": "定要怎樣", "from": "人", "to": "冷", "after": "眼旁觀之", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人眼→冷眼，補回漏句"}
+{"start": 357.5, "pos": 46, "before": "旁觀之類", "from": "的", "to": "", "after": "，不是這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人眼→冷眼，補回漏句"}
+{"start": 362.74, "pos": 33, "before": "去，然後", "from": "就", "to": "突然", "after": "發現說可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「突然」及句尾「或什麼的」。"}
+{"start": 362.74, "pos": 45, "before": "有誤會的", "from": "", "to": "或什麼的", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「突然」及句尾「或什麼的」。"}
 {"start": 858.46, "pos": 13, "before": "的話就是", "from": "MIA45045", "to": "MI450", "after": "啦", "source": "git:a4277a0"}
+{"start": 858.46, "pos": 18, "before": "I450", "from": "", "to": "、MI455", "after": "啦", "source": "dual_asr:breeze25+qwen4+pass2", "note": "型號漏聽修正"}
+{"start": 862.94, "pos": 0, "before": "", "from": "那接下來幾年", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "與 [861.50]「那在接下來幾年」完全重複，對照聽寫此處無對應的第二次出現，屬幻覺重複行。"}
 {"start": 866.76, "pos": 16, "before": "如果你用", "from": "MIA450", "to": "MI450", "after": "來算的話", "source": "git:a4277a0"}
 {"start": 919.28, "pos": 30, "before": "或者像是", "from": "Oregon", "to": "Oracle", "after": "啊", "source": "llm:qwen/qwen3.8-27b", "note": "Oregon→Oracle (company)"}
+{"start": 1056.64, "pos": 23, "before": "角度還是", "from": "", "to": "會", "after": "覺得就持", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它及漏字修正"}
+{"start": 1056.64, "pos": 29, "before": "得就持續", "from": "", "to": "的", "after": "去關注他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它及漏字修正"}
+{"start": 1056.64, "pos": 33, "before": "的去關注", "from": "他，就", "to": "它，所以", "after": "我也很好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它及漏字修正"}
+{"start": 1056.64, "pos": 42, "before": "也很好奇", "from": "他", "to": "它", "after": "搞不好這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它及漏字修正"}
+{"start": 1056.64, "pos": 46, "before": "它搞不好", "from": "這邊", "to": "最後面", "after": "真的可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它及漏字修正"}
 {"start": 1071.12, "pos": 42, "before": "做出像是", "from": "酷打的含屍褲", "to": "CUDA 的函式庫", "after": "然後來", "source": "git:a4277a0"}
 {"start": 1161.94, "pos": 33, "before": "反正就是", "from": "紅白", "to": "鴻佰", "after": "，也就是", "source": "git:a4277a0"}
 {"start": 1161.94, "pos": 39, "before": "，也就是", "from": "紅", "to": "鴻", "after": "海下面的", "source": "git:a4277a0"}
@@ -23,9 +36,14 @@
 {"start": 1249.28, "pos": 0, "before": "", "from": "Button Up", "to": "Bottom-up", "after": "的角度，", "source": "git:a4277a0"}
 {"start": 1306.04, "pos": 25, "before": "h，或是", "from": "Calling", "to": "Quarter", "after": " on ", "source": "git:a4277a0"}
 {"start": 1306.04, "pos": 36, "before": " on ", "from": "Calling", "to": "Quarter", "after": "，他是W", "source": "git:a4277a0"}
+{"start": 1418.35, "pos": 10, "before": "那個要放", "from": "廉價", "to": "連假", "after": "的錢，那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[1429.19]「廉價放完」同為誤聽，對照聽寫與上下文（上上禮拜五、連假後開高8-9%）確認應為「連假」。"}
 {"start": 1603.81, "pos": 18, "before": "己像像打", "from": "泥雞", "to": "妮姬", "after": "的一些戰", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬; 泥雞的→妮姬的"}
 {"start": 1619.59, "pos": 6, "before": "某一個豬", "from": "食", "to": "屎", "after": "屋上班，", "source": "llm:qwen/qwen3.8-27b", "note": "豬食屋→豬屎屋 (term)"}
 {"start": 1955.62, "pos": 8, "before": "外面什麼", "from": "諸聖遺址", "to": "豬腎移植", "after": "就已經很", "source": "git:a4277a0"}
+{"start": 1961.96, "pos": 32, "before": "自己好過", "from": "癮", "to": "意", "after": "啦，只是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「好過意」，語意為讓自己心裡好過一些；「好過癮」語意不通。"}
+{"start": 1966.36, "pos": 0, "before": "", "from": "", "to": "我就還是用這個心態去面對未來，", "after": "我就還是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "多數人家→多頭派，修正誤聽"}
+{"start": 1966.36, "pos": 43, "before": "個科技的", "from": "大多數人家", "to": "多頭派", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "多數人家→多頭派，修正誤聽"}
+{"start": 1970.14, "pos": 0, "before": "", "from": "大多投", "to": "多頭", "after": "派，即便", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論投資立場（做多賺比較多錢），應為「多頭派」而非「大多投派」。"}
 {"start": 2158.42, "pos": 31, "before": "是臺達加", "from": "臺", "to": "台", "after": "積想問還", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2188.1, "pos": 11, "before": "臺達或是", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2198.3, "pos": 7, "before": "積啊什麼", "from": "茂", "to": "貿", "after": "聯啊建設", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
@@ -38,6 +56,8 @@
 {"start": 2285.9, "pos": 15, "before": "萬歲謝謝", "from": "夢工", "to": "孟恭", "after": "大大無私", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 2292.98, "pos": 2, "before": "希望", "from": "夢工", "to": "孟恭", "after": "大大祝他", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2292.98, "pos": 15, "before": "利最後祝", "from": "夢工", "to": "孟恭", "after": "大一家跟", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2407.22, "pos": 19, "before": "香有四季", "from": "購您廉價", "to": "共您連假", "after": "慢慢看愛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「購您廉價」語意不通，對照聽寫為「共您連假」（連假期間慢慢看），前後文語境完全吻合。"}
+{"start": 2412.92, "pos": 13, "before": "薦那這一", "from": "步呢", "to": "部", "after": "也是我在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這一步」應為「這一部」（指動畫作品）；「呢」為口語多餘字，對照聽寫無此字且句子更通順。"}
 {"start": 2416.24, "pos": 9, "before": "一個那個", "from": "古矮", "to": "股癌", "after": "的遊行", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 2444.6, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2465.0, "pos": 12, "before": "二寶吧嗨", "from": "愛", "to": "癌", "after": "大9月底", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -48,12 +68,20 @@
 {"start": 2500.36, "pos": 9, "before": "一次發現", "from": "愛", "to": "癌", "after": "大真的把", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2505.32, "pos": 2, "before": "那祝", "from": "愛", "to": "癌", "after": "大每天都", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2524.12, "pos": 14, "before": "紅了眼眶", "from": "EP957", "to": "EP598", "after": "說的這個", "source": "git:a4277a0"}
+{"start": 2544.0, "pos": 28, "before": "問題請夢", "from": "狗", "to": "公", "after": "用猛男踩", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「夢狗」非詞庫專有名詞，此處語意指稱主持人孟恭（夢公），Breeze 亦未聽出「夢狗」。"}
+{"start": 2561.33, "pos": 16, "before": "什麼時候", "from": "就要", "to": "叫", "after": "做夠了", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 與語意皆為「叫做夠了」，現行逐字稿「就要做夠了」明顯聽錯。"}
 {"start": 2693.8, "pos": 25, "before": "3675", "from": "德維", "to": " 德微", "after": "", "source": "git:a4277a0"}
 {"start": 2725.27, "pos": 5, "before": "你那個德", "from": "維", "to": "微", "after": "真的很久", "source": "qwen:qwen/qwen3.8-27b", "note": "德維→德微"}
+{"start": 2768.11, "pos": 2, "before": "需要", "from": "給笑", "to": "gay校", "after": "的人之類", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「給笑」為「gay校」之誤聽，對照聽寫明確標註 gay 校，且上下文在談論如果選了另一條路可能成為需要gay校（搞笑）的人。"}
 {"start": 2939.23, "pos": 17, "before": "安可以用", "from": "福利連", "to": "芙莉蓮", "after": "卡到蛋的", "source": "git:a4277a0"}
 {"start": 2943.57, "pos": 0, "before": "", "from": "辛", "to": "欣", "after": "梅爾卡到", "source": "git:a4277a0"}
 {"start": 2946.91, "pos": 8, "before": "寶貝有看", "from": "戀巨", "to": "鏈鋸", "after": "人嗎雷傑", "source": "git:a4277a0"}
 {"start": 2946.91, "pos": 12, "before": "鏈鋸人嗎", "from": "雷傑", "to": "蕾潔", "after": "真的好像", "source": "git:a4277a0"}
 {"start": 2946.91, "pos": 28, "before": "也好期待", "from": "福利連", "to": "芙莉蓮", "after": "第二季我", "source": "git:a4277a0"}
+{"start": 2973.43, "pos": 0, "before": "", "from": "Belle M", "to": "Bell and", "after": " Bur", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 Bell and Burton，現行逐字稿的 Belle M Burton 明顯誤聽。"}
+{"start": 3014.92, "pos": 8, "before": "為什麼都", "from": "幾人嗎", "to": "擠得", "after": "到處都是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幾人嗎→擠得，去掉多餘字"}
 {"start": 3017.86, "pos": 3, "before": "你就是", "from": "隻", "to": "只", "after": "會", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3043.12, "pos": 17, "before": "的人就是", "from": "他", "to": "她", "after": "在西班牙", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Whisper 將整句重複輸出兩次（幻覺），且「他」應為「她」（指老婆）。對照聽寫確認只說一次，代詞為女性。"}
+{"start": 3043.12, "pos": 28, "before": "在義大利", "from": "他", "to": "她", "after": "也是沒有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Whisper 將整句重複輸出兩次（幻覺），且「他」應為「她」（指老婆）。對照聽寫確認只說一次，代詞為女性。"}
+{"start": 3043.12, "pos": 40, "before": "那種狀態", "from": "就是他在西班牙或是在義大利他也是沒有朋友的那種狀態", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Whisper 將整句重複輸出兩次（幻覺），且「他」應為「她」（指老婆）。對照聽寫確認只說一次，代詞為女性。"}
 {"start": 3078.88, "pos": 43, "before": "爆說我不", "from": "死", "to": "食", "after": "人間煙火", "source": "git:a4277a0"}

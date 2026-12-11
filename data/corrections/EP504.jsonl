@@ -2,9 +2,16 @@
 {"start": 15.24, "pos": 13, "before": "體貼老婆", "from": "做", "to": "坐", "after": "尿派的孟", "source": "git:a4277a0"}
 {"start": 15.24, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "提供電壺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 37.6, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "電壺刀特", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 37.6, "pos": 4, "before": "飛利浦電", "from": "壺", "to": "鬍", "after": "刀特殊刀", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文業配區段已用「電鬍刀」，此處「電壺刀」為同音誤聽，應統一為電鬍刀"}
+{"start": 37.6, "pos": 56, "before": "渣感的電", "from": "壺", "to": "鬍", "after": "刀。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文業配區段已用「電鬍刀」，此處「電壺刀」為同音誤聽，應統一為電鬍刀"}
 {"start": 47.78, "pos": 4, "before": "雙11與", "from": "古來", "to": "股癌", "after": "優惠價1", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 47.78, "pos": 57, "before": "出國買更", "from": "高", "to": "劃算", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "高→劃，簡體需改"}
+{"start": 55.38, "pos": 13, "before": "2號，這", "from": "名題目", "to": "邊提供", "after": "給所有需", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「這邊提供給」，現行逐字稿「這名題目給」明顯聽錯"}
 {"start": 94.18, "pos": 65, "before": "是我們在", "from": "GFK", "to": "JFK", "after": "落地的時", "source": "git:a4277a0"}
+{"start": 189.42, "pos": 12, "before": "想自己在", "from": "上場", "to": "唱的", "after": "過程之中", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「唱的過程」，上下文是美國旅行中在電視/ pub 唱歌的回憶，「上場」語意不通。但無法完全排除其他可能，信心中等。"}
 {"start": 195.7, "pos": 21, "before": "放的歌是", "from": "Coplay", "to": "Coldplay", "after": "的Spe", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 406.59, "pos": 18, "before": "排隊，排", "from": "成三個", "to": "超久", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「排成三個」語意不通，對照聽寫為「排超久」，與後文「可能要排一個多小時」邏輯一致。"}
+{"start": 528.06, "pos": 21, "before": "，就會像", "from": "倫巴", "to": "Roomba", "after": "掃地機器", "source": "dual_asr:breeze25+qwen4+pass2", "note": "倫巴→Roomba，iRobot 掃地機器人品牌名，上下文完全吻合"}
 {"start": 792.46, "pos": 8, "before": "家都聚焦", "from": "臺", "to": "台", "after": "積。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 794.18, "pos": 8, "before": "覺得聚焦", "from": "臺", "to": "台", "after": "積。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 797.8, "pos": 2, "before": "反而", "from": "臺", "to": "台", "after": "積我認為", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -18,6 +25,7 @@
 {"start": 1201.86, "pos": 6, "before": "就剩一個", "from": "紅", "to": "鴻", "after": "準.", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
 {"start": 1202.74, "pos": 0, "before": "", "from": "紅", "to": "鴻", "after": "準的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
 {"start": 1203.58, "pos": 0, "before": "", "from": "紅", "to": "鴻", "after": "準的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
+{"start": 1207.2, "pos": 7, "before": "在做這個", "from": "衰人", "to": "水冷", "after": "的.", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「衰人」為誤聽，對照聽寫及上下文（鴻準水冷業務、後文「營收是認在他這邊」）確認原音為「水冷」。"}
 {"start": 1591.08, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好.", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1601.76, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好.", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1604.8, "pos": 3, "before": "想要請", "from": "Ida", "to": "癌大", "after": "幫我祝1", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -34,25 +42,32 @@
 {"start": 1861.94, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1865.56, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大善心幫", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1910.96, "pos": 5, "before": "先先恭喜", "from": "來", "to": "癌", "after": "大二子來", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2029.64, "pos": 12, "before": "是他生日", "from": "雙逐.", "to": "希望主委可以祝我老公華肥生日快樂，也可以祝我老公華肥生日快樂。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原漏句但保留原句"}
 {"start": 2072.64, "pos": 2, "before": "多聽", "from": "骨牌", "to": "股癌", "after": ".", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2085.04, "pos": 0, "before": "", "from": "and秋口", "to": "andChoco", "after": "也一直幸", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2106.6, "pos": 4, "before": "一路聽著", "from": "矮", "to": "癌", "after": "大.", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2110.06, "pos": 7, "before": "己能夠依", "from": "矮", "to": "癌", "after": "大為榜樣", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2113.98, "pos": 3, "before": "也謝謝", "from": "矮", "to": "癌", "after": "大分享一", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2122.54, "pos": 2, "before": "那祝", "from": "矮", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2124.24, "pos": 5, "before": "票績效爆", "from": "噴喔", "to": "棚", "after": ".", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「爆噴」為誤聽，對照聽寫為「爆棚」，且留言語境中「績效爆棚」為常見用法。"}
 {"start": 2129.68, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大愛喝牛", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2144.56, "pos": 4, "before": "自從介紹", "from": "骨牌", "to": "股癌", "after": "給老婆聽", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 2156.16, "pos": 0, "before": "", "from": "祝", "to": "下面一位 玩", "after": "你一個月", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「祝你」實為「下面一位」，是主持人在介紹下一位讀信的聽眾。對照聽寫明確標註「下面一位」。"}
 {"start": 2189.2, "pos": 3, "before": "主委的", "from": "Parentier.", "to": "Palantir.", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
+{"start": 2265.25, "pos": 6, "before": "生日快樂", "from": "", "to": "嗎", "after": ".", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「嗎」，現行漏字"}
 {"start": 2265.93, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "永遠愛你", "source": "git:a4277a0"}
 {"start": 2406.56, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好.", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2595.99, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好.", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2599.35, "pos": 2, "before": "都是", "from": "挨", "to": "癌", "after": "大的忠實", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2600.63, "pos": 5, "before": "友常常把", "from": "挨", "to": "癌", "after": "大.", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2602.97, "pos": 5, "before": "會自豪跟", "from": "挨", "to": "癌", "after": "大.", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2641.82, "pos": 5, "before": "後完全不", "from": "找", "to": "著", "after": "痕跡的.", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不著痕跡」為固定成語，對照聽寫亦為「不著痕跡」。"}
 {"start": 2720.98, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大安.", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2734.6, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大分享兒", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2745.06, "pos": 3, "before": "那祝福", "from": "艾", "to": "癌", "after": "大.", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2749.86, "pos": 0, "before": "", "from": "", "to": "Lisa二寶懷孕生產一切都順利. ", "after": "開心健康", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「全家身體健康」與「開心健康長大」之間有「Lisa二寶懷孕生產一切都順利」，現行逐字稿明顯漏聽此句。"}
 {"start": 2842.81, "pos": 4, "before": "然後想問", "from": "來", "to": "癌", "after": "大247", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2854.63, "pos": 0, "before": "", "from": "因為你", "to": "我已經", "after": "講過很多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「我已經講過很多次了」，現行逐字稿誤將「我已經」聽成「因為你」。"}
 {"start": 2865.51, "pos": 0, "before": "", "from": "倒線價", "to": "導線架", "after": "三雄我覺", "source": "git:a4277a0"}
 {"start": 2872.61, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好.", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2891.4, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好.", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -9,6 +9,8 @@
 {"start": 272.52, "pos": 2, "before": "林哲", "from": "軒", "to": "瑄", "after": "是還蠻喜", "source": "git:d43172a"}
 {"start": 288.64, "pos": 7, "before": "對於林哲", "from": "軒", "to": "瑄", "after": "來講", "source": "git:d43172a"}
 {"start": 322.38, "pos": 5, "before": "可是林哲", "from": "軒", "to": "瑄", "after": "", "source": "git:d43172a"}
+{"start": 347.9, "pos": 3, "before": "幹 你", "from": "那QA", "to": "在 chill 啊", "after": "小", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫還原為「你在chill啊小」，符合上下文語意（自嘲節目內容），現行逐字稿的「你那QA小」明顯是辨識幻覺。"}
+{"start": 550.96, "pos": 8, "before": "們真的很", "from": "極為", "to": "急耶", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「極為」在此語意不通，對照聽寫為「很急耶」，且上下文是聽眾偷拍、幫他證明沒有偷看，說「很急」才合理。"}
 {"start": 710.04, "pos": 0, "before": "", "from": "副幫", "to": "富邦", "after": "總冠軍", "source": "qwen:qwen/qwen3.8-27b", "note": "副幫→富邦"}
 {"start": 717.48, "pos": 5, "before": "非常感謝", "from": "副幫", "to": "富邦", "after": "的邀請", "source": "qwen:qwen/qwen3.8-27b", "note": "副幫→富邦"}
 {"start": 801.14, "pos": 0, "before": "", "from": "橫幅子", "to": "荷姆茲", "after": "海峽的一", "source": "git:d43172a"}
@@ -21,6 +23,7 @@
 {"start": 1541.58, "pos": 2, "before": "像是", "from": "彈", "to": "鉭", "after": "電容", "source": "git:d43172a"}
 {"start": 1609.98, "pos": 0, "before": "", "from": "CPU", "to": "CPO", "after": "感覺", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1611.9, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "好像比其", "source": "git:d43172a"}
+{"start": 1839.16, "pos": 0, "before": "", "from": "管好", "to": "直到", "after": "已知賺錢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "以致不通，改直到"}
 {"start": 2039.16, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2041.08, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2052.56, "pos": 4, "before": "像前幾集", "from": "愛", "to": "癌", "after": "大有分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -30,6 +33,7 @@
 {"start": 2213.14, "pos": 0, "before": "", "from": "Kyberac", "to": "Kyber", "after": "要用到的", "source": "git:d43172a"}
 {"start": 2246.98, "pos": 1, "before": "當", "from": "CPU", "to": "CPO", "after": "的話題開", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2261.7, "pos": 12, "before": "去買一些", "from": "Marvel", "to": "Marvell", "after": "", "source": "git:d43172a"}
+{"start": 2352.14, "pos": 0, "before": "", "from": "像因為", "to": "下面一位", "after": "川川終於", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「下面一位」，上下文是切換到下一位聽眾留言的轉場語句，「像因為」明顯誤辨。"}
 {"start": 2366.46, "pos": 0, "before": "", "from": "TSP", "to": "DSP", "after": "", "source": "git:d43172a"}
 {"start": 2367.12, "pos": 0, "before": "", "from": "CPU", "to": "CPO", "after": "", "source": "git:d43172a"}
 {"start": 2384.8, "pos": 3, "before": "那再來", "from": "CPU", "to": "CPO ", "after": "製程設備", "source": "git:d43172a"}
@@ -37,3 +41,6 @@
 {"start": 2426.32, "pos": 4, "before": "然後再來", "from": "CPU", "to": "CPO", "after": "製程設備", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2450.04, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大有想家", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2462.82, "pos": 4, "before": "那之前聽", "from": "海", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2548.92, "pos": 5, "before": "我不知道", "from": "怎", "to": "為什", "after": "麼她罵人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「但我不知道為什麼她罵人的時候」，現行漏了「為什麼」。"}
+{"start": 2769.97, "pos": 7, "before": "他小朋友", "from": "下老闆", "to": "笑把那個", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「下老闆」為明顯誤聽，對照聽寫與上下文語意（逗小孩笑、把東西給小朋友）可確認原音為「笑把那個」。"}
+{"start": 2821.09, "pos": 0, "before": "", "from": "外得", "to": "所以當你今天講出來的", "after": "很多東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前半段幻覺需去除"}

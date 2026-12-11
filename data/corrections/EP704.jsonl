@@ -2,11 +2,15 @@
 {"start": 8.0, "pos": 46, "before": "西都在網", "from": "絡", "to": "路", "after": "上完成。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 15.58, "pos": 30, "before": "家不同網", "from": "絡", "to": "路", "after": "的環境下", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 25.82, "pos": 27, "before": "平常的網", "from": "絡", "to": "路", "after": "服務，就", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 56.12, "pos": 13, "before": "也有無日", "from": "製", "to": "誌", "after": "政策，不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「無日製」明顯為「無日誌」（no-log）的聽錯，對照聽寫亦為「無日誌」。"}
 {"start": 61.92, "pos": 21, "before": "專屬鏈接", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "輸入優惠", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye"}
 {"start": 61.92, "pos": 19, "before": "欄的專屬", "from": "鏈接", "to": "連結", "after": "nord", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 61.92, "pos": 44, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 68.84, "pos": 18, "before": "案還會加", "from": "證", "to": "贈", "after": "4個月，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「加證」明顯為「加贈」（額外贈送）的聽錯，對照聽寫亦為「加贈」。"}
+{"start": 199.2, "pos": 16, "before": "個事情，", "from": "啟程", "to": "起承", "after": "轉合這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「啟程轉合」為聽錯，原音應為成語「起承轉合」（起、承、轉、合），對照聽寫明確標註為「起承轉合」。"}
 {"start": 308.4, "pos": 10, "before": "在早期的", "from": "古來", "to": "股癌", "after": "，我認為", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 351.78, "pos": 24, "before": "你去看網", "from": "絡", "to": "路", "after": "上大家對", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 423.22, "pos": 64, "before": "在那邊海", "from": "學", "to": "巡", "after": "，然後你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「海學」無意義，對照聽寫為「海巡」，且上下文（看人家有沒有在偷罵你）完全吻合網路上海巡仔的行為描述。"}
 {"start": 465.72, "pos": 10, "before": "說，在網", "from": "絡", "to": "路", "after": "上有一個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 468.2, "pos": 20, "before": "nny的", "from": "賬", "to": "帳", "after": "號，他一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 473.38, "pos": 7, "before": "就是這個", "from": "賬", "to": "帳", "after": "號呢，我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -24,28 +28,36 @@
 {"start": 1055.38, "pos": 5, "before": "要去對標", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1056.88, "pos": 1, "before": "那", "from": "Enthropic", "to": "Anthropic", "after": "是因為", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1069.96, "pos": 3, "before": "調到跟", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1316.29, "pos": 5, "before": "來是一個", "from": "Trade", "to": "tray", "after": "裡面", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論伺服器叢集架構（chip→tray→rack→data center），「Trade」為「tray」的誤聽。"}
 {"start": 1369.11, "pos": 2, "before": "因為", "from": "Marvel", "to": "Marvell", "after": "在過去", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1379.67, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "講很久", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1387.47, "pos": 2, "before": "帶狀", "from": "而", "to": "啊", "after": "在分享", "source": "dual_asr:breeze25+qwen4+pass2", "note": "而在→啊，修正錯字"}
+{"start": 1408.53, "pos": 4, "before": "那再來到", "from": "2031", "to": "2030", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文提到「差不多是2026年的10倍」，以2028年200億推算，10倍約為2030年的700-900億營收；對照聽寫亦為2030。"}
 {"start": 1410.93, "pos": 0, "before": "", "from": "7%的營售", "to": "700", "after": "", "source": "git:d43172a"}
 {"start": 1411.33, "pos": 0, "before": "", "from": "100到", "to": "到 ", "after": "900億", "source": "git:d43172a"}
 {"start": 1411.33, "pos": 5, "before": " 900", "from": "", "to": " ", "after": "億的一個", "source": "git:d43172a"}
 {"start": 1440.97, "pos": 0, "before": "", "from": "Service", "to": "SerDes", "after": "", "source": "git:d43172a"}
 {"start": 1441.33, "pos": 6, "before": "U或者是", "from": "CPU", "to": "CPO", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1536.27, "pos": 5, "before": "可能看到", "from": "Marvel", "to": "Marvell", "after": "這樣子", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1568.25, "pos": 5, "before": "有可能它", "from": "RAM", "to": "ramp", "after": "的速度會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論產能爬坡速度，應為「ramp」而非記憶體「RAM」。對照聽寫亦標註為 ramp。"}
 {"start": 1596.55, "pos": 6, "before": "要使用電", "from": "江", "to": "漿", "after": "子", "source": "git:d43172a"}
 {"start": 1599.05, "pos": 7, "before": "找這種電", "from": "江", "to": "漿", "after": "子", "source": "git:d43172a"}
 {"start": 1672.23, "pos": 3, "before": "像是信", "from": "華", "to": "驊", "after": " 新唐", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1695.63, "pos": 3, "before": "原來信", "from": "華", "to": "驊", "after": "的營收這", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1733.97, "pos": 3, "before": "就是信", "from": "華", "to": "驊", "after": "的營收", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1739.41, "pos": 3, "before": "為什麼", "from": "Marvel", "to": "Marvell", "after": "要去切這", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1762.57, "pos": 0, "before": "", "from": "益值", "to": "異質", "after": "整合封裝", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論晶片整合技術，正確術語為「異質整合封裝」(heterogeneous integration)，非「益值」。"}
 {"start": 1789.15, "pos": 7, "before": "時候去搞", "from": "星堂", "to": "新唐", "after": "是賠錢", "source": "qwen:qwen/qwen3.8-27b", "note": "星堂→新唐"}
 {"start": 1827.19, "pos": 1, "before": "信", "from": "華", "to": "驊", "after": "的股價就", "source": "qwen:qwen/qwen3.8-27b", "note": "信華→信驊"}
 {"start": 1847.25, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "這一次的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1859.15, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "他在這些", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2052.92, "pos": 2, "before": "像黃", "from": "文軒", "to": "仁勳", "after": "有一次在", "source": "git:d43172a"}
 {"start": 2108.48, "pos": 5, "before": "片放在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2197.44, "pos": 4, "before": "下面一位", "from": "壯義", "to": "莊益", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「壯義」為「莊益」（人名）的誤聽，對照聽寫與後文脈絡可確認。"}
 {"start": 2198.68, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2213.28, "pos": 3, "before": "那祝孟", "from": "宮", "to": "恭", "after": "全家健康", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 2256.74, "pos": 0, "before": "", "from": "以", "to": "變成我現在自己眼睛閉", "after": "上就一切", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行稿漏聽「變成我現在自己眼睛閉上」，且「以上就」為幻覺；對照聽寫與前文「把這個世界縮小」語意吻合。"}
+{"start": 2256.74, "pos": 16, "before": "一切都變", "from": "得", "to": "成", "after": "黑暗", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行稿漏聽「變成我現在自己眼睛閉上」，且「以上就」為幻覺；對照聽寫與前文「把這個世界縮小」語意吻合。"}
 {"start": 2297.34, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號不要講", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2444.3, "pos": 2, "before": "那個", "from": "Owader", "to": "All Weather", "after": " Por", "source": "git:d43172a"}
 {"start": 2486.08, "pos": 2, "before": "那個", "from": "Owader", "to": "All Weather", "after": " Por", "source": "git:d43172a"}

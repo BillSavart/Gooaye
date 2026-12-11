@@ -1,17 +1,35 @@
 {"start": 0.0, "pos": 18, "before": "期節目由", "from": "Sally", "to": "Saily", "after": "贊助。", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 15.42, "pos": 9, "before": "你是使用", "from": "Sally", "to": "Saily", "after": " eSI", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 28.06, "pos": 134, "before": "PP：華", "from": "股市", "to": "視是", "after": "查財經新", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ無此段，原音非滑鼠一式"}
 {"start": 49.36, "pos": 9, "before": "都是使用", "from": "Sally", "to": "Saily", "after": "：也會用", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 49.36, "pos": 22, "before": "我自己的", "from": "Sally", "to": "Saily", "after": "去幫家人", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 49.36, "pos": 61, "before": "的是大推", "from": "Sally", "to": "Saily", "after": " APP", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 49.36, "pos": 137, "before": "屬優惠：", "from": "Sally", "to": "Saily", "after": " eSI", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 103.0, "pos": 5, "before": "也不知道", "from": "怎", "to": "為什", "after": "麼我會走", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「為」，Breeze 與上下文語意均支持「為什麼」。"}
 {"start": 207.8, "pos": 38, "before": "候其實何", "from": "靖民", "to": "勁旻", "after": "也在現場", "source": "llm:qwen/qwen3.8-27b", "note": "何靖民→何勁旻 (proper_noun)"}
+{"start": 346.68, "pos": 21, "before": "定上輩子", "from": "就有", "to": "救了", "after": "什麼東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「救了什麼東西」，現行逐字稿漏聽「救」字。"}
+{"start": 489.5, "pos": 29, "before": "後你想說", "from": "Joeman這", "to": "九妹那", "after": "個節目他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講女性創作者（九妹），且 Joeman 本身就有商業收益，不會問「為什麼不做」；對照聽寫一致為「九妹」。"}
+{"start": 489.5, "pos": 35, "before": "那個節目", "from": "他", "to": "她", "after": "自己有錢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講女性創作者（九妹），且 Joeman 本身就有商業收益，不會問「為什麼不做」；對照聽寫一致為「九妹」。"}
+{"start": 541.5, "pos": 14, "before": "要的一些", "from": "派對", "to": "排列", "after": "組合跟路", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「派對組合」顯然是語音辨識錯誤，上下文在談論選擇方向與路線，「排列組合」才是正確用語。"}
+{"start": 643.83, "pos": 8, "before": "我自己開", "from": "開心心", "to": "話題", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講被動回答沒問題、但主動開話題不行，「開話題」才合理。"}
+{"start": 769.09, "pos": 8, "before": "下來進入", "from": "上個", "to": "市場的", "after": "話題", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「進入市場的話題」，且後文緊接「那這個市場呢」，確認原音為「市場的話題」。"}
 {"start": 828.77, "pos": 2, "before": "因為", "from": "Nitobo", "to": "Nittobo", "after": "又跳上去", "source": "git:d43172a"}
 {"start": 830.05, "pos": 1, "before": "那", "from": "Nitobo", "to": "Nittobo", "after": "跳上去", "source": "git:d43172a"}
 {"start": 834.63, "pos": 3, "before": "那其實", "from": "Nitobo", "to": "Nittobo", "after": "前面殺下", "source": "git:d43172a"}
 {"start": 848.85, "pos": 0, "before": "", "from": "波鮮", "to": "玻纖", "after": "布這邊", "source": "git:d43172a"}
 {"start": 863.27, "pos": 0, "before": "", "from": "波鮮", "to": "玻纖", "after": "布就因為", "source": "git:d43172a"}
+{"start": 884.45, "pos": 2, "before": "它的", "from": "未", "to": "", "after": "耐量夠大", "source": "dual_asr:breeze25+qwen4+pass2", "note": "未耐量→耐量"}
+{"start": 923.63, "pos": 9, "before": "值是開始", "from": "狠", "to": "很", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「狠」為同音誤字，語意上應為「很」（程度副詞），對照聽寫亦為「很」。"}
+{"start": 925.95, "pos": 6, "before": "甚至是盤", "from": "疊", "to": "跌", "after": "的狀態呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「盤疊」為誤字，股市術語應為「盤跌」（盤中下跌），與上下文淨值持續貶損語意一致。"}
+{"start": 935.99, "pos": 5, "before": "是有東西", "from": "給賠", "to": "可以放", "after": "上去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「給賠上去」語意不通，對照聽寫「可以放上去」更符合上下文：每天都看到有東西可以放上去（加碼），所以一直想參與。"}
 {"start": 974.14, "pos": 1, "before": "他", "from": "PD", "to": "PE", "after": " Rat", "source": "git:d43172a"}
 {"start": 1380.87, "pos": 3, "before": "那其實", "from": "PCNB", "to": "PC、NB", "after": "", "source": "git:d43172a"}
+{"start": 1432.47, "pos": 2, "before": "可是", "from": "太弱", "to": "它還是", "after": "有它的風", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「可是它還是有它的風險」，現行逐字稿漏掉「它還是」。"}
+{"start": 1674.15, "pos": 0, "before": "", "from": "直", "to": "止", "after": "跌回升", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「直跌」為同音錯字，正確詞彙為「止跌回升」（停止下跌後回升）"}
+{"start": 1675.03, "pos": 8, "before": "般我們都", "from": "在", "to": "還是會", "after": "怕它", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「是會」，對照聽寫明確為「都還是會怕它」"}
+{"start": 1702.75, "pos": 10, "before": "一個八趴", "from": "", "to": " 九趴 一根甚至跌停", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏詞並含下段尾句"}
+{"start": 1710.59, "pos": 5, "before": "也知道你", "from": "快要", "to": "後來的", "after": "展望", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「快要」與上下文語意不通，對照聽寫為「後來的」，且「後來的展望」符合 discussing future outlook 的語境。"}
+{"start": 1771.83, "pos": 0, "before": "", "from": "照片上非常有效", "to": "我稍微跟他分享一下", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫與上下文一致，現行逐字稿明顯誤聽。"}
 {"start": 1809.71, "pos": 4, "before": "那也謝謝", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 1919.61, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大風格變", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1932.55, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號收益", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -21,13 +39,17 @@
 {"start": 2133.36, "pos": 1, "before": "用", "from": "Ida", "to": "癌大", "after": "的金口來", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2207.13, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大如果遇", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2219.77, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大祝11", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2224.73, "pos": 5, "before": "最後要說", "from": "", "to": " 還要搭配諾亞美國店長的聲音，最後要說", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句補回去換行"}
 {"start": 2262.84, "pos": 4, "before": "有可能是", "from": "黃金國旗", "to": "皇親國戚", "after": "", "source": "git:d43172a"}
+{"start": 2297.26, "pos": 0, "before": "", "from": "所以", "to": "他會", "after": "跟你講說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為『他很常跟你回報…其實他都是出於善意嘛』，主詞應為『他』而非『所以』；對照聽寫亦為『他會跟你講說』。"}
+{"start": 2341.26, "pos": 0, "before": "", "from": "有些", "to": "因為職業", "after": "倦怠", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「因為職業」，原音應為「因為職業倦怠」。"}
 {"start": 2472.84, "pos": 3, "before": "那希望", "from": "酒麵", "to": "Joeman", "after": "可以平安", "source": "qwen:qwen/qwen3.8-27b", "note": "酒麵→Joeman"}
 {"start": 2493.52, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大覺得一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2495.7, "pos": 3, "before": "還是丟", "from": "VO", "to": "VOO", "after": "比較實在", "source": "git:d43172a"}
 {"start": 2498.18, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大皮夾用", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2521.38, "pos": 5, "before": "去買什麼", "from": "VO", "to": "VOO", "after": "什麼都O", "source": "git:d43172a"}
 {"start": 2552.84, "pos": 6, "before": "一些去丟", "from": "VO", "to": "VOO", "after": "也OK", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
+{"start": 2561.12, "pos": 0, "before": "", "from": "心", "to": "興", "after": "衰的週期", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「心衰」為同音錯字，應為「興衰」（sine-wave cycle），指公司景氣循環。"}
 {"start": 2638.72, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大曾經開", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2645.26, "pos": 2, "before": "經歷", "from": "秋口", "to": "Choco", "after": "幹你娘", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2657.0, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "繼續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

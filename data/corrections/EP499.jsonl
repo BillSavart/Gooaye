@@ -4,6 +4,7 @@
 {"start": 350.9, "pos": 9, "before": "收了像是", "from": "福利聯", "to": "芙莉蓮", "after": "的卡片啊", "source": "git:bc19257"}
 {"start": 381.04, "pos": 6, "before": "TCG ", "from": "Car", "to": "Card", "after": " Sho", "source": "git:bc19257"}
 {"start": 502.86, "pos": 5, "before": "是說遊戲", "from": "網", "to": "王卡", "after": "的，", "source": "git:bc19257"}
+{"start": 574.0, "pos": 11, "before": "買了一家", "from": "高通", "to": "公司叫Nuvia", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[578.64]明確提到Nuvia，對照聽寫亦為「一家公司叫Nuvia」，現行逐字稿「一家高通」明顯誤辨。"}
 {"start": 607.64, "pos": 4, "before": "然後轉向", "from": "RiskFi", "to": "RISC-V", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RiskFi→RISC-V"}
 {"start": 636.25, "pos": 1, "before": "往", "from": "RiskFi", "to": "RISC-V", "after": "的方向去", "source": "git:bc19257"}
 {"start": 637.75, "pos": 15, "before": "西是在走", "from": "RiskFi", "to": "RISC-V", "after": ",", "source": "git:bc19257"}
@@ -15,20 +16,25 @@
 {"start": 749.25, "pos": 5, "before": "之後這個", "from": "表樣卡", "to": "Bianca", "after": "的模組會", "source": "review", "note": "tier1b: NVIDIA GB200 Bianca board"}
 {"start": 885.07, "pos": 2, "before": "所以", "from": "夢程", "to": "某程度", "after": "上覺得還", "source": "git:bc19257"}
 {"start": 906.21, "pos": 19, "before": "看NV的", "from": "RV", "to": "AVL", "after": ",", "source": "review", "note": "tier1b: NVIDIA AVL"}
+{"start": 994.65, "pos": 0, "before": "", "from": "先", "to": "有些人", "after": "講說什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「有些人講說什麼」，現行逐字稿漏掉「有些人講」。"}
+{"start": 1106.9, "pos": 14, "before": "東西不會", "from": "上雨", "to": "外洩掉", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上雨確為誤辨但修正不完整"}
 {"start": 1144.5, "pos": 15, "before": "機開始在", "from": "RiskFi", "to": "RISC-V", "after": "這邊會持", "source": "git:bc19257"}
 {"start": 1206.86, "pos": 6, "before": "製程以上", "from": "289", "to": "28奈米  ", "after": "以上，", "source": "git:bc19257"}
 {"start": 1411.68, "pos": 5, "before": "別是看到", "from": "TIA", "to": "TI 的", "after": "的Q4庫", "source": "git:bc19257"}
 {"start": 1476.5, "pos": 3, "before": "自從聽", "from": "古來", "to": "股癌", "after": "後決定要", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 1555.7, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積上一千", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1558.62, "pos": 8, "before": "三的今天", "from": "跪滿", "to": "櫃買", "after": "網上噴噴", "source": "git:bc19257"}
+{"start": 1578.6, "pos": 6, "before": "為何撐著", "from": "散", "to": "傘", "after": "？", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「撐著散」語意不通；對照聽寫明確為「撐著傘」，且與後文「這句話讓我久久不能自己」呼應。"}
 {"start": 1600.7, "pos": 4, "before": "就是本來", "from": "跪滿", "to": "櫃買", "after": "在上禮拜", "source": "git:bc19257"}
 {"start": 1657.2, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號睡覺的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1711.67, "pos": 9, "before": "稍微說明", "from": "瞭", "to": "了", "after": "一下狀況", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1820.9, "pos": 2, "before": "比較", "from": "全職", "to": "權值", "after": "的標的，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 2038.81, "pos": 0, "before": "", "from": "其他", "to": "舉例", "after": "來說在林", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「其他」與上下文語意不符（此處為舉例），對照聽寫明確為「舉例」。"}
 {"start": 2156.77, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有收到獵", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2173.83, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2183.67, "pos": 4, "before": "可以麻煩", "from": "AIDA", "to": "癌大", "after": "祝我12", "source": "git:bc19257"}
 {"start": 2234.43, "pos": 6, "before": "教夢工對", "from": "質疑", "to": "智易", "after": "的看法，", "source": "git:bc19257"}
+{"start": 2285.02, "pos": 2, "before": "你一", "from": "個", "to": "定給", "after": "人家巴到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「一定」及「人→給」"}
 {"start": 2433.48, "pos": 10, "before": "部分的正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 2435.12, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號必須手", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2444.3, "pos": 8, "before": "部分再反", "from": "移", "to": "一", "after": "，", "source": "git:bc19257"}

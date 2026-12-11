@@ -1,15 +1,20 @@
 {"start": 3.38, "pos": 4, "before": "這也是《", "from": "某工你勞工", "to": "孟恭你老公", "after": "》健康投", "source": "llm:qwen/qwen3.8-27b", "note": "某工你勞工→孟恭你老公 (proper_noun)"}
+{"start": 57.98, "pos": 9, "before": "會先行預", "from": "售", "to": "收關稅", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「退還預收的關稅」，且對照聽寫一致為「預收關稅」；現行稿漏了「關稅」且「售」為誤聽。"}
+{"start": 59.44, "pos": 32, "before": "去退還預", "from": "售", "to": "收", "after": "的關稅。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「預售」應為「預收」。"}
 {"start": 77.48, "pos": 37, "before": "，全單想", "from": "7一", "to": "79", "after": "折優惠。", "source": "llm:qwen/qwen3.8-27b", "note": "7一折→79折 (number)"}
 {"start": 733.83, "pos": 15, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面也講", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 740.47, "pos": 11, "before": "n應該會", "from": "Poll", "to": "Pull", "after": " In,", "source": "dual_asr:breeze25+qwen4+pass2", "note": "供應鏈術語 pull in 指提前拉單/提前投產，現行稿誤聽為 Poll In。"}
 {"start": 741.57, "pos": 13, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面就證", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 884.0, "pos": 0, "before": "", "from": "建設", "to": "健策", "after": "是這方面", "source": "qwen:qwen/qwen3.8-27b", "note": "建設→健策"}
 {"start": 917.88, "pos": 21, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1154.7, "pos": 7, "before": "能消費性", "from": "的問題", "to": "要好", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字修正合理"}
 {"start": 1301.66, "pos": 5, "before": "上次的回", "from": "答", "to": "檔", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 1307.68, "pos": 10, "before": "打了很多", "from": "儲值", "to": "處置", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 1311.38, "pos": 5, "before": "實我覺得", "from": "儲值", "to": "處置", "after": "股就是做", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 1317.26, "pos": 8, "before": "種超級的", "from": "儲值", "to": "處置", "after": "股也歡迎", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 1322.88, "pos": 3, "before": "當這個", "from": "儲值", "to": "處置", "after": "股跟指數", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 1605.75, "pos": 5, "before": "覺得像是", "from": "九天", "to": "酒田", "after": "戰法這種", "source": "llm:qwen/qwen3.8-27b", "note": "九天戰法→酒田戰法 (term)"}
+{"start": 1684.13, "pos": 2, "before": "什麼", "from": "BOSS", "to": "Bose", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "品牌名 Bose 被誤聽為 BOSS，對照聽寫明確為 Bose。"}
 {"start": 1770.13, "pos": 15, "before": "很不推正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1774.19, "pos": 13, "before": "候會買正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1801.26, "pos": 8, "before": "你現貨的", "from": "賬", "to": "帳", "after": "號這邊，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -20,9 +25,11 @@
 {"start": 2073.25, "pos": 7, "before": "會是買到", "from": "竹尖", "to": "築間", "after": "吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尖→築間"}
 {"start": 2074.57, "pos": 11, "before": "下撞的就", "from": "竹尖", "to": "築間", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "竹尖→築間"}
 {"start": 2091.79, "pos": 0, "before": "", "from": "架頭", "to": "價投", "after": "達人，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
+{"start": 2120.43, "pos": 0, "before": "", "from": "歐沙小的", "to": "或是什麼 ", "after": "AI P", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原句為幻覺需修正"}
 {"start": 2159.81, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號我知道", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2184.17, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大陸，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2186.89, "pos": 2, "before": "想請", "from": "來", "to": "癌", "after": "大家用猛", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2214.6, "pos": 0, "before": "", "from": "恐流", "to": "孔劉", "after": "生日大壽", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「恐流」非詞，應為韓國知名演員「孔劉」（공유），與後文「生日大壽」語境吻合。"}
 {"start": 2229.26, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "的優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2233.7, "pos": 7, "before": "直男俏婦", "from": "AIDA", "to": "癌大", "after": "全家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2569.66, "pos": 0, "before": "", "from": "滑", "to": "華", "after": "通啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "滑通→華通"}
@@ -34,6 +41,7 @@
 {"start": 2696.37, "pos": 3, "before": "那希望", "from": "Aida", "to": "癌大", "after": "跟國外的", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 希望Aida→希望癌大; 望Aida→望癌大"}
 {"start": 2764.13, "pos": 5, "before": "最後謝謝", "from": "蒙公", "to": "孟恭", "after": "上次的生", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 2849.05, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2914.72, "pos": 3, "before": "幫自己", "from": "踹", "to": " try ", "after": "留言密碼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「踹」語意不通，對照聽寫為 try，上下文為請聽眾試留言密碼。"}
 {"start": 2926.84, "pos": 3, "before": "那也祝", "from": "愛", "to": "癌", "after": "大早日實", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2930.66, "pos": 2, "before": "好奇", "from": "愛", "to": "癌", "after": "大有設定", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2965.74, "pos": 1, "before": "那", "from": "轟炎路比隊", "to": "紅眼露比對", "after": "，", "source": "review", "note": "肖楠資本投資遊戲《紅眼露比》"}

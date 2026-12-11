@@ -10,15 +10,23 @@
 {"start": 68.74, "pos": 46, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，就能夠", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
 {"start": 68.74, "pos": 12, "before": "欄的專屬", "from": "鏈接", "to": "連結", "after": "，nor", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 68.74, "pos": 65, "before": "dVPN", "from": "國外", "to": "股癌", "after": "專屬優惠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 182.78, "pos": 4, "before": "當然其實", "from": "不會", "to": "部位", "after": "也是自己", "source": "dual_asr:breeze25+qwen4+pass2", "note": "部位誤聽，但BRZ漏字"}
+{"start": 182.78, "pos": 8, "before": "部位也是", "from": "", "to": "有", "after": "自己調整", "source": "dual_asr:breeze25+qwen4+pass2", "note": "部位誤聽，但BRZ漏字"}
+{"start": 210.28, "pos": 12, "before": "比較不會", "from": "神奇", "to": "生氣", "after": "啊，像以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 明確聽出「生氣」，且後文舉例罵計程車、拉鍊式匯入都是生氣場景；「神奇」明顯誤聽。"}
+{"start": 398.34, "pos": 0, "before": "", "from": "", "to": "的很誇張的劇本出現，", "after": "那個才算", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫還原：「應該要有一些超出想像的很誇張的劇本出現」，現行逐字稿漏掉「的很誇張的劇本出現」，導致句意不完整。補回後語句為「那一般慣例上好像就是應該要有一些超"}
 {"start": 405.14, "pos": 7, "before": "我們剩下", "from": "里", "to": "裡", "after": "面就一定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 507.34, "pos": 22, "before": "都洗的蠻", "from": "幹", "to": "乾", "after": "淨的啦。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1001.14, "pos": 7, "before": "堆人開槓", "from": "杆", "to": "桿", "after": "衝進來，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1063.46, "pos": 4, "before": "那可是在", "from": "線", "to": "一些人", "after": "眼中這是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「在線」為「在一些」的誤聽，對照聽寫與語意皆指向「在一些人眼中」。"}
 {"start": 1107.46, "pos": 9, "before": "場裡面的", "from": "瞎", "to": "靶", "after": "子，", "source": "git:d43172a"}
 {"start": 1113.82, "pos": 9, "before": "貴買這邊", "from": "瞎子", "to": "現在", "after": "，", "source": "git:d43172a"}
 {"start": 1137.84, "pos": 5, "before": "以我覺得", "from": "瞎子", "to": "現在", "after": "市場之所", "source": "git:d43172a"}
 {"start": 1143.28, "pos": 0, "before": "", "from": "瞎子", "to": "現在", "after": "這個地方", "source": "git:d43172a"}
+{"start": 1230.32, "pos": 3, "before": "有一些", "from": "腳", "to": "角", "after": "掉下來了", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文講拼圖，應為「角」而非「腳」。對照聽寫亦為「角」。"}
 {"start": 1427.49, "pos": 3, "before": "我算是", "from": "生殖", "to": "勝率", "after": "高的，", "source": "review", "note": "tier1b: high win rate"}
 {"start": 1428.77, "pos": 7, "before": "對樂觀跟", "from": "文件", "to": "穩健", "after": "的，", "source": "llm:qwen/qwen3.8-27b", "note": "文件→穩健 (term)"}
+{"start": 1596.53, "pos": 14, "before": "Beta", "from": ",", "to": "那種恐怖的東西會配一點，然後再來就是", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示漏聽「那種恐怖的東西會配一點」及「然後再來就是」，現行直接跳到「會低配一些」。"}
+{"start": 1690.49, "pos": 3, "before": "真的大", "from": "碟啦", "to": "跌", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大碟」為錯字，對照聽寫與後文語境均指向「大跌」。"}
 {"start": 2016.04, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2018.98, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號金流族", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2038.26, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號麥當勞", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -31,6 +39,9 @@
 {"start": 2347.49, "pos": 0, "before": "", "from": "蒙工", "to": "孟恭", "after": "愛我，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙工→孟恭"}
 {"start": 2421.64, "pos": 8, "before": "因為在網", "from": "絡", "to": "路", "after": "上看很多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2480.54, "pos": 4, "before": "能夠與天", "from": "傳", "to": "賺", "after": "法師都能", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2483.04, "pos": 3, "before": "國外群", "from": "眾", "to": "友們", "after": "都能夠在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「群友們」，脈絡為祝福聽眾（群組朋友），非「群眾」。"}
+{"start": 2486.24, "pos": 2, "before": "本來", "from": "我以這幾個", "to": "為了這集的", "after": "標題可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫「本來為了這集的標題」；現行漏了「了集」且句尾應為問號語氣「嗎」。"}
+{"start": 2486.24, "pos": 14, "before": "以放跳蛋", "from": "嘛", "to": "嗎", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫「本來為了這集的標題」；現行漏了「了集」且句尾應為問號語氣「嗎」。"}
 {"start": 2494.98, "pos": 5, "before": "大致分享", "from": "Castle", "to": "Kessel", "after": ",", "source": "user", "note": "Castle=Kessel: NVIDIA 跟 SpaceX 的太空運算平台（使用者說明，2026-12-03）"}
 {"start": 2496.08, "pos": 12, "before": "回頭買了", "from": "Enfino", "to": "Amphenol", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enfino→Amphenol"}
 {"start": 2498.66, "pos": 10, "before": "告都在寫", "from": "Enfino", "to": "Amphenol", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enfino→Amphenol"}
@@ -48,6 +59,7 @@
 {"start": 2809.39, "pos": 5, "before": "最後想請", "from": "猛工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 2816.47, "pos": 0, "before": "", "from": "猛工", "to": "孟恭", "after": "每次學川", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 2830.29, "pos": 8, "before": "時候會聽", "from": "古埃", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2862.59, "pos": 4, "before": "因為美國", "from": "說", "to": "有時候", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「說」為「時候」的誤聽，對照聽寫明確顯示「美國有时候房貸會跑到很高」。"}
 {"start": 2868.63, "pos": 5, "before": "果是開槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2950.61, "pos": 3, "before": "你只看", "from": "賬", "to": "帳", "after": "面的價格", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2977.85, "pos": 0, "before": "", "from": "桌售把人", "to": "左手把仁", "after": "勳請回", "source": "llm:qwen/qwen3.8-27b", "note": "桌售→左手 (term); 人勳→仁勳 (proper_noun)"}

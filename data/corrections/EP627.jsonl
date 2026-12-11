@@ -4,6 +4,7 @@
 {"start": 18.52, "pos": 0, "before": "", "from": "棉", "to": "眠", "after": "豆腐3.", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 34.1, "pos": 9, "before": "來得晚，", "from": "棉", "to": "眠", "after": "豆腐棉被", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 139.08, "pos": 23, "before": "感謝這個", "from": "軍旗", "to": "君綺", "after": "的邀請啊", "source": "llm:qwen/qwen3.8-27b", "note": "軍旗→君綺 (company)"}
+{"start": 340.24, "pos": 0, "before": "", "from": "", "to": "只寫了", "after": "幾段話。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「他只寫了几段話」，現行漏了「只寫了」。"}
 {"start": 654.12, "pos": 3, "before": "它本身", "from": "駕", "to": "稼", "after": "動率是沒", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 731.08, "pos": 7, "before": "的一些長", "from": "刺的眉毛", "to": "持的標的", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "長刺的眉毛→長持的標的 (term)"}
 {"start": 775.26, "pos": 2, "before": "因為", "from": "加", "to": "稼", "after": "動率有關", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
@@ -36,4 +37,7 @@
 {"start": 1803.15, "pos": 5, "before": "請教您對", "from": "銀劍", "to": "營建", "after": "股的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "銀劍股→營建股"}
 {"start": 1810.65, "pos": 0, "before": "", "from": "銀劍", "to": "營建", "after": "股低迷已", "source": "qwen:qwen/qwen3.8-27b", "note": "銀劍股→營建股"}
 {"start": 1824.79, "pos": 0, "before": "", "from": "銀劍", "to": "營建", "after": "股本身不", "source": "qwen:qwen/qwen3.8-27b", "note": "銀劍股→營建股"}
+{"start": 2635.22, "pos": 0, "before": "", "from": "他", "to": "打躲避球打了一半本來", "after": "也要被打", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「打躲避球打了一半本來」整段，對照聽寫明確含此句且與前後文（被同學要打→躲避球→剛好那個人是姐姐的朋友）語意吻合。"}
 {"start": 2695.58, "pos": 23, "before": "的愛都是", "from": "隻", "to": "只", "after": "會理論，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2780.84, "pos": 13, "before": "較有那種", "from": "戀", "to": "憐", "after": "愛之意，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講俄文稱呼的「憐愛」之意，非「戀愛」。"}
+{"start": 2898.32, "pos": 3, "before": "就是有", "from": "在", "to": "朝一日", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有朝一日」，語意為假設未來若有狀況可幫自己伸冤，與後文完全吻合。"}

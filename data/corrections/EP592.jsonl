@@ -1,9 +1,14 @@
+{"start": 59.1, "pos": 0, "before": "", "from": "MakeEasy", "to": "MagEasy", "after": "今年也有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "品牌名應為 MagEasy（與前句 MagSafe 同系列），現行逐字稿誤拼為 MakeEasy。對照聽寫亦為 MagEasy。"}
+{"start": 62.44, "pos": 8, "before": "藍寶石製", "from": "程", "to": "成", "after": "抗刮力超", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「採用……製成」，非「製程」。兩份逐字稿一致確認原音為「製成」。"}
 {"start": 134.8, "pos": 2, "before": "他媽", "from": "wayshq", "to": "W.A.S.T.E. HQ", "after": "", "source": "git:a4277a0"}
 {"start": 192.94, "pos": 5, "before": "後才拿到", "from": "Terrace", "to": "Taylor", "after": " Swi", "source": "git:a4277a0"}
 {"start": 274.34, "pos": 5, "before": "是就還是", "from": "隻", "to": "只", "after": "好妥協跟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 276.7, "pos": 4, "before": "你不知道", "from": "Garrett", "to": "Gallagher ", "after": "兄弟", "source": "git:a4277a0"}
 {"start": 356.12, "pos": 8, "before": "是他媽江", "from": "會", "to": "蕙", "after": "的演唱會", "source": "git:a4277a0"}
 {"start": 522.04, "pos": 5, "before": "在只要滑", "from": "FREZ", "to": "Threads", "after": "", "source": "git:a4277a0"}
+{"start": 534.86, "pos": 0, "before": "", "from": "", "to": "現在的行情我覺得就是一個全面起漲的東西所以", "after": "我覺得不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示此處有一整句「現在的行情我覺得就是一個全面起漲的東西」被漏聽，前後文語意連貫可確認。"}
+{"start": 534.86, "pos": 29, "before": "用太認真", "from": "的", "to": "地", "after": "去歸因", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示此處有一整句「現在的行情我覺得就是一個全面起漲的東西」被漏聽，前後文語意連貫可確認。"}
+{"start": 550.14, "pos": 3, "before": "就是你", "from": "因為", "to": "一定會", "after": "吃到一點", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「一定」，現行逐字稿誤聽為「因為」且漏掉「一定」。"}
 {"start": 585.12, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "的新的C", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 625.06, "pos": 1, "before": "把", "from": "VRubin", "to": "Vera Rubin", "after": "的HBM", "source": "qwen:qwen/qwen3.8-27b", "note": "VRubin→Vera Rubin"}
 {"start": 635.74, "pos": 7, "before": "不會用到", "from": "CoreOS", "to": "CoWoS", "after": "", "source": "git:a4277a0"}
@@ -11,9 +16,13 @@
 {"start": 646.76, "pos": 7, "before": "片都是用", "from": "CoreOS", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS"}
 {"start": 648.66, "pos": 5, "before": "現在不用", "from": "CoreOS", "to": "CoWoS", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS; CoreOS的→CoWoS的"}
 {"start": 652.12, "pos": 5, "before": "來你要用", "from": "CoreOS", "to": "CoWoS", "after": "去推說", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS"}
+{"start": 653.58, "pos": 8, "before": "IA的營", "from": "售", "to": "收", "after": "的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「營售」為錯字，正確詞為「營收」（revenue），對照聽寫亦確認為「營收」。"}
+{"start": 737.42, "pos": 8, "before": "接先噴個", "from": "12%", "to": "120趴", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「120趴」，且後文提到連續兩根漲停，12%不合理。"}
 {"start": 873.81, "pos": 3, "before": "不管是", "from": "DRAIN", "to": "DRAM", "after": "或是NA", "source": "git:a4277a0"}
+{"start": 970.09, "pos": 9, "before": "股價蠻多", "from": "手機", "to": "時候就", "after": "會先動", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「手機會先動」語意不通，對照聽寫為「時候就會先動」，上下文在講記憶體廠的股價反應時機，「時候就會先動」更合理。"}
 {"start": 1074.15, "pos": 2, "before": "像是", "from": "凱霞", "to": "鎧俠", "after": "、美光、", "source": "git:a4277a0"}
 {"start": 1112.21, "pos": 8, "before": "就類似像", "from": "支普", "to": "芝浦", "after": "那樣子", "source": "git:a4277a0"}
+{"start": 1121.27, "pos": 0, "before": "", "from": "知道", "to": "吃到", "after": "的話就只", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論國巨要吃下某公司股權，「吃到的話」語意完全吻合；「知道的話」在此語境不通。對照聽寫亦為「吃到的話」。"}
 {"start": 1147.85, "pos": 5, "before": "後再來有", "from": "勵志", "to": "力智", "after": "", "source": "git:a4277a0"}
 {"start": 1155.23, "pos": 9, "before": "不能夠跟", "from": "希莉姐", "to": "矽力杰", "after": "買", "source": "git:a4277a0"}
 {"start": 1182.91, "pos": 9, "before": " DC的", "from": "Delta", "to": "Data", "after": " Cen", "source": "git:a4277a0"}
@@ -22,6 +31,7 @@
 {"start": 1293.03, "pos": 2, "before": "那陳", "from": "太平", "to": "泰銘", "after": "這個投資", "source": "git:a4277a0"}
 {"start": 1301.33, "pos": 6, "before": "幾趴的大", "from": "宗", "to": "中", "after": "", "source": "git:a4277a0"}
 {"start": 1382.09, "pos": 0, "before": "", "from": "戲", "to": "矽", "after": "品要被日", "source": "git:a4277a0"}
+{"start": 1461.93, "pos": 0, "before": "", "from": "加上", "to": "簡單來講", "after": "就是我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「簡單來講就是」，語音清晰可辨，Whisper誤聽為「加上就是」。"}
 {"start": 1500.83, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1526.35, "pos": 7, "before": "來開始聽", "from": "挨", "to": "癌", "after": "大的Po", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1532.05, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大我這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,14 +40,20 @@
 {"start": 1542.21, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大最喜歡", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1603.51, "pos": 6, "before": "模很小的", "from": "SARS", "to": "SaaS ", "after": "新創當P", "source": "git:a4277a0"}
 {"start": 1687.07, "pos": 10, "before": "去幫他代", "from": "償", "to": "操", "after": "", "source": "git:a4277a0"}
+{"start": 1738.95, "pos": 7, "before": "從壞壞的", "from": "禮磚", "to": "粉專", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "禮專→粉專"}
 {"start": 1762.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號好色", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1789.13, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1822.77, "pos": 12, "before": " do ", "from": "it", "to": "that", "after": " qui", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 do that，現行誤聽為 do it，語意不同。"}
 {"start": 1950.6, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大不覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1950.6, "pos": 5, "before": "大不覺得", "from": "步入", "to": "部落", "after": "職場很有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「步入職場」語意不通，對照聽寫為「部落職場」（PTT八卦版），前後文談論職場政治、敬酒等話題完全吻合。"}
 {"start": 1990.52, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大淡淡大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1991.48, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大幾個問", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1992.5, "pos": 1, "before": "一", "from": "挨", "to": "癌", "after": "大會帶動", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2262.38, "pos": 4, "before": "如果是股", "from": "息", "to": "期", "after": "的話", "source": "git:a4277a0"}
+{"start": 2603.08, "pos": 6, "before": "個孩子去", "from": "避", "to": "beat", "after": "了他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「避」應為英文「beat」（攻擊），對照聽寫與Charlie Kirk事件脈絡一致。"}
 {"start": 2649.73, "pos": 2, "before": "想問", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2665.21, "pos": 0, "before": "", "from": "珠", "to": "竹", "after": "北吊車王", "source": "git:a4277a0"}
 {"start": 2665.21, "pos": 4, "before": "竹北吊車", "from": "", "to": "大", "after": "王是不是", "source": "git:a4277a0"}
+{"start": 2832.03, "pos": 1, "before": "你", "from": "不想", "to": "把它", "after": "想像成是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文語意為「把錢當作交易媒介／代幣」，「不想」明顯聽錯，對照聽寫「你把它想像成」與前後文一致。"}
 {"start": 2874.32, "pos": 2, "before": "屬於", "from": "Sidle", "to": "suicidal", "after": "的傾向", "source": "git:a4277a0"}
+{"start": 2894.32, "pos": 1, "before": "你", "from": "還", "to": "才", "after": "發現說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「你才發現說」，且語意上『才』承接前句邏輯（付出之後才體會到），現行逐字稿誤將『才』聽為『還』。"}

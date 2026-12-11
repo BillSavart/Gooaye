@@ -2,6 +2,7 @@
 {"start": 687.48, "pos": 0, "before": "", "from": "怪物", "to": "關鍵", "after": "的鐵幣沒", "source": "llm:qwen/qwen3.8-27b", "note": "怪物的鐵幣→關鍵的鐵壁 (term)"}
 {"start": 687.48, "pos": 4, "before": "關鍵的鐵", "from": "幣", "to": "壁", "after": "沒有破的", "source": "llm:qwen/qwen3.8-27b", "note": "怪物的鐵幣→關鍵的鐵壁 (term)"}
 {"start": 1270.24, "pos": 16, "before": "成一樣是", "from": "80", "to": "8顆", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "80→8顆 (number)"}
+{"start": 1270.24, "pos": 17, "before": "一樣是8", "from": "顆", "to": "卡式的這種伺服器", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字還原完整"}
 {"start": 1275.36, "pos": 13, "before": "它稱為是", "from": "Umbria", "to": "Oberon", "after": ",", "source": "review", "note": "tier1b: NVIDIA Oberon"}
 {"start": 1284.3, "pos": 22, "before": "垂直式的", "from": "RAC", "to": "Rack", "after": "架構，", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 1300.58, "pos": 20, "before": "式的水冷", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
@@ -15,6 +16,10 @@
 {"start": 1652.92, "pos": 5, "before": "其他像是", "from": "DALE", "to": "Dell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "DALE→Dell"}
 {"start": 1658.5, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1733.84, "pos": 4, "before": "那像現在", "from": "偽", "to": "緯", "after": "創的也開", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1837.94, "pos": 0, "before": "", "from": "", "to": "就是媽", "after": "這段我就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 1837.94, "pos": 14, "before": "留在這邊", "from": "，", "to": "不然", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 1841.04, "pos": 3, "before": "真的是", "from": "", "to": "媽", "after": "就是非常", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「媽」口語詞，現行逐字稿漏掉。"}
+{"start": 2027.36, "pos": 2, "before": "但有", "from": "照來就", "to": "時候還是", "after": "有可能會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有照來」為明顯誤聽，對照聽寫還原為「有時候還是」，語意完全吻合上下文。"}
 {"start": 2129.84, "pos": 2, "before": "想問", "from": "Ida", "to": "癌大", "after": "跟Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2137.18, "pos": 2, "before": "還請", "from": "Ida", "to": "癌大", "after": "分享育兒", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2455.64, "pos": 3, "before": "華通跟", "from": "耀", "to": "燿", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
@@ -22,11 +27,16 @@
 {"start": 2472.74, "pos": 2, "before": "孟恭", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2487.26, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號應用廣", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2488.28, "pos": 0, "before": "", "from": "檳榔", "to": "品項", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "檳榔→品項 (term)"}
+{"start": 2497.74, "pos": 0, "before": "", "from": "Hcomputing", "to": "Edge computing", "after": "的爆發期", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Hcomputing」為語音辨識錯誤，對照聽寫與本集詞彙提示均確認原音為 Edge Computing（邊緣運算）。"}
 {"start": 2505.54, "pos": 0, "before": "", "from": "林", "to": "凌", "after": "華，", "source": "qwen:qwen/qwen3.8-27b", "note": "林華→凌華"}
+{"start": 2524.38, "pos": 7, "before": "講說這個", "from": "Hcomputing", "to": "edge computing", "after": "的爆發期", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文討論廣義 edge（手機、平板、筆電、車子），確認為 edge computing。"}
 {"start": 2529.04, "pos": 7, "before": "們廣義的", "from": "AGE", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 2532.58, "pos": 3, "before": "這都是", "from": "AGE", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 2534.1, "pos": 8, "before": "說是一個", "from": "AGE", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
+{"start": 2535.32, "pos": 0, "before": "", "from": "之後", "to": "只是", "after": "我們講的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「AGEcomputing」為明顯聽錯，應為「Edge Computing」（本集主題詞彙）；「之後」對照聽寫為「只是」。"}
+{"start": 2535.32, "pos": 6, "before": "我們講的", "from": "AGEcomputing,", "to": "Edge Computing，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「AGEcomputing」為明顯聽錯，應為「Edge Computing」（本集主題詞彙）；「之後」對照聽寫為「只是」。"}
 {"start": 2597.46, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2636.47, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2648.67, "pos": 4, "before": "這種心態", "from": "挨", "to": "癌", "after": "大曾經有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2755.14, "pos": 5, "before": "這個懶叫", "from": "YY", "to": "歪歪", "after": "跟他的老", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽眾暱稱應為「歪歪」而非英文字母 YY，對照聽寫與上下文一致。"}
 {"start": 2901.7, "pos": 4, "before": "所以我就", "from": "解罵", "to": "減碼", "after": "了，", "source": "llm:qwen/qwen3.8-27b", "note": "解罵→減碼 (term)"}

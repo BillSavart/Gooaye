@@ -1,13 +1,19 @@
 {"start": 51.86, "pos": 1, "before": "三", "from": "生", "to": "牲", "after": "買這是做", "source": "llm:qwen/qwen3.8-27b", "note": "三生買→三牲買 (term)"}
+{"start": 329.22, "pos": 10, "before": "把它按成", "from": "4", "to": "是", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「按成是」，語意為設定 target，非數字4。"}
 {"start": 603.97, "pos": 9, "before": "我滿手大", "from": "力", "to": "立", "after": "光加預警", "source": "qwen:qwen/qwen3.8-27b", "note": "大力光→大立光; 預警光→玉晶光"}
 {"start": 603.97, "pos": 12, "before": "大立光加", "from": "預警", "to": "玉晶", "after": "光", "source": "qwen:qwen/qwen3.8-27b", "note": "大力光→大立光; 預警光→玉晶光"}
+{"start": 650.31, "pos": 14, "before": "受的原因", "from": "", "to": "之一", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「原因之一」，現行逐字稿漏了「之」字。"}
+{"start": 710.19, "pos": 10, "before": "分的那種", "from": "Cell Finance", "to": "Seller Financing", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論聯發科與輝達的合作出資模式，seller financing（賣方融資）為正確金融術語；Whisper 誤聽為 Cell Finance。"}
+{"start": 742.35, "pos": 0, "before": "", "from": "一級", "to": "插旗", "after": "的意思", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「插旗」指投資佈局，與上下文Nvidia投資新公司語意一致；「一級」為同音誤聽。"}
 {"start": 909.89, "pos": 23, "before": "DIA的", "from": "RAC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "的RAC→的Rack"}
 {"start": 953.78, "pos": 2, "before": "那在", "from": "回答", "to": "輝達", "after": "這邊他想", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1002.98, "pos": 14, "before": "的變成是", "from": "Enthropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1049.3, "pos": 0, "before": "", "from": "會搭", "to": "輝達", "after": "晶片", "source": "qwen:qwen/qwen3.8-27b", "note": "會搭→輝達"}
 {"start": 1076.7, "pos": 5, "before": "包含像是", "from": "GROG", "to": "Groq", "after": " 3", "source": "qwen:qwen/qwen3.8-27b", "note": "GROG→Groq"}
 {"start": 1080.26, "pos": 2, "before": "或是", "from": "BlueFill 4", "to": "BlueField-4", "after": " STX", "source": "git:d43172a"}
+{"start": 1132.36, "pos": 18, "before": "DIA ", "from": "Infusion", "to": "InfiniBand", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "InfiniBand 是 NVIDIA 的互聯技術產品，語音辨識誤聽為 Infusion。"}
 {"start": 1185.12, "pos": 2, "before": "它比", "from": "HBM41", "to": "HBM4E", "after": "的頻寬再", "source": "llm:qwen/qwen3.8-27b", "note": "HBM41→HBM4E (term)"}
+{"start": 1193.79, "pos": 4, "before": "從本來的", "from": "Acelerator", "to": "Accelerator", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "拼字錯誤：Acelerator → Accelerator，少了一個「i」。"}
 {"start": 1224.65, "pos": 10, "before": "BM那個", "from": "Base帶", "to": "base die", "after": "", "source": "git:d43172a"}
 {"start": 1232.39, "pos": 5, "before": "該就是把", "from": "Base帶", "to": "base die", "after": "會交給台", "source": "git:d43172a"}
 {"start": 1239.73, "pos": 9, "before": "是直接把", "from": "Base帶", "to": "base die", "after": "去丟給T", "source": "git:d43172a"}
@@ -22,9 +28,16 @@
 {"start": 1796.8, "pos": 10, "before": "那種看到", "from": "FRED", "to": "Threads", "after": "上面說什", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}
 {"start": 1800.4, "pos": 0, "before": "", "from": "谷愛", "to": "股癌", "after": "要招會員", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
 {"start": 1818.92, "pos": 10, "before": "你喜歡聽", "from": "谷愛", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
+{"start": 1876.56, "pos": 0, "before": "", "from": "什麼什麼的", "to": "啥小", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「啥小」，配合上下文（罵那個男的超小氣）語意完全吻合。"}
 {"start": 2139.43, "pos": 11, "before": "不要買本", "from": "益", "to": "夢", "after": "比的股票", "source": "git:d43172a"}
 {"start": 2144.47, "pos": 1, "before": "本", "from": "益", "to": "夢", "after": "比的股票", "source": "git:d43172a"}
 {"start": 2162.85, "pos": 11, "before": "什麼垃圾", "from": "字節", "to": "數字", "after": "", "source": "git:d43172a"}
 {"start": 2165.69, "pos": 7, "before": "到它開了", "from": "字節", "to": "數字", "after": "", "source": "git:d43172a"}
 {"start": 2236.95, "pos": 9, "before": "去做一些", "from": "封", "to": "風", "after": "控", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 2450.24, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "跟A君都", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2484.5, "pos": 2, "before": "他會", "from": "過往", "to": "跟我講", "after": "說他就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「過往」明顯是「跟我講」的誤聽，對照聽寫與上下文語意一致。"}
+{"start": 2486.56, "pos": 6, "before": "在思考說", "from": "他真的還", "to": "是哪裡", "after": "做錯了", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「他真的還」是「是哪裡」的誤聽，語意上「思考是哪裡做錯了」才合理。"}
+{"start": 2893.35, "pos": 0, "before": "", "from": "chungkkk", "to": "Chung KKK", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽錯，還原為來信帳號名 Chung KKK。"}
+{"start": 2922.07, "pos": 0, "before": "", "from": "目前", "to": "今年行情", "after": "是不是就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "震→整，目前→今年行情"}
+{"start": 2922.07, "pos": 13, "before": "樣四萬五", "from": "震震震", "to": "整整整整", "after": "的呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "震→整，目前→今年行情"}
+{"start": 2976.55, "pos": 4, "before": "7月崩盤", "from": "還有殺小", "to": "的雜項", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「殺小」為誤辨，對照聽寫明確為「雜項」，語意指各種突發狀況。"}

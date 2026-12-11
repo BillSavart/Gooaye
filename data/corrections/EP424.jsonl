@@ -1,22 +1,36 @@
 {"start": 28.34, "pos": 7, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "git:bc19257"}
+{"start": 34.12, "pos": 44, "before": "電腦用、", "from": "拼", "to": "平", "after": "板也可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「拼板」為同音錯字，應為「平板」（tablet），對照聽寫明確標註為「平板」。"}
 {"start": 41.6, "pos": 41, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 41.6, "pos": 65, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 41.6, "pos": 57, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 86.54, "pos": 10, "before": "供自己的", "from": "", "to": "員工價給我", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ原購亦誤，改員工價"}
+{"start": 146.76, "pos": 104, "before": "，或者說", "from": "帶", "to": "戴", "after": "起來的疲", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「戴起來」，指佩戴頭盔式裝置的體驗。"}
 {"start": 640.67, "pos": 28, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 937.8, "pos": 30, "before": "都注意到", "from": "他一二兩一二", "to": "它 year on year ", "after": "數字開出", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一二兩一二」為 Whisper 對英文 \"year on year\" 的幻覺聽寫，對照聽寫與上下文（銷售年增率）均可確認原音。"}
+{"start": 1118.71, "pos": 13, "before": "接下來說", "from": "", "to": "舉例來說", "after": "一些人臉", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「舉例來說一些人臉辨識的功能」，現行逐字稿漏聽了「舉例來說」。"}
+{"start": 1283.16, "pos": 9, "before": "就是說他", "from": "Cash Count", "to": "cash cow", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Meta 的 Family of Apps 是其 cash cow（現金牛），對照聽寫亦為 cash cow，Whisper 誤聽為 Cash Count。"}
 {"start": 1374.3, "pos": 7, "before": "是他發了", "from": "0.5M", "to": "0.5", "after": "", "source": "git:bc19257"}
+{"start": 1384.12, "pos": 34, "before": "ash ", "from": "Call", "to": "Cow", "after": "，而且是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "改Cow但多餘加把字"}
+{"start": 1384.12, "pos": 42, "before": "而且是會", "from": "", "to": "，而且是會", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "改Cow但多餘加把字"}
 {"start": 1453.16, "pos": 18, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面有提", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1495.72, "pos": 2, "before": "大概", "from": "300個時鐘幫", "to": "MI300", "after": "的客戶是", "source": "llm:qwen/qwen3.8-27b", "note": "300個時鐘幫→MI300 (term)"}
 {"start": 1513.22, "pos": 14, "before": "台積電的", "from": "Cowas", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1590.1, "pos": 29, "before": "知道類似", "from": "Fresh", "to": "Threads", "after": "這樣的一", "source": "git:bc19257"}
+{"start": 1709.81, "pos": 18, "before": "就是一個", "from": "Wall", "to": "Walled", "after": " Gar", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Wall Garden」非正確術語，語音與上下文均指向「Walled Garden」（封閉生態系統概念）"}
+{"start": 1734.35, "pos": 7, "before": "不要以為", "from": "", "to": "現在已經結束", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有「現在已經結束」，現行逐字稿漏聽。"}
 {"start": 1746.81, "pos": 4, "before": "或是一些", "from": "創造", "to": "傳統", "after": "伺服器的", "source": "git:bc19257"}
 {"start": 1799.35, "pos": 4, "before": "最近加入", "from": "臺子旗", "to": "台指期", "after": "無限轉艙", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1808.63, "pos": 13, "before": "，沒想到", "from": "臺", "to": "台", "after": "積營收公", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1908.11, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大愛您，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1910.39, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大平常會", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1949.22, "pos": 11, "before": "酬率嗎，", "from": "他就", "to": "還是", "after": "說我不愛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為癌大在轉述自己聽不懂趙華的兩種推測：「就是我很愛秀報酬率嗎，還是說我不愛秀報酬率」，對照聽寫亦為「還是說」。"}
 {"start": 1986.94, "pos": 26, "before": "你知道我", "from": "每", "to": "美", "after": "股收集超", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
+{"start": 2014.56, "pos": 4, "before": "所以以前", "from": "卻只", "to": "確實", "after": "會貼，後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze聽寫為「確實」，語意更通順；「卻只會」文法不通。"}
 {"start": 2147.94, "pos": 6, "before": "結旁的空", "from": "間", "to": "建", "after": "地可以利", "source": "llm:qwen/qwen3.8-27b", "note": "空間地→空建地 (term)"}
 {"start": 2157.44, "pos": 3, "before": "之下，", "from": "愛", "to": "癌", "after": "大會建議", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2157.44, "pos": 26, "before": "呢？感謝", "from": "愛", "to": "癌", "after": "大愛您白", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2157.44, "pos": 30, "before": "癌大愛您", "from": "白了位", "to": " by the way ", "after": "講個笑話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「白了位」為幻覺，對照聽寫確認原音為英文片語「by the way」。"}
+{"start": 2308.57, "pos": 7, "before": "找一些有", "from": "利", "to": "力", "after": "人士去幫", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有力人士」為正確用法，指有勢力、有資源的人；「有利人士」為同音誤聽。對照聽寫亦確認為「有力人士」。"}
 {"start": 2483.03, "pos": 28, "before": "星吹捧，", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2498.41, "pos": 24, "before": "費，請問", "from": "愛", "to": "癌", "after": "大，當事", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2505.27, "pos": 19, "before": "，想聽聽", "from": "愛", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

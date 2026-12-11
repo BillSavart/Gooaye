@@ -2,6 +2,10 @@
 {"start": 26.23, "pos": 29, "before": "上古法三", "from": "孝", "to": "效", "after": "精華草本", "source": "git:a4277a0"}
 {"start": 26.23, "pos": 35, "before": "華草本、", "from": "白手霧", "to": "何首烏", "after": "南瓜籽、", "source": "git:a4277a0"}
 {"start": 68.53, "pos": 13, "before": "扣碼，點", "from": "國外", "to": "股癌", "after": "專屬的連", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 521.37, "pos": 9, "before": "腎到底有", "from": "怎", "to": "什", "after": "麼樣子，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "怎麼→什麼合理"}
+{"start": 599.57, "pos": 0, "before": "", "from": "欸", "to": "", "after": "這個是有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「第一期」應為「第一梯次」（首批之意），對照聽寫明確為「第一梯次」；句首「欸」為幻覺插入。"}
+{"start": 599.57, "pos": 9, "before": "法在第一", "from": "期一", "to": "梯", "after": "次拿到的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「第一期」應為「第一梯次」（首批之意），對照聽寫明確為「第一梯次」；句首「欸」為幻覺插入。"}
+{"start": 829.55, "pos": 14, "before": "子的一個", "from": "說話", "to": "故事", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「說話」語意不通，對照聽寫為「故事」，且上下文指聽到太多買不到Switch2的故事，語意吻合。"}
 {"start": 933.25, "pos": 7, "before": "個MGX", "from": "的Operon", "to": " 的 Oberon", "after": ",", "source": "git:a4277a0"}
 {"start": 991.29, "pos": 2, "before": "就是", "from": "Ingresys", "to": "Ingrasys", "after": ",", "source": "git:a4277a0"}
 {"start": 991.93, "pos": 4, "before": "也就是像", "from": "紅白", "to": "鴻佰", "after": "啊，", "source": "git:a4277a0"}
@@ -13,9 +17,11 @@
 {"start": 1427.68, "pos": 5, "before": "像AMD", "from": "的一個時鐘", "to": " 的死忠", "after": "幫，", "source": "git:a4277a0"}
 {"start": 1642.75, "pos": 6, "before": "他的一個", "from": "4P", "to": "Forward P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 1730.23, "pos": 10, "before": "準備考試", "from": "掛", "to": "括", "after": "號物理治", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1807.91, "pos": 0, "before": "", "from": "good...qww", "to": "Goodwww", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "'qww' 為幻覺亂碼，對照聽寫確認原音為感嘆詞 'Goodwww'"}
 {"start": 2223.51, "pos": 4, "before": "你是不是", "from": "Astrobar", "to": "Astro Bot", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar,→Astro Bot,; Astrobar→Astro Bot"}
 {"start": 2329.81, "pos": 9, "before": "日本的東", "from": "正", "to": "證", "after": "指數好了", "source": "qwen:qwen/qwen3.8-27b", "note": "東正指數→東證指數"}
 {"start": 2332.59, "pos": 2, "before": "那東", "from": "正", "to": "證", "after": "指數現在", "source": "qwen:qwen/qwen3.8-27b", "note": "東正指數→東證指數"}
+{"start": 2516.5, "pos": 0, "before": "", "from": "", "to": "所以有時候也可能會 miss 我什麼的，但", "after": "我會相信", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「動態的」與「我會相信」之間有「所以有時候也可能會 miss 我什麼的」，現行逐字稿漏聽此句。"}
 {"start": 2549.72, "pos": 4, "before": "準備前往", "from": "居居", "to": "GG", "after": "當奴隸，", "source": "review", "note": "tier1b: TSMC slang GG"}
 {"start": 2656.64, "pos": 11, "before": "你亂殺的", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
 {"start": 2836.11, "pos": 1, "before": "連", "from": "秋口", "to": "Choco", "after": "都有遇到", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

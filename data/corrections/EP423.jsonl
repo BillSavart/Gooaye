@@ -3,10 +3,14 @@
 {"start": 12.2, "pos": 2, "before": "這次", "from": "Logel", "to": "LOJEL", "after": "全新改款", "source": "review", "note": "tier1c: LOJEL luggage"}
 {"start": 52.32, "pos": 14, "before": "夯升級版", "from": "Logel", "to": "LOJEL", "after": "行李箱", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 55.64, "pos": 0, "before": "", "from": "古牌", "to": "股癌", "after": "優惠價最", "source": "git:bc19257"}
+{"start": 68.12, "pos": 2, "before": "那這", "from": "才是", "to": "次還有一次", "after": "機會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字，對照聽寫明確為「那這次還有一次機會」"}
+{"start": 497.96, "pos": 3, "before": "我只聽", "from": "breed pop", "to": "Britpop", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確標註 Britpop，且討論音樂類型脈絡吻合"}
 {"start": 578.1, "pos": 3, "before": "因為他", "from": "Cowas", "to": "CoWoS", "after": "的片數", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 595.82, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "一眼給你", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 676.56, "pos": 1, "before": "它", "from": "K格", "to": "CAGR", "after": "是在的", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 688.22, "pos": 12, "before": "代的各式", "from": "感染", "to": "各樣", "after": "預期呢", "source": "git:bc19257"}
+{"start": 723.26, "pos": 13, "before": "說內容跟", "from": "Ending School", "to": "Earnings Call", "after": "呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Ending School」為語音辨識誤聽，原文應為「earnings call」（法人說明會電話會議），對照聽寫及財經上下文均可確認。"}
+{"start": 797.9, "pos": 6, "before": "我們講說", "from": "4月", "to": "for ", "after": "2024", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「4月」是「for」的誤聽，語意為「以2024年展望來看」。"}
 {"start": 912.76, "pos": 7, "before": "如果是在", "from": "Ghostfish", "to": "Google TPU 下一代內部代號", "after": "的話", "source": "git:bc19257"}
 {"start": 953.64, "pos": 9, "before": "MTK跟", "from": "Marvel", "to": "Marvell", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1018.72, "pos": 12, "before": "入一個煉", "from": "股", "to": "蠱", "after": "的階段", "source": "git:bc19257"}
@@ -16,6 +20,7 @@
 {"start": 1306.2, "pos": 5, "before": "們要的是", "from": "Anapurna", "to": "Annapurna", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
 {"start": 1426.55, "pos": 4, "before": "直接去跟", "from": "BRD", "to": "BYD", "after": "類比", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}
 {"start": 1482.39, "pos": 5, "before": "後拿去跟", "from": "Aculus", "to": "Oculus", "after": "比", "source": "qwen:qwen/qwen3.8-27b", "note": "Aculus→Oculus"}
+{"start": 1511.57, "pos": 9, "before": "ulus", "from": "之下", "to": "其實現在", "after": "也可以做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「之下」為誤聽，對照聽寫與上下文均指向「其實現在」。"}
 {"start": 1536.47, "pos": 4, "before": "就是你在", "from": "Aculus", "to": "Oculus", "after": "上面看到", "source": "qwen:qwen/qwen3.8-27b", "note": "Aculus→Oculus"}
 {"start": 1607.99, "pos": 2, "before": "跟對", "from": "鬱金", "to": "玉晶", "after": "光的下單", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 1703.15, "pos": 1, "before": "報", "from": "道", "to": "導", "after": "說可能在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -29,6 +34,7 @@
 {"start": 2419.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2424.04, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號長輩覺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2437.94, "pos": 3, "before": "想知道", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2570.12, "pos": 0, "before": "", "from": "反而一直以後", "to": "換句話說", "after": "就照我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「換句話說」，現行逐字稿此處語音辨識嚴重錯誤。"}
 {"start": 2755.66, "pos": 8, "before": "力滿滿的", "from": "竹尾", "to": "主委", "after": "脖子細細", "source": "git:bc19257"}
 {"start": 2758.88, "pos": 4, "before": "太太兒子", "from": "秋口", "to": "Choco", "after": "都天天h", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2940.2, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好小", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

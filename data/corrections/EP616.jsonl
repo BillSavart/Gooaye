@@ -12,6 +12,7 @@
 {"start": 807.66, "pos": 0, "before": "", "from": "BRAKON", "to": "Broadcom", "after": "有漲價，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 808.98, "pos": 1, "before": "那", "from": "BRAKON", "to": "Broadcom", "after": "有漲價，", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 809.58, "pos": 1, "before": "那", "from": "波", "to": "博", "after": "通的漲價", "source": "qwen:qwen/qwen3.8-27b", "note": "波通→博通"}
+{"start": 839.04, "pos": 5, "before": "這個價格", "from": "", "to": "調整", "after": "的狀況呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「價格調整」，現行逐字稿漏掉「調整」二字。"}
 {"start": 851.9, "pos": 4, "before": "也就是說", "from": "BRAKON", "to": "Broadcom", "after": "可能在接", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 880.42, "pos": 2, "before": "因為", "from": "HAK", "to": "Hock Tan", "after": "有在內部", "source": "review", "note": "tier1b: Broadcom CEO Hock Tan"}
 {"start": 976.42, "pos": 11, "before": "段的這些", "from": "OSET", "to": "OSAT", "after": "廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
@@ -19,11 +20,13 @@
 {"start": 1029.38, "pos": 6, "before": "溢給這些", "from": "OSET", "to": "OSAT", "after": "廠，", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1031.12, "pos": 2, "before": "所以", "from": "OSET", "to": "OSAT", "after": "廠像是相", "source": "qwen:qwen/qwen3.8-27b", "note": "OSET→OSAT"}
 {"start": 1031.12, "pos": 14, "before": "關的可能", "from": "M.Core", "to": "Amkor", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "M.Core→Amkor; OSET→OSAT"}
+{"start": 1104.24, "pos": 0, "before": "", "from": "", "to": "會出包的，然後之所以", "after": "獲得這個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「蠻有機會會出包的然後之所以會獲得這個機會」，現行逐字稿漏掉「會出包的然後之所以」，造成語意不連貫。"}
 {"start": 1323.96, "pos": 5, "before": "個MCL", "from": "的建設", "to": " 的健策", "after": "嘛，", "source": "git:d43172a"}
 {"start": 1461.46, "pos": 9, "before": "是在小鬼", "from": "谷", "to": "股", "after": "的配置，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1462.96, "pos": 6, "before": "今年小鬼", "from": "谷", "to": "股", "after": "的配置，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1466.98, "pos": 6, "before": "這種小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1468.44, "pos": 2, "before": "小鬼", "from": "谷", "to": "股", "after": "就是那種", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 1796.96, "pos": 5, "before": "邊好友都", "from": "愛你", "to": "在生小孩了", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文語意不通修正"}
 {"start": 1835.35, "pos": 1, "before": "跟", "from": "挨", "to": "癌", "after": "大林口巧", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1839.13, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大全家健", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2194.58, "pos": 6, "before": "他買這個", "from": "新", "to": "興", "after": "櫃股，", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
@@ -39,6 +42,7 @@
 {"start": 2511.38, "pos": 4, "before": "想問一下", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2515.04, "pos": 4, "before": "那最後請", "from": "Ida", "to": "癌大", "after": "用金屬槍", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2527.28, "pos": 1, "before": "祝", "from": "Ida", "to": "癌大", "after": "全家幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2628.93, "pos": 1, "before": "加", "from": "2000", "to": "2間", "after": "房，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「加2間房」，語意為 additionally 有兩間房子；「2000房」不合理。"}
 {"start": 2694.33, "pos": 10, "before": "edo跟", "from": "AstraLabs", "to": "Astera Labs", "after": "中諜嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "AstraLabs→Astera Labs"}
 {"start": 2710.97, "pos": 2, "before": "什麼", "from": "K格", "to": "CAGR", "after": "多少，", "source": "qwen:qwen/qwen3.8-27b", "note": "K格→CAGR"}
 {"start": 2728.73, "pos": 1, "before": "像", "from": "SCR", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "SCR→Astera"}

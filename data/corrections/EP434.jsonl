@@ -1,6 +1,9 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "咪哄", "to": "米鴻", "after": "生醫贊助", "source": "git:bc19257"}
 {"start": 59.46, "pos": 8, "before": "你可以想", "from": "古埃", "to": "股癌", "after": "專屬的獨", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 74.56, "pos": 6, "before": "酷的是米", "from": "紅生意", "to": "鴻生醫", "after": "從線上走", "source": "git:bc19257"}
+{"start": 204.36, "pos": 0, "before": "", "from": "要", "to": "一直跟這阿姨講說那不然這樣子你就拿去學校", "after": "送給其他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏掉「一直跟這阿姨講說那不然這樣子你就拿去學校」，對照聽寫可確認此段語音存在。"}
+{"start": 323.9, "pos": 2, "before": "然後", "from": "那個", "to": "他馬上先打電話給就是", "after": "最好的那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示漏聽「他馬上先打電話給」一段，前後文（乾媽笑到炸掉→打電話告訴阿姨是貓食）語意吻合。"}
+{"start": 353.9, "pos": 0, "before": "", "from": "很", "to": "實際上呢我覺得有點像是一個加強版", "after": "放大版精", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示現行逐字稿漏掉「實際上呢我覺得有點像是一個加強版」，語意上「加強版」與「放大版精緻版」並列合理。"}
 {"start": 464.45, "pos": 18, "before": "奧斯陸到", "from": "伯格蘭", "to": "卑爾根", "after": "的，", "source": "git:bc19257"}
 {"start": 544.26, "pos": 9, "before": "到像昨天", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 585.9, "pos": 10, "before": "常典型的", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
@@ -18,6 +21,7 @@
 {"start": 1144.62, "pos": 3, "before": "就是他", "from": "CoreSecure", "to": "CoWoS", "after": "的那個十", "source": "review", "note": "tier1b: CoWoS"}
 {"start": 1154.8, "pos": 4, "before": "那算下來", "from": "Marvel", "to": "Marvell", "after": "這家公司", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1256.86, "pos": 12, "before": "財報也跟", "from": "Marvel", "to": "Marvell", "after": "太像了吧", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1265.36, "pos": 3, "before": "就像是", "from": "VMware", "to": "Marvell", "after": "的一個I", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論 Marvell 財報，Breeze 也辨識為 marvel；VMware 是幻覺"}
 {"start": 1267.28, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面給了", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1284.18, "pos": 1, "before": "有", "from": "100萬臺", "to": "一千萬台", "after": "啦，", "source": "llm:qwen/qwen3.8-27b", "note": "100萬臺→一千萬台 (number)"}
 {"start": 1327.54, "pos": 7, "before": "下去討論", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -25,7 +29,9 @@
 {"start": 1436.04, "pos": 2, "before": "一些", "from": "銷賽", "to": "Sell-side", "after": "報告你翻", "source": "git:bc19257"}
 {"start": 1448.97, "pos": 1, "before": "那", "from": "Hawk", "to": "Hock Tan", "after": "的回話很", "source": "git:bc19257"}
 {"start": 1488.87, "pos": 5, "before": "這和一些", "from": "Southside", "to": "Sell-side", "after": "的報告，", "source": "git:bc19257"}
+{"start": 1503.37, "pos": 5, "before": "是說當他", "from": "趕", "to": "敢", "after": "正面講的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文與前文[1498.57]「公司派趕出來」同為「敢」的誤聽，對照聽寫確認原音為「敢」。"}
 {"start": 1505.09, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面直接", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1544.29, "pos": 4, "before": "什麼其他", "from": "臺系業者", "to": "台積電", "after": "有可能拿", "source": "dual_asr:breeze25+qwen4+pass2", "note": "業者→積電正確但需改台"}
 {"start": 1598.33, "pos": 14, "before": "垂直式的", "from": "EU", "to": "1U", "after": " Rac", "source": "git:bc19257"}
 {"start": 1608.49, "pos": 0, "before": "", "from": "華規", "to": "滑軌", "after": "廠商啊，", "source": "git:bc19257"}
 {"start": 1639.17, "pos": 11, "before": "往垂直式", "from": "RAC", "to": "Rack", "after": "發展的話", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
@@ -48,6 +54,8 @@
 {"start": 2694.86, "pos": 4, "before": "非常推薦", "from": "挨", "to": "癌", "after": "大再生一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2699.76, "pos": 5, "before": "最近想問", "from": "挨", "to": "癌", "after": "大對特斯", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2705.94, "pos": 6, "before": "外還想請", "from": "挨", "to": "癌", "after": "大如果可", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2730.85, "pos": 16, "before": "另外一個", "from": "Cone M", "to": "code name", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Tesla新車尚未命名，此處應為英文「code name」，Whisper誤聽為「Cone M」。"}
+{"start": 2733.03, "pos": 14, "before": "ack先", "from": "輩", "to": "備", "after": "車小型的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "先輩車→先備車正確，去掉口語補字"}
 {"start": 2793.55, "pos": 4, "before": "我就買幹", "from": "BRD", "to": "BYD", "after": "就好，", "source": "git:bc19257"}
 {"start": 2827.73, "pos": 0, "before": "", "from": "那在後面我覺得這個一定會被封掉，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 2901.33, "pos": 2, "before": "想問", "from": "挨", "to": "癌", "after": "大對於性", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

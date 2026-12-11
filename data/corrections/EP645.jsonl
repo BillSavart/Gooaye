@@ -1,7 +1,13 @@
 {"start": 59.57, "pos": 20, "before": "投資不在", "from": "骨骸", "to": "股海", "after": "茫茫。", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 226.76, "pos": 8, "before": "大家聊到", "from": "智盛", "to": "志聖", "after": "嘛，", "source": "git:d43172a"}
 {"start": 238.8, "pos": 11, "before": "一些這種", "from": "COAS", "to": "CoWoS", "after": "相關的訂", "source": "git:d43172a"}
+{"start": 270.66, "pos": 8, "before": "當時候做", "from": "什麼", "to": "的時候", "after": "你真的不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「做的時候」，與上下文語意一致（談當時做某事時並不知道後續發展）；現行逐字稿「做什麼」語意不通。"}
+{"start": 410.04, "pos": 3, "before": "那時候", "from": "有", "to": "也會", "after": "看電動車", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有看…嗎」語意不通，對照聽寫為「也會看電動車嘛」，更符口語語境。"}
+{"start": 410.04, "pos": 9, "before": "看電動車", "from": "嗎", "to": "嘛 ", "after": "Tesl", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有看…嗎」語意不通，對照聽寫為「也會看電動車嘛」，更符口語語境。"}
+{"start": 753.16, "pos": 0, "before": "", "from": "什麼時候", "to": "只能夠說", "after": "真的都不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文語意為感嘆自己也不知道，'只能夠說'才合理；'什麼時候'明顯是聽錯。"}
 {"start": 760.54, "pos": 9, "before": "分享那個", "from": "自慎", "to": "志聖", "after": "的案子，", "source": "git:d43172a"}
+{"start": 827.9, "pos": 6, "before": "的是摸著", "from": "這些", "to": "自己的", "after": "軟蛋問自", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「摸著自己的軟蛋」，現行稿「這些」明顯誤聽；句尾補回語助詞「嘛」。"}
+{"start": 827.9, "pos": 14, "before": "蛋問自己", "from": "", "to": "嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「摸著自己的軟蛋」，現行稿「這些」明顯誤聽；句尾補回語助詞「嘛」。"}
 {"start": 857.66, "pos": 11, "before": "rum的", "from": "CPU", "to": "CPO", "after": " sol", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 953.6, "pos": 12, "before": "他去收購", "from": "Grok", "to": "Groq", "after": ",", "source": "git:d43172a"}
 {"start": 961.82, "pos": 3, "before": "有五種", "from": "RAC", "to": "Rack", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
@@ -16,6 +22,7 @@
 {"start": 1191.55, "pos": 5, "before": "以我覺得", "from": "Vidya", "to": "NVIDIA", "after": "的狀態，", "source": "qwen:qwen/qwen3.8-27b", "note": "Vidya→NVIDIA"}
 {"start": 1339.14, "pos": 3, "before": "那個是", "from": "sudo", "to": "Pseudo", "after": " SRA", "source": "git:d43172a"}
 {"start": 1348.46, "pos": 6, "before": "時候在看", "from": "sudo", "to": "Pseudo", "after": " SRA", "source": "git:d43172a"}
+{"start": 1469.75, "pos": 12, "before": "都把一些", "from": "Roll Map", "to": "Roadmap", "after": "放出來給", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為\"roadmap\"，且NVIDIA發布產品路線圖為常見說法，\"Roll Map\"明顯誤聽。"}
 {"start": 1472.83, "pos": 3, "before": "所以有", "from": "Prefer", "to": "prefill", "after": "，有De", "source": "git:d43172a"}
 {"start": 1478.87, "pos": 8, "before": "是其他的", "from": "AXIE", "to": "ASIC", "after": "玩家，", "source": "git:d43172a"}
 {"start": 1515.53, "pos": 1, "before": "在", "from": "AXIE", "to": "ASIC", "after": "陣營最近", "source": "git:d43172a"}
@@ -39,6 +46,7 @@
 {"start": 2284.46, "pos": 1, "before": "那", "from": "NP", "to": "MP", "after": "就是說，", "source": "git:d43172a"}
 {"start": 2295.92, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2306.58, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "是否也覺", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2309.28, "pos": 9, "before": "他這樣的", "from": "", "to": "最後投資策略就是不吃晚餐", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有「最好投資策略就是不吃晚餐」，現行逐字稿漏聽。"}
 {"start": 2313.54, "pos": 2, "before": "謝謝", "from": "Ida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2472.34, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號300", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2473.48, "pos": 5, "before": "以就是旺", "from": "紅", "to": "宏", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "旺紅→旺宏"}
@@ -51,3 +59,4 @@
 {"start": 2734.52, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2740.54, "pos": 16, "before": "路上遇到", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2769.66, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大大一個", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2863.32, "pos": 3, "before": "就是你", "from": "會", "to": "在那邊", "after": "笑說什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ一致且合口語"}

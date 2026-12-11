@@ -18,6 +18,7 @@
 {"start": 875.15, "pos": 6, "before": "他其實跟", "from": "Marvel", "to": "Marvell", "after": "的特性有", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 877.19, "pos": 2, "before": "就是", "from": "Marvel", "to": "Marvell", "after": "這邊在公", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 894.05, "pos": 7, "before": "後面就是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 975.27, "pos": 30, "before": "est的", "from": "KV", "to": "Cathie Wood", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「KV」為幻覺縮寫，語音實為 Cathie Wood（ARK Invest 執行長），對照聽寫 Katie Wood 亦指向同一人。"}
 {"start": 1045.31, "pos": 10, "before": "早以前罵", "from": "偽", "to": "緯", "after": "創一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1069.51, "pos": 3, "before": "或者說", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1244.41, "pos": 7, "before": "及VR ", "from": "Gargoyle", "to": "Goggle", "after": "去做出來", "source": "git:bc19257"}
@@ -25,6 +26,7 @@
 {"start": 1365.71, "pos": 0, "before": "", "from": "法努格", "to": "FANUC", "after": "，", "source": "git:bc19257"}
 {"start": 1444.01, "pos": 4, "before": "然後搭配", "from": "灰", "to": "輝", "after": "達的軟體", "source": "qwen:qwen/qwen3.8-27b", "note": "灰達→輝達"}
 {"start": 1520.71, "pos": 1, "before": "把", "from": "Universe", "to": "Omniverse", "after": "放進去一", "source": "git:bc19257"}
+{"start": 1553.33, "pos": 4, "before": "可能透過", "from": "Universe", "to": "Omniverse", "after": "做出來的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，應為 Omniverse"}
 {"start": 1675.21, "pos": 9, "before": "股會常駐", "from": "TradingStop", "to": "Trailing Stop", "after": "所獲利嗎", "source": "git:bc19257"}
 {"start": 1729.01, "pos": 3, "before": "因為他", "from": "回答", "to": "輝達", "after": "是我的主", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1745.69, "pos": 2, "before": "因為", "from": "回答", "to": "輝達", "after": "你前碼，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -45,6 +47,7 @@
 {"start": 2166.39, "pos": 3, "before": "但記得", "from": "挨", "to": "癌", "after": "大說，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2171.87, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2203.57, "pos": 3, "before": "就像黃", "from": "榮", "to": "仁", "after": "勳其實已", "source": "qwen:qwen/qwen3.8-27b", "note": "榮勳→仁勳; 黃榮勳→黃仁勳"}
+{"start": 2276.59, "pos": 9, "before": "密貨幣就", "from": "呈", "to": "乘", "after": "上，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「乘上」，語境為「假設今天是在犯罪的場域上…它就是很好用」，意為加密貨幣在特定場景下被乘載應用，非「呈上」。"}
 {"start": 2330.53, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "或是蘋果", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2376.23, "pos": 7, "before": "爾或是說", "from": "CRS", "to": "CLS", "after": ",", "source": "git:bc19257"}
 {"start": 2466.21, "pos": 1, "before": "那", "from": "Marvel", "to": "Marvell", "after": "跟蘋果會", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -56,6 +59,9 @@
 {"start": 2727.29, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大一家四", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2840.63, "pos": 0, "before": "", "from": "訓練", "to": "訊連", "after": "，", "source": "git:bc19257"}
 {"start": 2863.01, "pos": 2, "before": "或是", "from": "Apple的Premier", "to": "Adobe Premiere", "after": "嗎？", "source": "git:bc19257"}
+{"start": 2927.23, "pos": 0, "before": "", "from": "我也", "to": "應該", "after": "是社會邊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「應該是」，語意更通順（不然我這種人應該是社會邊緣人）"}
+{"start": 2948.09, "pos": 3, "before": "我覺得", "from": "這樣", "to": "有 gelato 的", "after": "東西真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前後文均在討論 gelato，對照聽寫明確為「有 gelato 的東西」，現行逐字稿漏聽。"}
+{"start": 2960.03, "pos": 14, "before": "難去做出", "from": "見", "to": "鑑", "after": "別度，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"見別度\"為同音錯字，正確應為\"鑑別度\"（distinction），對照聽寫亦標記為\"鑑別度\"。"}
 {"start": 2973.39, "pos": 0, "before": "", "from": "Vinci", "to": "Venchi", "after": ",", "source": "git:bc19257"}
 {"start": 2974.29, "pos": 0, "before": "", "from": "Vinci", "to": "Venchi", "after": ",", "source": "git:bc19257"}
 {"start": 2975.45, "pos": 0, "before": "", "from": "Vinci", "to": "Venchi", "after": "這家，", "source": "git:bc19257"}

@@ -12,14 +12,18 @@
 {"start": 267.6, "pos": 8, "before": "覺得這些", "from": "假", "to": "gay", "after": "的存在是", "source": "git:a4277a0"}
 {"start": 273.58, "pos": 6, "before": "是跑去當", "from": "假", "to": "gay", "after": "了，", "source": "git:a4277a0"}
 {"start": 275.96, "pos": 9, "before": "說他不是", "from": "假", "to": "gay", "after": "，", "source": "git:a4277a0"}
+{"start": 275.96, "pos": 0, "before": "", "from": "就突然", "to": "結果最後", "after": "發現說他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 365.65, "pos": 10, "before": "是這個海", "from": "里", "to": "裡", "after": "面的沙一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 505.85, "pos": 11, "before": "享了小鬼", "from": "谷", "to": "股", "after": "兩年來的", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 639.4, "pos": 4, "before": "那或是像", "from": "儲值", "to": "處置", "after": "股在過去", "source": "git:a4277a0"}
 {"start": 658.54, "pos": 7, "before": "實在小鬼", "from": "谷", "to": "股", "after": "這個領域", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 777.56, "pos": 3, "before": "你知道", "from": "這種", "to": "為什麼", "after": "嗎？", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你知道為什麼嗎」，上下文邏輯一致。"}
+{"start": 805.02, "pos": 11, "before": "電話會議", "from": "", "to": " earnings call 裡面", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含 'earnings call' 及 '裡面'，現行逐字稿漏聽。"}
 {"start": 867.26, "pos": 10, "before": "較趕上槓", "from": "杆", "to": "桿", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 874.08, "pos": 8, "before": "那種小鬼", "from": "谷", "to": "股", "after": "就是有時", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 940.72, "pos": 9, "before": "去講那個", "from": "歡迎", "to": "還原", "after": "，", "source": "git:a4277a0"}
 {"start": 941.78, "pos": 0, "before": "", "from": "全", "to": "權", "after": "息什麼，", "source": "git:a4277a0"}
+{"start": 1048.54, "pos": 21, "before": "始有一個", "from": "直", "to": "止", "after": "跌回升的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「直跌」語意不通，對照聽寫同音可確認原音為「止跌回升」（停止下跌、開始回升）"}
 {"start": 1078.66, "pos": 7, "before": "漲到進入", "from": "儲值", "to": "處置", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲值股→處置股"}
 {"start": 1250.46, "pos": 5, "before": "種大型的", "from": "全職", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 1301.68, "pos": 5, "before": "了這個小", "from": "硅谷", "to": "鬼股", "after": "是新開發", "source": "qwen:qwen/qwen3.8-27b", "note": "小硅谷→小鬼股"}

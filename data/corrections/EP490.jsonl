@@ -3,8 +3,14 @@
 {"start": 11.5, "pos": 61, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat; 彈珠式→彈出式"}
 {"start": 58.74, "pos": 27, "before": "帳時輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 241.9, "pos": 26, "before": "們在產業", "from": "炎掉", "to": "研調", "after": "的時候會", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
+{"start": 273.36, "pos": 13, "before": "io可能", "from": "吹", "to": "trade", "after": "在15到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「吹在」為誤聽，財經語境下應為「trade 在」（交易在），對照聽寫明確標註 trade。"}
 {"start": 377.28, "pos": 22, "before": "給它一個", "from": "PV", "to": "P/E", "after": " Rat", "source": "qwen:qwen/qwen3.8-27b", "note": "PV→P/E"}
+{"start": 560.49, "pos": 8, "before": "旅行必備", "from": "兩要", "to": "良藥", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「居家旅行必備良藥」，ASR誤聽為「兩要」"}
+{"start": 562.71, "pos": 4, "before": "那有些人", "from": "會", "to": "跟你", "after": "講說任天", "source": "dual_asr:breeze25+qwen4+pass2", "note": "量詞與講說修正"}
+{"start": 562.71, "pos": 12, "before": "任天堂那", "from": "叫", "to": "隻", "after": "小朋友的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "量詞與講說修正"}
 {"start": 570.67, "pos": 11, "before": "是成熟製", "from": "成", "to": "程", "after": "的爛貨，", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
+{"start": 872.65, "pos": 1, "before": "那", "from": "之前", "to": "這些人", "after": "都上車的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「之前」為誤聽，依對照聽寫應為「這些人」。"}
+{"start": 1324.2, "pos": 11, "before": "就套在房", "from": "間裡面", "to": "地產", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談房市與資產套牢，「房間」為誤聽，對照聽寫確認為「房地產」。"}
 {"start": 1381.42, "pos": 8, "before": "面就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1382.26, "pos": 8, "before": "看就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1465.0, "pos": 11, "before": "持續性的", "from": "激", "to": "季", "after": "增，", "source": "git:bc19257"}
@@ -24,7 +30,10 @@
 {"start": 1722.92, "pos": 2, "before": "可能", "from": "Mixer", "to": "Mix", "after": "佔比比較", "source": "git:bc19257"}
 {"start": 1760.7, "pos": 3, "before": "不管是", "from": "PME", "to": "PMIC", "after": ",", "source": "git:bc19257"}
 {"start": 1774.4, "pos": 8, "before": "給出一個", "from": "激", "to": "季", "after": "增的指引", "source": "git:bc19257"}
+{"start": 1804.12, "pos": 3, "before": "但是我", "from": "握一握", "to": "問一問", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽出「問一問」，與上下文語意一致；Whisper 誤聽為「握一握」。"}
 {"start": 1804.9, "pos": 10, "before": "代也會買", "from": "G", "to": "17", "after": " Pro", "source": "git:bc19257"}
+{"start": 1855.72, "pos": 2, "before": "要讓", "from": "它上到iOS18", "to": "手機可以順利的", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已出現「要讓它上到iOS18」，此處為幻覺重複；對照聽寫還原為「要讓手機可以順利的 transfer 才去更新的」。"}
+{"start": 2341.86, "pos": 3, "before": "是互相", "from": "關注", "to": "利用", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「關注」為誤辨，對照聽寫與上下文語意均指向「利用」（位階對等才能人脈交流）"}
 {"start": 2531.28, "pos": 7, "before": "一個小鬼", "from": "谷", "to": "股", "after": "的問題，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2718.13, "pos": 0, "before": "", "from": "現在", "to": "聲帶", "after": "會受損，", "source": "git:bc19257"}
 {"start": 2794.94, "pos": 8, "before": "家和萬事", "from": "心", "to": "興", "after": "的一個小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -1,6 +1,7 @@
 {"start": 10.63, "pos": 7, "before": "身救人的", "from": "意識", "to": "義士", "after": "與家常，", "source": "llm:qwen/qwen3.8-27b", "note": "意識與家常→義士與家屬 (term); 餘媽媽→余媽媽 (proper_noun)"}
 {"start": 10.63, "pos": 11, "before": "義士與家", "from": "常", "to": "屬", "after": "，以及展", "source": "llm:qwen/qwen3.8-27b", "note": "意識與家常→義士與家屬 (term); 餘媽媽→余媽媽 (proper_noun)"}
 {"start": 10.63, "pos": 26, "before": "與尊嚴的", "from": "餘", "to": "余", "after": "媽媽，", "source": "llm:qwen/qwen3.8-27b", "note": "意識與家常→義士與家屬 (term); 餘媽媽→余媽媽 (proper_noun)"}
+{"start": 612.43, "pos": 0, "before": "", "from": "", "to": "會多久我覺得這波", "after": "其實老實", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「會多久我覺得這」，對照聽寫與後文語意可確認原音。"}
 {"start": 793.85, "pos": 10, "before": "元去買了", "from": "Grok", "to": "Groq", "after": "的團隊，", "source": "git:d43172a"}
 {"start": 800.49, "pos": 8, "before": "軟跑去買", "from": "Infliction", "to": "Inflection", "after": " AI喔", "source": "qwen:qwen/qwen3.8-27b", "note": "Infliction AI→Inflection; Infliction→Inflection"}
 {"start": 815.05, "pos": 3, "before": "那這個", "from": "Grok", "to": "Groq", "after": "呢，", "source": "git:d43172a"}
@@ -15,8 +16,11 @@
 {"start": 1616.99, "pos": 1, "before": "嗨", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1620.23, "pos": 9, "before": "留言想請", "from": "AIDA", "to": "癌大", "after": "助我找工", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1724.01, "pos": 8, "before": "有看過先", "from": "夢工", "to": "孟恭", "after": "給人家請", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 1775.79, "pos": 4, "before": "你可以去", "from": "Call", "to": "copy", "after": "自己，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文「對自己狠」「不可以去…別人」語意明確為 copy（模仿），非選擇權的 Call。兩份 ASR 皆誤聽，但語境可確認。"}
+{"start": 1776.87, "pos": 5, "before": "不可以去", "from": "Call", "to": "copy", "after": "別人，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，語意為 copy（模仿）別人。"}
 {"start": 2047.59, "pos": 1, "before": "那", "from": "愛", "to": "癌", "after": "大優質節", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2085.33, "pos": 3, "before": "可以請", "from": "來", "to": "癌", "after": "大家用快", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2208.24, "pos": 0, "before": "", "from": "", "to": "然後突然間就掛了，類似這樣我覺得是一個可能不錯的解方，就是還是", "after": "希望大家", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回遺漏句，單行輸出"}
 {"start": 2309.68, "pos": 2, "before": "那請", "from": "挨", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2466.51, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大讚讚讚", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2470.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -26,4 +30,5 @@
 {"start": 2583.48, "pos": 3, "before": "把你當", "from": "跳蛋", "to": "踏墊", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "跳蛋→踏墊 (term)"}
 {"start": 2633.29, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號記著下", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2902.62, "pos": 5, "before": "前有提到", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch,→Impinj,; Inpinch→Impinj"}
+{"start": 2915.38, "pos": 0, "before": "", "from": "", "to": "不知道這看法有沒有錯，在台灣有沒有公司有機會呢？", "after": "那愛你老", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回遺漏問句，單行輸出"}
 {"start": 2917.44, "pos": 6, "before": "其實像是", "from": "Inpinch", "to": "Impinj", "after": "的RFI", "source": "qwen:qwen/qwen3.8-27b", "note": "Inpinch→Impinj"}

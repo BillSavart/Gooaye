@@ -1,6 +1,8 @@
+{"start": 56.24, "pos": 7, "before": "給頭皮擦", "from": "拭", "to": "保養品一樣", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「就像是給頭皮擦保養品一樣」，現行逐字稿漏掉「保養品一樣」。"}
 {"start": 180.45, "pos": 23, "before": "叫做什麼", "from": "SAP", "to": "SUP", "after": "吧，", "source": "llm:qwen/qwen3.8-27b", "note": "SAP→SUP (term)"}
 {"start": 193.85, "pos": 7, "before": "，他送我", "from": "SAP", "to": "SUP", "after": "他也是白", "source": "llm:qwen/qwen3.8-27b", "note": "SAP→SUP (term)"}
 {"start": 201.83, "pos": 13, "before": "看著那個", "from": "SAP", "to": "SUP", "after": "就想說，", "source": "llm:qwen/qwen3.8-27b", "note": "SAP→SUP (term)"}
+{"start": 455.61, "pos": 4, "before": "是這樣的", "from": "過程", "to": "一個味道", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫一致為「一個味道」，與上下文語境（階段轉換的氛圍）更吻合"}
 {"start": 523.41, "pos": 4, "before": "舉例說像", "from": "宏樹", "to": "弘塑", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏樹→弘塑"}
 {"start": 527.17, "pos": 8, "before": "潤或者說", "from": "宏樹星雲", "to": "弘塑辛耘", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "宏樹→弘塑; 星雲→辛耘"}
 {"start": 530.87, "pos": 0, "before": "", "from": "COWAS", "to": "CoWoS", "after": "不一定可", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
@@ -36,7 +38,9 @@
 {"start": 2192.9, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2226.53, "pos": 4, "before": "然後或是", "from": "Radio X", "to": "Radiohead", "after": ",", "source": "git:bc19257"}
 {"start": 2228.23, "pos": 2, "before": "或是", "from": "YOU HAD THE PARANOID ANDROID", "to": "Radiohead 的 Paranoid Android", "after": ",", "source": "git:bc19257"}
+{"start": 2291.43, "pos": 6, "before": "非常喜歡", "from": "晉級", "to": "進擊", "after": "的巨人，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "動畫名稱為《進擊的巨人》，語音相同但現行逐字稿誤聽為「晉級」"}
 {"start": 2381.49, "pos": 0, "before": "", "from": "駕", "to": "稼", "after": "動率都整", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 2436.56, "pos": 5, "before": "是不是排", "from": "類", "to": "淚", "after": "是正常的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「排類」為同音誤聽，眼科檢查應為「排淚」（淚液排出功能），對照聽寫亦為「排淚」。"}
 {"start": 2507.62, "pos": 1, "before": "聽", "from": "Ida", "to": "癌大", "after": "講話常有", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2513.72, "pos": 2, "before": "預祝", "from": "Ida", "to": "癌大", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2516.22, "pos": 2, "before": "也請", "from": "Ida", "to": "癌大", "after": "跟我兒開", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

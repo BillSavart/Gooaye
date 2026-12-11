@@ -3,6 +3,7 @@
 {"start": 3.48, "pos": 39, "before": "始飲用米", "from": "紅", "to": "鴻", "after": "的冠軍乳", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 40.46, "pos": 2, "before": "大家", "from": "陰莖", "to": "殷切", "after": "期盼的隨", "source": "git:a4277a0"}
 {"start": 66.0, "pos": 18, "before": "受專屬的", "from": "骨牌", "to": "股癌", "after": "優惠，無", "source": "git:a4277a0"}
+{"start": 164.58, "pos": 17, "before": "屬於那種", "from": "偏一", "to": "便宜", "after": "又大碗，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「偏一」與上下文語意不通，對照聽寫為「便宜又大玩」，正確成語為「便宜又大碗」。"}
 {"start": 906.82, "pos": 20, "before": "XAI的", "from": "Grog3", "to": "Grok 3", "after": ",", "source": "git:a4277a0"}
 {"start": 910.06, "pos": 3, "before": "那這個", "from": "Grog3", "to": "Grok 3", "after": ",", "source": "git:a4277a0"}
 {"start": 921.26, "pos": 10, "before": "面去使用", "from": "Grog", "to": "Grok", "after": "就好，", "source": "git:a4277a0"}
@@ -21,6 +22,7 @@
 {"start": 1272.7, "pos": 0, "before": "", "from": "GP300", "to": "GB300", "after": "可能會很", "source": "git:a4277a0"}
 {"start": 1273.74, "pos": 1, "before": "而", "from": "GP300", "to": "GB300", "after": "確實是在", "source": "qwen:qwen/qwen3.8-27b", "note": "GP300→GB300"}
 {"start": 1277.12, "pos": 15, "before": "接去投入", "from": "GP300", "to": "GB300", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "GP300→GB300"}
+{"start": 1386.78, "pos": 4, "before": "才可以去", "from": "RAM", "to": "run", "after": " App", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「RAM」在此語境中是動詞「run」（執行），非名詞 RAM；對照聽寫明確為 run。"}
 {"start": 1626.01, "pos": 9, "before": "理解目前", "from": "Quadcom", "to": "Qualcomm", "after": "在裡面，", "source": "git:a4277a0"}
 {"start": 1646.11, "pos": 3, "before": "所以說", "from": "Quadcom", "to": "Qualcomm", "after": "跟Bro", "source": "git:a4277a0"}
 {"start": 1671.35, "pos": 14, "before": "大幅的去", "from": "解碼撥", "to": "減碼博", "after": "通，", "source": "git:a4277a0"}
@@ -42,6 +44,7 @@
 {"start": 2376.57, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號繳完頭", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2381.37, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "是否會屌", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2384.89, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號預售屋", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2590.04, "pos": 16, "before": "個閒缺，", "from": "", "to": "就不給你去做任何的判斷，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句，去除多餘逗號"}
 {"start": 2849.84, "pos": 0, "before": "", "from": "虛的P", "to": "Shiller P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 2850.74, "pos": 8, "before": "大家覺得", "from": "虛的P", "to": "Shiller P/E", "after": " Rat", "source": "git:a4277a0"}
 {"start": 2921.88, "pos": 18, "before": "就開始聽", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

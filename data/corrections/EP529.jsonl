@@ -14,11 +14,14 @@
 {"start": 958.97, "pos": 13, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 999.31, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1010.29, "pos": 4, "before": "因為其實", "from": "Parentier", "to": "Palantir", "after": "的軟體是", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir; Parentier的→Palantir的"}
+{"start": 1039.13, "pos": 2, "before": "去做", "from": "FindTune跟Reg", "to": "fine tune跟rack", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為 fine tune 跟 rack，現行稿的 FindTune/Reg 為辨識錯誤。"}
 {"start": 1052.83, "pos": 9, "before": "可能持有", "from": "Pantheon", "to": "Palantir", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 1055.39, "pos": 0, "before": "", "from": "Pantheon", "to": "Palantir", "after": "到底在做", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
+{"start": 1097.67, "pos": 1, "before": "那", "from": "Pent的", "to": "Palantir", "after": "這家公司", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名還原，rack改RAG"}
 {"start": 1118.01, "pos": 4, "before": "那實際上", "from": "Planetier", "to": "Palantir", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Planetier→Palantir"}
 {"start": 1121.45, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1183.18, "pos": 5, "before": "許是透過", "from": "相應", "to": "向量", "after": "化的方式", "source": "git:a4277a0"}
+{"start": 1235.62, "pos": 3, "before": "那透過", "from": "FindTune跟Reg", "to": "fine tune跟RAG", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze誤聽rack為RAG"}
 {"start": 1392.22, "pos": 0, "before": "", "from": "COAS", "to": "CoWoS", "after": " 現在看", "source": "git:a4277a0"}
 {"start": 1394.06, "pos": 0, "before": "", "from": "Wi-Fi", "to": "wafer", "after": " per", "source": "git:a4277a0"}
 {"start": 1558.14, "pos": 0, "before": "", "from": "Harvard Marx", "to": "Howard Marks", "after": "講的", "source": "git:a4277a0"}
@@ -36,17 +39,23 @@
 {"start": 2179.43, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安當年", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2192.57, "pos": 3, "before": "需要硬", "from": "件", "to": "體", "after": "委託書", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2203.75, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家用苗", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2245.31, "pos": 2, "before": "那個", "from": "鴿鴿", "to": "甲鱉", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鴿鴿」為誤聽，對照聽寫與後文語境指向台語罵人詞「甲鱉」。"}
+{"start": 2275.88, "pos": 2, "before": "感謝", "from": "來到", "to": "大家", "after": "每集", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「来到」語意不通，對照聽寫為「大家」，上下文為感謝 listeners 無私分享股市。"}
 {"start": 2278.24, "pos": 2, "before": "去年", "from": "每", "to": "美", "after": "股績效也", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2321.76, "pos": 9, "before": "諾亞麗薩", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2460.28, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大幫我祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2462.4, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2480.48, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大家幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2488.25, "pos": 3, "before": "然後留", "from": "一樣", "to": "言", "after": "的東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「留一樣」語意不通；對照聽寫為「留言」，且後文接「非常非常的有誠意」，指 Jason 留言很有誠意，脈絡完全吻合。"}
+{"start": 2503.47, "pos": 7, "before": "年平平安", "from": "靜", "to": "安", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「靜」為誤聽，對照聽寫與常見祝福語皆為「平平安安」。"}
 {"start": 2591.54, "pos": 1, "before": "祝", "from": "古來", "to": "股癌", "after": "蛇年績效", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2664.61, "pos": 1, "before": "安", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2745.15, "pos": 0, "before": "", "from": "Manskin", "to": "Måneskin", "after": "的主唱", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 2746.59, "pos": 0, "before": "", "from": "Dabiano", "to": "Damiano", "after": " Dav", "source": "review", "note": "tier1a: Maneskin lead singer Damiano David"}
 {"start": 2754.57, "pos": 0, "before": "", "from": "Manskin", "to": "Måneskin", "after": "的演唱會", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 2764.11, "pos": 2, "before": "那個", "from": "Manskin", "to": "Måneskin", "after": "的團員", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
+{"start": 2776.67, "pos": 8, "before": "我看不到", "from": "油牙收筆", "to": " UR SOBI ", "after": "一樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「油牙收筆」為幻覺，對照聽寫還原為歌手名 UR SOBI，上下文談單飛與海外演唱會售票完全吻合。"}
+{"start": 2778.65, "pos": 3, "before": "但其實", "from": "油牙收筆", "to": " UR SOBI", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「油牙收筆」為幻覺，應還原為 UR SOBI。"}
 {"start": 2790.57, "pos": 3, "before": "帥哥 ", "from": "古來", "to": "股癌", "after": "安安", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2798.17, "pos": 0, "before": "", "from": "餅酥", "to": "炳叔", "after": "烤玉米", "source": "git:a4277a0"}
 {"start": 2835.93, "pos": 5, "before": "且他在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -12,7 +12,9 @@
 {"start": 512.29, "pos": 9, "before": "4968", "from": "或立機", "to": " 立積", "after": "也是，", "source": "git:bc19257"}
 {"start": 547.29, "pos": 6, "before": "以及這個", "from": "攝", "to": "射", "after": "頻相關，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 572.73, "pos": 1, "before": "有", "from": "Trader", "to": "Trailer", "after": "出來了，", "source": "git:bc19257"}
+{"start": 994.61, "pos": 0, "before": "", "from": "", "to": "走了", "after": "開始出貨", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「已經開始見報走了開始出貨」，現行逐字稿漏掉了「走了」。"}
 {"start": 1141.47, "pos": 2, "before": "像是", "from": "Calflare", "to": "Cloudflare", "after": "算吧，", "source": "qwen:qwen/qwen3.8-27b", "note": "Calflare→Cloudflare"}
+{"start": 1188.04, "pos": 0, "before": "", "from": "乾", "to": "幹他", "after": "媽，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「幹他媽」，現行逐字稿「乾媽」為幻覺。"}
 {"start": 1346.45, "pos": 9, "before": "台灣要有", "from": "Cyberlink", "to": "Cybertruck", "after": ",", "source": "git:bc19257"}
 {"start": 1488.85, "pos": 7, "before": "他們的電", "from": "鈴", "to": "零", "after": "組件，", "source": "qwen:qwen/qwen3.8-27b", "note": "鈴組件→零組件"}
 {"start": 1664.62, "pos": 6, "before": "或是一些", "from": "攝", "to": "射", "after": "頻，", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
@@ -36,6 +38,7 @@
 {"start": 2644.11, "pos": 5, "before": "大利歌曲", "from": "ZTA Bonnie", "to": "Zitti e buoni", "after": ",", "source": "git:bc19257"}
 {"start": 2674.73, "pos": 4, "before": "然後叫做", "from": "古埃爾", "to": "股癌", "after": "人生，", "source": "git:bc19257"}
 {"start": 2736.93, "pos": 4, "before": "他說不聽", "from": "古來", "to": "股癌", "after": "不會開車", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2741.59, "pos": 2, "before": "謝謝", "from": "來到", "to": "大家", "after": "無私的分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「来到」明显是「大家」的误辨，语境为朗读听众留言感谢无私分享"}
 {"start": 2769.84, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2799.64, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2816.4, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大是唯一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

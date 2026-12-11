@@ -5,6 +5,7 @@
 {"start": 24.68, "pos": 11, "before": "這個數位", "from": "賬", "to": "帳", "after": "戶，感覺", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 42.08, "pos": 9, "before": "這個數位", "from": "賬", "to": "帳", "after": "戶還有更", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 175.91, "pos": 48, "before": "峇裡島的", "from": "IANA", "to": " AYANA", "after": "，然後之", "source": "git:bc19257"}
+{"start": 175.91, "pos": 75, "before": "們可以去", "from": "IANA", "to": "AYANA", "after": "玩，所以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文都在講峇裡島的 AYANA 度假村，'IANA' 顯然是語音辨識誤聽，對照聽寫也確認原音為 Ayana。"}
 {"start": 247.85, "pos": 43, "before": "戲科學的", "from": "充滿了馮記", "to": "創辦人馮驥", "after": "呢，以前", "source": "git:bc19257"}
 {"start": 411.54, "pos": 4, "before": "畫的超像", "from": "秋口", "to": "Choco", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 413.06, "pos": 11, "before": "得我們家", "from": "秋口", "to": "Choco", "after": "是一隻帥", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -35,6 +36,7 @@
 {"start": 1374.82, "pos": 7, "before": "這邊或是", "from": "偽", "to": "緯", "after": "創這邊去", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 微影→緯穎"}
 {"start": 1377.36, "pos": 1, "before": "那", "from": "偽", "to": "緯", "after": "創這裡的", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1380.38, "pos": 2, "before": "因為", "from": "偽", "to": "緯", "after": "創做的東", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
+{"start": 1385.02, "pos": 12, "before": "是終端由", "from": "GT", "to": "自己", "after": "出貨，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「GT」為誤聽，語音原音為「自己」"}
 {"start": 1392.08, "pos": 11, "before": "單跑回去", "from": "微影", "to": "緯穎", "after": "手上的話", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1401.44, "pos": 6, "before": "因為他跟", "from": "微影", "to": "緯穎", "after": "的關係，", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
 {"start": 1403.22, "pos": 2, "before": "假設", "from": "微影", "to": "緯穎", "after": "有一些收", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
@@ -60,13 +62,17 @@
 {"start": 1896.72, "pos": 3, "before": "五星吹", "from": "矮", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1916.54, "pos": 2, "before": "想問", "from": "矮", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1919.22, "pos": 2, "before": "謝謝", "from": "矮", "to": "癌", "after": "大開示。", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1992.8, "pos": 6, "before": "老子還是", "from": "非常", "to": "不想", "after": "考慮你，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「非常考慮」語意不通且與前後文矛盾（前文問為何要考慮你），對照聽寫「還是不想考慮你」語意完整合理。"}
 {"start": 2041.98, "pos": 13, "before": "HCC陳", "from": "靜才", "to": "進財", "after": "開始還錢", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
+{"start": 2076.4, "pos": 20, "before": "間的時候", "from": "最", "to": "就", "after": "會漲，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「就會漲」，語意更通順。"}
 {"start": 2183.85, "pos": 0, "before": "", "from": "古埃", "to": "股癌", "after": "老大植物", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2217.33, "pos": 5, "before": "後推新的", "from": "疫情", "to": "異形", "after": "4DX超", "source": "git:bc19257"}
 {"start": 2285.7, "pos": 15, "before": "刺客教條", "from": "巖", "to": "炎", "after": "上的事件", "source": "git:bc19257"}
 {"start": 2430.06, "pos": 5, "before": "最近收到", "from": "谷", "to": "股", "after": "癌log", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 2433.76, "pos": 7, "before": "發現都是", "from": "谷", "to": "股", "after": "癌上看到", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 2439.16, "pos": 5, "before": "鮮孟恭跟", "from": "谷", "to": "股", "after": "癌的都有", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
+{"start": 2568.6, "pos": 0, "before": "", "from": "那直到", "to": "只是當然", "after": "我們不再", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不再」誤聽，語意應為「不是在檢討被害者」；句首「那直到」亦與對照不符，還原為「只是當然」。"}
+{"start": 2568.6, "pos": 7, "before": "然我們不", "from": "再", "to": "是在", "after": "檢討被害", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不再」誤聽，語意應為「不是在檢討被害者」；句首「那直到」亦與對照不符，還原為「只是當然」。"}
 {"start": 2808.82, "pos": 4, "before": "大概只有", "from": "挨", "to": "癌", "after": "大的話能", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2830.54, "pos": 2, "before": "坑姓", "from": "挨", "to": "癌", "after": "大開市，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2913.08, "pos": 5, "before": "去看那個", "from": "Fresh", "to": "Threads", "after": "上面不是", "source": "git:bc19257"}

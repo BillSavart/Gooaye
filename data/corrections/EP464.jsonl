@@ -2,7 +2,10 @@
 {"start": 32.8, "pos": 0, "before": "", "from": "雅興", "to": "亞昕", "after": "天惠基地", "source": "qwen:qwen/qwen3.8-27b", "note": "雅興→亞昕"}
 {"start": 60.28, "pos": 12, "before": "新蘭海、", "from": "雅興", "to": "亞昕", "after": "天惠、自", "source": "qwen:qwen/qwen3.8-27b", "note": "雅興→亞昕"}
 {"start": 64.08, "pos": 29, "before": "結，透過", "from": "國外", "to": "股癌", "after": "專屬的連", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 288.33, "pos": 5, "before": "們講什麼", "from": "Aspra", "to": "asparagus", "after": "還是什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為 asparagus，且前文已提到「蘆筍」，原文漏掉尾音 gus。"}
 {"start": 365.78, "pos": 1, "before": "以", "from": "泰國", "to": "台股", "after": "來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
+{"start": 661.5, "pos": 4, "before": "AMD它", "from": "所謂", "to": "除了這個", "after": "300X", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「除了這個…之外」結構，誤將語句轉為「所謂…之後」"}
+{"start": 661.5, "pos": 13, "before": "00X之", "from": "後", "to": "外", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「除了這個…之外」結構，誤將語句轉為「所謂…之後」"}
 {"start": 673.74, "pos": 9, "before": "都是跟在", "from": "荒泉", "to": "黃仁勳", "after": "後面，", "source": "git:bc19257"}
 {"start": 682.48, "pos": 8, "before": "ntel", "from": "的高低", "to": " 的 Gaudi", "after": "還是說是", "source": "git:bc19257"}
 {"start": 748.92, "pos": 12, "before": "soft", "from": "的Kobo,", "to": " 的 Cobalt", "after": "", "source": "git:bc19257"}
@@ -11,6 +14,7 @@
 {"start": 800.82, "pos": 1, "before": "以", "from": "Wire", "to": "微軟", "after": "來講，", "source": "git:bc19257"}
 {"start": 1102.7, "pos": 8, "before": "謂的小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1104.7, "pos": 16, "before": "SaaS", "from": "谷來", "to": "股癌", "after": "做押注，", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
+{"start": 1130.46, "pos": 0, "before": "", "from": "Copy", "to": "Copilot", "after": "的這樣子", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論 SaaS 訂閱軟體股加值服務，對照聽寫明確為 copilot"}
 {"start": 1140.98, "pos": 8, "before": "本來就有", "from": "Cross-Trade", "to": "CrowdStrike", "after": "持股，", "source": "git:bc19257"}
 {"start": 1164.24, "pos": 1, "before": "那", "from": "泰國", "to": "台股", "after": "這邊我過", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 1338.36, "pos": 17, "before": "些什麼零", "from": "一", "to": "壹", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "零一→零壹"}
@@ -23,9 +27,13 @@
 {"start": 1771.69, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "有600", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 1830.89, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號對我來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2017.86, "pos": 4, "before": "然後最後", "from": "麵", "to": "面", "after": "人家怎麼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2043.6, "pos": 0, "before": "", "from": "我們", "to": "每個人", "after": "給出來的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在說各人解方不同，「我們」語意不通，對照聽寫「每個人」更符合原音與語境。"}
 {"start": 2115.12, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
 {"start": 2127.86, "pos": 1, "before": "請", "from": "Aida", "to": "癌大", "after": "開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2135.48, "pos": 4, "before": "那最後就", "from": "Aida", "to": "癌大", "after": "全家快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2189.42, "pos": 11, "before": "FX戰士", "from": "九流", "to": "久留", "after": "美，", "source": "qwen:qwen/qwen3.8-27b", "note": "九流→久留; 九流美→久留美; 士九流→士久留; 士九流美→士久留美; 戰士九流→戰士久留; 戰士九流美→戰士久留美"}
+{"start": 2601.48, "pos": 0, "before": "", "from": "還", "to": "然後人家", "after": "是用這個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字還原：對照聽寫明確含「然後人家是用這個來插隊」，現行逐字稿遺漏「然後人家是」。"}
+{"start": 2672.44, "pos": 2, "before": "可是", "from": "這樣", "to": "實際上", "after": "爸爸也很", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「可是實際上」，現行逐字稿漏聽了「實際上」。"}
+{"start": 2690.36, "pos": 3, "before": "因為我", "from": "也", "to": "會總是跟他", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確為「因為我會總是跟他抱抱這樣」，現行逐字稿漏掉「會」「是」「他」等字。"}
 {"start": 2829.43, "pos": 16, "before": "接連動到", "from": "FREDs", "to": "Threads", "after": "上面，", "source": "git:bc19257"}
 {"start": 2832.71, "pos": 1, "before": "就", "from": "FREDs", "to": "Threads", "after": "跟Ins", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDs→Threads"}

@@ -1,8 +1,12 @@
 {"start": 73.86, "pos": 0, "before": "", "from": "Major", "to": "Measure", "after": " & W", "source": "llm:qwen/qwen3.8-27b", "note": "Major & Whole→Measure & Hold (term)"}
 {"start": 73.86, "pos": 10, "before": "e & ", "from": "Whole", "to": "Hold", "after": "就是在健", "source": "llm:qwen/qwen3.8-27b", "note": "Major & Whole→Measure & Hold (term)"}
+{"start": 101.06, "pos": 4, "before": "終於看完", "from": "TERROR SWIFT", "to": "Taylor Swift", "after": "的演唱會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 Taylor Swift，且上下文為演唱會，現行逐字稿明顯誤聽。"}
 {"start": 362.38, "pos": 11, "before": "ay或是", "from": "Asheron", "to": "Ed Sheeran", "after": ",", "source": "git:bc19257"}
 {"start": 362.38, "pos": 3, "before": "像什麼", "from": "Coplay", "to": "Coldplay", "after": "或是Ed", "source": "qwen:qwen/qwen3.8-27b", "note": "Coplay→Cold Plate; Coplay→Coldplay"}
+{"start": 454.96, "pos": 6, "before": "全部人都", "from": "XX", "to": "他媽的", "after": "站著，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原被遮蔽的髒話「他媽的」，對照聽寫明確可辨。"}
 {"start": 637.78, "pos": 4, "before": "然後這個", "from": "宵夜龍氏", "to": "小野隆士", "after": "啊，", "source": "git:bc19257"}
+{"start": 782.18, "pos": 5, "before": "只是輝達", "from": "下", "to": "現在", "after": "的估值也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「下的」→「現在的」；ICT→IC design"}
+{"start": 782.18, "pos": 20, "before": "只是一個", "from": "ICT", "to": "IC design", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「下的」→「現在的」；ICT→IC design"}
 {"start": 844.98, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "自己的G", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 883.46, "pos": 12, "before": "在他的法", "from": "術", "to": "說", "after": "會上算是", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 943.98, "pos": 14, "before": "盤勒一下", "from": "Polo Auto Network", "to": "Palo Alto Networks", "after": ",", "source": "git:bc19257"}
@@ -17,6 +21,9 @@
 {"start": 1357.61, "pos": 20, "before": "看一些報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1540.81, "pos": 2, "before": "你從", "from": "BLFA", "to": "BofA", "after": "的資料就", "source": "git:bc19257"}
 {"start": 1781.67, "pos": 3, "before": "每次聽", "from": "挨", "to": "癌", "after": "大分享爸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1824.77, "pos": 2, "before": "如果", "from": "人家的", "to": "你講", "after": "機臺是這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「人家」明顯聽錯，對照聽寫與上下文為「你講」。"}
+{"start": 1826.47, "pos": 5, "before": "不知道我", "from": "把", "to": "不知道讓", "after": "兒子去打", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏「不知道」；「把」→「讓」"}
+{"start": 1828.19, "pos": 0, "before": "", "from": "我也", "to": "會不會", "after": "覺得高興", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我也」聽錯，對照聽寫為「會不會」。"}
 {"start": 1840.85, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1841.91, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1854.57, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大讓我們", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

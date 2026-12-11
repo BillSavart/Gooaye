@@ -24,6 +24,14 @@
 {"start": 1327.56, "pos": 51, "before": "到，類似", "from": "AIP", "to": "AI PC", "after": "那時候出", "source": "git:d43172a"}
 {"start": 1375.58, "pos": 37, "before": "實我透過", "from": "Argenti", "to": "Agentic", "after": " AI去", "source": "qwen:qwen/qwen3.8-27b", "note": "Argenti AI→Agentic; Argenti→Agentic"}
 {"start": 1423.86, "pos": 10, "before": "us租給", "from": "Amthropic", "to": "Anthropic", "after": "，那個其", "source": "qwen:qwen/qwen3.8-27b", "note": "Amthropic→Anthropic"}
+{"start": 1453.02, "pos": 2, "before": "可是", "from": "他", "to": "它", "after": "大概是等", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，指晶片用「它」。"}
+{"start": 1489.94, "pos": 9, "before": "雖然我們", "from": "家", "to": "現在", "after": "不會這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏「現」字＋代名詞修正"}
+{"start": 1489.94, "pos": 18, "before": "樣去行銷", "from": "他", "to": "它", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏「現」字＋代名詞修正"}
+{"start": 1492.62, "pos": 3, "before": "但是我", "from": "", "to": "會", "after": "用這樣去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽出「我會」而非「我用」；代名詞應為「它」（指筆電）。"}
+{"start": 1492.62, "pos": 9, "before": "這樣去看", "from": "他", "to": "它", "after": "，這臺電", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽出「我會」而非「我用」；代名詞應為「它」（指筆電）。"}
+{"start": 1492.62, "pos": 17, "before": "電競筆電", "from": "他", "to": "它", "after": "，可能比", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽出「我會」而非「我用」；代名詞應為「它」（指筆電）。"}
+{"start": 1501.48, "pos": 6, "before": "其實我們", "from": "家", "to": "現在", "after": "講可能都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 明確聽出「我們現在講」，現行漏掉「現」字。"}
+{"start": 1683.7, "pos": 2, "before": "你看", "from": "他", "to": "大家", "after": "還是要去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你看大家」，語意更通順。"}
 {"start": 1905.63, "pos": 6, "before": "的時候看", "from": "臺子", "to": "台指", "after": "有摸到風", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 1939.61, "pos": 20, "before": "大的，股", "from": "息", "to": "期", "after": "槓最大，", "source": "git:d43172a"}
 {"start": 1939.61, "pos": 37, "before": "有在殺股", "from": "息", "to": "期", "after": "了", "source": "git:d43172a"}
@@ -42,3 +50,4 @@
 {"start": 2335.17, "pos": 16, "before": "的，啊拿", "from": "槍跟敗", "to": "香跟拜", "after": "的", "source": "git:d43172a"}
 {"start": 2337.91, "pos": 8, "before": "哪一個拿", "from": "槍跟敗", "to": "香跟拜", "after": "的最後面", "source": "git:d43172a"}
 {"start": 2365.69, "pos": 16, "before": "，歡迎來", "from": "素宰", "to": "樹仔", "after": "下農場走", "source": "llm:qwen/qwen3.8-27b", "note": "素宰下→樹仔下 (proper_noun)"}
+{"start": 2664.62, "pos": 4, "before": "可是你要", "from": "找", "to": "知道", "after": "，有一天", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「找」與「知道」語意不通，對照聽寫明確為「知道」，且上下文「你要知道有一天你也可能會犯錯」語句通順。"}

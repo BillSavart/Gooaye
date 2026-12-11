@@ -1,9 +1,13 @@
 {"start": 41.06, "pos": 27, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 41.06, "pos": 51, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 209.38, "pos": 0, "before": "", "from": "比如說", "to": "所以硬體就是我們最多", "after": "看一下A", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處為「所以硬體就是我們最多看一下 apple」，現行逐字稿漏掉了前半句。"}
 {"start": 239.42, "pos": 49, "before": "冰淇淋有", "from": "Salt Bread", "to": "Sorbet", "after": "，有Ic", "source": "git:bc19257"}
 {"start": 606.4, "pos": 0, "before": "", "from": "Porsche", "to": "Prosecco", "after": "，就是", "source": "git:bc19257"}
 {"start": 607.92, "pos": 46, "before": "其他就叫", "from": "Porsche", "to": "Prosecco", "after": "。", "source": "git:bc19257"}
 {"start": 664.16, "pos": 43, "before": "說真的那", "from": "黑抗", "to": "Headcount", "after": "是降低超", "source": "git:bc19257"}
+{"start": 671.3, "pos": 33, "before": "他離開，", "from": "用翻譯之後", "to": "我們發現說", "after": "就是用不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確顯示「我們發現說就是用不到了」，現行逐字稿的「用翻譯之後」為幻覺。"}
+{"start": 671.3, "pos": 43, "before": "是用不到", "from": "", "to": "了", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確顯示「我們發現說就是用不到了」，現行逐字稿的「用翻譯之後」為幻覺。"}
+{"start": 758.94, "pos": 14, "before": "那邊狂比", "from": "貝利斯姆", "to": " bellissima", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認原音為義大利文bellissima，現行逐字稿「貝利斯姆」為幻覺。"}
 {"start": 917.68, "pos": 33, "before": "大家分享", "from": "鬱金", "to": "玉晶", "after": "光的時候", "source": "git:bc19257"}
 {"start": 923.02, "pos": 2, "before": "可是", "from": "鬱金", "to": "玉晶", "after": "光就是沒", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
 {"start": 1118.17, "pos": 8, "before": "12吋的", "from": "Wi-Fi", "to": "Wafer", "after": "都在做嘛", "source": "git:bc19257"}
@@ -11,6 +15,7 @@
 {"start": 1273.15, "pos": 25, "before": "有些人是", "from": "button up", "to": "bottom-up", "after": "去看，有", "source": "git:bc19257"}
 {"start": 1302.51, "pos": 0, "before": "", "from": "ICDC", "to": "IC設計", "after": "", "source": "git:bc19257"}
 {"start": 1303.43, "pos": 13, "before": "是哪一個", "from": "ICDC", "to": "IC設計", "after": "，或者是", "source": "git:bc19257"}
+{"start": 1968.92, "pos": 9, "before": "就是我們", "from": "剛", "to": "會跟他", "after": "講說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「剛講說」語意不通，對照聽寫為「會跟他講說」，後文「然後他就安靜了」確認是跟小孩說話。"}
 {"start": 2052.28, "pos": 3, "before": "這什麼", "from": "GET", "to": "GAY", "after": "留言啊", "source": "git:bc19257"}
 {"start": 2056.14, "pos": 13, "before": "我老公聽", "from": "來", "to": "癌", "after": "大家推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2066.44, "pos": 23, "before": "，回一下", "from": "EP44", "to": "EP444", "after": "", "source": "git:bc19257"}
@@ -19,6 +24,7 @@
 {"start": 2236.06, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "可以祝我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以; 希望AIDA→希望癌大; 希望AIDA可→希望癌大可; 希望AIDA可以→希望癌大可以; 望AIDA→望癌大; 望AIDA可→望癌大可; 望AIDA可以→望癌大可以"}
 {"start": 2242.72, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2320.94, "pos": 7, "before": "家都愛的", "from": "夢工", "to": "孟恭", "after": "錄製優質", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2408.9, "pos": 23, "before": "有一個劇", "from": "集", "to": "作家", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "劇集→劇作家，同音錯字"}
 {"start": 2485.63, "pos": 6, "before": "看到了張", "from": "瑞慶", "to": "慶瑞教授", "after": "教授的講", "source": "git:bc19257"}
 {"start": 2548.85, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2548.85, "pos": 13, "before": "友車上聽", "from": "愛", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

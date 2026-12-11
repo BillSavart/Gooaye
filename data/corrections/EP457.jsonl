@@ -1,4 +1,5 @@
 {"start": 299.28, "pos": 35, "before": "他說你是", "from": "古來", "to": "股癌", "after": "嗎？然後", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 405.4, "pos": 33, "before": "年輕的，", "from": "覺得", "to": "舉例來", "after": "說可能會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「舉例來說」，與上下文語意一致（列舉年輕人社群言論範例）。"}
 {"start": 594.26, "pos": 4, "before": "就是我的", "from": "勸", "to": "券", "after": "商這邊告", "source": "qwen:qwen/qwen3.8-27b", "note": "勸商→券商"}
 {"start": 612.72, "pos": 14, "before": "借的這個", "from": "勸", "to": "券", "after": "商，他本", "source": "qwen:qwen/qwen3.8-27b", "note": "勸商→券商"}
 {"start": 618.86, "pos": 14, "before": "比較小的", "from": "勸", "to": "券", "after": "商之類，", "source": "qwen:qwen/qwen3.8-27b", "note": "勸商→券商"}
@@ -6,16 +7,24 @@
 {"start": 774.47, "pos": 21, "before": "較多那種", "from": "架頭", "to": "價投", "after": "的，他也", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 830.57, "pos": 2, "before": "這個", "from": "揮打", "to": "輝達", "after": "下一代的", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 833.07, "pos": 0, "before": "", "from": "DAO", "to": "Dell", "after": "的下一臺", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
+{"start": 909.63, "pos": 5, "before": "是他的營", "from": "售", "to": "收", "after": "部分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「營售」為「營收」之誤，語意與上下文一致。"}
 {"start": 930.47, "pos": 7, "before": "者說一些", "from": "風車", "to": "封測", "after": "廠，你可", "source": "qwen:qwen/qwen3.8-27b", "note": "風車→封測"}
 {"start": 1063.28, "pos": 0, "before": "", "from": "蘋果", "to": "評估", "after": "上面都是", "source": "git:bc19257"}
+{"start": 1069.7, "pos": 16, "before": "來去做大", "from": "選舉", "to": "型語言模型", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大選舉」為語音辨識錯誤，對照聽寫明確為「大型語言模型」，且與後文[1074.18]「一些比較輕量級的服務」語意完全吻合。"}
+{"start": 1385.4, "pos": 0, "before": "", "from": "綠", "to": "濾", "after": "光片的公", "source": "dual_asr:breeze25+qwen4+pass2", "note": "CIS影像感測器的關鍵元件為「濾光片」(color filter)，語音上「濾光片」被誤聽為「綠光片」。對照聽寫亦確認為「濾光片」。"}
 {"start": 1511.22, "pos": 48, "before": "89就是", "from": "財域", "to": "采鈺", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "財域→采鈺"}
 {"start": 1584.34, "pos": 1, "before": "在", "from": "泰國", "to": "台股", "after": "這邊就是", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
+{"start": 1659.63, "pos": 0, "before": "", "from": "我連", "to": "你看", "after": "美股這邊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "我連不通補口語"}
+{"start": 1659.63, "pos": 19, "before": "樣做，但", "from": "現在", "to": "像什麼", "after": "手上什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "我連不通補口語"}
+{"start": 1659.63, "pos": 24, "before": "什麼手上", "from": "", "to": "有", "after": "什麼CI", "source": "dual_asr:breeze25+qwen4+pass2", "note": "我連不通補口語"}
+{"start": 1659.63, "pos": 35, "before": "Dell", "from": "啊", "to": "或什麼", "after": "，這個是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "我連不通補口語"}
 {"start": 1698.43, "pos": 7, "before": "利頗豐，", "from": "掛", "to": "括", "after": "號沒有當", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1702.95, "pos": 22, "before": "種觀念，", "from": "掛", "to": "括", "after": "號特別是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1716.37, "pos": 2, "before": "其實", "from": "臺", "to": "台", "after": "積跟發歌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1727.67, "pos": 11, "before": "煩啊，但", "from": "臺", "to": "台", "after": "積跟發歌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1735.21, "pos": 12, "before": "啊，好像", "from": "臺", "to": "台", "after": "積跟發歌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1761.07, "pos": 7, "before": "灣，相信", "from": "臺", "to": "台", "after": "積的人又", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1761.07, "pos": 18, "before": "，那種嘴", "from": "丘", "to": "秋", "after": "仔", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「嘴秋」為台語常用詞（囂張、臭屁），對照聽寫亦為「嘴秋仔」，現行逐字稿「嘴丘仔」為同音誤字。"}
 {"start": 1797.05, "pos": 8, "before": "公司嘛，", "from": "臺", "to": "台", "after": "積啊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1836.61, "pos": 14, "before": "次到位，", "from": "Aida", "to": "癌大", "after": " bro", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1850.35, "pos": 7, "before": "去蹲點，", "from": "秋口", "to": "Choco", "after": "，嘻嘻", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
@@ -24,6 +33,7 @@
 {"start": 1957.18, "pos": 20, "before": "除了我的", "from": "臺數", "to": "台塑", "after": "在80以", "source": "qwen:qwen/qwen3.8-27b", "note": "臺數→台塑"}
 {"start": 2013.64, "pos": 8, "before": "80塊在", "from": "臺數", "to": "台塑", "after": "是套多高", "source": "qwen:qwen/qwen3.8-27b", "note": "臺數→台塑"}
 {"start": 2085.18, "pos": 22, "before": "分享推背", "from": "景", "to": "圖", "after": "", "source": "review", "note": "tier1b: Tui Bei Tu"}
+{"start": 2132.41, "pos": 2, "before": "這種", "from": "無", "to": "武", "after": "力犯臺，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「無力」為「武力」之誤聽，上下文討論中國可能對台的軍事行動。"}
 {"start": 2196.43, "pos": 5, "before": "第一啦，", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2215.51, "pos": 3, "before": "重點是", "from": "挨", "to": "癌", "after": "大以前嗆", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2219.17, "pos": 17, "before": "可以麻煩", "from": "挨", "to": "癌", "after": "大確認一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

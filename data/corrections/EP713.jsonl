@@ -1,21 +1,36 @@
 {"start": 20.14, "pos": 15, "before": "最新重磅", "from": "笑話", "to": "校花", "after": "雙響炮飛", "source": "llm:qwen/qwen3.8-27b", "note": "笑話→校花 (term)"}
 {"start": 25.86, "pos": 25, "before": "感的兩位", "from": "笑話", "to": "校花", "after": "信也秉雲", "source": "llm:qwen/qwen3.8-27b", "note": "笑話→校花 (term)"}
+{"start": 158.68, "pos": 0, "before": "", "from": "好像", "to": "包含", "after": "我本人是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "配合下句統一修正"}
+{"start": 160.96, "pos": 0, "before": "", "from": "不然", "to": "包含", "after": "說是什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[166.66]同樣出現「不然說像是我們的股東」，對照Breeze兩處皆為「包含」，應統一修正。"}
 {"start": 180.62, "pos": 3, "before": "我不是", "from": "隻", "to": "只", "after": "會打遊戲", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 321.51, "pos": 5, "before": "常感謝六", "from": "探", "to": "嘆", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "六探→六嘆 (proper_noun)"}
+{"start": 450.35, "pos": 0, "before": "", "from": "還有幫我們", "to": "包含", "after": "說他們有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「巫山」為已知之台灣獨立遊戲工作室（《凶宅幽靈檔》等），對照聽寫一致；「烏珊」非任何已知公司名，屬同音誤辨。另依對照聽寫修正句首「還有幫我們說」→「包含說」。"}
+{"start": 450.35, "pos": 14, "before": "笑男或是", "from": "烏珊", "to": "巫山", "after": "推出的一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「巫山」為已知之台灣獨立遊戲工作室（《凶宅幽靈檔》等），對照聽寫一致；「烏珊」非任何已知公司名，屬同音誤辨。另依對照聽寫修正句首「還有幫我們說」→「包含說」。"}
 {"start": 492.59, "pos": 3, "before": "就是黃", "from": "人", "to": "仁", "after": "勳的那一", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
 {"start": 498.09, "pos": 4, "before": "就是說黃", "from": "人", "to": "仁", "after": "勳的Di", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
 {"start": 518.27, "pos": 6, "before": "她看到黃", "from": "人", "to": "仁", "after": "勳在人家", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
 {"start": 531.17, "pos": 2, "before": "那黃", "from": "人", "to": "仁", "after": "勳就很大", "source": "qwen:qwen/qwen3.8-27b", "note": "黃人勳→黃仁勳"}
+{"start": 670.57, "pos": 18, "before": "的扎克伯", "from": "", "to": "格", "after": "目前看起", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：Zuckerberg 中文名應為「扎克伯格」，現行逐字稿少了「格」字。對照聽寫亦標註 Zuckerberg。"}
+{"start": 779.25, "pos": 27, "before": "鏈裡面有", "from": "", "to": "一", "after": "些人賣的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有些人賣」語意不通，對照聽寫「有一些人脈」更符合上下文（在供應鏈中觀察到的人際資訊）。"}
+{"start": 779.25, "pos": 30, "before": "有一些人", "from": "賣", "to": "脈", "after": "的話就會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有些人賣」語意不通，對照聽寫「有一些人脈」更符合上下文（在供應鏈中觀察到的人際資訊）。"}
 {"start": 892.4, "pos": 143, "before": "浪尖什麼", "from": "CIFBI", "to": "CIA、FBI", "after": "都在看的", "source": "git:d43172a"}
+{"start": 1041.4, "pos": 210, "before": "取消沒有", "from": "canned", "to": "cancel", "after": " out", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為需求被push out但未被取消，應為「cancel out」。"}
+{"start": 1225.6, "pos": 6, "before": "top ", "from": "button", "to": "down", "after": "這樣的角", "source": "dual_asr:breeze25+qwen4+pass2", "note": "與後文「bottom up」相對，分析角度應為 top down（由上而下），Breeze 聽成 top bottom 亦錯，現行 top button 同樣有"}
 {"start": 1300.32, "pos": 3, "before": "可是像", "from": "波仙部", "to": "玻纖布", "after": "這一塊還", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙部→玻纖布"}
 {"start": 1320.3, "pos": 18, "before": "傳嘛那個", "from": "CASL", "to": "Kessel", "after": "的一個我", "source": "user", "note": "Castle=Kessel: NVIDIA 跟 SpaceX 的太空運算平台（使用者說明，2026-12-03）"}
+{"start": 1421.44, "pos": 0, "before": "", "from": "稍", "to": "三", "after": "小就是我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "三小+漏人字"}
+{"start": 1421.44, "pos": 14, "before": "檢討任何", "from": "", "to": "人", "after": "的意思", "source": "dual_asr:breeze25+qwen4+pass2", "note": "三小+漏人字"}
 {"start": 1438.46, "pos": 15, "before": "到川普小", "from": "版", "to": "本", "after": "本事件的", "source": "llm:qwen/qwen3.8-27b", "note": "小版本→小本本 (term)"}
 {"start": 1594.24, "pos": 7, "before": "續找一些", "from": "惡工", "to": "二供", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 1921.27, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號阿任", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1963.29, "pos": 0, "before": "", "from": "", "to": "我們還是會一直要跟人家抱", "after": "我都會一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確顯示在「就算被電」與「我會一直持續的去練」之間有「我們還是會一直要跟人家抱」一句，現行逐字稿遺漏。"}
 {"start": 2093.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號之前都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2131.83, "pos": 0, "before": "", "from": "一間", "to": "你的", "after": "考試", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一間」與上下文語意不通，對照聽寫為「你的考試」，且前文語句為「祝孟恭一家全家平安健康／希望你可以順利通過你的考試」，語意完全吻合。"}
 {"start": 2154.37, "pos": 1, "before": "用", "from": "乃哥", "to": "AI", "after": "", "source": "git:d43172a"}
 {"start": 2155.73, "pos": 0, "before": "", "from": "括號", "to": "（", "after": "Gemi", "source": "git:d43172a"}
 {"start": 2155.73, "pos": 7, "before": "mini", "from": "", "to": "）", "after": "開導", "source": "git:d43172a"}
 {"start": 2184.25, "pos": 5, "before": "的不要在", "from": "FREZ", "to": "Threads", "after": "上面說", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面; 在FREZ→在Threads; 在FREZ上→在Threads上; 在FREZ上面→在Threads上面"}
 {"start": 2223.07, "pos": 5, "before": "是不要在", "from": "FREZ", "to": "Threads", "after": "上面說", "source": "qwen:qwen/qwen3.8-27b", "note": "FREZ→Threads; FREZ上→Threads上; FREZ上面→Threads上面; 在FREZ→在Threads; 在FREZ上→在Threads上; 在FREZ上面→在Threads上面"}
+{"start": 2571.39, "pos": 7, "before": "幾個波段", "from": "中就", "to": "之後", "after": "發現說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「後」字，不加多餘「你」"}
 {"start": 2754.84, "pos": 10, "before": "號大溪威", "from": "士忌", "to": "斯汀", "after": "飯店期間", "source": "git:d43172a"}
+{"start": 2965.98, "pos": 7, "before": "後面打啞", "from": "", "to": "鈴", "after": "的名字在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「打啞鈴」，現行逐字稿漏掉「鈴」字。"}

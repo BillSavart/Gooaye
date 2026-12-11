@@ -1,13 +1,24 @@
+{"start": 169.61, "pos": 135, "before": "說，幹你", "from": "", "to": "媽的", "after": "老派仔，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「幹你媽的老派仔」，現行逐字稿漏了「媽的」，語意上「幹你媽的」是口語髒話感嘆詞，符合上下文。"}
+{"start": 198.64, "pos": 79, "before": "要獨立自", "from": "享", "to": "強", "after": "，女性本", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「獨立自強」是常見成語，對照聽寫一致為「獨立自強」，現行逐字稿「自享」明顯是同音誤聽。"}
+{"start": 198.64, "pos": 91, "before": "該獨立自", "from": "享", "to": "強", "after": "，所以其", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「獨立自強」是常見成語，對照聽寫一致為「獨立自強」，現行逐字稿「自享」明顯是同音誤聽。"}
+{"start": 653.46, "pos": 9, "before": "片設計很", "from": "少", "to": "燒", "after": "錢，可是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「少錢」語意不通，對照聽寫為「燒錢」（花很多錢），上下文指晶片設計成本高昂，員工已有心理準備。"}
+{"start": 653.46, "pos": 200, "before": "後把人家", "from": "", "to": "的", "after": "人找來，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「把人家人找來」語句不通，對照聽寫為「把人家的人找來」，意為從海思（被華為事件波及）挖角人才。"}
+{"start": 682.88, "pos": 205, "before": "解到一些", "from": "不太清楚的", "to": "資訊", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不太清楚的」語意破碎，對照聽寫為「一些資訊」，且後文以「那只是現在這些東西就全部變成泡影」承接，句意才通順。"}
 {"start": 712.88, "pos": 144, "before": "，那也有", "from": "Fabulous", "to": "Fabless", "after": "就是專業", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
+{"start": 956.94, "pos": 211, "before": "合作數據", "from": "", "to": "機", "after": "晶片，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze兩處均為「數據機晶片」（data modem chip），現行逐字稿漏了「機」字。"}
+{"start": 1089.26, "pos": 123, "before": "下美股的", "from": "13FB", "to": "13F", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「13FB」為幻覺多餘B字，正確專有名詞為「13F」（美國SEC要求機構投資人申報的季度持倉報告），對照聽寫亦為「13F」。"}
 {"start": 1167.37, "pos": 69, "before": "開始崩，", "from": "中", "to": "重", "after": "電股好舒", "source": "qwen:qwen/qwen3.8-27b", "note": "中電股→重電股"}
 {"start": 1216.52, "pos": 53, "before": "457的", "from": "Bone", "to": "BOM", "after": " Cos", "source": "qwen:qwen/qwen3.8-27b", "note": "Bone→BOM"}
 {"start": 1277.45, "pos": 18, "before": "一樣就是", "from": "回答", "to": "輝達", "after": "的是我們", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1277.45, "pos": 29, "before": "期看好的", "from": "表弟", "to": "標的", "after": "，那我不", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達; 表弟→標的"}
 {"start": 1312.45, "pos": 2, "before": "只是", "from": "回答", "to": "輝達", "after": "是真的市", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1349.38, "pos": 6, "before": "實像創意", "from": "晶片，", "to": "這種公司，因為它背後就是台積電，所以，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句還原語意"}
 {"start": 1396.9, "pos": 80, "before": "下有一個", "from": "Anapurna", "to": "Annapurna", "after": "，他們做", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
 {"start": 1505.18, "pos": 160, "before": "電現在的", "from": "駕", "to": "稼", "after": "動率都還", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1564.94, "pos": 43, "before": "其實是在", "from": "KOWAS", "to": "CoWoS", "after": "封裝那一", "source": "qwen:qwen/qwen3.8-27b", "note": "KOWAS→CoWoS"}
 {"start": 1596.34, "pos": 46, "before": "FO還是", "from": "KOWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "KOWAS→CoWoS"}
+{"start": 1596.34, "pos": 40, "before": "，不管是", "from": "INFO", "to": "InFO", "after": "還是Co", "source": "dual_asr:breeze25+qwen4+pass2", "note": "InFO 是台積電先進封裝技術名稱（Integration Fan-Out），現行稿誤大寫為 INFO。"}
+{"start": 1680.76, "pos": 30, "before": "一些投資", "from": "商", "to": "上的", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「投資商」語意不通，對照聽寫為「投資上的」，前後文「判斷跟想法」也吻合。"}
 {"start": 1809.83, "pos": 18, "before": "很迷茫，", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1824.99, "pos": 3, "before": "那懇請", "from": "AIDA", "to": "癌大", "after": "開市，祝", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 1824.99, "pos": 9, "before": "開市，祝", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA開→癌大開"}
@@ -33,3 +44,4 @@
 {"start": 2906.95, "pos": 11, "before": "真是感謝", "from": "艾", "to": "癌", "after": "大，非常", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2980.28, "pos": 1, "before": "那", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3002.8, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號小時候", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 3100.4, "pos": 13, "before": "好那這集", "from": "影片", "to": "就分享", "after": "到這邊就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「影片」為誤聽，對照聽寫明確為「分享」，且與上下文語意一致。"}

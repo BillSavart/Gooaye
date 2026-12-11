@@ -15,8 +15,12 @@
 {"start": 1919.01, "pos": 4, "before": "那依學院", "from": "Aida", "to": "癌大", "after": "修正目前", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1924.89, "pos": 1, "before": "在", "from": "Aida", "to": "癌大", "after": "沒有生氣", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 1941.77, "pos": 3, "before": "那判斷", "from": "Aida", "to": "癌大", "after": "有方法可", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2088.9, "pos": 8, "before": "麼會挑到", "from": "Avago", "to": "AlphaGo", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前後文談 AI（NVIDIA、Tesla），對照聽寫一致為 AlphaGo，非 Avago。"}
+{"start": 2090.74, "pos": 9, "before": "候覺得說", "from": "Avago", "to": "AlphaGo", "after": "可以做，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，語音為 AlphaGo。"}
 {"start": 2292.64, "pos": 6, "before": "己在可能", "from": "古來", "to": "股癌", "after": "之後有認", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2466.37, "pos": 2, "before": "一群", "from": "來", "to": "癌", "after": "大用來判", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2658.62, "pos": 5, "before": "也不知道", "from": "說", "to": "為什麼", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「為什麼」被誤聽為「說」，對照聽寫明確還原。"}
 {"start": 2905.3, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得2", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2907.92, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大還有補", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2909.42, "pos": 2, "before": "自己", "from": "跟我們分享，", "to": "和先生是保守型的投資人，除了特斯拉外只投大盤那，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "主詞與語意修正"}
 {"start": 2916.54, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

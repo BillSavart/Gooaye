@@ -1,4 +1,6 @@
+{"start": 94.22, "pos": 0, "before": "", "from": "先下", "to": "現在", "after": "點擊我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「先下」明顯漏字，對照聽寫為「現在」，語意通順。"}
 {"start": 95.92, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "聽眾專屬", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 260.96, "pos": 2, "before": "雖然", "from": "我說", "to": "有時候", "after": "話不可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「有」，對照聽寫與上下文一致"}
 {"start": 422.56, "pos": 7, "before": "棄自己的", "from": "neural link", "to": "NeuronLink", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "neural link→NeuronLink (term)"}
 {"start": 491.44, "pos": 6, "before": "3665", "from": "帽", "to": "貿", "after": "聯", "source": "qwen:qwen/qwen3.8-27b", "note": "帽聯→貿聯"}
 {"start": 511.58, "pos": 6, "before": "們台灣的", "from": "帽", "to": "貿", "after": "聯", "source": "qwen:qwen/qwen3.8-27b", "note": "帽聯→貿聯"}
@@ -8,6 +10,9 @@
 {"start": 661.45, "pos": 5, "before": "家說要用", "from": "Cube", "to": "Q布", "after": "就不會再", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 667.67, "pos": 0, "before": "", "from": "Nitobo", "to": "Nittobo", "after": "直接射出", "source": "qwen:qwen/qwen3.8-27b", "note": "Nitobo→Nittobo"}
 {"start": 678.43, "pos": 3, "before": "或者說", "from": "CPU", "to": "CPO ", "after": "光的一個", "source": "git:d43172a"}
+{"start": 706.89, "pos": 0, "before": "", "from": "大家", "to": "剛剛", "after": "前面聊到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那剛剛前面聊到這個散熱這一邊」，現行逐字稿「大家」應為「剛剛」之誤聽。"}
+{"start": 706.89, "pos": 6, "before": "前面聊到", "from": "", "to": "這個", "after": "散熱這一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那剛剛前面聊到這個散熱這一邊」，現行逐字稿「大家」應為「剛剛」之誤聽。"}
+{"start": 843.75, "pos": 4, "before": "都發現說", "from": "不勝被套", "to": "補上去被軋", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不勝被套」是「補上去被軋」（追高後被軋）的同音誤聽，兩個模型皆未正確辨識。"}
 {"start": 916.55, "pos": 5, "before": "在講說烏", "from": "鴉", "to": "俄", "after": "戰爭", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 928.27, "pos": 5, "before": "如果說烏", "from": "鴉", "to": "俄", "after": "停戰的話", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1134.76, "pos": 4, "before": "會是在烏", "from": "鴉", "to": "俄", "after": "戰爭的一", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
@@ -44,3 +49,7 @@
 {"start": 2567.93, "pos": 8, "before": "它全部換", "from": "臺子", "to": "台指", "after": "期", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2573.63, "pos": 6, "before": "覺得連正", "from": "額", "to": "二", "after": "都太慢了", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2589.59, "pos": 0, "before": "", "from": "VO", "to": "VOO", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
+{"start": 2599.15, "pos": 3, "before": "稍微加", "from": "到", "to": "一點", "after": "天數", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「稍微加一點天數」，且與下句「加一點鋼或什麼的」句式平行，「到天數」明顯誤聽。"}
+{"start": 2730.14, "pos": 4, "before": "績效大爆", "from": "色", "to": "升", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「爆色」無意義，對照聽寫為「爆升」，祝賀語境下應為「績效大爆升」。"}
+{"start": 2733.86, "pos": 3, "before": "那確實", "from": "做", "to": "如果", "after": "早期的節", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「確實如果早期的節目」，現行漏了「如果」且「做」為誤聽。"}
+{"start": 2749.58, "pos": 6, "before": "直接隨便", "from": "扒", "to": "掰", "after": "一個理由", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「掰一個理由」為口語常用說法（捏造理由），對照聽寫亦為「掰」，現行逐字稿誤聽為「扒」。"}

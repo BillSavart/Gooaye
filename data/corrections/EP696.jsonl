@@ -1,4 +1,6 @@
 {"start": 74.44, "pos": 28, "before": "網，輸入", "from": "國外", "to": "股癌", "after": "專屬的優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 419.76, "pos": 4, "before": "像以前玩", "from": "重要", "to": "中國", "after": "陀螺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「重要陀螺」語意不通，前後文談的是陀螺遊戲（每個地方叫不一樣的東西），「中國陀螺」為正確名稱。"}
+{"start": 420.78, "pos": 8, "before": "會玩那個", "from": "賭竅", "to": "獨翹", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「賭竅」非詞，對照聽寫為「獨翹」，是一種傳統手指彈射玩具（拇指或食指夾起來蓋到別人上面），與後文描述完全吻合。"}
 {"start": 467.84, "pos": 0, "before": "", "from": "咒識", "to": "宙斯", "after": "法則", "source": "llm:qwen/qwen3.8-27b", "note": "咒識→宙斯 (term)"}
 {"start": 605.91, "pos": 5, "before": "就講我多", "from": "賬", "to": "帳", "after": "號轉給你", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 659.59, "pos": 3, "before": "不會上", "from": "Fres", "to": "Threads", "after": "公神", "source": "qwen:qwen/qwen3.8-27b", "note": "Fres→Threads"}
@@ -9,12 +11,14 @@
 {"start": 1219.3, "pos": 0, "before": "", "from": "社評原", "to": "射頻元", "after": "件廠", "source": "git:d43172a"}
 {"start": 1232.94, "pos": 0, "before": "", "from": "社評", "to": "射頻", "after": "原件設計", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
 {"start": 1232.94, "pos": 2, "before": "射頻", "from": "原", "to": "元", "after": "件設計上", "source": "qwen:qwen/qwen3.8-27b", "note": "射頻原件→射頻元件; 社評→射頻"}
+{"start": 1271.5, "pos": 0, "before": "", "from": "Multimum", "to": "modem", "after": "晶片", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為蘋果自研基頻數據機晶片（C1/C2），「Multimum」為明顯誤聽，應為 modem。"}
 {"start": 1296.78, "pos": 0, "before": "", "from": "惡工", "to": "二供", "after": "對付你", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 1357.58, "pos": 10, "before": "這個東西", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1570.74, "pos": 7, "before": "越多的報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1739.72, "pos": 7, "before": "gle在", "from": "Government Sites", "to": "Goldman Sachs", "after": "", "source": "git:d43172a"}
 {"start": 1768.84, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "和Ope", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1792.08, "pos": 3, "before": "它就是", "from": "隻", "to": "只", "after": "用某一種", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2013.45, "pos": 0, "before": "", "from": "呃", "to": "做一些", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "呃為漏字誤聽"}
 {"start": 2066.45, "pos": 2, "before": "夢夢", "from": "", "to": "孟恭", "after": "猛公猛公", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2066.45, "pos": 6, "before": "孟恭猛公", "from": "猛公", "to": "", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2066.45, "pos": 4, "before": "夢夢孟恭", "from": "猛公", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
@@ -26,6 +30,7 @@
 {"start": 2203.5, "pos": 0, "before": "", "from": "Adaptive", "to": "aiDAPTIV+", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 2224.02, "pos": 0, "before": "", "from": "Adaptive", "to": "aiDAPTIV+", "after": "剛出的時", "source": "qwen:qwen/qwen3.8-27b", "note": "Adaptive→aiDAPTIV+"}
 {"start": 2230.28, "pos": 1, "before": "林", "from": "偉", "to": "緯", "after": "博士", "source": "llm:qwen/qwen3.8-27b", "note": "林偉→林緯 (proper_noun)"}
+{"start": 2311.66, "pos": 0, "before": "", "from": "鞋", "to": "血", "after": "肉競技場", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鞋肉」為同音誤聽，正確應為「血肉競技場」"}
 {"start": 2330.24, "pos": 2, "before": "那個", "from": "賬", "to": "帳", "after": "單直接爆", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2355.62, "pos": 0, "before": "", "from": "Adventech", "to": "Advantech", "after": "", "source": "review", "note": "tier1c: Advantech"}
 {"start": 2356.32, "pos": 1, "before": "就", "from": "煙花", "to": "研華", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
@@ -35,6 +40,7 @@
 {"start": 2426.98, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2433.82, "pos": 2, "before": "麻煩", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2439.94, "pos": 4, "before": "第二名是", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2450.99, "pos": 5, "before": "是你感覺", "from": "之前", "to": "這些人", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「這些人」，且後文「他也不一定是」主詞應為「這些人」，現行稿「之前」明顯聽錯。"}
 {"start": 2455.25, "pos": 3, "before": "希望聽", "from": "夢工", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2508.49, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2730.68, "pos": 0, "before": "", "from": "涅槃正", "to": "捏軟陣", "after": "線的空中", "source": "llm:qwen/qwen3.8-27b", "note": "涅槃正線→捏軟陣線 (term)"}

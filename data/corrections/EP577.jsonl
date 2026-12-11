@@ -1,9 +1,14 @@
+{"start": 353.24, "pos": 70, "before": "裡面的大", "from": "樹", "to": "叔", "after": "一樣，你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "大樹→大叔、擦小→插小"}
+{"start": 353.24, "pos": 75, "before": "一樣，你", "from": "一定", "to": "已經", "after": "沒有在擦", "source": "dual_asr:breeze25+qwen4+pass2", "note": "大樹→大叔、擦小→插小"}
+{"start": 353.24, "pos": 80, "before": "經沒有在", "from": "擦", "to": "插", "after": "小。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "大樹→大叔、擦小→插小"}
 {"start": 851.77, "pos": 12, "before": "記不記得", "from": "茂", "to": "貿", "after": "聯366", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 861.15, "pos": 3, "before": "或者是", "from": "ODN", "to": "ODM", "after": "、OEN", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM"}
 {"start": 888.51, "pos": 0, "before": "", "from": "星星", "to": "欣興", "after": "躺在地上", "source": "qwen:qwen/qwen3.8-27b", "note": "星星→欣興"}
 {"start": 894.65, "pos": 7, "before": "在大型的", "from": "圈支", "to": "權值", "after": "股裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "圈支→權值; 圈支股→權值股"}
 {"start": 906.05, "pos": 4, "before": "然後拉到", "from": "TSA", "to": "TSMC", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "TSA→TSMC (company)"}
 {"start": 937.79, "pos": 13, "before": "有蠻多小", "from": "矽", "to": "型", "after": "股開始去", "source": "llm:qwen/qwen3.8-27b", "note": "小矽股→小型股 (term)"}
+{"start": 1320.66, "pos": 2, "before": "因為", "from": "如果你", "to": "我認為", "after": "說這個在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「因為我認為說」，語意上「我認為說這個在後面」更合理。"}
+{"start": 1546.74, "pos": 15, "before": "費性的春", "from": "營", "to": "旺", "after": "要回來，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "非春運，應為消費春旺"}
 {"start": 1596.3, "pos": 7, "before": "有些像瑞", "from": "宜", "to": "儀", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞宜→瑞儀"}
 {"start": 1789.98, "pos": 7, "before": "那一種從", "from": "0SK", "to": "0加速", "after": "到100", "source": "git:a4277a0"}
 {"start": 1793.1, "pos": 3, "before": "比他媽", "from": "普學量", "to": "卜學亮", "after": "還快，", "source": "git:a4277a0"}
@@ -13,3 +18,5 @@
 {"start": 2287.91, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2366.57, "pos": 0, "before": "", "from": "惠", "to": "輝", "after": "達停損沒", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
 {"start": 2719.97, "pos": 1, "before": "淡", "from": "清", "to": "季", "after": "、軟清、", "source": "llm:qwen/qwen3.8-27b", "note": "淡清→淡季 (term)"}
+{"start": 2999.78, "pos": 2, "before": "伍佰", "from": "捏", "to": "耶", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「捏」為誤聽，對照聽寫與上下文語氣詞均為「耶」。"}
+{"start": 3000.64, "pos": 10, "before": "Blue", "from": "捏", "to": "耶", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「捏」應為「耶」。"}

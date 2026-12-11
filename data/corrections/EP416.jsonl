@@ -1,6 +1,8 @@
 {"start": 316.1, "pos": 45, "before": "鏡頭啦，", "from": "PanCat", "to": "Pancake", "after": " Len", "source": "git:bc19257"}
 {"start": 331.4, "pos": 17, "before": "供應鏈，", "from": "鬱金", "to": "玉晶", "after": "光，那個", "source": "git:bc19257"}
 {"start": 371.58, "pos": 13, "before": "m，像是", "from": "Marvel", "to": "Marvell", "after": ",AVG", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 383.12, "pos": 0, "before": "", "from": "", "to": "那Marvell", "after": "等於是沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽主詞Marvell"}
+{"start": 383.12, "pos": 61, "before": "阻力啊。", "from": "", "to": "，只是當你的報酬跟其他人比是遜色很多的時候，這就像是一個拖油瓶跟阻力啊。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽主詞Marvell"}
 {"start": 391.06, "pos": 9, "before": "都還蹲在", "from": "Marvel", "to": "Marvell", "after": "裡面，因", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 431.26, "pos": 40, "before": "其他什麼", "from": "M3E", "to": "M31", "after": "啊，智源", "source": "git:bc19257"}
 {"start": 431.26, "pos": 46, "before": "1啊，智", "from": "源", "to": "原", "after": "啊，全部", "source": "git:bc19257"}
@@ -17,6 +19,7 @@
 {"start": 577.6, "pos": 13, "before": "GUC ", "from": "LCHIP", "to": "Alchip", "after": "，然後跟", "source": "review", "note": "tier1c: Alchip 3661"}
 {"start": 646.5, "pos": 7, "before": "要就兩家", "from": "Marvel", "to": "Marvell", "after": "跟", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 673.16, "pos": 47, "before": "可能就是", "from": "Lchip", "to": "Alchip", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
+{"start": 711.52, "pos": 0, "before": "", "from": "數", "to": "注意", "after": "一下就好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「數」與「注意」語音差距大，對照聽寫為「注意一下就好」，且上下文語意（提醒听众留意）完全吻合。"}
 {"start": 714.24, "pos": 46, "before": "那到底是", "from": "Lchip", "to": "Alchip", "after": "還是Me", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 731.9, "pos": 11, "before": "問我那個", "from": "金星", "to": "晶心", "after": "科嘛，就", "source": "git:bc19257"}
 {"start": 731.9, "pos": 20, "before": "就是他在", "from": "RiskFi", "to": "RISC-V", "after": "是有合作", "source": "git:bc19257"}
@@ -24,6 +27,8 @@
 {"start": 760.32, "pos": 36, "before": "然後這個", "from": "無", "to": "5", "after": "奈米的晶", "source": "git:bc19257"}
 {"start": 768.48, "pos": 4, "before": "那在整個", "from": "Cowas", "to": "CoWoS", "after": "的成長佔", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 781.54, "pos": 12, "before": "MD，賽", "from": "林斯", "to": "靈思", "after": "，然後跟", "source": "qwen:qwen/qwen3.8-27b", "note": "林斯→靈思; 賽林斯→賽靈思"}
+{"start": 815.02, "pos": 9, "before": "投片或是", "from": "AIO", "to": "AI又有", "after": "新的應用", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「AIO」為明顯誤聽，對照聽寫與上下文（Marvell AI 晶片話題）確認原音為「AI又」。"}
+{"start": 1135.64, "pos": 18, "before": "為我剛換", "from": "X-Plaid", "to": "Model S Plaid", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出Plaid指Tesla Model S Plaid高性能版車型，'X-Plaid'為誤聽。"}
 {"start": 1661.3, "pos": 0, "before": "", "from": "Glock", "to": "Grok", "after": "就是在X", "source": "git:bc19257"}
 {"start": 1681.82, "pos": 8, "before": "是變聰明", "from": "瞭", "to": "了", "after": "嘛對不對", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1733.28, "pos": 42, "before": "微帶一下", "from": "AGE", "to": "Edge", "after": "，那反正", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
@@ -40,6 +45,7 @@
 {"start": 2586.4, "pos": 13, "before": "樂，感謝", "from": "艾", "to": "癌", "after": "大的美極", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2586.4, "pos": 39, "before": "伴，拜託", "from": "艾", "to": "癌", "after": "大一直分", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2598.28, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大的發言", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2618.56, "pos": 14, "before": "說紐西蘭", "from": "在打公", "to": "的打工", "after": "仔，最近", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文討論打工度假群組，語意為「紐西蘭的打工仔」；「在打公仔」明顯誤聽。"}
 {"start": 2759.12, "pos": 18, "before": "資心得，", "from": "AIDA", "to": "癌大", "after": "你好，我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2769.38, "pos": 18, "before": "，平常聽", "from": "AIDA", "to": "癌大", "after": "分析產業", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2778.64, "pos": 2, "before": "遇到", "from": "AIDA", "to": "癌大", "after": "摳，沉默", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

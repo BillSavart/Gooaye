@@ -3,13 +3,27 @@
 {"start": 180.18, "pos": 31, "before": "大家在網", "from": "絡", "to": "路", "after": "上，在社", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 258.12, "pos": 58, "before": "多那種網", "from": "絡", "to": "路", "after": "驗童仔做", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 299.04, "pos": 25, "before": "不是在網", "from": "絡", "to": "路", "after": "上，這個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 299.04, "pos": 87, "before": "你帶個抗", "from": "躁", "to": "噪", "after": "耳機就結", "source": "dual_asr:breeze25+qwen4+pass2", "note": "抗躁→抗噪正確"}
 {"start": 532.15, "pos": 105, "before": "覺得說，", "from": "乾", "to": "幹", "after": "媽的，我", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 562.07, "pos": 132, "before": "什麼的，", "from": "", "to": "可是", "after": "很多時候", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏了「可是」；「只是」應為「也是」（對照聽寫一致）；「贊」→「讚」"}
+{"start": 562.07, "pos": 148, "before": "幫你按個", "from": "贊", "to": "讚", "after": "或什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏了「可是」；「只是」應為「也是」（對照聽寫一致）；「贊」→「讚」"}
+{"start": 562.07, "pos": 157, "before": "，他們也", "from": "只", "to": "", "after": "是想要看", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏了「可是」；「只是」應為「也是」（對照聽寫一致）；「贊」→「讚」"}
+{"start": 562.07, "pos": 204, "before": "講，搞不", "from": "定又掉", "to": "好又丟", "after": "工作什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "搞不定→搞不好等"}
+{"start": 592.05, "pos": 78, "before": "有些東西", "from": "就知道說", "to": "你只要", "after": "講出來就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「知道說」與上下文不符，對照聽寫為「你只要」"}
+{"start": 592.05, "pos": 161, "before": "種無敵之", "from": "術", "to": "處", "after": "啊，在這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「無敵之處」，語意更貼切"}
 {"start": 622.05, "pos": 66, "before": "後看到網", "from": "絡", "to": "路", "after": "上在那邊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 622.05, "pos": 41, "before": "買一個抗", "from": "躁", "to": "噪", "after": "耳機，買", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「抗躁」應為「抗噪」（anti-noise），對照聽寫一致，此錯字出現三次"}
 {"start": 654.03, "pos": 44, "before": "裝，在網", "from": "絡", "to": "路", "after": "上也看到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 654.03, "pos": 219, "before": "什麼在網", "from": "絡", "to": "路", "after": "上很多人", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 745.91, "pos": 0, "before": "", "from": "", "to": "情報", "after": "所以這些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示「最好的一個情報只是這些東西都是可能会隨著一些」，現行逐字稿漏接了過渡句。"}
+{"start": 745.91, "pos": 5, "before": "報所以這", "from": "", "to": "些東西都是可能會隨著一", "after": "些像是路", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示「最好的一個情報只是這些東西都是可能会隨著一些」，現行逐字稿漏接了過渡句。"}
+{"start": 745.91, "pos": 121, "before": "就它那個", "from": "MePlan", "to": "mid plane", "after": "有可能去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 mid plan，NVIDIA 背板應為 midplane。"}
 {"start": 775.89, "pos": 215, "before": "美國就是", "from": "ROG", "to": "Rogers", "after": "嘛，", "source": "git:d43172a"}
 {"start": 775.89, "pos": 69, "before": "說，就是", "from": "臺光店", "to": "台光電", "after": "的同步機", "source": "qwen:qwen/qwen3.8-27b", "note": "臺光店→台光電"}
 {"start": 775.89, "pos": 87, "before": "可能像是", "from": "Cube", "to": "Q布", "after": "這樣的一", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布; 臺光店→台光電"}
+{"start": 775.89, "pos": 135, "before": "向是在中", "from": "細", "to": "系", "after": "業者這邊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「中系業者」，指中國系統廠商。"}
+{"start": 775.89, "pos": 144, "before": "啊，就是", "from": "盛", "to": "勝", "after": "宏，那盛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名「勝宏」，非「盛宏」。"}
+{"start": 775.89, "pos": 148, "before": "勝宏，那", "from": "盛", "to": "勝", "after": "宏可能就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名「勝宏」，非「盛宏」。"}
 {"start": 836.27, "pos": 47, "before": "是台灣的", "from": "佳", "to": "嘉", "after": "澤嘛，那", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 836.27, "pos": 93, "before": "再去使用", "from": "佳", "to": "嘉", "after": "澤的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "佳澤→嘉澤"}
 {"start": 836.27, "pos": 81, "before": "後面那個", "from": "SawCam", "to": "SOCAMM", "after": "又會再去", "source": "qwen:qwen/qwen3.8-27b", "note": "SawCam→SOCAMM; 佳澤→嘉澤"}
@@ -22,6 +36,8 @@
 {"start": 970.64, "pos": 0, "before": "", "from": "Extra", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Extra Labs→Astera Labs"}
 {"start": 971.24, "pos": 3, "before": "然後跟", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1072.38, "pos": 2, "before": "那像", "from": "Marvel", "to": "Marvell", "after": "這樣放雷", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1096.22, "pos": 4, "before": "然後跟要", "from": "poe", "to": "pull", "after": " in,", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「poe in」為誤聽，原文應為英文術語 pull in（拉入／納入），與上下文討論 TPU 訂單需求相符。"}
+{"start": 1122.58, "pos": 10, "before": "部的一個", "from": "call", "to": "code", "after": " nam", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「code name」，語境指內部代號，現行逐字稿誤聽為 call name。"}
 {"start": 1134.98, "pos": 18, "before": "有一代是", "from": "Brockhound", "to": "Broadcom", "after": "是做整個", "source": "git:d43172a"}
 {"start": 1263.42, "pos": 9, "before": "能是一個", "from": "Lumer", "to": "Rumor", "after": ",", "source": "git:d43172a"}
 {"start": 1295.3, "pos": 8, "before": "你相較於", "from": "Panty", "to": "Palantir", "after": "的話，", "source": "git:d43172a"}
@@ -30,9 +46,13 @@
 {"start": 1432.57, "pos": 12, "before": "到的那個", "from": "Marvel", "to": "Marvell", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1473.01, "pos": 12, "before": "tum跟", "from": "Cohelon", "to": "Coherent", "after": ",", "source": "git:d43172a"}
 {"start": 1483.51, "pos": 12, "before": "ent跟", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "git:d43172a"}
+{"start": 1517.54, "pos": 7, "before": "它砍掉，", "from": "", "to": "那你就沒有辦法賺到這個錢，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「那你就沒有辦法賺到這個錢」，現行逐字稿漏句。"}
+{"start": 1627.55, "pos": 0, "before": "", "from": "", "to": "他們也開始去轉一些長線", "after": "的部位會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「他們也開始去轉一些長線」，導致句子不完整"}
+{"start": 1627.55, "pos": 14, "before": "線的部位", "from": "", "to": "，", "after": "會去看一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「他們也開始去轉一些長線」，導致句子不完整"}
 {"start": 1653.01, "pos": 1, "before": "像", "from": "Panty", "to": "Palantir", "after": "它算是很", "source": "qwen:qwen/qwen3.8-27b", "note": "Panty→Palantir"}
 {"start": 1665.43, "pos": 14, "before": "dia跟", "from": "Panty", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Panty→Palantir"}
 {"start": 1669.15, "pos": 1, "before": "跟", "from": "Panty", "to": "Palantir", "after": "有機會可", "source": "qwen:qwen/qwen3.8-27b", "note": "Panty→Palantir"}
+{"start": 1773.57, "pos": 8, "before": "是其實像", "from": "Conflict", "to": "Confluent", "after": "被買去這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "集數報告與對照聽寫均確認為 Confluent (CFLT)，Whisper 誤聽為 Conflict。"}
 {"start": 1912.89, "pos": 6, "before": "青春勇祝", "from": "秋口", "to": "Choco", "after": "天天開江", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1940.49, "pos": 11, "before": "孟恭那樣", "from": "掛", "to": "括", "after": "號捏軟，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1954.27, "pos": 11, "before": "一些珍珠", "from": "掛", "to": "括", "after": "號眼淚，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

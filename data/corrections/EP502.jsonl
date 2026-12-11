@@ -9,23 +9,34 @@
 {"start": 1246.95, "pos": 4, "before": "所以郭明", "from": "奇", "to": "錤", "after": "他在他的", "source": "git:a4277a0"}
 {"start": 1305.41, "pos": 7, "before": "全部都把", "from": "普", "to": "博", "after": "通的晶片", "source": "qwen:qwen/qwen3.8-27b", "note": "普通→博通"}
 {"start": 1341.29, "pos": 10, "before": "一些那種", "from": "bomb的", "to": "BOM 的 ", "after": "leak", "source": "git:a4277a0"}
+{"start": 1568.95, "pos": 0, "before": "", "from": "地", "to": "第一", "after": "位 我愛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「第一位」「我也愛你」「謝謝宝贝」，現行逐字稿多處聽錯"}
+{"start": 1568.95, "pos": 8, "before": "我愛你 ", "from": "未", "to": "我也", "after": "愛你 安", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「第一位」「我也愛你」「謝謝宝贝」，現行逐字稿多處聽錯"}
+{"start": 1568.95, "pos": 17, "before": "安安 謝", "from": "", "to": "謝", "after": "寶貝", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「第一位」「我也愛你」「謝謝宝贝」，現行逐字稿多處聽錯"}
 {"start": 1595.53, "pos": 5, "before": "快去梭哈", "from": "回答", "to": "輝達", "after": " 不是啦", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1625.21, "pos": 14, "before": "l X ", "from": "Play", "to": "Plaid", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Play→Plaid"}
 {"start": 1662.97, "pos": 5, "before": "這個日本", "from": "Terror", "to": "Taylor", "after": " Swi", "source": "git:a4277a0"}
 {"start": 1691.71, "pos": 2, "before": "那個", "from": "尤雅受比", "to": "YOASOBI", "after": "的票", "source": "git:a4277a0"}
+{"start": 1732.93, "pos": 8, "before": "它變成是", "from": "", "to": "說", "after": "公平然後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ「所以」與語境不通"}
+{"start": 1732.93, "pos": 13, "before": "公平然後", "from": "醜", "to": "用抽", "after": "的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ「所以」與語境不通"}
 {"start": 1796.52, "pos": 3, "before": "新竹肖", "from": "雜步", "to": "查某", "after": "", "source": "git:a4277a0"}
 {"start": 1799.22, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大吉祥", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1811.66, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1933.54, "pos": 0, "before": "", "from": "Coleplay", "to": "Coldplay", "after": "也很好聽", "source": "git:a4277a0"}
 {"start": 1934.4, "pos": 9, "before": "也說什麼", "from": "Coleplay", "to": "Coldplay", "after": "很芭樂", "source": "git:a4277a0"}
+{"start": 1934.4, "pos": 5, "before": "什麼大家", "from": "也", "to": "一直", "after": "說什麼C", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「一直說」，現行逐字稿誤聽為「也說」。"}
 {"start": 1939.38, "pos": 5, "before": "去聽一下", "from": "Dualipop", "to": "Dua Lipa", "after": "", "source": "git:a4277a0"}
+{"start": 2079.04, "pos": 0, "before": "", "from": "99Parentier", "to": "JojoParentier", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處為 'Jojo Parentier'（留言者名稱），現行逐字稿誤將 Jojo 聽為數字 99。"}
 {"start": 2080.36, "pos": 2, "before": "還是", "from": "Parentier99", "to": "Palantir99", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier99→Palantir"}
 {"start": 2094.64, "pos": 1, "before": "且", "from": "Parentier", "to": "Palantir", "after": "的隱私性", "source": "git:a4277a0"}
 {"start": 2111.62, "pos": 4, "before": "我選擇是", "from": "Pantier", "to": "Palantir", "after": "跟Con", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantier→Palantir"}
 {"start": 2147.92, "pos": 1, "before": "那", "from": "Pantheon", "to": "Palantir", "after": "的Ont", "source": "git:a4277a0"}
+{"start": 2190.82, "pos": 5, "before": "是我開始", "from": "", "to": "也不會認為說就是過去我們講的一些那種所有護城河在未來是通用的", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏句，對照聽寫可還原完整語句。"}
 {"start": 2376.86, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2388.96, "pos": 4, "before": "不過對於", "from": "艾", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2390.62, "pos": 2, "before": "因為", "from": "艾", "to": "癌", "after": "大可能會", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2425.21, "pos": 10, "before": "去對面的", "from": "consult", "to": "Costco", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為去對面賣場搬貨、掃條碼，應為Costco（好市多），非consult。"}
+{"start": 2427.81, "pos": 0, "before": "", "from": "說", "to": "就", "after": "去掃個條", "source": "dual_asr:breeze25+qwen4+pass2", "note": "說→就、嘛→碼"}
+{"start": 2427.81, "pos": 5, "before": "去掃個條", "from": "嘛", "to": "碼", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "說→就、嘛→碼"}
 {"start": 2435.17, "pos": 2, "before": "然後", "from": "秋口", "to": "Choco", "after": "又可以很", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2532.05, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2538.87, "pos": 1, "before": "是", "from": "愛", "to": "癌", "after": "大也算是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -37,4 +48,5 @@
 {"start": 2764.94, "pos": 1, "before": "那", "from": "Frez", "to": "Threads", "after": "用很多", "source": "git:a4277a0"}
 {"start": 2830.08, "pos": 1, "before": "電", "from": "靈", "to": "零", "after": "組件", "source": "qwen:qwen/qwen3.8-27b", "note": "靈組件→零組件"}
 {"start": 2836.24, "pos": 5, "before": "些人在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2894.25, "pos": 5, "before": "很喜歡我", "from": "包", "to": "不知道", "after": "在哪看到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我包在哪」語意不通，對照聽寫為「我不知道在哪」，符合口語語境。"}
 {"start": 2942.31, "pos": 1, "before": "《", "from": "詩意頭補", "to": "失憶投捕", "after": "》", "source": "git:a4277a0"}

@@ -7,13 +7,18 @@
 {"start": 253.05, "pos": 9, "before": "使用的是", "from": "Soundown", "to": "SoundOn", "after": "，它是一", "source": "git:bc19257"}
 {"start": 256.79, "pos": 5, "before": "我上傳到", "from": "Soundown", "to": "SoundOn", "after": "之後呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Soundown→SoundOn"}
 {"start": 262.53, "pos": 63, "before": "，或是像", "from": "Soundown", "to": "SoundOn", "after": "它有自己", "source": "qwen:qwen/qwen3.8-27b", "note": "Soundown→SoundOn"}
+{"start": 541.06, "pos": 80, "before": "沒有人打", "from": "頂", "to": "贏", "after": "Appl", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「打頂」非詞，上下文指 BNPL 新創無法與 Apple 競爭，應為「打贏」。"}
 {"start": 588.04, "pos": 0, "before": "", "from": "所以每次出來就知道說有些人要爆掉。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 618.33, "pos": 0, "before": "", "from": "所以呢，其實那幾集就代表說我不會有任何的廣告收入，那好在其實我根本就不會有任何的廣告收入。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 731.09, "pos": 0, "before": "", "from": "", "to": "甚至有朝一日，", "after": "因為這些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句「有朝一日」"}
 {"start": 865.35, "pos": 12, "before": "del ", "from": "X-Plug", "to": "X Plaid", "after": "", "source": "git:bc19257"}
+{"start": 866.81, "pos": 4, "before": "那這一臺", "from": "X-Plug", "to": "X-Plaid", "after": "呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前句已正確寫出 Model X Plaid，此處為同一車型名稱的第二次提及，「X-Plug」明顯是語音辨識錯誤。"}
 {"start": 901.23, "pos": 1, "before": "從", "from": "AD", "to": " A 地", "after": "開到BD", "source": "git:bc19257"}
 {"start": 901.23, "pos": 7, "before": " 地開到", "from": "BD", "to": " B 地", "after": "", "source": "git:bc19257"}
 {"start": 930.5, "pos": 3, "before": "那這個", "from": "plot", "to": "Plaid", "after": "呢", "source": "git:bc19257"}
 {"start": 952.4, "pos": 10, "before": "去買這個", "from": "Xplot", "to": "X Plaid", "after": "", "source": "git:bc19257"}
+{"start": 1012.56, "pos": 1, "before": "幹", "from": "那邊捏要", "to": "捏到", "after": "三千去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「幹捏到三千去了」，現行逐字稿「那边捏要三千去」與原音不符且漏了句尾「了」。"}
+{"start": 1012.56, "pos": 6, "before": "到三千去", "from": "", "to": "了", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「幹捏到三千去了」，現行逐字稿「那边捏要三千去」與原音不符且漏了句尾「了」。"}
 {"start": 1352.37, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "git:bc19257"}
 {"start": 1356.21, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "git:bc19257"}
 {"start": 1360.21, "pos": 10, "before": "ngs ", "from": "Code", "to": "Call", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
@@ -25,6 +30,8 @@
 {"start": 1586.71, "pos": 3, "before": "未來的", "from": "負額", "to": "複合", "after": "成長率", "source": "git:bc19257"}
 {"start": 1830.69, "pos": 12, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 2018.34, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大在前幾", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2054.72, "pos": 2, "before": "那這", "from": "一節目", "to": "集影片", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那這集影片就到這邊」，語意更合理。"}
+{"start": 2056.06, "pos": 7, "before": "下來進入", "from": "Q", "to": "Q&A", "after": "的部分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Peeling即QA環節"}
 {"start": 2140.62, "pos": 0, "before": "", "from": "谷來", "to": "股癌", "after": "的台中仔", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 2143.98, "pos": 4, "before": "一樣愛聽", "from": "谷來", "to": "股癌", "after": "的阿維說", "source": "qwen:qwen/qwen3.8-27b", "note": "谷來→股癌"}
 {"start": 2161.52, "pos": 1, "before": "聽", "from": "來", "to": "癌", "after": "大家說了", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -39,6 +46,8 @@
 {"start": 2605.85, "pos": 2, "before": "想跟", "from": "挨", "to": "癌", "after": "大推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2611.93, "pos": 2, "before": "相信", "from": "挨", "to": "癌", "after": "大看的會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2613.55, "pos": 6, "before": "後想謝謝", "from": "挨", "to": "癌", "after": "大跟Li", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2711.3, "pos": 3, "before": "如果有", "from": "下來", "to": "朝一", "after": "日", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「下來日」語意不通，對照聽寫為「朝一日」（成語：如果有朝一日），前後文完全吻合。"}
+{"start": 2734.35, "pos": 5, "before": "婚之後說", "from": "", "to": "媽我再也不要", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「媽我再也不要結婚」，現行漏聽。"}
 {"start": 2860.69, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大安", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2865.89, "pos": 5, "before": "再次感謝", "from": "艾", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2879.35, "pos": 3, "before": "想透過", "from": "艾", "to": "癌", "after": "大的金口", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

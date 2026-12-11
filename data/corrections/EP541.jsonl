@@ -4,10 +4,14 @@
 {"start": 898.78, "pos": 8, "before": "的模型是", "from": "幀六", "to": "蒸餾", "after": "化的一個", "source": "git:a4277a0"}
 {"start": 986.52, "pos": 4, "before": "他下面有", "from": "掛", "to": "括", "after": "號，兩個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 997.18, "pos": 32, "before": "把他經過", "from": "Coas L", "to": "CoWoS-L", "after": "之後去封", "source": "git:a4277a0"}
+{"start": 997.18, "pos": 26, "before": "是有兩個", "from": "帶", "to": "die", "after": "，把他經", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「帶」應為「die」（晶片裸晶），Breeze-ASR 亦聽為 die，上下文在講 Blackwell 封装。"}
+{"start": 1003.44, "pos": 9, "before": "始他要用", "from": "帶", "to": "die", "after": "來稱，也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「帶」應為「die」。"}
 {"start": 1271.86, "pos": 31, "before": "是廣達，", "from": "紅", "to": "鴻", "after": "海或是N", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}
 {"start": 1303.74, "pos": 28, "before": "到6萬多", "from": "REC", "to": "rack", "after": "，然後到", "source": "git:a4277a0"}
 {"start": 1303.74, "pos": 48, "before": "到1萬多", "from": "REC", "to": "rack", "after": "", "source": "git:a4277a0"}
 {"start": 1377.2, "pos": 27, "before": "多到3萬", "from": "REG", "to": "rack", "after": "之間，這", "source": "git:a4277a0"}
+{"start": 1387.72, "pos": 4, "before": "200的", "from": "REG", "to": "rack", "after": "數量其實", "source": "dual_asr:breeze25+qwen4+pass2", "note": "REG→rack但保留原句式"}
+{"start": 1387.72, "pos": 34, "before": "，特別是", "from": "", "to": "，而且都還在持續下修，特別是", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "REG→rack但保留原句式"}
 {"start": 1478.64, "pos": 40, "before": "，第一股", "from": "VO", "to": "VOO", "after": "買在54", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
 {"start": 1486.78, "pos": 30, "before": "雖然現在", "from": "賬", "to": "帳", "after": "面上很難", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1490.58, "pos": 16, "before": "劃是6成", "from": "VO", "to": "VOO", "after": ",4成科", "source": "qwen:qwen/qwen3.8-27b", "note": "VO→VOO"}
@@ -21,16 +25,29 @@
 {"start": 1584.62, "pos": 16, "before": "他的那個", "from": "營收跌了", "to": "應收疊得", "after": "很高，然", "source": "git:a4277a0"}
 {"start": 1617.76, "pos": 21, "before": "的話，瑞", "from": "宜", "to": "儀", "after": "喔，我很", "source": "git:a4277a0"}
 {"start": 1774.46, "pos": 31, "before": "GBT啊", "from": "GRUG", "to": "Grok", "after": "或者是怎", "source": "qwen:qwen/qwen3.8-27b", "note": "GRUG→Grok"}
+{"start": 1829.62, "pos": 16, "before": "換個環境", "from": "和", "to": "可能會", "after": "讓你比較", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「換個環境可能會讓你比較舒服」，漏聽了「可能」。"}
 {"start": 1923.96, "pos": 11, "before": "想操我一", "from": "挨", "to": "癌", "after": "大喜歡獵", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2015.76, "pos": 3, "before": "不舒服", "from": "掛", "to": "括", "after": "號睡得著", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2116.51, "pos": 5, "before": "面的飾品", "from": "掛", "to": "括", "after": "號刀子手", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2122.54, "pos": 10, "before": "漲價推薦", "from": "來", "to": "癌", "after": "大幾個造", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2140.92, "pos": 1, "before": "請", "from": "挨", "to": "癌", "after": "大過目一", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2143.56, "pos": 19, "before": "這麼貴你", "from": "", "to": "意思", "after": "是講說C", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「意思」；「skim」應為遊戲術語 skin（飾品外觀）；句尾「嗎」多餘，與後文語句銜接不符。"}
+{"start": 2143.56, "pos": 32, "before": "面的一些", "from": "skim嗎", "to": "skin", "after": "一些造型", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「意思」；「skim」應為遊戲術語 skin（飾品外觀）；句尾「嗎」多餘，與後文語句銜接不符。"}
+{"start": 2143.56, "pos": 40, "before": "一些造型", "from": "嗎", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「意思」；「skim」應為遊戲術語 skin（飾品外觀）；句尾「嗎」多餘，與後文語句銜接不符。"}
+{"start": 2234.48, "pos": 15, "before": "太一樣我", "from": "真", "to": "只能", "after": "夠說一樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏字及成語修正"}
+{"start": 2234.48, "pos": 22, "before": "說一樣米", "from": "羊", "to": "養", "after": "百種的我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏字及成語修正"}
+{"start": 2234.48, "pos": 25, "before": "米養百種", "from": "", "to": "人", "after": "的我真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏字及成語修正"}
+{"start": 2278.76, "pos": 7, "before": "見那我們", "from": "做", "to": "祝他", "after": "兩個生日", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為祝福壽星生日快樂，「做」明顯聽錯，對照聽寫與上下文均支持「祝」。"}
 {"start": 2343.94, "pos": 1, "before": "聽", "from": "古來", "to": "股癌", "after": "不流言之", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2347.4, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大大戶的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2351.18, "pos": 15, "before": "忘記哪個", "from": "賬", "to": "帳", "after": "戶沒匯錢", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2351.18, "pos": 22, "before": "匯錢哪個", "from": "賬", "to": "帳", "after": "戶還有單", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2379.72, "pos": 6, "before": "白痴才不", "from": "想", "to": "先跑", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「才不先跑」，現行逐字稿漏了「先跑」的語意，且與後文「我是白痴我才不跑」一致。"}
+{"start": 2408.26, "pos": 20, "before": "看籌碼的", "from": "鞋", "to": "習慣", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鞋」與「習慣」語意不通，對照聽寫明確為「習慣」。"}
+{"start": 2479.56, "pos": 28, "before": "的趨勢呢", "from": "比如", "to": "不", "after": "是說什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「不」，語意相反"}
 {"start": 2591.35, "pos": 25, "before": "aul跟", "from": "Secession", "to": "Succession", "after": "", "source": "git:a4277a0"}
+{"start": 2631.2, "pos": 28, "before": "就這個實", "from": "物", "to": "務", "after": "上是很少", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「實務上」，語意明確。"}
+{"start": 2637.36, "pos": 12, "before": "很像那種", "from": "street", "to": "strip", "after": " clu", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「strip club」，語意明確。"}
 {"start": 2807.88, "pos": 16, "before": "蛋糕大師", "from": "挨", "to": "癌", "after": "大幸福平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2807.88, "pos": 9, "before": "大師的孟", "from": "宮", "to": "恭", "after": "祝福蛋糕", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭; 挨大→癌大"}
 {"start": 2814.18, "pos": 4, "before": "但感覺孟", "from": "宮", "to": "恭", "after": "多了更多", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
@@ -39,3 +56,4 @@
 {"start": 2835.24, "pos": 0, "before": "", "from": "List to", "to": "This too", "after": " sha", "source": "git:a4277a0"}
 {"start": 2887.98, "pos": 7, "before": "一些外資", "from": "賬", "to": "帳", "after": "號跑進來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2891.82, "pos": 37, "before": "是有外資", "from": "賬", "to": "帳", "after": "號跑進來", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2916.48, "pos": 10, "before": "們的評論", "from": "方案", "to": "會發現他們", "after": "完全猜錯", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「方案」為誤聽，對照聽寫與上下文均為「會發現」"}

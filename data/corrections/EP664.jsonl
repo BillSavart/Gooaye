@@ -1,5 +1,6 @@
 {"start": 29.36, "pos": 3, "before": "才發現", "from": "賬", "to": "帳", "after": "戶合約發", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 58.72, "pos": 2, "before": "薪資", "from": "賬", "to": "帳", "after": "戶怎麼去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 395.71, "pos": 7, "before": "一樣有床", "from": "要", "to": "一樣有", "after": "冷氣的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要」應為「一樣有」，對照聽寫明確為「一樣有床一樣有冷氣」，語意為同樣條件下的比較。"}
 {"start": 434.25, "pos": 3, "before": "他覺得", "from": "Patroos", "to": "Pétrus", "after": "很好喝", "source": "git:d43172a"}
 {"start": 687.97, "pos": 1, "before": "是", "from": "AmpliPick", "to": "Anthropic", "after": "", "source": "git:d43172a"}
 {"start": 695.53, "pos": 4, "before": "這個在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -17,10 +18,14 @@
 {"start": 1633.51, "pos": 9, "before": "跟可能像", "from": "GP300", "to": "GB300", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "GP300→GB300"}
 {"start": 1718.24, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號酸民的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1758.1, "pos": 6, "before": "科跟那個", "from": "建", "to": "健", "after": "策", "source": "qwen:qwen/qwen3.8-27b", "note": "建策→健策"}
+{"start": 1872.18, "pos": 6, "before": "你有一個", "from": "Boldozer", "to": "Bulldozer", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "拼寫錯誤：Boldozer → Bulldozer，對照聽寫與上下文均確認原音為bulldozer。"}
 {"start": 2001.66, "pos": 6, "before": "至連這種", "from": "Pastic", "to": "Passive", "after": " Com", "source": "git:d43172a"}
+{"start": 2164.88, "pos": 4, "before": "那如果你", "from": "在", "to": "真的要", "after": "問我意見", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「真的」，現行逐字稿漏聽。"}
 {"start": 2198.36, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "上很多這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2220.32, "pos": 6, "before": "再來就是", "from": "", "to": "像我自己會比較注重說太陽要可以曬進來我還蠻喜歡就是太陽要可以曬進來的所以即便是", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在此處有明確對應語句，現行逐字稿漏轉錄。"}
 {"start": 2320.3, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上看人家", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2330.14, "pos": 5, "before": "被大家網", "from": "絡", "to": "路", "after": "上的討論", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2341.98, "pos": 0, "before": "", "from": "", "to": "我有時候想說不知道可能有些人他的資產真的就只有這一間房子所以他們會去糾結", "after": "一些超怪", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽了從「我有時候想說」到「糾結」的整段話，對照聽寫可確認原音。"}
 {"start": 2377.88, "pos": 7, "before": "是那個漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 2379.68, "pos": 3, "before": "因為漢", "from": "堂", "to": "唐", "after": "的股東", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 2400.5, "pos": 3, "before": "什麼廠", "from": "屋", "to": "務", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "廠屋→廠務"}
@@ -30,6 +35,7 @@
 {"start": 2492.02, "pos": 4, "before": "先感感謝", "from": "AIDA", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2494.18, "pos": 9, "before": "要是哪天", "from": "AIDA", "to": "癌大", "after": "不更新", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2499.7, "pos": 3, "before": "那推估", "from": "夢工", "to": "孟恭", "after": "是用AI", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2569.04, "pos": 2, "before": "那我", "from": "會", "to": "可不可以", "after": "提早接走", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「那我可不可以提早接走」，現行逐字稿漏掉「可不可以」。"}
 {"start": 2665.26, "pos": 2, "before": "安安", "from": "夢工", "to": "孟恭", "after": "去嘎", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2754.96, "pos": 2, "before": "最愛", "from": "夢工", "to": "孟恭", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2800.56, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "去嘎", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}

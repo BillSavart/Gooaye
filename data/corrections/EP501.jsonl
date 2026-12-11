@@ -1,7 +1,12 @@
 {"start": 221.52, "pos": 26, "before": "先知瑪莉", "from": "Marysia", "to": "Mary See the", "after": " Fut", "source": "git:a4277a0"}
 {"start": 233.3, "pos": 18, "before": "all的", "from": "Gasly", "to": "Guest list", "after": "上面就很", "source": "git:a4277a0"}
+{"start": 379.46, "pos": 0, "before": "", "from": "那", "to": "大家", "after": "覺得非常", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那覺得」→「大家覺得」（對照聽寫一致）；「那邊抖」→「在那邊抖」補回漏字"}
+{"start": 379.46, "pos": 10, "before": "的感動，", "from": "那", "to": "", "after": "像那個J", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那覺得」→「大家覺得」（對照聽寫一致）；「那邊抖」→「在那邊抖」補回漏字"}
+{"start": 379.46, "pos": 37, "before": "主唱唱歌", "from": "", "to": "在", "after": "那邊抖抖", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那覺得」→「大家覺得」（對照聽寫一致）；「那邊抖」→「在那邊抖」補回漏字"}
 {"start": 418.04, "pos": 9, "before": "選了一首", "from": "They're", "to": "There,", "after": " The", "source": "git:a4277a0"}
 {"start": 418.04, "pos": 28, "before": "有選這個", "from": "They're", "to": "There,", "after": " The", "source": "git:a4277a0"}
+{"start": 424.38, "pos": 12, "before": "常過癮的", "from": "音樂", "to": "夜晚", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「夜晚」，且後文接「重新體驗年輕的感覺」語境吻合"}
+{"start": 487.54, "pos": 0, "before": "", "from": "", "to": "進去都只點低消啦，", "after": "什麼一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有「進去都只點低消啦」一句，現行逐字稿漏聽。語意上與前句「每個人他媽」及後句「什麼一個啤酒兩個啤酒在那邊坐一整天」銜接自然：先說客人只點低消"}
 {"start": 556.58, "pos": 2, "before": "沒有", "from": "Mush", "to": "Mosh", "after": " Pit", "source": "git:a4277a0"}
 {"start": 582.16, "pos": 20, "before": "JRE,", "from": "Jorgan", "to": "The Joe Rogan", "after": " Exp", "source": "git:a4277a0"}
 {"start": 595.1, "pos": 1, "before": "那", "from": "Jorgan", "to": "The Joe Rogan", "after": " Exp", "source": "git:a4277a0"}
@@ -11,12 +16,16 @@
 {"start": 872.91, "pos": 3, "before": "好像蓋", "from": "卡馬達", "to": "Kamala", "after": "也不是什", "source": "git:a4277a0"}
 {"start": 910.09, "pos": 29, "before": "的中國加", "from": "益", "to": "一", "after": "的趨勢，", "source": "git:a4277a0"}
 {"start": 995.55, "pos": 0, "before": "", "from": "CAMERA", "to": "Kamala", "after": "去答應那", "source": "git:a4277a0"}
+{"start": 1000.17, "pos": 3, "before": "去買票", "from": "試", "to": "式", "after": "的東西，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「買票式的」為正確用法，「試」為同音誤聽。"}
 {"start": 1036.47, "pos": 19, "before": "片是就連", "from": "PMIX", "to": "PMIC", "after": "這種晶片", "source": "git:a4277a0"}
 {"start": 1176.37, "pos": 0, "before": "", "from": "微", "to": "緯", "after": "創，微營", "source": "git:a4277a0"}
 {"start": 1176.37, "pos": 3, "before": "緯創，", "from": "微營，音樂", "to": "緯穎，英業", "after": "達之類的", "source": "git:a4277a0"}
 {"start": 1345.62, "pos": 32, "before": "嘴巴上是", "from": "隻", "to": "只", "after": "講說我去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1383.96, "pos": 0, "before": "", "from": "質質", "to": "值", "after": "跟平衡，", "source": "git:a4277a0"}
 {"start": 1698.31, "pos": 9, "before": "好媽子，", "from": "伊朗", "to": "Elon ", "after": "要打火箭", "source": "git:a4277a0"}
+{"start": 1835.59, "pos": 25, "before": "個人還是", "from": "夢想", "to": "某種程度", "after": "上有一些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「夢想上」語意不通且與上下文不符，對照聽寫為「某種程度上」，語意完全吻合。"}
+{"start": 1909.68, "pos": 9, "before": "下，現在", "from": "劉仁銘", "to": "留言秒數", "after": "可能有點", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze為「留言秒數」，後文1915.16「那地位，標誤7」即討論留言秒數；「劉仁銘」為幻覺。"}
+{"start": 1909.68, "pos": 15, "before": "秒數可能", "from": "", "to": "會", "after": "有點不太", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze為「留言秒數」，後文1915.16「那地位，標誤7」即討論留言秒數；「劉仁銘」為幻覺。"}
 {"start": 1915.16, "pos": 10, "before": "7，膽大", "from": "，膽", "to": "黨", "after": "大膽，膽", "source": "git:a4277a0"}
 {"start": 1915.16, "pos": 16, "before": "膽，膽大", "from": "膽", "to": "黨", "after": "", "source": "git:a4277a0"}
 {"start": 1918.04, "pos": 28, "before": "，我講說", "from": "矮", "to": "癌", "after": "大腿也能", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
@@ -41,7 +50,12 @@
 {"start": 2265.76, "pos": 16, "before": "，為了抽", "from": "挨", "to": "癌", "after": "大的電玩", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2279.22, "pos": 2, "before": "還望", "from": "挨", "to": "癌", "after": "大評分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2280.4, "pos": 14, "before": "就可以讓", "from": "挨", "to": "癌", "after": "大兌現抽", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2543.17, "pos": 0, "before": "", "from": "", "to": "真的", "after": "下面一位", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原句漏字，補回"}
+{"start": 2543.17, "pos": 6, "before": "下面一位", "from": "", "to": "散戶衝浪手有感而發", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原句漏字，補回"}
 {"start": 2555.45, "pos": 35, "before": "，諾亞，", "from": "秋口", "to": "Choco", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2877.0, "pos": 25, "before": "家可能有", "from": "時候", "to": "朝一日", "after": "也會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有朝一日」，語意更通順合理；現行逐字稿「有時候」與上下文不符。"}
+{"start": 2935.28, "pos": 0, "before": "", "from": "", "to": "每週都有新的啟發也順利賺到錢了，", "after": "祝福主委", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句＋世事→事事"}
+{"start": 2935.28, "pos": 30, "before": "體健康，", "from": "世", "to": "事", "after": "事順心如", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句＋世事→事事"}
 {"start": 2944.34, "pos": 34, "before": "念，祝福", "from": "來", "to": "癌", "after": "大全家喜", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2960.8, "pos": 9, "before": "有八成是", "from": "全職", "to": "權值", "after": "，兩成小", "source": "git:a4277a0"}
 {"start": 2972.28, "pos": 10, "before": "的是現金", "from": "賬", "to": "帳", "after": "戶累積起", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

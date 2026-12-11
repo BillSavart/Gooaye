@@ -1,21 +1,28 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂、撒歐裡亞", "to": "黎漾 Saholea", "after": "贊助。", "source": "git:bc19257"}
 {"start": 3.96, "pos": 29, "before": "交給森歐", "from": "里昂", "to": "黎漾", "after": "淨平衡茶", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 3.96, "pos": 37, "before": "衡茶樹抗", "from": "洩", "to": "屑", "after": "洗髮精一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "產品為抗頭皮屑洗髮精，「抗洩」為同音誤字，應為「抗屑」。後文[11.46]亦有相同錯誤但不在可修改範圍。"}
 {"start": 40.96, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "的茶樹洗", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 56.74, "pos": 47, "before": "品牌森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 67.46, "pos": 44, "before": "9，除了", "from": "國外", "to": "股癌", "after": "專屬優惠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 67.46, "pos": 5, "before": "齊至森歐", "from": "里昂", "to": "黎漾", "after": "的官網購", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 129.3, "pos": 69, "before": "母一直推", "from": "肯", "to": "坑", "after": "，就跟她", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「推坑」為常用口語，Breeze 亦聽出相近音；「推肯」非詞。"}
+{"start": 129.3, "pos": 208, "before": "那個腦內", "from": "肌", "to": "激素", "after": "是一樣的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "激素正確，保留句式"}
+{"start": 159.18, "pos": 84, "before": "吃了一個", "from": "一營", "to": "意淫", "after": "很久的餐", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「意淫很久」為口語用法，Breeze 亦聽出相同音；「一營」無義。"}
 {"start": 563.88, "pos": 12, "before": "跑去那個", "from": "Central Place", "to": "Saint-Tropez", "after": ",", "source": "git:bc19257"}
 {"start": 571.04, "pos": 32, "before": "西班牙到", "from": "馬爾貝亞", "to": "Marbella", "after": "一樣，", "source": "git:bc19257"}
 {"start": 777.46, "pos": 8, "before": "些東西在", "from": "儲", "to": "處", "after": "置股裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
 {"start": 874.44, "pos": 4, "before": "大概就是", "from": "無知", "to": "五支", "after": "啊，", "source": "git:bc19257"}
 {"start": 908.36, "pos": 10, "before": "是高度與", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 930.66, "pos": 8, "before": "不是只有", "from": "揮打", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 1016.1, "pos": 6, "before": "我講的，", "from": "", "to": "舉例來說，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「舉例來說」，現行逐字稿漏句"}
 {"start": 1022.4, "pos": 1, "before": "那", "from": "回答", "to": "輝達", "after": "的DGX", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1192.89, "pos": 5, "before": "是臉書的", "from": "Lama", "to": "Llama", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 1194.61, "pos": 0, "before": "", "from": "Lama", "to": "Llama", "after": "現在可能", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 1194.61, "pos": 11, "before": "可能要跟", "from": "薇菈", "to": "微軟", "after": "合作，", "source": "llm:qwen/qwen3.8-27b", "note": "薇菈→微軟 (company)"}
 {"start": 1435.23, "pos": 11, "before": "它透過拉", "from": "回答", "to": "輝達", "after": "的東西來", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 1460.55, "pos": 20, "before": "特斯拉租", "from": "借", "to": "之類的", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示原音為「租之類的」，現行逐字稿漏聽了「之」並多出一個「借」字。"}
 {"start": 1741.24, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大幫我念", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 1750.18, "pos": 0, "before": "", "from": "", "to": "那你真的是他媽全世界最笨的人啊，你都已經錯過了，然後", "after": "你還跑來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「祝Sylvia小姐一切快樂」與「你還跑來Podcast留言」之間有漏句，原音為「那你真的是他媽全世界最笨的人啊你都已經錯過了然後」。"}
 {"start": 1759.5, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創和當年", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1762.56, "pos": 3, "before": "想問問", "from": "挨", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1771.06, "pos": 8, "before": "很久以前", "from": "挨", "to": "癌", "after": "大有佈局", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -29,6 +36,7 @@
 {"start": 2011.68, "pos": 3, "before": "奧萬大", "from": "股詳評", "to": "谷翔平", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "大股詳評→大谷翔平; 股詳評→谷翔平"}
 {"start": 2016.26, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大要怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2019.54, "pos": 2, "before": "二，", "from": "愛", "to": "癌", "after": "大我是2", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2022.4, "pos": 0, "before": "", "from": "其他", "to": "現在", "after": "覺得自己", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「其他」為語音辨識誤聽，對照聽寫及上下文均為「現在」。"}
 {"start": 2026.38, "pos": 2, "before": "懇請", "from": "愛", "to": "癌", "after": "大醍醐灌", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2131.2, "pos": 0, "before": "", "from": "偽", "to": "緯", "after": "創接到仿", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2135.62, "pos": 12, "before": "口必有都", "from": "偽", "to": "緯", "after": "創了，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -39,6 +47,7 @@
 {"start": 2188.8, "pos": 2, "before": "想聽", "from": "愛", "to": "癌", "after": "大的建議", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2189.68, "pos": 3, "before": "也希望", "from": "愛", "to": "癌", "after": "大多分享", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2191.4, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2279.51, "pos": 5, "before": "小朋友都", "from": "媽", "to": "能把他", "after": "整天關在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「都媽」為明顯誤聽，對照聽寫「都能把他」語意合理：把小孩整天關在家裡是最安全的做法。"}
 {"start": 2578.32, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2602.42, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號怕沒有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2609.06, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號留言測", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

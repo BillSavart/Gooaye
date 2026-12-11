@@ -12,9 +12,12 @@
 {"start": 1160.69, "pos": 11, "before": "，然後讓", "from": "NewsCharm", "to": "Muse Charm", "after": "賦能，", "source": "llm:qwen/qwen3.8-27b", "note": "NewsCharm→Muse Charm (term)"}
 {"start": 1171.53, "pos": 17, "before": "知道嘛，", "from": "Gab", "to": "Gap", "after": "，然後S", "source": "git:d43172a"}
 {"start": 1202.91, "pos": 6, "before": "以透過跟", "from": "NewsCharm", "to": "Muse Charm", "after": "裡面的這", "source": "llm:qwen/qwen3.8-27b", "note": "NewsCharm→Muse Charm (term)"}
+{"start": 1893.03, "pos": 0, "before": "", "from": "Pomo Lu Yu Yu", "to": "POMOLU", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為 POMOLU，現行逐字稿多餘拼出 Yu Yu。"}
+{"start": 2057.82, "pos": 2, "before": "我們", "from": "演", "to": "每年", "after": "酒會就都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我們每年酒會」，現行逐字稿漏聽「每年」。"}
 {"start": 2098.37, "pos": 4, "before": "現在一堆", "from": "萃", "to": "脆", "after": "上面在轉", "source": "git:d43172a"}
 {"start": 2148.81, "pos": 4, "before": "祖克伯的", "from": "FREDS", "to": "Threads", "after": "呢，", "source": "git:d43172a"}
 {"start": 2195.23, "pos": 6, "before": "宋雨琪跟", "from": "大力帕", "to": "Dua Lipa", "after": "誰比較漂", "source": "git:d43172a"}
+{"start": 2203.54, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "娘，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處為髒話語助詞「幹」而非「乾」，對照聽寫亦為「幹娘」，且後文出現「雞掰留言」可佐證語境。"}
 {"start": 2244.03, "pos": 4, "before": "她說那個", "from": "大禮拜", "to": "Dua Lipa", "after": "就算了，", "source": "git:d43172a"}
 {"start": 2245.23, "pos": 2, "before": "所以", "from": "大禮拜", "to": "Dua Lipa", "after": "可能還可", "source": "git:d43172a"}
 {"start": 2250.86, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -32,6 +35,7 @@
 {"start": 2477.62, "pos": 5, "before": "天任陪旺", "from": "系", "to": "矽", "after": "轉倉到某", "source": "qwen:qwen/qwen3.8-27b", "note": "旺系→旺矽"}
 {"start": 2520.64, "pos": 4, "before": "專門在殺", "from": "中", "to": "", "after": "追高的，", "source": "llm:qwen/qwen3.8-27b", "note": "殺中追高→殺追高 (term)"}
 {"start": 2646.26, "pos": 8, "before": "類似那種", "from": "架頭", "to": "價投", "after": "的心態去", "source": "git:d43172a"}
+{"start": 2695.8, "pos": 0, "before": "", "from": "這", "to": "只是說你遇到的事情", "after": "是很多人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽還原"}
 {"start": 2706.27, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號烤的都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2739.17, "pos": 8, "before": "人超多的", "from": "9分", "to": "九份", "after": "，", "source": "git:d43172a"}
 {"start": 2754.27, "pos": 3, "before": "你要去", "from": "9分", "to": "九份", "after": "的路上，", "source": "git:d43172a"}
@@ -39,3 +43,5 @@
 {"start": 2814.51, "pos": 7, "before": "什麼不逛", "from": "鹿鞭灘", "to": "路邊攤", "after": "或什麼，", "source": "git:d43172a"}
 {"start": 2825.83, "pos": 0, "before": "", "from": "Tom York", "to": "Thom Yorke", "after": "如果來台", "source": "git:d43172a"}
 {"start": 2834.61, "pos": 0, "before": "", "from": "心意", "to": "信義", "after": "就要去百", "source": "git:d43172a"}
+{"start": 2952.9, "pos": 4, "before": "即便可能", "from": "Y9", "to": " one night", "after": " sta", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Y9 stand」為「one night stand」語音誤辨識，上下文為對待女伴的比喻，語意明確。"}
+{"start": 2952.9, "pos": 20, "before": "tand", "from": "", "to": " ", "after": "或什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Y9 stand」為「one night stand」語音誤辨識，上下文為對待女伴的比喻，語意明確。"}

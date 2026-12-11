@@ -3,9 +3,13 @@
 {"start": 22.18, "pos": 8, "before": "要關注拜", "from": "爾", "to": "耳", "after": "利杜森蝦", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 189.02, "pos": 3, "before": "那這個", "from": "跪", "to": "櫃", "after": "買的大回", "source": "git:bc19257"}
 {"start": 189.02, "pos": 26, "before": "的，因為", "from": "跪", "to": "櫃", "after": "買指數", "source": "git:bc19257"}
+{"start": 204.46, "pos": 0, "before": "", "from": "扣底", "to": "那個code", "after": "開始要上", "source": "dual_asr:breeze25+qwen4+pass2", "note": "扣底誤聽為code"}
 {"start": 245.42, "pos": 7, "before": "機其實在", "from": "跪", "to": "櫃", "after": "買回檔的", "source": "git:bc19257"}
 {"start": 432.53, "pos": 11, "before": "，他們的", "from": "搭班", "to": "打板", "after": "廠，可能", "source": "git:bc19257"}
 {"start": 595.68, "pos": 26, "before": "前跟財報", "from": "國", "to": "狗", "after": "的Jef", "source": "git:bc19257"}
+{"start": 658.73, "pos": 3, "before": "這就是", "from": "我們", "to": "為什麼", "after": "有些公司", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「為什麼」，現行逐字稿漏詞。"}
+{"start": 665.29, "pos": 35, "before": "只是我們", "from": "家", "to": "現在要", "after": "切入一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我們現在要切入」，現行「家」誤聽且漏「在」「要」。"}
+{"start": 696.49, "pos": 2, "before": "就你", "from": "周邊", "to": "之後會", "after": "發現說對", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「周邊」與語意不符，對照聽寫為「之後會」，上下文為自我觀察後領悟，語意吻合。"}
 {"start": 779.27, "pos": 3, "before": "有進去", "from": "鬱金", "to": "玉晶", "after": "光嘛。那", "source": "git:bc19257"}
 {"start": 779.27, "pos": 12, "before": "那我進去", "from": "鬱金", "to": "玉晶", "after": "光的主因", "source": "git:bc19257"}
 {"start": 806.01, "pos": 2, "before": "什麼", "from": "前往", "to": "潛望", "after": "式鏡頭的", "source": "git:bc19257"}
@@ -21,13 +25,20 @@
 {"start": 1704.12, "pos": 28, "before": "還是希望", "from": "愛", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1716.1, "pos": 23, "before": "遠美麗。", "from": "秋口", "to": "Choco", "after": "傷口快快", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1780.24, "pos": 18, "before": "。然後是", "from": "綿", "to": "眠", "after": "豆腐跟我", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
+{"start": 1791.54, "pos": 0, "before": "", "from": "", "to": "不知道效果有沒有出來。", "after": "希望他們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句"}
+{"start": 1791.54, "pos": 24, "before": "下面一位", "from": "", "to": "。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句"}
 {"start": 1793.9, "pos": 16, "before": "婚。請問", "from": "海", "to": "癌", "after": "大今天會", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 1804.74, "pos": 1, "before": "那", "from": "鞋養", "to": "血氧", "after": "的功能之", "source": "git:bc19257"}
 {"start": 1829.88, "pos": 2, "before": "古頂", "from": "矮", "to": "癌", "after": "大蛋蛋。", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 1876.72, "pos": 23, "before": "科技股是", "from": "主要的", "to": "絕大多數", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文強調科技股佔比極高（9:1、8:2），對照聽寫為「絕大多數」，語意更吻合且語音相近。"}
 {"start": 1911.64, "pos": 15, "before": "式各樣的", "from": "puzzle", "to": "扒手", "after": "", "source": "git:bc19257"}
+{"start": 1941.74, "pos": 14, "before": "只是你要", "from": "在", "to": "知道", "after": "我們節目", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「知道」，對照聽寫與上下文語意一致。"}
+{"start": 1977.02, "pos": 17, "before": "0元之後", "from": "臺值", "to": "台指", "after": "不就更刺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "臺值→台指，同音誤聽"}
+{"start": 2031.74, "pos": 5, "before": "8000", "from": "幫他", "to": "崩下", "after": "去的時候", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「幫他去」語意不通，對照聽寫為「崩下去」，上下文指2022年台股從18000點下跌，語意完全吻合。"}
 {"start": 2100.3, "pos": 21, "before": "去估。用", "from": "直立", "to": "殖利率", "after": "去估。用", "source": "git:bc19257"}
 {"start": 2100.3, "pos": 28, "before": "去估。用", "from": "直立", "to": "殖利率", "after": "去估", "source": "git:bc19257"}
 {"start": 2135.14, "pos": 0, "before": "", "from": "未", "to": "胃", "after": "納量", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
+{"start": 2641.48, "pos": 4, "before": "所以這種", "from": "不夠賠啊", "to": "背骨仔", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不夠賠」與後文[2644.14]「被鼓宰是真的很多我真的討厭被鼓宰」及對照聽寫「背骨仔」不符，原音應為「背骨仔」。"}
 {"start": 2647.6, "pos": 28, "before": "A族群穩", "from": "套", "to": "懋", "after": "還有可能", "source": "git:bc19257"}
 {"start": 2654.7, "pos": 28, "before": "又留回穩", "from": "貌", "to": "懋", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "穩貌→穩懋"}
 {"start": 2659.88, "pos": 15, "before": "有很多的", "from": "生化家", "to": "砷化鎵", "after": "PA進財", "source": "git:bc19257"}
@@ -40,6 +51,10 @@
 {"start": 2709.44, "pos": 33, "before": "後相關的", "from": "攝影", "to": "射頻", "after": "元件其實", "source": "git:bc19257"}
 {"start": 2724.12, "pos": 11, "before": "到可能在", "from": "社平", "to": "射頻", "after": "這些代工", "source": "git:bc19257"}
 {"start": 2729.86, "pos": 22, "before": "掌握到那", "from": "文貌", "to": "穩懋", "after": "的話就是", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 文貌的→穩懋的; 那文貌→那穩懋; 那文貌的→那穩懋的"}
+{"start": 2751.88, "pos": 0, "before": "", "from": "", "to": "各家公司實際上表現是怎麼樣我不知道", "after": "可是整體", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示漏譯「各家公司實際上表現是怎麼樣我不知道」，現行逐字稿直接跳過此句。"}
+{"start": 2755.28, "pos": 24, "before": "只要問我", "from": "全職", "to": "權值", "after": "交易不要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「全職交易」應為「權值交易」（權值股之交易），對照聽寫一致確認為「權值」。"}
+{"start": 2755.28, "pos": 32, "before": "不要再問", "from": "全職", "to": "權值", "after": "交易了你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「全職交易」應為「權值交易」（權值股之交易），對照聽寫一致確認為「權值」。"}
+{"start": 2755.28, "pos": 41, "before": "你們再問", "from": "全職", "to": "權值", "after": "交易就要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「全職交易」應為「權值交易」（權值股之交易），對照聽寫一致確認為「權值」。"}
 {"start": 2764.64, "pos": 4, "before": "五星吹捧", "from": "挨", "to": "癌", "after": "大你好最", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2772.78, "pos": 14, "before": "道的感謝", "from": "挨", "to": "癌", "after": "大解惑祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2801.2, "pos": 27, "before": "全額現金", "from": "掛", "to": "括", "after": "號賣股籌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

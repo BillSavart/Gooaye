@@ -1,3 +1,5 @@
+{"start": 451.5, "pos": 1, "before": "去", "from": "Call", "to": "copy", "after": "別人的策", "source": "dual_asr:breeze25+qwen4+pass2", "note": "根據對照聽寫及上下文（quant 互相模仿策略），此處應為 copy 而非 Call。"}
+{"start": 542.98, "pos": 6, "before": "候再透過", "from": "reg", "to": "RAG", "after": "的方式，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為AI/LLM應用於交易，RAG（Retrieval-Augmented Generation）是標準術語，Whisper誤聽為reg"}
 {"start": 676.64, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "來講，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 748.88, "pos": 11, "before": "出很多的", "from": "AGE", "to": "Edge", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 875.49, "pos": 7, "before": "是賭說烏", "from": "鴉", "to": "俄", "after": "戰爭要結", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}

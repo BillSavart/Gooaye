@@ -1,3 +1,7 @@
+{"start": 79.88, "pos": 1, "before": "那", "from": "我希望", "to": "有興趣的", "after": "朋友可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「希望」與「興趣」語音相近，對照聽寫為「有興趣的朋友」，且上下文為導購說明連結，語意更合理。"}
+{"start": 501.26, "pos": 25, "before": "意外的，", "from": "", "to": "什麼", "after": "羅馬尼亞", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確多出「什麼」與「再來什麼」「那也」等口語詞，現行漏字導致語句不通順。"}
+{"start": 501.26, "pos": 34, "before": "亞，然後", "from": "在", "to": "再來什麼", "after": "哈薩克還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確多出「什麼」與「再來什麼」「那也」等口語詞，現行漏字導致語句不通順。"}
+{"start": 501.26, "pos": 41, "before": "麼哈薩克", "from": "還", "to": "那也", "after": "蠻厲害的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確多出「什麼」與「再來什麼」「那也」等口語詞，現行漏字導致語句不通順。"}
 {"start": 591.26, "pos": 19, "before": "，美股的", "from": "CPU", "to": "CPO", "after": "噴到爛掉", "source": "llm:qwen/qwen3.8-27b", "note": "CPU→CPO (term)"}
 {"start": 596.3, "pos": 5, "before": "當然不是", "from": "隻", "to": "只", "after": "講好的啦", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 659.8, "pos": 21, "before": "一下他的", "from": "TEAM", "to": "TIM", "after": "，就是他", "source": "git:d43172a"}
@@ -13,7 +17,13 @@
 {"start": 1087.35, "pos": 3, "before": "類似像", "from": "CPU", "to": "CPO", "after": "這樣子，", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1097.85, "pos": 50, "before": "會注意到", "from": "M-Market", "to": "End-market", "after": "的數字會", "source": "git:d43172a"}
 {"start": 1195.06, "pos": 9, "before": "前的那個", "from": "京", "to": "金", "after": "居吧，就", "source": "git:d43172a"}
+{"start": 1210.58, "pos": 8, "before": "說是不是", "from": "供應", "to": "工業", "after": "電腦有什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「供應電腦」應為「工業電腦」。"}
+{"start": 1227.34, "pos": 4, "before": "可是我們", "from": "家", "to": "現在", "after": "其實是沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze清楚聽出「現在」，且語意更合理；「我們家」在此脈絡不通。"}
+{"start": 1230.84, "pos": 0, "before": "", "from": "他", "to": "它", "after": "不是有需", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它、有→由正確"}
+{"start": 1230.84, "pos": 3, "before": "它不是", "from": "有", "to": "由", "after": "需求去d", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它、有→由正確"}
 {"start": 1331.92, "pos": 4, "before": "類似什麼", "from": "氏族律", "to": "資本適足率", "after": "這些東西", "source": "llm:qwen/qwen3.8-27b", "note": "氏族律→資本適足率 (term)"}
+{"start": 1414.2, "pos": 5, "before": "中一檔受", "from": "害", "to": "創", "after": "股，就受", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「受害」語意不通；Breeze 聽為「受創」（同音），且上下文在講資金面受創的股票，語意更合理。第二個「受害大家前面那個」→「受創剛剛前面那個」亦與 Breez"}
+{"start": 1414.2, "pos": 10, "before": "股，就受", "from": "害大家", "to": "創剛剛", "after": "前面那個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「受害」語意不通；Breeze 聽為「受創」（同音），且上下文在講資金面受創的股票，語意更合理。第二個「受害大家前面那個」→「受創剛剛前面那個」亦與 Breez"}
 {"start": 1603.22, "pos": 9, "before": "pon ", "from": "chemical", "to": "Chemi-Con", "after": "，這個其", "source": "git:d43172a"}
 {"start": 1606.18, "pos": 19, "before": "股這邊的", "from": "V-Shade", "to": "Vishay", "after": "", "source": "git:d43172a"}
 {"start": 1646.86, "pos": 0, "before": "", "from": "彈", "to": "鉭", "after": "電，大家", "source": "qwen:qwen/qwen3.8-27b", "note": "彈電→鉭電"}
@@ -24,8 +34,17 @@
 {"start": 1693.28, "pos": 6, "before": "講，就是", "from": "記", "to": "技", "after": "轉啊，東", "source": "llm:qwen/qwen3.8-27b", "note": "記轉→技轉 (term)"}
 {"start": 1695.84, "pos": 9, "before": "，他只是", "from": "連", "to": "聯", "after": "電都噴上", "source": "qwen:qwen/qwen3.8-27b", "note": "連電→聯電"}
 {"start": 1732.08, "pos": 30, "before": "一些大回", "from": "答", "to": "檔", "after": "，但我覺", "source": "git:d43172a"}
+{"start": 1823.98, "pos": 26, "before": "以就一個", "from": "過", "to": "鍋", "after": "一個蓋這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「一個鍋一個蓋」被誤聽為「一個過一個蓋」，對照聽寫可確認原音。"}
 {"start": 2251.4, "pos": 10, "before": "的，謝謝", "from": "AIDA", "to": "癌大", "after": "祝您全家", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2258.72, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好想問資", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2311.4, "pos": 14, "before": "掉因為我", "from": "不會", "to": "部位", "after": "算是相對", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談持股配置，「不會算」語意不通；對照聽寫為「部位算是」，意即我的持仓相对分散。"}
+{"start": 2313.72, "pos": 19, "before": "鎖個幾個", "from": "諜體", "to": "跌停", "after": "那就一起", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鎖跌停」為股市常用語（連續跌停鎖住），「諜體」明顯誤聽。"}
+{"start": 2313.72, "pos": 37, "before": "起死嘛那", "from": "有", "to": "沒", "after": "差", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「大家要死一起死，那沒差」；對照聽寫亦為「道（沒）差」。"}
+{"start": 2319.76, "pos": 13, "before": "關係大家", "from": "也", "to": "一起", "after": "下去我還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "諜體改跌停，但大家也非錯字"}
+{"start": 2319.76, "pos": 24, "before": "著一起鎖", "from": "諜體", "to": "跌停", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "諜體改跌停，但大家也非錯字"}
 {"start": 2361.54, "pos": 48, "before": "買什麼正", "from": "額", "to": "二", "after": "你要不要", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
+{"start": 2505.26, "pos": 14, "before": "把那個卡", "from": "", "to": "牌", "after": "打開他說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文明確提到「卡牌拿出來」，對照聽寫亦為「卡牌打開」，現行逐字稿漏了「牌」字。"}
 {"start": 2849.49, "pos": 4, "before": "陪伴小孩", "from": "瞭", "to": "了", "after": "如果能夠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2956.75, "pos": 10, "before": "也只是在", "from": "那沒逛", "to": "拿美光", "after": "了那台股", "source": "llm:qwen/qwen3.8-27b", "note": "在那沒逛了→在拿美光了 (company)"}
+{"start": 2975.79, "pos": 38, "before": "加勒比海", "from": "靠靠", "to": "尻尻", "after": "手感也會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為手摳到破皮→加勒比海自慰，對照聽寫為「考考手感」即「尻尻手感」，現行漏字致語意不通。"}
+{"start": 2983.83, "pos": 28, "before": "績效大爆", "from": "色", "to": "射", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大爆射」為股市術語（績效大噴出），對照聽寫亦為「大爆射」，現行誤聽為「色」。"}

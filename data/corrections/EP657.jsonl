@@ -2,6 +2,7 @@
 {"start": 33.88, "pos": 1, "before": "修", "from": "理", "to": "麗", "after": "可這個品", "source": "qwen:qwen/qwen3.8-27b", "note": "修理可→修麗可"}
 {"start": 49.2, "pos": 10, "before": "，首推修", "from": "理", "to": "麗", "after": "可最新A", "source": "qwen:qwen/qwen3.8-27b", "note": "修理可→修麗可"}
 {"start": 118.98, "pos": 6, "before": "使用我們", "from": "古來", "to": "股癌", "after": "的專屬連", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 529.5, "pos": 0, "before": "", "from": "那最後", "to": "所以我", "after": "就跟我老", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「所以我就跟我老婆講說」，語意與上下文一致。"}
 {"start": 591.38, "pos": 10, "before": "能到聯發", "from": "客", "to": "科", "after": "一樣，", "source": "qwen:qwen/qwen3.8-27b", "note": "聯發客→聯發科"}
 {"start": 645.88, "pos": 8, "before": "直接發生", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 665.16, "pos": 7, "before": "出現一個", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
@@ -9,6 +10,7 @@
 {"start": 700.84, "pos": 2, "before": "其實", "from": "萬", "to": "旺", "after": "宏的老闆", "source": "git:d43172a"}
 {"start": 716.28, "pos": 0, "before": "", "from": "萬", "to": "旺", "after": "宏的產品", "source": "git:d43172a"}
 {"start": 720.2, "pos": 1, "before": "那", "from": "Nord", "to": "NOR", "after": "的價格也", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
+{"start": 734.99, "pos": 25, "before": "元件蠻多", "from": "了，", "to": "啦，就是如果說你去觀察一下海外的被動元件，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ明確顯示漏句補回"}
 {"start": 744.35, "pos": 7, "before": "是韓國的", "from": "SAMCO", "to": "SEMCO", "after": "是直接整", "source": "git:d43172a"}
 {"start": 825.51, "pos": 12, "before": "去做他的", "from": "移民", "to": "EMIB ", "after": "封裝嘛，", "source": "git:d43172a"}
 {"start": 867.09, "pos": 11, "before": "tel的", "from": "eMIP", "to": "EMIB", "after": "它可以拉", "source": "git:d43172a"}
@@ -20,10 +22,14 @@
 {"start": 1076.01, "pos": 6, "before": "如果出現", "from": "垃圾", "to": "拉積", "after": "盤，", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 1264.27, "pos": 7, "before": "給我一個", "from": "Agenti", "to": "Agentic", "after": " AI的", "source": "qwen:qwen/qwen3.8-27b", "note": "Agenti AI→Agentic"}
 {"start": 1746.79, "pos": 12, "before": "東京吃入", "from": "路", "to": "鹿", "after": "的那個男", "source": "llm:qwen/qwen3.8-27b", "note": "吃入路→吃入鹿 (proper_noun)"}
+{"start": 1775.55, "pos": 0, "before": "", "from": "驗", "to": "練", "after": "腿力竭的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「驗」應為「練」（練習），「神」應為「聲音」；對照聽寫與上下文一致。"}
+{"start": 1775.55, "pos": 5, "before": "腿力竭的", "from": "神", "to": "聲音", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「驗」應為「練」（練習），「神」應為「聲音」；對照聽寫與上下文一致。"}
 {"start": 1792.6, "pos": 10, "before": "早就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1807.46, "pos": 10, "before": "自己報警", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1890.31, "pos": 11, "before": "050跟", "from": "00608", "to": "006208", "after": "跟VOO", "source": "git:d43172a"}
 {"start": 2023.55, "pos": 9, "before": "下最新的", "from": "Ken", "to": "Kanye", "after": " Wes", "source": "git:d43172a"}
+{"start": 2442.27, "pos": 0, "before": "", "from": "也", "to": "我就覺得", "after": "是非常好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「這個我就覺得是非常好的一個」，現行逐字稿漏掉「我就覺得是」且「也是」與原音不符。補回以還原完整口語句意。"}
 {"start": 2476.81, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2543.79, "pos": 8, "before": "還蠻驕傲", "from": "", "to": "自己是", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「自己是」，現行逐字稿漏字。"}
 {"start": 2657.4, "pos": 2, "before": "有了", "from": "秋口", "to": "Choco", "after": "諾亞安哥", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2687.72, "pos": 7, "before": "到過去的", "from": "猛公", "to": "孟恭", "after": "大有說，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}

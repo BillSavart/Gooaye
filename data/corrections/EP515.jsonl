@@ -6,11 +6,15 @@
 {"start": 715.4, "pos": 14, "before": "70K ", "from": "REC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 723.32, "pos": 11, "before": "說是2萬", "from": "REC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
 {"start": 727.62, "pos": 13, "before": "000 ", "from": "REC", "to": "Rack", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
+{"start": 957.48, "pos": 0, "before": "", "from": "300", "to": "b200到b300", "after": "的一個轉", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「b200到b300」，現行漏聽 b200 到 b。"}
 {"start": 970.98, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "跟AI相", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1049.45, "pos": 3, "before": "其實在", "from": "RAC", "to": "Rack", "after": " lev", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 1086.61, "pos": 4, "before": "那只是在", "from": "揮打", "to": "輝達", "after": "這個過程", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1150.09, "pos": 2, "before": "突然", "from": "SPY", "to": "spike ", "after": "上去賣超", "source": "git:a4277a0"}
 {"start": 1211.19, "pos": 15, "before": "200的", "from": "REC", "to": "Rack", "after": "去做升級", "source": "qwen:qwen/qwen3.8-27b", "note": "REC→Rack"}
+{"start": 1306.84, "pos": 7, "before": "市場在下", "from": "球", "to": "修", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講庸人自擾、自己喊高又用竿子插自己，應為「下修」而非「下球」。對照聽寫亦為「下修」。"}
+{"start": 1373.24, "pos": 23, "before": "6000", "from": "人", "to": "元", "after": "訂閱非常", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人→元；劃算改回划算"}
+{"start": 1373.24, "pos": 28, "before": "訂閱非常", "from": "划", "to": "劃", "after": "算", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人→元；劃算改回划算"}
 {"start": 1684.78, "pos": 4, "before": "所以你在", "from": "Gurk", "to": "Grok", "after": "上面", "source": "qwen:qwen/qwen3.8-27b", "note": "Gurk→Grok"}
 {"start": 1736.08, "pos": 5, "before": "至少我從", "from": "Gruck", "to": "Grok", "after": "這邊可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Gruck→Grok"}
 {"start": 1739.9, "pos": 12, "before": "會做得比", "from": "Gruck", "to": "Grok", "after": "更差", "source": "qwen:qwen/qwen3.8-27b", "note": "Gruck→Grok"}
@@ -20,6 +24,7 @@
 {"start": 1881.94, "pos": 8, "before": "網路的報", "from": "道", "to": "導", "after": "新聞", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1895.58, "pos": 3, "before": "第一位", "from": "挨", "to": "癌", "after": "大好神只", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1912.4, "pos": 7, "before": "聖帝君謝", "from": "蒙公", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
+{"start": 1964.66, "pos": 0, "before": "", "from": "非常感謝你跟我們分享你的心得", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺句，對照聽寫顯示此段為下一位聽眾來信開頭，非主持人話語。"}
 {"start": 1977.16, "pos": 4, "before": "我一聽完", "from": "挨", "to": "癌", "after": "大唱歌真", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1987.82, "pos": 2, "before": "想聽", "from": "挨", "to": "癌", "after": "大版本的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1989.5, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大讓我極", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -31,6 +36,8 @@
 {"start": 2313.64, "pos": 0, "before": "", "from": "泰森", "to": "鈦昇", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "泰森→鈦昇"}
 {"start": 2319.84, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "他伺服器", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 2501.76, "pos": 9, "before": "介紹過的", "from": "Coinfin", "to": "Koyfin", "after": "", "source": "git:a4277a0"}
+{"start": 2503.82, "pos": 0, "before": "", "from": "analyst家", "to": "analysis 要", "after": "怎麼樣給", "source": "dual_asr:breeze25+qwen4+pass2", "note": "analyst家還原正確"}
+{"start": 2503.82, "pos": 14, "before": "怎麼樣給", "from": "他", "to": "它", "after": "的一些", "source": "dual_asr:breeze25+qwen4+pass2", "note": "analyst家還原正確"}
 {"start": 2637.63, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2641.79, "pos": 4, "before": "就會播放", "from": "挨", "to": "癌", "after": "大的po", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2643.63, "pos": 1, "before": "前", "from": "挨", "to": "癌", "after": "大祝福我", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -43,3 +50,4 @@
 {"start": 2912.99, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大有猛男", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2923.36, "pos": 2, "before": "謝謝", "from": "來", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2924.1, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2974.07, "pos": 3, "before": "就突然", "from": "對阿滴帕姑娘", "to": " Dua Lipa 跟我講", "after": "說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「阿滴帕姑娘」為 Dua Lipa 的語音誤辨識；對照聽寫明確標出 Dua Lipa，且後文「她想要再來台灣一次」「叫我幫她找場地」完全吻合。"}

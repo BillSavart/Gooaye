@@ -1,7 +1,15 @@
 {"start": 5.44, "pos": 16, "before": "一路噴，", "from": "全職", "to": "權值", "after": "股又創高", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
+{"start": 5.44, "pos": 25, "before": "高，台股", "from": "占", "to": "站", "after": "上280", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「占上」為「站上」之誤聽，語意與上下文一致。"}
+{"start": 5.44, "pos": 52, "before": "找尋下一", "from": "隻標", "to": "支飆", "after": "股。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「標股」為「飆股」之誤聽，對照聽寫與語意皆指向「飆股」。"}
+{"start": 80.64, "pos": 2, "before": "那這", "from": "是", "to": "", "after": "一款非常", "source": "dual_asr:breeze25+qwen4+pass2", "note": "選→睡同音誤聽"}
+{"start": 80.64, "pos": 4, "before": "那這一款", "from": "", "to": "是", "after": "非常好選", "source": "dual_asr:breeze25+qwen4+pass2", "note": "選→睡同音誤聽"}
+{"start": 80.64, "pos": 8, "before": "是非常好", "from": "選", "to": "睡的枕頭", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "選→睡同音誤聽"}
 {"start": 172.34, "pos": 9, "before": "那種在網", "from": "絡", "to": "路", "after": "上討論區", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 182.66, "pos": 20, "before": "純說朋友", "from": "神職", "to": "生日", "after": "就幫你慶", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為朋友家有喜事，對照聽寫明確為「生日」，「神職」為同音誤辨。"}
 {"start": 282.0, "pos": 28, "before": "拿來就是", "from": "紅", "to": "鴻", "after": "準跟力旺", "source": "qwen:qwen/qwen3.8-27b", "note": "紅準→鴻準"}
+{"start": 459.83, "pos": 18, "before": "道他們在", "from": "撒撒笑", "to": "殺小小", "after": "，我覺得", "source": "dual_asr:breeze25+qwen4+pass2", "note": "撒撒笑還原不完整"}
 {"start": 685.97, "pos": 14, "before": "意到像是", "from": "Tripoli", "to": "Chipotle", "after": ",", "source": "git:d43172a"}
+{"start": 766.27, "pos": 10, "before": "不管你額", "from": "", "to": "外再賺了多少錢，你都只想要把錢丟進市場裡面", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿在「額」字處截斷，對照聽寫還原完整語句為「不管你額外再賺了多少錢你都只想要把錢丟進市場裡面」。"}
 {"start": 871.94, "pos": 51, "before": "啊，打擊", "from": "Astralabs", "to": "Astera Labs", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Astralabs→Astera Labs"}
 {"start": 871.94, "pos": 41, "before": "後去打擊", "from": "Cradle", "to": "Credo", "after": "啊，打擊", "source": "qwen:qwen/qwen3.8-27b", "note": "Astralabs→Astera Labs; Cradle→Credo"}
 {"start": 877.76, "pos": 7, "before": "擊，呃，", "from": "茂", "to": "貿", "after": "聯，Bi", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
@@ -21,16 +29,22 @@
 {"start": 1345.0, "pos": 7, "before": "個東西是", "from": "Lchip", "to": "Alchip", "after": "拿到，", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 1347.24, "pos": 3, "before": "還是是", "from": "Marvel", "to": "Marvell", "after": "拿到？", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1351.58, "pos": 4, "before": "應該是在", "from": "Lchip", "to": "Alchip", "after": "這一邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
+{"start": 1353.18, "pos": 0, "before": "", "from": "我們可以", "to": "目前", "after": "看是這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「目前看」，語意更通順且與上下文吻合。"}
+{"start": 1425.09, "pos": 0, "before": "", "from": "萬一", "to": "把你的", "after": "產能全部", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「把你的產能」，語意上承接前句「把光通的東西都買光」，主詞一致。"}
 {"start": 1496.91, "pos": 7, "before": "擴出來的", "from": "COAS", "to": "CoWoS", "after": "的產能，", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS; 的COAS→的CoWoS"}
 {"start": 1574.85, "pos": 3, "before": "光頭硬", "from": "件", "to": "體", "after": "跟晶圓代", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1619.05, "pos": 9, "before": "接用那個", "from": "GUA", "to": "GW", "after": "去講。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論伺服器計量單位從台數/Rack/Cluster 轉為用 GW（電力）來計量，GUA 為誤聽。"}
 {"start": 1788.93, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號台灣餐", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1830.09, "pos": 7, "before": "tus ", "from": "Coyote", "to": "Kaiyote", "after": "。", "source": "git:d43172a"}
 {"start": 2492.59, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大你是怎", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2506.03, "pos": 2, "before": "印象", "from": "海", "to": "癌", "after": "大有經驗", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2753.48, "pos": 2, "before": "像我", "from": "現在", "to": "家", "after": "可能講說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「像我家可能講說」，上下文在講小朋友的事，「我家」才合理。"}
 {"start": 2794.28, "pos": 7, "before": "以沿用謝", "from": "夢工", "to": "孟恭", "after": "的大名，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
+{"start": 2824.06, "pos": 0, "before": "", "from": "", "to": "從小", "after": "你應該叫", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「從小」二字，現行逐字稿漏詞。"}
 {"start": 2879.43, "pos": 5, "before": "常強大的", "from": "全職", "to": "權值", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2892.89, "pos": 3, "before": "越多大", "from": "全職", "to": "權值", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值"}
 {"start": 2994.97, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大助全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 3008.31, "pos": 3, "before": "他食髓", "from": "自慰", "to": "知味", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「食髓知味」被誤聽為「食髓自慰」，對照聽寫亦為相同讀音。"}
 {"start": 3043.73, "pos": 6, "before": "家公司叫", "from": "Inpinch", "to": "Impinj", "after": ",", "source": "git:d43172a"}
 {"start": 3048.03, "pos": 0, "before": "", "from": "Unicron", "to": "Uniqlo", "after": ",", "source": "git:d43172a"}
 {"start": 3057.93, "pos": 3, "before": "由這個", "from": "Inpinch", "to": "Impinj", "after": "公司所提", "source": "git:d43172a"}

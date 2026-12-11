@@ -1,3 +1,5 @@
+{"start": 297.98, "pos": 0, "before": "", "from": "", "to": "那看他會不會有反應什麼的。", "after": "那我那時", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在此處多出「那看他會不會有反應什麼的」，語意連貫（希望錄一段話→看有沒有反應→心中想說），現行逐字稿明顯漏句。"}
+{"start": 587.05, "pos": 0, "before": "", "from": "", "to": "就是說如果後面沒有發生什麼特別的大事的話，", "after": "那甚至有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「就是說如果後面沒有發生什麼特別的大事的話」，現行逐字稿漏聽此句。"}
 {"start": 713.33, "pos": 5, "before": "台灣的跟", "from": "Cube", "to": "Q布", "after": "相關的公", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 739.01, "pos": 6, "before": "意到像漢", "from": "堂", "to": "唐", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "漢堂→漢唐"}
 {"start": 762.19, "pos": 2, "before": "這個", "from": "CPU", "to": "CPO", "after": "會不會對", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -10,6 +12,7 @@
 {"start": 914.28, "pos": 9, "before": "看到一些", "from": "店主", "to": "電阻", "after": "的漲價。", "source": "qwen:qwen/qwen3.8-27b", "note": "店主→電阻"}
 {"start": 990.3, "pos": 0, "before": "", "from": "Cube", "to": "Q布", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 1100.24, "pos": 1, "before": "像", "from": "Bear", "to": "Vera", "after": " Rub", "source": "git:d43172a"}
+{"start": 1204.86, "pos": 12, "before": "自己有彈", "from": "指", "to": "性", "after": "而已。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「彈指」為聽錯，對照聽寫與上下文語意均指向「彈性」。"}
 {"start": 1329.04, "pos": 3, "before": "它還是", "from": "Cbase", "to": "Seat-based", "after": "的東西，", "source": "llm:qwen/qwen3.8-27b", "note": "Cbase→Seat-based (term)"}
 {"start": 1337.08, "pos": 6, "before": "果說你是", "from": "Cbase", "to": "Seat-based", "after": "的東西，", "source": "llm:qwen/qwen3.8-27b", "note": "Cbase→Seat-based (term)"}
 {"start": 1371.26, "pos": 2, "before": "其實", "from": "Enthropic", "to": "Anthropic", "after": "它的營收", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
@@ -19,6 +22,7 @@
 {"start": 1566.71, "pos": 8, "before": "你變成是", "from": "Resolve", "to": "Result", "after": " bas", "source": "llm:qwen/qwen3.8-27b", "note": "Resolve→Result (term)"}
 {"start": 1756.46, "pos": 1, "before": "孟", "from": "宗", "to": "恭", "after": "大大您好", "source": "git:d43172a"}
 {"start": 1791.7, "pos": 2, "before": "拜託", "from": "AIDA", "to": "癌大", "after": "永遠都要", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 1824.1, "pos": 6, "before": "面一位，", "from": "", "to": "講的是我二寶爸鳳山郭富城五歲兒有球球每天都給兒子唸故事睡覺，今天唸完故事突然兒子說爸爸我這裡有兩顆球球然後爸爸說怎麼會有球球我們要來睡覺了不要玩球球了你把球球拿出來兒子說我拿不出來括號我還在想說他一定是要偷藏不想拿出來爸爸說", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ此段幻覺嚴重"}
 {"start": 1889.77, "pos": 1, "before": "在", "from": "FREDZ", "to": "Threads", "after": "上面看到", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDZ→Threads"}
 {"start": 2214.87, "pos": 4, "before": "目前持股", "from": "增額", "to": "正二", "after": "台積電各", "source": "git:d43172a"}
 {"start": 2218.05, "pos": 4, "before": "0050", "from": "每", "to": "美", "after": "股各六分", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}

@@ -8,6 +8,7 @@
 {"start": 420.47, "pos": 4, "before": "會有一點", "from": "dark", "to": "duck", "after": " fee", "source": "git:d43172a"}
 {"start": 447.29, "pos": 8, "before": "ger ", "from": "Fedler", "to": "Federer", "after": ",", "source": "git:d43172a"}
 {"start": 666.48, "pos": 7, "before": "搭配什麼", "from": "歌詞", "to": "鴿式", "after": "之類的伸", "source": "git:d43172a"}
+{"start": 726.48, "pos": 0, "before": "", "from": "那", "to": "實務上", "after": "是怎麼樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「實務上是怎麼樣運作」，語意上討論內部人套利規則是否實際執行，「實務上」比「那是」更合理且與上下文吻合。"}
 {"start": 764.98, "pos": 13, "before": "量的股票", "from": "結晶", "to": "解禁", "after": "，", "source": "git:d43172a"}
 {"start": 784.94, "pos": 4, "before": "或甚至說", "from": "Recently", "to": "Reasoning", "after": " AI的", "source": "git:d43172a"}
 {"start": 786.74, "pos": 8, "before": "的拆成是", "from": "Prefile", "to": "Prefill", "after": "跟Dec", "source": "git:d43172a"}
@@ -25,10 +26,14 @@
 {"start": 1273.52, "pos": 14, "before": "上修這個", "from": "P1", "to": "P/E", "after": "乘數的東", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 1287.68, "pos": 9, "before": "到54V", "from": "的Shoft", "to": " 的 Shelf", "after": "，電容，", "source": "git:d43172a"}
 {"start": 1343.32, "pos": 6, "before": "SIC跟", "from": "GAO", "to": "GaN", "after": ",", "source": "git:d43172a"}
+{"start": 1391.98, "pos": 5, "before": "時候裡面", "from": "受惠", "to": "所有", "after": "的環節就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "受惠→所有、什麼→像什麼，BRZ吻合"}
+{"start": 1391.98, "pos": 14, "before": "就會變成", "from": "", "to": "像", "after": "什麼TR", "source": "dual_asr:breeze25+qwen4+pass2", "note": "受惠→所有、什麼→像什麼，BRZ吻合"}
 {"start": 1397.5, "pos": 17, "before": "Bus ", "from": "Doct", "to": "Duct", "after": ",", "source": "review", "note": "tier1c: Bus Duct"}
 {"start": 1479.08, "pos": 2, "before": "這個", "from": "領主見", "to": "零組件", "after": "沒了，", "source": "qwen:qwen/qwen3.8-27b", "note": "領主見→零組件"}
 {"start": 1702.73, "pos": 0, "before": "", "from": "Let's", "to": "Last", "after": " but", "source": "git:d43172a"}
 {"start": 1743.23, "pos": 8, "before": "是一個蠻", "from": "Sally", "to": " solid ", "after": "的東西，", "source": "git:d43172a"}
+{"start": 1760.33, "pos": 0, "before": "", "from": "這", "to": "我給你五個方案那五", "after": "個方案我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「我給你五個方案那五個」及語助詞「嘛」"}
+{"start": 1760.33, "pos": 23, "before": "一定要推", "from": "", "to": "嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「我給你五個方案那五個」及語助詞「嘛」"}
 {"start": 1880.33, "pos": 4, "before": "要娶到大", "from": "股強品", "to": "谷翔平", "after": "的女兒，", "source": "git:d43172a"}
 {"start": 1927.43, "pos": 8, "before": "前面被動", "from": "原", "to": "元", "after": "件特別的", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 1944.91, "pos": 3, "before": "當然說", "from": "漢摩", "to": "看有沒有", "after": "下一波，", "source": "git:d43172a"}
@@ -37,6 +42,8 @@
 {"start": 2189.24, "pos": 1, "before": "聽", "from": "骨牌", "to": "股癌", "after": "幾年下來", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2220.78, "pos": 7, "before": "次事件是", "from": "骨架", "to": "股價", "after": "先動，", "source": "git:d43172a"}
 {"start": 2280.16, "pos": 10, "before": "面只能在", "from": "三", "to": "山", "after": "上等待解", "source": "git:d43172a"}
+{"start": 2339.14, "pos": 0, "before": "", "from": "我覺得", "to": "舉例", "after": "來說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「舉例來說」，現行逐字稿漏聽「舉例」誤為「覺得」。"}
+{"start": 2419.06, "pos": 4, "before": "就是可能", "from": "覺得", "to": "雖然", "after": "說一兩年", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在比較不同頻率的反彈事件，「雖然說」才符合語意；對照聽寫亦為「雖然說」。"}
 {"start": 2428.24, "pos": 8, "before": "出現那種", "from": "爵士", "to": "絕世", "after": "大狗彈，", "source": "git:d43172a"}
 {"start": 2438.32, "pos": 6, "before": "大量的法", "from": "輪", "to": "人", "after": "幹進去，", "source": "git:d43172a"}
 {"start": 2481.04, "pos": 8, "before": "都是空手", "from": "宅", "to": "仔", "after": "，", "source": "git:d43172a"}
@@ -45,3 +52,5 @@
 {"start": 2800.83, "pos": 0, "before": "", "from": "lana da rey", "to": "Lana Del Rey", "after": "的say", "source": "git:d43172a"}
 {"start": 2874.73, "pos": 17, "before": "00塊的", "from": "剩", "to": "生", "after": "魚片，", "source": "git:d43172a"}
 {"start": 2891.17, "pos": 2, "before": "打猛", "from": "煎", "to": "健樂", "after": "了卻可以", "source": "git:d43172a"}
+{"start": 2925.53, "pos": 0, "before": "", "from": "借", "to": "藉著", "after": "主委金口", "source": "dual_asr:breeze25+qwen4+pass2", "note": "借→藉正確，但主委非我的"}
+{"start": 2925.53, "pos": 9, "before": "口向觀音", "from": "斷", "to": "", "after": "祈求，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "借→藉正確，但主委非我的"}

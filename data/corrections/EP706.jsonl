@@ -5,8 +5,17 @@
 {"start": 147.38, "pos": 139, "before": "有先去做", "from": "Roaster", "to": "Roadster", "after": "下訂，那", "source": "qwen:qwen/qwen3.8-27b", "note": "Roaster→Astera"}
 {"start": 147.38, "pos": 199, "before": "ion ", "from": "S", "to": "X", "after": "嘛，那也", "source": "review", "note": "tier1b: Porsche Mission X"}
 {"start": 177.36, "pos": 133, "before": "ion ", "from": "S", "to": "X", "after": "，就是有", "source": "review", "note": "tier1b: Porsche Mission X"}
+{"start": 300.17, "pos": 39, "before": "說裡面的", "from": "暗影", "to": "按鈕", "after": "會長什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「暗影」語意不通，對照聽寫為「按鈕」，脈絡為車內按鈕的外觀。"}
+{"start": 511.15, "pos": 203, "before": "0多萬的", "from": "電", "to": "訂", "after": "金，你也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"電金\"為\"訂金\"之誤聽，上下文指購車訂金"}
 {"start": 602.15, "pos": 136, "before": "，那什麼", "from": "Paramera", "to": "Panamera", "after": " GTS", "source": "git:d43172a"}
+{"start": 661.63, "pos": 10, "before": "說給孩子", "from": "", "to": "有一個 vroom vroom 的回憶", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「有一個vroom vroom的回憶」，現行逐字稿漏聽整句，補回後語意才完整銜接。"}
 {"start": 664.15, "pos": 134, "before": "l X ", "from": "Play", "to": "Plaid", "after": "在，最近", "source": "git:d43172a"}
+{"start": 814.33, "pos": 176, "before": "拜四一個", "from": "中", "to": "重", "after": "殺，那我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 844.25, "pos": 36, "before": "億，因為", "from": "貴", "to": "櫃", "after": "買已經碰", "source": "dual_asr:breeze25+qwen4+pass2", "note": "櫃買中心（OTC）是台股常用指數，對照聽寫亦為「櫃買」"}
+{"start": 844.25, "pos": 65, "before": "呢，往跌", "from": "天", "to": "停", "after": "方向去衝", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「跌天」非詞彙，對照聽寫為「跌停」"}
+{"start": 875.37, "pos": 78, "before": "來到很多", "from": "軍", "to": "均", "after": "線去糾結", "source": "dual_asr:breeze25+qwen4+pass2", "note": "技術分析術語「均線」，對照聽寫亦為「均線」"}
+{"start": 875.37, "pos": 182, "before": "成以上的", "from": "不會", "to": "部位", "after": "在市場裡", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「部位」，語意為資金部位留在市場中"}
+{"start": 965.37, "pos": 94, "before": "像是CC", "from": "位", "to": " Wei", "after": "的董事長", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
 {"start": 994.83, "pos": 218, "before": "上跑去大", "from": "家和平國", "to": "安森林公園", "after": "人跟朋友", "source": "git:d43172a"}
 {"start": 1024.81, "pos": 185, "before": "的，呃，", "from": "雷霆沉積", "to": "亮眼成績", "after": "，我覺得", "source": "llm:qwen/qwen3.8-27b", "note": "雷霆沉積→亮眼成績 (term)"}
 {"start": 1219.78, "pos": 8, "before": "眾說他買", "from": "Navius", "to": "Nebius", "after": ",", "source": "git:d43172a"}
@@ -18,9 +27,11 @@
 {"start": 1461.12, "pos": 27, "before": "ess ", "from": "Action Plan", "to": "Aschenbrenner", "after": ",", "source": "git:d43172a"}
 {"start": 1510.12, "pos": 11, "before": "AMD ", "from": "SUMA", "to": "蘇姿丰", "after": "有講話嘛", "source": "git:d43172a"}
 {"start": 1513.9, "pos": 5, "before": "再來就是", "from": "Huck", "to": "Hock", "after": "也有講話", "source": "git:d43172a"}
+{"start": 1673.53, "pos": 0, "before": "", "from": "削", "to": "血", "after": "到海掉去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「削」為「血」之同音誤聽，語意為殺到血本無歸"}
 {"start": 1957.06, "pos": 0, "before": "", "from": "Nabeus", "to": "Nebius", "after": "都疊得稀", "source": "git:d43172a"}
 {"start": 1985.96, "pos": 10, "before": "你破你的", "from": "禁止", "to": "淨值", "after": "的前項，", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
 {"start": 1997.06, "pos": 13, "before": "當程度的", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 2185.44, "pos": 2, "before": "各位", "from": "鼓", "to": "股", "after": "友身體健", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鼓友」為同音錯字，本集聽眾為股東，應為「股友」。"}
 {"start": 2228.94, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "救命啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2319.43, "pos": 6, "before": "接跑去買", "from": "臺子", "to": "台指", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2550.0, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -32,5 +43,6 @@
 {"start": 2953.36, "pos": 5, "before": "也可以抽", "from": "roaster", "to": "Roadster", "after": "嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "roaster→Astera"}
 {"start": 2958.04, "pos": 1, "before": "抽", "from": "roaster", "to": "Roadster", "after": "那個太貴", "source": "qwen:qwen/qwen3.8-27b", "note": "roaster→Astera"}
 {"start": 2961.52, "pos": 11, "before": "會可以抽", "from": "roaster", "to": "Roadster", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "roaster→Astera"}
+{"start": 2977.04, "pos": 4, "before": "下面一位", "from": "YanShiMiaoMiao", "to": "厭世喵喵", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「YanShiMiaoMiao」是中文網名「厭世喵喵」被 ASR 音譯成拼音，應改回正確中文。"}
 {"start": 2978.88, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "如果你跟", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 3007.6, "pos": 11, "before": "到一些回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}

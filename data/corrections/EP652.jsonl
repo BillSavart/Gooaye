@@ -1,4 +1,9 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "Mihon米紅", "to": "MIHONG 米鴻", "after": "生醫贊助", "source": "qwen:qwen/qwen3.8-27b", "note": "Mihon米紅→MIHONG 米鴻; Mihon米紅生→MIHONG 米鴻生; Mihon米紅生醫→MIHONG 米鴻生醫; 由Mihon米紅→由MIHONG 米鴻; 由Mihon米紅生→由MIHONG 米鴻生; 由Mihon米紅生醫→由MIHONG 米鴻生醫; 目由Mihon米紅→目由MIHONG 米鴻; 目由Mihon米紅生→目由MIHONG 米鴻生; 目由Mihon米紅生醫→目由MIHONG 米鴻生醫; 米紅→米鴻; 紅生醫→鴻生醫"}
+{"start": 536.46, "pos": 21, "before": "大家最近", "from": "剛才只", "to": "應該還是", "after": "有看到一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫：「應該還是有看到」，現行「剛才只有看到」明顯聽錯"}
+{"start": 536.46, "pos": 94, "before": "就會比較", "from": "頓", "to": "鈍", "after": "化一點，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「鈍化」，現行誤為「頓化」"}
+{"start": 536.46, "pos": 133, "before": "已經拉到", "from": "行", "to": "新", "after": "高非常掉", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫：「新高非常屌」「世界屌」，現行多處誤聽"}
+{"start": 536.46, "pos": 137, "before": "新高非常", "from": "掉", "to": "屌", "after": "，甚至世", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫：「新高非常屌」「世界屌」，現行多處誤聽"}
+{"start": 536.46, "pos": 143, "before": "甚至世界", "from": "掉", "to": "屌", "after": "，所以已", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫：「新高非常屌」「世界屌」，現行多處誤聽"}
 {"start": 636.2, "pos": 22, "before": "丟到像是", "from": "CPU", "to": "CPO", "after": "啊，那或", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; Marvel→Marvell"}
 {"start": 636.2, "pos": 31, "before": "那或者說", "from": "Marvel", "to": "Marvell", "after": "，或者像", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO; Marvel→Marvell"}
 {"start": 656.46, "pos": 0, "before": "", "from": "CPU", "to": "CPO", "after": "相關的一", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -7,11 +12,15 @@
 {"start": 755.71, "pos": 49, "before": "U的各種", "from": "頭", "to": "投", "after": "片跟生產", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 881.95, "pos": 17, "before": "為最近在", "from": "Cloud", "to": "Claude", "after": "這邊，就", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 933.17, "pos": 12, "before": "得說這個", "from": "MOG", "to": "Amodei", "after": "也是有一", "source": "review", "note": "tier1b: Dario Amodei"}
+{"start": 945.45, "pos": 28, "before": "候那個尬", "from": "催", "to": "吹", "after": "的成分就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文[924.69]已用「尬催」但語意應為「尬吹」（吹捧之意），對照聽寫亦為「尬吹」。"}
+{"start": 945.45, "pos": 46, "before": "佈的一個", "from": "信講", "to": "新聞", "after": "說，我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "信講→新聞合理推測"}
 {"start": 984.09, "pos": 32, "before": "那或像是", "from": "Cloudstrike", "to": "CrowdStrike", "after": "，他們都", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudstrike→CrowdStrike"}
 {"start": 984.09, "pos": 18, "before": "啊，或是", "from": "Payanteer", "to": "Palantir", "after": "，那或像", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloudstrike→CrowdStrike; Payanteer→Palantir"}
+{"start": 1124.49, "pos": 18, "before": "裝，什麼", "from": "M-Cores", "to": "CoWoS", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語音「m core」實為 CoWoS（台積電先進封裝技術），Breeze 聽成 m core speed，現行稿誤記為 M-Cores。上下文談論 TSM 與後"}
 {"start": 1239.39, "pos": 1, "before": "像", "from": "Enthropic", "to": "Anthropic", "after": "這樣的一", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1308.63, "pos": 10, "before": "偏向像是", "from": "春", "to": "村", "after": "田啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 1310.97, "pos": 3, "before": "或像是", "from": "Samson", "to": "Samsung", "after": ",", "source": "review", "note": "tier1b: Samsung Electro-Mechanics"}
+{"start": 1311.71, "pos": 4, "before": "或像是三", "from": "口", "to": "氟", "after": "所做出來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Samco非公司名，應為三氟"}
 {"start": 1383.51, "pos": 10, "before": "持續的在", "from": "彈", "to": "鉭", "after": "電容上面", "source": "qwen:qwen/qwen3.8-27b", "note": "彈電→鉭電"}
 {"start": 1655.65, "pos": 5, "before": "一位茫茫", "from": "骨骸", "to": "股海", "after": "老韭菜，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1664.49, "pos": 0, "before": "", "from": "內", "to": "捏", "after": "軟陣線聯", "source": "git:d43172a"}
@@ -23,6 +32,7 @@
 {"start": 1727.93, "pos": 5, "before": "以他們說", "from": "愛大愛", "to": "癌大癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1736.89, "pos": 7, "before": "是開頭寫", "from": "骨骸", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 1792.23, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大曾經說", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1818.27, "pos": 20, "before": "這個就是", "from": "現行", "to": "線型", "after": "很好，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「線型」指股票走勢形態（全部長在右上角），非「現行」。對照聽寫亦為「線型很好」。"}
 {"start": 1821.41, "pos": 5, "before": "你看一下", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1822.17, "pos": 3, "before": "看一下", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1866.77, "pos": 8, "before": "去看一些", "from": "Flex", "to": "Threads", "after": "的少年股", "source": "review", "note": "tier1b: Threads"}
@@ -32,6 +42,8 @@
 {"start": 2298.64, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大唸到都", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2305.26, "pos": 5, "before": "這邊想接", "from": "挨", "to": "癌", "after": "大金口祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2360.57, "pos": 2, "before": "嗨，", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2578.76, "pos": 7, "before": "不知道，", "from": "", "to": "你慢慢想去追一個女生追不到，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有完整比喻句「你慢慢想去追一個女生追不到」，現行逐字稿明顯漏句。"}
+{"start": 2584.46, "pos": 0, "before": "", "from": "所以我", "to": "就", "after": "一直來，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「就一直來」，現行逐字稿誤加「所以」。"}
 {"start": 2870.7, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2871.12, "pos": 7, "before": "友小陳是", "from": "愛", "to": "癌", "after": "大的忠實", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2873.2, "pos": 3, "before": "只要是", "from": "愛", "to": "癌", "after": "大在節目", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -1,6 +1,10 @@
 {"start": 30.08, "pos": 11, "before": "素分子小", "from": "1", "to": "二", "after": "分之1，", "source": "git:a4277a0"}
 {"start": 30.08, "pos": 14, "before": "小二分之", "from": "1", "to": "一", "after": "，好吸收", "source": "git:a4277a0"}
+{"start": 125.76, "pos": 2, "before": "就跟", "from": "她", "to": "我", "after": "講說我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文：老婆半夜叫孟恭起床，所以是「跟我講說」而非「跟她講說」。對照聽寫亦為「就跟我講說我們等一下立刻把她送去急診」。"}
+{"start": 125.76, "pos": 7, "before": "講說我們", "from": "要", "to": "等一下", "after": "立刻把她", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文：老婆半夜叫孟恭起床，所以是「跟我講說」而非「跟她講說」。對照聽寫亦為「就跟我講說我們等一下立刻把她送去急診」。"}
 {"start": 236.83, "pos": 4, "before": "在In ", "from": "Rambles", "to": "Rainbows", "after": "這張專輯", "source": "qwen:qwen/qwen3.8-27b", "note": "Rambles→Rainbows"}
+{"start": 550.0, "pos": 13, "before": "在市場上", "from": "", "to": "很強勢的核心之一", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「很強勢的核心之一」，現行逐字稿明顯漏句。"}
+{"start": 555.5, "pos": 2, "before": "這個", "from": "DRAMD", "to": "DRAM", "after": "的表現也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「DRAMD」為誤聽，應為「DRAM」。"}
 {"start": 629.74, "pos": 2, "before": "那以", "from": "去年", "to": "群聯", "after": "來講，", "source": "git:a4277a0"}
 {"start": 632.7, "pos": 10, "before": "那個8月", "from": "字節", "to": "自結", "after": "開得非常", "source": "git:a4277a0"}
 {"start": 675.36, "pos": 4, "before": "所以他的", "from": "CP", "to": "CB", "after": "定價應該", "source": "llm:qwen/qwen3.8-27b", "note": "CP定價→CB定價 (term)"}
@@ -60,6 +64,7 @@
 {"start": 2524.13, "pos": 3, "before": "應該是", "from": "志", "to": "智", "after": "邦，", "source": "qwen:qwen/qwen3.8-27b", "note": "志邦→智邦"}
 {"start": 2546.73, "pos": 1, "before": "祝", "from": "古來", "to": "股癌", "after": "聽眾們平", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2658.5, "pos": 5, "before": "0月3號", "from": "失", "to": "這", "after": "日，", "source": "git:a4277a0"}
+{"start": 2716.4, "pos": 2, "before": "果然", "from": "先", "to": "是", "after": "孟恭去給", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「果然是孟公」，現行逐字稿漏了「是」字。"}
 {"start": 2745.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號騙人生", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2905.52, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2913.88, "pos": 0, "before": "", "from": "金", "to": "晶", "after": "華酒店老", "source": "qwen:qwen/qwen3.8-27b", "note": "金華→晶華"}
@@ -68,6 +73,8 @@
 {"start": 3031.97, "pos": 4, "before": "可是我想", "from": "呂蘇葉", "to": "旅宿業", "after": "的一些工", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}
 {"start": 3055.89, "pos": 4, "before": "那搞不好", "from": "呂蘇葉", "to": "旅宿業", "after": "會有另外", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}
 {"start": 3097.47, "pos": 2, "before": "所以", "from": "呂蘇葉", "to": "旅宿業", "after": "是一個，", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}
+{"start": 3107.37, "pos": 3, "before": "你自己", "from": "", "to": "下", "after": "去做就不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽的「下去…就知道」"}
+{"start": 3107.37, "pos": 7, "before": "下去做就", "from": "", "to": "知道", "after": "不是這麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽的「下去…就知道」"}
 {"start": 3116.35, "pos": 7, "before": "你說你對", "from": "呂蘇葉", "to": "旅宿業", "after": "有熱情，", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}
 {"start": 3138.53, "pos": 8, "before": "是一般的", "from": "呂蘇", "to": "旅宿", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿"}
 {"start": 3145.07, "pos": 4, "before": "那些什麼", "from": "呂蘇葉", "to": "旅宿業", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "呂蘇→旅宿; 呂蘇葉→旅宿業"}

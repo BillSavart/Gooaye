@@ -1,3 +1,4 @@
+{"start": 21.6, "pos": 0, "before": "", "from": "費用", "to": "背後", "after": "就是透過", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「費用」語意不通，對照聽寫為「背後」，指機器人背後由 AWS 服務支撐，符合上下文。"}
 {"start": 54.68, "pos": 9, "before": "、廣達、", "from": "音", "to": "英", "after": "業達、微", "source": "git:a4277a0"}
 {"start": 54.68, "pos": 13, "before": "英業達、", "from": "微影", "to": "緯穎", "after": "、智邦、", "source": "git:a4277a0"}
 {"start": 54.68, "pos": 19, "before": "、智邦、", "from": "加斯", "to": "佳世", "after": "達等高層", "source": "git:a4277a0"}
@@ -17,6 +18,7 @@
 {"start": 582.26, "pos": 0, "before": "", "from": "新", "to": "興", "after": "櫃谷的一", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 633.58, "pos": 7, "before": "一個什麼", "from": "sell it man,", "to": "Sell in May and", "after": "", "source": "git:a4277a0"}
 {"start": 691.76, "pos": 9, "before": "那個仙人", "from": "植入", "to": "指路", "after": "那個角會", "source": "git:a4277a0"}
+{"start": 1008.57, "pos": 12, "before": "待他們的", "from": "Robe Taxi", "to": "Robotaxi", "after": "在市場上", "source": "dual_asr:breeze25+qwen4+pass2", "note": "應為Robotaxi非Road Taxi"}
 {"start": 1190.06, "pos": 8, "before": "致會有些", "from": "deep", "to": "dip", "after": "的產生，", "source": "git:a4277a0"}
 {"start": 1282.54, "pos": 3, "before": "它在功", "from": "力", "to": "率", "after": "半導體，", "source": "git:a4277a0"}
 {"start": 1283.86, "pos": 0, "before": "", "from": "持有", "to": "車用", "after": "零組件這", "source": "git:a4277a0"}
@@ -34,6 +36,8 @@
 {"start": 1755.15, "pos": 16, "before": "直聽您提", "from": "回答", "to": "輝達", "after": "，", "source": "git:a4277a0"}
 {"start": 1766.15, "pos": 8, "before": "對於後續", "from": "回答", "to": "輝達", "after": "操作有什", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1830.27, "pos": 3, "before": "他就是", "from": "隻", "to": "只", "after": "會是一個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1855.41, "pos": 4, "before": "我覺得我", "from": "家", "to": "現在", "after": "資金有更", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我家資金」語意不通，對照聽寫為「我現在資金」，符合上下文語意。"}
+{"start": 1880.65, "pos": 16, "before": "識相戀過", "from": "後", "to": "程", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「相識相戀過程」，語意上問的是認識到交往的過程，「過後」不合理。"}
 {"start": 2146.4, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2163.66, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大我來懺", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2177.42, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大覺得呢", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -53,3 +57,4 @@
 {"start": 2563.14, "pos": 6, "before": "來也有送", "from": "投影", "to": "托嬰", "after": "中心，", "source": "git:a4277a0"}
 {"start": 2599.38, "pos": 4, "before": "他想聽到", "from": "猛公", "to": "孟恭", "after": "的祝福，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2643.4, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
+{"start": 2701.45, "pos": 0, "before": "", "from": "", "to": "我們覺得韓國的Shake ", "after": "Shak", "source": "dual_asr:breeze25+qwen4+pass2", "note": "ASR漏聽「shake」及中間片段「我們覺得韓國的」，對照聽寫可確認完整語句。"}

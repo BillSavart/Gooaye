@@ -1,7 +1,10 @@
 {"start": 41.26, "pos": 12, "before": "應乾眼症", "from": "陣", "to": "症", "after": "頭的保健", "source": "git:a4277a0"}
 {"start": 67.2, "pos": 38, "before": "rb輸入", "from": "古來", "to": "股癌", "after": "限定優惠", "source": "git:a4277a0"}
 {"start": 194.22, "pos": 12, "before": "很多這個", "from": "租金", "to": "族群", "after": "之間衝浪", "source": "llm:qwen/qwen3.8-27b", "note": "租金→族群 (term)"}
+{"start": 214.42, "pos": 5, "before": "我的狗狗", "from": "秋孔", "to": " Choco ", "after": "呢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出主持人寵物狗名字為 Choco，「秋孔」為語音辨識誤聽。"}
 {"start": 289.16, "pos": 9, "before": "天我會變", "from": "假字", "to": "甲仔", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "變假字→變甲仔 (term)"}
+{"start": 308.5, "pos": 0, "before": "", "from": "人家", "to": "很像", "after": "是妹子，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為老婆幫準備女性化錢包，「很像是妹子」語意合理；「人家是妹子」不合邏輯。"}
+{"start": 508.06, "pos": 9, "before": "的一個養", "from": "生", "to": "分", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「養生」為同音誤聽，上下文語意及對照聽寫均指向「養分」。"}
 {"start": 539.48, "pos": 10, "before": "做一些小", "from": "規骨", "to": "鬼股", "after": "，", "source": "git:a4277a0"}
 {"start": 540.9, "pos": 2, "before": "那小", "from": "規骨", "to": "鬼股", "after": "從202", "source": "git:a4277a0"}
 {"start": 695.66, "pos": 3, "before": "一些三", "from": "大", "to": "代", "after": "半導體，", "source": "git:a4277a0"}
@@ -9,6 +12,7 @@
 {"start": 833.34, "pos": 0, "before": "", "from": "揮打", "to": "輝達", "after": "還是早就", "source": "git:a4277a0"}
 {"start": 937.22, "pos": 11, "before": "陽能多晶", "from": "系", "to": "矽", "after": "，", "source": "git:a4277a0"}
 {"start": 960.15, "pos": 11, "before": "完成一個", "from": "邪害", "to": "血海", "after": "，", "source": "git:a4277a0"}
+{"start": 1114.05, "pos": 13, "before": "這個成熟", "from": "市場", "to": "晶圓代工", "after": "就賺很多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前後文均在討論「成熟製程晶圓代工」，對照聽寫亦為「成熟晶圓代工」，現行逐字稿誤將「晶圓代工」聽為「市場」。"}
 {"start": 1240.93, "pos": 2, "before": "像是", "from": "Sitcom", "to": "Silicon", "after": " Car", "source": "git:a4277a0"}
 {"start": 1246.17, "pos": 5, "before": "些這種化", "from": "學", "to": "合", "after": "物半導體", "source": "git:a4277a0"}
 {"start": 1424.35, "pos": 4, "before": "像是你的", "from": "廚師", "to": "除濕", "after": "機，", "source": "git:a4277a0"}
@@ -28,6 +32,8 @@
 {"start": 2348.27, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大不藏，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2354.43, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大能夠祝", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2358.75, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2436.93, "pos": 0, "before": "", "from": "6", "to": "12", "after": "月26號", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「12月26號」且漏唸了「希望老公可以收到古萊的生日祝福」一句。"}
+{"start": 2436.93, "pos": 13, "before": "的生日，", "from": "", "to": "希望老公可以收到古萊的生日祝福，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「12月26號」且漏唸了「希望老公可以收到古萊的生日祝福」一句。"}
 {"start": 2469.71, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2481.13, "pos": 3, "before": "也祝福", "from": "愛", "to": "癌", "after": "大安一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2791.73, "pos": 3, "before": "然後蹦", "from": "板", "to": "闆", "after": "是拿一個", "source": "git:a4277a0"}

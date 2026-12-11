@@ -1,11 +1,18 @@
 {"start": 0.12, "pos": 4, "before": "歡迎收聽", "from": "谷", "to": "股", "after": "癌：我是", "source": "qwen:qwen/qwen3.8-27b", "note": "谷癌→股癌"}
 {"start": 10.14, "pos": 35, "before": "的資料、", "from": "賬", "to": "帳", "after": "號密碼甚", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 32.78, "pos": 27, "before": "容或是登", "from": "陸", "to": "入", "after": "特定網站", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已用「登入雲端」此處同義，Breeze 亦為「登入」；「登陸」為聽錯。"}
+{"start": 38.4, "pos": 13, "before": "資訊欄連", "from": "接", "to": "結", "after": "Nord", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 為「連結」，語意上指 URL 連結，非動作「連接」。"}
+{"start": 38.4, "pos": 42, "before": "，或在結", "from": "賬", "to": "帳", "after": "的時候輸", "source": "dual_asr:breeze25+qwen4+pass2", "note": "繁體中文慣用「結帳」，Breeze 亦為「結帳」。"}
 {"start": 63.66, "pos": 15, "before": "昨天晚上", "from": "沒鼓", "to": "美股", "after": "撈賽嘛。", "source": "qwen:qwen/qwen3.8-27b", "note": "沒鼓→美股"}
 {"start": 137.68, "pos": 19, "before": "闆，像是", "from": "澤澤", "to": "嘖嘖", "after": "的徐震，", "source": "git:d43172a"}
 {"start": 590.02, "pos": 14, "before": "我們可是", "from": "始終的", "to": "使盡", "after": "渾身結束", "source": "llm:qwen/qwen3.8-27b", "note": "始終的渾身結束→使盡渾身解數 (term)"}
 {"start": 590.02, "pos": 18, "before": "使盡渾身", "from": "結束", "to": "解數", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "始終的渾身結束→使盡渾身解數 (term)"}
 {"start": 756.1, "pos": 13, "before": "在一些網", "from": "絡", "to": "路", "after": "論壇有人", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 835.48, "pos": 26, "before": "以去看說", "from": "臺紙", "to": "台指", "after": "液盤的位", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
+{"start": 853.36, "pos": 0, "before": "", "from": "所以說台灣人是怎麼去做反應嘛。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "與[850.38]句尾重複，對照聽寫無此句，屬幻覺殘留。"}
+{"start": 853.56, "pos": 0, "before": "", "from": "因為據", "to": "所以舉例", "after": "來說你可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「所以舉例來說」，語意銜接前文假設情境更合理。"}
+{"start": 920.02, "pos": 12, "before": "記憶體有", "from": "疊", "to": "跌，可是也沒有殺的，像這麼樣的一個誇張。", "after": "，可是也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "疊→跌、沙→殺"}
+{"start": 920.02, "pos": 38, "before": "是也沒有", "from": "沙", "to": "殺", "after": "的，像這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「沙」為同音誤字，語意為殺跌。"}
 {"start": 923.78, "pos": 17, "before": "電或者說", "from": "臺子", "to": "台指", "after": "的位置，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 958.54, "pos": 4, "before": "或者說是", "from": "臺子旗", "to": "台指期", "after": "的這個開", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1222.02, "pos": 13, "before": "那時候的", "from": "偽", "to": "緯", "after": "創，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -13,8 +20,10 @@
 {"start": 1325.3, "pos": 4, "before": "然後像是", "from": "Estella", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Estella→Astera"}
 {"start": 1332.74, "pos": 2, "before": "像是", "from": "Estella", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Estella→Astera"}
 {"start": 1335.48, "pos": 4, "before": "就是他的", "from": "Scopio", "to": "Scorpio", "after": "的交換機", "source": "qwen:qwen/qwen3.8-27b", "note": "Scopio→Scorpio"}
+{"start": 1439.92, "pos": 1, "before": "像", "from": "extralab", "to": "Astera Labs", "after": "這次的解", "source": "dual_asr:breeze25+qwen4+pass2", "note": "本集報告提及標的為 Astera Labs (ALAB)，後文 [1449.98] 已正確寫出 Astera Labs，此處 extralab 為語音辨識誤聽。"}
 {"start": 1449.98, "pos": 0, "before": "", "from": "extralabs", "to": "Astera Labs", "after": "的一個交", "source": "qwen:qwen/qwen3.8-27b", "note": "extralabs→Astera Labs"}
 {"start": 1572.82, "pos": 4, "before": "然後那個", "from": "Raw14", "to": "Rule of 40", "after": ",", "source": "git:d43172a"}
+{"start": 1632.64, "pos": 9, "before": "再回頭看", "from": "一半", "to": "就發現說", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一半」為誤聽，對照聽寫還原為「就發現說」，語意為「回頭看就發現說根本就是小事」。"}
 {"start": 1691.62, "pos": 11, "before": "低一些網", "from": "絡", "to": "路", "after": "極端言論", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1696.38, "pos": 3, "before": "還好網", "from": "絡", "to": "路", "after": "上是一個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1743.46, "pos": 4, "before": "你敢在網", "from": "絡", "to": "路", "after": "上去嗆這", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -37,11 +46,13 @@
 {"start": 2411.03, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2413.77, "pos": 6, "before": "能夠跟著", "from": "艾", "to": "癌", "after": "大的腳步", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2415.67, "pos": 2, "before": "想請", "from": "艾", "to": "癌", "after": "大用性感", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2423.85, "pos": 3, "before": "我稍微", "from": "經營", "to": "建議", "after": "一下大家", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「經營」語意不通；對照聽寫為「建議」，且上下文為請求不要留奇怪語音，語意完全吻合。"}
 {"start": 2445.37, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大對於記", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2454.59, "pos": 2, "before": "想問", "from": "艾", "to": "癌", "after": "大太弱流", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2462.31, "pos": 5, "before": "最後祝福", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2512.61, "pos": 11, "before": "媒體所報", "from": "道", "to": "導", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2532.97, "pos": 6, "before": "都在找尋", "from": "惡工", "to": "二供", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供; 惡工，→二供，"}
+{"start": 2729.89, "pos": 2, "before": "如果", "from": "覺得", "to": "舉例來", "after": "說老婆是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「覺得說」與上下文語意不符，對照聽寫明確為「舉例來說」，此處是在舉例說明數字差距。"}
 {"start": 2751.69, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "感謝記，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2752.89, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "午安，", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2756.01, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "有機會可", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}

@@ -7,6 +7,8 @@
 {"start": 934.16, "pos": 7, "before": "一個就是", "from": "Mark and Jason", "to": "Marc Andreessen", "after": "的一個訪", "source": "llm:qwen/qwen3.8-27b", "note": "Mark and Jason→Marc Andreessen (proper_noun)"}
 {"start": 989.74, "pos": 5, "before": "像說像是", "from": "波仙部", "to": "玻纖布", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙部→玻纖布"}
 {"start": 992.5, "pos": 2, "before": "那你", "from": "波仙部", "to": "玻纖布", "after": "跟石英部", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙部→玻纖布"}
+{"start": 1170.18, "pos": 12, "before": "期價外的", "from": "Core", "to": "Call", "after": " Opt", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語音為 call option（買權），Whisper 誤聽為 Core Option。對照聽寫明確標註 call option，且上下文討論選擇權履約價，完全"}
+{"start": 1173.42, "pos": 0, "before": "", "from": "Core", "to": "Call", "after": " Opt", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，第二次出現的 Core Option 亦為 Call Option 之誤聽。"}
 {"start": 1241.94, "pos": 0, "before": "", "from": "波", "to": "玻", "after": "纖布啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
 {"start": 1242.84, "pos": 4, "before": "或是一些", "from": "Cube", "to": "Q布", "after": ",", "source": "git:a4277a0"}
 {"start": 1243.94, "pos": 2, "before": "就是", "from": "拾音", "to": "石英", "after": "布，", "source": "git:a4277a0"}
@@ -23,7 +25,11 @@
 {"start": 2005.16, "pos": 7, "before": "覺得要回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 2005.92, "pos": 11, "before": "都不會回", "from": "答", "to": "檔", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
 {"start": 2044.0, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大祝全家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2125.64, "pos": 0, "before": "", "from": "要不", "to": "因為我們", "after": "講說會講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「因為我們講說」，現行漏聽。"}
+{"start": 2205.26, "pos": 0, "before": "", "from": "", "to": "我們祝她6月29號生日快樂，也", "after": "希望他老", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「我們祝她6月29號生日快樂」及「8月29號可以生日快樂」，現行稿漏聽前半句且缺「可以」。"}
+{"start": 2205.26, "pos": 25, "before": "月29號", "from": "", "to": "可以", "after": "生日快樂", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「我們祝她6月29號生日快樂」及「8月29號可以生日快樂」，現行稿漏聽前半句且缺「可以」。"}
 {"start": 2213.08, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida您→癌大您; Aida您好→癌大您好"}
+{"start": 2249.96, "pos": 6, "before": "穩定的賣", "from": "乾", "to": "肝", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「賣乾」為誤聽，語意及對照聽寫均指向「賣肝」（醫師輪班賣肝之意）"}
 {"start": 2387.26, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2438.52, "pos": 3, "before": "也希望", "from": "AIDA", "to": "癌大", "after": "給妹妹一", "source": "qwen:qwen/qwen3.8-27b", "note": "希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2440.32, "pos": 5, "before": "時也祝福", "from": "AIDA", "to": "癌大", "after": "以及家人", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
@@ -34,3 +40,4 @@
 {"start": 2668.61, "pos": 4, "before": "五星推推", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2682.31, "pos": 3, "before": "想問說", "from": "挨", "to": "癌", "after": "大是為什", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2883.51, "pos": 4, "before": "或是說他", "from": "Astrobar", "to": "Astro Bot", "after": "這一關，", "source": "git:a4277a0"}
+{"start": 2965.01, "pos": 5, "before": "就怪你媽", "from": "媽", "to": "還不是", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文語意為「小朋友有不如意就怪你媽，還不是因為你要抱孫」，對照聽寫與前後文一致。"}

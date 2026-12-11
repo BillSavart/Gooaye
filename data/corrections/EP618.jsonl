@@ -3,14 +3,21 @@
 {"start": 32.77, "pos": 18, "before": "台灣看網", "from": "絡", "to": "路", "after": "熟悉的內", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 38.35, "pos": 26, "before": "com/", "from": ".gooay1", "to": "gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1，或→gooaye，或"}
 {"start": 38.35, "pos": 45, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 38.35, "pos": 11, "before": "們的資訊", "from": "鏈", "to": "欄", "after": "連接no", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「資訊欄」，指連結欄位，語意更精確。"}
+{"start": 45.41, "pos": 3, "before": "就能夠", "from": "想", "to": "享有", "after": "獨家優惠", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「想」明顯聽錯，對照聽寫為「享有」，語意完全吻合。"}
 {"start": 63.27, "pos": 17, "before": "會是看了", "from": "Manskin", "to": "Måneskin", "after": "的新加坡", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
+{"start": 369.64, "pos": 3, "before": "不知道", "from": "大夥們", "to": "有沒有", "after": "那種指縫", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大夥們」明顯為語音辨識誤聽，對照聽寫與前後文（後句「你明明就知道說拉掉可能會痛嘛」）均指向「有沒有」。"}
 {"start": 704.25, "pos": 8, "before": "情就是把", "from": "柏", "to": "博", "after": "通的財報", "source": "qwen:qwen/qwen3.8-27b", "note": "柏通→博通"}
 {"start": 724.03, "pos": 7, "before": "說會不會", "from": "柏", "to": "博", "after": "通他講了", "source": "qwen:qwen/qwen3.8-27b", "note": "柏通→博通"}
+{"start": 774.63, "pos": 0, "before": "", "from": "leet", "to": "lead", "after": " tim", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「leet time」為「lead time」（交付前置時間）的語音誤聽，對照聽寫與上下文均確認原詞為 lead time。"}
+{"start": 819.45, "pos": 2, "before": "然後", "from": "絕對", "to": "舉例", "after": "來說像O", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「舉例來說」，上下文語意為舉例說明 OpenAI ASIC 時程，「絕對來說」明顯誤聽；同時修正 Asic→ASIC（詞彙提示標準寫法）。"}
+{"start": 819.45, "pos": 14, "before": "nAI的", "from": "Asic", "to": "ASIC", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「舉例來說」，上下文語意為舉例說明 OpenAI ASIC 時程，「絕對來說」明顯誤聽；同時修正 Asic→ASIC（詞彙提示標準寫法）。"}
 {"start": 849.17, "pos": 12, "before": "應該就是", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 892.97, "pos": 3, "before": "那這個", "from": "Enthropic", "to": "Anthropic", "after": "去作為G", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 902.55, "pos": 8, "before": "搭配像是", "from": "FleaStack", "to": "Fluidstack", "after": "這樣的一", "source": "llm:qwen/qwen3.8-27b", "note": "FleaStack→Fluidstack (company)"}
 {"start": 905.79, "pos": 8, "before": "是直接用", "from": "Horax", "to": "Whole Rack", "after": " Sol", "source": "llm:qwen/qwen3.8-27b", "note": "Horax→Whole Rack (term)"}
 {"start": 909.37, "pos": 7, "before": "晶片去給", "from": "Enthropic", "to": "Anthropic", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
+{"start": 940.33, "pos": 2, "before": "於是", "from": "FleaStack", "to": "Fluid Stack", "after": "就是我們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為\"fluid stack\"，上下文討論AI基礎設施供貨架構，FleaStack非已知專有名詞。"}
 {"start": 952.25, "pos": 5, "before": "後去賣給", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 960.85, "pos": 5, "before": "是把整個", "from": "Horax", "to": "Whole Rack", "after": " Sol", "source": "llm:qwen/qwen3.8-27b", "note": "Horax→Whole Rack (term)"}
 {"start": 1020.99, "pos": 2, "before": "就是", "from": "偽", "to": "緯", "after": "創的毛利", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -21,6 +28,7 @@
 {"start": 1186.91, "pos": 10, "before": "再去重回", "from": "普", "to": "博", "after": "通的懷抱", "source": "qwen:qwen/qwen3.8-27b", "note": "普通→博通"}
 {"start": 1210.69, "pos": 12, "before": "瞭解就是", "from": "Huck", "to": "Hock", "after": "為什麼可", "source": "qwen:qwen/qwen3.8-27b", "note": "是Huck→是Hock"}
 {"start": 1229.29, "pos": 14, "before": "nd他在", "from": "COWAS", "to": "CoWoS", "after": "的這個投", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的; 在COWAS→在CoWoS"}
+{"start": 1229.29, "pos": 2, "before": "因為", "from": "Blockhound", "to": "Broadcom", "after": "他在Co", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論CoWoS投片與MTK比較，對照聽寫為Broadcom，Blockhound為誤聽。"}
 {"start": 1248.65, "pos": 2, "before": "當然", "from": "普", "to": "博", "after": "通的這個", "source": "qwen:qwen/qwen3.8-27b", "note": "普通→博通"}
 {"start": 1339.56, "pos": 9, "before": "這個矽光", "from": "紙", "to": "子", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "矽光紙→矽光子"}
 {"start": 1349.68, "pos": 2, "before": "矽光", "from": "紙", "to": "子", "after": "的時候，", "source": "qwen:qwen/qwen3.8-27b", "note": "矽光紙→矽光子"}
@@ -30,6 +38,9 @@
 {"start": 1557.08, "pos": 2, "before": "你是", "from": "細", "to": "矽", "after": "光子業者", "source": "qwen:qwen/qwen3.8-27b", "note": "細光子→矽光子"}
 {"start": 1558.06, "pos": 4, "before": "然後你講", "from": "細", "to": "矽", "after": "光子大家", "source": "qwen:qwen/qwen3.8-27b", "note": "細光子→矽光子"}
 {"start": 1630.0, "pos": 4, "before": "奉勸各位", "from": "猛攻", "to": "孟恭", "after": "寶貝們，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 1645.12, "pos": 1, "before": "不", "from": "懂", "to": "是我", "after": "現在已經", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不懂」語意不通，對照聽寫為「不是」，且上下文「不是我現在已經誇不出來」語意合理。"}
+{"start": 1654.44, "pos": 0, "before": "", "from": "這", "to": "就", "after": "是喉嚨沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這是」應為「就是」，對照聽寫一致；句尾「的」應為「了」。"}
+{"start": 1654.44, "pos": 8, "before": "沒有聲音", "from": "的", "to": "了", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這是」應為「就是」，對照聽寫一致；句尾「的」應為「了」。"}
 {"start": 1717.4, "pos": 3, "before": "感覺被", "from": "猛公", "to": "孟恭", "after": "罵了，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 1719.04, "pos": 1, "before": "那", "from": "猛公", "to": "孟恭", "after": "你好像飛", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 1791.41, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大再不選", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -38,10 +49,12 @@
 {"start": 1872.87, "pos": 1, "before": "以", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1990.17, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號認真好", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1995.27, "pos": 11, "before": "冊好幾個", "from": "賬", "to": "帳", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2224.84, "pos": 4, "before": "然後老婆", "from": "就跟你", "to": "在那邊", "after": "講說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「老婆在那邊講說」，語意更合理。"}
 {"start": 2299.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大讚贊贊", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2303.22, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2312.66, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大也可以", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2525.32, "pos": 1, "before": "聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
+{"start": 2677.96, "pos": 1, "before": "我", "from": "阿翁", "to": "老公", "after": "最近去日", "source": "dual_asr:breeze25+qwen4+pass2", "note": "阿翁→老公同音誤聽"}
 {"start": 2716.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2956.53, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股也從2", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 3008.95, "pos": 7, "before": "進去指數", "from": "里", "to": "裡", "after": "面，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

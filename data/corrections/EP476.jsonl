@@ -3,10 +3,16 @@
 {"start": 40.36, "pos": 13, "before": "策，五倍", "from": "漁遊", "to": "魚油", "after": "，火星生", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 170.68, "pos": 9, "before": "表說你的", "from": "封", "to": "風", "after": "控能力極", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 170.68, "pos": 26, "before": "上沒有在", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 265.51, "pos": 4, "before": "你們可能", "from": "最後面也", "to": "就被", "after": "逼到一定", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你們可能就被逼到」，現行稿「最後面也」語意不通順且與上下文不符。"}
+{"start": 294.41, "pos": 0, "before": "", "from": "一", "to": "後面有", "after": "個大卡車", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「攆」為誤聽，原音為「輾」（壓過）；且對照聽寫顯示此處應為「後面有個大卡車」而非「一個大卡車」。"}
+{"start": 294.41, "pos": 9, "before": "卡車把你", "from": "攆", "to": "輾", "after": "過去之類", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「攆」為誤聽，原音為「輾」（壓過）；且對照聽寫顯示此處應為「後面有個大卡車」而非「一個大卡車」。"}
 {"start": 330.05, "pos": 5, "before": "訊指數跟", "from": "臺子", "to": "台指", "after": "期是已經", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 433.29, "pos": 4, "before": "所以他佔", "from": "臺子旗", "to": "台指期", "after": "跟整體市", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
+{"start": 441.03, "pos": 2, "before": "可是", "from": "一這樣", "to": "實際上你", "after": "去看一下", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「可是一」為「可是實際上」的語音誤聽，對照聽寫明確顯示原音。"}
+{"start": 441.03, "pos": 12, "before": "一下各國", "from": "", "to": "的", "after": "槓桿ET", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「可是一」為「可是實際上」的語音誤聽，對照聽寫明確顯示原音。"}
 {"start": 507.92, "pos": 5, "before": "後一個是", "from": "Ascensure", "to": "Accenture", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Ascensure→Accenture"}
 {"start": 511.36, "pos": 8, "before": "ple跟", "from": "Ascensure", "to": "Accenture", "after": "下去的話", "source": "qwen:qwen/qwen3.8-27b", "note": "Ascensure→Accenture"}
+{"start": 876.1, "pos": 18, "before": "東西去算", "from": "4PR", "to": "for PR", "after": "的話，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「4PR」為語音辨識錯誤，原文為英文片語 for PR（即 peer ratio），對照聽寫清楚標出 for pr。"}
 {"start": 1034.76, "pos": 15, "before": "AMD的", "from": "Epic", "to": "EPYC", "after": "比，", "source": "qwen:qwen/qwen3.8-27b", "note": "Epic→EPYC"}
 {"start": 1391.42, "pos": 7, "before": "會就是說", "from": "COWAS-S", "to": "CoWoS-S", "after": "會開始大", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1407.72, "pos": 2, "before": "轉向", "from": "OBRA", "to": "Oberon", "after": ",", "source": "git:bc19257"}

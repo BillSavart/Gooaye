@@ -1,20 +1,27 @@
 {"start": 39.8, "pos": 11, "before": "天必玩的", "from": "Astrobar", "to": "Astro Bot", "after": "宇宙機器", "source": "qwen:qwen/qwen3.8-27b", "note": "Astrobar→Astro Bot"}
+{"start": 703.16, "pos": 6, "before": "對於一些", "from": "經營", "to": "晶圓", "after": "代工廠", "source": "dual_asr:breeze25+qwen4+pass2", "note": "經營→晶圓明確誤聽"}
 {"start": 705.32, "pos": 7, "before": "SMC的", "from": "F-SPA", "to": "Fab 18", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "F-SPA→Fab 18 (company)"}
 {"start": 1304.47, "pos": 3, "before": "我就是", "from": "隻", "to": "只", "after": "講我們的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1439.01, "pos": 5, "before": "一些什麼", "from": "兵", "to": "丙", "after": "種的資金", "source": "qwen:qwen/qwen3.8-27b", "note": "兵種→丙種"}
+{"start": 1576.09, "pos": 2, "before": "這些", "from": "銷賽", "to": " sell side ", "after": "分析師的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「銷賽」是「sell side」的中文誤聽，上下文為券商分析師目標價，對照聽寫明確標註 sell side。"}
+{"start": 1653.73, "pos": 0, "before": "", "from": "我下次", "to": "現在是", "after": "上漲", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我下次」與上下文語意不通，對照聽寫及前後文（早期只能趨勢趨勢→現在是上漲一定有理由→就跟著買）確認原音為「現在是」。"}
 {"start": 1678.34, "pos": 6, "before": "的為這個", "from": "confluence", "to": "Confluent", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "confluence→Confluent"}
 {"start": 1708.92, "pos": 7, "before": "人他就是", "from": "隻", "to": "只", "after": "會看場所", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1725.42, "pos": 5, "before": "直播看到", "from": "古來", "to": "股癌", "after": "來鬥內", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 1774.13, "pos": 5, "before": "後我就先", "from": "鬥內", "to": "donate ", "after": "50個會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鬥內」為英文 donate 的誤聽，後文[1778.65]「鬥完之後」亦為同一詞。"}
 {"start": 1802.11, "pos": 1, "before": "來", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1802.45, "pos": 6, "before": "我本名的", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1820.11, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1921.59, "pos": 2, "before": "一些", "from": "CPU", "to": "CPO", "after": "的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 2091.24, "pos": 8, "before": "會一起聽", "from": "古來", "to": "股癌", "after": "的老公R", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2261.36, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2374.66, "pos": 4, "before": "我愛你老", "from": "娜", "to": "大", "after": "的巨棒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「老娜」明顯為「老大」之誤聽，對照聽寫一致。"}
 {"start": 2383.1, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2391.92, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2411.6, "pos": 0, "before": "", "from": "把", "to": "幫", "after": "我問先生", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「幫我問先生」，語意上「幫我問先生到底想要去做什麼事情」才通順。"}
 {"start": 2503.9, "pos": 3, "before": "他就是", "from": "隻", "to": "只", "after": "想要跟他", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2619.04, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大無私分", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2742.32, "pos": 3, "before": "就跑去", "from": "巴", "to": "八", "after": "德路上的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "巴德路確為八德路誤聽"}
 {"start": 2930.77, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": " 您好", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2937.47, "pos": 1, "before": "網", "from": "絡", "to": "路", "after": "還多多指", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2943.01, "pos": 2, "before": "感謝", "from": "Ida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

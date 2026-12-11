@@ -2,6 +2,13 @@
 {"start": 4.68, "pos": 19, "before": "行，結果", "from": "臺子", "to": "台指", "after": "期夜盤殺", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 10.7, "pos": 17, "before": "開報價，", "from": "臺子", "to": "台指", "after": "期先瘦一", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 60.46, "pos": 75, "before": "hen正", "from": "級", "to": "脊", "after": "坐墊EX", "source": "llm:qwen/qwen3.8-27b", "note": "正級→正脊 (term)"}
+{"start": 108.36, "pos": 38, "before": "什麼傢俱", "from": "市區", "to": "四驅", "after": "車什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講組裝模型玩具，應為「四驅車」（迷你四驅車），非「市區車」"}
+{"start": 117.2, "pos": 85, "before": "次去打瘦", "from": "肉診", "to": "瘦針", "after": "，那一開", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講打Ozempic減重，應為「瘦瘦針」"}
+{"start": 117.2, "pos": 200, "before": "海洋珍珠", "from": "寶", "to": "堡", "after": "加和風炸", "source": "dual_asr:breeze25+qwen4+pass2", "note": "摩斯漢堡品項為「海洋珍珠堡」，漏了「堡」字"}
+{"start": 206.8, "pos": 164, "before": "我想說這", "from": "差", "to": "三", "after": "小，於是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「三小」為常見台語髒話口語，Breeze-ASR亦辨識為「三小」，現行逐字稿「差小」為同音誤聽。"}
+{"start": 237.8, "pos": 70, "before": "，然後去", "from": "邊窗", "to": "冰箱", "after": "把盒子拿", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze-ASR明確辨識為「冰箱」，語意完全吻合（從冰箱拿盒子），現行逐字稿「邊窗」明顯聽錯。"}
+{"start": 647.24, "pos": 1, "before": "那", "from": "", "to": "這時候", "after": "他就跟人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「那這時候他就跟你講說」，現行漏了「時候」且「跟人」應為「跟你」。"}
+{"start": 647.24, "pos": 7, "before": "候他就跟", "from": "人", "to": "你", "after": "講說我可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「那這時候他就跟你講說」，現行漏了「時候」且「跟人」應為「跟你」。"}
 {"start": 922.76, "pos": 6, "before": "自己去看", "from": "春", "to": "村", "after": "田，", "source": "git:d43172a"}
 {"start": 923.74, "pos": 4, "before": "我也覺得", "from": "春", "to": "村", "after": "田很貴，", "source": "git:d43172a"}
 {"start": 924.84, "pos": 5, "before": "是如果說", "from": "春", "to": "村", "after": "田後來的", "source": "git:d43172a"}
@@ -14,8 +21,11 @@
 {"start": 1516.66, "pos": 19, "before": "rio ", "from": "Amodi", "to": "Amodei", "after": ",", "source": "git:d43172a"}
 {"start": 1563.58, "pos": 17, "before": "裡面那個", "from": "Polyhabity", "to": "Chamath Palihapitiya", "after": ",", "source": "git:d43172a"}
 {"start": 1693.26, "pos": 18, "before": "開始跑去", "from": "AGE", "to": "Edge", "after": "那邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
+{"start": 1873.71, "pos": 0, "before": "", "from": "", "to": "搞不好還會有些人要期待我回來之類的，就", "after": "我會去做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在此處有完整語句「搞不好還會有些人要期待我回來之類的就」，現行逐字稿明顯漏聽。"}
+{"start": 1903.71, "pos": 0, "before": "", "from": "他支持", "to": "它知識", "after": "最大的限", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「他支持」應為「它知識」，與後文「就是人為他的那些東西」銜接。"}
 {"start": 1952.09, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號諾亞音", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2001.9, "pos": 9, "before": "哥會喜歡", "from": "Queens Town", "to": "Queenstown", "after": "的Sky", "source": "llm:qwen/qwen3.8-27b", "note": "Queens Town→Queenstown (proper_noun)"}
+{"start": 2116.92, "pos": 4, "before": "就是以前", "from": "的Vana", "to": "Nirvana", "after": "的鼓手，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Foo Fighters 主唱 Dave Grohl 原為 Nirvana 鼓手，「Vana」為明顯誤聽。"}
 {"start": 2162.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號莫名被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2394.67, "pos": 7, "before": "開一個法", "from": "輪", "to": "人", "after": "部的戶頭", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 2396.97, "pos": 5, "before": "這樣子法", "from": "輪", "to": "人", "after": "部的戶頭", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
@@ -30,8 +40,13 @@
 {"start": 2654.98, "pos": 2, "before": "我謝", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2702.84, "pos": 3, "before": "總覺得", "from": "骨骸", "to": "股癌", "after": "像是陪我", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2707.96, "pos": 11, "before": "路上聽到", "from": "骨骸", "to": "股癌", "after": "說，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 2746.72, "pos": 11, "before": "是聽眾，", "from": "", "to": "你看到我在排隊，因為我真的", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「你看到我在排隊因為我真的」，現行逐字稿漏聽此句。"}
+{"start": 2755.52, "pos": 4, "before": "下面一位", "from": "CC Chen", "to": "CCChamp", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「CCChamp」，應為留言者名稱，現行逐字稿誤拆為 CC Chen。"}
+{"start": 2766.94, "pos": 0, "before": "", "from": "記愛就夾頭到啦，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺句，對照聽寫無對應語音內容"}
 {"start": 2806.5, "pos": 7, "before": "沒有用過", "from": "Cloud", "to": "Claude", "after": "的Fab", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
 {"start": 2812.82, "pos": 5, "before": "覺得目前", "from": "Amphibic", "to": "Anthropic", "after": "的模型真", "source": "git:d43172a"}
 {"start": 2995.9, "pos": 2, "before": "另外", "from": "茂", "to": "貿", "after": "聯KY買", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 2995.9, "pos": 8, "before": "KY買了", "from": "DataComp", "to": "Datacom", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "貿聯-KY併購標的為Datacom，對照聽寫一致。"}
+{"start": 2998.18, "pos": 13, "before": "tor和", "from": "PowerShop", "to": "Power Shelf", "after": "的產品，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "AI電源領域術語為Power Shelf，非PowerShop。"}
 {"start": 3069.46, "pos": 1, "before": "是", "from": "S2R", "to": "Astera", "after": " Lab", "source": "git:d43172a"}
 {"start": 3105.46, "pos": 3, "before": "那是在", "from": "RA的", "to": "R&D ", "after": "Proj", "source": "git:d43172a"}

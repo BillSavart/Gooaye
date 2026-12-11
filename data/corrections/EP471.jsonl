@@ -1,6 +1,7 @@
 {"start": 0.0, "pos": 19, "before": "節目由輝", "from": "夜", "to": "葉 ", "after": "AI追夢", "source": "git:bc19257"}
 {"start": 0.0, "pos": 23, "before": "葉 AI", "from": "", "to": " ", "after": "追夢椅贊", "source": "git:bc19257"}
 {"start": 84.94, "pos": 25, "before": "賣也享有", "from": "骨骸", "to": "股癌", "after": "的專屬折", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 191.02, "pos": 33, "before": "壓倒駱駝", "from": "做", "to": "的最後", "after": "一根稻草", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語為「壓倒駱駝的最後一根稻草」，對照聽寫亦為「最後一根」"}
 {"start": 261.36, "pos": 0, "before": "", "from": "就是用到很雞巴的言論。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 354.2, "pos": 16, "before": "再來就是", "from": "Tim Morgerson的Plantasy", "to": "Mort Garson - Mother Earth's Plantasia", "after": "啊，然後", "source": "git:bc19257"}
 {"start": 739.83, "pos": 3, "before": "就是有", "from": "偽", "to": "緯", "after": "創跟鴻海", "source": "git:bc19257"}
@@ -8,6 +9,7 @@
 {"start": 821.51, "pos": 8, "before": "解不明的", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 884.19, "pos": 7, "before": "開始轉向", "from": "Aerial", "to": "Ariel", "after": "這個模組", "source": "git:bc19257"}
 {"start": 1008.77, "pos": 2, "before": "然後", "from": "在", "to": "載", "after": "板子的選", "source": "qwen:qwen/qwen3.8-27b", "note": "在板→載板"}
+{"start": 1008.77, "pos": 2, "before": "然後", "from": "載", "to": "在", "after": "板子的選", "source": "dual_asr:breeze25+qwen4+pass2", "note": "REVERT改回正確字"}
 {"start": 1101.17, "pos": 5, "before": "以你這個", "from": "Coplay", "to": "Cold Plate", "after": "也沒有辦", "source": "git:bc19257"}
 {"start": 1152.01, "pos": 11, "before": "那個就是", "from": "環", "to": "桓", "after": "達，", "source": "qwen:qwen/qwen3.8-27b", "note": "環達→桓達"}
 {"start": 1153.57, "pos": 0, "before": "", "from": "環", "to": "桓", "after": "達就在講", "source": "qwen:qwen/qwen3.8-27b", "note": "環達→桓達"}
@@ -21,9 +23,13 @@
 {"start": 1680.08, "pos": 8, "before": "說裡面的", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:bc19257"}
 {"start": 1682.8, "pos": 2, "before": "不是", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 1683.52, "pos": 7, "before": "偏向那個", "from": "Re-only", "to": "Read-Only", "after": " Mem", "source": "git:bc19257"}
+{"start": 1729.79, "pos": 1, "before": "祝", "from": "然", "to": "安", "after": "之前有聽", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處為來信者署名「祝安」，對照聽寫亦為「祝你安安」（即「祝安」），與上下文（咪貝熊提問、末尾署名）一致。"}
 {"start": 1756.59, "pos": 4, "before": "可以考慮", "from": "Odari Jeep", "to": "Odarijip", "after": ",", "source": "git:bc19257"}
 {"start": 1757.81, "pos": 0, "before": "", "from": "Odari Jeep", "to": "Odarijip", "after": ",", "source": "git:bc19257"}
 {"start": 1759.59, "pos": 0, "before": "", "from": "Odari Jeep", "to": "Odarijip", "after": ",", "source": "git:bc19257"}
+{"start": 1906.19, "pos": 5, "before": "個遊戲玩", "from": "得什麼", "to": "的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「玩的時候」，語意才通順；「什麼」明顯是同音誤聽。"}
+{"start": 2262.78, "pos": 0, "before": "", "from": "掌", "to": "都會聽你溫柔的嗓", "after": "音來懷念", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文漏句，補回正確內容"}
+{"start": 2264.1, "pos": 2, "before": "小弟", "from": "明天", "to": "目前", "after": "跟女友都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已說「目前人在澳洲打工度假」，此處應為「目前」而非「明天」；對照聽寫亦為「目前」。"}
 {"start": 2277.64, "pos": 2, "before": "再問", "from": "ORACO", "to": "Oracle", "after": "對於和T", "source": "git:bc19257"}
 {"start": 2277.64, "pos": 11, "before": "e對於和", "from": "TESTA", "to": "Tesla", "after": "合作案泡", "source": "git:bc19257"}
 {"start": 2348.9, "pos": 4, "before": "本來講說", "from": "Robotex", "to": "Robotaxi", "after": "要8月，", "source": "git:bc19257"}
@@ -41,5 +47,7 @@
 {"start": 2708.58, "pos": 9, "before": "00塊的", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2709.98, "pos": 9, "before": "00塊的", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2714.32, "pos": 2, "before": "當然", "from": "臺", "to": "台", "after": "積你說可", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2800.01, "pos": 11, "before": "一樣米養", "from": "白", "to": "百", "after": "種人，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「一樣米養百種人」被誤聽為「白種人」，語音相同但字義錯誤。"}
 {"start": 2807.97, "pos": 10, "before": "嚕嚕咪被", "from": "挨", "to": "癌", "after": "大唸到直", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2815.13, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號奶也蠻", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2947.42, "pos": 0, "before": "", "from": "這邊這個", "to": "即便是", "after": "小朋友，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「即便是小朋友」，與上下文語意一致（就算今天讓你超級不爽，你還是要繳學費），現行逐字稿明顯誤聽。"}

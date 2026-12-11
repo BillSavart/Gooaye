@@ -4,6 +4,8 @@
 {"start": 882.38, "pos": 6, "before": "多人在轉", "from": "Raters", "to": "Reuters", "after": "的那一篇", "source": "git:a4277a0"}
 {"start": 923.28, "pos": 4, "before": "然後現在", "from": "Raters", "to": "Reuters", "after": "又把這個", "source": "qwen:qwen/qwen3.8-27b", "note": "Raters→Reuters"}
 {"start": 923.28, "pos": 16, "before": "把這個報", "from": "道", "to": "導", "after": "再一次的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1375.76, "pos": 5, "before": "我還是會", "from": "想請", "to": "相信", "after": "一個什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「想請」為「相信」之誤聽；漏掉英文片語 silver lining（白雲的一線光），與後文「好事」語意一致。"}
+{"start": 1375.76, "pos": 11, "before": "一個什麼", "from": "", "to": " silver lining", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「想請」為「相信」之誤聽；漏掉英文片語 silver lining（白雲的一線光），與後文「好事」語意一致。"}
 {"start": 1625.94, "pos": 2, "before": "地位", "from": "挨", "to": "癌", "after": "大擔擔大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1696.92, "pos": 0, "before": "", "from": "Stan Lee", "to": "Stanley", "after": " Dru", "source": "git:a4277a0"}
 {"start": 1774.32, "pos": 0, "before": "", "from": "Bondi怪獸腦花貝", "to": "Vaundy《怪獣の花唄》", "after": "，", "source": "git:a4277a0"}
@@ -16,6 +18,7 @@
 {"start": 2603.6, "pos": 10, "before": "丟一個對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2609.92, "pos": 11, "before": "1億的對", "from": "賬", "to": "帳", "after": "單，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2661.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號復讀牛", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2762.66, "pos": 7, "before": "果的AI", "from": "正", "to": "最後", "after": "面推出來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講Apple AI推出太慢、Siri落後對手，「最後面推出來」語意正確；「正面推出來」明顯誤聽。對照聽寫亦為「最後面」。"}
 {"start": 2921.61, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號去年切", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2924.45, "pos": 4, "before": "現在跌到", "from": "初始", "to": "吃屎", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "初始→吃屎 (term)"}
 {"start": 2927.15, "pos": 6, "before": "該是切入", "from": "AOI", "to": "AAOI", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "AOI→AAOI (company)"}

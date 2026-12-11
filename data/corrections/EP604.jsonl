@@ -1,4 +1,8 @@
 {"start": 241.54, "pos": 6, "before": "想到一個", "from": "Takira", "to": "Tequila", "after": "為核心的", "source": "git:d43172a"}
+{"start": 471.56, "pos": 8, "before": "那個女主", "from": "場", "to": "唱", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「女主場」應為「女主唱」（主唱的唱），對照聽寫明確為「女主唱」，且後文描述看到金紙、蓮花燈的場景與歌手身分一致。"}
+{"start": 532.66, "pos": 4, "before": "大家在網", "from": "上", "to": "路", "after": "有看到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 748.98, "pos": 6, "before": "現在看到", "from": "", "to": "這個事件的發展", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認「這個事件的發展」為漏句，補回。"}
+{"start": 752.98, "pos": 0, "before": "", "from": "", "to": "第一個公司的市佔會掉 ", "after": "他們的利", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認「第一個公司的市佔會掉」為漏句，補回。"}
 {"start": 838.82, "pos": 2, "before": "這個", "from": "文", "to": "聞", "after": "泰下面", "source": "llm:qwen/qwen3.8-27b", "note": "文泰→聞泰 (company)"}
 {"start": 839.56, "pos": 4, "before": "有一個金", "from": "基姆", "to": "雞母", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "金基姆→金雞母 (term)"}
 {"start": 861.62, "pos": 3, "before": "根本連", "from": "跨都跨", "to": "Qual 都 Qual ", "after": "不過", "source": "git:d43172a"}
@@ -8,6 +12,7 @@
 {"start": 1115.34, "pos": 11, "before": "a這邊的", "from": "頭", "to": "投", "after": "片去搶單", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1214.68, "pos": 1, "before": "像", "from": "凱夏", "to": "鎧俠", "after": "直接噴個", "source": "qwen:qwen/qwen3.8-27b", "note": "凱夏→鎧俠"}
 {"start": 1446.68, "pos": 6, "before": "果說他的", "from": "Robotex", "to": "Robotaxi", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
+{"start": 1450.8, "pos": 8, "before": "del ", "from": "3", "to": "S", "after": " mod", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 modelsign（Model S），且 Tesla 車款組合 Model S/Y/Cyber Truck 為常見並列，3→S 為同音誤辨。"}
 {"start": 1582.8, "pos": 6, "before": "於要看到", "from": "Robotex", "to": "Robotaxi", "after": "要上路", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
 {"start": 1585.1, "pos": 0, "before": "", "from": "Cybercap", "to": "Cybercab", "after": "要放量", "source": "qwen:qwen/qwen3.8-27b", "note": "Cybercap→Cybercab"}
 {"start": 1710.0, "pos": 2, "before": "什麼", "from": "斜坡", "to": "諧波", "after": "減速性", "source": "llm:qwen/qwen3.8-27b", "note": "斜坡減速性→諧波減速機 (term)"}
@@ -26,6 +31,7 @@
 {"start": 2270.54, "pos": 6, "before": "不知道臭", "from": "白", "to": "百", "after": "靈果", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2482.01, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "應該會看", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 2496.91, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "跟Goo", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 2546.61, "pos": 8, "before": "分之百是", "from": "足", "to": "主力", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ漏字補回"}
 {"start": 2573.13, "pos": 1, "before": "是", "from": "Entropic", "to": "Anthropic", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Entropic→Anthropic"}
 {"start": 2617.55, "pos": 5, "before": "那個什麼", "from": "FreeStack", "to": "Fluidstack", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "FreeStack→Fluidstack (company)"}
 {"start": 2716.56, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號童年創", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -35,3 +41,4 @@
 {"start": 2851.72, "pos": 1, "before": "那", "from": "中", "to": "棕", "after": "二的話", "source": "llm:qwen/qwen3.8-27b", "note": "中二→棕二 (proper_noun)"}
 {"start": 2854.44, "pos": 2, "before": "因為", "from": "中", "to": "棕", "after": "二其實我", "source": "llm:qwen/qwen3.8-27b", "note": "中二→棕二 (proper_noun)"}
 {"start": 2858.78, "pos": 4, "before": "當然這個", "from": "中", "to": "棕", "after": "二廚可能", "source": "llm:qwen/qwen3.8-27b", "note": "中二→棕二 (proper_noun)"}
+{"start": 2878.2, "pos": 0, "before": "", "from": "它", "to": "現在", "after": "是每天的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「現在是」，現行逐字稿誤將「現在」聽為「它」。"}

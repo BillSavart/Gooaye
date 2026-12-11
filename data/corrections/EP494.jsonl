@@ -5,6 +5,8 @@
 {"start": 4.14, "pos": 7, "before": "強日本 ", "from": "Iris", "to": "IRIS", "after": " 除蟎機", "source": "llm:qwen/qwen3.8-27b", "note": "Iris→IRIS (company)"}
 {"start": 53.38, "pos": 37, "before": "20號，", "from": "愛", "to": "安", "after": "寧一夜好", "source": "git:bc19257"}
 {"start": 53.38, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "優惠價4", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 121.66, "pos": 31, "before": "讓我過過", "from": "肝", "to": "乾", "after": "癮。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「過過乾癮」為固定用法，Breeze 亦確認。"}
+{"start": 132.8, "pos": 15, "before": "就跑來幹", "from": "屌", "to": "譙", "after": "啊。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為老婆唸他，「幹譙」符合語意；Breeze 亦確認。"}
 {"start": 358.88, "pos": 8, "before": "現現在網", "from": "絡", "to": "路", "after": "的風氣真", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 405.68, "pos": 19, "before": "大家聊完", "from": "PIMIC", "to": "PMIC", "after": "之後。", "source": "git:bc19257"}
 {"start": 420.06, "pos": 8, "before": "像後面的", "from": "StreakPoint", "to": "Strix Point", "after": "。", "source": "git:bc19257"}
@@ -21,13 +23,17 @@
 {"start": 647.33, "pos": 2, "before": "除了", "from": "PIMIC", "to": "PMIC", "after": "之外。", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 698.17, "pos": 7, "before": "因為他們", "from": "加", "to": "稼", "after": "動率都很", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
 {"start": 699.83, "pos": 6, "before": "等到他們", "from": "加", "to": "稼", "after": "動率開上", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
+{"start": 854.77, "pos": 19, "before": "各種架構", "from": "", "to": "跟軟體的一個 know how", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確多出「跟軟體的一個 know how」，現行逐字稿漏句，補回後語意更完整且與前後文一致。"}
 {"start": 859.35, "pos": 6, "before": "外加知道", "from": "Ascensure", "to": "Accenture", "after": "他們提供", "source": "qwen:qwen/qwen3.8-27b", "note": "Ascensure→Accenture"}
 {"start": 1057.96, "pos": 9, "before": "的是一個", "from": "Cowas", "to": "CoWoS", "after": " S的封", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1062.74, "pos": 10, "before": "是因為在", "from": "Cowas", "to": "CoWoS", "after": " L這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1071.72, "pos": 11, "before": "就是這個", "from": "Cowas", "to": "CoWoS", "after": " S本來", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1071.72, "pos": 26, "before": "拿出來救", "from": "廠", "to": "場", "after": "的。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「挽救局面」，非「工廠」。對照聽寫亦為「救場」。"}
 {"start": 1096.72, "pos": 9, "before": "主推本來", "from": "Cowas", "to": "CoWoS", "after": " L的東", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1106.88, "pos": 21, "before": "00A、", "from": "Cowas", "to": "CoWoS", "after": " S相關", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1124.92, "pos": 10, "before": "順應用到", "from": "Cowas", "to": "CoWoS", "after": " L。", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1124.92, "pos": 6, "before": "個東西還", "from": "順應", "to": "是會", "after": "用到Co", "source": "dual_asr:breeze25+qwen4+pass2", "note": "順應→還是會，保留L"}
+{"start": 1124.92, "pos": 16, "before": "WoS ", "from": "L", "to": "S的", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "順應→還是會，保留L"}
 {"start": 1126.7, "pos": 0, "before": "", "from": "Cowas", "to": "CoWoS", "after": " S的這", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1186.71, "pos": 18, "before": "去主推它", "from": "COAS-L", "to": "CoWoS-L", "after": "的一個封", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS"}
 {"start": 1191.17, "pos": 5, "before": "只是因為", "from": "COAS-L", "to": "CoWoS-L", "after": "塞車。", "source": "qwen:qwen/qwen3.8-27b", "note": "COAS→CoWoS"}
@@ -47,15 +53,20 @@
 {"start": 2028.92, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大給點選", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2030.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2050.58, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大你覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2340.9, "pos": 10, "before": "pio ", "from": "De Sidi", "to": "di Iside", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文逐字稿明確拼出 T-E-M-P-I-O / D-I / I-S-I-D-E，對照聽寫亦為 tempio di isidi，現行稿 De Sidi 為誤聽。"}
+{"start": 2460.29, "pos": 6, "before": "大家才要", "from": "停", "to": "聽", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文「因為我比較有錢…跟他沒有關係」說明是「才要聽」，非「才要停」。"}
 {"start": 2576.61, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2584.45, "pos": 3, "before": "能否請", "from": "愛", "to": "癌", "after": "大用超級", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2590.19, "pos": 2, "before": "先祝", "from": "愛", "to": "癌", "after": "大一起搶", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2600.47, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2621.93, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大用色色", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2649.81, "pos": 20, "before": "主動選股", "from": "", "to": "的人", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「的人」銜接下一句「他根本就打不贏大盤」，現行逐字稿漏掉，補回使語意完整。"}
 {"start": 2678.47, "pos": 3, "before": "也會有", "from": "臺子棋", "to": "台指期", "after": "的無限轉", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子棋→台指期"}
 {"start": 2695.69, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "您好。", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2700.89, "pos": 10, "before": "準時收聽", "from": "古埃", "to": "股癌", "after": "的節目。", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 2710.05, "pos": 0, "before": "", "from": "其實其實要", "to": "十月七號", "after": "是我男朋", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「十月七號」，現行逐字稿「其實其實要是我」為幻覺；上下文為請癌大錄生日祝福，日期合理。"}
 {"start": 2711.23, "pos": 3, "before": "想要請", "from": "Ida", "to": "癌大", "after": "用像。", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2794.48, "pos": 13, "before": "繳萬二的", "from": "outstay", "to": "out-state", "after": " tui", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽眾指的是 out-of-state tuition（州外學費），Breeze 正確辨識為 out-state，Whisper 誤聽為 outstay。"}
 {"start": 2802.9, "pos": 7, "before": "很喜歡聽", "from": "古來", "to": "股癌", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2804.22, "pos": 16, "before": "的時候放", "from": "古來", "to": "股癌", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2812.06, "pos": 18, "before": "我一起聽", "from": "古來", "to": "股癌", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}

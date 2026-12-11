@@ -1,17 +1,24 @@
 {"start": 23.76, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat"}
 {"start": 40.54, "pos": 42, "before": "時候輸入", "from": "國外", "to": "股癌", "after": "的專屬優", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 111.58, "pos": 45, "before": "他們在漢", "from": "南", "to": "來大", "after": "飯店是有", "source": "review", "note": "tier1b: Grand Hilai Taipei"}
+{"start": 172.15, "pos": 2, "before": "就是", "from": "燈", "to": "登", "after": "高一呼，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「登高一呼」，非「燈高一呼」。"}
+{"start": 172.15, "pos": 33, "before": "一點就是", "from": "Cathy", "to": "Cathie", "after": " Woo", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名拼寫應為 Cathie Wood。"}
 {"start": 377.09, "pos": 141, "before": "注意到網", "from": "絡", "to": "路", "after": "上有很多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 377.09, "pos": 21, "before": "真的有點", "from": "乖乖", "to": "怪怪的", "after": "，這到底", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在描述對現場狂熱氛圍的警覺感，「怪怪的」才是正確用法；「乖乖」為同音誤聽。"}
+{"start": 377.09, "pos": 175, "before": "多是那種", "from": "以之", "to": "已知", "after": "用火的內", "source": "dual_asr:breeze25+qwen4+pass2", "note": "網路流行語「已知用火」意為老掉牙的消息；「以之用火」為同音誤聽。"}
+{"start": 404.7, "pos": 14, "before": "在前面的", "from": "GDC", "to": "GTC", "after": "有講過，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "黃仁勳的年度大會為 NVIDIA GTC（GPU Technology Conference），非 GDC（遊戲開發者大會）。"}
 {"start": 437.1, "pos": 116, "before": "s，他的", "from": "NIMH", "to": "NVIDIA NIM", "after": "，然後以", "source": "git:bc19257"}
 {"start": 467.1, "pos": 125, "before": "RTX ", "from": "Insight", "to": "Inside", "after": "，也就是", "source": "git:bc19257"}
 {"start": 574.81, "pos": 15, "before": "e，像是", "from": "Ana Perna", "to": "Annapurna Labs", "after": "，然後可", "source": "git:bc19257"}
 {"start": 604.89, "pos": 71, "before": "繼續採用", "from": "Cowas", "to": "CoWoS", "after": ",", "source": "git:bc19257"}
 {"start": 617.15, "pos": 42, "before": "就是可能", "from": "Cowas", "to": "CoWoS", "after": "往SOI", "source": "git:bc19257"}
 {"start": 634.95, "pos": 41, "before": "要去挑戰", "from": "揮打", "to": "輝達", "after": "像是AM", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
+{"start": 658.05, "pos": 49, "before": "供應鏈的", "from": "琢磨", "to": "著墨", "after": "都非常多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為對供應鏈投入心力，「著墨」才是正確用詞。"}
 {"start": 666.85, "pos": 9, "before": "tel的", "from": "Patrick Singer", "to": "Pat Gelsinger", "after": "之前講說", "source": "git:bc19257"}
 {"start": 706.77, "pos": 51, "before": "後下面是", "from": "Chemec", "to": "Kenmec", "after": "就是Sy", "source": "llm:qwen/qwen3.8-27b", "note": "Chemec→Kenmec (company)"}
 {"start": 721.97, "pos": 54, "before": "人，包含", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 744.29, "pos": 37, "before": "除了這個", "from": "回答", "to": "輝達", "after": "之外，可", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 787.4, "pos": 8, "before": "筆電仔就", "from": "", "to": "會", "after": "開始出來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「會」字，現行逐字稿漏掉。"}
 {"start": 826.82, "pos": 3, "before": "有先去", "from": "揮打", "to": "輝達", "after": "的小廠嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1090.19, "pos": 26, "before": "CX7跟", "from": "BlueFill", "to": "BlueField", "after": ",", "source": "git:bc19257"}
 {"start": 1101.54, "pos": 10, "before": "也是問了", "from": "回答", "to": "輝達", "after": "的人，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -19,6 +26,7 @@
 {"start": 1129.32, "pos": 25, "before": "isa、", "from": "Emon", "to": "Cristiano Amon", "after": "會出現的", "source": "git:bc19257"}
 {"start": 1264.02, "pos": 0, "before": "", "from": "靜默", "to": "浸沒", "after": "式的So", "source": "git:bc19257"}
 {"start": 1299.34, "pos": 4, "before": "就像是老", "from": "紅", "to": "黃", "after": "，", "source": "git:bc19257"}
+{"start": 1485.18, "pos": 7, "before": "的是每個", "from": "boost", "to": "booth", "after": "都可以找", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文提到去現場、每個攤位都能找到對應聽眾，應為 booth（展覽攤位）而非 boost。對照聽寫亦標註為 booth。"}
 {"start": 1513.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大萬福金", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1533.08, "pos": 3, "before": "很好奇", "from": "愛", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1706.89, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號誤，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -26,6 +34,7 @@
 {"start": 1865.69, "pos": 5, "before": "是去選中", "from": "壘", "to": "磊", "after": "也不錯，", "source": "git:bc19257"}
 {"start": 1951.66, "pos": 5, "before": "奇蹟跟中", "from": "壘", "to": "磊", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊"}
 {"start": 1951.66, "pos": 1, "before": "那", "from": "奇蹟", "to": "啟碁", "after": "跟中磊，", "source": "qwen:qwen/qwen3.8-27b", "note": "中壘→中磊; 奇蹟→啟碁"}
+{"start": 1955.74, "pos": 8, "before": "年10萬", "from": "肝", "to": "乾", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "台語梗用字"}
 {"start": 1958.22, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大愛，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1958.88, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大知道八", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1982.12, "pos": 3, "before": "老公愛", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -33,5 +42,6 @@
 {"start": 2100.37, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號6月2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2106.67, "pos": 4, "before": "最後希望", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 希望AIDA→希望癌大; 望AIDA→望癌大"}
 {"start": 2119.06, "pos": 2, "before": "右山", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2261.37, "pos": 9, "before": "能可以去", "from": "摳出", "to": "call out", "after": "電腦裡面", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處語意為「呼叫／叫出」電腦裡面的模型，原文是英文 call out（或 call），Whisper 誤聽為中文「摳出」。對照聽寫亦標記為 call。"}
 {"start": 2389.93, "pos": 0, "before": "", "from": "差", "to": "成", "after": "長性是怎", "source": "git:bc19257"}
 {"start": 2617.76, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大尼好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

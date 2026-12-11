@@ -6,10 +6,13 @@
 {"start": 71.5, "pos": 4, "before": "也搭配了", "from": "Mecta", "to": "Maktar", "after": "另外一款", "source": "git:a4277a0"}
 {"start": 81.82, "pos": 5, "before": "內備份用", "from": "Quby", "to": "Qubii", "after": " Pow", "source": "git:a4277a0"}
 {"start": 86.62, "pos": 5, "before": "次要透過", "from": "國外", "to": "股癌", "after": "的連結即", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 506.5, "pos": 4, "before": "就有機會", "from": "去運", "to": "繼續", "after": "動", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「去運動」語意不通，對照聽寫為「繼續動」，上下文指籌碼乾淨後才有機會繼續波動。"}
 {"start": 586.26, "pos": 7, "before": "一些小鬼", "from": "谷", "to": "股", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 847.73, "pos": 5, "before": "一些工商", "from": "個人", "to": "顧問", "after": "業者", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「個人」與「顧問」語音相近，但上下文為軟硬整合代理商之後的產業階段，「工商顧問業者」才是正確用語。"}
 {"start": 876.85, "pos": 4, "before": "我選擇了", "from": "Centure", "to": "Accenture", "after": "", "source": "git:a4277a0"}
 {"start": 878.01, "pos": 0, "before": "", "from": "Centure", "to": "Accenture", "after": "其實表現", "source": "git:a4277a0"}
 {"start": 1073.39, "pos": 4, "before": "就這些軟", "from": "件", "to": "體", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1165.05, "pos": 5, "before": "是波克夏", "from": "萊社", "to": "、蓋茲二位", "after": "我也曾經", "source": "dual_asr:breeze25+qwen4+pass2", "note": "萊斯二位仍不合理"}
 {"start": 1283.05, "pos": 6, "before": "在炒一些", "from": "BPU", "to": "BBU", "after": "股", "source": "llm:qwen/qwen3.8-27b", "note": "BPU→BBU (term)"}
 {"start": 1284.01, "pos": 2, "before": "那個", "from": "BPU", "to": "BBU", "after": "股就是大", "source": "llm:qwen/qwen3.8-27b", "note": "BPU→BBU (term)"}
 {"start": 1350.59, "pos": 4, "before": "然後什麼", "from": "偽", "to": "緯", "after": "創", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
@@ -37,12 +40,16 @@
 {"start": 2325.82, "pos": 3, "before": "除了用", "from": "臺子", "to": "台指", "after": "期外要如", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2355.34, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期可以吃", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2361.72, "pos": 2, "before": "因為", "from": "臺子", "to": "台指", "after": "期跟加權", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2370.08, "pos": 0, "before": "", "from": "也要", "to": "還有", "after": "小的股票", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「也要小」語意不通，對照聽寫為「還有小」，上下文在說有些比50大、有些比較小的股票，語意完全吻合。"}
 {"start": 2372.72, "pos": 1, "before": "用", "from": "臺子", "to": "台指", "after": "期才是真", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
+{"start": 2405.06, "pos": 3, "before": "可能在", "from": "出", "to": "除", "after": "權息的旺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出「除權息」為正確寫法，現行逐字稿誤用「出權息」。"}
 {"start": 2425.52, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大每週分", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2432.38, "pos": 3, "before": "那想問", "from": "挨", "to": "癌", "after": "大除了工", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2443.72, "pos": 2, "before": "也請", "from": "挨", "to": "癌", "after": "大祝她生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2447.52, "pos": 2, "before": "也祝", "from": "挨", "to": "癌", "after": "大一家永", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2451.72, "pos": 1, "before": "祝", "from": "肺", "to": "Faye ", "after": "11月1", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「肺」為 Faye 的誤聽，前文與後文均確認人名為 Faye"}
 {"start": 2571.09, "pos": 1, "before": "鼓", "from": "鼓哀", "to": "股癌", "after": "讚", "source": "qwen:qwen/qwen3.8-27b", "note": "鼓哀→股癌"}
+{"start": 2600.19, "pos": 3, "before": "12月", "from": "10日", "to": "11號", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「12月11號」，現行逐字稿誤記日期。"}
 {"start": 2629.6, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2651.64, "pos": 3, "before": "那另外", "from": "愛", "to": "癌", "after": "大覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2685.48, "pos": 0, "before": "", "from": "奇", "to": "期", "after": "交所踹共", "source": "git:a4277a0"}
@@ -51,6 +58,7 @@
 {"start": 2690.74, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大關於奇", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2693.8, "pos": 3, "before": "像請問", "from": "愛", "to": "癌", "after": "大的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2755.84, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "也天天開", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2774.66, "pos": 3, "before": "我愛你", "from": "為", "to": "我也", "after": "愛你安安", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「我愛你我也愛你安安謝宝贝」，現行逐字稿漏掉第二個「我也愛你」。"}
 {"start": 2879.13, "pos": 2, "before": "追蹤", "from": "愛", "to": "癌", "after": "大很久還", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2882.27, "pos": 2, "before": "知道", "from": "愛", "to": "癌", "after": "大會協助", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2898.51, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安恭喜", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

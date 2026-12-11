@@ -9,6 +9,7 @@
 {"start": 111.63, "pos": 2, "before": "現在", "from": "木鶴", "to": "慕赫", "after": "指定通路", "source": "git:d43172a"}
 {"start": 116.59, "pos": 1, "before": "在", "from": "鏈接", "to": "連結", "after": "這邊提供", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 329.67, "pos": 7, "before": "到一些報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 485.11, "pos": 6, "before": "會覺得說", "from": "之前", "to": "這些人", "after": "在幹嘛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「之前」語意不通，對照聽寫「這些人」符合上下文（小時候不懂事時不理解那些人的行為）"}
 {"start": 565.29, "pos": 4, "before": "現在的網", "from": "絡", "to": "路", "after": "有一個很", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 679.63, "pos": 5, "before": "我現在滑", "from": "FREZ", "to": "Threads", "after": "", "source": "git:d43172a"}
 {"start": 680.99, "pos": 0, "before": "", "from": "FREZ", "to": "Threads", "after": "就是一個", "source": "git:d43172a"}
@@ -17,6 +18,7 @@
 {"start": 803.61, "pos": 0, "before": "", "from": "CC位", "to": "C.C. Wei", "after": "是白痴", "source": "git:d43172a"}
 {"start": 876.35, "pos": 2, "before": "其實", "from": "幹", "to": "乾", "after": "脆就回到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1212.78, "pos": 16, "before": "n裡面叫", "from": "Cyber", "to": "Kuiper", "after": " Sys", "source": "git:d43172a"}
+{"start": 1215.82, "pos": 5, "before": "是後來它", "from": "並", "to": "變", "after": "回去把它", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze聽寫為「變回去」，語意為Amazon將Kuiper Systems改名為Amazon Leo；現行逐字稿「並回去」明顯為同音誤聽。"}
 {"start": 1239.6, "pos": 2, "before": "針對", "from": "土壁", "to": "To B", "after": "企業端的", "source": "git:d43172a"}
 {"start": 1242.76, "pos": 3, "before": "那這些", "from": "土壁", "to": "To B", "after": "的應用上", "source": "git:d43172a"}
 {"start": 1323.3, "pos": 4, "before": "有一家叫", "from": "自盛", "to": "志聖", "after": "的", "source": "git:d43172a"}
@@ -29,6 +31,9 @@
 {"start": 1704.08, "pos": 3, "before": "一個是", "from": "耀", "to": "燿", "after": "華", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 1745.3, "pos": 6, "before": "會沒有進", "from": "儲值", "to": "處置", "after": "", "source": "git:d43172a"}
 {"start": 1746.26, "pos": 1, "before": "進", "from": "儲值", "to": "處置", "after": "之後", "source": "git:d43172a"}
+{"start": 1902.56, "pos": 0, "before": "", "from": "129", "to": "1月29", "after": "號生日快", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「月」字，對照聽寫明確為「1月29號」"}
+{"start": 1932.44, "pos": 5, "before": "我可以抱", "from": "損", "to": "孫", "after": "或什麼的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「抱損」明顯是同音錯字，上下文為生小孩，應為「抱孫」。"}
+{"start": 1933.94, "pos": 1, "before": "我", "from": "曾經", "to": "只能夠", "after": "說就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我只能夠說就是」，與上下文語意吻合（無奈回應），現行逐字稿「我曾經說」語意不通。"}
 {"start": 2127.24, "pos": 3, "before": "那祝福", "from": "來", "to": "癌", "after": "大家家庭", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2168.56, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2169.52, "pos": 2, "before": "請問", "from": "挨", "to": "癌", "after": "大LOL", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -39,6 +44,8 @@
 {"start": 2185.0, "pos": 7, "before": "看到那個", "from": "賬", "to": "帳", "after": "號", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2610.18, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號心理操", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2734.47, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安前陣", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2753.35, "pos": 2, "before": "那想", "from": "回來", "to": "問", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那想問」，語意更通順（想問癌大），且與前文脈絡一致。"}
+{"start": 2869.81, "pos": 3, "before": "他說他", "from": "在", "to": "突然", "after": "夢到一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏詞「突然」，對照聽寫明確包含該詞且語意更完整。"}
 {"start": 2925.51, "pos": 3, "before": "那個孟", "from": "宮", "to": "恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2936.47, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "我老公l", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2938.79, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "大家你好", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}

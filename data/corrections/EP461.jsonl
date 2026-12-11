@@ -3,6 +3,8 @@
 {"start": 78.4, "pos": 42, "before": "9，但是", "from": "骨牌", "to": "股癌", "after": "粉絲限定", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 177.72, "pos": 39, "before": "後變成是", "from": "古埃", "to": "股癌", "after": "謝孟恭他", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 362.72, "pos": 62, "before": "損沒，你", "from": "惠", "to": "輝", "after": "達停損沒", "source": "qwen:qwen/qwen3.8-27b", "note": "惠達→輝達"}
+{"start": 462.88, "pos": 0, "before": "", "from": "可是其實有些人是好玩，但是其實有些人是好玩，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此段為幻覺重複，對照聽寫無此句，應刪除。"}
+{"start": 791.62, "pos": 13, "before": "定程度的", "from": "GP", "to": "GPU", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「這個 GPU」，現行逐字稿漏掉「U」，且上下文談的是 GPU 與算力。"}
 {"start": 1057.44, "pos": 5, "before": "是他們的", "from": "Brixie跟Find 2", "to": "Breeze跟Phi-2", "after": " LLM", "source": "llm:qwen/qwen3.8-27b", "note": "Brixie→Breeze (term); Find 2→Phi-2 (term)"}
 {"start": 1076.14, "pos": 2, "before": "你在", "from": "Edge是24", "to": "S24", "after": ",", "source": "git:bc19257"}
 {"start": 1149.22, "pos": 0, "before": "", "from": "RAC", "to": "RAG", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC,→Rack,"}
@@ -22,7 +24,11 @@
 {"start": 1938.85, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大每週兩", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1944.85, "pos": 2, "before": "麻煩", "from": "愛", "to": "癌", "after": "大祝他生", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1953.11, "pos": 3, "before": "也祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2127.12, "pos": 3, "before": "專心聽", "from": "古IG", "to": "癌大", "after": "的專業分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "萊大實為癌大誤聽"}
+{"start": 2129.72, "pos": 5, "before": "公就是靠", "from": "IG", "to": "萊大", "after": "教導的股", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「靠IG」應為「靠萊大」，與後文 consistently 一致"}
 {"start": 2247.02, "pos": 10, "before": "題想要問", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
+{"start": 2338.88, "pos": 10, "before": "可以看到", "from": "Roll Map", "to": "Roadmap", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為 roadmap，且上下文討論的是中長期規劃，Roll Map 非正確用語。"}
+{"start": 2352.34, "pos": 13, "before": "能是每一", "from": "顆", "to": "科", "after": "都要考，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談考試科目，「顆」應為「科」。前文[2349.98][2351.36]的「哪一顆」同樣是「哪一科」之誤，但不在可修改範圍。"}
 {"start": 2440.68, "pos": 11, "before": "道這些像", "from": "SARS", "to": "SaaS", "after": "公司，", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS→SaaS"}
 {"start": 2484.3, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "生日快樂", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2485.81, "pos": 4, "before": "嗨，愛您", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}

@@ -7,15 +7,52 @@
 {"start": 47.65, "pos": 9, "before": "件事情用", "from": "Sally", "to": "Saily", "after": "真的超輕", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 50.35, "pos": 8, "before": "本身也是", "from": "Sally", "to": "Saily", "after": "的忠實用", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 50.35, "pos": 35, "before": "是會先上", "from": "Sally", "to": "Saily", "after": "去確定好", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 301.83, "pos": 202, "before": "是有那個", "from": "很近", "to": "狠勁", "after": "在的，他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「很近在」明顯誤聽，對照聽寫為「狠勁在」，且後文也提到「有一股狠勁」。"}
+{"start": 331.83, "pos": 144, "before": "可是你要", "from": "找", "to": "知道", "after": "有些事情", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要找」明顯誤聽，對照聽寫為「要知道」。"}
+{"start": 331.83, "pos": 150, "before": "有些事情", "from": "他", "to": "它", "after": "是有副作", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要找」明顯誤聽，對照聽寫為「要知道」。"}
+{"start": 331.83, "pos": 172, "before": "承擔得起", "from": "，我覺得他", "to": "的，就像", "after": "說你的目", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他說→就像說誤聽"}
+{"start": 361.69, "pos": 18, "before": "們這一輩", "from": "子", "to": "的", "after": "還是有那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「四個個的魔陣後續」明顯誤聽，對照聽寫為「斯德哥爾摩症候群」。"}
+{"start": 361.69, "pos": 24, "before": "是有那種", "from": "四個個的魔陣後續", "to": "斯德哥爾摩症候群", "after": "，從小被", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「四個個的魔陣後續」明顯誤聽，對照聽寫為「斯德哥爾摩症候群」。"}
 {"start": 391.31, "pos": 197, "before": "跟谷谷跟", "from": "秋口", "to": "Choco", "after": "，反正就", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 484.75, "pos": 160, "before": "說什麼，", "from": "打下", "to": "嘴", "after": "年輕人啊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文均在講爸媽『罵』年輕人；Breeze 前後文一致為『嘴年輕人』『草莓族殺小的（啥小）』。'打下'與語意不符，'煮'為'族'誤聽。"}
+{"start": 484.75, "pos": 170, "before": "什麼草莓", "from": "煮沙", "to": "族啥", "after": "小的，可", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文均在講爸媽『罵』年輕人；Breeze 前後文一致為『嘴年輕人』『草莓族殺小的（啥小）』。'打下'與語意不符，'煮'為'族'誤聽。"}
+{"start": 694.53, "pos": 20, "before": "一些電子", "from": "鐵", "to": "業", "after": "來講，當", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為台積電財報對電子業影響，Breeze 確認原音為「電子業」"}
+{"start": 694.53, "pos": 150, "before": "好嘛，那", "from": "男AI", "to": "non-AI", "after": "也已經是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 確認原音為 non-AI（非 AI），且「直跌」應為「止跌」（止跌回升）"}
+{"start": 694.53, "pos": 160, "before": "也已經是", "from": "直", "to": "止", "after": "跌回升了", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 確認原音為 non-AI（非 AI），且「直跌」應為「止跌」（止跌回升）"}
+{"start": 694.53, "pos": 203, "before": "，像那些", "from": "機", "to": "記憶", "after": "體老闆，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論晶片產業，Breeze 確認「機體」為「記憶體」；「有些說」對照為「有些時候」"}
+{"start": 694.53, "pos": 211, "before": "闆，有些", "from": "說", "to": "時候", "after": "缺貨缺十", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論晶片產業，Breeze 確認「機體」為「記憶體」；「有些說」對照為「有些時候」"}
+{"start": 724.53, "pos": 7, "before": "麻煩啊，", "from": "機", "to": "記憶", "after": "體老闆真", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 754.53, "pos": 64, "before": "就有一些", "from": "坎", "to": "砍", "after": "單的狀況", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談庫存調整導致砍單，Breeze 確認原音為「砍單」"}
+{"start": 754.53, "pos": 115, "before": "去講說，", "from": "神聖", "to": "審慎", "after": "規劃，我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同段前文已出現「審慎規劃」，此處語意一致，Breeze 確認原音為「審慎規劃」"}
+{"start": 754.53, "pos": 216, "before": "那就出現", "from": "坎", "to": "砍", "after": "單的狀況", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談老黃喊好後急轉直下導致砍單，Breeze 確認原音為「砍單」"}
 {"start": 784.53, "pos": 190, "before": "per ", "from": "Hard", "to": "Hot", "after": " Run", "source": "git:d43172a"}
+{"start": 784.53, "pos": 90, "before": "C的這個", "from": "Quadrant", "to": "Quarter on", "after": " Qua", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
 {"start": 814.34, "pos": 31, "before": "per ", "from": "Hard", "to": "Hot", "after": " Run", "source": "git:d43172a"}
 {"start": 814.34, "pos": 187, "before": "是偶爾有", "from": "基建", "to": "急件", "after": "，有Su", "source": "git:d43172a"}
 {"start": 814.34, "pos": 197, "before": "per ", "from": "Hard", "to": "Hot", "after": " Run", "source": "git:d43172a"}
+{"start": 814.34, "pos": 156, "before": "個營收要", "from": "在網", "to": "再往", "after": "上跳的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「在網」应为「再往」，对照听写确认"}
+{"start": 814.34, "pos": 172, "before": "的產能要", "from": "在網", "to": "再往", "after": "上開，偶", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「在網」应为「再往」，对照听写确认"}
+{"start": 814.34, "pos": 214, "before": "數字可以", "from": "在網", "to": "再往", "after": "上，那如", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「在網」应为「再往」，且对照听写有完整的「上」字"}
 {"start": 842.82, "pos": 50, "before": "如果沒有", "from": "基建", "to": "急件", "after": "，你沒有", "source": "git:d43172a"}
 {"start": 842.82, "pos": 31, "before": "就當你的", "from": "駕", "to": "稼", "after": "動率是已", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 842.82, "pos": 25, "before": "這樣去想", "from": "象", "to": "像", "after": "，就當你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "繁体中文用「想像」，对照听写一致"}
+{"start": 842.82, "pos": 106, "before": "ent，", "from": "我也是", "to": "維持", "after": "一個0，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "对照听写确认为「維持一個0」"}
+{"start": 902.8, "pos": 82, "before": "可能是有", "from": "", "to": "有", "after": "一些正類", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正類」明顯為誤聽，對照聽寫為「這類的細節」，且前文已有「一些」，現行逐字稿漏掉了第二個「有一些」。"}
+{"start": 902.8, "pos": 85, "before": "有有一些", "from": "正", "to": "這", "after": "類的細節", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正類」明顯為誤聽，對照聽寫為「這類的細節」，且前文已有「一些」，現行逐字稿漏掉了第二個「有一些」。"}
+{"start": 1083.94, "pos": 10, "before": "全部都想", "from": "象", "to": "像", "after": "成是國劇", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 1083.94, "pos": 14, "before": "像成是國", "from": "劇", "to": "巨", "after": "，那麼漲", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 1083.94, "pos": 17, "before": "國巨，那", "from": "麼", "to": "個", "after": "漲幅都複", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 1083.94, "pos": 45, "before": "東西是國", "from": "劇", "to": "巨", "after": "，我們不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
 {"start": 1202.83, "pos": 88, "before": "流的矽晶", "from": "源", "to": "圓", "after": "，有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "矽晶源→矽晶圓"}
 {"start": 1320.99, "pos": 153, "before": "體相關的", "from": "細金源", "to": "矽晶圓", "after": "啊，或什", "source": "qwen:qwen/qwen3.8-27b", "note": "細金源→矽晶圓"}
+{"start": 1412.11, "pos": 19, "before": "一樣的米", "from": "洋", "to": "養", "after": "百樣的人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「米養百樣人」，對照聽寫一致"}
+{"start": 1412.11, "pos": 75, "before": "有上上上", "from": "級", "to": "集", "after": "網友留言", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 1412.11, "pos": 80, "before": "網友留言", "from": "剛", "to": "肛", "after": "塞卡到屁", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 1437.19, "pos": 57, "before": "啊，我沒", "from": "樂", "to": "了", "after": "，啊，他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我沒了」，語意更通順"}
+{"start": 1437.19, "pos": 184, "before": "月31號", "from": "做", "to": "是我", "after": "男友生日", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意修正"}
+{"start": 1437.19, "pos": 210, "before": "高一男神", "from": "阿弗", "to": "Arthur", "after": "，生日快", "source": "dual_asr:breeze25+qwen4+pass2", "note": "manual_168_fix"}
+{"start": 1466.95, "pos": 59, "before": "感謝孟恭", "from": "制", "to": "製", "after": "作優質節", "source": "dual_asr:breeze25+qwen4+pass2", "note": "繁體正確用字為「製作」"}
+{"start": 1586.35, "pos": 0, "before": "", "from": "", "to": "我們覺得他非常厲害啦，然後確實也是向這個網路上蠻多人去", "after": "做拆解，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此段內容存在於原始語音中，現行逐字稿漏句。"}
 {"start": 1588.17, "pos": 1, "before": "在", "from": "Fres", "to": "Threads", "after": "上面，", "source": "git:d43172a"}
 {"start": 1596.75, "pos": 3, "before": "可是在", "from": "Fres", "to": "Threads", "after": "上面，", "source": "git:d43172a"}
 {"start": 1607.85, "pos": 4, "before": "然後但是", "from": "Fres", "to": "Threads", "after": "的那個主", "source": "git:d43172a"}
@@ -23,6 +60,8 @@
 {"start": 1847.29, "pos": 23, "before": "升的濃縮", "from": "鑰", "to": "鈾", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "EU→LEU (company); 濃縮鑰→濃縮鈾 (term)"}
 {"start": 1868.69, "pos": 3, "before": "漲什麼", "from": "偽", "to": "緯", "after": "創嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1896.33, "pos": 2, "before": "什麼", "from": "UUU", "to": "UUUU", "after": "啊，", "source": "llm:qwen/qwen3.8-27b", "note": "UUU→UUUU (ticker)"}
+{"start": 1913.43, "pos": 0, "before": "", "from": "", "to": "所以就變成它是漲價的、就是造一座山就下去，", "after": "這都是有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示在「這都是有可能的啊」之前有一段漏句「所以就變成它是漲價的就是造一座山就下去」，描述稀土等標的可能暴漲後回落的情境。"}
+{"start": 1953.87, "pos": 0, "before": "", "from": "我們", "to": "有沒有", "after": "什麼相對", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「有」，對照聽寫明確為「有沒有什麼相對應的指標」"}
 {"start": 2006.77, "pos": 12, "before": "設定一個", "from": "Trading", "to": "Trailing", "after": " Sto", "source": "qwen:qwen/qwen3.8-27b", "note": "Trading→Trailing"}
 {"start": 2075.69, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2249.17, "pos": 6, "before": "一起聽著", "from": "AIDA", "to": "癌大", "after": "的Pod", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
@@ -30,7 +69,9 @@
 {"start": 2351.45, "pos": 4, "before": "那祝福孟", "from": "宮", "to": "恭", "after": "全家幸福", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 2428.79, "pos": 3, "before": "那也祝", "from": "愛", "to": "癌", "after": "大根聽眾", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2434.35, "pos": 0, "before": "", "from": "夢供", "to": "孟恭", "after": "我老公，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢供→孟恭"}
+{"start": 2504.29, "pos": 6, "before": "灣的一些", "from": "細菌源", "to": "矽晶圓", "after": "的公司，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「細菌源」應為「矽晶圓」。"}
 {"start": 2746.39, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2751.23, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大生意陪", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2762.81, "pos": 3, "before": "那相親", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2924.15, "pos": 1, "before": "與", "from": "掛", "to": "括", "after": "號定存的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2980.63, "pos": 5, "before": "以雨天收", "from": "散", "to": "傘", "after": "的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語雨天收傘"}

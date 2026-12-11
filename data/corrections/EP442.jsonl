@@ -1,7 +1,10 @@
 {"start": 0.0, "pos": 21, "before": "節目由喬", "from": "治", "to": "致", "after": "庸國際有", "source": "llm:qwen/qwen3.8-27b", "note": "喬治庸→喬致庸 (company)"}
 {"start": 4.16, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "立價式磁", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 4.16, "pos": 4, "before": "飛利浦立", "from": "價", "to": "架", "after": "式磁吸無", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「立價式」為誤聽，產品名稱為「立架式」（可站立支架式），Breeze 亦辨識為「立架式」。"}
+{"start": 86.88, "pos": 0, "before": "", "from": "藏籍", "to": "狼藉", "after": "啊，一堆", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「藏籍」為「狼藉」的誤聽，對照聽寫明確標註「一片狼藉」，且上下文描述家中物品散落一地，語意完全吻合。"}
 {"start": 88.68, "pos": 4, "before": "還有遊戲", "from": "網", "to": "王", "after": "卡都是有", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 184.14, "pos": 8, "before": "個就是把", "from": "秋口", "to": "Choco", "after": "咬傷了狗", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 359.08, "pos": 10, "before": "時候是人", "from": "火", "to": "禍", "after": "啦，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「天災人禍」的「禍」被誤聽為「火」，對照聽寫明確標註為「人禍」。"}
 {"start": 623.86, "pos": 3, "before": "跟那個", "from": "宇文傑", "to": "愚人節", "after": "玩笑一樣", "source": "llm:qwen/qwen3.8-27b", "note": "宇文傑→愚人節 (term)"}
 {"start": 639.9, "pos": 1, "before": "像", "from": "回答", "to": "輝達", "after": "的價格就", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 723.23, "pos": 5, "before": "後外加是", "from": "儲", "to": "處", "after": "置股，", "source": "qwen:qwen/qwen3.8-27b", "note": "儲置股→處置股"}
@@ -11,6 +14,8 @@
 {"start": 1415.6, "pos": 2, "before": "這個", "from": "Enfynol", "to": "Amphenol", "after": "他做很多", "source": "git:bc19257"}
 {"start": 1575.12, "pos": 13, "before": "最老套的", "from": "青黃", "to": "秦皇", "after": "島，", "source": "qwen:qwen/qwen3.8-27b", "note": "青黃→秦皇; 青黃島→秦皇島"}
 {"start": 1585.38, "pos": 0, "before": "", "from": "青黃", "to": "秦皇", "after": "島真的超", "source": "qwen:qwen/qwen3.8-27b", "note": "青黃→秦皇; 青黃島→秦皇島"}
+{"start": 1647.14, "pos": 0, "before": "", "from": "馬來西亞", "to": "一堆", "after": "人私訊我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "馬來西亞人明顯誤聽"}
+{"start": 1647.14, "pos": 7, "before": "私訊我老", "from": "公", "to": "說你", "after": "是不是在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "馬來西亞人明顯誤聽"}
 {"start": 1744.8, "pos": 0, "before": "", "from": "普", "to": "譜", "after": "瑞還我錢", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1762.92, "pos": 0, "before": "", "from": "普", "to": "譜", "after": "瑞還我錢", "source": "qwen:qwen/qwen3.8-27b", "note": "普瑞→譜瑞"}
 {"start": 1841.77, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,3 +35,4 @@
 {"start": 2835.4, "pos": 3, "before": "但本土", "from": "付", "to": "複", "after": "委託的缺", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2858.6, "pos": 6, "before": "在台灣用", "from": "付", "to": "複", "after": "委託的話", "source": "qwen:qwen/qwen3.8-27b", "note": "付委託→複委託"}
 {"start": 2891.92, "pos": 3, "before": "那祝福", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2911.78, "pos": 0, "before": "", "from": "拉鍊卡到B", "to": "David66666", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「拉鍊卡到B」為幻覺，對照聽寫明確為聽眾帳號名 David66666。"}

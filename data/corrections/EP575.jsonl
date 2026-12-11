@@ -8,27 +8,40 @@
 {"start": 887.66, "pos": 10, "before": "RTX ", "from": "Pro6前", "to": "Pro 6000", "after": "，其實是", "source": "git:a4277a0"}
 {"start": 898.64, "pos": 8, "before": "可能像是", "from": "音", "to": "英", "after": "業達或是", "source": "git:a4277a0"}
 {"start": 898.64, "pos": 13, "before": "業達或是", "from": "聲", "to": "神", "after": "達，這類", "source": "llm:qwen/qwen3.8-27b", "note": "聲達→神達 (company)"}
+{"start": 1094.78, "pos": 1, "before": "我", "from": "岳", "to": "嶽", "after": "母家聽到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回疑問句「會」"}
+{"start": 1094.78, "pos": 6, "before": "母家聽到", "from": "後不", "to": "會不會", "after": "覺得我是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回疑問句「會」"}
 {"start": 1167.7, "pos": 39, "before": "大家分享", "from": "Grog", "to": "Grok", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
 {"start": 1176.54, "pos": 51, "before": "掉，可是", "from": "Grog", "to": "Grok", "after": "他會先生", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
 {"start": 1203.82, "pos": 7, "before": "面去開啟", "from": "Grog", "to": "Grok", "after": "，甚至在", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
+{"start": 1225.82, "pos": 15, "before": "，就AI", "from": "揚尾", "to": "陽痿", "after": "的感覺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文明確寫「AI揚尾」實為「AI陽痿」的誤聽，此處同樣應修正。"}
+{"start": 1232.8, "pos": 0, "before": "", "from": "他", "to": "它", "after": "可以伸出", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它、伸出→生出"}
+{"start": 1232.8, "pos": 3, "before": "它可以", "from": "伸", "to": "生", "after": "出各式各", "source": "dual_asr:breeze25+qwen4+pass2", "note": "他→它、伸出→生出"}
 {"start": 1524.73, "pos": 0, "before": "", "from": "Hawking", "to": "Joaquin", "after": " Pho", "source": "git:a4277a0"}
 {"start": 1568.71, "pos": 24, "before": "的女子，", "from": "Aida", "to": "癌大", "after": "你好，媽", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida你→癌大你; Aida你好→癌大你好"}
 {"start": 1583.05, "pos": 2, "before": "希望", "from": "Aida", "to": "癌大", "after": "可以給她", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可; Aida可以→癌大可以; 希望Aida→希望癌大; 希望Aida可→希望癌大可; 希望Aida可以→希望癌大可以; 望Aida→望癌大; 望Aida可→望癌大可; 望Aida可以→望癌大可以"}
 {"start": 1593.41, "pos": 13, "before": "，再麻煩", "from": "Aida", "to": "癌大", "after": "鼓勵媽媽", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida一→癌大一; Aida一家→癌大一家"}
 {"start": 1593.41, "pos": 27, "before": "，也祝福", "from": "Aida", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida一→癌大一; Aida一家→癌大一家"}
+{"start": 1690.1, "pos": 34, "before": "超小的結", "from": "結", "to": "節", "after": "，我八月", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「結節」為醫學用語（肺部結節），「結結」明顯誤聽"}
 {"start": 1849.8, "pos": 0, "before": "", "from": "連", "to": "鎌", "after": "倉幕府滅", "source": "git:a4277a0"}
 {"start": 1849.8, "pos": 11, "before": "後，北條", "from": "實", "to": "時", "after": "行如何利", "source": "git:a4277a0"}
 {"start": 2011.36, "pos": 12, "before": "3708", "from": "上尾", "to": " 上緯投控", "after": "", "source": "git:a4277a0"}
+{"start": 2019.78, "pos": 0, "before": "", "from": "這個GG大英", "to": "雞雞大陰", "after": "後來就比", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽眾綽號「雞雞大陰」被誤辨為「GG大英」，對照聽寫一致。"}
+{"start": 2019.78, "pos": 12, "before": "較少出現", "from": "了", "to": "", "after": "，但他在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽眾綽號「雞雞大陰」被誤辨為「GG大英」，對照聽寫一致。"}
+{"start": 2025.42, "pos": 45, "before": "麼什麼的", "from": "就會噴", "to": "那些朋友他真的是一個", "after": "，他真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏聽「那些朋友」"}
 {"start": 2066.88, "pos": 24, "before": "事情之中", "from": "掛", "to": "括", "after": "號屁如泰", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2209.6, "pos": 0, "before": "", "from": "Grak", "to": "Grok", "after": "的這個A", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
 {"start": 2316.68, "pos": 14, "before": "能唸叨，", "from": "國愛", "to": "股癌", "after": "您好，我", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
 {"start": 2322.88, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號寬寬的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2324.18, "pos": 16, "before": "股票大爆", "from": "失", "to": "升", "after": "，謝謝，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "股市術語為「大爆升」而非「大爆失」，對照聽寫一致。"}
+{"start": 2324.18, "pos": 34, "before": "股票大爆", "from": "失", "to": "升", "after": "，下面一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "股市術語為「大爆升」而非「大爆失」，對照聽寫一致。"}
+{"start": 2375.1, "pos": 0, "before": "", "from": "", "to": "那最後面發現說其實是男的", "after": "那你會開", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認漏句：現行逐字稿缺少「最後面發現說其實是男的」"}
 {"start": 2460.08, "pos": 5, "before": "攻大大好", "from": "掛", "to": "括", "after": "號，假設", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2522.12, "pos": 52, "before": "品，像是", "from": "避", "to": "碧", "after": "血狂殺也", "source": "qwen:qwen/qwen3.8-27b", "note": "避血→碧血"}
 {"start": 2793.79, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大，讚嘆", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2793.79, "pos": 7, "before": "大，讚嘆", "from": "愛", "to": "癌", "after": "大，我是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2815.51, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大如果有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2819.59, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大全家幸", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2862.45, "pos": 6, "before": "臺地小菜", "from": "集", "to": "雞", "after": "爆雷請注", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示確認「菜雞」為正確寫法，現行逐字稿誤為「小菜集」。"}
 {"start": 2864.87, "pos": 14, "before": "準時收聽", "from": "AIDA", "to": "癌大", "after": "的節目深", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2864.87, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "從疫情到", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; AIDA的→癌大的"}
 {"start": 2876.87, "pos": 2, "before": "想接", "from": "AIDA", "to": "癌大", "after": "的頻道分", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}

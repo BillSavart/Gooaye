@@ -1,6 +1,8 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "棉", "to": "眠", "after": "豆腐贊助", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 6.98, "pos": 16, "before": "還在觀望", "from": "棉", "to": "眠", "after": "豆腐的建", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 21.14, "pos": 13, "before": "牌而已，", "from": "棉", "to": "眠", "after": "豆腐不玩", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
+{"start": 21.14, "pos": 3, "before": "網購床", "from": "店", "to": "墊", "after": "不難選對", "source": "dual_asr:breeze25+qwen4+pass2", "note": "床店改床墊，保留眠豆腐"}
+{"start": 21.14, "pos": 31, "before": "各種慶。", "from": "", "to": "對品牌而已，眠豆腐不玩雙十一，不玩年中慶各種慶。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "床店改床墊，保留眠豆腐"}
 {"start": 30.7, "pos": 0, "before": "", "from": "棉", "to": "眠", "after": "豆腐的房", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 30.7, "pos": 9, "before": "間套餐，", "from": "棉", "to": "眠", "after": "豆腐的家", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
 {"start": 36.78, "pos": 16, "before": "想到就上", "from": "棉", "to": "眠", "after": "豆腐優惠", "source": "qwen:qwen/qwen3.8-27b", "note": "棉豆腐→眠豆腐"}
@@ -8,6 +10,8 @@
 {"start": 253.88, "pos": 8, "before": "大家都是", "from": "壽星", "to": "受薪", "after": "階級，", "source": "qwen:qwen/qwen3.8-27b", "note": "壽星→受薪; 壽星階→受薪階"}
 {"start": 582.08, "pos": 2, "before": "然後", "from": "臺子", "to": "台指", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 743.24, "pos": 12, "before": "普而上的", "from": "表弟", "to": "標的", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 939.78, "pos": 0, "before": "", "from": "現在", "to": "那", "after": "就盡量推", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那就盡量推吧」，漏了句首「那」。"}
+{"start": 940.72, "pos": 4, "before": "這個市場", "from": "要", "to": "會", "after": "告訴你答", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「這個市場會告訴你答案」，「要」應為「會」。"}
 {"start": 1268.88, "pos": 4, "before": "其實整體", "from": "COWAS", "to": "CoWoS", "after": "的成長性", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 1291.58, "pos": 2, "before": "像是", "from": "COWAS", "to": "CoWoS", "after": "的封裝，", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS的→CoWoS的"}
 {"start": 1709.3, "pos": 3, "before": "那祝福", "from": "AIDA", "to": "癌大", "after": "一家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
@@ -19,9 +23,11 @@
 {"start": 1809.04, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1869.94, "pos": 2, "before": "肯請", "from": "AIDA", "to": "癌大", "after": "解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1871.1, "pos": 6, "before": "來大家祝", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2104.15, "pos": 3, "before": "這個三", "from": "個心跳", "to": "顆星跳過", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「三個心跳」語意不通；對照聽寫為「三顆星跳過」（給三顆星但跳過），與前後文評分食物後請再給機會的語境一致。"}
 {"start": 2182.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大分享的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2362.19, "pos": 4, "before": "大家對於", "from": "育韻股", "to": "伊雲谷", "after": "這家公司", "source": "llm:qwen/qwen3.8-27b", "note": "育韻股→伊雲谷 (company)"}
 {"start": 2397.85, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2400.99, "pos": 2, "before": "推薦", "from": "挨", "to": "癌", "after": "大可以選", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2437.57, "pos": 7, "before": "採草莓，", "from": "", "to": "不要偷偷種草莓喔，感謝孟公大大，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「孟公」應為「主委」"}
 {"start": 2486.71, "pos": 0, "before": "", "from": "弟", "to": "地", "after": "跟我獨自", "source": "llm:qwen/qwen3.8-27b", "note": "弟→地 (proper_noun)"}
 {"start": 2504.01, "pos": 9, "before": "da對於", "from": "必思", "to": "BESI", "after": "未來的看", "source": "llm:qwen/qwen3.8-27b", "note": "必思→BESI (company)"}

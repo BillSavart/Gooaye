@@ -3,13 +3,19 @@
 {"start": 45.56, "pos": 15, "before": "搭郵輪，", "from": "Sally", "to": "Saily", "after": "也有支援", "source": "git:d43172a"}
 {"start": 53.52, "pos": 4, "before": "那另外買", "from": "Sally", "to": "Saily", "after": "的方案或", "source": "git:d43172a"}
 {"start": 67.98, "pos": 5, "before": "在要下載", "from": "Sally", "to": "Saily", "after": " APP", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 268.6, "pos": 65, "before": "是什麼開", "from": "鋼", "to": "槓", "after": "去買，你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「開鋼」應為「開槓」（槓桿）；「早上」與上下文語意不符，對照聽寫為「照樣」，文意更通順。"}
+{"start": 268.6, "pos": 70, "before": "去買，你", "from": "早上", "to": "照樣", "after": "會被wi", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「開鋼」應為「開槓」（槓桿）；「早上」與上下文語意不符，對照聽寫為「照樣」，文意更通順。"}
 {"start": 546.72, "pos": 35, "before": "常厲害，", "from": "優惠", "to": "幽火", "after": "老師是一", "source": "git:d43172a"}
 {"start": 546.72, "pos": 52, "before": "，鳥熊，", "from": "優惠", "to": "幽火", "after": "老師都是", "source": "git:d43172a"}
+{"start": 568.8, "pos": 99, "before": "蠻喜歡的", "from": "劃", "to": "畫", "after": "中仙，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "遊戲角色名應為「畫中仙」，非「劃中仙」。"}
+{"start": 586.6, "pos": 54, "before": "們未來有", "from": "照", "to": "朝", "after": "一日呢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「有朝一日」，非「有照一日」。"}
 {"start": 756.54, "pos": 129, "before": "後面這個", "from": "Castle", "to": "Kessel", "after": "最後面打", "source": "user", "note": "Castle=Kessel: NVIDIA 跟 SpaceX 的太空運算平台（使用者說明，2026-12-03）"}
+{"start": 935.18, "pos": 211, "before": "一定會講", "from": "毛", "to": "說", "after": "，持續維", "source": "dual_asr:breeze25+qwen4+pass2", "note": "講毛→講說，修正誤聽"}
 {"start": 1058.19, "pos": 115, "before": "他，呃，", "from": "被歐", "to": "背後", "after": "代表的意", "source": "git:d43172a"}
 {"start": 1315.99, "pos": 13, "before": "人去證明", "from": "瞭", "to": "了", "after": "吧，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1477.2, "pos": 0, "before": "", "from": "XOX", "to": "SOX", "after": ",", "source": "git:d43172a"}
 {"start": 1838.01, "pos": 6, "before": "整天都是", "from": "隻", "to": "只", "after": "講做多的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1851.19, "pos": 0, "before": "", "from": "我覺得", "to": "舉例", "after": "來說那時", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我覺得來說」語意不通，對照聽寫明確為「舉例來說」，且上下文為舉例說明烏俄戰爭被低估的情境。"}
 {"start": 1876.45, "pos": 3, "before": "或什麼", "from": "Enthropic", "to": "Anthropic", "after": "或什麼，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1899.09, "pos": 5, "before": "是說可能", "from": "Enthropic", "to": "Anthropic", "after": "上來全力", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1905.37, "pos": 2, "before": "反正", "from": "Enthropic", "to": "Anthropic", "after": "有噴我們", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}

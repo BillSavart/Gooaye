@@ -1,7 +1,17 @@
 {"start": 11.0, "pos": 12, "before": "威脅防護", "from": "Flat", "to": "Threat", "after": " Pro", "source": "git:a4277a0"}
 {"start": 11.0, "pos": 58, "before": "討厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 230.45, "pos": 0, "before": "", "from": "然後我", "to": "本來想說要不要", "after": "等盤後，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句修補：對照聽寫明確含「本來想說要不要」，現行逐字稿遺漏此片段。"}
+{"start": 645.84, "pos": 0, "before": "", "from": "應該改命", "to": "原來改名", "after": "這麼簡單", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講開戶補財庫、改名字的故事，「改命」應為「改名」；對照聽寫亦為「改名」。"}
+{"start": 679.66, "pos": 8, "before": "要說什麼", "from": "是我們", "to": "這種", "after": "迷信嘛。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「說什麼這種迷信」，語意更通順合理；現行逐字稿「什麼是我們迷信」明顯辨識錯誤。"}
+{"start": 745.76, "pos": 2, "before": "這個", "from": "由", "to": "有", "after": "不得了。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ漏聽這個，保留主詞"}
+{"start": 803.1, "pos": 1, "before": "但", "from": "是要", "to": "也稍微", "after": "講一下。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「但也稍微講一下就大家不要沉迷」，現行漏聽「也稍微」且「但是」應為「但也」。"}
+{"start": 862.91, "pos": 0, "before": "", "from": "就在", "to": "因為這", "after": "節目跟大", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ漏聽在，保留在"}
 {"start": 910.49, "pos": 2, "before": "一些", "from": "智銀", "to": "自營", "after": "或是一些", "source": "git:a4277a0"}
+{"start": 916.51, "pos": 5, "before": "後導致說", "from": "就", "to": "", "after": "手上不會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「導致說這手上的部位也不能夠下很多」，現行稿「手上不會也不能夠下很多」語序明顯有誤。"}
+{"start": 916.51, "pos": 7, "before": "致說手上", "from": "不會", "to": "的部位", "after": "也不能夠", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「導致說這手上的部位也不能夠下很多」，現行稿「手上不會也不能夠下很多」語序明顯有誤。"}
+{"start": 918.59, "pos": 14, "before": "想要去補", "from": "動", "to": "洞", "after": "了。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[925.69]明確提到「去把這個洞給補起來」，此處應為「補洞」而非「補動」。"}
 {"start": 960.85, "pos": 4, "before": "一些這種", "from": "Anapurna", "to": "Annapurna", "after": "的供應鏈", "source": "qwen:qwen/qwen3.8-27b", "note": "Anapurna→Annapurna"}
+{"start": 1014.3, "pos": 1, "before": "在", "from": "公園", "to": "供應鏈", "after": "看到的數", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「公園」為誤聽，對照聽寫與上下文（市場、備貨數字）均指向「供應鏈」。"}
 {"start": 1082.82, "pos": 9, "before": "可能會有", "from": "LGA", "to": "LGD", "after": "一起加入", "source": "llm:qwen/qwen3.8-27b", "note": "LGA→LGD (company)"}
 {"start": 1175.66, "pos": 6, "before": "在臺系的", "from": "ODN", "to": "ODM", "after": "這邊是有", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM; ODN這→ODM這; ODN這邊→ODM這邊"}
 {"start": 1190.2, "pos": 6, "before": "近呢因為", "from": "GV兩部機", "to": "GB200", "after": "。", "source": "git:a4277a0"}
@@ -24,6 +34,7 @@
 {"start": 1363.78, "pos": 4, "before": "那當然在", "from": "BRACOM", "to": "Broadcom", "after": "這邊他們", "source": "qwen:qwen/qwen3.8-27b", "note": "BRACOM→Broadcom"}
 {"start": 1429.8, "pos": 3, "before": "或是說", "from": "ODN", "to": "ODM", "after": "這邊去選", "source": "git:a4277a0"}
 {"start": 1441.82, "pos": 13, "before": "ASE到", "from": "RAC", "to": "Rack", "after": "的組裝的", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
+{"start": 1441.82, "pos": 7, "before": "服器的從", "from": "CHASE", "to": "Chassis", "after": "到Rac", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「CHASE」為語音辨識誤聽，原文應為伺服器術語 Chassis（機箱），與後文 Rack 構成完整的伺服器層級描述。"}
 {"start": 1448.44, "pos": 14, "before": "大家聊到", "from": "CRADLE", "to": "Credo", "after": "嘛。", "source": "llm:qwen/qwen3.8-27b", "note": "CRADLE→Credo (company)"}
 {"start": 1450.62, "pos": 1, "before": "跟", "from": "CRADLE", "to": "Credo", "after": "相關的S", "source": "llm:qwen/qwen3.8-27b", "note": "CRADLE→Credo (company)"}
 {"start": 1505.04, "pos": 21, "before": "可以看到", "from": "Nord", "to": "NOR", "after": " Fla", "source": "git:a4277a0"}
@@ -38,6 +49,8 @@
 {"start": 1693.66, "pos": 3, "before": "那你說", "from": "GRUG", "to": "Grok", "after": "可以聊色", "source": "git:a4277a0"}
 {"start": 1696.52, "pos": 0, "before": "", "from": "GRUG", "to": "Grok", "after": "可以聊色", "source": "qwen:qwen/qwen3.8-27b", "note": "GRUG→Grok"}
 {"start": 1705.44, "pos": 4, "before": "我不知道", "from": "GRUG", "to": "Grok", "after": "可以聊色", "source": "qwen:qwen/qwen3.8-27b", "note": "GRUG→Grok"}
+{"start": 1776.35, "pos": 13, "before": "感怎麼樣", "from": "環節", "to": "緩解", "after": "喔。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「環節」語意不通，對照聽寫為「緩解」，且上下文談的是匱乏感的調適，「緩解」完全吻合。"}
+{"start": 1831.15, "pos": 9, "before": "會覺得說", "from": "。", "to": "以前曾經是想要 earn more money", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫清楚顯示「他就會覺得說以前曾經是想要 earn more money」，現行逐字稿漏聽了整段受詞子句。"}
 {"start": 2006.36, "pos": 4, "before": "五星推推", "from": "愛", "to": "癌", "after": "大。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2007.36, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2008.74, "pos": 9, "before": "局巧遇到", "from": "愛", "to": "癌", "after": "大本人。", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -61,6 +74,7 @@
 {"start": 2672.24, "pos": 7, "before": "時他搬出", "from": "AIDA", "to": "癌大", "after": "也喜歡。", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2674.84, "pos": 3, "before": "可以請", "from": "AIDA", "to": "癌大", "after": "跟我大老", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2721.68, "pos": 5, "before": "來了一對", "from": "ACE", "to": " A's", "after": "。", "source": "git:a4277a0"}
+{"start": 2792.94, "pos": 1, "before": "那", "from": "A君", "to": " agent ", "after": "甚至直接", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 為「agent」，現行誤聽為「A君」。"}
 {"start": 2804.38, "pos": 3, "before": "就一對", "from": "Ace", "to": " A's", "after": "來現場。", "source": "git:a4277a0"}
 {"start": 2896.89, "pos": 6, "before": "是蠻喜歡", "from": "Night Rain", "to": "Nightreign", "after": "的。", "source": "git:a4277a0"}
 {"start": 2923.51, "pos": 0, "before": "", "from": "三三緣", "to": "33號遠征隊", "after": "真的也很", "source": "git:a4277a0"}

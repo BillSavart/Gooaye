@@ -2,6 +2,7 @@
 {"start": 354.89, "pos": 6, "before": "有基礎的", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
 {"start": 577.65, "pos": 9, "before": "監控環球", "from": "經", "to": "晶", "after": "這邊是有", "source": "qwen:qwen/qwen3.8-27b", "note": "環球經→環球晶"}
 {"start": 1071.07, "pos": 16, "before": "做更多的", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 1568.43, "pos": 8, "before": "的有群人", "from": "", "to": "會這樣相信就是說這些製藥產業是他媽的超貪婪的因為一顆藥還多少錢就像之前有人會去猜什麼", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句"}
 {"start": 1575.85, "pos": 2, "before": "那個", "from": "Bone", "to": "BOM", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Bone→BOM"}
 {"start": 1717.95, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大獎的很", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1724.07, "pos": 2, "before": "聽到", "from": "挨", "to": "癌", "after": "大節目喲", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -9,6 +10,8 @@
 {"start": 1826.77, "pos": 4, "before": "歡迎收聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2035.56, "pos": 2, "before": "可是", "from": "維銀", "to": "緯穎", "after": "就相對弱", "source": "qwen:qwen/qwen3.8-27b", "note": "維銀→緯穎"}
 {"start": 2077.6, "pos": 6, "before": "講說什麼", "from": "臺", "to": "台", "after": "積發哥都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2271.21, "pos": 0, "before": "", "from": "我跟", "to": "可是", "after": "她還是會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為互相妥協：她不理解我的工作內容但她仍願意聽；「我跟她」語意不通，對照聽寫「可是她」合理。"}
+{"start": 2345.61, "pos": 0, "before": "", "from": "最", "to": "昨天安", "after": "安有一次", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「最安有」為誤聽，對照聽寫與上下文（講媽媽的地獄梗笑話故事）均指向「昨天安安有一次」，為時間副詞片語。"}
 {"start": 2432.19, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號已經提", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2527.51, "pos": 3, "before": "你們的", "from": "賬", "to": "帳", "after": "戶給處理", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2588.47, "pos": 4, "before": "他也是孟", "from": "宮", "to": "恭", "after": "大的粉絲", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}

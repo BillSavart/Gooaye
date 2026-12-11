@@ -5,6 +5,10 @@
 {"start": 39.32, "pos": 25, "before": "可以拿到", "from": "Sally", "to": "Saily", "after": "抵用金，", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 48.26, "pos": 11, "before": "搭郵輪，", "from": "Sally", "to": "Saily", "after": "現在也支", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 62.58, "pos": 4, "before": "現在下載", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 436.99, "pos": 0, "before": "", "from": "", "to": "這些我其實都知道，那", "after": "我只是有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「這些我其實都知道那」，現行逐字稿漏掉此句。"}
+{"start": 477.73, "pos": 0, "before": "", "from": "", "to": "媽的", "after": "你發那個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認有「媽的」語助詞及「那個」，現行漏字。"}
+{"start": 477.73, "pos": 4, "before": "媽的你發", "from": "", "to": "的", "after": "那個球也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認有「媽的」語助詞及「那個」，現行漏字。"}
+{"start": 480.09, "pos": 2, "before": "那是", "from": "有", "to": "自己的", "after": "問題，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那是自己的問題」，現行漏掉「自己」。"}
 {"start": 525.03, "pos": 8, "before": "就有那個", "from": "新入股", "to": "星露谷", "after": "嘛，", "source": "git:d43172a"}
 {"start": 688.65, "pos": 9, "before": "50或是", "from": "VO", "to": "VOO", "after": "或是VT", "source": "git:d43172a"}
 {"start": 731.49, "pos": 11, "before": "後面開的", "from": "EPI", "to": "EPS", "after": ",", "source": "git:d43172a"}
@@ -15,8 +19,12 @@
 {"start": 1084.43, "pos": 7, "before": "nAI跟", "from": "Amplify", "to": "Anthropic", "after": ",", "source": "git:d43172a"}
 {"start": 1297.85, "pos": 7, "before": "過額外的", "from": "AGE", "to": "Edge", "after": "獲得的東", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1365.43, "pos": 14, "before": "些什麼含", "from": "乳", "to": "氟", "after": "材料，", "source": "review", "note": "tier1b: fluoropolymer"}
+{"start": 1474.21, "pos": 5, "before": "會有一堆", "from": "像", "to": "不知道叫什麼", "after": "育兒專家", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「不知道叫什麼」口語填充詞，現行逐字稿漏聽。"}
+{"start": 1508.85, "pos": 0, "before": "", "from": "AI", "to": "也應該", "after": "來講，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「AI」與上下文語意不符；對照聽寫為「也應該」，承接前文「對於自己的孩子或工作」，語句通順。"}
 {"start": 1690.61, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1727.95, "pos": 8, "before": "的一些財", "from": "產", "to": "報", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「財產」→「財報」：上下文談記憶體股能否靠財報翻身，語音清晰為財報。"}
 {"start": 1759.09, "pos": 8, "before": "兩次錄製", "from": "幼稚島", "to": "優質的", "after": "節目，", "source": "git:d43172a"}
+{"start": 2017.7, "pos": 12, "before": "也不一定", "from": "這樣", "to": "在未來", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫還原為「也不一定在未來工作或生活上會幫助到的東西」，現行逐字稿誤將「在未來」聽成「這樣」。"}
 {"start": 2040.42, "pos": 2, "before": "我看", "from": "新商店", "to": "信昌電", "after": "一直上去", "source": "llm:qwen/qwen3.8-27b", "note": "新商店→信昌電 (company)"}
 {"start": 2056.6, "pos": 2, "before": "你看", "from": "新商店", "to": "信昌電", "after": "上去，", "source": "llm:qwen/qwen3.8-27b", "note": "新商店→信昌電 (company)"}
 {"start": 2072.76, "pos": 5, "before": "家跑去拿", "from": "鬱金", "to": "玉晶", "after": "光，", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
@@ -35,6 +43,7 @@
 {"start": 2714.26, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
 {"start": 2718.7, "pos": 9, "before": "後拿多少", "from": "頭", "to": "投", "after": "片這種，", "source": "git:d43172a"}
 {"start": 2743.1, "pos": 0, "before": "", "from": "Mula", "to": "Miula", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
+{"start": 2748.7, "pos": 0, "before": "", "from": "", "to": "這些人我覺得人品", "after": "都還蠻不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「這些人我覺得人品」，現行逐字稿漏聽。"}
 {"start": 2756.78, "pos": 6, "before": "就是擺明", "from": "瞭", "to": "了", "after": "老子是小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2835.12, "pos": 4, "before": "什麼叫做", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 2861.74, "pos": 3, "before": "就是說", "from": "頭", "to": "投", "after": "片我都掌", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}

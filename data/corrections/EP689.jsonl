@@ -1,5 +1,7 @@
 {"start": 57.72, "pos": 3, "before": "火速上", "from": "Doctor Check", "to": "Dr.情趣", "after": "。", "source": "git:d43172a"}
+{"start": 69.7, "pos": 19, "before": "訊欄，有", "from": "訓練", "to": "興趣的", "after": "朋友可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「訓練」應為「興趣」（同音誤聽），且漏了「的」字；對照聽寫明確為「有興趣的朋友可以去參考看看」。"}
 {"start": 162.64, "pos": 61, "before": "o裡面有", "from": "Coplay", "to": "Coldplay", "after": "的歌，也", "source": "git:d43172a"}
+{"start": 197.88, "pos": 8, "before": "想法來講", "from": "", "to": "，但我自己的想法是這樣", "after": "，但我相", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「但我自己的想法是這樣」被漏掉，現行逐字稿直接跳到「我相信」。"}
 {"start": 652.53, "pos": 0, "before": "", "from": "沒", "to": "美", "after": "債的殖利", "source": "qwen:qwen/qwen3.8-27b", "note": "沒債→美債"}
 {"start": 734.57, "pos": 2, "before": "就是", "from": "WhatsWeGeneral", "to": "Wall Street Journal", "after": "", "source": "git:d43172a"}
 {"start": 735.59, "pos": 6, "before": "有一個報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -8,9 +10,11 @@
 {"start": 1370.11, "pos": 2, "before": "這些", "from": "OSET", "to": "OSAT", "after": "或是封裝", "source": "git:d43172a"}
 {"start": 1638.52, "pos": 0, "before": "", "from": "dispact", "to": "destack", "after": "的一個狀", "source": "llm:qwen/qwen3.8-27b", "note": "dispact→destack (term)"}
 {"start": 1641.08, "pos": 2, "before": "這個", "from": "dispact", "to": "destack", "after": "的原因", "source": "llm:qwen/qwen3.8-27b", "note": "dispact→destack (term)"}
+{"start": 1646.48, "pos": 1, "before": "就", "from": "覺得", "to": "舉例來", "after": "說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「就舉例來說」，且後文接「12Hi、16Hi的話」正是舉例內容，語意完全吻合。現行逐字稿漏聽了「舉例來」。"}
 {"start": 1648.52, "pos": 0, "before": "", "from": "12high 16high", "to": "12Hi、16Hi", "after": "的話", "source": "git:d43172a"}
 {"start": 1657.94, "pos": 4, "before": "我可以用", "from": "科", "to": "顆", "after": "數去拼容", "source": "llm:qwen/qwen3.8-27b", "note": "科數→顆數 (term)"}
 {"start": 1659.2, "pos": 5, "before": "以他去做", "from": "dispact", "to": "destack", "after": "", "source": "llm:qwen/qwen3.8-27b", "note": "dispact→destack (term)"}
+{"start": 1714.32, "pos": 0, "before": "", "from": "Q", "to": "Q&A", "after": "的部分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 career（即 Q&A），現行逐字稿漏掉 A"}
 {"start": 2037.48, "pos": 4, "before": "猛工有看", "from": "凡", "to": "《凡人", "after": "修仙逆玲", "source": "git:d43172a"}
 {"start": 2037.48, "pos": 9, "before": "凡人修仙", "from": "逆玲瓏", "to": "傳》、《仙逆》、《靈籠》", "after": "", "source": "git:d43172a"}
 {"start": 2110.84, "pos": 5, "before": "為在投資", "from": "帽簾", "to": "貿聯", "after": "的時候", "source": "git:d43172a"}
@@ -19,4 +23,6 @@
 {"start": 2191.86, "pos": 5, "before": "可能看完", "from": "回答的", "to": "輝達的 ", "after": "800V", "source": "git:d43172a"}
 {"start": 2191.86, "pos": 13, "before": "800V", "from": "", "to": " ", "after": "報告", "source": "git:d43172a"}
 {"start": 2838.25, "pos": 9, "before": "加一家法", "from": "術", "to": "說", "after": "會", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 2952.85, "pos": 7, "before": "分到這個", "from": "序", "to": " share 啊", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「序」是「share」的誤聽，前後文討論 TAM 與市場佔比，對照聽寫明確為 share。"}
+{"start": 2953.83, "pos": 9, "before": "分到這個", "from": "序", "to": " share", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「序」應為英文「share」。"}
 {"start": 3002.37, "pos": 7, "before": "訂閱那個", "from": "慢報pro", "to": "曼報 Pro", "after": "", "source": "git:d43172a"}

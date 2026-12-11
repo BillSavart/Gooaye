@@ -2,15 +2,25 @@
 {"start": 4.16, "pos": 3, "before": "第一代", "from": "菲利普", "to": "飛利浦", "after": "放心充行", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 7.54, "pos": 2, "before": "這次", "from": "菲利普", "to": "飛利浦", "after": "放心充好", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 24.94, "pos": 0, "before": "", "from": "菲利普", "to": "飛利浦", "after": "放心充2", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 89.42, "pos": 164, "before": "，就金寶", "from": "殘", "to": "慘", "after": "案2.0", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「殘案」應為「慘案」，對照聽寫亦為「金寶慘案」。"}
 {"start": 119.38, "pos": 181, "before": "呢，吃了", "from": "一年到", "to": " In-N-Out", "after": "之後，我", "source": "git:a4277a0"}
 {"start": 149.38, "pos": 119, "before": "直跑去吃", "from": "硬來", "to": " In-N-Out", "after": "，那當然", "source": "git:a4277a0"}
 {"start": 179.38, "pos": 43, "before": "有注意到", "from": "Andreal", "to": "Anduril", "after": " Ind", "source": "git:a4277a0"}
 {"start": 209.38, "pos": 102, "before": "上面寫上", "from": "Andreal", "to": "Anduril", "after": " Ind", "source": "git:a4277a0"}
 {"start": 239.38, "pos": 13, "before": "那個上蓋", "from": "Pomeraki", "to": "Palmer Luckey", "after": "創辦人自", "source": "git:a4277a0"}
+{"start": 299.38, "pos": 110, "before": "上面的一", "from": "表", "to": "格", "after": "，就是1", "source": "dual_asr:breeze25+qwen4+pass2", "note": "拍賣出價單位是「一格」非「一表」，同音致誤。"}
+{"start": 299.38, "pos": 136, "before": "，然後不", "from": "然", "to": "知道為什麼", "after": "我就覺得", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「不知道為什麼」，對照聽寫明確含此句。"}
 {"start": 361.36, "pos": 5, "before": "面有一個", "from": "Pomelaki", "to": "Palmer Luckey", "after": "的簽名，", "source": "git:a4277a0"}
+{"start": 361.36, "pos": 28, "before": "底是他媽", "from": "撒笑", "to": "三小", "after": "，可是沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「撒笑」為「三小」同音誤聽，屬常見髒話口語。"}
 {"start": 399.88, "pos": 34, "before": "，但吃到", "from": "鷹眼藥", "to": " In-N-Out", "after": "，我就覺", "source": "git:a4277a0"}
 {"start": 450.11, "pos": 214, "before": "我買遊戲", "from": "網", "to": "王", "after": "卡，我老", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 450.11, "pos": 116, "before": "後想一些", "from": "都", "to": "有的", "after": "沒有，但", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「想一些有的沒有」，現行逐字稿漏掉「有的」。"}
+{"start": 479.67, "pos": 0, "before": "", "from": "他有嗎？", "to": "它有帽子，就一樣Logo直接打在中間，我說這個不能買，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿「他有嗎？」為幻覺截斷；對照聽寫此處有完整語句描述帽子的Logo與謝孟恭的反對，且後文[483.25]正好接續「這個你穿出去」，中間內容被吞掉。"}
+{"start": 483.25, "pos": 222, "before": "好，東西", "from": "要", "to": "好", "after": "吃，隨便", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要吃」應為「好吃」（上下文在誇洛杉磯）；「走進去」對照聽寫為「走進」。"}
+{"start": 483.25, "pos": 229, "before": "隨便走進", "from": "去", "to": "", "after": "任何一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要吃」應為「好吃」（上下文在誇洛杉磯）；「走進去」對照聽寫為「走進」。"}
 {"start": 513.09, "pos": 22, "before": "一個叫做", "from": "Air One", "to": "Erewhon", "after": "的一個超", "source": "git:a4277a0"}
+{"start": 513.09, "pos": 213, "before": "一個在市", "from": "", "to": "郊，價格都會不一樣，所以對我來講就還蠻習慣的，然後這個超市呢，就是上網Google一下才知道，他叫貴婦超市啊，就說他的價格是特別貴，那我自己看下來就覺得說，感覺還行啊，就是像在歐洲的時候也知道說，他每個超市的價格都不一樣，我覺得跟我們台灣不太一樣的點是，台灣的超市好像各家的價格都不會差太遠，那他們的那個價格是可以差很大，就是不同品牌的超市，或者說可能location不一樣，一個是在市區裡面，一個在市", "after": "角，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此段為跨段落接續，對照聽寫確認「市角」應為「市郊」，且漏掉「價格都會不一樣，所以對我來講就還蠻習慣的」。"}
+{"start": 545.05, "pos": 110, "before": "，你要做", "from": "油家", "to": "yoga", "after": "，wel", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「油家」為「yoga」誤聽，對照聽寫確認。"}
 {"start": 608.29, "pos": 119, "before": "ily ", "from": "Mills", "to": "Mail", "after": "的東西，", "source": "git:a4277a0"}
 {"start": 668.53, "pos": 38, "before": "大家聊完", "from": "揮打", "to": "輝達", "after": "，然後臺", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 697.97, "pos": 163, "before": "他佔整個", "from": "RAC", "to": "Rack", "after": "的價格這", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
@@ -57,8 +67,14 @@
 {"start": 2441.39, "pos": 4, "before": "還是希望", "from": "挨", "to": "癌", "after": "大可以祝", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2447.15, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2456.59, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2502.23, "pos": 3, "before": "適合在", "from": "意", "to": "義", "after": "大利旅遊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "繁體中文標準譯名應為「義大利」，非「意大利」。對照聽寫亦為「義大利」。"}
+{"start": 2508.21, "pos": 0, "before": "", "from": "", "to": "剛畢業的高中生", "after": "落落的發", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「剛畢業的高高中生」，現行逐字稿漏聽。"}
+{"start": 2536.67, "pos": 0, "before": "", "from": "", "to": "restaurant ", "after": "那種比較", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有說 restaurant，現行逐字稿漏詞。"}
 {"start": 2695.55, "pos": 4, "before": "讓我今年", "from": "每", "to": "美", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2697.71, "pos": 0, "before": "", "from": "Panty", "to": "Palantir", "after": "的射出", "source": "qwen:qwen/qwen3.8-27b", "note": "Panty→Palantir"}
+{"start": 2775.07, "pos": 0, "before": "", "from": "祝他", "to": "12月9號是她", "after": "生日", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文語意不通，修正"}
+{"start": 2941.45, "pos": 5, "before": "也不是全", "from": "面的", "to": "部喔", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「全面的」與上下文（貧富不均）語意不合，對照聽寫為「全部喔」，語音更吻合。"}
 {"start": 2977.67, "pos": 1, "before": "用", "from": "P1", "to": "P/E", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "P1→P/E"}
 {"start": 3005.35, "pos": 2, "before": "你看", "from": "臺", "to": "台", "after": "積跌到3", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 3006.91, "pos": 2, "before": "你媽", "from": "回答", "to": "輝達", "after": "跌到", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 3068.59, "pos": 7, "before": "認為這波", "from": "旋轉", "to": "真的走了", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「旋轉」在此語境不通，對照聽寫為「真的走了」，意為這波景氣循環走勢比預期久。"}

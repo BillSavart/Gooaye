@@ -1,6 +1,13 @@
 {"start": 0.0, "pos": 18, "before": "集節目由", "from": "實情", "to": "時晴", "after": "淨透隱形", "source": "llm:qwen/qwen3.8-27b", "note": "實情→時晴 (company)"}
+{"start": 28.78, "pos": 6, "before": "承受太太", "from": "泡", "to": "的砲", "after": "火又是另", "source": "dual_asr:breeze25+qwen4+pass2", "note": "泡火→砲火，去掉多餘「的」"}
+{"start": 28.78, "pos": 12, "before": "火又是另", "from": "", "to": "外", "after": "一件事。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "泡火→砲火，去掉多餘「的」"}
 {"start": 66.6, "pos": 21, "before": "單送萬用", "from": "巨字", "to": "去漬", "after": "粉。", "source": "git:d43172a"}
 {"start": 70.42, "pos": 8, "before": "碼送5%", "from": "Mobi", "to": " mo幣", "after": "，更多優", "source": "git:d43172a"}
+{"start": 110.46, "pos": 12, "before": "為我是小", "from": "三了", "to": "次郎嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「因為我是小次郎嘛」，且後文緊接「小次郎的那個Crop Top」可確認角色名；現行稿誤將「小次郎嘛」聽成「小三了」。"}
+{"start": 218.8, "pos": 16, "before": "台北兒童", "from": "心", "to": "新", "after": "樂園，然", "source": "dual_asr:breeze25+qwen4+pass2", "note": "台北知名景點為「兒童新樂園」，非「兒童心樂園」"}
+{"start": 365.7, "pos": 11, "before": "些事件作", "from": "業", "to": "為錨點的話", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "作業→作為錨點，銜接下句"}
+{"start": 395.94, "pos": 5, "before": "之在前幾", "from": "天的時候", "to": "次", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文提到「還被人家拍到」是具體某一次事件，對照聽寫為「前幾次」而非「前幾天的時候」。"}
+{"start": 485.7, "pos": 10, "before": "邊有聽眾", "from": "抓", "to": "說要", "after": "合照，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「抓」與「說要」語音相近但語意不通，對照聽寫明確為「說要合照」。"}
 {"start": 659.04, "pos": 11, "before": "在各種正", "from": "惡", "to": "二", "after": "的產品裡", "source": "git:d43172a"}
 {"start": 665.94, "pos": 8, "before": "是那種正", "from": "惡", "to": "二", "after": "的產品，", "source": "git:d43172a"}
 {"start": 672.82, "pos": 4, "before": "如果說正", "from": "惡", "to": "二", "after": "的融資要", "source": "git:d43172a"}
@@ -10,6 +17,7 @@
 {"start": 1186.22, "pos": 5, "before": "個最高的", "from": "JODOWN", "to": "Drawdown", "after": ",", "source": "git:d43172a"}
 {"start": 1194.0, "pos": 6, "before": "波那個正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 1196.18, "pos": 3, "before": "那個正", "from": "惡", "to": "二", "after": "的融資，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 1216.22, "pos": 0, "before": "", "from": "", "to": "然後什麼才會怎麼樣，因為我覺得大家都是市場參與者，大家都不好受，", "after": "所以沒有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示此處有漏句「然後什麼才會怎麼樣因為我覺得大家都是市場參與者大家都不好受」，現行逐字稿直接跳到「所以沒有必要」，漏掉了中間整段語句。"}
 {"start": 1263.64, "pos": 3, "before": "因為有", "from": "GENTI", "to": "Agentic", "after": " AI要", "source": "git:d43172a"}
 {"start": 1359.66, "pos": 2, "before": "就是", "from": "Grand i Rapid", "to": "Granite Rapids", "after": "主力用的", "source": "git:d43172a"}
 {"start": 1371.38, "pos": 6, "before": "再來就是", "from": "eMIB", "to": "EMIB", "after": "的先進有", "source": "git:d43172a"}
@@ -22,9 +30,15 @@
 {"start": 1920.82, "pos": 17, "before": "Long", "from": " Show ", "to": "/Short（多空部位）", "after": "調整，", "source": "git:d43172a"}
 {"start": 2078.52, "pos": 8, "before": "才有這個", "from": "骨牌", "to": "股癌", "after": "的誕生，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
 {"start": 2080.98, "pos": 3, "before": "那這個", "from": "骨牌", "to": "股癌", "after": "誕生就是", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 2243.34, "pos": 0, "before": "", "from": "然後去", "to": "或是", "after": "那種什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「或是那種什麼傳統學校之類」，現行逐字稿誤將「或是」聽成「然後去」、多了一個「裡」字。"}
+{"start": 2243.34, "pos": 12, "before": "學校之類", "from": "的", "to": "", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「或是那種什麼傳統學校之類」，現行逐字稿誤將「或是」聽成「然後去」、多了一個「裡」字。"}
+{"start": 2547.1, "pos": 3, "before": "親愛的", "from": "MKHGa", "to": "mkhk", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「MKHGa」為幻覺，對照聽寫確認原音為「mkhk」（聽眾代稱）。"}
 {"start": 2558.1, "pos": 5, "before": "該說他是", "from": "Marvel", "to": "Marvell", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2564.5, "pos": 8, "before": "去吃這個", "from": "Lument", "to": "Lumentum", "after": ",", "source": "git:d43172a"}
 {"start": 2586.58, "pos": 3, "before": "算是把", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:d43172a"}
 {"start": 2589.64, "pos": 0, "before": "", "from": "BRAKON", "to": "Broadcom", "after": "的東西就", "source": "git:d43172a"}
 {"start": 2605.7, "pos": 0, "before": "", "from": "Ansemi", "to": "onsemi", "after": "也是跑去", "source": "git:d43172a"}
+{"start": 2689.92, "pos": 2, "before": "因為", "from": "，", "to": "你如果是", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「因為你如果是用演的」，現行逐字稿漏掉「你如果是」三個字。"}
+{"start": 2957.5, "pos": 8, "before": "000多", "from": "拍", "to": "跑", "after": "到400", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「拍到」為誤聽，對照聽寫明確為「跑到」；其後漏譯整句「你還想怎麼樣他回答了一下那也算是正常的啦」。"}
+{"start": 2957.5, "pos": 16, "before": "00多，", "from": "", "to": "你還想怎麼樣，他回答了一下，那也算是正常的啦。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「拍到」為誤聽，對照聽寫明確為「跑到」；其後漏譯整句「你還想怎麼樣他回答了一下那也算是正常的啦」。"}
 {"start": 3039.2, "pos": 1, "before": "大", "from": "意觀", "to": "立光", "after": "的話，", "source": "git:d43172a"}

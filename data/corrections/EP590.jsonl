@@ -1,22 +1,38 @@
 {"start": 45.23, "pos": 17, "before": "的連結 ", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 45.23, "pos": 48, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，購買獨", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 173.01, "pos": 0, "before": "", "from": "但", "to": "當然", "after": "我沒有那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿此處明顯聽錯：「但我」應為「當然我」、「從來都」應為「從頭到尾」、漏掉了「說別人什麼」且多出幻覺的「婚姻」。對照聽寫與前後文（174.89 接續「說別"}
+{"start": 173.01, "pos": 12, "before": "思，我從", "from": "來", "to": "頭到尾", "after": "都不想要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿此處明顯聽錯：「但我」應為「當然我」、「從來都」應為「從頭到尾」、漏掉了「說別人什麼」且多出幻覺的「婚姻」。對照聽寫與前後文（174.89 接續「說別"}
+{"start": 173.01, "pos": 20, "before": "不想要去", "from": "婚姻", "to": "說別人什麼", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿此處明顯聽錯：「但我」應為「當然我」、「從來都」應為「從頭到尾」、漏掉了「說別人什麼」且多出幻覺的「婚姻」。對照聽寫與前後文（174.89 接續「說別"}
 {"start": 388.17, "pos": 5, "before": "們太聰明", "from": "瞭", "to": "了", "after": "，就像有", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 684.18, "pos": 0, "before": "", "from": "吃", "to": "癡", "after": "漢在蹲點", "source": "git:a4277a0"}
 {"start": 744.18, "pos": 0, "before": "", "from": "90", "to": "9、10", "after": "月要到了", "source": "git:a4277a0"}
+{"start": 793.67, "pos": 26, "before": "後發現說", "from": "落", "to": "烙", "after": "賽失誤", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「烙賽」是閩南語常用詞，意為搞砸／爛掉；ASR 聽成同音的「落賽」。"}
 {"start": 840.69, "pos": 0, "before": "", "from": "精力", "to": "晶粒", "after": "的生產商", "source": "git:a4277a0"}
+{"start": 863.59, "pos": 2, "before": "會多", "from": "一點", "to": "好", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「會多好」，語意為「明年會好，只是說會多好」，現行逐字稿誤將「好」聽為「一點」。"}
+{"start": 964.98, "pos": 36, "before": "是已經有", "from": "民事", "to": "明示", "after": "暗示，就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意上「明示暗示」才合理，「民事暗示」為同音誤聽"}
 {"start": 1068.36, "pos": 29, "before": "我的回檔", "from": "JODAN", "to": "Drawdown", "after": "一般會比", "source": "git:a4277a0"}
 {"start": 1083.7, "pos": 22, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1109.76, "pos": 12, "before": "個頭片跟", "from": "COWAS", "to": "CoWoS", "after": "來看的話", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1109.76, "pos": 9, "before": "2的一個", "from": "頭", "to": "投", "after": "片跟Co", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 頭片→投片"}
 {"start": 1236.11, "pos": 3, "before": "下一代", "from": "Ruby", "to": "Rubin", "after": "，然後或", "source": "qwen:qwen/qwen3.8-27b", "note": "Ruby→Rubin"}
+{"start": 1246.25, "pos": 9, "before": "市場樂觀", "from": "欲喜", "to": "預期", "after": "的這樣的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「樂觀欲喜」為明顯聽錯，對照聽寫與上下文語意均指向「樂觀預期」。"}
 {"start": 1280.53, "pos": 17, "before": "反正他叫", "from": "Boltra", "to": "Baltra", "after": "", "source": "git:a4277a0"}
 {"start": 1480.98, "pos": 57, "before": "ngs ", "from": "Code", "to": "Call", "after": "的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1490.58, "pos": 8, "before": "我覺得這", "from": "部", "to": "波", "after": "行情很神", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「部」為「波」之誤聽，對照聽寫與上下文均為「這波行情」。"}
+{"start": 1494.78, "pos": 9, "before": "nAI的", "from": "CheckGPT", "to": "ChatGPT", "after": "沒有這樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "OpenAI 的產品名稱為 ChatGPT，「CheckGPT」為誤聽。"}
+{"start": 1494.78, "pos": 24, "before": "子橫空出", "from": "事", "to": "世", "after": "的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語為「橫空出世」，「事」為誤聽。"}
 {"start": 1552.34, "pos": 5, "before": "正我就是", "from": "隻", "to": "只", "after": "為AI,", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1591.0, "pos": 12, "before": "與者，以", "from": "泰國", "to": "台股", "after": "來講，一", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
 {"start": 1622.28, "pos": 5, "before": "論是事業", "from": "掛", "to": "括", "after": "號，離職", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1662.72, "pos": 27, "before": "後去收到", "from": "五", "to": "無", "after": "聲卡這個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「收到無聲卡」為求職術語，對照聽寫確認。"}
+{"start": 1672.02, "pos": 8, "before": "是你可能", "from": "自己人", "to": "之前", "after": "過得太爽", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「自己人」明顯誤聽，對照聽寫為「之前」。"}
 {"start": 1939.59, "pos": 30, "before": "能拿到的", "from": "DL", "to": "Deal", "after": "都會是一", "source": "git:a4277a0"}
+{"start": 2141.17, "pos": 9, "before": "拜天要收", "from": "件", "to": "假", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為假期結束，「收假」才是正確用詞；「收件」為同音誤聽。"}
 {"start": 2486.95, "pos": 6, "before": "天那個林", "from": "志聖", "to": "智勝", "after": "的女兒，", "source": "llm:qwen/qwen3.8-27b", "note": "林志聖→林智勝 (proper_noun)"}
 {"start": 2495.13, "pos": 8, "before": "果他媽林", "from": "志聖", "to": "智勝", "after": "看到這個", "source": "llm:qwen/qwen3.8-27b", "note": "林志聖→林智勝 (proper_noun)"}
 {"start": 2498.31, "pos": 24, "before": "什麼，林", "from": "志聖", "to": "智勝", "after": "戴假髮，", "source": "llm:qwen/qwen3.8-27b", "note": "林志聖→林智勝 (proper_noun)"}
+{"start": 2587.34, "pos": 11, "before": "，就是他", "from": "知道", "to": "是那種", "after": "很無聊的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「知道」與上下文語意不通；對照聽寫為「他是那種」，且後文接「很無聊，然後以前你那種國中很聰明的朋友」，語意連貫。"}
 {"start": 2593.48, "pos": 2, "before": "都鬼", "from": "ID", "to": " idea", "after": "的人，然", "source": "git:a4277a0"}
 {"start": 2836.84, "pos": 2, "before": "你回", "from": "答", "to": "檔", "after": "的時候不", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→回檔; 回答→輝達"}
+{"start": 2861.0, "pos": 16, "before": "好像不會", "from": "言", "to": "以為", "after": "他是做詐", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「言他」明顯為「以為他」的誤辨識，對照聽寫確認。"}
+{"start": 2887.58, "pos": 26, "before": "也可以做", "from": "的", "to": "到", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「做到」，語意更完整"}

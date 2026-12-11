@@ -1,7 +1,14 @@
 {"start": 25.3, "pos": 13, "before": "脅防護、", "from": "Flat", "to": "Threat", "after": " Pro", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat; 彈珠式→彈出式"}
 {"start": 25.3, "pos": 54, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "Flat→Threat; 彈珠式→彈出式"}
+{"start": 36.08, "pos": 44, "before": "電腦用、", "from": "拼", "to": "平", "after": "板也可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「平板」，指行動裝置，現行逐字稿誤聽為「拼板」。"}
 {"start": 43.86, "pos": 27, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 43.86, "pos": 53, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 51.84, "pos": 8, "before": "優惠方案", "from": "想", "to": "享", "after": "贈送4個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「享贈送」，意為享有贈送，現行逐字稿誤聽為「想」。"}
+{"start": 71.18, "pos": 9, "before": "退出三達", "from": "肌", "to": "基", "after": "，然後開", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處指Scientology（三達基／山達基教），現行逐字稿誤聽為「三達肌」。"}
+{"start": 71.18, "pos": 19, "before": "爆料三達", "from": "肌", "to": "基", "after": "，講說什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，Scientology應為「三達基」。"}
+{"start": 71.18, "pos": 27, "before": "什麼三達", "from": "肌", "to": "基", "after": "贊助了一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，Scientology應為「三達基」。"}
+{"start": 71.18, "pos": 54, "before": "ious", "from": "在豐", "to": "跟範·", "after": "迪索什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "豐→範；在→跟；加中間點"}
+{"start": 71.18, "pos": 63, "before": "什麼的。", "from": "", "to": "。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "豐→範；在→跟；加中間點"}
 {"start": 187.23, "pos": 47, "before": "走全部的", "from": "CZL", "to": "CCL", "after": "嗎，什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "CZL→CCL"}
 {"start": 187.23, "pos": 40, "before": "說什麼，", "from": "抖三", "to": "斗山", "after": "拿走全部", "source": "llm:qwen/qwen3.8-27b", "note": "抖三→斗山 (company)"}
 {"start": 195.73, "pos": 20, "before": "的，那個", "from": "抖三", "to": "斗山", "after": "只是因為", "source": "llm:qwen/qwen3.8-27b", "note": "抖三→斗山 (company)"}
@@ -18,9 +25,12 @@
 {"start": 692.53, "pos": 3, "before": "用它的", "from": "Bone", "to": "BOM ", "after": "表來看還", "source": "git:bc19257"}
 {"start": 694.89, "pos": 2, "before": "它的", "from": "Bone", "to": "BOM", "after": " Cos", "source": "git:bc19257"}
 {"start": 768.91, "pos": 3, "before": "他不是", "from": "隻", "to": "只", "after": "賣一些什", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 873.4, "pos": 2, "before": "討論", "from": "然後覺得", "to": "舉例來", "after": "說在美國", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「討論舉例來說」，且上下文正在舉美國消費者反對卡 TikTok 的例子，語意吻合。"}
 {"start": 921.28, "pos": 12, "before": "理想以及", "from": "BRD", "to": "BYD", "after": "造成的影", "source": "git:bc19257"}
 {"start": 921.28, "pos": 3, "before": "或者說", "from": "未", "to": "蔚", "after": "來小鵬跟", "source": "qwen:qwen/qwen3.8-27b", "note": "未來→蔚來"}
 {"start": 991.88, "pos": 16, "before": "那種就是", "from": "A-HON", "to": "A-hole", "after": "幹的，", "source": "git:bc19257"}
+{"start": 1278.66, "pos": 4, "before": "第一位劍", "from": "虎", "to": "湖", "after": "山下韭菜", "source": "dual_asr:breeze25+qwen4+pass2", "note": "地名與帳號名修正"}
+{"start": 1278.66, "pos": 7, "before": "劍湖山下", "from": "韭", "to": "酒", "after": "菜，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "地名與帳號名修正"}
 {"start": 1288.48, "pos": 6, "before": "一路做空", "from": "臺子旗", "to": "台指期", "after": "的我，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1310.8, "pos": 5, "before": "後因為以", "from": "臺子旗", "to": "台指期", "after": "長期逆架", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 1379.98, "pos": 8, "before": "收集一堆", "from": "福利聯", "to": "芙莉蓮", "after": "的卡片啊", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
@@ -35,6 +45,7 @@
 {"start": 1729.17, "pos": 5, "before": "另外請教", "from": "Ida", "to": "癌大", "after": "是買鑑定", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1731.13, "pos": 3, "before": "還是買", "from": "羅", "to": "裸", "after": "卡回來自", "source": "git:bc19257"}
 {"start": 1742.67, "pos": 2, "before": "感謝", "from": "Ida", "to": "癌大", "after": "祝福持股", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1815.84, "pos": 4, "before": "就是三個", "from": "精神", "to": "基層", "after": "科醫師，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「基層科醫師」，且上下文談的是看診、聊天的醫療經驗而非精神科。"}
 {"start": 2035.82, "pos": 6, "before": "以在日本", "from": "外", "to": "網", "after": "拍，", "source": "git:bc19257"}
 {"start": 2050.46, "pos": 1, "before": "請", "from": "Aida", "to": "癌大", "after": "用肥宅曖", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2053.62, "pos": 3, "before": "那另外", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}

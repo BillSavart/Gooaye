@@ -1,11 +1,21 @@
+{"start": 190.92, "pos": 109, "before": "表，他就", "from": "罩", "to": "照", "after": "著執行，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「照著執行」，語意為按照課表執行；「罩著」明顯誤聽。"}
 {"start": 250.92, "pos": 147, "before": "計在渣打", "from": "麻", "to": "馬", "after": "那時候才", "source": "llm:qwen/qwen3.8-27b", "note": "渣打麻→渣打馬 (proper_noun)"}
 {"start": 464.6, "pos": 139, "before": "果膠外加", "from": "煙", "to": "鹽", "after": "錠，煙錠", "source": "llm:qwen/qwen3.8-27b", "note": "煙錠→鹽錠 (term)"}
 {"start": 528.8, "pos": 74, "before": "如果是為", "from": "瞭", "to": "了", "after": "解成就什", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 528.8, "pos": 11, "before": "上就要起", "from": "", "to": "來", "after": "，要先排", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「早上就要起來」，漏了「來」字"}
+{"start": 528.8, "pos": 126, "before": "啦，那也", "from": "非常", "to": "分享", "after": "給大家，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「也分享給大家」，「非常」明顯誤聽"}
+{"start": 528.8, "pos": 165, "before": "去挑戰半", "from": "碼", "to": "馬", "after": "，應該是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為跑步半程馬拉松，應為「半馬」"}
+{"start": 528.8, "pos": 216, "before": "媽一定會", "from": "重新", "to": "衝去", "after": "訓練，因", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「衝去訓練」，語意更合理"}
+{"start": 559.78, "pos": 109, "before": "一點，那", "from": "我媽", "to": "種", "after": "不論風雨", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那種不論風雨」，現行誤聽為「那我媽」"}
+{"start": 559.78, "pos": 170, "before": "邊稍微的", "from": "非常", "to": "分享", "after": "給大家，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「分享給大家」，與前面同類錯誤"}
 {"start": 591.68, "pos": 109, "before": "來他跟蒙", "from": "哥", "to": "格", "after": "結合之後", "source": "llm:qwen/qwen3.8-27b", "note": "蒙哥→蒙格 (proper_noun)"}
 {"start": 672.92, "pos": 73, "before": "還是在我", "from": "架頭", "to": "價投", "after": "的範圍，", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭的→價投的"}
 {"start": 712.38, "pos": 1, "before": "有", "from": "架頭", "to": "價投", "after": "者，有動", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投"}
 {"start": 742.0, "pos": 1, "before": "嘴", "from": "架頭", "to": "價投", "after": "，嘴左側", "source": "qwen:qwen/qwen3.8-27b", "note": "架頭→價投; 架頭，→價投，"}
 {"start": 879.43, "pos": 7, "before": "是像信賴", "from": "編輯", "to": "邊際", "after": "這樣的觀", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
+{"start": 1112.18, "pos": 8, "before": "望自己的", "from": "jodown", "to": "drawdown", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "jodown → drawdown，金融術語誤聽"}
+{"start": 1186.46, "pos": 2, "before": "除了", "from": "把它", "to": "本來要", "after": "去封鎖G", "source": "dual_asr:breeze25+qwen4+pass2", "note": "機櫃正確但多改語句"}
+{"start": 1186.46, "pos": 13, "before": "PU跟機", "from": "位", "to": "櫃", "after": "之外，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "機櫃正確但多改語句"}
 {"start": 1197.74, "pos": 4, "before": "那如果說", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 1248.46, "pos": 3, "before": "那那是", "from": "Colon", "to": "Codename", "after": ",", "source": "user", "note": "Colon=Codename: 同段主持人在解釋 Kessel 是內部代號（Codename）"}
 {"start": 1256.8, "pos": 2, "before": "就是", "from": "Colon", "to": "Codename", "after": "跟對外行", "source": "user", "note": "Colon=Codename: 同段主持人在解釋 Kessel 是內部代號（Codename）"}
@@ -18,7 +28,9 @@
 {"start": 1936.88, "pos": 3, "before": "不知道", "from": "猛工", "to": "孟恭", "after": "怎麼洗屁", "source": "qwen:qwen/qwen3.8-27b", "note": "猛工→孟恭"}
 {"start": 2111.12, "pos": 8, "before": "是無腦買", "from": "臺", "to": "台", "after": "積就好，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2224.68, "pos": 6, "before": "轉頭去買", "from": "鬱金", "to": "玉晶", "after": "光，", "source": "qwen:qwen/qwen3.8-27b", "note": "鬱金光→玉晶光"}
+{"start": 2234.16, "pos": 1, "before": "一", "from": "天上", "to": "些那種", "after": "什麼做車", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一天上」語意不通，對照聽寫為「一些那種」，符合上下文語境。"}
 {"start": 2351.0, "pos": 1, "before": "把", "from": "臺子", "to": "台指", "after": "讓去有沒", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
+{"start": 2361.84, "pos": 3, "before": "那你的", "from": "TRADE RECORD", "to": " track record ", "after": "也可以，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「TRADE RECORD」是聽錯，正確說法為投資領域常用術語「track record」（績效紀錄），對照聽寫明確標註為 track record。"}
 {"start": 2379.6, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2380.7, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": "無私分享", "source": "qwen:qwen/qwen3.8-27b", "note": "謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2389.74, "pos": 3, "before": "可以請", "from": "AIDA", "to": "癌大", "after": "用客語說", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -27,5 +39,9 @@
 {"start": 2462.05, "pos": 0, "before": "", "from": "", "to": "小", "after": "弟想問，", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
 {"start": 2462.81, "pos": 0, "before": "", "from": "朱偉", "to": "主委", "after": "對太陽能", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
 {"start": 2465.33, "pos": 0, "before": "", "from": "一換", "to": "題外", "after": "話，", "source": "dual_asr:breeze25+audio", "note": "Breeze-ASR-25 audio recovery"}
+{"start": 2686.16, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "這個節目", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「國外」為語音誤辨，對照聽寫「古來」亦為同音錯字；前後文討論 Podcast 節目管理、詞彙提示明確指出此處應為「股癌」。"}
 {"start": 2723.21, "pos": 4, "before": "一些被動", "from": "原", "to": "元", "after": "件缺料缺", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 2724.79, "pos": 6, "before": "要講被動", "from": "原", "to": "元", "after": "件", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
+{"start": 2838.29, "pos": 6, "before": "上面很多", "from": "軍", "to": "均", "after": "線壓下來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "軍線→均線正確，多「有」字"}
+{"start": 3022.51, "pos": 0, "before": "", "from": "就是", "to": "說", "after": "市場一定", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大模」漏字，對照聽寫為「大魔王什麼那」；且現行缺了「說」字。"}
+{"start": 3022.51, "pos": 11, "before": "個什麼大", "from": "模", "to": "魔王什麼", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大模」漏字，對照聽寫為「大魔王什麼那」；且現行缺了「說」字。"}

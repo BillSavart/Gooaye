@@ -3,10 +3,12 @@
 {"start": 4.22, "pos": 1, "before": "吳", "from": "康", "to": "慷", "after": "仁代言的", "source": "git:bc19257"}
 {"start": 4.22, "pos": 13, "before": "0頂級超", "from": "靈", "to": "臨", "after": "界魚油是", "source": "git:bc19257"}
 {"start": 16.24, "pos": 6, "before": "創辦人江", "from": "心華", "to": "欣樺", "after": "營養師堅", "source": "git:bc19257"}
+{"start": 176.95, "pos": 0, "before": "", "from": "C加T", "to": "是一家", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「是一家叫做 Euronet 的 ATM」，現行逐字稿「C加T,」為幻覺片段。"}
 {"start": 365.08, "pos": 4, "before": "而且不是", "from": "隻", "to": "只", "after": "吃什麼外", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 680.62, "pos": 6, "before": "什麼新日", "from": "新", "to": "興", "after": "，", "source": "git:bc19257"}
 {"start": 681.7, "pos": 0, "before": "", "from": "趙力", "to": "兆利", "after": "，", "source": "git:bc19257"}
 {"start": 962.72, "pos": 17, "before": "早期那個", "from": "Wall", "to": "Word", "after": "的一個彈", "source": "git:bc19257"}
+{"start": 1023.04, "pos": 6, "before": "如果使用", "from": "Palm2", "to": "PaLM 2", "after": "模型，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Google 的 LLM 名稱為 PaLM 2，現行逐字稿大小寫及空格有誤。對照聽寫「punctu」亦為 PaLM 2 的語音近似。"}
 {"start": 1105.66, "pos": 8, "before": "誘因跑去", "from": "BIM", "to": "Bing", "after": "嗎？", "source": "git:bc19257"}
 {"start": 1120.3, "pos": 10, "before": "l有一個", "from": "HelmyWrite", "to": "Help Me Write", "after": "的功能，", "source": "git:bc19257"}
 {"start": 1420.24, "pos": 6, "before": "首先感謝", "from": "挨", "to": "癌", "after": "大長期為", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -30,6 +32,7 @@
 {"start": 1637.99, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大有唸到", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1793.1, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1878.66, "pos": 3, "before": "怎麼電", "from": "子", "to": "輔", "after": "車都還是", "source": "git:bc19257"}
+{"start": 1967.14, "pos": 6, "before": "信業內人", "from": "有一點", "to": "員一定", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「業內人有一點」語意不通，對照聽寫為「業內人員一定」，屬漏字聽錯。"}
 {"start": 2014.48, "pos": 7, "before": "業知識的", "from": "AIDA", "to": "癌大", "after": "幫忙解惑", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2016.9, "pos": 17, "before": "全職走向", "from": "掛", "to": "括", "after": "號累積的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2072.37, "pos": 2, "before": "去把", "from": "VUA", "to": "VUAA", "after": "的線圖摳", "source": "git:bc19257"}
@@ -42,6 +45,7 @@
 {"start": 2245.07, "pos": 13, "before": "完全貼合", "from": "禁止", "to": "淨值", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
 {"start": 2253.11, "pos": 4, "before": "如果他的", "from": "肇事", "to": "造市", "after": "機制是正", "source": "qwen:qwen/qwen3.8-27b", "note": "肇事→造市"}
 {"start": 2254.71, "pos": 6, "before": "他跑進去", "from": "禁止", "to": "淨值", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "禁止→淨值"}
+{"start": 2429.58, "pos": 0, "before": "", "from": "你", "to": "有人", "after": "住那個V", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「有人住那個」，現行逐字稿漏掉「有人」二字。"}
 {"start": 2531.04, "pos": 2, "before": "希望", "from": "來", "to": "癌", "after": "大每個月", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2557.24, "pos": 7, "before": "梯和粉紅", "from": "戲壺清潔", "to": "系列情節", "after": "好吸引人", "source": "llm:qwen/qwen3.8-27b", "note": "粉紅戲壺清潔→粉紅系列情節 (term)"}
 {"start": 2575.23, "pos": 12, "before": "比獸也愛", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}

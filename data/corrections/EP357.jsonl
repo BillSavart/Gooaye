@@ -1,3 +1,5 @@
+{"start": 198.62, "pos": 1, "before": "那", "from": "趴", "to": "噴到", "after": "他臉，我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「那噴到他臉」，上下文是酒精噴到臉上。"}
+{"start": 198.62, "pos": 36, "before": "沒事，要", "from": "爸爸", "to": "抱抱", "after": "拍拍，因", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「要抱抱拍拍」，安撫小孩時說「要抱抱、拍拍」更合理。"}
 {"start": 520.08, "pos": 0, "before": "", "from": "你要把某件事情做到很極端。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 522.28, "pos": 0, "before": "", "from": "你絕對是會犧牲非常多的東西。", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 764.14, "pos": 2, "before": "什麼", "from": "捲的話", "to": "Genoa", "after": "，", "source": "git:bc19257"}
@@ -29,6 +31,7 @@
 {"start": 1159.07, "pos": 3, "before": "如果是", "from": "揮打", "to": "輝達", "after": "跟AMD", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1161.41, "pos": 1, "before": "在", "from": "揮打", "to": "輝達", "after": "這邊可能", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1183.71, "pos": 6, "before": "去可能他", "from": "jodown", "to": "drawdown", "after": "的時候，", "source": "git:bc19257"}
+{"start": 1185.33, "pos": 4, "before": "也是可以", "from": "jodown40", "to": "跌到40", "after": "%,", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「jodown」為明顯誤辨識，對照聽寫與語意確認原音為「跌到」。"}
 {"start": 1192.57, "pos": 6, "before": "HBM比", "from": "揮打", "to": "輝達", "after": "厲害多少", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1210.87, "pos": 2, "before": "是比", "from": "揮打", "to": "輝達", "after": "要求的還", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 1222.71, "pos": 9, "before": "是有獲得", "from": "揮打", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
@@ -60,3 +63,5 @@
 {"start": 2551.8, "pos": 8, "before": "大有在幫", "from": "秋口Ruby", "to": "ChocoRuby", "after": "刷牙嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有; 秋口→Choco"}
 {"start": 2570.04, "pos": 7, "before": "天天都幫", "from": "秋口", "to": "Choco", "after": "刷牙，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2576.4, "pos": 1, "before": "但", "from": "秋口", "to": "Choco", "after": "天天都會", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2760.62, "pos": 0, "before": "", "from": "", "to": "有時候無效的原因", "after": "就是因為", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「有時候無效的原因」及句尾語助詞「啦」。"}
+{"start": 2760.62, "pos": 18, "before": "買熱門股", "from": "", "to": "啦", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「有時候無效的原因」及句尾語助詞「啦」。"}

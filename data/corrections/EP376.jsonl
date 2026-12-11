@@ -1,4 +1,5 @@
 {"start": 0.0, "pos": 18, "before": "期節目由", "from": "WOKI握櫥", "to": "WOKY 沃廚", "after": "贊助。", "source": "git:bc19257"}
+{"start": 368.1, "pos": 9, "before": "吃一頓飯", "from": "很像褲子耶", "to": "哭之類的", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「很像褲子耶」與上下文語意不通，對照聽寫為「哭之類的」（回家跟媽媽吃飯哭），符合前面討論挫折時想到家人的脈絡。"}
 {"start": 373.64, "pos": 22, "before": "23號的", "from": "揮打", "to": "輝達", "after": "的財報。", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 382.02, "pos": 15, "before": "，如果說", "from": "揮打", "to": "輝達", "after": "他是有崩", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 389.6, "pos": 7, "before": "得那就抄", "from": "揮打", "to": "輝達", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -15,6 +16,7 @@
 {"start": 1163.73, "pos": 0, "before": "", "from": "護身", "to": "滬深", "after": "正惡，", "source": "qwen:qwen/qwen3.8-27b", "note": "護身→滬深"}
 {"start": 1163.73, "pos": 3, "before": "滬深正", "from": "惡", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二; 護身→滬深"}
 {"start": 1284.7, "pos": 4, "before": "可是到烏", "from": "鴉", "to": "俄", "after": "戰爭的時", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
+{"start": 1435.51, "pos": 0, "before": "", "from": "舉例來", "to": "覺得", "after": "說他們就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「覺得說」，語意上「舉例來說」與上下文不符（並非舉例，而是表達觀察），Breeze 的「覺得說」更貼近原音。"}
 {"start": 1497.23, "pos": 5, "before": "們在一堆", "from": "端", "to": "抖", "after": "音上面看", "source": "git:bc19257"}
 {"start": 1527.23, "pos": 9, "before": "是真的春", "from": "宴", "to": "燕", "after": "回來了，", "source": "git:bc19257"}
 {"start": 1636.42, "pos": 4, "before": "他說推薦", "from": "蘇丹", "to": "書單", "after": "，", "source": "git:bc19257"}
@@ -24,6 +26,7 @@
 {"start": 1656.14, "pos": 7, "before": "是有一個", "from": "淑女", "to": "書啦", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "淑女→書啦 (term)"}
 {"start": 1820.88, "pos": 14, "before": "些不錯的", "from": "基歐", "to": "績優", "after": "股，", "source": "qwen:qwen/qwen3.8-27b", "note": "基歐→績優; 基歐股→績優股"}
 {"start": 1838.32, "pos": 5, "before": "為我看到", "from": "多拉網", "to": "哆啦王", "after": "有寫一篇", "source": "git:bc19257"}
+{"start": 1903.56, "pos": 9, "before": "完全的一", "from": "切", "to": "定", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「一切」語意不通，對照聽寫與上下文均指向「一定」（不一定會持續）"}
 {"start": 1949.48, "pos": 2, "before": "聽了", "from": "AIDA", "to": "癌大", "after": "跟其他交", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1963.14, "pos": 4, "before": "另外想問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 1973.66, "pos": 3, "before": "最後做", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -33,6 +36,7 @@
 {"start": 2112.64, "pos": 4, "before": "另外想請", "from": "愛", "to": "癌", "after": "大幫我跟", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2118.64, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "繼續幹你", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2768.73, "pos": 1, "before": "最", "from": "愛", "to": "癌", "after": "大家跟各", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2933.84, "pos": 8, "before": "AI因為", "from": "checkGPT", "to": "ChatGPT", "after": "很燒錢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「checkGPT」為幻覺，原音應為 ChatGPT。"}
 {"start": 2937.08, "pos": 4, "before": "很想知道", "from": "愛", "to": "癌", "after": "大對這件", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2938.46, "pos": 2, "before": "二，", "from": "愛", "to": "癌", "after": "大前幾集", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2941.86, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大比較看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

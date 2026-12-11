@@ -1,6 +1,9 @@
 {"start": 71.82, "pos": 4, "before": "想要透過", "from": "國外", "to": "股癌", "after": "連結接個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 441.17, "pos": 16, "before": "上司要算", "from": "，", "to": "喔，你對下屬也要算喔，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有「喔你對下屬也要算喔」一句，現行逐字稿漏句。"}
+{"start": 593.14, "pos": 7, "before": "開始去學", "from": "他", "to": "著", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ顯示漏字「著」"}
 {"start": 693.44, "pos": 3, "before": "又連動", "from": "GPT-40", "to": "GPT-4o", "after": ",", "source": "git:bc19257"}
 {"start": 695.08, "pos": 15, "before": "大家介紹", "from": "GPT-40", "to": "GPT-4o", "after": "的下一個", "source": "git:bc19257"}
+{"start": 706.14, "pos": 9, "before": "功能叫做", "from": "Recode", "to": "Recall", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "微軟 Copilot+ PC 新功能名稱為 Recall，非 Recode。對照聽寫亦為 recall，且後文「這個Recall就是說」已用正確拼法。"}
 {"start": 708.62, "pos": 2, "before": "這個", "from": "Recode", "to": "Recall", "after": "就是說有", "source": "git:bc19257"}
 {"start": 837.22, "pos": 3, "before": "有一個", "from": "火技", "to": "伙計", "after": "可以幫忙", "source": "git:bc19257"}
 {"start": 842.04, "pos": 4, "before": "然後這個", "from": "火技", "to": "伙計", "after": "可以告訴", "source": "git:bc19257"}
@@ -11,11 +14,14 @@
 {"start": 1012.3, "pos": 20, "before": "可能像是", "from": "Hogpoint", "to": "Hawk Point", "after": "或是Me", "source": "git:bc19257"}
 {"start": 1046.8, "pos": 4, "before": "透過模擬", "from": "Prison", "to": "Prism", "after": "的方式，", "source": "git:bc19257"}
 {"start": 1149.06, "pos": 7, "before": "通的這顆", "from": "X1D", "to": "X Elite", "after": "晶片會首", "source": "git:bc19257"}
+{"start": 1155.28, "pos": 6, "before": "最主要的", "from": "DHL", "to": "Dell", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論筆電品牌廠，後文「就是戴爾HP跟Lenovo」明確指出是 Dell（戴爾），非物流 DHL。"}
+{"start": 1272.89, "pos": 26, "before": "0幾倍的", "from": "PRation", "to": "P/E Ratio", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「PRation」為幻覺，對照聽寫為p ratio，後文亦用P/E Ratio"}
 {"start": 1279.01, "pos": 21, "before": "價競爭的", "from": "鴻", "to": "紅", "after": "海市場，", "source": "git:bc19257"}
 {"start": 1283.11, "pos": 4, "before": "所以可能", "from": "PRation", "to": "P/E Ratio", "after": "給不高，", "source": "git:bc19257"}
 {"start": 1341.33, "pos": 2, "before": "就是", "from": "40TB", "to": "40 TOPS ", "after": "以上，", "source": "git:bc19257"}
 {"start": 1593.89, "pos": 5, "before": "以你們P", "from": "", "to": "/E", "after": " Rat", "source": "git:bc19257"}
 {"start": 1642.53, "pos": 7, "before": "懂為什麼", "from": "Dragon Miller", "to": "Druckenmiller", "after": "這一次1", "source": "git:bc19257"}
+{"start": 1645.95, "pos": 0, "before": "", "from": "相親老公", "to": "想請主委", "after": "解惑，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "老公應為主委"}
 {"start": 1647.15, "pos": 4, "before": "IWM ", "from": "Co-Option", "to": "Call Option", "after": "是可以隨", "source": "git:bc19257"}
 {"start": 1736.08, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "安安您好", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1752.6, "pos": 2, "before": "反請", "from": "Ida", "to": "癌大", "after": "解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -37,6 +43,7 @@
 {"start": 2280.52, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "很聰明，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2281.7, "pos": 4, "before": "我跟你講", "from": "秋口", "to": "Choco", "after": "就是因為", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2301.9, "pos": 3, "before": "我覺得", "from": "秋口", "to": "Choco", "after": "太聰明，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2314.3, "pos": 1, "before": "不", "from": "知道怎麼", "to": "過", "after": "你今天推", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「不過」，現行「不知道怎麼」明顯誤聽；語意為感謝推薦後轉折提到對方今天推的歌。"}
 {"start": 2342.76, "pos": 2, "before": "想跟", "from": "Ida", "to": "癌大", "after": "說，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2344.0, "pos": 6, "before": "男友都是", "from": "Ida", "to": "癌大", "after": "的忠實聽", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2346.02, "pos": 8, "before": "常一起跟", "from": "Ida", "to": "癌大", "after": "空中約會", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
@@ -45,10 +52,12 @@
 {"start": 2559.4, "pos": 4, "before": "非常感謝", "from": "AIDA", "to": "癌大", "after": "的解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 2561.08, "pos": 2, "before": "祝福", "from": "AIDA", "to": "癌大", "after": "一家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "祝福AIDA→祝福癌大; 福AIDA→福癌大"}
 {"start": 2686.96, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2726.72, "pos": 13, "before": "要來吵架", "from": "", "to": "你知道害", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「要來吵架你知道害我他媽抖了一下」，現行逐字稿漏掉「你知道害」三個字。"}
 {"start": 2810.42, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2811.04, "pos": 2, "before": "想去", "from": "AIDA", "to": "癌大", "after": "找到一檔", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2820.82, "pos": 2, "before": "謝謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 謝AIDA→謝癌大; 謝謝AIDA→謝謝癌大"}
 {"start": 2821.34, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "可以睡好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
+{"start": 2835.72, "pos": 7, "before": "下他們的", "from": "消費", "to": " sell side ", "after": "報告有沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為券商研究報告，對照聽寫明確為 sell side 報告，「消費」為誤聽。"}
 {"start": 2946.16, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "期也可以", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2984.4, "pos": 16, "before": "萬的一個", "from": "臺子", "to": "台指", "after": "期，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
 {"start": 2996.4, "pos": 2, "before": "但是", "from": "臺子", "to": "台指", "after": "期是跌到", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}

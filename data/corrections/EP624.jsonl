@@ -5,6 +5,12 @@
 {"start": 59.2, "pos": 9, "before": "陽餅，如", "from": "意", "to": "邑", "after": "堂雖然已", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
 {"start": 135.14, "pos": 20, "before": "幫你去做", "from": "淨值", "to": "盡職", "after": "調查，你", "source": "git:d43172a"}
 {"start": 234.69, "pos": 49, "before": "有那種幻", "from": "知", "to": "肢", "after": "的感覺。", "source": "git:d43172a"}
+{"start": 257.85, "pos": 53, "before": "個骨骸，", "from": "", "to": "你會想要跨過去，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ漏句補回"}
+{"start": 417.11, "pos": 0, "before": "", "from": "不知道，", "to": "我", "after": "就有這種", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「我就有」，無「不知道」；上下文語意亦不支持「不知道」。"}
+{"start": 581.05, "pos": 0, "before": "", "from": "那子彈", "to": "只是當然", "after": "它產生的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「那子彈」語音上與「只是當然」不符，Breeze聽寫為「只是當然」且上下文語意更通順。"}
+{"start": 584.55, "pos": 0, "before": "", "from": "去下", "to": "現在", "after": "的一個資", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「去下的」語音不符，Breeze聽寫為「現在的一個」且語意更合理。"}
+{"start": 594.65, "pos": 6, "before": "各種新的", "from": "常識", "to": "嘗試", "after": "XPU殺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "常識→嘗試，補頓號"}
+{"start": 594.65, "pos": 11, "before": "試XPU", "from": "", "to": "、", "after": "殺小的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "常識→嘗試，補頓號"}
 {"start": 625.41, "pos": 7, "before": "PU或是", "from": "BlockCon", "to": "Broadcom", "after": "這邊有一", "source": "git:d43172a"}
 {"start": 629.55, "pos": 3, "before": "就有講", "from": "AWSChain", "to": "AWS Trainium", "after": "真的不是", "source": "git:d43172a"}
 {"start": 631.39, "pos": 4, "before": "即便當然", "from": "AWSChain", "to": "AWS Trainium", "after": "昨天表現", "source": "git:d43172a"}
@@ -12,6 +18,7 @@
 {"start": 663.81, "pos": 3, "before": "或者是", "from": "4Mbps", "to": "4M pcs", "after": "的晶片，", "source": "git:d43172a"}
 {"start": 674.21, "pos": 3, "before": "他就要", "from": "4Mbps", "to": "4M pcs", "after": ",", "source": "git:d43172a"}
 {"start": 675.81, "pos": 7, "before": "個月就要", "from": "4Mbps", "to": "4M pcs", "after": ",", "source": "git:d43172a"}
+{"start": 905.03, "pos": 7, "before": "著修正個", "from": "12、10%", "to": "十二十趴", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「12、10%」為辨識錯誤，原音應為「十二十趴」（10~20%），與後文「也不少的數字」語意一致。"}
 {"start": 1010.31, "pos": 7, "before": "時候在聊", "from": "Grok", "to": "Groq", "after": ",", "source": "git:d43172a"}
 {"start": 1038.83, "pos": 2, "before": "就是", "from": "Less", "to": "Last", "after": " Lev", "source": "git:d43172a"}
 {"start": 1041.43, "pos": 4, "before": "包含像是", "from": "艾", "to": "愛", "after": "普，", "source": "git:d43172a"}
@@ -20,6 +27,7 @@
 {"start": 1070.41, "pos": 1, "before": "那", "from": "艾", "to": "愛", "after": "普終於是", "source": "qwen:qwen/qwen3.8-27b", "note": "艾普→愛普"}
 {"start": 1142.05, "pos": 8, "before": "子在被動", "from": "員間", "to": "元件", "after": "去做表態", "source": "git:d43172a"}
 {"start": 1150.95, "pos": 4, "before": "這個被動", "from": "員間", "to": "元件", "after": "這麼多隻", "source": "git:d43172a"}
+{"start": 1171.41, "pos": 10, "before": "在之後的", "from": "電話中心", "to": " data center ", "after": "裡面，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論被動元件（電容、電感）未來需求，「data center」才是正確語意；「電話中心」為明顯誤聽。"}
 {"start": 1182.46, "pos": 9, "before": "實是被動", "from": "員間", "to": "元件", "after": "的一個，", "source": "git:d43172a"}
 {"start": 1201.54, "pos": 15, "before": "在噴被動", "from": "員間", "to": "元件", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
 {"start": 1209.18, "pos": 5, "before": "跟著被動", "from": "員間", "to": "元件", "after": "的股票一", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
@@ -61,6 +69,7 @@
 {"start": 2426.46, "pos": 4, "before": "但是父母", "from": "掛", "to": "括", "after": "號60歲", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2432.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號出奇，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2447.86, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號還是頂", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2571.44, "pos": 9, "before": "我只能夠", "from": "做", "to": "祝 excellent ", "after": "一切順利", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「祝 excellent」，現行逐字稿漏掉英文單字且動詞誤為「做」。"}
 {"start": 2685.64, "pos": 7, "before": "孕還要打", "from": "甘肅", "to": "肝素", "after": "的老婆先", "source": "git:d43172a"}
 {"start": 2768.92, "pos": 7, "before": "我那時候", "from": "祁陽", "to": "祈安", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "祁陽→祈安 (proper_noun)"}
 {"start": 2833.54, "pos": 8, "before": "聽出心雜", "from": "營", "to": "音", "after": "，", "source": "git:d43172a"}

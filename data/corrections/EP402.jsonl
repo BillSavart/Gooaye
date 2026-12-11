@@ -3,11 +3,15 @@
 {"start": 253.8, "pos": 10, "before": "接刺一個", "from": "驚人", "to": "金元", "after": "寶出來喔", "source": "git:bc19257"}
 {"start": 273.22, "pos": 4, "before": "真的是天", "from": "傳", "to": "賺", "after": "法師啊。", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 274.54, "pos": 6, "before": "了這個天", "from": "傳", "to": "賺", "after": "法師之外", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 321.48, "pos": 2, "before": "那比", "from": "特幣呢", "to": "通膨的數字還小", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前後文討論雙十電商成長率與通膨比較，「比特幣」為明顯誤聽；對照聽寫確認原音為「比通膨的數字還小」。"}
 {"start": 346.66, "pos": 8, "before": "看藏送的", "from": "福利聯", "to": "芙莉蓮", "after": "？", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 354.88, "pos": 3, "before": "藏送的", "from": "福利聯", "to": "芙莉蓮", "after": "跟藏送的", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 361.69, "pos": 19, "before": "找藏送的", "from": "福利聯", "to": "芙莉蓮", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 367.51, "pos": 13, "before": "看藏送的", "from": "福利聯", "to": "芙莉蓮", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 383.61, "pos": 3, "before": "是比較", "from": "軍醫", "to": "均一", "after": "化的，", "source": "git:bc19257"}
+{"start": 469.21, "pos": 0, "before": "", "from": "藏", "to": "葬", "after": "送的福利", "source": "dual_asr:breeze25+qwen4+pass2", "note": "動漫名錯字需修正"}
+{"start": 469.21, "pos": 3, "before": "葬送的", "from": "福利連", "to": "芙莉蓮", "after": "的一個象", "source": "dual_asr:breeze25+qwen4+pass2", "note": "動漫名錯字需修正"}
+{"start": 471.03, "pos": 2, "before": "就是", "from": "媽", "to": "我真的是", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「就是我真的是整個瘋掉」，現行逐字稿漏聽了「我我真是」。"}
 {"start": 868.4, "pos": 8, "before": "a的那個", "from": "Lama", "to": "Llama", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lama→Llama"}
 {"start": 927.46, "pos": 9, "before": "大家聊到", "from": "Enthropic", "to": "Anthropic", "after": "也是，", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 933.9, "pos": 9, "before": "能要仰賴", "from": "Enthropic", "to": "Anthropic", "after": "去打一些", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
@@ -24,6 +28,7 @@
 {"start": 1398.46, "pos": 6, "before": "他甚至比", "from": "Cowas", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1402.16, "pos": 0, "before": "", "from": "Cowas", "to": "CoWoS", "after": "我們知道", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
 {"start": 1405.24, "pos": 3, "before": "我覺得", "from": "Cowas", "to": "CoWoS", "after": "的瓶頸，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cowas→CoWoS"}
+{"start": 1433.8, "pos": 6, "before": "這個產品", "from": "現在他", "to": "線它", "after": "的整個毛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「產品線」而非「產品現在」；「它」比「他」更準確指涉產品。"}
 {"start": 1546.0, "pos": 9, "before": "從本來的", "from": "COWAS", "to": "CoWoS", "after": "然後開始", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; 的COWAS→的CoWoS"}
 {"start": 1556.94, "pos": 10, "before": "家講說是", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1674.48, "pos": 5, "before": "家可以拿", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
@@ -36,9 +41,11 @@
 {"start": 2077.32, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "好人一生", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2209.05, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2223.59, "pos": 2, "before": "懇求", "from": "愛", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2239.63, "pos": 4, "before": "下面一位", "from": "Willy", "to": "Willie", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 Willie，現行逐字稿少一個 e，屬人名拼寫錯誤。"}
 {"start": 2529.66, "pos": 16, "before": "臺旁邊等", "from": "挨", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2533.92, "pos": 0, "before": "", "from": "挨大挨", "to": "癌大癌", "after": "大蛋蛋大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2537.1, "pos": 5, "before": "完才知道", "from": "挨", "to": "癌", "after": "大那麼晚", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2549.93, "pos": 0, "before": "", "from": "那會有一些，", "to": "看起來比較猥褻。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文明顯誤辨，補回漏句"}
 {"start": 2654.15, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "愛您有個", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2660.85, "pos": 4, "before": "不知道像", "from": "古來", "to": "股癌", "after": "愛這樣個", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 2855.85, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "雌性的嗓", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
@@ -48,3 +55,4 @@
 {"start": 2931.3, "pos": 2, "before": "感謝", "from": "來", "to": "癌", "after": "大食堂盯", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2962.79, "pos": 5, "before": "為他叫王", "from": "之芳", "to": "姿方", "after": "，", "source": "git:bc19257"}
 {"start": 2970.83, "pos": 6, "before": "早上都是", "from": "來", "to": "癌", "after": "大叫我起", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 3037.28, "pos": 8, "before": "心玩電動", "from": "，", "to": "就不要回來煩我好啦", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此句後接「就不要回來煩我好啦」，現行逐字稿漏聽。"}

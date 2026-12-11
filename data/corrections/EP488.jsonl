@@ -4,17 +4,26 @@
 {"start": 39.76, "pos": 1, "before": "米", "from": "紅", "to": "鴻", "after": "夏初生髮", "source": "qwen:qwen/qwen3.8-27b", "note": "米紅→米鴻"}
 {"start": 78.34, "pos": 14, "before": "購買專屬", "from": "骨牌", "to": "股癌", "after": "的獨家優", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌的→股癌的"}
 {"start": 108.48, "pos": 25, "before": "兩張藤井", "from": "峰", "to": "風", "after": "的票，1", "source": "git:bc19257"}
+{"start": 108.48, "pos": 0, "before": "", "from": "", "to": "因為現在是", "after": "下午的1", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「現在是」及修正峰"}
+{"start": 108.48, "pos": 13, "before": "點50分", "from": "", "to": "，差不多1點半的時候就買到兩張藤井峰的票，1點開始搶，然後一路刷刷到1點半，終於給我買到。", "after": "，差不多", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「現在是」及修正峰"}
+{"start": 279.46, "pos": 54, "before": "生活不如", "from": "你", "to": "意的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：不如意→如意"}
+{"start": 332.94, "pos": 42, "before": "部都是人", "from": "，", "to": "在", "after": "那邊拍照", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫兩處均有「在」字（在那邊拍照、在那邊弄），現行逐字稿漏掉。"}
+{"start": 332.94, "pos": 48, "before": "邊拍照，", "from": "", "to": "在", "after": "那邊弄弄", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫兩處均有「在」字（在那邊拍照、在那邊弄），現行逐字稿漏掉。"}
+{"start": 332.94, "pos": 56, "before": "弄有的沒", "from": "有", "to": "", "after": "的。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫兩處均有「在」字（在那邊拍照、在那邊弄），現行逐字稿漏掉。"}
 {"start": 422.72, "pos": 14, "before": "ime ", "from": "Wine", "to": "1", "after": " Stu", "source": "git:bc19257"}
 {"start": 434.12, "pos": 6, "before": "收到這個", "from": "Sister", "to": "Dark Souls", "after": " 3的弗", "source": "git:bc19257"}
 {"start": 503.36, "pos": 5, "before": "艾爾登法", "from": "華", "to": "環", "after": "裡面的一", "source": "git:bc19257"}
 {"start": 636.14, "pos": 6, "before": "去鎖一些", "from": "trading", "to": "trailing", "after": " sto", "source": "git:bc19257"}
 {"start": 661.83, "pos": 10, "before": "是對你的", "from": "jowdown", "to": "drawdown", "after": "好像是會", "source": "git:bc19257"}
 {"start": 737.25, "pos": 16, "before": "分享一些", "from": "Long Only Found", "to": "Long-Only Fund", "after": ",", "source": "git:bc19257"}
+{"start": 847.01, "pos": 4, "before": "然後外加", "from": "", "to": "下的形態越走越好", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「下的」前漏字，修正"}
 {"start": 1029.89, "pos": 11, "before": "微看一下", "from": "Morata", "to": "Murata", "after": ",", "source": "git:bc19257"}
 {"start": 1031.53, "pos": 9, "before": "灣的一些", "from": "生化家", "to": "砷化鎵", "after": "，", "source": "git:bc19257"}
 {"start": 1054.45, "pos": 3, "before": "而這個", "from": "極端", "to": "急單", "after": "他不是在", "source": "git:bc19257"}
 {"start": 1154.13, "pos": 8, "before": "覺得它跟", "from": "Fallout", "to": "GPT-4o", "after": "的差別沒", "source": "git:bc19257"}
 {"start": 1422.57, "pos": 11, "before": "去有問過", "from": "Fallout", "to": "GPT-4o", "after": "的東西來", "source": "git:bc19257"}
+{"start": 1436.37, "pos": 12, "before": "MOS感", "from": "應", "to": "測", "after": "器，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「感應器」為「感測器」（sensor）之誤聽，對照聽寫及業界標準用語均為「感測器」。"}
+{"start": 1554.15, "pos": 16, "before": "模型很好", "from": "學", "to": "用幫我整理資料什麼的", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原正確"}
 {"start": 1943.53, "pos": 2, "before": "和尚", "from": "燉燙燙燙燙", "to": "端湯上塔", "after": "，", "source": "git:bc19257"}
 {"start": 1945.03, "pos": 0, "before": "", "from": "桃花燙草燙燙燙", "to": "塔滑湯灑湯燙塔", "after": "，", "source": "git:bc19257"}
 {"start": 1968.67, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號哀人，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -24,14 +33,18 @@
 {"start": 2027.71, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2065.31, "pos": 2, "before": "推薦", "from": "來", "to": "癌", "after": "大家可以", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2219.36, "pos": 4, "before": "24Q2", "from": "饅頭", "to": "蠻多", "after": "機構加碼", "source": "llm:qwen/qwen3.8-27b", "note": "饅頭→蠻多 (term)"}
+{"start": 2235.28, "pos": 3, "before": "13F", "from": "去壓", "to": "加碼", "after": "Uber", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「加碼 Uber」，與上下文機構加碼討論一致；「去壓」為誤聽。"}
 {"start": 2394.48, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2396.66, "pos": 4, "before": "各位也請", "from": "愛", "to": "癌", "after": "大協詢台", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2396.66, "pos": 7, "before": "請癌大協", "from": "詢", "to": "尋", "after": "台中您好", "source": "llm:qwen/qwen3.8-27b", "note": "協詢→協尋 (term)"}
+{"start": 2399.68, "pos": 0, "before": "", "from": "你要", "to": "請他", "after": "把家裡跟", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「請他把」，現行逐字稿誤聽為「你要把」。"}
 {"start": 2408.6, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2494.77, "pos": 10, "before": "資過小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2513.24, "pos": 14, "before": "資過小鬼", "from": "谷", "to": "股", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2534.48, "pos": 4, "before": "這個小鬼", "from": "谷", "to": "股", "after": "已經玩了", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 2571.9, "pos": 5, "before": "以他就要", "from": "騎頭撿馬", "to": "棄頭減碼", "after": "，", "source": "git:bc19257"}
 {"start": 2577.84, "pos": 1, "before": "小", "from": "矽固", "to": "鬼股", "after": "可能會有", "source": "git:bc19257"}
+{"start": 2624.7, "pos": 8, "before": "弄這些小", "from": "矽固", "to": "鬼股", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「小矽固」為同音誤聽，詞彙提示明確指出本集使用「小鬼股」一詞。"}
+{"start": 2849.73, "pos": 4, "before": "然後口水", "from": "晶", "to": "巾", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論嬰兒用品（尿布、奶嘴），應為「口水巾」而非「口水晶」。後文2857.29的「口水晶」同樣有誤但不在本次可修改範圍。"}
 {"start": 2962.69, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大提到自", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2968.31, "pos": 3, "before": "那另外", "from": "挨", "to": "癌", "after": "大說過是", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

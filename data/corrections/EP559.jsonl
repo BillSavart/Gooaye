@@ -3,6 +3,7 @@
 {"start": 142.74, "pos": 26, "before": " 不到，", "from": "Gab", "to": "get ", "after": "不到也沒", "source": "git:a4277a0"}
 {"start": 224.9, "pos": 14, "before": "啊，或是", "from": "市值", "to": "士紙", "after": "啊，", "source": "git:a4277a0"}
 {"start": 253.32, "pos": 17, "before": "就是他媽", "from": "賣", "to": "麥", "after": "帥橋啊，", "source": "git:a4277a0"}
+{"start": 273.82, "pos": 4, "before": "大家賭的", "from": "是什麼？", "to": "就", "after": "是後面那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口吃還原為流暢句"}
 {"start": 470.68, "pos": 5, "before": "後越大的", "from": "HPM", "to": "HBM", "after": "的容量，", "source": "git:a4277a0"}
 {"start": 479.04, "pos": 20, "before": "l，或是", "from": "Lchip", "to": "Alchip", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip"}
 {"start": 479.04, "pos": 11, "before": "Tek,", "from": "Marvel", "to": "Marvell", "after": "，或是A", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip,→Alchip,; Lchip→Alchip; Marvel→Marvell"}
@@ -54,13 +55,18 @@
 {"start": 2489.45, "pos": 10, "before": "集有聽到", "from": "Aida", "to": "癌大", "after": "有ADH", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2494.41, "pos": 2, "before": "還有", "from": "Aida", "to": "癌大", "after": "克服AD", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2507.59, "pos": 3, "before": "不知道", "from": "Aida", "to": "癌大", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; Aida可→癌大可"}
+{"start": 2573.17, "pos": 5, "before": "為我是，", "from": "", "to": "雖然我很容易分心注意力不集中，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「雖然我很容易分心注意力不集中」，現行逐字稿漏聽此句。前後文語意連貫：先說自己有病（注意力不集中），再講跟人講話時的行為表現。"}
 {"start": 2634.79, "pos": 4, "before": "或什麼利", "from": "常", "to": "長", "after": "能，", "source": "llm:qwen/qwen3.8-27b", "note": "利常能→利長能 (term)"}
+{"start": 2689.07, "pos": 0, "before": "", "from": "", "to": "因為很多人有遇到類似的狀況，", "after": "那可能他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在此處有「因為很多人有遇到類似的狀況」，現行逐字稿明顯漏句。"}
 {"start": 2704.62, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2711.04, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大帶給我", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2719.08, "pos": 2, "before": "想要", "from": "艾", "to": "癌", "after": "大用好聽", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2731.76, "pos": 2, "before": "也祝", "from": "艾", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2744.06, "pos": 0, "before": "", "from": "是", "to": "最近遇到一", "after": "個不錯的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「了」多餘"}
+{"start": 2775.1, "pos": 0, "before": "", "from": "", "to": "甚至進一步發展嗎，", "after": "還是應該", "source": "dual_asr:breeze25+qwen4+pass2", "note": "NL改單行"}
 {"start": 2805.23, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2820.47, "pos": 3, "before": "最後祝", "from": "海", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2838.63, "pos": 1, "before": "優", "from": "勢之", "to": "式資", "after": "本，", "source": "llm:qwen/qwen3.8-27b", "note": "優勢之本→優式資本 (company)"}
+{"start": 2876.87, "pos": 2, "before": "因為", "from": "就沒", "to": "你會", "after": "發現說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文語意為「你可以試著換一些管道，因為你會發現說交易的手法其實真的有非常多種」，「就沒發現」與前後文邏輯矛盾且發音相近，判斷為聽錯。"}
 {"start": 2929.27, "pos": 11, "before": "蠻多交易", "from": "師", "to": "室", "after": "，", "source": "git:a4277a0"}
 {"start": 2958.42, "pos": 2, "before": "也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -8,9 +8,11 @@
 {"start": 1062.58, "pos": 6, "before": "跟後段的", "from": "Cos", "to": "CoWoS", "after": ",", "source": "git:d43172a"}
 {"start": 1090.02, "pos": 6, "before": "跟後段的", "from": "Cos", "to": "CoWoS", "after": "的一些相", "source": "git:d43172a"}
 {"start": 1158.04, "pos": 19, "before": "年的一個", "from": "Coast", "to": "CoWoS", "after": "是200", "source": "git:d43172a"}
+{"start": 1162.88, "pos": 10, "before": "K並不是", "from": "Soli", "to": "solely", "after": " for", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Soli」為「solely」的誤聽，對照聽寫明確標註 solely for Google。"}
 {"start": 1171.56, "pos": 6, "before": "前一片的", "from": "Coast", "to": "CoWoS", "after": "呢，", "source": "git:d43172a"}
 {"start": 1173.72, "pos": 2, "before": "那是", "from": "Coast S", "to": "CoWoS-S", "after": ",", "source": "git:d43172a"}
 {"start": 1176.36, "pos": 6, "before": "20K的", "from": "Coast", "to": "CoWoS", "after": "的話，", "source": "git:d43172a"}
+{"start": 1201.92, "pos": 0, "before": "", "from": "我們原", "to": "目前", "after": "初步自己", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我們原初步」語意不通，對照聽寫為「目前初步」，明顯聽錯"}
 {"start": 1223.48, "pos": 12, "before": "況就是在", "from": "Coast", "to": "CoWoS", "after": "的擴產上", "source": "git:d43172a"}
 {"start": 1228.26, "pos": 3, "before": "像那個", "from": "Coast", "to": "CoWoS", "after": ",", "source": "git:d43172a"}
 {"start": 1231.5, "pos": 9, "before": "就要去找", "from": "Mcore", "to": "Amkor", "after": "或是Sp", "source": "git:d43172a"}
@@ -26,6 +28,9 @@
 {"start": 1379.24, "pos": 5, "before": "者說什麼", "from": "波", "to": "玻", "after": "纖布就淡", "source": "qwen:qwen/qwen3.8-27b", "note": "波纖布→玻纖布"}
 {"start": 1380.78, "pos": 4, "before": "大家去用", "from": "Cube", "to": "Q布", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Cube→Q布"}
 {"start": 1433.5, "pos": 2, "before": "所以", "from": "Async", "to": "ASIC", "after": "就要去擊", "source": "qwen:qwen/qwen3.8-27b", "note": "Async→ASIC"}
+{"start": 1554.3, "pos": 12, "before": "資本支出", "from": "竊", "to": "且", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "竊→且同音錯字"}
+{"start": 1682.3, "pos": 0, "before": "", "from": "", "to": "有", "after": "沒有這個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口語原音為「有沒有這個早就講了」，現行逐字稿漏聽「有」與句尾「了」。"}
+{"start": 1682.3, "pos": 8, "before": "個早就講", "from": "", "to": "了", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口語原音為「有沒有這個早就講了」，現行逐字稿漏聽「有」與句尾「了」。"}
 {"start": 1881.66, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "要怎麼克", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1886.48, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,; 感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1887.02, "pos": 13, "before": "我的偶像", "from": "AIDA", "to": "癌大", "after": "拍照，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
@@ -39,9 +44,11 @@
 {"start": 2248.0, "pos": 2, "before": "失去", "from": "臺子企", "to": "台指期", "after": "業交易本", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 2250.82, "pos": 3, "before": "那最後", "from": "愛", "to": "癌", "after": "大可以和", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2271.28, "pos": 10, "before": "部位都在", "from": "臺子企", "to": "台指期", "after": "業裡面開", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
+{"start": 2407.78, "pos": 7, "before": "下次被抄", "from": "走", "to": "的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "抄走→抄的時候還原"}
 {"start": 2489.96, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2690.8, "pos": 10, "before": "for ", "from": "BraCom", "to": "Broadcom", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "BraCom→Broadcom"}
 {"start": 2841.02, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號X級，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2850.06, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號連4月", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2871.38, "pos": 4, "before": "績效大爆", "from": "色", "to": "升", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「色」與「升」語音相近但原意為祝賀績效上升，對照聽寫明確為「大爆升」。"}
 {"start": 2947.78, "pos": 5, "before": "要放個正", "from": "額", "to": "二", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額，→正二，"}
 {"start": 2984.74, "pos": 9, "before": "定額在買", "from": "賤6208", "to": "進 006208", "after": "下買00", "source": "git:d43172a"}

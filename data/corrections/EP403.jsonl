@@ -1,12 +1,17 @@
 {"start": 22.28, "pos": 56, "before": "、糞便、", "from": "前期", "to": "潛血", "after": "檢查。", "source": "git:bc19257"}
 {"start": 103.5, "pos": 41, "before": "自己的小", "from": "龜", "to": "鬼", "after": "股啊什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "小龜股→小鬼股"}
 {"start": 103.5, "pos": 54, "before": "天盤中小", "from": "龜", "to": "鬼", "after": "股又開兩", "source": "qwen:qwen/qwen3.8-27b", "note": "小龜股→小鬼股"}
+{"start": 103.5, "pos": 60, "before": "又開兩顆", "from": "", "to": "燈", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「燈」字（開兩顆燈＝大漲），現行逐字稿漏字。"}
 {"start": 131.14, "pos": 9, "before": "新加坡看", "from": "Manskin", "to": "Måneskin", "after": "的演唱會", "source": "qwen:qwen/qwen3.8-27b", "note": "Manskin→Måneskin"}
 {"start": 131.14, "pos": 27, "before": "想說就是", "from": "隻", "to": "只", "after": "去看演唱", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 311.68, "pos": 26, "before": "去，我媽", "from": "", "to": "的", "after": "直接放軟", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「的」並修「欸」字"}
+{"start": 311.68, "pos": 37, "before": "給人家碰", "from": "耶", "to": "欸", "after": "，很白爛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補「的」並修「欸」字"}
 {"start": 453.48, "pos": 2, "before": "這個", "from": "艾", "to": "癌", "after": "大，朱偉", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 483.12, "pos": 17, "before": "是他媽多", "from": "一多隻", "to": "力多滋", "after": "吃太多吃", "source": "git:bc19257"}
+{"start": 878.71, "pos": 5, "before": "後像那個", "from": "Illia", "to": "Ilya", "after": "的PO文", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處討論的是 OpenAI 共同創辦人 Ilya Sutskever，現行逐字稿誤聽為 Illia，對照聽寫亦標註為 Ilya。"}
 {"start": 921.4, "pos": 1, "before": "裡", "from": "麵", "to": "面", "after": "人才都被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1023.06, "pos": 34, "before": "體AI的", "from": "Kager", "to": "CAGR", "after": "造成太大", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
+{"start": 1148.36, "pos": 40, "before": "們在投資", "from": "商", "to": "市場", "after": "裡面真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：「投資商」應為「投資市場」"}
 {"start": 1286.36, "pos": 33, "before": "，我覺得", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 1311.8, "pos": 11, "before": "公司的法", "from": "術", "to": "說", "after": "會裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 1315.62, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
@@ -18,15 +23,19 @@
 {"start": 1851.15, "pos": 5, "before": "是未來的", "from": "CPU", "to": "CPO", "after": "封裝，其", "source": "git:bc19257"}
 {"start": 1914.51, "pos": 16, "before": "觀察一下", "from": "ForeignNet", "to": "Fortinet", "after": "或是Po", "source": "git:bc19257"}
 {"start": 1914.51, "pos": 26, "before": "et或是", "from": "Posato Network", "to": "Palo Alto Networks", "after": "或是Ci", "source": "git:bc19257"}
+{"start": 1926.35, "pos": 0, "before": "", "from": "不然", "to": "包含", "after": "像是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不然像是」語意不通，對照聽寫為「包含像是」，且上下文在列舉網通相關項目（交換器、設備、線材），語意完全吻合。"}
 {"start": 1987.16, "pos": 5, "before": "水仔聽到", "from": "挨", "to": "癌", "after": "大看過葬", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1987.16, "pos": 12, "before": "過葬送的", "from": "福利熊", "to": "芙莉蓮", "after": "，特地浮", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 福利熊→顧立雄"}
 {"start": 2001.92, "pos": 16, "before": "，推薦給", "from": "挨", "to": "癌", "after": "大愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2015.88, "pos": 4, "before": "但非常的", "from": "涼", "to": "療癒", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談電影療癒感，「涼」為誤聽，應為「療癒」。"}
 {"start": 2041.26, "pos": 2, "before": "然後", "from": "挨", "to": "癌", "after": "大解釋了", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2097.01, "pos": 19, "before": "中生，嗨", "from": "挨", "to": "癌", "after": "大，想問", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2097.01, "pos": 24, "before": "大，想問", "from": "挨", "to": "癌", "after": "大有推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大; 挨大，→癌大，"}
 {"start": 2107.17, "pos": 11, "before": "，不知道", "from": "挨", "to": "癌", "after": "大覺得可", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2111.43, "pos": 12, "before": "是高中生", "from": "今天可以泡", "to": "先KPOP", "after": "好不好，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「今天可以泡」語音與上下文不符；對照聽寫為 KPOP，且後文談青春無敵、不要浪費時間，建議高中生先玩 KPOP 而非炒股，語意合理。"}
 {"start": 2200.2, "pos": 13, "before": "他說關於", "from": "愛", "to": "癌", "after": "大上次提", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2200.2, "pos": 22, "before": "到冥想，", "from": "愛", "to": "癌", "after": "大上次提", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2254.54, "pos": 15, "before": "生自什麼", "from": "歷史", "to": "厲害的世家", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「歷史」為誤聽，對照聽寫與上下文（葬送的芙莉蓮主角設定）均為「厲害的世家」。"}
 {"start": 2297.26, "pos": 10, "before": "，他說聽", "from": "骨骸", "to": "股癌", "after": "不留言之", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
 {"start": 2297.26, "pos": 29, "before": "想到期待", "from": "矮", "to": "癌", "after": "大公告什", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大; 骨骸→股癌"}
 {"start": 2305.64, "pos": 26, "before": "抽完了，", "from": "掛", "to": "括", "after": "號吶喊，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -1,5 +1,8 @@
 {"start": 43.16, "pos": 13, "before": "的連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "git:a4277a0"}
 {"start": 43.16, "pos": 44, "before": "入優惠碼", "from": "gooay1", "to": " gooaye", "after": "，購買獨", "source": "git:a4277a0"}
+{"start": 82.84, "pos": 46, "before": "體變好，", "from": "費用", "to": "肺活", "after": "量變大嘛", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談健身與體育，「肺活量」才是正確用詞；「費用量」為同音誤聽。對照聽寫亦確認為「肺活量」。"}
+{"start": 300.09, "pos": 41, "before": "一種那種", "from": "PC-P", "to": "PC復闢", "after": "的感覺，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "PC-P誤聽還原"}
+{"start": 306.15, "pos": 25, "before": "個人開口", "from": "屁股", "to": "閉口", "after": "都講得出", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze-ASR為「開口閉口」，成語「開口閉口都講得出來」，現行逐字稿「屁股」為誤聽。"}
 {"start": 326.33, "pos": 15, "before": "是你去吃", "from": "餃子的老五集", "to": "角子老虎機", "after": "弄到一個", "source": "git:a4277a0"}
 {"start": 326.33, "pos": 24, "before": "弄到一個", "from": "報紙", "to": "爆機", "after": "一樣，它", "source": "llm:qwen/qwen3.8-27b", "note": "報紙→爆機 (term)"}
 {"start": 331.71, "pos": 22, "before": "個可能是", "from": "兔", "to": "吐", "after": "彩票跟錢", "source": "llm:qwen/qwen3.8-27b", "note": "兔彩票→吐彩票 (term); 兔卡面→吐卡面 (term)"}
@@ -9,6 +12,7 @@
 {"start": 689.69, "pos": 4, "before": "然後就去", "from": "call", "to": "抄", "after": "他，是有", "source": "git:a4277a0"}
 {"start": 689.69, "pos": 15, "before": "把東西給", "from": "call", "to": "抄", "after": "走，所以", "source": "git:a4277a0"}
 {"start": 754.85, "pos": 9, "before": "是一個吃", "from": "點", "to": "電", "after": "怪獸，所", "source": "git:a4277a0"}
+{"start": 854.23, "pos": 24, "before": "的一個建", "from": "制", "to": "置", "after": "，那根據", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"建制\"為同音誤字，語境為資料中心/伺服器建設，應為\"建置\""}
 {"start": 920.43, "pos": 27, "before": "什麼，大", "from": "力廣告", "to": "立光", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "大力廣告→大立光 (company)"}
 {"start": 926.38, "pos": 1, "before": "大", "from": "力廣告", "to": "立光", "after": "那個匯率", "source": "llm:qwen/qwen3.8-27b", "note": "大力廣告→大立光 (company)"}
 {"start": 931.7, "pos": 1, "before": "那", "from": "臺大店", "to": "台達電", "after": "看起來就", "source": "qwen:qwen/qwen3.8-27b", "note": "臺大店→台達電"}
@@ -37,6 +41,7 @@
 {"start": 1981.93, "pos": 2, "before": "然後", "from": "涉", "to": "射", "after": "爛，", "source": "git:a4277a0"}
 {"start": 2071.21, "pos": 3, "before": "是透過", "from": "0.72", "to": "Point72", "after": ",", "source": "git:a4277a0"}
 {"start": 2072.75, "pos": 1, "before": "那", "from": "P72", "to": "Point72", "after": "的話就很", "source": "git:a4277a0"}
+{"start": 2110.63, "pos": 4, "before": "在推什麼", "from": "表底", "to": "標的", "after": "喔，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「表底」誤聽，前後文與詞彙提示確認為「標的」。"}
 {"start": 2211.45, "pos": 5, "before": "陣子去了", "from": "巴黎", "to": "峇里", "after": "島的IA", "source": "git:a4277a0"}
 {"start": 2211.45, "pos": 9, "before": "峇里島的", "from": "IANA", "to": " AYANA", "after": ",", "source": "git:a4277a0"}
 {"start": 2259.05, "pos": 3, "before": "冰島的", "from": "蘭西", "to": "藍潟", "after": "湖的那個", "source": "git:a4277a0"}

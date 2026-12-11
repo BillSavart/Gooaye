@@ -2,16 +2,21 @@
 {"start": 10.14, "pos": 2, "before": "今年", "from": "嘉義", "to": "佳銥", "after": "國際全明", "source": "llm:qwen/qwen3.8-27b", "note": "嘉義國際→佳銥國際 (company)"}
 {"start": 14.38, "pos": 33, "before": "名廚阿基", "from": "斯", "to": "師", "after": "、黃景隆", "source": "llm:qwen/qwen3.8-27b", "note": "阿基斯→阿基師 (proper_noun)"}
 {"start": 421.08, "pos": 7, "before": "就是在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 431.88, "pos": 5, "before": "會有擁護", "from": "", "to": "者", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：對照聽寫明確為「擁護者」，現行逐字稿少了「者」字。"}
 {"start": 444.12, "pos": 2, "before": "看網", "from": "絡", "to": "路", "after": "上大家在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 654.46, "pos": 6, "before": "是一些網", "from": "絡", "to": "路", "after": "媒體都寫", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 695.98, "pos": 9, "before": "的那些法", "from": "輪", "to": "人", "after": "主流股", "source": "qwen:qwen/qwen3.8-27b", "note": "法輪→法人"}
 {"start": 765.62, "pos": 7, "before": "些大型的", "from": "全資", "to": "權值", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "全資→權值"}
+{"start": 789.72, "pos": 1, "before": "在", "from": "Sandex", "to": "SanDisk", "after": "這邊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "本集主題提及SanDisk，現行逐字稿的\"Sandex\"為校對時誤改，應還原為正確品牌名SanDisk。"}
 {"start": 839.56, "pos": 10, "before": "sk有報", "from": "道", "to": "導", "after": "去提到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 915.96, "pos": 6, "before": "那個直押", "from": "賬", "to": "帳", "after": "戶裡面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1132.51, "pos": 2, "before": "什麼", "from": "Apply", "to": "Applied", "after": " Mat", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司全名為 Applied Materials，現行逐字稿漏了 d。"}
 {"start": 1190.33, "pos": 6, "before": "的一些廠", "from": "物", "to": "務", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1217.45, "pos": 3, "before": "或者說", "from": "Spiel", "to": "SPIL", "after": " Ank", "source": "qwen:qwen/qwen3.8-27b", "note": "Spiel→SPIL"}
 {"start": 1239.83, "pos": 8, "before": "說一些廠", "from": "物", "to": "務", "after": "相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1323.75, "pos": 9, "before": "車子用壓", "from": "柱", "to": "鑄", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "壓柱→壓鑄"}
+{"start": 1427.35, "pos": 0, "before": "", "from": "也有的算", "to": "yield 雖然", "after": "不高", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文誤聽需修正"}
+{"start": 1427.35, "pos": 10, "before": "雖然不高", "from": "", "to": "，可是呢", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文誤聽需修正"}
 {"start": 1512.99, "pos": 0, "before": "", "from": "BlaKon", "to": "Broadcom", "after": " Goo", "source": "review", "note": "tier1c: Broadcom"}
 {"start": 1546.97, "pos": 4, "before": "在這些廠", "from": "物", "to": "務", "after": "方面的", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 1643.57, "pos": 11, "before": "窄的東西", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -32,19 +37,26 @@
 {"start": 1971.08, "pos": 3, "before": "那就聖", "from": "灰", "to": "暉", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聖灰→聖暉"}
 {"start": 1978.58, "pos": 6, "before": "的二次配", "from": "瑞", "to": "銳", "after": "澤", "source": "qwen:qwen/qwen3.8-27b", "note": "瑞澤→銳澤"}
 {"start": 2033.4, "pos": 10, "before": "買一個鬼", "from": "谷", "to": "股", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "鬼谷→鬼股"}
+{"start": 2041.26, "pos": 3, "before": "可能是", "from": "把", "to": "不知道", "after": "十分之一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「不知道」，現行漏字。"}
 {"start": 2095.34, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2096.2, "pos": 0, "before": "", "from": "猛公", "to": "孟恭", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 2198.35, "pos": 7, "before": "沒有去過", "from": "惠", "to": "慧", "after": "榮", "source": "qwen:qwen/qwen3.8-27b", "note": "惠榮→慧榮"}
 {"start": 2224.53, "pos": 4, "before": "我就喜歡", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2225.65, "pos": 3, "before": "我就講", "from": "臺", "to": "台", "after": "積", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2228.97, "pos": 0, "before": "", "from": "機認", "to": "晶圓", "after": "代工廠", "source": "review", "note": "tier1b: wafer foundry"}
+{"start": 2268.71, "pos": 0, "before": "", "from": "", "to": "我們的那個注意力是有限的，", "after": "我沒有辦", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句，去換行"}
+{"start": 2268.71, "pos": 19, "before": "有辦法就", "from": "", "to": "是", "after": "說每個都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句，去換行"}
+{"start": 2268.71, "pos": 23, "before": "是說每個", "from": "", "to": "東西", "after": "都跟你聊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句，去換行"}
 {"start": 2291.11, "pos": 4, "before": "跟前陣子", "from": "Enthropic", "to": "Anthropic", "after": "推出的S", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 2297.59, "pos": 4, "before": "如果模型", "from": "幀6", "to": "蒸餾", "after": "到夠小夠", "source": "git:d43172a"}
 {"start": 2314.47, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2359.01, "pos": 9, "before": "哈利波特", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2608.92, "pos": 3, "before": "嗨公公", "from": "最", "to": "除了有", "after": "好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「嗨公公除了有好」，與後文「關於面板廠轉型FOPLP…」銜接更合理；現行「最好」語意不通。"}
 {"start": 2691.03, "pos": 8, "before": "最近那個", "from": "油", "to": "由", "after": "田就是嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}
 {"start": 2693.21, "pos": 0, "before": "", "from": "油", "to": "由", "after": "田不是那", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}
 {"start": 2695.67, "pos": 7, "before": "是股票叫", "from": "油", "to": "由", "after": "田", "source": "qwen:qwen/qwen3.8-27b", "note": "油田→由田"}
+{"start": 2722.11, "pos": 0, "before": "", "from": "巧克力", "to": "小武", "after": "你好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「小武你好」，是听众打招呼的名字，非「巧克力」。"}
+{"start": 2754.51, "pos": 7, "before": "在我腦中", "from": "想", "to": "響", "after": "起", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「響起」，搭配「在腦中」語意更合理（聲音響起），且與後文「下面一位」無縫銜接。"}
 {"start": 2874.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大之言提", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2981.16, "pos": 12, "before": "是玩遊戲", "from": "網", "to": "王", "after": "卡", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 2985.18, "pos": 11, "before": "沒有遊戲", "from": "網", "to": "王", "after": "卡", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}

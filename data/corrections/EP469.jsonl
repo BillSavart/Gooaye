@@ -1,6 +1,7 @@
 {"start": 36.72, "pos": 3, "before": "NSF", "from": "身影", "to": " 生飲", "after": "級認證，", "source": "git:bc19257"}
 {"start": 54.32, "pos": 20, "before": "3290", "from": "百0歐勒比", "to": " 元百靈歐樂B", "after": "電動牙刷", "source": "git:bc19257"}
 {"start": 54.32, "pos": 1, "before": "向", "from": "骨牌", "to": "股癌", "after": "聽眾優惠", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 164.3, "pos": 4, "before": "時間是變", "from": "成數位揚尾的一部分", "to": "少了", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「時間是變少了」，語意上承接前文「遊戲太容易取得」→「花時間玩遊戲相對容易」→「但時間變少了」，邏輯通順。現行稿「變成數位揚尾的一部分」明顯誤聽。"}
 {"start": 402.5, "pos": 7, "before": "提到什麼", "from": "Usef Daze", "to": "Yussef Dayes", "after": "啊，", "source": "git:bc19257"}
 {"start": 404.76, "pos": 3, "before": "或是說", "from": "Drum Me", "to": "Drumeo", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Drum Me→Drumeo (proper_noun)"}
 {"start": 407.96, "pos": 6, "before": "或是像是", "from": "Mo", "to": "Mort", "after": " Gar", "source": "git:bc19257"}
@@ -8,12 +9,16 @@
 {"start": 414.54, "pos": 6, "before": "留言講說", "from": "古來", "to": "股癌", "after": "叫來的，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 931.44, "pos": 3, "before": "那像是", "from": "Pentier", "to": "Palantir", "after": "也走出了", "source": "git:bc19257"}
 {"start": 996.6, "pos": 4, "before": "因為那個", "from": "Rack", "to": "RAG", "after": "數就是超", "source": "git:bc19257"}
+{"start": 1012.12, "pos": 0, "before": "", "from": "先", "to": "有些人", "after": "就是要等", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：「先」應為「有些人」，對照聽寫明確顯示「有些人就是要等到成績出來」。"}
 {"start": 1017.7, "pos": 11, "before": "司的一個", "from": "封", "to": "風", "after": "控，", "source": "qwen:qwen/qwen3.8-27b", "note": "封控→風控"}
+{"start": 1092.94, "pos": 2, "before": "因為", "from": "CheckGP", "to": "ChatGPT", "after": "就是在M", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「CheckGP」為語音辨識誤聽，原文應為「ChatGPT」。對照聽寫亦標註為 ChatGP（少一個 T），上下文討論 AI 贏家，明確指 ChatGPT。"}
 {"start": 1210.4, "pos": 0, "before": "", "from": "Payanteer", "to": "Palantir", "after": ",", "source": "git:bc19257"}
 {"start": 1241.22, "pos": 6, "before": "本上他是", "from": "Payanteer", "to": "Palantir", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "Payanteer→Palantir"}
+{"start": 1289.87, "pos": 6, "before": "既然我們", "from": "家", "to": "現在", "after": "沒有辦法", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我們家」明顯為誤聽，對照聽寫為「我們現在」，語意更通順且符合上下文。"}
 {"start": 1312.79, "pos": 5, "before": "必須要去", "from": "FindChain", "to": "Fine-tune", "after": ",", "source": "git:bc19257"}
 {"start": 1360.28, "pos": 2, "before": "或是", "from": "偽", "to": "緯", "after": "創的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1573.93, "pos": 5, "before": "知道其實", "from": "DAO", "to": "Dell", "after": "的伺服器", "source": "qwen:qwen/qwen3.8-27b", "note": "DAO→Dell"}
+{"start": 1750.75, "pos": 9, "before": "們出事情", "from": "都會", "to": "之後又", "after": "跑出來哭", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「都會」明顯聽錯，對照聽寫為「之後又」，語意更通順且符合上下文。"}
 {"start": 1781.87, "pos": 15, "before": "的AI軟", "from": "件", "to": "體", "after": "公司，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1784.89, "pos": 5, "before": "是AI軟", "from": "件", "to": "體", "after": "公司在台", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1829.63, "pos": 4, "before": "然後只要", "from": "馬路", "to": "Margin", "after": "出來，", "source": "git:bc19257"}
@@ -23,5 +28,10 @@
 {"start": 2213.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號槓桿開", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2332.37, "pos": 7, "before": "孟恭一家", "from": "秋口", "to": "Choco", "after": "去喝杯咖", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2350.94, "pos": 6, "before": "講很多是", "from": "隻", "to": "只", "after": "說資料量", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2426.01, "pos": 11, "before": "麼文人相", "from": "親", "to": "輕", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「文人相輕」，非「相親」"}
+{"start": 2503.97, "pos": 6, "before": "這其實是", "from": "夢想出", "to": "某種程度", "after": "一種壞習", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「夢想出一種」為明顯誤聽，依對照聽寫與上下文應為「某種程度一種」"}
 {"start": 2520.63, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2539.3, "pos": 4, "before": "那最後祝", "from": "Ida", "to": "癌大", "after": "及股友們", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2856.86, "pos": 0, "before": "", "from": "他好像", "to": "它常常", "after": "叫做 i", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「他好像」應為「它常常」，Breeze一致；此處主詞指intrusive thoughts這個現象，且語意為定義性敘述。"}
+{"start": 2940.6, "pos": 2, "before": "可能", "from": "", "to": "層", "after": "面的不知", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「面的」為聽錯，對照聽寫與上下文語意均指向「層面」。"}
+{"start": 2957.42, "pos": 8, "before": "己的老婆", "from": "有點", "to": "因為你", "after": "知道說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「有點」為「因為你」的誤聽；語意上「因為你知道說」才通順。"}

@@ -9,11 +9,13 @@
 {"start": 307.74, "pos": 4, "before": "就像說像", "from": "Astrobar", "to": "Astro Bot", "after": "他很棒的", "source": "git:d43172a"}
 {"start": 696.21, "pos": 6, "before": "們也看到", "from": "摘", "to": "載", "after": "板廠又要", "source": "git:d43172a"}
 {"start": 827.59, "pos": 9, "before": "說他那個", "from": "Robotex", "to": "Robotaxi", "after": "好像沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "Robotex→Robotaxi"}
+{"start": 874.8, "pos": 9, "before": "持續的去", "from": "call", "to": "擴", "after": "你的fl", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「去擴」，語意為擴張車隊規模；Whisper 可能因中英夾雜誤判為 call。"}
 {"start": 953.26, "pos": 7, "before": "就像是在", "from": "Mula", "to": "Miula", "after": "的他的那", "source": "qwen:qwen/qwen3.8-27b", "note": "Mula→Miula"}
 {"start": 1044.32, "pos": 28, "before": "re或是", "from": "Cloudstrike", "to": "CrowdStrike", "after": ",", "source": "git:d43172a"}
 {"start": 1075.94, "pos": 3, "before": "廣達跟", "from": "音樂", "to": "英業", "after": "達是一樣", "source": "git:d43172a"}
 {"start": 1087.8, "pos": 7, "before": "TK跟瑞", "from": "玉", "to": "昱", "after": "，", "source": "git:d43172a"}
 {"start": 1355.12, "pos": 4, "before": "就像是像", "from": "Pantier", "to": "Palantir", "after": "或是像是", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantier→Palantir"}
+{"start": 1362.82, "pos": 5, "before": "為硬體股", "from": "覺得", "to": "就像", "after": "說像IP", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「覺得說」語意不通，對照聽寫為「就像說」，上下文為「你也不會講說什麼…因為硬體股就像說…」，語意吻合。"}
 {"start": 1505.18, "pos": 0, "before": "", "from": "吃過", "to": "持股", "after": "的輪動，", "source": "git:d43172a"}
 {"start": 1570.54, "pos": 3, "before": "然後跟", "from": "Adventest", "to": "Advantest", "after": ",", "source": "git:d43172a"}
 {"start": 1681.96, "pos": 0, "before": "", "from": "倡委", "to": "長尾", "after": "的，", "source": "git:d43172a"}
@@ -21,6 +23,8 @@
 {"start": 1754.72, "pos": 6, "before": "l in", "from": "臺", "to": "台", "after": "積交往5", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1896.04, "pos": 23, "before": "候去買穩", "from": "帽", "to": "懋", "after": "，", "source": "git:d43172a"}
 {"start": 1900.98, "pos": 7, "before": "的故事是", "from": "春", "to": "村", "after": "田的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 1918.22, "pos": 3, "before": "然後它", "from": "現在", "to": "漲", "after": "多少錢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「它」誤聽為「現在」"}
+{"start": 1983.36, "pos": 0, "before": "", "from": "我抱著", "to": "不然", "after": "說像我自", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我抱著說」語意不通，對照聽寫為「不然說」（口語連接詞），前後文邏輯一致。"}
 {"start": 1984.74, "pos": 8, "before": "可能都是", "from": "隻", "to": "只", "after": "放孩子的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2223.97, "pos": 6, "before": "直接放給", "from": "Proplexity", "to": "Perplexity", "after": " Com", "source": "git:d43172a"}
 {"start": 2248.85, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "你好啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}

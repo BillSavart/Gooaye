@@ -10,6 +10,8 @@
 {"start": 671.9, "pos": 6, "before": "的是跑到", "from": "Lchip", "to": "Alchip", "after": "那邊", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 673.94, "pos": 0, "before": "", "from": "Lchip", "to": "Alchip", "after": "的股價", "source": "qwen:qwen/qwen3.8-27b", "note": "Lchip→Alchip"}
 {"start": 683.22, "pos": 9, "before": "ngs ", "from": "Code", "to": "Call", "after": "之後再噴", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 684.64, "pos": 3, "before": "那關於", "from": "BlockCon", "to": "Broadcom", "after": "的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，BlockCon 應為 Broadcom。"}
+{"start": 693.16, "pos": 5, "before": "eta跟", "from": "Bidance", "to": "ByteDance", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Bidance」為誤聽，原文應為 ByteDance（字節跳動），與後文「就是字節跳動」吻合。"}
 {"start": 744.78, "pos": 14, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 747.08, "pos": 0, "before": "", "from": "BlockCon Huck", "to": "Broadcom Hock", "after": "的一個說", "source": "review", "note": "tier1c: Broadcom Hock Tan"}
 {"start": 770.32, "pos": 4, "before": "就是他的", "from": "Async", "to": "ASIC", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Async→ASIC"}
@@ -38,6 +40,7 @@
 {"start": 1550.39, "pos": 7, "before": "曆年去住", "from": "Rosenair", "to": "RISONARE", "after": "", "source": "git:a4277a0"}
 {"start": 1564.75, "pos": 8, "before": "川普表揚", "from": "臺", "to": "台", "after": "積記者會", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1568.11, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大前幾集", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1577.52, "pos": 13, "before": "eat ", "from": "idea", "to": "honor", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為 \"great honor\"，現行逐字稿誤將 honor 聽成 idea。"}
 {"start": 1671.26, "pos": 6, "before": "以直接跟", "from": "Grog", "to": "Grok", "after": "對話", "source": "qwen:qwen/qwen3.8-27b", "note": "Grog→Grok"}
 {"start": 1739.08, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積對美投", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1748.58, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大怎麼看", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -46,6 +49,7 @@
 {"start": 1970.14, "pos": 6, "before": "超級多的", "from": "CoreOS", "to": "CoWoS", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "CoreOS→CoWoS"}
 {"start": 2023.98, "pos": 7, "before": "會去跟網", "from": "絡", "to": "路", "after": "上的人嘴", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2056.66, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號玩具是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2144.0, "pos": 6, "before": "想把他媽", "from": "", "to": "一拳灌下去啊，可是你最後面就要知道說你就要習慣就是有這樣子的人嘛，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 2194.82, "pos": 5, "before": "突然想念", "from": "挨", "to": "癌", "after": "大來留言", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2293.25, "pos": 10, "before": "地建在海", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2367.31, "pos": 8, "before": "接丟到海", "from": "里", "to": "裡", "after": "面去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -53,6 +57,7 @@
 {"start": 2546.18, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "全家順利", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2555.32, "pos": 2, "before": "因為", "from": "賬", "to": "帳", "after": "號被鎖起", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2560.58, "pos": 4, "before": "然後我的", "from": "賬", "to": "帳", "after": "號直接被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2611.9, "pos": 0, "before": "", "from": "", "to": "你會發現說放下其實", "after": "並不是原", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「你會發現說放下其實」，現行逐字稿漏掉此句。"}
 {"start": 2646.28, "pos": 0, "before": "", "from": "國愛", "to": "股癌", "after": "愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}
 {"start": 2648.72, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大大一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2682.82, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號基本V", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

@@ -1,8 +1,14 @@
 {"start": 68.88, "pos": 16, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 68.88, "pos": 47, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立即享", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 112.78, "pos": 74, "before": "面都會去", "from": "收", "to": "受", "after": "到蠻大的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「受到」，語意上「受到打擊」才正確。"}
 {"start": 277.5, "pos": 50, "before": "類似心理", "from": "賬", "to": "帳", "after": "戶的心態", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 277.5, "pos": 142, "before": "來的股東", "from": "西", "to": "信件", "after": "，一大疊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "股東西→股東信件"}
+{"start": 277.5, "pos": 178, "before": "什麼遊戲", "from": "玩", "to": "王", "after": "卡或是公", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示已確認「遊戲王卡」為正確名稱，出現兩次皆需修正。"}
+{"start": 277.5, "pos": 201, "before": "西，遊戲", "from": "玩", "to": "王", "after": "卡的話，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，第二個「遊戲玩卡」也應改為「遊戲王卡」。"}
 {"start": 706.5, "pos": 73, "before": "喜歡像是", "from": "Enthropic", "to": "Anthropic", "after": "的，但他", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
 {"start": 786.36, "pos": 207, "before": "後看這個", "from": "Cloud", "to": "Claude", "after": "怎麼樣去", "source": "qwen:qwen/qwen3.8-27b", "note": "Cloud→Claude"}
+{"start": 938.6, "pos": 9, "before": "己本身去", "from": "致", "to": "自", "after": "用AI之", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze-ASR-25 聽寫為「自用 AI」，語意更合理：Jensen 自己使用 AI。"}
+{"start": 968.58, "pos": 10, "before": "大家就會", "from": "潮溢", "to": "超譯", "after": "，就會講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze-ASR-25 聽寫為「超意義」，即「超譯」（過度解讀），與上下文「大家就會講得非常的嚴重」吻合。"}
 {"start": 1000.65, "pos": 133, "before": "最近看到", "from": "Alessian", "to": "Atlassian", "after": "的財報，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
 {"start": 1034.23, "pos": 56, "before": "像是那個", "from": "OEM", "to": "All-In", "after": " Pod", "source": "review", "note": "tier1b: All-In Podcast"}
 {"start": 1034.23, "pos": 88, "before": "典的那個", "from": "Navo", "to": "Naval", "after": "，那他過", "source": "review", "note": "tier1b: Naval Ravikant"}
@@ -11,16 +17,20 @@
 {"start": 1146.07, "pos": 2, "before": "或是", "from": "CrossTrack", "to": "CrowdStrike", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CrossTrack→CrowdStrike"}
 {"start": 1147.01, "pos": 1, "before": "那", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
 {"start": 1154.73, "pos": 7, "before": "大家去嘴", "from": "Pantheon", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
+{"start": 1203.55, "pos": 7, "before": "設未來有", "from": "時候", "to": "朝一日", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有朝一日」，語意為假設性情境，與上下文「我要去買一些軟體股」「去抄底」吻合；「有時候」語意不通。"}
 {"start": 1225.23, "pos": 5, "before": "所以像是", "from": "Check", "to": "Chegg", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Check→Chegg (company)"}
 {"start": 1226.31, "pos": 3, "before": "或像是", "from": "Alessian", "to": "Atlassian", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Alessian→Atlassian"}
+{"start": 1306.93, "pos": 16, "before": "帶來一些", "from": "暴轉", "to": "爆賺", "after": "的機會，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「暴轉」為聽錯，Breeze-ASR明確辨識為「爆賺」，語意上「爆賺的機會」也完全合理。"}
 {"start": 1387.27, "pos": 17, "before": "情就是以", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1400.45, "pos": 5, "before": "像是說像", "from": "Alesian", "to": "Atlassian", "after": "的老闆，", "source": "qwen:qwen/qwen3.8-27b", "note": "Alesian→Atlassian"}
 {"start": 1416.07, "pos": 2, "before": "像是", "from": "Pantier", "to": "Palantir", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantier→Palantir"}
 {"start": 1420.97, "pos": 3, "before": "或者說", "from": "CrossTrial", "to": "CrowdStrike", "after": ",", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
 {"start": 1421.73, "pos": 8, "before": "像前面的", "from": "Enthropic", "to": "Anthropic", "after": "的產品發", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
+{"start": 1528.23, "pos": 0, "before": "", "from": "", "to": "那現在特別是在這些巨頭", "after": "開完財報", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「那現在特別是在這些巨頭」，現行逐字稿漏聽此段，補回後語意更完整流暢。"}
 {"start": 1606.61, "pos": 9, "before": "進封裝的", "from": "COWAS", "to": "CoWoS", "after": "這邊呢，", "source": "git:d43172a"}
 {"start": 1626.7, "pos": 10, "before": "tel的", "from": "Inmib", "to": "EMIB", "after": "那邊去做", "source": "review", "note": "tier1b: Intel EMIB packaging"}
 {"start": 1628.58, "pos": 9, "before": "會討論到", "from": "Inmib", "to": "EMIB", "after": "的良率到", "source": "review", "note": "tier1b: Intel EMIB packaging"}
+{"start": 1650.74, "pos": 12, "before": "是往那個", "from": "InmibT", "to": "Intel EMIB-T", "after": "的方向去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "EMIB-T為正確封裝術語"}
 {"start": 1653.78, "pos": 15, "before": "想要留在", "from": "CoreOS", "to": "CoWoS", "after": "或者說C", "source": "git:d43172a"}
 {"start": 1653.78, "pos": 23, "before": "S或者說", "from": "CorePulse", "to": "CoPoS", "after": "裡面去做", "source": "git:d43172a"}
 {"start": 1738.46, "pos": 5, "before": "位就是前", "from": "臺", "to": "台", "after": "積的高層", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -28,13 +38,18 @@
 {"start": 1752.74, "pos": 29, "before": "會威脅到", "from": "揮打", "to": "輝達", "after": "嗎？", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達"}
 {"start": 1757.4, "pos": 2, "before": "感謝", "from": "蒙公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
 {"start": 1758.12, "pos": 1, "before": "祝", "from": "蒙公", "to": "孟恭", "after": "資產早日", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}
+{"start": 1788.78, "pos": 7, "before": "體是供不", "from": "益", "to": "應求的", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「供不益」為明顯聽錯，對照聽寫與上下文語意均指向「供不應求」。"}
 {"start": 1800.94, "pos": 10, "before": "去威脅到", "from": "回答", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1802.88, "pos": 9, "before": "身都還是", "from": "回答", "to": "輝達", "after": "的大客戶", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1826.48, "pos": 11, "before": "到蠻多的", "from": "回答", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1985.62, "pos": 0, "before": "", "from": "猛攻", "to": "孟恭", "after": "去嘎尼奧", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 1990.3, "pos": 12, "before": "票世界，", "from": "", "to": "只會傻傻的買2330跟0050，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含此句，現行逐字稿漏句。"}
+{"start": 1995.54, "pos": 0, "before": "", "from": "", "to": "半年", "after": "前接觸到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「半年前」，現行逐字稿漏了「半」字。"}
+{"start": 1996.72, "pos": 0, "before": "", "from": "關鍵", "to": "觀念", "after": "上收益良", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「關鍵上」語意不通，對照聽寫為「觀念上」，前後文亦支持。"}
 {"start": 2000.2, "pos": 2, "before": "謝謝", "from": "猛攻", "to": "孟恭", "after": "帶我起飛", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2021.64, "pos": 1, "before": "連", "from": "猛攻", "to": "孟恭", "after": "的危機詞", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
 {"start": 2027.36, "pos": 3, "before": "那可能", "from": "猛攻", "to": "孟恭", "after": "chik", "source": "qwen:qwen/qwen3.8-27b", "note": "猛攻→孟恭"}
+{"start": 2298.74, "pos": 0, "before": "", "from": "這", "to": "你知道", "after": "很好笑，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「你知道」，現行逐字稿漏聽。"}
 {"start": 2790.13, "pos": 3, "before": "這個是", "from": "Postit", "to": "Post Malone", "after": "粉絲吧，", "source": "git:d43172a"}
 {"start": 2808.07, "pos": 7, "before": "恭唱一段", "from": "Postit", "to": "Post Malone", "after": ",", "source": "git:d43172a"}
 {"start": 2825.79, "pos": 2, "before": "通常", "from": "信任活沒", "to": "性生活美", "after": "滿，", "source": "llm:qwen/qwen3.8-27b", "note": "信任活沒滿→性生活美滿 (term)"}

@@ -2,6 +2,7 @@
 {"start": 354.2, "pos": 89, "before": "反正最後", "from": "麵", "to": "面", "after": "人家建議", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 570.8, "pos": 16, "before": "定嘛，像", "from": "Celestical", "to": "Celestica", "after": "那時候去", "source": "git:bc19257"}
 {"start": 698.12, "pos": 25, "before": "差在他的", "from": "Rocket", "to": "ROCm", "after": "，然後跟", "source": "git:bc19257"}
+{"start": 769.76, "pos": 25, "before": "家聊到的", "from": "Mainstream,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Mainstream」在對照聽寫中不存在，且上下文「除了最早我們跟大家聊到的美國國防部跟微軟之外」語意完整通順，判斷為幻覺插入。"}
 {"start": 799.24, "pos": 17, "before": "面打不贏", "from": "揮打", "to": "輝達", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 837.12, "pos": 7, "before": "設他只跟", "from": "揮打", "to": "輝達", "after": "比啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 866.26, "pos": 8, "before": "品就會是", "from": "揮打", "to": "輝達", "after": "在明年中", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -53,3 +54,5 @@
 {"start": 2848.17, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大吃什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2897.26, "pos": 5, "before": "後可能裡", "from": "麵", "to": "面", "after": "包的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2964.62, "pos": 2, "before": "鄉親", "from": "海", "to": "癌", "after": "大祝我兒", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 3010.35, "pos": 14, "before": "也給人家", "from": "尿", "to": "撩", "after": "過，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「尿過」語意不通且與上下文不符；對照聽寫為「撩過」（被人家挑釁/撩撥），符合國中打架反擊的語境。"}
+{"start": 3014.95, "pos": 1, "before": "反", "from": "壓", "to": "擊打人家", "after": "一拳之後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行稿「反壓一拳」與前段[3013.87]「反擊打一拳」語意重複且不通順；對照聽寫為「反擊打人家一拳之後」，前後文連貫。"}

@@ -9,6 +9,8 @@
 {"start": 1189.72, "pos": 0, "before": "", "from": "Andrew的", "to": "Anduril 的 ", "after": "CEO在", "source": "git:a4277a0"}
 {"start": 1283.34, "pos": 5, "before": "助長一些", "from": "痛捧", "to": "通膨", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "痛捧→通膨"}
 {"start": 1306.33, "pos": 9, "before": "類似那種", "from": "痛捧", "to": "通膨", "after": "的循環，", "source": "qwen:qwen/qwen3.8-27b", "note": "痛捧→通膨"}
+{"start": 1441.65, "pos": 6, "before": "很多時候", "from": "講", "to": "是這樣", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「只是很多時候是這樣」，現行逐字稿漏聽「是這」僅留「講」。"}
+{"start": 1545.81, "pos": 6, "before": "媽媽就會", "from": "不想", "to": "跟我講", "after": "說，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不想說」語意不通；對照聽寫為「跟我講說」，上下文是媽媽回應孩子說股票賺錢後告誡不要賠掉。"}
 {"start": 1788.52, "pos": 0, "before": "", "from": "夢工", "to": "孟恭", "after": "好，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1794.86, "pos": 4, "before": "祝福朋友", "from": "夢工", "to": "孟恭", "after": "全家都好", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 1805.86, "pos": 2, "before": "謝謝", "from": "夢工", "to": "孟恭", "after": "愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
@@ -27,5 +29,8 @@
 {"start": 2268.71, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號佔絕大", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2323.5, "pos": 5, "before": "股息VS", "from": "四字", "to": "市值", "after": "型要買哪", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 2325.74, "pos": 9, "before": "都跟你講", "from": "四字", "to": "市值", "after": "型，", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
+{"start": 2332.34, "pos": 4, "before": "然後有些", "from": "瘋狂", "to": "風控", "after": "的觀念會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「瘋狂」與上下文語意不符；對照聽寫為「風控」（風險控管），且詞彙提示已收錄此詞。"}
 {"start": 2371.39, "pos": 5, "before": "安哥諾亞", "from": "秋口", "to": "Choco", "after": "一切平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2565.1, "pos": 9, "before": "樣子無聊", "from": "節", "to": "起來了", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「無聊節」為同音誤聽，對照聽寫「無聊起來了」語意完整且與上下文一致。"}
 {"start": 2577.66, "pos": 4, "before": "搶籌碼跟", "from": "織譜", "to": "芝浦", "after": "事件一樣", "source": "llm:qwen/qwen3.8-27b", "note": "織譜→芝浦 (company)"}
+{"start": 2958.91, "pos": 6, "before": "什麼時候", "from": "跟他一起", "to": "開始", "after": "打電動，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「什麼時候開始打電動」，現行逐字稿「跟他一起」有誤。"}

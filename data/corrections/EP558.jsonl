@@ -13,7 +13,11 @@
 {"start": 410.86, "pos": 29, "before": "來那個哲", "from": "宇", "to": "毓", "after": "就過世了", "source": "git:a4277a0"}
 {"start": 419.22, "pos": 5, "before": "以很感謝", "from": "TZBAG", "to": "Tizzy Bac", "after": "，很感謝", "source": "git:a4277a0"}
 {"start": 419.22, "pos": 26, "before": "的邀請，", "from": "TZBAG", "to": "Tizzy Bac", "after": "，真的是", "source": "git:a4277a0"}
+{"start": 500.02, "pos": 13, "before": "他們比較", "from": "平常", "to": "偏向", "after": "是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「平常是」語意不通，對照聽寫為「偏向是」，且與前文「比較不會這樣子」銜接更合理。"}
+{"start": 504.36, "pos": 22, "before": "真的很北", "from": "蘭", "to": "爛", "after": "，有時候", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「北蘭」為同音誤聽，應為髒話「北爛」。"}
+{"start": 599.1, "pos": 0, "before": "", "from": "這就", "to": "只是", "after": "把這個當", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「只是把」，語意上「只是把這個當下的感覺跟大家分享」才通順，「這就把」明顯是聽錯。"}
 {"start": 608.1, "pos": 5, "before": "拿那個大", "from": "股", "to": "谷", "after": "翔平的球", "source": "llm:qwen/qwen3.8-27b", "note": "大股翔平→大谷翔平 (proper_noun)"}
+{"start": 759.78, "pos": 0, "before": "", "from": "扣", "to": "call ", "after": "公司去做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「扣公司」為「call 公司」（拜訪公司）的誤聽，對照聽寫明確標註 hedge fund / 研究員都在去 call 公司做研究。"}
 {"start": 766.14, "pos": 8, "before": "一兩千個", "from": "REG", "to": "rack", "after": "左右的一", "source": "git:a4277a0"}
 {"start": 883.84, "pos": 28, "before": "看下一次", "from": "回答", "to": "輝達", "after": "是怎麼樣", "source": "git:a4277a0"}
 {"start": 1013.02, "pos": 12, "before": "是飛機，", "from": "破", "to": "波", "after": "音的飛機", "source": "git:a4277a0"}
@@ -40,6 +44,7 @@
 {"start": 1236.07, "pos": 36, "before": "787跟", "from": "717X", "to": "777X", "after": "", "source": "git:a4277a0"}
 {"start": 1403.73, "pos": 15, "before": "因為他在", "from": "地際", "to": "第一季", "after": "的時候有", "source": "llm:qwen/qwen3.8-27b", "note": "地際→第一季 (term)"}
 {"start": 1503.65, "pos": 5, "before": "OEN、", "from": "ODN", "to": "ODM", "after": "這邊可能", "source": "qwen:qwen/qwen3.8-27b", "note": "ODN→ODM; ODN這→ODM這; ODN這邊→ODM這邊"}
+{"start": 1939.65, "pos": 0, "before": "", "from": "", "to": "三百萬覺得指數化投資是", "after": "一般人必", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示「累積到三百萬」及「覺得指數化投資是一般人必修」，現行逐字稿漏聽了「三百萬覺得指數化投資是」，導致語句跳接不通。"}
 {"start": 2029.62, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家喜獲", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2042.86, "pos": 26, "before": "自己公司", "from": "掛", "to": "括", "after": "號德國的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2057.64, "pos": 10, "before": "安健康，", "from": "掛", "to": "括", "after": "號上海", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -57,6 +62,8 @@
 {"start": 2516.99, "pos": 11, "before": "忙解惑，", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2524.51, "pos": 12, "before": "了我投資", "from": "賬", "to": "帳", "after": "戶最後的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2531.07, "pos": 15, "before": "徒，請問", "from": "愛", "to": "癌", "after": "大我這樣", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2600.99, "pos": 8, "before": "什麼小賭", "from": "一行", "to": "怡情", "after": "嘛，那就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「小賭怡情」及「敲門磚」被誤聽"}
+{"start": 2600.99, "pos": 19, "before": "似說敲門", "from": "鑽", "to": "磚", "after": "一樣，你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「小賭怡情」及「敲門磚」被誤聽"}
 {"start": 2605.55, "pos": 5, "before": "去看一下", "from": "星", "to": "鈊", "after": "象嘛，你", "source": "git:a4277a0"}
 {"start": 2605.55, "pos": 13, "before": "你看那個", "from": "星", "to": "鈊", "after": "象的營收", "source": "git:a4277a0"}
 {"start": 2672.03, "pos": 16, "before": "，能夠請", "from": "愛", "to": "癌", "after": "大祝我每", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

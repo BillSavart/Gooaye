@@ -5,9 +5,19 @@
 {"start": 42.59, "pos": 57, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，購買獨", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
 {"start": 42.59, "pos": 23, "before": "們的資訊", "from": "鏈接", "to": "連結", "after": "nord", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 124.91, "pos": 9, "before": "盤嘛，黃", "from": "榮", "to": "仁", "after": "勳的命盤", "source": "git:a4277a0"}
+{"start": 124.91, "pos": 0, "before": "", "from": "", "to": "人像人家去看了什麼", "after": "馬斯克的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認此處有「人像人家去看了什麼」，現行逐字稿漏掉且句首缺主詞銜接。"}
+{"start": 124.91, "pos": 15, "before": "克的命盤", "from": "嘛", "to": "", "after": "，黃仁勳", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認此處有「人像人家去看了什麼」，現行逐字稿漏掉且句首缺主詞銜接。"}
+{"start": 124.91, "pos": 86, "before": "個時辰生", "from": "帥", "to": "出來", "after": "的小朋友", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「生帥」明顯誤聽，對照聽寫為「生出來」。"}
+{"start": 124.91, "pos": 219, "before": "什麼兄弟", "from": "工", "to": "宮", "after": "，父母工", "source": "dual_asr:breeze25+qwen4+pass2", "note": "命理術語為「兄弟宮」「父母宮」，非「工」。"}
+{"start": 124.91, "pos": 223, "before": "宮，父母", "from": "工", "to": "宮", "after": "之類的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "命理術語為「兄弟宮」「父母宮」，非「工」。"}
+{"start": 156.91, "pos": 0, "before": "", "from": "", "to": "但他跟我講一個也是我最在意的，因為我已經不在意他跟我講說什麼", "after": "你的生活", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句並修不在意"}
+{"start": 156.91, "pos": 59, "before": "一點都不", "from": "知道", "to": "在意", "after": "，而且我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句並修不在意"}
 {"start": 216.72, "pos": 28, "before": "這個我們", "from": "朱", "to": "竹", "after": "林寺的觀", "source": "git:a4277a0"}
+{"start": 439.83, "pos": 6, "before": "一些什麼", "from": "風", "to": "蜂", "after": "鳴器之類", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「蜂鳴器」是標準用語（buzzer），語音辨識誤聽為「風鳴器」。對照聽寫「風靡器」亦為同音誤字，但原音明確為 fēng míng qì → 蜂鳴器。"}
 {"start": 536.75, "pos": 4, "before": "就是跟網", "from": "絡", "to": "路", "after": "上網友他", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 546.93, "pos": 18, "before": "機拿到網", "from": "絡", "to": "路", "after": "上銷售之", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 587.91, "pos": 0, "before": "", "from": "這樣", "to": "就像", "after": "吃東西就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「就是一個工具、就是一個手機，就像吃東西…」，對照聽寫與語意均支持「就像…就只會」；現行稿「這樣…就只能」明顯誤聽。"}
+{"start": 587.91, "pos": 7, "before": "東西就只", "from": "能", "to": "會", "after": "跟你講好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「就是一個工具、就是一個手機，就像吃東西…」，對照聽寫與語意均支持「就像…就只會」；現行稿「這樣…就只能」明顯誤聽。"}
 {"start": 650.51, "pos": 7, "before": "事件在網", "from": "絡", "to": "路", "after": "上，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 671.94, "pos": 3, "before": "那或是", "from": "Asteria", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 751.68, "pos": 0, "before": "", "from": "AP6", "to": "AI6", "after": ",", "source": "git:a4277a0"}
@@ -21,8 +31,12 @@
 {"start": 1041.08, "pos": 3, "before": "我覺得", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
 {"start": 1059.52, "pos": 11, "before": "的聚焦在", "from": "Scopio", "to": "Scorpio", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Scopio→Scorpio"}
 {"start": 1137.8, "pos": 0, "before": "", "from": "SDR", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
+{"start": 1223.0, "pos": 5, "before": "是直接在", "from": "礦", "to": "Chrome", "after": "裡面，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前後文討論瀏覽器功能，對照聽寫明確為 Chrome，「礦」為同音誤辨。"}
+{"start": 1371.13, "pos": 0, "before": "", "from": "", "to": "持續的走向一個更好的方向，我覺得未來是很有很有機會的，", "after": "就可能是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原，單行補回"}
 {"start": 1392.79, "pos": 6, "before": "位台中謝", "from": "夢工", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭; 謝夢工→謝孟恭"}
 {"start": 1420.03, "pos": 4, "before": "感恩，祝", "from": "夢工", "to": "孟恭", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 1498.42, "pos": 4, "before": "哪一個臺", "from": "服位賣你", "to": "富會誰很屌", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「臺服位」為「臺富會」（富豪車聚）之誤聽；Breeze 與上下文一致。原句結構應為列舉式問句而非「賣你」。"}
+{"start": 1502.78, "pos": 5, "before": "一個大哥", "from": "誰", "to": "什麼", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽寫為「哪一個大哥什麼」，現行稿漏掉「什麼」。"}
 {"start": 1673.98, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1674.62, "pos": 2, "before": "謝謝", "from": "挨", "to": "癌", "after": "大提供優", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1678.44, "pos": 3, "before": "可以請", "from": "挨", "to": "癌", "after": "大用美國", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -39,6 +53,9 @@
 {"start": 1881.3, "pos": 1, "before": "炯", "from": "歌", "to": "哥", "after": "雖然生病", "source": "git:a4277a0"}
 {"start": 1893.1, "pos": 8, "before": "望這個炯", "from": "歌", "to": "哥", "after": "可以，", "source": "git:a4277a0"}
 {"start": 2198.66, "pos": 2, "before": "想起", "from": "來", "to": "癌", "after": "大家幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2309.96, "pos": 0, "before": "", "from": "尾", "to": "什麼嘴巴嚼一嚼以前我阿嬤就那嘴", "after": "巴嚼一嚼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句修錯字"}
+{"start": 2383.14, "pos": 0, "before": "", "from": "什麼", "to": "", "after": "什麼小孩", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「什麼小人沒有啦」，配合前後文談生小孩主題，現行逐字稿誤將「小人」聽為「小孩」。"}
+{"start": 2383.14, "pos": 3, "before": "什麼小", "from": "孩都", "to": "人", "after": "沒有啦，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「什麼小人沒有啦」，配合前後文談生小孩主題，現行逐字稿誤將「小人」聽為「小孩」。"}
 {"start": 2752.95, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大年輕的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2762.21, "pos": 3, "before": "那請問", "from": "挨", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2768.51, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大全家幸", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}

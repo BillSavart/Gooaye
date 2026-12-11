@@ -4,6 +4,7 @@
 {"start": 939.2, "pos": 5, "before": "完全就是", "from": "撲", "to": "波", "after": "克夏的一", "source": "git:d43172a"}
 {"start": 984.24, "pos": 5, "before": "像只剩下", "from": "Enthropic", "to": "Anthropic", "after": "的Fab", "source": "git:d43172a"}
 {"start": 991.66, "pos": 6, "before": "再來就是", "from": "Enthropic", "to": "Anthropic", "after": "的一些財", "source": "git:d43172a"}
+{"start": 1024.04, "pos": 7, "before": "吃人家煙", "from": "瓶", "to": "屁股", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「煙屁股」為口語慣用語（吃別人剩下的），對照聽寫一致，且與後句「吃剩飯」語意連貫。"}
 {"start": 1124.54, "pos": 8, "before": "是我們在", "from": "BlogCon", "to": "Broadcom", "after": "的電話會", "source": "git:d43172a"}
 {"start": 1128.3, "pos": 0, "before": "", "from": "Hack", "to": "Hock", "after": "現在已經", "source": "git:d43172a"}
 {"start": 1135.68, "pos": 6, "before": "如果今天", "from": "Enthropic", "to": "Anthropic", "after": ",", "source": "git:d43172a"}
@@ -26,6 +27,8 @@
 {"start": 2116.04, "pos": 7, "before": "來知道二", "from": "次鼓", "to": "世古", "after": "就是一個", "source": "git:d43172a"}
 {"start": 2125.14, "pos": 10, "before": "跟我推薦", "from": "新", "to": "星", "after": "野，", "source": "qwen:qwen/qwen3.8-27b", "note": "新野→星野"}
 {"start": 2127.18, "pos": 2, "before": "而且", "from": "新", "to": "星", "after": "野是不是", "source": "qwen:qwen/qwen3.8-27b", "note": "新野→星野"}
+{"start": 2148.19, "pos": 2, "before": "大家", "from": "有", "to": "以為他", "after": "在休息什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 2204.83, "pos": 4, "before": "下面一位", "from": "John,", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處無「John」，屬幻覺插入，應刪除。"}
 {"start": 2344.27, "pos": 12, "before": "臺東大學", "from": "見證", "to": "健身", "after": "房，", "source": "git:d43172a"}
 {"start": 2347.33, "pos": 3, "before": "反正往", "from": "見證", "to": "健身", "after": "房的路上", "source": "git:d43172a"}
 {"start": 2348.99, "pos": 5, "before": "有一個大", "from": "牌", "to": "排", "after": "，", "source": "git:d43172a"}
@@ -33,9 +36,12 @@
 {"start": 2353.13, "pos": 4, "before": "然後在大", "from": "牌", "to": "排", "after": "裡面，", "source": "git:d43172a"}
 {"start": 2393.37, "pos": 11, "before": "一隻狗狗", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2394.81, "pos": 2, "before": "那有", "from": "秋口", "to": "Choco", "after": "之後，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2520.98, "pos": 0, "before": "", "from": "", "to": "小木工你", "after": "這樣不行", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「小木工你」，現行漏字"}
+{"start": 2522.22, "pos": 0, "before": "", "from": "那", "to": "小木工你", "after": "怎麼可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「小木工你」，現行漏字"}
 {"start": 2533.82, "pos": 0, "before": "", "from": "雞爪跟", "to": "G-Dragon", "after": "馬票好難", "source": "git:d43172a"}
 {"start": 2540.56, "pos": 4, "before": "你剛剛講", "from": "雞爪跟", "to": "G-Dragon", "after": "我想說什", "source": "git:d43172a"}
 {"start": 2542.96, "pos": 0, "before": "", "from": "Big Ben", "to": "BigBang", "after": "要來台灣", "source": "git:d43172a"}
 {"start": 2547.9, "pos": 6, "before": "我兒子是", "from": "Big Ben", "to": "BigBang", "after": "的，", "source": "git:d43172a"}
 {"start": 2635.91, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號可彎，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2925.45, "pos": 5, "before": "另外小弟", "from": "", "to": "我", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「我」字，對照聽寫明確為「小弟我」"}
 {"start": 2964.62, "pos": 3, "before": "主委對", "from": "Pantheon", "to": "Palantir", "after": "受到Go", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}

@@ -1,6 +1,10 @@
 {"start": 47.38, "pos": 16, "before": "屬連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或是在", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 47.38, "pos": 48, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 217.9, "pos": 110, "before": "被人家幹", "from": "扮", "to": "爆了", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「扮」為同音誤字，原音應為「爆」，對照聽寫確認為「幹爆了」。"}
+{"start": 233.98, "pos": 34, "before": "會弄巧成", "from": "熟", "to": "拙", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「成熟」為同音誤字，成語應為「弄巧成拙」。"}
+{"start": 294.58, "pos": 24, "before": "波爾多的", "from": "佐安", "to": "左岸", "after": "，那Ca", "source": "dual_asr:breeze25+qwen4+pass2", "note": "後文[304.28]為「波爾多佐安」，對照聽寫亦為「左岸」；Bordeaux Left Bank（波爾多左岸）以 Cabernet Sauvignon 為主，與"}
 {"start": 445.78, "pos": 0, "before": "", "from": "Batamahashe", "to": "Bâtard-Montrachet", "after": "", "source": "git:d43172a"}
+{"start": 652.5, "pos": 0, "before": "", "from": "要", "to": "一樣有", "after": "四個輪胎", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示為「一樣有四個輪胎」，現行逐字稿漏掉「一樣有」。"}
 {"start": 926.94, "pos": 8, "before": "設計跟光", "from": "照", "to": "罩", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "光照→光罩"}
 {"start": 951.28, "pos": 1, "before": "跟", "from": "Brakom", "to": "Broadcom", "after": "合作", "source": "qwen:qwen/qwen3.8-27b", "note": "Brakom→Broadcom"}
 {"start": 958.3, "pos": 2, "before": "像是", "from": "Brakom", "to": "Broadcom", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Brakom→Broadcom"}
@@ -10,6 +14,7 @@
 {"start": 1029.36, "pos": 4, "before": "跟本來像", "from": "BroadCon", "to": "Broadcom", "after": "這種Tu", "source": "qwen:qwen/qwen3.8-27b", "note": "BroadCon→Broadcom"}
 {"start": 1060.06, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "他可能拿", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1066.36, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "有像是M", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 1070.24, "pos": 0, "before": "", "from": "不然", "to": "包含", "after": "像之前的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "不然→包含，語意修正"}
 {"start": 1114.7, "pos": 3, "before": "然後在", "from": "BRAKON", "to": "Broadcom", "after": "這邊什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; BRAKON這→Broadcom這; BRAKON這邊→Broadcom這邊"}
 {"start": 1141.18, "pos": 3, "before": "或者說", "from": "BRAKON", "to": "Broadcom", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom"}
 {"start": 1150.96, "pos": 15, "before": "伙伴就是", "from": "BRAKON", "to": "Broadcom", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; 就是BRAKON→就是Broadcom; 是BRAKON→是Broadcom"}
@@ -24,6 +29,7 @@
 {"start": 1384.6, "pos": 0, "before": "", "from": "Marvel", "to": "Marvell", "after": "拿到的東", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1572.68, "pos": 1, "before": "孟", "from": "宮", "to": "恭", "after": "去嘎你好", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
 {"start": 1597.34, "pos": 6, "before": "有希望孟", "from": "宮", "to": "恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
+{"start": 1613.98, "pos": 3, "before": "特別是", "from": "文昌", "to": "我常", "after": "在節目上", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「文昌在」為誤聽，Breeze 聽寫為「我很常」，語意為孟恭自述常在節目上鼓勵大家，與後文完全吻合。"}
 {"start": 1843.54, "pos": 2, "before": "有聽", "from": "古埃", "to": "股癌", "after": "節目", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 1858.18, "pos": 3, "before": "也希望", "from": "海", "to": "癌", "after": "大能夠分", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2251.01, "pos": 6, "before": "的一些生", "from": "計", "to": "技", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
@@ -31,10 +37,12 @@
 {"start": 2264.81, "pos": 3, "before": "各種生", "from": "計", "to": "技", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
 {"start": 2280.65, "pos": 5, "before": "眾問我生", "from": "計", "to": "技", "after": "股", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
 {"start": 2476.29, "pos": 2, "before": "知道", "from": "谷愛", "to": "股癌", "after": "頻道", "source": "qwen:qwen/qwen3.8-27b", "note": "谷愛→股癌"}
+{"start": 2537.85, "pos": 0, "before": "", "from": "新", "to": "欣", "after": "穎", "source": "dual_asr:breeze25+qwen4+pass2", "note": "留言者姓名，後文自報「我是前年有位準爸爸」對應的聽眾名稱為「欣穎」，非「新穎」。"}
 {"start": 2649.68, "pos": 3, "before": "就是他", "from": "掛", "to": "括", "after": "號叫我不", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2664.6, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大指點", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2665.62, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2688.84, "pos": 0, "before": "", "from": "社評", "to": "射頻", "after": "相關的", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
+{"start": 2691.74, "pos": 5, "before": "可能會丟", "from": "滿", "to": "蠻多去認", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "丟滿漏字語意不通"}
 {"start": 2819.84, "pos": 1, "before": "天", "from": "傳", "to": "賺", "after": "法師是怎", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2850.86, "pos": 11, "before": "能賣掉天", "from": "傳", "to": "賺", "after": "法師", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2855.54, "pos": 2, "before": "那天", "from": "傳", "to": "賺", "after": "法師不知", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

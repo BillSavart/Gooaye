@@ -4,15 +4,21 @@
 {"start": 59.14, "pos": 15, "before": "的計畫，", "from": "Sally", "to": "Saily", "after": " eSI", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 63.76, "pos": 13, "before": "的連結，", "from": "sally.com.gooay1", "to": "sally.comgooaye", "after": "下載Sa", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye"}
 {"start": 63.76, "pos": 30, "before": "ye下載", "from": "Sally", "to": "Saily", "after": " APP", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; Sally→Saily"}
+{"start": 63.76, "pos": 13, "before": "的連結，", "from": "sally.comgooaye", "to": "saily.com/gooaye", "after": "下載Sa", "source": "dual_asr:breeze25+qwen4+pass2", "note": "品牌名及網址格式修正"}
 {"start": 68.04, "pos": 12, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，就能享", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，就→gooaye，就; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
 {"start": 73.12, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": " eSI", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
+{"start": 335.26, "pos": 17, "before": "的，每次", "from": "在", "to": "再", "after": "下去的時", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫有「就一堆人一直罵他」，現行漏聽「一堆人」「他」。"}
+{"start": 335.26, "pos": 25, "before": "時候就一", "from": "", "to": "堆人一", "after": "直罵，一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫有「就一堆人一直罵他」，現行漏聽「一堆人」「他」。"}
+{"start": 335.26, "pos": 30, "before": "人一直罵", "from": "", "to": "他", "after": "，一直嘴", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫有「就一堆人一直罵他」，現行漏聽「一堆人」「他」。"}
 {"start": 414.96, "pos": 13, "before": "像乙武洋", "from": "荒", "to": "匡", "after": "這樣，你", "source": "git:d43172a"}
 {"start": 506.46, "pos": 11, "before": "DAQ跟", "from": "臺子", "to": "台指", "after": "空下去就", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 549.64, "pos": 20, "before": "趕快去空", "from": "臺子", "to": "台指", "after": "，去空N", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 650.24, "pos": 7, "before": "拿那個大", "from": "股香瓶", "to": "谷翔平", "after": "的棒球那", "source": "git:d43172a"}
 {"start": 740.24, "pos": 3, "before": "到了廠", "from": "物", "to": "務", "after": "啊，或是", "source": "qwen:qwen/qwen3.8-27b", "note": "廠物→廠務"}
 {"start": 842.48, "pos": 45, "before": "了像什麼", "from": "Kyber System", "to": "Kuiper Systems", "after": "", "source": "git:d43172a"}
+{"start": 860.24, "pos": 16, "before": "是大家把", "from": "他", "to": "它", "after": "視為是一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "僅改他→它指NASA"}
 {"start": 959.08, "pos": 47, "before": "tum跟", "from": "Coheren", "to": "Coherent", "after": "", "source": "git:d43172a"}
+{"start": 1057.82, "pos": 20, "before": "久，然後", "from": "粗", "to": "出", "after": "保可能也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「出保」為保險理賠術語，與上下文車險理賠語境完全吻合；「粗保」非詞。"}
 {"start": 1074.6, "pos": 1, "before": "那", "from": "Levney", "to": "Lemonade", "after": "就是鎖定", "source": "git:d43172a"}
 {"start": 1095.42, "pos": 11, "before": "要用一個", "from": "當狗", "to": "Dongle", "after": "，就接在", "source": "git:d43172a"}
 {"start": 1381.91, "pos": 22, "before": "IBM ", "from": "Manframe", "to": "Mainframe", "after": "，或是放", "source": "git:d43172a"}
@@ -33,11 +39,14 @@
 {"start": 2115.58, "pos": 14, "before": "很想請教", "from": "Aida", "to": "癌大", "after": "有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2135.34, "pos": 2, "before": "也祝", "from": "Aida", "to": "癌大", "after": "全家聖誕", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 祝Aida→祝癌大"}
 {"start": 2205.58, "pos": 20, "before": "己變聰明", "from": "瞭", "to": "了", "after": "，可是那", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2295.74, "pos": 19, "before": "那種大跳", "from": "級", "to": "機", "after": "的時候，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談論從極端痛苦後躍升，「大跳機」為正確用語；對照聽寫亦為「大跳機」。"}
 {"start": 2345.54, "pos": 19, "before": "票，想問", "from": "愛", "to": "癌", "after": "大想法，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2397.98, "pos": 18, "before": "你要一個", "from": "架頭", "to": "價投", "after": "的跑去做", "source": "qwen:qwen/qwen3.8-27b", "note": "個架頭→個價投; 架頭→價投; 架頭的→價投的"}
 {"start": 2492.7, "pos": 24, "before": "的暴走版", "from": "AIDA", "to": "癌大", "after": "，大哥今", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2492.7, "pos": 53, "before": "，不知道", "from": "AIDA", "to": "癌大", "after": "跟MAC", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2501.24, "pos": 11, "before": "，那不見", "from": "AIDA", "to": "癌大", "after": "結果", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2504.18, "pos": 7, "before": "較粗啊，", "from": "給得到", "to": "假丟", "after": "欸，讓人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "假丟為台語"}
+{"start": 2504.18, "pos": 14, "before": "，讓人家", "from": "給得到", "to": "假丟", "after": "，所以他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "假丟為台語"}
 {"start": 2539.4, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "好，我家", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2680.38, "pos": 8, "before": "腳很臭，", "from": "挨", "to": "癌", "after": "大戴安大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2680.38, "pos": 14, "before": "戴安大，", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -50,8 +59,16 @@
 {"start": 2715.38, "pos": 14, "before": "有很多正", "from": "惡", "to": "二", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
 {"start": 2722.48, "pos": 29, "before": "想法，望", "from": "挨", "to": "癌", "after": "大開市住", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2731.06, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2807.18, "pos": 17, "before": "法接受的", "from": "", "to": "東西", "after": "，你才會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "无奈正確"}
+{"start": 2807.18, "pos": 35, "before": "來是很無", "from": "賴", "to": "奈", "after": "的話，因", "source": "dual_asr:breeze25+qwen4+pass2", "note": "无奈正確"}
+{"start": 2811.86, "pos": 17, "before": "覺是很無", "from": "賴", "to": "奈", "after": "的話，那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "无奈正確"}
+{"start": 2811.86, "pos": 35, "before": "在旁邊，", "from": "", "to": "讓他", "after": "隨時拍著", "source": "dual_asr:breeze25+qwen4+pass2", "note": "无奈正確"}
+{"start": 2832.95, "pos": 3, "before": "被動收", "from": "錄", "to": "入", "after": "，請教育", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「收錄」應為「收入」（被動收入）、「教育兒」漏字且語序有誤，對照聽寫確認為「被動收入請教育兒問題」，即「被動收入，請教育兒問題」。"}
 {"start": 2835.29, "pos": 13, "before": "是睡你們", "from": "總公司", "to": "主臥室", "after": "嗎？", "source": "llm:qwen/qwen3.8-27b", "note": "總公司→主臥室 (term)"}
 {"start": 2842.45, "pos": 12, "before": "線的弟兄", "from": "夢工", "to": "孟恭", "after": "都怎麼安", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2896.65, "pos": 0, "before": "", "from": "", "to": "主委好，", "after": "要來跟你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正錯字與漏詞"}
+{"start": 2896.65, "pos": 18, "before": "完你上脆", "from": "腔厭童", "to": "嗆彥彤", "after": "仔，晚上", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正錯字與漏詞"}
+{"start": 2896.65, "pos": 29, "before": "就夢到跟", "from": "您", "to": "你", "after": "的戀愛劇", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正錯字與漏詞"}
 {"start": 2926.65, "pos": 2, "before": "是你", "from": "夢攻", "to": "孟恭", "after": "我老公，", "source": "qwen:qwen/qwen3.8-27b", "note": "夢攻→孟恭"}
 {"start": 2934.89, "pos": 20, "before": "其實就是", "from": "FREZ", "to": "Threads", "after": "這個平台", "source": "git:d43172a"}
 {"start": 2947.15, "pos": 13, "before": "東西，那", "from": "FREZ", "to": "Threads", "after": "他是一個", "source": "git:d43172a"}

@@ -5,9 +5,12 @@
 {"start": 520.22, "pos": 8, "before": "買一下超", "from": "達", "to": "導", "after": "，", "source": "git:bc19257"}
 {"start": 522.86, "pos": 5, "before": "實這個超", "from": "達", "to": "導", "after": "的股票，", "source": "git:bc19257"}
 {"start": 658.98, "pos": 9, "before": "什麼銅箔", "from": "機", "to": "基", "after": "板，", "source": "qwen:qwen/qwen3.8-27b", "note": "銅箔機板→銅箔基板"}
+{"start": 708.33, "pos": 5, "before": "後在那邊", "from": "賣", "to": "買", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「一群人瘋狂的」後面接「買」才合理（追漲），對照聽寫亦為「買」。"}
 {"start": 967.0, "pos": 4, "before": "所以這個", "from": "still", "to": "stealth", "after": " sta", "source": "llm:qwen/qwen3.8-27b", "note": "still→stealth (term)"}
 {"start": 1209.49, "pos": 12, "before": "它稱為是", "from": "酷嘛", "to": "訊凱", "after": "，", "source": "git:bc19257"}
 {"start": 1211.65, "pos": 3, "before": "公司叫", "from": "迅", "to": "訊", "after": "凱，", "source": "git:bc19257"}
+{"start": 1223.77, "pos": 6, "before": "它在那邊", "from": "供", "to": "攻", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為訊凱在散熱領域主攻，「供」應為「攻」。"}
+{"start": 1226.13, "pos": 2, "before": "最大", "from": "功", "to": "攻", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "與前句「在那邊攻」對應，「功」應為「攻」。"}
 {"start": 1260.59, "pos": 3, "before": "在那個", "from": "baseball", "to": "baseboard", "after": "上面，", "source": "git:bc19257"}
 {"start": 1287.93, "pos": 6, "before": "前其實在", "from": "惠", "to": "輝", "after": "達的HE", "source": "git:bc19257"}
 {"start": 1287.93, "pos": 9, "before": "在輝達的", "from": "HE100", "to": " H100", "after": ",", "source": "git:bc19257"}
@@ -27,6 +30,7 @@
 {"start": 1837.48, "pos": 7, "before": "輩子想當", "from": "挨", "to": "癌", "after": "大的幼高", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1839.96, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1877.8, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
+{"start": 2175.44, "pos": 3, "before": "會不會", "from": "中間", "to": "突然", "after": "發現其實", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「突然發現」，語意更通順且符合上下文邏輯。"}
 {"start": 2212.3, "pos": 3, "before": "頒獎給", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2213.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2222.6, "pos": 3, "before": "還是祝", "from": "愛", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -36,3 +40,4 @@
 {"start": 2443.14, "pos": 2, "before": "現況", "from": "把自己自己", "to": "巴斯基", "after": "強大成這", "source": "git:bc19257"}
 {"start": 2874.88, "pos": 7, "before": "5萬片的", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "git:bc19257"}
 {"start": 2896.52, "pos": 7, "before": "K的一個", "from": "COWAS", "to": "CoWoS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
+{"start": 3027.86, "pos": 0, "before": "", "from": "爸", "to": "反正", "after": "你要怎麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「反正你要怎麼樣做」，現行逐字稿漏掉「反」字。"}

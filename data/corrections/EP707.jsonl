@@ -1,5 +1,7 @@
 {"start": 59.44, "pos": 11, "before": "專屬連結", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，輸入優", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，"}
 {"start": 59.44, "pos": 35, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，除了N", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; gooay1→gooaye"}
+{"start": 59.44, "pos": 60, "before": "案還會加", "from": "證", "to": "贈", "after": "4個月，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「額外贈送」，對照聽寫亦為「加贈」。"}
+{"start": 73.14, "pos": 18, "before": "，那我就", "from": "費勤", "to": "廢寢", "after": "忘食的去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語「廢寢忘食」，現行逐字稿誤聽為「費勤忘食」。"}
 {"start": 105.74, "pos": 13, "before": "接了導致", "from": "笑男子文", "to": "肖楠資本", "after": "的成立，", "source": "review", "note": "台灣遊戲創投「肖楠資本」"}
 {"start": 105.74, "pos": 30, "before": "我的數位", "from": "洋味", "to": "陽痿", "after": "。", "source": "review", "note": "玩家用語「數位陽痿」"}
 {"start": 111.64, "pos": 57, "before": "們左邊的", "from": "高文", "to": "睪丸", "after": "，", "source": "review", "note": "玩家用語「左邊的睪丸」"}
@@ -17,12 +19,21 @@
 {"start": 219.62, "pos": 32, "before": "跑下去。", "from": " so I told my friend that I couldn't use a full level on that trick to support me keep going.", "to": "因為我往前看那個河濱公園是，可能接下來的兩三公里是完全沒有任何掩體的，那所以是有機會就是不知道中暑倒在路邊之類，因為最近就是第一個秋老虎嘛，然後第二個就是因為颱風要壓近了嘛。", "after": "", "source": "review", "note": "tier1a: audio-verified bilingual hallucination replacement + 13s speech recovery"}
 {"start": 240.92, "pos": 9, "before": "想當理由", "from": "補", "to": "伯", "after": "", "source": "review", "note": "tier1a: audio-verified"}
 {"start": 245.56, "pos": 1, "before": "大", "from": "家和平", "to": "佳河濱", "after": "公園的一", "source": "review", "note": "tier1a: Taipei Dajia Riverside Park"}
+{"start": 621.85, "pos": 0, "before": "", "from": "FaceX", "to": "SpaceX", "after": "的營收也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示與對照聽寫均為 SpaceX，FaceX 為明顯誤聽。"}
+{"start": 727.73, "pos": 12, "before": "樣子一個", "from": "邀", "to": "長", "after": "約", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論簽長約鎖住價格，「邀約」明顯為誤聽。"}
+{"start": 767.51, "pos": 0, "before": "", "from": "伊朗", "to": "Elon ", "after": "他算是知", "source": "dual_asr:breeze25+qwen4+pass2", "note": "伊朗→Elon、知情利益→算力領域"}
+{"start": 767.51, "pos": 8, "before": " 他算是", "from": "知情利益", "to": "算力領域", "after": "最強大的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "伊朗→Elon、知情利益→算力領域"}
+{"start": 770.99, "pos": 1, "before": "在", "from": "", "to": " data center 的建置速度", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿僅剩一個「在」字，對照聽寫與後文均可確認原音為「在 data center 的建置速度」，屬於漏句。"}
 {"start": 944.13, "pos": 5, "before": "別是走到", "from": "Agenti", "to": "Agentic", "after": " AI時", "source": "qwen:qwen/qwen3.8-27b", "note": "Agenti AI→Agentic"}
+{"start": 949.81, "pos": 7, "before": "外的一個", "from": "沿", "to": "研", "after": "調有開出", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「沿調」為「研調」（研究報告）之誤聽，對照聽寫明確標註為「研調」。"}
 {"start": 1108.83, "pos": 15, "before": "一些可能", "from": "CCR", "to": "CCL", "after": "", "source": "git:d43172a"}
 {"start": 1169.21, "pos": 4, "before": "就跟那種", "from": "藏物", "to": "廠務", "after": "類股一樣", "source": "qwen:qwen/qwen3.8-27b", "note": "藏物→廠務"}
 {"start": 1170.43, "pos": 2, "before": "因為", "from": "藏物", "to": "廠務", "after": "也是大家", "source": "qwen:qwen/qwen3.8-27b", "note": "藏物→廠務"}
 {"start": 1349.72, "pos": 2, "before": "然後", "from": "新", "to": "欣", "after": "興是大概", "source": "qwen:qwen/qwen3.8-27b", "note": "新興→欣興"}
 {"start": 1527.0, "pos": 7, "before": "能遇到像", "from": "契約", "to": "七月", "after": "這樣子", "source": "git:d43172a"}
 {"start": 1751.9, "pos": 0, "before": "", "from": "我就是直接跟我的家人就明確的表態", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 1782.32, "pos": 7, "before": "沒有注意", "from": "", "to": "到", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：對照聽寫明確顯示「注意到」，現行逐字稿少了「到」字"}
 {"start": 2112.89, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大蛋蛋怎", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2131.91, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2345.07, "pos": 6, "before": "有老闆要", "from": "扣他", "to": "call她", "after": "去上班", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「扣他」是「call 她」的誤聽，語意為老闆叫她起床去上班。"}
+{"start": 2605.78, "pos": 0, "before": "", "from": "我", "to": "是不", "after": "是有點太", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「是不是有點太靠北」，語意為反問語氣，與上下文一致。"}

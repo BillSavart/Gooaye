@@ -19,6 +19,7 @@
 {"start": 1013.92, "pos": 2, "before": "還有", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1054.56, "pos": 1, "before": "跟", "from": "Astra", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astra Labs→Astera Labs; Astra→Astera"}
 {"start": 1055.34, "pos": 3, "before": "然後跟", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
+{"start": 1186.7, "pos": 14, "before": "刻的去把", "from": "縛文", "to": "所有人", "after": "的市場都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「縛文」為幻覺，對照聽寫與上下文語意均指向「所有人」。"}
 {"start": 1198.98, "pos": 3, "before": "然後在", "from": "Marvel", "to": "Marvell", "after": "他對外的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1201.58, "pos": 4, "before": "他也不是", "from": "Eunice Co-Found", "to": "Earnings Call", "after": ",", "source": "git:a4277a0"}
 {"start": 1260.94, "pos": 3, "before": "就像是", "from": "BRAKON", "to": "Broadcom", "after": "一直給人", "source": "qwen:qwen/qwen3.8-27b", "note": "BRAKON→Broadcom; 是BRAKON→是Broadcom"}
@@ -33,12 +34,18 @@
 {"start": 1566.73, "pos": 2, "before": "另外", "from": "愛", "to": "癌", "after": "大說會偷", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1803.6, "pos": 8, "before": "你成為了", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1809.82, "pos": 6, "before": "然我就借", "from": "愛", "to": "癌", "after": "大金口，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1836.08, "pos": 4, "before": "我也不會", "from": "連", "to": "嚴格", "after": "跟大家講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「連」為誤聽，原音應為「嚴格」，對照聽寫確認一致。"}
+{"start": 1845.16, "pos": 4, "before": "假設是用", "from": "", "to": "節目的", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「假設是用節目的廣告來說的話」，現行逐字稿漏掉「節目的」。"}
 {"start": 2006.86, "pos": 9, "before": "他的那個", "from": "頭", "to": "投", "after": "片的數字", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 2138.96, "pos": 10, "before": "到看到的", "from": "臺光店", "to": "台光電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺光店→台光電"}
 {"start": 2141.4, "pos": 0, "before": "", "from": "臺達店", "to": "台達電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 2149.32, "pos": 6, "before": "講的這個", "from": "臺光店", "to": "台光電", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺光店→台光電"}
 {"start": 2160.2, "pos": 1, "before": "那", "from": "臺達店", "to": "台達電", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺達店→台達電"}
 {"start": 2162.76, "pos": 8, "before": "看一下康", "from": "書", "to": "舒", "after": "嘛，", "source": "qwen:qwen/qwen3.8-27b", "note": "康書→康舒"}
+{"start": 2204.6, "pos": 0, "before": "", "from": "", "to": "節目長長久久，那我們先祝", "after": "地方媽媽", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「快樂」與「地方媽媽」之間有「節目長長久久那我們先祝」一句，現行逐字稿漏聽；Ryka 應為 Rika。"}
+{"start": 2204.6, "pos": 16, "before": "地方媽媽", "from": "Ryka Wang,", "to": " Rika Wong，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「快樂」與「地方媽媽」之間有「節目長長久久那我們先祝」一句，現行逐字稿漏聽；Ryka 應為 Rika。"}
+{"start": 2305.14, "pos": 0, "before": "", "from": "因為", "to": "才", "after": "想要上網", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：對照聽寫為「才想要上網寫嘛」，現行逐字稿漏掉「才」。"}
+{"start": 2333.73, "pos": 2, "before": "五星", "from": "吹吹吹", "to": "trade", "after": "爆，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「五星 trade trade trade 爆」，現行逐字稿「吹吹吹爆」明顯誤聽。"}
 {"start": 2539.99, "pos": 2, "before": "五星", "from": "挨", "to": "癌", "after": "大來吹吹", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2541.23, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2542.19, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大帶給大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -48,6 +55,7 @@
 {"start": 2554.77, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大知道B", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2576.55, "pos": 6, "before": "你去持有", "from": "TBAL", "to": "TBIL", "after": "嘛，", "source": "llm:qwen/qwen3.8-27b", "note": "TBAL→TBIL (ticker)"}
 {"start": 2630.69, "pos": 4, "before": "我的床是", "from": "綿", "to": "眠", "after": "豆腐啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "綿豆腐→眠豆腐"}
+{"start": 2826.85, "pos": 10, "before": "狀況特別", "from": "要走", "to": "好的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要走」語意不通；對照聽寫為「特別好的時候」，與前後文「火滅了跟別人／自己強健時當火帶領別人」的對比邏輯一致。"}
 {"start": 2916.03, "pos": 1, "before": "那", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2966.49, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號到底什", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2986.81, "pos": 2, "before": "請問", "from": "海", "to": "癌", "after": "大建議怎", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

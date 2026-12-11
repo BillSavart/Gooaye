@@ -12,10 +12,16 @@
 {"start": 692.48, "pos": 30, "before": "好的就是", "from": "奇蹟", "to": "啟碁", "after": "吧，奇蹟", "source": "git:bc19257"}
 {"start": 692.48, "pos": 34, "before": "啟碁吧，", "from": "奇蹟", "to": "啟碁", "after": "整體的庫", "source": "git:bc19257"}
 {"start": 701.42, "pos": 0, "before": "", "from": "奇蹟", "to": "啟碁", "after": "就是股票", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
+{"start": 707.84, "pos": 11, "before": "是你一回", "from": "程", "to": "神", "after": "就發現說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "回程→回神、終於→最後面"}
+{"start": 707.84, "pos": 25, "before": "好的東西", "from": "終於", "to": "最後面", "after": "就會慢慢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "回程→回神、終於→最後面"}
+{"start": 715.24, "pos": 5, "before": "是它上去", "from": "到", "to": "道", "after": "的這一段", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「上去到」應為「上去道」（上升的過程）；「沒有遲到的」語意不通，對照聽寫「沒有吃到的」才合理（沒吃到那段漲幅）。"}
+{"start": 715.24, "pos": 15, "before": "而是沒有", "from": "遲", "to": "吃", "after": "到的，但", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「上去到」應為「上去道」（上升的過程）；「沒有遲到的」語意不通，對照聽寫「沒有吃到的」才合理（沒吃到那段漲幅）。"}
 {"start": 751.1, "pos": 8, "before": "國的那個", "from": "幣的", "to": "BEAD ", "after": "法案來說", "source": "git:bc19257"}
+{"start": 761.68, "pos": 42, "before": "，然後中", "from": "面", "to": "間", "after": "會把錢給", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「中面」為「中間」之誤聽，對照聽寫確認原音為「中間」。"}
 {"start": 938.78, "pos": 11, "before": "意到在中", "from": "矽", "to": "系", "after": "這邊也是", "source": "git:bc19257"}
 {"start": 1061.8, "pos": 4, "before": "那一些網", "from": "絡", "to": "路", "after": "設備可能", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1136.42, "pos": 6, "before": "己在工具", "from": "季", "to": "機", "after": "跟MCU", "source": "git:bc19257"}
+{"start": 1182.54, "pos": 0, "before": "", "from": "地位", "to": "Q&A，台積電", "after": "2330", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「地位」為「Q&A」的誤聽；前後文進入問答集，且後文討論台積電2330股價。"}
 {"start": 1225.94, "pos": 8, "before": "台積電的", "from": "4P", "to": "Forward P/E", "after": "一點都不", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 1434.82, "pos": 0, "before": "", "from": "Terni", "to": "Terme", "after": " di ", "source": "git:bc19257"}
 {"start": 1571.19, "pos": 12, "before": "的黃金箱", "from": "揮打", "to": "輝達", "after": "是否有把", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
@@ -58,4 +64,9 @@
 {"start": 2401.76, "pos": 2, "before": "想被", "from": "夢工", "to": "孟恭", "after": "開導或是", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
 {"start": 2422.3, "pos": 0, "before": "", "from": "賬", "to": "帳", "after": "戶裡面都", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2492.72, "pos": 5, "before": "是要到網", "from": "絡", "to": "路", "after": "上發一堆", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2786.85, "pos": 0, "before": "", "from": "", "to": "那現在有什麼未來的2330可以讓我報呢 By by way ", "after": "表阿姨無", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句修正拼字"}
+{"start": 2786.85, "pos": 36, "before": "姨無婚姻", "from": "記", "to": "紀", "after": "錄", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句修正拼字"}
 {"start": 2837.31, "pos": 6, "before": "在一些網", "from": "絡", "to": "路", "after": "論壇", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2879.8, "pos": 1, "before": "我", "from": "領", "to": "林", "after": "口臺地上", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「領口」為地名「林口」之誤聽；句尾漏了「啦」字，對照聽寫可確認。"}
+{"start": 2879.8, "pos": 9, "before": "上的盟友", "from": "", "to": "啦", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「領口」為地名「林口」之誤聽；句尾漏了「啦」字，對照聽寫可確認。"}
+{"start": 2881.6, "pos": 0, "before": "", "from": "最安", "to": "昨天安安", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「最安」為「昨天安安」之誤聽，對照聽寫明確可辨。"}

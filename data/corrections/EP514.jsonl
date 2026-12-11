@@ -5,18 +5,28 @@
 {"start": 36.56, "pos": 25, "before": "銀吉祥物", "from": "不比", "to": "BUBI", "after": "辦公療癒", "source": "review", "note": "tier1b: Bank of Taiwan mascot BUBI"}
 {"start": 46.32, "pos": 18, "before": "開立數位", "from": "賬", "to": "帳", "after": "戶後綁定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 206.58, "pos": 9, "before": "看沒有的", "from": "棋棋", "to": "七騎", "after": "士，然後", "source": "git:a4277a0"}
+{"start": 206.58, "pos": 0, "before": "", "from": "另外", "to": "所以本來", "after": "一些被看", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原多處明顯誤聽"}
+{"start": 206.58, "pos": 8, "before": "一些被看", "from": "沒有", "to": "不起", "after": "的七騎士", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原多處明顯誤聽"}
+{"start": 206.58, "pos": 14, "before": "的七騎士", "from": "，然後", "to": "們，", "after": "最後面都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原多處明顯誤聽"}
+{"start": 206.58, "pos": 24, "before": "表現了，", "from": "", "to": "就是", "after": "美股的這", "source": "dual_asr:breeze25+qwen4+pass2", "note": "還原多處明顯誤聽"}
+{"start": 264.94, "pos": 7, "before": "最近去做", "from": "參與", "to": "產檢的時候", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「參與」為「產檢」之誤聽；對照聽寫與上下文（小兒子健康追蹤）均支持「產檢」。同時補回漏聽的「的時候」。"}
+{"start": 296.08, "pos": 0, "before": "", "from": "幫我們", "to": "不管", "after": "說要怎麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「不管說」，語意更通順（不管說要怎麼樣去轉診），現行逐字稿「幫我們說」語法不通。但兩者音近，把握中等。"}
 {"start": 315.35, "pos": 19, "before": "才讓她養", "from": "秋孔", "to": "Choco", "after": "。", "source": "git:a4277a0"}
 {"start": 514.63, "pos": 3, "before": "一次是", "from": "秋口", "to": "Choco", "after": "去做結紮", "source": "git:a4277a0"}
+{"start": 590.59, "pos": 0, "before": "", "from": "", "to": "可能就是我，或是說", "after": "一些人是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫顯示此處有「可能就是我或是說」，現行逐字稿漏譯。"}
 {"start": 659.61, "pos": 5, "before": "要去控制", "from": "揮打", "to": "輝達", "after": "的價格，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 709.51, "pos": 12, "before": "SIC的", "from": "車廂", "to": "成長", "after": "性是非常", "source": "git:a4277a0"}
 {"start": 768.18, "pos": 0, "before": "", "from": "Brotcon", "to": "Broadcom", "after": "這邊去做", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
 {"start": 779.6, "pos": 8, "before": "去帶蘋果", "from": "頭", "to": "投", "after": "片，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 801.54, "pos": 3, "before": "那可能", "from": "Brotcon", "to": "Broadcom", "after": "在裡面是", "source": "qwen:qwen/qwen3.8-27b", "note": "Brotcon→Broadcom"}
+{"start": 815.64, "pos": 6, "before": "能在他的", "from": "Asicshare", "to": "asset share", "after": "裡面，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "BRZ聽為asset非ASIC"}
 {"start": 874.2, "pos": 10, "before": "會貢獻在", "from": "NTK", "to": "MTK", "after": "這邊，", "source": "git:a4277a0"}
 {"start": 884.0, "pos": 4, "before": "因為每次", "from": "Huck", "to": "Hock Tan", "after": "的一個E", "source": "git:a4277a0"}
 {"start": 884.0, "pos": 24, "before": "ngs ", "from": "Code", "to": "Call", "after": " Rem", "source": "git:a4277a0"}
 {"start": 889.3, "pos": 12, "before": "一堆人在", "from": "TalkShare", "to": "Talk Shit", "after": ",", "source": "git:a4277a0"}
+{"start": 892.82, "pos": 6, "before": "們都是在", "from": "TalkShare", "to": "Talk Shit", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文剛出現「一堆人在Talk Shit」，此處語意相同，Breeze-ASR亦聽為talk shit。"}
 {"start": 901.28, "pos": 18, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 901.28, "pos": 1, "before": "那", "from": "Huck", "to": "Hock", "after": "在這次的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "CEO為Hock Tan"}
 {"start": 973.94, "pos": 3, "before": "為什麼", "from": "Marvel", "to": "Marvell", "after": "可以這樣", "source": "git:a4277a0"}
 {"start": 977.68, "pos": 2, "before": "之前", "from": "Marvel", "to": "Marvell", "after": "的一個故", "source": "git:a4277a0"}
 {"start": 992.64, "pos": 7, "before": "SIC的", "from": "操場", "to": "成長", "after": "性有多暴", "source": "git:a4277a0"}
@@ -37,6 +47,10 @@
 {"start": 1486.81, "pos": 6, "before": "全部都在", "from": "Marvel", "to": "Marvell", "after": "這邊，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1489.37, "pos": 5, "before": "027的", "from": "Tranium", "to": "Trainium", "after": "的下一代", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium"}
 {"start": 1528.67, "pos": 8, "before": "來說這個", "from": "Tranium", "to": "Trainium", "after": "是誰做的", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium; 個Tranium→個Trainium"}
+{"start": 1609.21, "pos": 0, "before": "", "from": "我", "to": "主委", "after": "回覆某則", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「週三主委回覆某則 QA」，現行漏掉「主委」。"}
+{"start": 1638.47, "pos": 3, "before": "能否請", "from": "教我，", "to": "主委", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為聽眾向主持人（主委）點歌，對照聽寫明確為「請主委」，「教我」為誤聽。"}
+{"start": 1639.21, "pos": 0, "before": "", "from": "請做", "to": "能否請主委", "after": "用電吉他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "合併前筆修正去重複"}
+{"start": 1639.21, "pos": 14, "before": "是鋼琴來", "from": "", "to": "一", "after": "首Las", "source": "dual_asr:breeze25+qwen4+pass2", "note": "合併前筆修正去重複"}
 {"start": 1681.65, "pos": 2, "before": "他跟", "from": "愛", "to": "癌", "after": "大一樣是", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1747.89, "pos": 2, "before": "是如", "from": "挨", "to": "癌", "after": "大之間所", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1766.15, "pos": 6, "before": "是只看到", "from": "挨", "to": "癌", "after": "大享受生", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -44,6 +58,7 @@
 {"start": 1830.65, "pos": 5, "before": "教都是果", "from": "愛", "to": "癌", "after": "大大的聲", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1832.21, "pos": 1, "before": "果", "from": "愛", "to": "癌", "after": "大大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1833.83, "pos": 2, "before": "寶寶", "from": "掛", "to": "括", "after": "號男，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1853.81, "pos": 0, "before": "", "from": "Can", "to": "Can't", "after": " you", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Taylor Swift〈Love Story〉歌詞原句為 \"Can't you see\"，現行逐字稿漏掉 t。對照聽寫亦標記為 Can't。"}
 {"start": 2245.6, "pos": 3, "before": "拽拽的", "from": "骨牌", "to": "股癌", "after": "就是帥，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2278.76, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2525.11, "pos": 8, "before": "福也塞給", "from": "Aida", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida,→癌大,; Aida→癌大"}
@@ -57,6 +72,7 @@
 {"start": 2702.38, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大也可以", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2733.14, "pos": 5, "before": "恭我老公", "from": "Lumia", "to": "諾亞", "after": "測試，", "source": "git:a4277a0"}
 {"start": 2750.76, "pos": 5, "before": "請主委用", "from": "怒雅", "to": "諾亞", "after": "的聲音，", "source": "git:a4277a0"}
+{"start": 2831.21, "pos": 5, "before": "然這樣講", "from": "很", "to": "可能", "after": "不太好，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「可能不太好」，現行逐字稿誤將「可能」聽為「很很」。"}
 {"start": 2882.62, "pos": 9, "before": "兩倍槓桿", "from": "0063EL", "to": "00631L", "after": ",", "source": "git:a4277a0"}
 {"start": 2901.16, "pos": 2, "before": "還請", "from": "挨", "to": "癌", "after": "大幫忙解", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2963.7, "pos": 0, "before": "", "from": "骨骸", "to": "股癌", "after": "小羔羊，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}

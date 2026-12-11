@@ -5,6 +5,7 @@
 {"start": 518.38, "pos": 4, "before": "那是不是", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
 {"start": 588.11, "pos": 2, "before": "一些", "from": "AGE", "to": "Edge", "after": "的解放，", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1215.94, "pos": 15, "before": "垂直式的", "from": "RAC", "to": "Rack", "after": ",", "source": "git:bc19257"}
+{"start": 1228.86, "pos": 1, "before": "但", "from": "面對", "to": "目前", "after": "我自己的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「面對」在此語境不通，對照聽寫為「目前」，且語意上「目前我自己的理解」才合理。"}
 {"start": 1239.76, "pos": 9, "before": "說我們在", "from": "音", "to": "英", "after": "業達最近", "source": "qwen:qwen/qwen3.8-27b", "note": "音業→英業; 音業達→英業達"}
 {"start": 1340.15, "pos": 4, "before": "就是一個", "from": "RAC", "to": "Rack", "after": ",", "source": "git:bc19257"}
 {"start": 1406.39, "pos": 3, "before": "那甚至", "from": "Cottridge", "to": "Cartridge", "after": "也是要跟", "source": "llm:qwen/qwen3.8-27b", "note": "Cottridge→Cartridge (term)"}
@@ -23,6 +24,8 @@
 {"start": 1541.96, "pos": 13, "before": "3661", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1547.22, "pos": 5, "before": "是亞馬遜", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1552.44, "pos": 5, "before": "就是他的", "from": "TRAINIAN", "to": "Trainium", "after": "跟INF", "source": "qwen:qwen/qwen3.8-27b", "note": "TRAINIAN→Trainium"}
+{"start": 1552.44, "pos": 14, "before": "ium跟", "from": "INFRANTIA", "to": "INFERENTIA", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "正確名稱為Inferentia"}
+{"start": 1554.3, "pos": 0, "before": "", "from": "GRAVITON", "to": "Graviton", "after": "我們現在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "AWS 自研 CPU 正確拼法為 Graviton，非 GRAVITON。"}
 {"start": 1555.72, "pos": 6, "before": "我們是看", "from": "TRAINIAN", "to": "Trainium", "after": "跟INF", "source": "qwen:qwen/qwen3.8-27b", "note": "TRAINIAN→Trainium"}
 {"start": 1559.02, "pos": 7, "before": "你可以把", "from": "TRAINIAN", "to": "Trainium", "after": "跟INF", "source": "qwen:qwen/qwen3.8-27b", "note": "TRAINIAN→Trainium"}
 {"start": 1630.9, "pos": 6, "before": "一直覺得", "from": "VERTIF", "to": "Vertiv", "after": "的東西，", "source": "git:bc19257"}

@@ -14,13 +14,17 @@
 {"start": 337.28, "pos": 4, "before": "怎麼會有", "from": "蠶", "to": "蟬", "after": "鳴啊，", "source": "git:d43172a"}
 {"start": 344.44, "pos": 3, "before": "好像有", "from": "蠶", "to": "蟬", "after": "到你家裡", "source": "git:d43172a"}
 {"start": 358.16, "pos": 11, "before": "都會停個", "from": "蠶", "to": "蟬", "after": "，", "source": "git:d43172a"}
+{"start": 502.37, "pos": 0, "before": "", "from": "那種", "to": "", "after": "比較大神", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大神」為「大聲」之誤聽；Breeze 清楚辨識為「比較大聲比較大聲」，且後文岳母受到傷害的語境支持「說話大聲」之意。"}
+{"start": 502.37, "pos": 3, "before": "比較大", "from": "神", "to": "聲", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大神」為「大聲」之誤聽；Breeze 清楚辨識為「比較大聲比較大聲」，且後文岳母受到傷害的語境支持「說話大聲」之意。"}
 {"start": 675.4, "pos": 1, "before": "安", "from": "生", "to": "森", "after": "美啊，", "source": "git:d43172a"}
 {"start": 690.48, "pos": 2, "before": "照樣", "from": "居所長亭", "to": "繼續鎖漲停", "after": "跟做壞掉", "source": "llm:qwen/qwen3.8-27b", "note": "居所長亭→繼續鎖漲停 (term)"}
 {"start": 757.54, "pos": 3, "before": "那一些", "from": "旅店", "to": "鋁電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "旅店→鋁電"}
+{"start": 847.32, "pos": 0, "before": "", "from": "", "to": "我會觀察到市場裡面有什麼現象，所以", "after": "有時候我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句"}
 {"start": 915.36, "pos": 10, "before": "去找一些", "from": "惡工", "to": "二供", "after": "的廠商進", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 918.42, "pos": 1, "before": "那", "from": "惡工", "to": "二供", "after": "當然不一", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 919.92, "pos": 2, "before": "有些", "from": "惡工", "to": "二供", "after": "可能也是", "source": "qwen:qwen/qwen3.8-27b", "note": "惡工→二供"}
 {"start": 929.14, "pos": 4, "before": "或是一些", "from": "C5G", "to": "5G", "after": "應用的M", "source": "llm:qwen/qwen3.8-27b", "note": "C5G→5G (term)"}
+{"start": 929.14, "pos": 4, "before": "或是一些", "from": "5G", "to": "伺服器", "after": "應用的M", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論功率半導體高壓環節與供貨認證，「5G應用」語意不通；Breeze 清晰聽出「伺服器應用」，且伺服器電源用 MOSFET 為常見應用場景。"}
 {"start": 978.66, "pos": 4, "before": "它可能是", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 991.96, "pos": 14, "before": "r或者說", "from": "MostFed", "to": "MOSFET", "after": "這邊的一", "source": "qwen:qwen/qwen3.8-27b", "note": "MostFed→MOSFET"}
 {"start": 1060.36, "pos": 11, "before": "意到說在", "from": "Pimic", "to": "PMIC", "after": "或者說M", "source": "qwen:qwen/qwen3.8-27b", "note": "Pimic→PMIC"}
@@ -29,6 +33,8 @@
 {"start": 1147.83, "pos": 12, "before": "觀察它的", "from": "駕", "to": "稼", "after": "動率，", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1149.45, "pos": 5, "before": "般就是說", "from": "駕", "to": "稼", "after": "動率只要", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1180.01, "pos": 11, "before": "有時候是", "from": "隻", "to": "只", "after": "會落在，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1192.09, "pos": 1, "before": "他", "from": "所", "to": "除了", "after": "去反映他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "金元→晶圓、所→除了"}
+{"start": 1192.09, "pos": 8, "before": "反映他的", "from": "金元", "to": "晶圓", "after": "製造的成", "source": "dual_asr:breeze25+qwen4+pass2", "note": "金元→晶圓、所→除了"}
 {"start": 1214.35, "pos": 10, "before": "的像什麼", "from": "世南圍", "to": "士蘭微", "after": "、華倫圍", "source": "llm:qwen/qwen3.8-27b", "note": "世南圍→士蘭微 (company); 華倫圍→華潤微 (company)"}
 {"start": 1214.35, "pos": 15, "before": "蘭微、華", "from": "倫圍", "to": "潤微", "after": "之類的，", "source": "llm:qwen/qwen3.8-27b", "note": "世南圍→士蘭微 (company); 華倫圍→華潤微 (company)"}
 {"start": 1260.41, "pos": 8, "before": "自己在追", "from": "Vichay", "to": "Vishay", "after": "的話，", "source": "git:d43172a"}
@@ -39,6 +45,7 @@
 {"start": 1356.37, "pos": 17, "before": "DM或是", "from": "Fabulous", "to": "Fabless", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
 {"start": 1361.37, "pos": 4, "before": "或甚至是", "from": "風策", "to": "封測", "after": "廠都可以", "source": "qwen:qwen/qwen3.8-27b", "note": "風策→封測"}
 {"start": 1374.91, "pos": 5, "before": "為你看它", "from": "駕", "to": "稼", "after": "動率沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 1548.25, "pos": 0, "before": "", "from": "他是", "to": "它最", "after": "有錢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「它最有錢」，現行逐字稿漏掉「最」字。"}
 {"start": 1839.0, "pos": 1, "before": "猛", "from": "見論", "to": "健樂", "after": "好用，", "source": "git:d43172a"}
 {"start": 1840.82, "pos": 11, "before": "身邊有生", "from": "計", "to": "技", "after": "猛男，", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技"}
 {"start": 1856.18, "pos": 11, "before": "門在做生", "from": "計", "to": "技", "after": "股的朋友", "source": "qwen:qwen/qwen3.8-27b", "note": "生計→生技; 生計股→生技股"}
@@ -57,3 +64,4 @@
 {"start": 2840.42, "pos": 3, "before": "其實在", "from": "Marvel", "to": "Marvell", "after": "我掌握的", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 2851.26, "pos": 2, "before": "其實", "from": "CPU", "to": "CPO", "after": "類股也是", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 3168.81, "pos": 4, "before": "他的那個", "from": "Hirin說", "to": "Hiring 數", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "Hirin說→Hiring 數 (term)"}
+{"start": 3169.79, "pos": 0, "before": "", "from": "技術", "to": "數字", "after": "其實是有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「數字」，且「hiring 數字有上去」語意合理；「技術」在此處語意不通。"}

@@ -5,6 +5,12 @@
 {"start": 51.82, "pos": 20, "before": "、有感抗", "from": "洩", "to": "屑", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "油感抗洩→有感抗屑 (term)"}
 {"start": 55.66, "pos": 12, "before": "款呢？抗", "from": "洩", "to": "屑", "after": "跟養髮兩", "source": "llm:qwen/qwen3.8-27b", "note": "抗洩→抗屑 (term)"}
 {"start": 123.44, "pos": 35, "before": "收集遊戲", "from": "網", "to": "王", "after": "卡，然後", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 174.82, "pos": 35, "before": "的看法，", "from": "現在", "to": "有些人", "after": "就是覺得", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有些人」，前後文在講不同人的看法，語意一致。"}
+{"start": 181.54, "pos": 41, "before": "實講，你", "from": "過兩週", "to": "姑娘說", "after": "，現在要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「你姑娘說」，口語台語用法，意為「你想想看」。"}
+{"start": 406.24, "pos": 88, "before": "的東西，", "from": "專門", "to": "說不定", "after": "在台灣往", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「說不定在台湾往往都会发生」，語意才通順；「專門」明顯誤聽。"}
+{"start": 406.24, "pos": 212, "before": "面，我們", "from": "那種", "to": "哪有", "after": "在插小的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我們哪有在插小的」，語意為自嘲沒有在靠北，「那種」明顯誤聽。"}
+{"start": 585.48, "pos": 39, "before": "有一個反", "from": "式", "to": "噬", "after": "出現，就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "敏感→反噬才是循環"}
+{"start": 585.48, "pos": 48, "before": "台灣的反", "from": "式", "to": "噬", "after": "搞不好也", "source": "dual_asr:breeze25+qwen4+pass2", "note": "敏感→反噬才是循環"}
 {"start": 1313.32, "pos": 14, "before": "產品叫做", "from": "高D，高D", "to": "Gaudi，Gaudi", "after": "目前的表", "source": "git:bc19257"}
 {"start": 1318.46, "pos": 29, "before": "很明顯的", "from": "頭", "to": "投", "after": "片上升，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 1378.18, "pos": 2, "before": "它的", "from": "高低", "to": "Gaudi ", "after": "2是7奈", "source": "git:bc19257"}
@@ -22,4 +28,5 @@
 {"start": 2163.45, "pos": 5, "before": "另外請問", "from": "愛", "to": "癌", "after": "大去過那", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2172.49, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大解惑，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2173.63, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2192.59, "pos": 0, "before": "", "from": "所以", "to": "是會", "after": "影響到未", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「所以」應為「是」，語意才通順：GPA是會影響到未來的工作。"}
 {"start": 2334.59, "pos": 10, "before": "外一隻叫", "from": "極", "to": "集", "after": "盛，", "source": "qwen:qwen/qwen3.8-27b", "note": "極盛→集盛"}

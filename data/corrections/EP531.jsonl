@@ -6,7 +6,10 @@
 {"start": 781.0, "pos": 9, "before": "幾乎都是", "from": "全", "to": "純", "after": "軟", "source": "git:a4277a0"}
 {"start": 782.94, "pos": 2, "before": "就是", "from": "全", "to": "純", "after": "軟的東西", "source": "git:a4277a0"}
 {"start": 786.08, "pos": 3, "before": "然後在", "from": "泰國", "to": "台股", "after": "這邊", "source": "qwen:qwen/qwen3.8-27b", "note": "泰國→台股"}
+{"start": 938.74, "pos": 0, "before": "", "from": "我覺得人家", "to": "就要", "after": "跟人家分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「當你去做這些調整的時候，就要跟人家分享，人家就說你為什麼要賣」，語意才通順。對照聽寫亦為「就要跟人家分享」。現行逐字稿「我覺得人家跟人家分享」明顯聽錯"}
 {"start": 1255.57, "pos": 1, "before": "像", "from": "Pantheon", "to": "Palantir", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Pantheon→Palantir"}
+{"start": 1360.53, "pos": 4, "before": "就覺得說", "from": "落蝦", "to": "如果現在", "after": "突然往下", "source": "dual_asr:breeze25+qwen4+pass2", "note": "落蝦幻覺修正"}
+{"start": 1360.53, "pos": 12, "before": "突然往下", "from": "插", "to": "差", "after": "個5%、", "source": "dual_asr:breeze25+qwen4+pass2", "note": "落蝦幻覺修正"}
 {"start": 1737.43, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1737.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1743.05, "pos": 4, "before": "不知道古", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -14,6 +17,7 @@
 {"start": 1746.47, "pos": 3, "before": "他喜歡", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1746.97, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大會有時", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1801.51, "pos": 1, "before": "那", "from": "夢工", "to": "孟恭", "after": "常常提到", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 1866.44, "pos": 1, "before": "但", "from": "是我們", "to": "這種人", "after": "一般都是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「但這種人一般都是無法退休」，上下文在描述特定心態的人（賺到一筆就想退休的人），「我們」明顯是誤辨。"}
 {"start": 1945.43, "pos": 1, "before": "宏", "from": "志", "to": "致", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "宏志→宏致"}
 {"start": 1945.91, "pos": 1, "before": "胡", "from": "蓮", "to": "連", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "胡蓮→胡連"}
 {"start": 1953.95, "pos": 1, "before": "胡", "from": "蓮", "to": "連", "after": "是以車子", "source": "qwen:qwen/qwen3.8-27b", "note": "胡蓮→胡連"}
@@ -21,8 +25,11 @@
 {"start": 1964.61, "pos": 2, "before": "那宏", "from": "志", "to": "致", "after": "的話", "source": "qwen:qwen/qwen3.8-27b", "note": "宏志→宏致"}
 {"start": 2009.87, "pos": 4, "before": "一個就是", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
 {"start": 2011.89, "pos": 2, "before": "因為", "from": "Nord", "to": "NOR", "after": " Fla", "source": "qwen:qwen/qwen3.8-27b", "note": "Nord→NOR"}
+{"start": 2044.93, "pos": 6, "before": "這樣去推", "from": "銷", "to": "敲", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「推銷」語意不通，前後文為「用你給我的線索去推敲」，對照聽寫亦為「推敲」。"}
 {"start": 2084.79, "pos": 5, "before": "另外想請", "from": "挨", "to": "癌", "after": "大祝我昨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2108.19, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上一直去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2179.46, "pos": 1, "before": "那", "from": "因素", "to": "一樣", "after": "的道理就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「因素」與上下文語意不通，對照聽寫及前後文均為「一樣的道理」"}
+{"start": 2204.92, "pos": 9, "before": "大堆那種", "from": "", "to": " lobbyist", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有英文詞「lobbyist」，現行逐字稿漏聽。"}
 {"start": 2206.2, "pos": 5, "before": "是去國會", "from": "里", "to": "裡", "after": "面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2268.38, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上交戰一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2436.82, "pos": 2, "before": "謝謝", "from": "國愛", "to": "股癌", "after": "一直以來", "source": "qwen:qwen/qwen3.8-27b", "note": "國愛→股癌"}

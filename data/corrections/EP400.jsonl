@@ -2,6 +2,7 @@
 {"start": 30.0, "pos": 35, "before": "自德國拜", "from": "爾", "to": "耳", "after": "，品質質", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 49.76, "pos": 10, "before": "OMO拜", "from": "爾", "to": "耳", "after": "全管滿1", "source": "qwen:qwen/qwen3.8-27b", "note": "拜爾→拜耳"}
 {"start": 65.02, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "聽眾特別", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 71.96, "pos": 0, "before": "", "from": "在影片中", "to": "這邊提供", "after": "給所有有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「這邊提供給」，現行稿「在影片中給」明顯聽錯。"}
 {"start": 149.98, "pos": 7, "before": "們有在弄", "from": "金模", "to": "浸沒", "after": "式的一個", "source": "git:bc19257"}
 {"start": 197.38, "pos": 11, "before": "了發哥的", "from": "Single Face", "to": "Single-phase", "after": "的Imm", "source": "git:bc19257"}
 {"start": 221.62, "pos": 32, "before": "一點，比", "from": "Two Face", "to": "Two-phase", "after": "的來的高", "source": "git:bc19257"}
@@ -13,6 +14,7 @@
 {"start": 527.06, "pos": 18, "before": "它可能是", "from": "810W", "to": "80~100W", "after": "吧。", "source": "llm:qwen/qwen3.8-27b", "note": "810W→80~100W (number)"}
 {"start": 616.3, "pos": 28, "before": "DIA的", "from": "SPAC", "to": "Spec", "after": "。", "source": "git:bc19257"}
 {"start": 652.92, "pos": 16, "before": "是確實的", "from": "回答", "to": "輝達", "after": "去針對美", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 742.92, "pos": 0, "before": "", "from": "然後", "to": "賺到流", "after": "湯流油，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿語序錯誤且漏詞，對照聽寫為「賺到流湯流油」，與前後文一致。"}
 {"start": 751.64, "pos": 6, "before": "個應該是", "from": "XXM", "to": "SXM", "after": "的一個結", "source": "git:bc19257"}
 {"start": 754.52, "pos": 1, "before": "那", "from": "XXM", "to": "SXM", "after": "的結構就", "source": "git:bc19257"}
 {"start": 762.72, "pos": 10, "before": "說，整個", "from": "RAC", "to": "Rack", "after": "上面大概", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
@@ -70,3 +72,4 @@
 {"start": 2787.02, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "安安來測", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2793.5, "pos": 4, "before": "那最後做", "from": "AIDA", "to": "癌大", "after": "到高雄演", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2800.58, "pos": 1, "before": "讓", "from": "AIDA", "to": "癌大", "after": "能夠早早", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2920.96, "pos": 8, "before": "擇除了公", "from": "視", "to": "事", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「公視」為「公事」的誤聽。後文[2922.96]接「都不接觸」，語意為「除了公事都不接觸」；對照聽寫亦為「除了公事都不接觸」。"}

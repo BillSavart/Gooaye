@@ -4,6 +4,8 @@
 {"start": 696.76, "pos": 4, "before": "如果一個", "from": "RAC", "to": "Rack", "after": "的GB是", "source": "qwen:qwen/qwen3.8-27b", "note": "RAC→Rack"}
 {"start": 751.78, "pos": 12, "before": "選項也是", "from": "揮打", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 758.78, "pos": 14, "before": "他的這個", "from": "頭", "to": "投", "after": "片數字可", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 763.6, "pos": 0, "before": "", "from": "我們也", "to": "目前", "after": "看是可能", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「目前看是」，現行逐字稿漏了「前」且多了「我們也」。"}
+{"start": 765.28, "pos": 14, "before": "可能會有", "from": "RAMPUB", "to": "ramp up", "after": "的一個狀", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「RAMPUB」為幻覺，對照聽寫確認為「ramp up」。"}
 {"start": 789.44, "pos": 25, "before": "全部就是", "from": "NVZ", "to": "NV", "after": "的東西，", "source": "git:a4277a0"}
 {"start": 806.4, "pos": 25, "before": "s的這種", "from": "B20多", "to": "GB20x", "after": "的晶片，", "source": "llm:qwen/qwen3.8-27b", "note": "B20多→GB20x (term)"}
 {"start": 810.02, "pos": 19, "before": "s的這種", "from": "B20多", "to": "GB20x", "after": "的晶片，", "source": "llm:qwen/qwen3.8-27b", "note": "B20多→GB20x (term)"}
@@ -17,6 +19,8 @@
 {"start": 1784.43, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1810.37, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1969.61, "pos": 5, "before": "請您用陳", "from": "靜才", "to": "進財", "after": "的口吻，", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
+{"start": 2225.17, "pos": 10, "before": "什麼邀請", "from": "罵", "to": "碼", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「邀請罵」語意不通，對照聽寫為「邀請碼」（群組邀請碼），上下文為群組限制規則，合理。"}
+{"start": 2356.59, "pos": 23, "before": "法就是反", "from": "而", "to": "正他", "after": "就是不停", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「反正他就是」，語意更通順且符合上下文（Michael Saylor 持續發債買幣的策略描述），「反而就是」明顯為誤聽。"}
 {"start": 2405.45, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": " 您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2409.63, "pos": 5, "before": "心覺得 ", "from": "AIDA", "to": "癌大", "after": " 給的很", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2419.61, "pos": 3, "before": "也祝 ", "from": "AIDA", "to": "癌大", "after": "、Lis", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

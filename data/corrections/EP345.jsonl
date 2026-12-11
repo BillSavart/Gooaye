@@ -3,6 +3,7 @@
 {"start": 41.02, "pos": 18, "before": "com/", "from": ".gooay1", "to": "gooaye", "after": "，或是輸", "source": "git:bc19257"}
 {"start": 41.02, "pos": 30, "before": "是輸入股", "from": "外", "to": "癌", "after": "的優惠碼", "source": "git:bc19257"}
 {"start": 41.02, "pos": 35, "before": "的優惠碼", "from": "gooay1", "to": " gooaye", "after": "購買2年", "source": "git:bc19257"}
+{"start": 111.62, "pos": 6, "before": "lla，", "from": "因", "to": "以", "after": "為她是女", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「Bella以為她是女神Bella」，現行逐字稿漏聽「以為」並誤加逗號與「因為」。"}
 {"start": 138.36, "pos": 16, "before": "，我都心", "from": "靈", "to": "領", "after": "，如果可", "source": "git:bc19257"}
 {"start": 228.87, "pos": 1, "before": "有", "from": "古來", "to": "股癌", "after": "大大的正", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
 {"start": 380.02, "pos": 5, "before": "實就證明", "from": "瞭", "to": "了", "after": "我們在世", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -26,6 +27,7 @@
 {"start": 958.58, "pos": 3, "before": "但當然", "from": "新", "to": "興", "after": "櫃的東西", "source": "qwen:qwen/qwen3.8-27b", "note": "新櫃→興櫃"}
 {"start": 1111.57, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1133.03, "pos": 4, "before": "他有一個", "from": "債", "to": "再", "after": "平衡的資", "source": "git:bc19257"}
+{"start": 1266.94, "pos": 6, "before": "個人會改", "from": "爆管", "to": "報館", "after": "欸，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「改爆管」為幻覺；對照聽寫「改報館」配合後句「玉米鬚燙很捲」指燙髮店名，語意一致。"}
 {"start": 1308.9, "pos": 8, "before": "了兩年的", "from": "骨牌家", "to": "股癌", "after": "被市場教", "source": "git:bc19257"}
 {"start": 1313.64, "pos": 3, "before": "甚至是", "from": "板轎", "to": "俗稱男性生殖器", "after": "長度也剛", "source": "git:bc19257"}
 {"start": 1373.51, "pos": 19, "before": "nch的", "from": "Major", "to": "Magellan", "after": " Fun", "source": "git:bc19257"}
@@ -44,6 +46,7 @@
 {"start": 2251.57, "pos": 4, "before": "最近在看", "from": "", "to": "霍華德・", "after": "馬克思寫", "source": "git:bc19257"}
 {"start": 2251.57, "pos": 10, "before": "德・馬克", "from": "思", "to": "斯", "after": "寫的掌握", "source": "git:bc19257"}
 {"start": 2264.19, "pos": 16, "before": "低的風險", "from": "益", "to": "溢", "after": "酬，", "source": "git:bc19257"}
+{"start": 2287.39, "pos": 0, "before": "", "from": "據", "to": "舉例來", "after": "說今天有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「據說」為誤聽，對照聽寫明確為「舉例來說」，且後文正在舉例說明 5% 配息情境。"}
 {"start": 2490.65, "pos": 8, "before": "有像那種", "from": "Monish Publize", "to": "Mohnish Pabrai", "after": "這樣，", "source": "git:bc19257"}
 {"start": 2492.37, "pos": 4, "before": "就他買了", "from": "煤", "to": "美", "after": "光之後，", "source": "git:bc19257"}
 {"start": 2793.58, "pos": 2, "before": "想問", "from": "愛", "to": "癌", "after": "大對於第", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

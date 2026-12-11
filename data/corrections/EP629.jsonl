@@ -1,7 +1,10 @@
+{"start": 94.98, "pos": 7, "before": "刻下單，", "from": "貴", "to": "桂", "after": "格5X人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "品牌名「桂格」（Quaker）為正確寫法，現行逐字稿誤聽為「貴格」。對照聽寫亦為「桂格」。"}
+{"start": 103.06, "pos": 19, "before": "家了，那", "from": "下", "to": "現在", "after": "心中想的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「在」字。對照聽寫明確為「那現在心中想的是」，語意上「那現在心中想的是」也更合理。"}
 {"start": 181.86, "pos": 49, "before": "就是在網", "from": "絡", "to": "路", "after": "上社群看", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 291.41, "pos": 13, "before": "還是，呃", "from": "Chad GPT", "to": "ChatGPT", "after": "剛出來的", "source": "qwen:qwen/qwen3.8-27b", "note": "Chad GPT→ChatGPT"}
 {"start": 300.37, "pos": 58, "before": "易代號是", "from": "AVG喔", "to": "AVGO", "after": "。", "source": "git:d43172a"}
 {"start": 445.12, "pos": 26, "before": "我忘記是", "from": "FREDs", "to": "Threads", "after": "還是Fa", "source": "qwen:qwen/qwen3.8-27b", "note": "FREDs→Threads"}
+{"start": 451.32, "pos": 15, "before": "後做出來", "from": "說", "to": "的時候", "after": "真的很好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「做出來的時候」，現行逐字稿漏了「的時」二字。"}
 {"start": 498.44, "pos": 7, "before": "邊，每個", "from": "賬", "to": "帳", "after": "戶在那邊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 599.66, "pos": 11, "before": "體的社會", "from": "里", "to": "裡", "after": "面，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 698.38, "pos": 2, "before": "你的", "from": "Round Air", "to": "Ryanair", "after": "的Fle", "source": "git:d43172a"}
@@ -20,6 +23,7 @@
 {"start": 874.64, "pos": 1, "before": "那", "from": "Rionair", "to": "Ryanair", "after": "更是便宜", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
 {"start": 876.66, "pos": 3, "before": "那自然", "from": "Rionair", "to": "Ryanair", "after": "的便宜，", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
 {"start": 909.02, "pos": 5, "before": "蠻多都被", "from": "Rionair", "to": "Ryanair", "after": "打爆了，", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
+{"start": 912.72, "pos": 5, "before": "是想要從", "from": "AD到BD", "to": "A地到B地", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「AD」「BD」為誤聽，語意與上下文均指「從A地到B地」（從某地飛到某地），對照聽寫明確標註為 a 地到 b 地。"}
 {"start": 922.56, "pos": 7, "before": "當然在網", "from": "絡", "to": "路", "after": "上，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 923.42, "pos": 10, "before": "人很不爽", "from": "Rionair", "to": "Ryanair", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
 {"start": 930.32, "pos": 7, "before": "歸咎給像", "from": "Rionair", "to": "Ryanair", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Rionair→Ryanair"}
@@ -44,6 +48,7 @@
 {"start": 1324.72, "pos": 0, "before": "", "from": "值", "to": "直", "after": "得，全球", "source": "git:d43172a"}
 {"start": 1368.62, "pos": 14, "before": "可能是假", "from": "賬", "to": "帳", "after": "號，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1940.87, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號李阿美", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1955.47, "pos": 8, "before": "位在父母", "from": "海走而", "to": "還走得", "after": "動，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「海走而動」為聽錯，依對照聽寫及後文語意應為「還走得動」。"}
 {"start": 1991.65, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2286.56, "pos": 1, "before": "感", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2372.94, "pos": 0, "before": "", "from": "蒙公", "to": "孟恭", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "蒙公→孟恭"}

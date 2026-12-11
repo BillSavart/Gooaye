@@ -1,3 +1,4 @@
+{"start": 7.16, "pos": 45, "before": "，啊每個", "from": "鞋子", "to": "簽字", "after": "寫起來就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談論簽名醜，「鞋子」明顯為「簽字」之誤聽。對照聽寫雖也近似，但語意與前後文均指向簽字。"}
 {"start": 424.3, "pos": 2, "before": "就是", "from": "Acenture", "to": "Accenture", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Acenture→Accenture"}
 {"start": 481.02, "pos": 11, "before": "選擇像是", "from": "Acentra", "to": "Accenture", "after": "這樣的一", "source": "qwen:qwen/qwen3.8-27b", "note": "Acentra→Accenture"}
 {"start": 494.64, "pos": 2, "before": "好像", "from": "Acentra", "to": "Accenture", "after": "我就有在", "source": "qwen:qwen/qwen3.8-27b", "note": "Acentra→Accenture"}
@@ -13,6 +14,7 @@
 {"start": 1007.82, "pos": 8, "before": "立刻取代", "from": "揮打", "to": "輝達", "after": "的東西，", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 1035.24, "pos": 27, "before": "垂直式的", "from": "EU2 URAC", "to": "U2 rack", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "EU2 URAC→U2 rack (term)"}
 {"start": 1043.54, "pos": 8, "before": "說去對標", "from": "華人芬", "to": "黃仁勳", "after": "的GB2", "source": "git:bc19257"}
+{"start": 1137.56, "pos": 9, "before": "存管理的", "from": "時候", "to": "狀況", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「時候」語意不通，對照聽寫為「狀況」且前後文（跟客戶的一個互動狀況）也支持「狀況」。"}
 {"start": 1208.98, "pos": 9, "before": "要做一些", "from": "call service provider", "to": "Cloud Service Provider", "after": "的生意，", "source": "git:bc19257"}
 {"start": 1248.64, "pos": 17, "before": "來裡面的", "from": "豬園", "to": "諸元", "after": "是什麼，", "source": "llm:qwen/qwen3.8-27b", "note": "豬園→諸元 (term)"}
 {"start": 1298.92, "pos": 6, "before": "在晶片的", "from": "頭", "to": "投", "after": "片生產之", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
@@ -25,11 +27,17 @@
 {"start": 1624.29, "pos": 4, "before": "那二請問", "from": "矮", "to": "癌", "after": "大可以讓", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1628.45, "pos": 2, "before": "三請", "from": "矮", "to": "癌", "after": "大用諾亞", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 1774.81, "pos": 10, "before": "成還有張", "from": "嘉", "to": "家", "after": "倫，", "source": "qwen:qwen/qwen3.8-27b", "note": "張嘉→張家"}
+{"start": 1856.55, "pos": 4, "before": "他就講說", "from": "共哈", "to": "講客家話", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「共哈」為「講客家話」的誤聽，前後文均在討論客家話傳承。"}
+{"start": 1857.41, "pos": 2, "before": "所以", "from": "共哈", "to": "", "after": "就是講客", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正誤聽並對齊BRZ"}
+{"start": 1857.41, "pos": 4, "before": "所以就是", "from": "", "to": "要跟我", "after": "講客，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正誤聽並對齊BRZ"}
+{"start": 1857.41, "pos": 9, "before": "跟我講客", "from": "", "to": "家話", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正誤聽並對齊BRZ"}
 {"start": 1978.72, "pos": 6, "before": "是那個對", "from": "賬", "to": "帳", "after": "單都要把", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2099.2, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大會覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2131.16, "pos": 1, "before": "求", "from": "挨", "to": "癌", "after": "大開實愛", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2152.3, "pos": 11, "before": "我有什麼", "from": "", "to": "他媽的", "after": "優勢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確顯示此處有「他媽的」，現行逐字稿漏詞。"}
 {"start": 2312.88, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號晚上住", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2325.4, "pos": 4, "before": "玉印點心", "from": "方", "to": "坊", "after": "黃主廚8", "source": "llm:qwen/qwen3.8-27b", "note": "玉印點心方→玉印點心坊 (proper_noun)"}
+{"start": 2827.45, "pos": 1, "before": "可", "from": "不可以", "to": "是後來", "after": "想想，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「可是後來想想」，現行逐字稿「可不可以想想」明顯聽錯語音"}
 {"start": 2862.93, "pos": 5, "before": "是尼爾的", "from": "厄比亞", "to": "2B", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "厄比亞→2B (proper_noun)"}
 {"start": 2887.39, "pos": 4, "before": "然後跟龍", "from": "神", "to": "舌", "after": "蘭這樣子", "source": "git:bc19257"}
 {"start": 2933.37, "pos": 5, "before": "號比尼克", "from": "辛", "to": "星", "after": "多一點，", "source": "git:bc19257"}

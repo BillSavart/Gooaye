@@ -2,10 +2,15 @@
 {"start": 15.82, "pos": 23, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "git:a4277a0"}
 {"start": 58.74, "pos": 2, "before": "搜尋", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
 {"start": 58.74, "pos": 38, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，就可以", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，就→gooaye，就; gooay1，或→gooaye，或; 惠碼gooay1，就→惠碼gooaye，就; 碼gooay1，就→碼gooaye，就"}
+{"start": 225.92, "pos": 16, "before": "仙人掌龍", "from": "蛇", "to": "舌", "after": "蘭，我覺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「龍舌蘭」，且前文[210.22]的「龍蛇蘭」同屬誤字；此處在可修改範圍內予以更正。"}
+{"start": 231.66, "pos": 26, "before": "地方就是", "from": "新", "to": "星", "after": "光大道，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "好萊塢的「Walk of Fame」中文名為「星光大道」，對照聽寫亦為「星光大道」。"}
+{"start": 270.8, "pos": 22, "before": "然後路上", "from": "又對", "to": "一堆", "after": "他媽屁還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「又對」明顯為「一堆」之誤聽，對照聽寫與語意皆指向「一堆」。"}
 {"start": 296.12, "pos": 27, "before": "在那邊炸", "from": "劫", "to": "街", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "炸劫→炸街 (term)"}
 {"start": 298.8, "pos": 32, "before": "，在那邊", "from": "抓狗類", "to": "翹孤輪", "after": "什麼的，", "source": "git:a4277a0"}
+{"start": 298.8, "pos": 23, "before": "，在那邊", "from": "derby", "to": "dirt bike", "after": "，在那邊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "dirt bike可取但抓狗練錯"}
 {"start": 319.34, "pos": 6, "before": "來在這個", "from": "Berryhill", "to": "Beverly Hills", "after": "這邊，我", "source": "git:a4277a0"}
 {"start": 392.34, "pos": 18, "before": "有一家叫", "from": "Spargo", "to": "Spago", "after": "的，", "source": "git:a4277a0"}
+{"start": 491.95, "pos": 14, "before": "現說自己", "from": "這", "to": "他", "after": "媽的白痴", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這媽的」為聽錯，口語髒話應為「他媽的」，對照聽寫亦確認。"}
 {"start": 798.6, "pos": 8, "before": "看的就是", "from": "Marvel", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 801.4, "pos": 2, "before": "這個", "from": "Marvel", "to": "Marvell", "after": "想要進去", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 812.1, "pos": 5, "before": "是去提供", "from": "Marvel", "to": "Marvell", "after": "他的ED", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -23,14 +28,17 @@
 {"start": 1706.01, "pos": 3, "before": "沒有聽", "from": "AIDA", "to": "癌大", "after": "提過，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1707.09, "pos": 3, "before": "想聽聽", "from": "AIDA", "to": "癌大", "after": "的建議，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 1854.61, "pos": 7, "before": "想找一隻", "from": "硝瑛舞", "to": "小鸚鵡", "after": "，", "source": "git:a4277a0"}
+{"start": 1909.47, "pos": 5, "before": "就是一直", "from": "，", "to": "呀呀呀 happy happy birthday 呀呀呀，就是這樣嘛，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏句去除換行"}
 {"start": 1948.93, "pos": 9, "before": "ha男友", "from": "掛", "to": "括", "after": "號明年結", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2083.82, "pos": 7, "before": "附近開了", "from": "Tratoria El", "to": "Trattoria Il", "after": " Sol", "source": "git:a4277a0"}
 {"start": 2226.66, "pos": 2, "before": "謝謝", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2234.14, "pos": 6, "before": "DO等於", "from": "Cradle", "to": "Credo", "after": ",", "source": "git:a4277a0"}
 {"start": 2235.32, "pos": 18, "before": "ter的", "from": "Cerdas", "to": "SerDes", "after": "晶片設計", "source": "git:a4277a0"}
+{"start": 2253.84, "pos": 2, "before": "華人", "from": "群", "to": "圈", "after": "的人士，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「群」應為「圈」，對照聽寫確認原音為「華人圈的人士」。"}
 {"start": 2262.36, "pos": 10, "before": "則留言的", "from": "海", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大; 海大，→癌大，"}
 {"start": 2373.93, "pos": 6, "before": "一律只聽", "from": "古來", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2411.27, "pos": 1, "before": "就", "from": "橫升", "to": "恆生", "after": "指數在那", "source": "qwen:qwen/qwen3.8-27b", "note": "橫升指數→恆生指數"}
+{"start": 2466.75, "pos": 0, "before": "", "from": "所以", "to": "那種", "after": "價值投資", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字那種"}
 {"start": 2489.59, "pos": 4, "before": "其實太人", "from": "質", "to": "治", "after": "社會的東", "source": "git:a4277a0"}
 {"start": 2516.13, "pos": 7, "before": "這個會計", "from": "賬", "to": "帳", "after": "戶的東西", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2549.15, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -38,5 +46,6 @@
 {"start": 2566.63, "pos": 5, "before": "善良的圓", "from": "鈴", "to": "臉", "after": "長腿安安", "source": "llm:qwen/qwen3.8-27b", "note": "圓鈴→圓臉 (term)"}
 {"start": 2570.35, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大順利抽", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2596.68, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2603.04, "pos": 11, "before": "be就推", "from": "阿囉Yoga,", "to": "alo yoga的", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "品牌名應為 alo yoga，非「阿囉Yoga」；對照聽寫亦標註 alo yoga。"}
 {"start": 2765.36, "pos": 6, "before": "能有一些", "from": "胎子洗", "to": "台指期", "after": "啊，", "source": "git:a4277a0"}
 {"start": 2814.04, "pos": 8, "before": "入金美股", "from": "賬", "to": "帳", "after": "戶嗎？", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}

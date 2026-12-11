@@ -6,6 +6,7 @@
 {"start": 163.44, "pos": 0, "before": "", "from": "乾隆", "to": "潛龍", "after": "諜影系列", "source": "git:a4277a0"}
 {"start": 200.36, "pos": 16, "before": "作品就是", "from": "乾隆", "to": "潛龍", "after": "諜影幻痛", "source": "llm:qwen/qwen3.8-27b", "note": "乾隆→潛龍 (proper_noun)"}
 {"start": 207.02, "pos": 8, "before": "面有一個", "from": "小徑", "to": "靜靜", "after": "的設定是", "source": "llm:qwen/qwen3.8-27b", "note": "小徑→靜靜 (proper_noun)"}
+{"start": 265.5, "pos": 20, "before": "他就剛好", "from": "再", "to": "在", "after": "拆一個包", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「再拆」語意不通，前後文與對照聽寫均為「在拆」（正在拆包裹），屬同音誤字。"}
 {"start": 329.02, "pos": 9, "before": "這個新川", "from": "楊絲", "to": "洋司", "after": "的一個彩", "source": "git:a4277a0"}
 {"start": 402.87, "pos": 2, "before": "昆汀", "from": "討論", "to": "·塔倫", "after": "提諾，就", "source": "git:a4277a0"}
 {"start": 599.33, "pos": 10, "before": "司不是在", "from": "刺激", "to": "次級", "after": "市場去交", "source": "qwen:qwen/qwen3.8-27b", "note": "刺激市場→次級市場"}
@@ -13,6 +14,7 @@
 {"start": 669.44, "pos": 37, "before": "被小島秀", "from": "福", "to": "夫", "after": "建模，然", "source": "git:a4277a0"}
 {"start": 702.68, "pos": 3, "before": "小島秀", "from": "福", "to": "夫", "after": "為我們帶", "source": "git:a4277a0"}
 {"start": 743.6, "pos": 6, "before": "製的這個", "from": "斜坡", "to": "諧波", "after": "減速器呢", "source": "git:a4277a0"}
+{"start": 815.26, "pos": 0, "before": "", "from": "這", "to": "買", "after": "家公司追", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「買家公司」，且前文討論特斯拉（車），語意為「買家公司要追根究底去看」，現行逐字稿誤將「買」聽為「這」。"}
 {"start": 915.03, "pos": 8, "before": "於本來的", "from": "Recipital", "to": "Reciprocal", "after": " Tar", "source": "git:a4277a0"}
 {"start": 997.48, "pos": 22, "before": "，就像是", "from": "範", "to": "汎", "after": "德永業，", "source": "git:a4277a0"}
 {"start": 997.48, "pos": 29, "before": "業，因為", "from": "範", "to": "汎", "after": "德永業", "source": "git:a4277a0"}
@@ -29,18 +31,26 @@
 {"start": 1788.6, "pos": 21, "before": "偏向像是", "from": "CRAWLSTRIKE", "to": "CrowdStrike", "after": "啊，PA", "source": "git:a4277a0"}
 {"start": 1788.6, "pos": 34, "before": "ke啊，", "from": "PANTIER", "to": "Palantir", "after": "啊", "source": "git:a4277a0"}
 {"start": 1838.0, "pos": 16, "before": "瘦瘦針，", "from": "OSAMPIC", "to": "Ozempic", "after": "，就是你", "source": "git:a4277a0"}
+{"start": 1865.48, "pos": 1, "before": "有", "from": "氧", "to": "感", "after": "的變瘦，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為『發現有氧…變瘦』，對照聽寫為『有感的變瘦』，語意更通順合理。"}
+{"start": 1995.52, "pos": 5, "before": "們要怎麼", "from": "氣", "to": "去", "after": "成長，那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字：「去成長」被聽成「氣成長」，對照聽寫確認原音為「去成長」。"}
 {"start": 2027.26, "pos": 21, "before": "正在推的", "from": "Robotexi", "to": "Robotaxi", "after": "等項目會", "source": "git:a4277a0"}
 {"start": 2027.26, "pos": 34, "before": "項目會被", "from": "貝格", "to": "白宮", "after": "封殺嗎", "source": "git:a4277a0"}
 {"start": 2057.94, "pos": 31, "before": "，然後在", "from": "Robotexi", "to": "Robotaxi", "after": "上市之後", "source": "git:a4277a0"}
 {"start": 2174.82, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2208.95, "pos": 39, "before": "喔，謝謝", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2208.95, "pos": 27, "before": "太認真聽", "from": "骨牌", "to": "股癌", "after": "而分散注", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大; 骨牌→股癌"}
+{"start": 2232.85, "pos": 20, "before": "後最後面", "from": "是", "to": "一次", "after": "跑去打網", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「然後最後面一次跑去打網咖」，現行稿漏了「一次」且多了「是…嗎」。"}
+{"start": 2232.85, "pos": 27, "before": "去打網咖", "from": "嗎", "to": "", "after": "，然後回", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「然後最後面一次跑去打網咖」，現行稿漏了「一次」且多了「是…嗎」。"}
 {"start": 2333.94, "pos": 29, "before": "班，希望", "from": "愛", "to": "癌", "after": "大助他們", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2405.14, "pos": 0, "before": "", "from": "時間", "to": "實踐", "after": "起來太簡", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講民俗做法，「實踐起來」語意合理；「時間起來」不通。兩份聽寫差異為同音誤聽。"}
+{"start": 2405.14, "pos": 22, "before": "做，然後", "from": "", "to": "有些", "after": "聽眾想說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「有些」，現行逐字稿漏詞。"}
+{"start": 2405.14, "pos": 32, "before": "你是嘴巴", "from": "的", "to": "有", "after": "東西要吐", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「嘴巴有東西要吐」，現行逐字稿漏了「有」字，語意不完整。"}
 {"start": 2491.72, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大50顆", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2491.72, "pos": 11, "before": "推推推，", "from": "挨", "to": "癌", "after": "大我推薦", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2531.34, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2531.34, "pos": 5, "before": "大您好，", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2546.12, "pos": 3, "before": "那並祝", "from": "挨", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2577.9, "pos": 12, "before": "得越來越", "from": "好", "to": "綁手綁腳", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意不通且對照聽寫明確為「綁手綁腳」，現行稿漏詞。"}
 {"start": 2655.62, "pos": 14, "before": "大有看到", "from": "晉級", "to": "進擊", "after": "的巨人嗎", "source": "git:a4277a0"}
 {"start": 2655.62, "pos": 25, "before": "最近二刷", "from": "晉級", "to": "進擊", "after": "的巨人發", "source": "git:a4277a0"}
 {"start": 2655.62, "pos": 9, "before": "2.0，", "from": "挨", "to": "癌", "after": "大有看到", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -51,6 +61,7 @@
 {"start": 2863.28, "pos": 1, "before": "中", "from": "益星耀", "to": "裕新藥", "after": "，然後去", "source": "git:a4277a0"}
 {"start": 2892.12, "pos": 27, "before": "繃的那個", "from": "賬", "to": "帳", "after": "戶呢，他", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2927.66, "pos": 8, "before": "多來幾根", "from": "蝶蹄", "to": "跌停", "after": "怎麼辦", "source": "git:a4277a0"}
+{"start": 2929.48, "pos": 8, "before": "面再繼續", "from": "蝶蝶", "to": "跌停", "after": "，他媽的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談跌停補錢，對照聽寫亦為「跌停」，「蝶蝶」明顯誤聽。"}
 {"start": 2968.34, "pos": 32, "before": "本就沒有", "from": "刀", "to": "動", "after": "到那個錢", "source": "git:a4277a0"}
 {"start": 2974.84, "pos": 0, "before": "", "from": "扒根疊挺", "to": "八根跌停", "after": "，我都不", "source": "git:a4277a0"}
 {"start": 2974.84, "pos": 9, "before": "我都不用", "from": "刀", "to": "動", "after": "到那個錢", "source": "git:a4277a0"}

@@ -1,9 +1,11 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂", "to": "黎漾", "after": "Saho", "source": "git:bc19257"}
 {"start": 15.96, "pos": 31, "before": "交給森歐", "from": "里昂", "to": "黎漾", "after": "直徑化咖", "source": "git:bc19257"}
+{"start": 77.02, "pos": 18, "before": "管理內外", "from": "健康", "to": "兼顧", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「內外兼顧」，語意更通順合理；現行逐字稿的「健康」可能是同音誤聽。但無法完全確認，標記 medium。"}
 {"start": 79.64, "pos": 20, "before": "的MIT", "from": "席幕", "to": " 洗沐", "after": "品牌SE", "source": "git:bc19257"}
 {"start": 79.64, "pos": 25, "before": "洗沐品牌", "from": "SENORIAN SAHOLIA", "to": "森歐黎漾 Saholia", "after": "連續三年", "source": "git:bc19257"}
 {"start": 88.0, "pos": 24, "before": "絲限定，", "from": "直徑", "to": "植淨", "after": "化30天", "source": "git:bc19257"}
 {"start": 88.0, "pos": 17, "before": "網購買，", "from": "國外", "to": "股癌", "after": "粉絲限定", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 225.72, "pos": 0, "before": "", "from": "你坐在電腦前面在看東西的時候，", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "與[196.12]末句完全重複，屬幻覺；後文[226.10]已接續正確內容。"}
 {"start": 257.08, "pos": 6, "before": "只是去買", "from": "頂太風", "to": "鼎泰豐", "after": "外帶回來", "source": "dual_asr:manual_err_chunk", "note": "Breeze+context 鼎泰豐"}
 {"start": 257.08, "pos": 37, "before": "嘛，那個", "from": "頂太風", "to": "鼎泰豐", "after": "的盒子之", "source": "dual_asr:manual_err_chunk", "note": "Breeze+context 鼎泰豐"}
 {"start": 257.08, "pos": 133, "before": "為那就不", "from": "幹", "to": "干", "after": "別人的事", "source": "dual_asr:manual_err_chunk", "note": "不干別人的事"}
@@ -17,8 +19,12 @@
 {"start": 316.02, "pos": 66, "before": "，是一直", "from": "", "to": "以", "after": "來就這樣", "source": "dual_asr:manual_err_chunk", "note": "Breeze 一直以來"}
 {"start": 316.02, "pos": 75, "before": "，我一直", "from": "", "to": "以", "after": "來做事就", "source": "dual_asr:manual_err_chunk", "note": "Breeze 一直以來"}
 {"start": 316.02, "pos": 207, "before": "30%再", "from": "跪", "to": "貴", "after": "上去，我", "source": "dual_asr:manual_err_chunk", "note": "Breeze 再貴上去"}
+{"start": 348.02, "pos": 12, "before": "不要跟我", "from": "", "to": "他媽", "after": "講一堆鳥", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏「他媽」髒話"}
+{"start": 348.02, "pos": 224, "before": "後面不要", "from": "排", "to": "跑來", "after": "鳥毛，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "排→跑同音錯字"}
+{"start": 432.16, "pos": 12, "before": "社會上跟", "from": "他", "to": "人家", "after": "互動，就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 明確聽出「跟人家互動」，現行逐字稿漏了「人家」。"}
 {"start": 454.96, "pos": 23, "before": "一個那個", "from": "古埃", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 454.96, "pos": 50, "before": "下面那個", "from": "古埃", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
+{"start": 454.96, "pos": 8, "before": "在我的書", "from": "袋", "to": "單", "after": "裡面找到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽為「書單」，上下文指推薦書目的清單，「書袋」為誤聽。"}
 {"start": 720.69, "pos": 15, "before": "邊有一個", "from": "骨牌", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 726.89, "pos": 7, "before": "會找一個", "from": "骨牌", "to": "股癌", "after": "傳送門，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 1814.36, "pos": 3, "before": "那雖然", "from": "來", "to": "癌", "after": "大家說過", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
@@ -48,6 +54,8 @@
 {"start": 2905.51, "pos": 0, "before": "", "from": "源泰", "to": "元太", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "源泰→元太"}
 {"start": 2905.89, "pos": 6, "before": "都是跟著", "from": "AIDA", "to": "癌大", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的"}
 {"start": 2910.45, "pos": 4, "before": "總之謝謝", "from": "AIDA", "to": "癌大", "after": "開這個節", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開; 謝AIDA→謝癌大; 謝AIDA開→謝癌大開; 謝謝AIDA→謝謝癌大"}
+{"start": 2937.05, "pos": 0, "before": "", "from": "", "to": "那男人一臉驚恐的", "after": "看著我根", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確包含「那男人一脸惊恐的」，現行逐字稿遺漏此段描述。"}
+{"start": 2937.05, "pos": 11, "before": "的看著我", "from": "", "to": "，", "after": "根本動不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：對照聽寫明確包含「那男人一脸惊恐的」，現行逐字稿遺漏此段描述。"}
 {"start": 2939.67, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "傳統伺服", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2944.22, "pos": 0, "before": "", "from": "舊舊", "to": "救救 ", "after": "4977", "source": "git:bc19257"}
 {"start": 2946.0, "pos": 2, "before": "住在", "from": "AIDA", "to": "癌大", "after": "一家，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

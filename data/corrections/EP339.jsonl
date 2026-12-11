@@ -3,6 +3,7 @@
 {"start": 131.69, "pos": 15, "before": "r 或是", "from": "Voilin", "to": " Vueling", "after": "，這種很", "source": "git:bc19257"}
 {"start": 512.14, "pos": 2, "before": "算是", "from": "惡意", "to": "俄裔", "after": "的", "source": "git:bc19257"}
 {"start": 680.91, "pos": 6, "before": "些成熟製", "from": "成", "to": "程", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "成熟製成→成熟製程"}
+{"start": 719.21, "pos": 2, "before": "也用", "from": "的離了", "to": "得零，因為有時候會去看一些論壇討論就發現說他們對於年增跟", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 899.98, "pos": 5, "before": "以像是陳", "from": "靜才", "to": "進財", "after": "", "source": "git:bc19257"}
 {"start": 1129.0, "pos": 0, "before": "", "from": "編輯", "to": "邊緣", "after": "運算", "source": "qwen:qwen/qwen3.8-27b", "note": "編輯→邊際"}
 {"start": 1157.36, "pos": 5, "before": "達這邊的", "from": "頭", "to": "投", "after": "片量", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
@@ -10,6 +11,7 @@
 {"start": 1171.4, "pos": 7, "before": "zon的", "from": "Anapurna", "to": "Annapurna", "after": "", "source": "git:bc19257"}
 {"start": 1203.48, "pos": 0, "before": "", "from": "臺", "to": "台", "after": "積也有了", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1285.26, "pos": 2, "before": "讓國", "from": "際遲", "to": "巨吃", "after": "到", "source": "git:bc19257"}
+{"start": 1338.82, "pos": 5, "before": "管你是做", "from": "什麼", "to": "所謂", "after": "高階", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「做所謂高階」，現行誤聽為「做什麼高階」"}
 {"start": 1472.8, "pos": 2, "before": "感謝", "from": "AIDA", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "感謝AIDA→感謝癌大; 謝AIDA→謝癌大"}
 {"start": 1477.92, "pos": 6, "before": "從開始聽", "from": "AIDA", "to": "癌大", "after": "節目之後", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 1482.98, "pos": 4, "before": "買房開槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -29,6 +31,7 @@
 {"start": 1967.9, "pos": 0, "before": "", "from": "每", "to": "美", "after": "股美元利", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2025.16, "pos": 2, "before": "可能", "from": "Global Fundries", "to": "GlobalFoundries", "after": "", "source": "git:bc19257"}
 {"start": 2153.07, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2194.77, "pos": 0, "before": "", "from": "", "to": "租金頂多", "after": "3萬出頭", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「租金頂多」，現行逐字稿漏聽此二字，補回後句意完整：「租金頂多3萬出頭」。"}
 {"start": 2380.27, "pos": 9, "before": "幾天有報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2480.11, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "秋口會推", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2480.11, "pos": 4, "before": "請問癌大", "from": "秋口", "to": "Choco", "after": "會推推車", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大; 秋口→Choco"}
@@ -39,6 +42,8 @@
 {"start": 2507.93, "pos": 1, "before": "那", "from": "AIDA", "to": "癌大", "after": "有對麗莎", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA有→癌大有"}
 {"start": 2519.99, "pos": 2, "before": "但被", "from": "AIDA", "to": "癌大", "after": "罵髒話", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2522.55, "pos": 8, "before": "有錯惹到", "from": "AIDA", "to": "癌大", "after": "不開心", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
+{"start": 2869.07, "pos": 0, "before": "", "from": "", "to": "幹", "after": "怎麼他內", "source": "dual_asr:breeze25+qwen4+pass2", "note": "CTX缺「幹」且三小誤聽"}
+{"start": 2869.07, "pos": 9, "before": "褲相不相", "from": "差", "to": "殺小", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "CTX缺「幹」且三小誤聽"}
 {"start": 2881.66, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "您好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2884.02, "pos": 2, "before": "一請", "from": "AIDA", "to": "癌大", "after": "開導住在", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA開→癌大開"}
 {"start": 2889.32, "pos": 0, "before": "", "from": "Invidia", "to": "NVIDIA", "after": "", "source": "review", "note": "tier1c: NVIDIA"}

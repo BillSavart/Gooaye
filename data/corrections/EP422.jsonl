@@ -1,6 +1,8 @@
 {"start": 86.64, "pos": 0, "before": "", "from": "國外", "to": "股癌", "after": "專屬優惠", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 155.38, "pos": 3, "before": "他不是", "from": "隻", "to": "只", "after": "會賣萌", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 157.06, "pos": 3, "before": "他不是", "from": "隻", "to": "只", "after": "會躲在球", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 226.62, "pos": 5, "before": "後這個塔", "from": "組", "to": "主", "after": "帶出去的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「塔主」，前文亦多次出現「塔主」，現行逐字稿誤為「塔組」。"}
+{"start": 230.82, "pos": 5, "before": "後你的塔", "from": "組有6", "to": "主有六", "after": "萬滴血", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「塔組」應為「塔主」。"}
 {"start": 389.63, "pos": 3, "before": "那或是", "from": "拓晶", "to": "托爾金", "after": "", "source": "git:bc19257"}
 {"start": 639.15, "pos": 13, "before": "種資金叫", "from": "秉", "to": "丙", "after": "種", "source": "git:bc19257"}
 {"start": 641.53, "pos": 0, "before": "", "from": "秉", "to": "丙", "after": "種就是民", "source": "git:bc19257"}
@@ -24,6 +26,7 @@
 {"start": 1855.02, "pos": 6, "before": "孟恭狂宮", "from": "猛宮", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛宮→孟恭"}
 {"start": 1916.24, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1919.5, "pos": 2, "before": "以愛", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 1935.54, "pos": 10, "before": "法繼續在", "from": "這裡", "to": "一起了", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字修正：「繼續在這裡」語意不完整，對照聽寫確認原音為「繼續在一起了」。"}
 {"start": 1941.7, "pos": 14, "before": "孟恭狂公", "from": "猛公", "to": "孟恭", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "猛公→孟恭"}
 {"start": 1944.9, "pos": 7, "before": "挨大對於", "from": "Marvel", "to": "Marvell", "after": "的看法", "source": "git:bc19257"}
 {"start": 1944.9, "pos": 3, "before": "想請問", "from": "挨", "to": "癌", "after": "大對於M", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -56,6 +59,7 @@
 {"start": 2718.1, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "用成熟迷", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2723.42, "pos": 1, "before": "祝", "from": "愛", "to": "癌", "after": "大家平安", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2725.2, "pos": 5, "before": "S 歡迎", "from": "Ida", "to": "癌大", "after": "來基隆走", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 2764.3, "pos": 1, "before": "我", "from": "家", "to": "現在", "after": "賣掉現虧", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我現在賣掉」，「我家」明顯誤聽。"}
 {"start": 2791.59, "pos": 1, "before": "說", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2817.0, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大484", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2829.62, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

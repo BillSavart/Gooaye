@@ -6,6 +6,9 @@
 {"start": 79.86, "pos": 15, "before": "的鏈接，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye"}
 {"start": 79.86, "pos": 12, "before": "資訊鏈的", "from": "鏈接", "to": "連結", "after": "，nor", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 83.76, "pos": 12, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "，立刻享", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
+{"start": 113.76, "pos": 48, "before": "稍微有些", "from": "迴盪", "to": "回檔", "after": "根本就不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示明確指出「回檔」為股市用語；「迴盪」為同音誤聽，且後文[133.30]亦出現相同誤字可交叉驗證。"}
+{"start": 144.76, "pos": 74, "before": "導致呢，", "from": "一下", "to": "現在", "after": "開始這種", "source": "dual_asr:breeze25+qwen4+pass2", "note": "一下→現在、下底→下影線"}
+{"start": 144.76, "pos": 95, "before": "能看到下", "from": "底", "to": "影線", "after": "就立刻亂", "source": "dual_asr:breeze25+qwen4+pass2", "note": "一下→現在、下底→下影線"}
 {"start": 411.42, "pos": 11, "before": "像我現在", "from": "ROG", "to": "RO", "after": "做課金嘛", "source": "llm:qwen/qwen3.8-27b", "note": "ROG→RO (proper_noun)"}
 {"start": 427.96, "pos": 13, "before": "另外一個", "from": "賬", "to": "帳", "after": "號，那只", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 574.26, "pos": 5, "before": "然說像是", "from": "匯", "to": "輝", "after": "達開了一", "source": "qwen:qwen/qwen3.8-27b", "note": "匯達→輝達"}
@@ -16,14 +19,18 @@
 {"start": 793.2, "pos": 2, "before": "像是", "from": "Lumenton", "to": "Lumentum", "after": "或是上游", "source": "qwen:qwen/qwen3.8-27b", "note": "Lumenton→Lumentum"}
 {"start": 814.86, "pos": 6, "before": "是一些網", "from": "絡", "to": "路", "after": "上的說法", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 825.0, "pos": 0, "before": "", "from": "Proplexity", "to": "Perplexity", "after": "做", "source": "qwen:qwen/qwen3.8-27b", "note": "Proplexity→Perplexity"}
+{"start": 883.94, "pos": 2, "before": "那個", "from": "CEO", "to": "誰又", "after": "在FUD", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那個誰又在FUD」，語意更通順：幣圈的人最喜歡講的那句話就是「那個誰又在FUD」。Whisper 將「誰又」誤聽為「CEO」。"}
 {"start": 915.14, "pos": 2, "before": "這個", "from": "CPU", "to": "CPO", "after": "不行", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 918.14, "pos": 2, "before": "這些", "from": "CPU", "to": "CPO", "after": "可能沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 981.18, "pos": 3, "before": "我覺得", "from": "CPU", "to": "CPO", "after": "或說光相", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 999.06, "pos": 2, "before": "當然", "from": "CPU", "to": "CPO", "after": "也是廣義", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1003.44, "pos": 7, "before": "DIA的", "from": "CPU", "to": "CPO", "after": "裡面", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1123.92, "pos": 2, "before": "什麼", "from": "OpenCloud", "to": "OpenClaw", "after": "", "source": "git:d43172a"}
+{"start": 1123.92, "pos": 2, "before": "什麼", "from": "OpenClaw", "to": "OpenAI", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "應為OpenAI非Open Code"}
 {"start": 1126.16, "pos": 0, "before": "", "from": "Proplexity", "to": "Perplexity", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Proplexity→Perplexity"}
+{"start": 1234.32, "pos": 0, "before": "", "from": "這種", "to": "之前有", "after": "跟大家分", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這種」語意不通，對照聽寫為「之前有」，前後文語意一致。"}
 {"start": 1294.32, "pos": 2, "before": "那報", "from": "道", "to": "導", "after": "也都寫出", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1502.09, "pos": 7, "before": "pple", "from": "", "to": " Intelligence", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「apple intelligence」，現行逐字稿漏掉 intelligence。"}
 {"start": 1771.69, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號沒有被", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1993.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1994.43, "pos": 1, "before": "跟", "from": "挨", "to": "癌", "after": "大許願", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -33,6 +40,7 @@
 {"start": 2383.18, "pos": 1, "before": "那", "from": "Astral", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astral Labs→Astera Labs; Astral→Astera"}
 {"start": 2402.18, "pos": 4, "before": "可能就是", "from": "Astral", "to": "Astera", "after": " Lab", "source": "qwen:qwen/qwen3.8-27b", "note": "Astral Labs→Astera Labs; Astral→Astera"}
 {"start": 2499.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號錢還可", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2615.98, "pos": 7, "before": "那邊大反", "from": "臺", "to": "彈", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「大反臺」為誤聽，前後文與對照聽寫均確認原音為「大反彈」。"}
 {"start": 2751.78, "pos": 1, "before": "純", "from": "式執行", "to": "市值型", "after": "的ETF", "source": "qwen:qwen/qwen3.8-27b", "note": "式執行→市值型"}
 {"start": 2949.72, "pos": 2, "before": "這個", "from": "宣估", "to": "選股", "after": "指標", "source": "llm:qwen/qwen3.8-27b", "note": "宣估→選股 (term)"}
 {"start": 2978.08, "pos": 0, "before": "", "from": "20國寶9", "to": "《惡靈古堡 9》", "after": "完了嗎", "source": "git:d43172a"}

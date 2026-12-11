@@ -9,9 +9,12 @@
 {"start": 49.58, "pos": 8, "before": "禮選，如", "from": "意", "to": "邑", "after": "堂準不會", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
 {"start": 60.62, "pos": 6, "before": "資訊還有", "from": "古來現實", "to": "股癌限時", "after": "的獨家優", "source": "git:a4277a0"}
 {"start": 71.74, "pos": 16, "before": "看看，如", "from": "意", "to": "邑", "after": "堂的餅真", "source": "qwen:qwen/qwen3.8-27b", "note": "如意堂→如邑堂"}
+{"start": 130.2, "pos": 47, "before": "是以前會", "from": "公平", "to": "跟我們一起", "after": "吃吃到飽", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「公平」明顯為語音辨識錯誤，對照聽寫為「跟我們一起」，上下文語意完全吻合。"}
 {"start": 588.81, "pos": 4, "before": "那個金居", "from": "奇", "to": "期", "after": "貨的一個", "source": "git:a4277a0"}
 {"start": 682.27, "pos": 11, "before": "在這個處", "from": "之谷", "to": "置股", "after": "的恐慌，", "source": "qwen:qwen/qwen3.8-27b", "note": "處之谷→處置股"}
 {"start": 721.25, "pos": 9, "before": "這麼多處", "from": "之谷", "to": "置股", "after": "，", "source": "git:a4277a0"}
+{"start": 743.37, "pos": 6, "before": "會稍微的", "from": "站更", "to": "採", "after": "保守一點", "source": "dual_asr:breeze25+qwen4+pass2", "note": "站→採正確但多更字"}
+{"start": 743.37, "pos": 12, "before": "守一點，", "from": "", "to": "，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "站→採正確但多更字"}
 {"start": 777.79, "pos": 0, "before": "", "from": "波線部", "to": "玻纖布", "after": "的提升，", "source": "qwen:qwen/qwen3.8-27b", "note": "波線部→玻纖布"}
 {"start": 779.05, "pos": 10, "before": "會換成是", "from": "Qclass", "to": "Q-glass", "after": ",", "source": "git:a4277a0"}
 {"start": 808.75, "pos": 6, "before": "面用很多", "from": "Anfeno", "to": "Amphenol", "after": "的Fly", "source": "git:a4277a0"}
@@ -34,9 +37,11 @@
 {"start": 977.94, "pos": 4, "before": "可能像是", "from": "通博", "to": "銅箔", "after": "或是裡面", "source": "git:a4277a0"}
 {"start": 977.94, "pos": 11, "before": "是裡面的", "from": "波", "to": "玻", "after": "纖布，", "source": "git:a4277a0"}
 {"start": 980.6, "pos": 2, "before": "或是", "from": "Qbook", "to": "Q布", "after": "的方向去", "source": "git:a4277a0"}
+{"start": 1073.94, "pos": 0, "before": "", "from": "陳", "to": "承", "after": "前面所說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「陳」應為「承」（承接前面所說），對照聽寫亦為「承」。"}
 {"start": 1115.88, "pos": 10, "before": "已經提早", "from": "poin", "to": "pull-in", "after": "了，", "source": "qwen:qwen/qwen3.8-27b", "note": "poin→pull-in"}
 {"start": 1173.58, "pos": 6, "before": "然像他的", "from": "CX87", "to": "CX8", "after": ",", "source": "git:a4277a0"}
 {"start": 1187.68, "pos": 0, "before": "", "from": "Estella", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
+{"start": 1230.62, "pos": 10, "before": "e up", "from": "", "to": "跟Scale out", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句還原：講者說的是 Scale up 跟 Scale out，現行逐字稿遺漏「跟 scale out」。"}
 {"start": 1515.64, "pos": 5, "before": "後或者是", "from": "BRAKON", "to": "Broadcom", "after": ",", "source": "git:a4277a0"}
 {"start": 1532.14, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 1534.04, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "把資金打", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}

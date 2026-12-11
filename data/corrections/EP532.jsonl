@@ -1,11 +1,22 @@
 {"start": 11.5, "pos": 12, "before": "威脅防護", "from": "FRED", "to": "Threat", "after": " PRO", "source": "qwen:qwen/qwen3.8-27b", "note": "FRED→Threads; FRED→Threat"}
 {"start": 15.1, "pos": 22, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 154.92, "pos": 0, "before": "", "from": "", "to": "逆流鼻塞", "after": "喉嚨痛什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏掉「逆流鼻塞」，對照聽寫可確認原音有提及鼻水逆流、鼻塞等症狀。"}
+{"start": 154.92, "pos": 9, "before": "嚨痛什麼", "from": "", "to": "的", "after": "，有的沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏掉「逆流鼻塞」，對照聽寫可確認原音有提及鼻水逆流、鼻塞等症狀。"}
+{"start": 184.26, "pos": 137, "before": "都已經消", "from": "耗", "to": "化", "after": "完，那其", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「消化完」，語意更合理（挑戰已消化），現行逐字稿誤聽為「消耗完」。"}
+{"start": 184.26, "pos": 208, "before": "是他前面", "from": "以前", "to": "先", "after": "噴嘛，然", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「前面先噴」，現行逐字稿「前面以前噴」語意不通，屬誤聽。"}
+{"start": 184.26, "pos": 233, "before": "，那個我", "from": "遲", "to": "吃", "after": "到，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那個我吃到」，意為承受了該檔股票崩跌，現行逐字稿誤聽為「遲到」。"}
 {"start": 212.88, "pos": 20, "before": "的像什麼", "from": "Parentier", "to": "Palantir", "after": "啊，Co", "source": "git:a4277a0"}
 {"start": 212.88, "pos": 51, "before": "的，像是", "from": "Cellforce", "to": "Salesforce", "after": "等等，就", "source": "llm:qwen/qwen3.8-27b", "note": "Cellforce→Salesforce (company)"}
+{"start": 212.88, "pos": 15, "before": "，一些小", "from": "資", "to": "隻", "after": "的像什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「小隻一點」，與後文「大隻一點」對應，指持股部位大小；現行逐字稿誤聽為「小資」。"}
+{"start": 212.88, "pos": 44, "before": "那稍微大", "from": "資", "to": "隻", "after": "一點的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，對照聽寫為「大隻一點」，與前文「小隻」成對比；現行逐字稿誤聽為「大資」。"}
 {"start": 680.16, "pos": 27, "before": "得那時候", "from": "Parentier", "to": "Palantir", "after": "也是有買", "source": "qwen:qwen/qwen3.8-27b", "note": "Parentier→Palantir"}
+{"start": 834.82, "pos": 9, "before": "止掉一些", "from": "Walkness", "to": "Wokeness", "after": "的Pro", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為美國企業政治相關措施，應為 Wokeness（反 woke 運動），非 Walkness。對照聽寫亦為 workness（同音）。"}
 {"start": 837.82, "pos": 4, "before": "End ", "from": "Walkness", "to": "Wokeness", "after": "，然後再", "source": "review", "note": "tier1c: End Wokeness"}
+{"start": 837.82, "pos": 21, "before": "就是一些", "from": "DI", "to": "DEI", "after": "的部門去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "DEI（Diversity, Equity & Inclusion）為常見企業術語；「裁測」應為「裁撤」。對照聽寫亦確認裁撤。"}
+{"start": 837.82, "pos": 30, "before": "門去做裁", "from": "測", "to": "撤", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "DEI（Diversity, Equity & Inclusion）為常見企業術語；「裁測」應為「裁撤」。對照聽寫亦確認裁撤。"}
 {"start": 938.48, "pos": 6, "before": "來就是有", "from": "Raiders", "to": "Reuters", "after": ",", "source": "git:a4277a0"}
 {"start": 1083.65, "pos": 3, "before": "有一個", "from": "Wi-Fi Tech", "to": "WaferTech", "after": ",", "source": "git:a4277a0"}
+{"start": 1089.35, "pos": 5, "before": "去搞這個", "from": "經驗", "to": "晶圓", "after": "代工廠，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論台積電與客戶合資設廠，詞彙提示明確指向「晶圓代工廠」；「經驗」為「晶圓」之誤聽。"}
 {"start": 1354.28, "pos": 5, "before": "像當時的", "from": "WeatherTech", "to": "WaferTech", "after": "一樣，", "source": "git:a4277a0"}
 {"start": 1809.74, "pos": 9, "before": "恭大對於", "from": "CPU", "to": "CPO", "after": "的看法，", "source": "git:a4277a0"}
 {"start": 1812.54, "pos": 2, "before": "現在", "from": "CPU", "to": "CPO", "after": "連個可以", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
@@ -13,6 +24,7 @@
 {"start": 1822.72, "pos": 3, "before": "若真的", "from": "CPU", "to": "CPO", "after": "在未來發", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1831.72, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大全家，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1836.64, "pos": 2, "before": "可是", "from": "CPU", "to": "CPO", "after": "也不是說", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1839.78, "pos": 0, "before": "", "from": "這種", "to": "它的那個應用", "after": "層面可能", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽「它的那個應用」，對照聽寫明確顯示此處為「它的那個應用層面」。"}
 {"start": 1844.68, "pos": 6, "before": "不要講說", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1866.74, "pos": 9, "before": "就是目前", "from": "33663", "to": "3363", "after": ",", "source": "git:a4277a0"}
 {"start": 1868.76, "pos": 4, "before": "也就是上", "from": "泉", "to": "詮", "after": "的上游，", "source": "git:a4277a0"}
@@ -21,10 +33,14 @@
 {"start": 1897.62, "pos": 3, "before": "然後跟", "from": "CPU", "to": "CPO", "after": "的這個，", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1928.68, "pos": 4, "before": "想問主委", "from": "每", "to": "美", "after": "股各股估", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2259.79, "pos": 2, "before": "請問", "from": "DeepSick", "to": "DeepSeek", "after": "他是用自", "source": "git:a4277a0"}
+{"start": 2320.31, "pos": 4, "before": "你知道這", "from": "個", "to": "份論文", "after": "如果是假", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「這份論文」，上下文討論論文真偽，語意明確。"}
 {"start": 2327.97, "pos": 2, "before": "或是", "from": "Invidia", "to": "NVIDIA", "after": ",", "source": "git:a4277a0"}
+{"start": 2430.53, "pos": 0, "before": "", "from": "比", "to": "流量", "after": "密碼測試", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「比」為「流」的誤聽，漏掉了「流量」一詞；對照聽寫明確標出「463流量密碼測試」。"}
 {"start": 2443.67, "pos": 2, "before": "如果", "from": "愛", "to": "癌", "after": "大喜歡膽", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2451.55, "pos": 6, "before": "有機會跟", "from": "愛", "to": "癌", "after": "大在一起", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2457.17, "pos": 5, "before": "或者想約", "from": "愛", "to": "癌", "after": "大一起去", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2496.01, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大請問古", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2679.74, "pos": 3, "before": "我搞不", "from": "得", "to": "定", "after": "讓他打我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原句修正但to有誤"}
+{"start": 2679.74, "pos": 6, "before": "不定讓他", "from": "", "to": "自己", "after": "打我自己", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原句修正但to有誤"}
 {"start": 2880.48, "pos": 5, "before": "為他有聽", "from": "海", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2884.26, "pos": 2, "before": "感謝", "from": "海", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}

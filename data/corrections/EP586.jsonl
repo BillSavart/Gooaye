@@ -1,17 +1,24 @@
 {"start": 40.86, "pos": 23, "before": "的連結，", "from": "nordvpn.com.gooay1", "to": "nordvpn.com/gooaye", "after": "，或在結", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1，或→gooaye，或"}
 {"start": 40.86, "pos": 54, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 49.04, "pos": 7, "before": "家方案，", "from": "想", "to": "獎", "after": "加贈4個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「獎加贈」，指購買獨家方案獎勵加贈"}
 {"start": 133.44, "pos": 28, "before": "然變聰明", "from": "瞭", "to": "了", "after": "，你的成", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 294.6, "pos": 0, "before": "", "from": "情愫", "to": "形塑", "after": "跟改造你", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「情愫」為聽錯，對照聽寫與上下文語意均指向「形塑」（形塑跟改造你的小朋友）。"}
 {"start": 300.52, "pos": 30, "before": "開了一個", "from": "蕭南", "to": "肖楠", "after": "資本的創", "source": "llm:qwen/qwen3.8-27b", "note": "蕭南資本→肖楠資本 (company)"}
 {"start": 390.89, "pos": 3, "before": "把這個", "from": "AVM", "to": "AUM", "after": "做到更大", "source": "git:a4277a0"}
 {"start": 390.89, "pos": 13, "before": "大，所以", "from": "AVM", "to": "AUM", "after": "就是說A", "source": "git:a4277a0"}
 {"start": 472.07, "pos": 11, "before": "們的這個", "from": "顧問", "to": "股", "after": "", "source": "git:a4277a0"}
 {"start": 473.67, "pos": 0, "before": "", "from": "不動", "to": "東", "after": "是有機會", "source": "git:a4277a0"}
 {"start": 684.74, "pos": 6, "before": "那種垂直", "from": "緊繃", "to": "井噴", "after": "的，然後", "source": "git:a4277a0"}
+{"start": 769.54, "pos": 8, "before": "得那時候", "from": "看", "to": "有看到", "after": "，我忘記", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「有看到」「他就」「就說他」，現行逐字稿漏詞。"}
+{"start": 769.54, "pos": 21, "before": "個，反正", "from": "拍", "to": "他就拍了", "after": "一個短片", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「有看到」「他就」「就說他」，現行逐字稿漏詞。"}
+{"start": 769.54, "pos": 29, "before": "一個短片", "from": "的時候", "to": "就說他", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「有看到」「他就」「就說他」，現行逐字稿漏詞。"}
 {"start": 935.4, "pos": 5, "before": "較大隻的", "from": "表弟", "to": "標的", "after": "，像De", "source": "git:a4277a0"}
 {"start": 948.42, "pos": 2, "before": "這些", "from": "拐鼓腰鼓", "to": "怪股妖股", "after": "的人，因", "source": "git:a4277a0"}
 {"start": 950.62, "pos": 0, "before": "", "from": "拐鼓腰鼓", "to": "怪股妖股", "after": "真的太多", "source": "git:a4277a0"}
+{"start": 1037.98, "pos": 11, "before": "蠻多消息", "from": "發生", "to": "飛來飛去", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「消息飛來飛去」，語音清晰且符合口語慣用說法；現行逐字稿「消息發生」明顯聽錯。"}
 {"start": 1039.9, "pos": 22, "before": "昨天魏哲", "from": "嘉", "to": "家", "after": "是有去證", "source": "git:a4277a0"}
 {"start": 1095.78, "pos": 23, "before": "能會去看", "from": "information", "to": "The Information", "after": "嘛，他們", "source": "git:a4277a0"}
+{"start": 1260.7, "pos": 11, "before": "，就算，", "from": "然後就要", "to": "就像", "after": "說台灣有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「就像說」，語音相近且文意更通順：「你願意來投資的，就算，就像說台灣有五個Foundries」。"}
 {"start": 1271.1, "pos": 3, "before": "聯電，", "from": "利", "to": "力", "after": "積電", "source": "qwen:qwen/qwen3.8-27b", "note": "利積電→力積電"}
 {"start": 1359.24, "pos": 2, "before": "這些", "from": "Fabulous", "to": "Fabless", "after": "，你們可", "source": "git:a4277a0"}
 {"start": 1492.15, "pos": 24, "before": "的是很鐵", "from": "穿", "to": "川", "after": "的，就會", "source": "git:a4277a0"}
@@ -22,7 +29,9 @@
 {"start": 1641.73, "pos": 4, "before": "我也丟給", "from": "Recently", "to": "reasoning", "after": "去做，那", "source": "git:a4277a0"}
 {"start": 1662.15, "pos": 0, "before": "", "from": "Joyce", "to": "舉例", "after": "說你要在", "source": "git:a4277a0"}
 {"start": 1662.15, "pos": 33, "before": "支用那個", "from": "搭類", "to": "DALL-E", "after": "的話", "source": "git:a4277a0"}
+{"start": 1662.15, "pos": 29, "before": "圖，他去", "from": "支", "to": "使", "after": "用那個D", "source": "dual_asr:breeze25+qwen4+pass2", "note": "支用應為使用非自用"}
 {"start": 1666.71, "pos": 22, "before": "支用這個", "from": "搭類", "to": "DALL-E", "after": "嘛，所以", "source": "git:a4277a0"}
+{"start": 1666.71, "pos": 18, "before": "話他就去", "from": "支", "to": "使", "after": "用這個D", "source": "dual_asr:breeze25+qwen4+pass2", "note": "支用應為使用非自用"}
 {"start": 1742.69, "pos": 12, "before": "經由一些", "from": "Fintune", "to": "Fine-tune", "after": "或是說調", "source": "git:a4277a0"}
 {"start": 1809.12, "pos": 0, "before": "", "from": "Cloudfare", "to": "Cloudflare", "after": "的時候有", "source": "git:a4277a0"}
 {"start": 1876.26, "pos": 0, "before": "", "from": "Anapurna", "to": "Annapurna", "after": "", "source": "git:a4277a0"}
@@ -40,12 +49,15 @@
 {"start": 2028.55, "pos": 3, "before": "那開槓", "from": "杆", "to": "桿", "after": "也可以", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2029.33, "pos": 4, "before": "可是開槓", "from": "杆", "to": "桿", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2116.71, "pos": 0, "before": "", "from": "Aida", "to": "癌大", "after": " 你對M", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
+{"start": 2220.77, "pos": 4, "before": "那如果有", "from": "在", "to": "朝一日", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「朝一日」，且語意通順"}
 {"start": 2358.85, "pos": 3, "before": "也祝福", "from": "來", "to": "癌", "after": "大家平平", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2389.91, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2390.39, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2392.93, "pos": 5, "before": "且最近轉", "from": "型", "to": "移", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為乳癌病情變化，「轉移」才是正確用法；對照聽寫亦為「轉移」。"}
 {"start": 2458.25, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大沒有解", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2484.97, "pos": 10, "before": "槓桿去丟", "from": "臺紙", "to": "台指", "after": "呢", "source": "qwen:qwen/qwen3.8-27b", "note": "臺紙→台指"}
 {"start": 2623.37, "pos": 2, "before": "在網", "from": "絡", "to": "路", "after": "上或者說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2630.15, "pos": 1, "before": "實", "from": "物", "to": "務", "after": "的作戰使", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「實物」為同音誤聽，語意上應為「實務」（practical），對照聽寫亦標註為「實務」。"}
 {"start": 2697.07, "pos": 3, "before": "零槓丟", "from": "臺子", "to": "台指", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2699.65, "pos": 0, "before": "", "from": "臺子旗", "to": "台指期", "after": "的部位", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 2782.09, "pos": 4, "before": "台中泰勒", "from": "斯", "to": "絲", "after": "", "source": "git:a4277a0"}

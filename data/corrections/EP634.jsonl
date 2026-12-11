@@ -1,7 +1,9 @@
 {"start": 408.54, "pos": 10, "before": "在叫我打", "from": "A-SOUL吧", "to": "Astro Bot", "after": "的時候，", "source": "git:d43172a"}
 {"start": 414.68, "pos": 9, "before": "天叫我玩", "from": "A-SOUL", "to": "Astro Bot", "after": "的關卡一", "source": "git:d43172a"}
+{"start": 414.68, "pos": 2, "before": "因為", "from": "媽", "to": "", "after": "你整天叫", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「媽你」應為「你」，Breeze-ASR一致為「因為你整天叫我玩一樣的關卡」，無「媽」字。"}
 {"start": 743.68, "pos": 11, "before": "的設備跟", "from": "產物", "to": "廠務", "after": "，", "source": "git:d43172a"}
 {"start": 748.16, "pos": 8, "before": "擇去把它", "from": "解", "to": "減", "after": "碼掉，", "source": "git:d43172a"}
+{"start": 955.24, "pos": 11, "before": "以在持平", "from": "", "to": "以", "after": "上，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「以」，對照聽寫為「持平以上」。"}
 {"start": 1039.0, "pos": 11, "before": "是有它的", "from": "Tranium", "to": "Trainium", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium,→Trainium,; Tranium→Trainium"}
 {"start": 1041.2, "pos": 1, "before": "那", "from": "Tranium", "to": "Trainium", "after": "的佔比也", "source": "qwen:qwen/qwen3.8-27b", "note": "Tranium→Trainium"}
 {"start": 1142.91, "pos": 9, "before": "像是這個", "from": "Luminton的MIMS", "to": "Lumentum的MEMS", "after": "的解方，", "source": "git:d43172a"}
@@ -27,6 +29,7 @@
 {"start": 2297.49, "pos": 1, "before": "那", "from": "GI9", "to": "G.I. Joe", "after": "近期我不", "source": "git:d43172a"}
 {"start": 2301.61, "pos": 11, "before": "一些新的", "from": "GI9", "to": "G.I. Joe", "after": ",", "source": "git:d43172a"}
 {"start": 2305.15, "pos": 2, "before": "可是", "from": "GI9", "to": "G.I. Joe", "after": "真的帶給", "source": "git:d43172a"}
+{"start": 2330.06, "pos": 1, "before": "你", "from": "那麼", "to": "有沒有", "after": "頭緒，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「你那麼頭緒」語意不通；對照聽寫為「你有沒有頭緒」，配合前後文（機構疑惑近期捐款為何變多）語意完全吻合。"}
 {"start": 2363.8, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2393.1, "pos": 2, "before": "也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2531.24, "pos": 2, "before": "那孟", "from": "宮", "to": "恭", "after": "大大你好", "source": "qwen:qwen/qwen3.8-27b", "note": "孟宮→孟恭"}
@@ -42,3 +45,4 @@
 {"start": 2864.18, "pos": 18, "before": "盜版他的", "from": "綿", "to": "眠", "after": "豆腐，", "source": "git:d43172a"}
 {"start": 2899.22, "pos": 8, "before": "像放那個", "from": "ricardo malos", "to": "Ricardo Milos", "after": ",", "source": "git:d43172a"}
 {"start": 2924.02, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大孟恭，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2973.18, "pos": 0, "before": "", "from": "你", "to": "那媽的", "after": "真的受不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「那媽的」髒話，現行逐字稿漏聽；依規則不刪改髒話。"}

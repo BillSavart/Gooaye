@@ -1,5 +1,7 @@
 {"start": 538.44, "pos": 2, "before": "就是", "from": "拇指", "to": "母子", "after": "線什麼三", "source": "llm:qwen/qwen3.8-27b", "note": "拇指線→母子線 (term)"}
 {"start": 742.48, "pos": 12, "before": "代工廠的", "from": "駕", "to": "稼", "after": "動率來講", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
+{"start": 745.58, "pos": 12, "before": "較偏向正", "from": "常", "to": "向的訊號", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「正向的訊號」，且語意上「偏向正向的訊號」比「偏向正常」更合理"}
+{"start": 747.8, "pos": 17, "before": "對於這些", "from": "format", "to": "front-end", "after": " mod", "source": "dual_asr:breeze25+qwen4+pass2", "note": "format→front-end術語修正"}
 {"start": 759.22, "pos": 12, "before": "65就是", "from": "茂", "to": "貿", "after": "聯，", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 761.9, "pos": 0, "before": "", "from": "茂", "to": "貿", "after": "聯其實那", "source": "qwen:qwen/qwen3.8-27b", "note": "茂聯→貿聯"}
 {"start": 1276.31, "pos": 4, "before": "然後以及", "from": "加", "to": "稼", "after": "動量，", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動"}
@@ -17,5 +19,6 @@
 {"start": 2197.67, "pos": 4, "before": "這邊祝福", "from": "艾", "to": "癌", "after": "大一家人", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2386.82, "pos": 0, "before": "", "from": "矮", "to": "癌", "after": "大無安，", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
 {"start": 2398.9, "pos": 13, "before": "會不會害", "from": "矮", "to": "癌", "after": "大被取消", "source": "qwen:qwen/qwen3.8-27b", "note": "矮大→癌大"}
+{"start": 2762.49, "pos": 0, "before": "", "from": "在這次來的", "to": "來得", "after": "舒服一點", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「來得舒服一點」，承接前句「會比去追動能突破什麼」，語意完整。現行逐字稿「在這次來的」明顯誤聽。"}
 {"start": 2939.04, "pos": 11, "before": "次寫錯了", "from": "古埃", "to": "股癌", "after": "的古字，", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
 {"start": 2946.94, "pos": 2, "before": "他是", "from": "古埃", "to": "股癌", "after": "你的忠實", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}

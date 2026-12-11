@@ -1,6 +1,10 @@
+{"start": 75.06, "pos": 4, "before": "國外聽眾", "from": "想", "to": "享", "after": "低至五二", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「想」→「享」（享低至）；「吃不完鐵芙蓉」→「是不含鐵氟龍」（Teflon），對照聽寫與產品內容均可確認。"}
+{"start": 75.06, "pos": 41, "before": "折優惠，", "from": "吃不完鐵芙蓉", "to": "是不含鐵氟龍", "after": "等有害物", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「想」→「享」（享低至）；「吃不完鐵芙蓉」→「是不含鐵氟龍」（Teflon），對照聽寫與產品內容均可確認。"}
 {"start": 123.22, "pos": 15, "before": "的臺積跟", "from": "臺子旗", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 123.22, "pos": 12, "before": "抱著你的", "from": "臺", "to": "台", "after": "積跟台指", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 206.14, "pos": 4, "before": "我想說是", "from": "撒笑", "to": "三小", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「撒笑」為台語髒話「三小」（什麼）的誤聽，對照聽寫「殺小」亦指向同一詞。"}
 {"start": 246.18, "pos": 9, "before": "tel叫", "from": "Shot", "to": "SHA", "after": ",", "source": "git:bc19257"}
+{"start": 246.18, "pos": 9, "before": "tel叫", "from": "SHA,", "to": "Shah，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 shah，後文 SHA 亦應連動修正"}
 {"start": 247.22, "pos": 3, "before": "那這個", "from": "Shot", "to": "SHA", "after": " Hot", "source": "git:bc19257"}
 {"start": 248.78, "pos": 9, "before": "的那種小", "from": "泡麵", "to": "胖妹", "after": "就跑去啊", "source": "git:bc19257"}
 {"start": 286.06, "pos": 6, "before": "上買一堆", "from": "臺", "to": "台", "after": "積，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -18,12 +22,15 @@
 {"start": 1312.01, "pos": 6, "before": "全職股跟", "from": "臺子企", "to": "台指期", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子企→台指期"}
 {"start": 1312.01, "pos": 2, "before": "持有", "from": "全職", "to": "權值", "after": "股跟台指", "source": "qwen:qwen/qwen3.8-27b", "note": "全職→權值; 臺子企→台指期"}
 {"start": 1451.39, "pos": 6, "before": "然說像是", "from": "NVR", "to": "NVIDIA", "after": ",", "source": "git:bc19257"}
+{"start": 1490.65, "pos": 2, "before": "我會", "from": "平常", "to": "偏向", "after": "這樣子，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「平常」與上下文語意不符，對照聽寫確認原音為「偏向」"}
 {"start": 1628.72, "pos": 4, "before": "一些這個", "from": "SAKET", "to": "Socket", "after": "的公司，", "source": "git:bc19257"}
 {"start": 1695.18, "pos": 19, "before": "一個這種", "from": "不靈", "to": "布林", "after": "軌道的感", "source": "git:bc19257"}
 {"start": 1903.1, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大會覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1903.96, "pos": 5, "before": "以上還請", "from": "愛", "to": "癌", "after": "大開示，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1906.74, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大全家身", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2192.22, "pos": 1, "before": "特", "from": "殊的", "to": "別", "after": "是，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同音異字：口語語意為「特別是」而非「特殊的是」，對照聽寫亦為「特別是」。"}
 {"start": 2225.58, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號流浪兔", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2244.94, "pos": 3, "before": "那去跟", "from": "眾", "to": "收容", "after": "所溝通一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「眾所」為「收容所」的誤聽，上下文談論棄養寵物，應為與收容所溝通。"}
 {"start": 2722.74, "pos": 6, "before": "去吃什麼", "from": "便便你", "to": "Pelmeni", "after": "，", "source": "git:bc19257"}
 {"start": 2757.5, "pos": 3, "before": "想請問", "from": "來", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2806.49, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}

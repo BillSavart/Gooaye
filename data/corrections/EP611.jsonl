@@ -6,10 +6,17 @@
 {"start": 166.96, "pos": 14, "before": "只是透過", "from": "里程", "to": "毅誠", "after": "的角度，", "source": "git:d43172a"}
 {"start": 166.96, "pos": 136, "before": "真的像是", "from": "和也", "to": "何A", "after": "或者說張", "source": "git:d43172a"}
 {"start": 166.96, "pos": 142, "before": "或者說張", "from": "嘉", "to": "家", "after": "倫講的，", "source": "git:d43172a"}
+{"start": 316.74, "pos": 38, "before": "所以呢，", "from": "就為", "to": "所以我也", "after": "給我老婆", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「為」應為「也」，且漏聽「所以」；對照聽寫確認原音為「所以我也給我老婆一個抒發的空間」"}
+{"start": 316.74, "pos": 91, "before": "聊一下，", "from": "然後", "to": "他", "after": "立場的話", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「他」；上下文指臺通兄弟，對照聽寫確認有「他」"}
+{"start": 316.74, "pos": 236, "before": "知道要去", "from": "解釋這件事", "to": "講這個啦", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「去解釋這件事」應為「去講這個啦」，對照聽寫一致"}
+{"start": 347.76, "pos": 199, "before": "代，不要", "from": "說講，然後", "to": "講得好像", "after": "說我都沒", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「得好像」；對照聽寫確認原音為「不要講得好像說我都沒有交代」"}
+{"start": 625.82, "pos": 56, "before": "要來進入", "from": "上", "to": "市場", "after": "話題，那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為股市討論，「市場話題」才是正確語意；對照聽寫一致。"}
+{"start": 625.82, "pos": 163, "before": "歡的一個", "from": "沙發", "to": "殺法", "after": "，然後在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論大黑K的下跌走勢，「殺法」才是正確用語；對照聽寫一致。"}
 {"start": 657.82, "pos": 127, "before": "就是當然", "from": "回答", "to": "輝達", "after": "財報開怎", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 750.89, "pos": 151, "before": "大家聊到", "from": "萬", "to": "旺", "after": "宏啊，他", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
 {"start": 750.89, "pos": 186, "before": "界就剩下", "from": "萬", "to": "旺", "after": "宏會做M", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
 {"start": 780.89, "pos": 116, "before": "的就剩下", "from": "萬", "to": "旺", "after": "宏可以去", "source": "qwen:qwen/qwen3.8-27b", "note": "萬宏→旺宏"}
+{"start": 941.18, "pos": 36, "before": "相關的標", "from": "底", "to": "的", "after": "的話呢，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「標底」為誤聽，正確詞彙為「標的」（投資標的）。"}
 {"start": 1073.52, "pos": 6, "before": "就講到說", "from": "Trenium", "to": "Trainium", "after": " Fre", "source": "qwen:qwen/qwen3.8-27b", "note": "Trenium→Trainium"}
 {"start": 1077.86, "pos": 7, "before": "微講一下", "from": "Trenium", "to": "Trainium", "after": "應該會有", "source": "qwen:qwen/qwen3.8-27b", "note": "Trenium→Trainium"}
 {"start": 1083.74, "pos": 19, "before": "本是按照", "from": "Enthropic", "to": "Anthropic", "after": "的一個需", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
@@ -33,6 +40,7 @@
 {"start": 1458.22, "pos": 2, "before": "像是", "from": "帽簾", "to": "貿聯", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "帽簾→貿聯"}
 {"start": 1459.92, "pos": 3, "before": "或者說", "from": "鍵側", "to": "健策", "after": "啊這些，", "source": "qwen:qwen/qwen3.8-27b", "note": "鍵側→健策"}
 {"start": 1463.76, "pos": 3, "before": "我都說", "from": "臺光店", "to": "台光電", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺光店→台光電"}
+{"start": 1463.76, "pos": 0, "before": "", "from": "我都", "to": "或是", "after": "說台光電", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前後文列舉個股（貿聯、健策→台光電→台燿），對照聽寫亦為「或是說臺光電」，現行逐字稿「我都說」明顯誤聽。"}
 {"start": 1464.42, "pos": 5, "before": "者說什麼", "from": "臺藥", "to": "台燿", "after": "啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "臺藥→台燿"}
 {"start": 1467.14, "pos": 3, "before": "甚至是", "from": "微銀", "to": "緯穎", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "微銀→緯穎"}
 {"start": 1594.18, "pos": 2, "before": "雖然", "from": "海", "to": "癌", "after": "大說過有", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
@@ -56,6 +64,7 @@
 {"start": 2568.61, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2585.39, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大祝你生", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2587.27, "pos": 1, "before": "請", "from": "愛", "to": "癌", "after": "大會把質", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2650.29, "pos": 11, "before": "恭幫我用", "from": "Lulumi", "to": "Noah", "after": "的語音包", "source": "dual_asr:breeze25+qwen4+pass2", "note": "兩份ASR均無法辨識此名稱，對照聽寫為Noah（常見TTS語音包品牌），Whisper可能因不熟悉而誤轉為Lulumi。"}
 {"start": 2712.21, "pos": 4, "before": "0050", "from": "每", "to": "美", "after": "股民營出", "source": "qwen:qwen/qwen3.8-27b", "note": "每股→美股"}
 {"start": 2712.21, "pos": 6, "before": "50美股", "from": "民營", "to": "迷因", "after": "出清，", "source": "llm:qwen/qwen3.8-27b", "note": "民營→迷因 (term)"}
 {"start": 2778.63, "pos": 0, "before": "", "from": "吉時辛勒", "to": "其實心累", "after": "啊，", "source": "llm:qwen/qwen3.8-27b", "note": "吉時辛勒→其實心累 (term)"}

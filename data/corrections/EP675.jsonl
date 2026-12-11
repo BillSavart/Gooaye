@@ -1,3 +1,6 @@
+{"start": 113.96, "pos": 2, "before": "那隻", "from": "當", "to": "是當然", "after": "有些是自", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字「是」「在去牽線」"}
+{"start": 113.96, "pos": 13, "before": "己的股東", "from": "", "to": "在去牽線", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字「是」「在去牽線」"}
+{"start": 247.94, "pos": 3, "before": "那我們", "from": "後面", "to": "會不會", "after": "再往更高", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那我們會不會再往」，現行逐字稿漏聽了「會不」二字，語意上「會不會再往更高的數字去邁進」也與前後文更通順。"}
 {"start": 652.15, "pos": 3, "before": "再來在", "from": "細菌源", "to": "矽晶圓", "after": "也不錯，", "source": "git:d43172a"}
 {"start": 653.43, "pos": 0, "before": "", "from": "細菌源", "to": "矽晶圓", "after": "是我本來", "source": "git:d43172a"}
 {"start": 683.36, "pos": 5, "before": "來像是世", "from": "行", "to": "芯", "after": "，或是一", "source": "git:d43172a"}
@@ -5,6 +8,7 @@
 {"start": 736.32, "pos": 5, "before": "至最近的", "from": "波線部", "to": "玻纖布", "after": "又再一次", "source": "git:d43172a"}
 {"start": 818.86, "pos": 2, "before": "他的", "from": "經營", "to": "晶圓", "after": "代工廠的", "source": "git:d43172a"}
 {"start": 968.86, "pos": 16, "before": "c有一些", "from": "旅店", "to": "鋁電", "after": "，", "source": "git:d43172a"}
+{"start": 1098.93, "pos": 18, "before": "那種恐怖", "from": "品", "to": "平衡", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「恐怖品」為誤聽，對照聽寫與語意均指向「恐怖平衡」（balance of terror），為常見產業術語。"}
 {"start": 1140.47, "pos": 2, "before": "一些", "from": "公立原", "to": "功率元", "after": "件它的交", "source": "git:d43172a"}
 {"start": 1162.13, "pos": 7, "before": "是代表說", "from": "公立原", "to": "功率元", "after": "件不好，", "source": "git:d43172a"}
 {"start": 1174.25, "pos": 0, "before": "", "from": "公立原", "to": "功率元", "after": "件就是另", "source": "git:d43172a"}
@@ -12,18 +16,25 @@
 {"start": 1181.93, "pos": 10, "before": "較於被動", "from": "原", "to": "元", "after": "件，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 1186.19, "pos": 4, "before": "因為被動", "from": "原", "to": "元", "after": "件，", "source": "qwen:qwen/qwen3.8-27b", "note": "被動原件→被動元件"}
 {"start": 1190.45, "pos": 0, "before": "", "from": "公立原", "to": "功率元", "after": "件比較像", "source": "git:d43172a"}
+{"start": 1278.89, "pos": 0, "before": "", "from": "", "to": "就欸這次不一樣，這次可能是一個超級大的需求所驅動的，所以一樣的道理，就是我們現在要去看功率元件。那", "after": "雖然就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽了從「就欸這次不一樣」到「去看功率元件」的整段語句，對照聽寫與前後文可確認原音。"}
+{"start": 1278.89, "pos": 58, "before": "去講一個", "from": "", "to": "那種 ", "after": "no b", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏聽了從「就欸這次不一樣」到「去看功率元件」的整段語句，對照聽寫與前後文可確認原音。"}
 {"start": 1666.03, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號網球場", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1680.87, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "一切平安", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 1909.78, "pos": 3, "before": "最後祝", "from": "夢工", "to": "孟恭", "after": "一家跟聽", "source": "qwen:qwen/qwen3.8-27b", "note": "夢工→孟恭"}
+{"start": 2326.94, "pos": 4, "before": "那他就被", "from": "e-tech", "to": "ETAG", "after": "給取代掉", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談高速公路收費員被電子收费系統取代，ETAG（遠通電收）才是正確標的；「e-tech」為明顯誤聽。"}
+{"start": 2392.38, "pos": 0, "before": "", "from": "其他", "to": "現在", "after": "玩遊戲如", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「其他」為誤聽，對照聽寫明確為「現在」，語意為出社會後只剩假日打遊戲、現在玩遊戲沒朋友就不想開。"}
 {"start": 2571.22, "pos": 12, "before": "率就證明", "from": "瞭", "to": "了", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2617.13, "pos": 0, "before": "", "from": "懵公", "to": "孟恭", "after": "老公無安", "source": "qwen:qwen/qwen3.8-27b", "note": "懵公→孟恭"}
 {"start": 2619.13, "pos": 10, "before": "喜歡叫你", "from": "懵公", "to": "孟恭", "after": "chic", "source": "qwen:qwen/qwen3.8-27b", "note": "懵公→孟恭"}
 {"start": 2631.45, "pos": 6, "before": "外想請教", "from": "懵公", "to": "孟恭", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "懵公→孟恭"}
 {"start": 2657.77, "pos": 4, "before": "在不管是", "from": "Corpus", "to": "CoWoS", "after": ",", "source": "git:d43172a"}
 {"start": 2659.83, "pos": 4, "before": "英特爾的", "from": "e-mail", "to": " EMIB", "after": "相關啊，", "source": "git:d43172a"}
+{"start": 2708.19, "pos": 10, "before": "ger,", "from": "", "to": " 因為Chigger是那個Chinese,", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句去除換行"}
 {"start": 2732.31, "pos": 8, "before": "我太太是", "from": "莫德", "to": "摩爾多", "after": "瓦爾人嘛", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
 {"start": 2737.79, "pos": 5, "before": "總之他是", "from": "莫德", "to": "摩爾多", "after": "瓦爾裔，", "source": "qwen:qwen/qwen3.8-27b", "note": "莫德→摩爾多"}
+{"start": 2744.91, "pos": 6, "before": "就會加上", "from": "Chigga", "to": "Chica", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講西班牙語/俄文戀愛稱謂，chica（女孩）才是正確詞彙；Breeze 聽寫為 chika，亦指向 chica。Chigga 為明顯誤聽。"}
 {"start": 2774.21, "pos": 5, "before": "問孟恭對", "from": "Owen", "to": "ON", "after": ",", "source": "git:d43172a"}
 {"start": 2793.21, "pos": 3, "before": "像那個", "from": "Crosstrike", "to": "CrowdStrike", "after": ",", "source": "git:d43172a"}
 {"start": 2856.45, "pos": 14, "before": "加明年的", "from": "High Rocks", "to": "HYROX", "after": ",", "source": "git:d43172a"}
+{"start": 2947.46, "pos": 2, "before": "嗨大", "from": "人你", "to": "家", "after": "好，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze 聽寫為「嗨大家好」，上下文是唸聽眾留言的開場問候，「嗨大家好」更合理。"}
 {"start": 2982.96, "pos": 2, "before": "也祝", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

@@ -6,8 +6,11 @@
 {"start": 218.18, "pos": 5, "before": "的作者是", "from": "Václav Smyr", "to": "Vaclav Smil", "after": "", "source": "review", "note": "tier1a: author Vaclav Smil"}
 {"start": 335.18, "pos": 18, "before": "子才有報", "from": "道", "to": "導", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 606.54, "pos": 11, "before": "ngs ", "from": "Code", "to": "Call", "after": "的Gui", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
+{"start": 1160.74, "pos": 3, "before": "那直接", "from": "這樣的", "to": "先講", "after": "結論", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「這樣的結論」語意不通，對照聽寫為「先講結論」，符合口語邏輯。"}
 {"start": 1163.0, "pos": 9, "before": "些你在報", "from": "道", "to": "導", "after": "上看到的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1227.0, "pos": 9, "before": "國家安全", "from": "治", "to": "資", "after": "安的問題", "source": "qwen:qwen/qwen3.8-27b", "note": "治安→資安"}
+{"start": 1240.52, "pos": 1, "before": "那", "from": "下", "to": "現在", "after": "中國就是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「下」漏聽「現」字；「暴富」應為「報復」（同音錯字）。對照聽寫可確認。"}
+{"start": 1240.52, "pos": 9, "before": "就是一個", "from": "暴富", "to": "報復", "after": "的行為而", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「下」漏聽「現」字；「暴富」應為「報復」（同音錯字）。對照聽寫可確認。"}
 {"start": 1269.76, "pos": 10, "before": "幅的去報", "from": "道", "to": "導", "after": "說", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1357.51, "pos": 10, "before": "鎖中國的", "from": "自立", "to": "記憶", "after": "體廠", "source": "git:bc19257"}
 {"start": 1750.02, "pos": 6, "before": "我會提到", "from": "揮打", "to": "輝達", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "到揮打→到輝達"}
@@ -28,6 +31,7 @@
 {"start": 2455.69, "pos": 4, "before": "你吃一口", "from": "小", "to": "洨", "after": "", "source": "git:bc19257"}
 {"start": 2470.78, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大有搶到", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2640.26, "pos": 4, "before": "第一次是", "from": "挨", "to": "癌", "after": "大檢討自", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2751.24, "pos": 0, "before": "", "from": "泛", "to": "範文範", "after": "文的ID", "source": "dual_asr:breeze25+qwen4+pass2", "note": "品牌名修正不跨段"}
 {"start": 2784.58, "pos": 2, "before": "存貨", "from": "駕", "to": "稼", "after": "動率", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 2805.16, "pos": 6, "before": "個在講說", "from": "偽", "to": "緯", "after": "創跟偽營", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2805.16, "pos": 9, "before": "說緯創跟", "from": "偽營", "to": "緯穎", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創; 偽營→緯穎"}

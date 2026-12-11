@@ -7,13 +7,17 @@
 {"start": 101.26, "pos": 14, "before": "購買輸入", "from": "國外", "to": "股癌", "after": "專屬的折", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 101.26, "pos": 6, "before": "起到森歐", "from": "里昂", "to": "黎漾", "after": "官網購買", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 472.16, "pos": 9, "before": " to ", "from": "Eisen", "to": "Iceland", "after": "", "source": "git:bc19257"}
+{"start": 567.31, "pos": 2, "before": "它是", "from": "一", "to": "有點那", "after": "種斜斜的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「有點那種」，現行逐字稿漏聽。"}
+{"start": 621.93, "pos": 0, "before": "", "from": "", "to": "所以我就不得已只好取消掉後面所有東西然後換成跑去", "after": "看動物跟", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句單行輸出"}
 {"start": 723.25, "pos": 0, "before": "", "from": "撲", "to": "波", "after": "克夏海瑟", "source": "git:bc19257"}
 {"start": 782.39, "pos": 5, "before": "寫自己的", "from": "副文", "to": "訃聞", "after": "", "source": "git:bc19257"}
 {"start": 785.79, "pos": 3, "before": "你先寫", "from": "副文", "to": "訃聞", "after": "", "source": "git:bc19257"}
 {"start": 927.35, "pos": 3, "before": "你沒有", "from": "滴滴", "to": "DD", "after": "嗎", "source": "git:bc19257"}
+{"start": 1107.08, "pos": 11, "before": "降低傷害", "from": "", "to": "砍掉", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "去換行補回漏詞"}
 {"start": 1118.42, "pos": 7, "before": "現在的網", "from": "絡", "to": "路", "after": "世界裡面", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1137.1, "pos": 7, "before": "能過去的", "from": "幾對", "to": "擠兌", "after": "", "source": "git:bc19257"}
 {"start": 1142.44, "pos": 6, "before": "個人在網", "from": "絡", "to": "路", "after": "上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1225.64, "pos": 4, "before": "我相信有", "from": "時候", "to": "朝一日", "after": "它會發生", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有朝一日」，與上下文語意（去美元化論述終究會實現）一致；「有時候」明顯為誤聽。"}
 {"start": 1300.38, "pos": 0, "before": "", "from": "失職", "to": "實質", "after": "利率已經", "source": "git:bc19257"}
 {"start": 1395.26, "pos": 3, "before": "像他拿", "from": "BRD", "to": "BYD", "after": "跟特斯拉", "source": "git:bc19257"}
 {"start": 1397.62, "pos": 2, "before": "因為", "from": "BRD", "to": "BYD", "after": "的出貨", "source": "qwen:qwen/qwen3.8-27b", "note": "BRD→BYD"}

@@ -40,5 +40,6 @@
 {"start": 2724.36, "pos": 7, "before": "的已經是", "from": "偽", "to": "緯", "after": "創", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2725.6, "pos": 2, "before": "因為", "from": "偽", "to": "緯", "after": "創跟輝達", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 2727.84, "pos": 7, "before": "來可能就", "from": "微影", "to": "緯穎", "after": "啦", "source": "qwen:qwen/qwen3.8-27b", "note": "微影→緯穎"}
+{"start": 2793.4, "pos": 0, "before": "", "from": "這種特價", "to": "為什麼特斯拉", "after": "會跌", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前後文為「救救Tesla」「大權值股」，對照聽寫亦為「特斯拉」；「這種特價」明顯是同音誤辨。"}
 {"start": 2794.1, "pos": 0, "before": "", "from": "LavGG", "to": "LoveGG", "after": "現在仍在", "source": "git:bc19257"}
 {"start": 2836.21, "pos": 3, "before": "可以請", "from": "古來", "to": "股癌", "after": "祝福", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}

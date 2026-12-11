@@ -1,6 +1,8 @@
 {"start": 24.78, "pos": 54, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 35.04, "pos": 44, "before": "電腦用、", "from": "拼", "to": "平", "after": "板也可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「拼板」明顯是「平板」（tablet）的誤聽，對照聽寫亦為「平板」。"}
 {"start": 42.12, "pos": 21, "before": "com/", "from": ".gooay1", "to": "gooaye", "after": "，或是急", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1，或→gooaye，或"}
 {"start": 42.12, "pos": 45, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "，點擊專", "source": "qwen:qwen/qwen3.8-27b", "note": ".gooay1→gooaye; .gooay1，→gooaye，; .gooay1，或→gooaye，或; /.gooay1→/gooaye; /.gooay1，→/gooaye，; /.gooay1，或→/gooaye，或; gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 42.12, "pos": 30, "before": "e，或是", "from": "急漲", "to": "結帳", "after": "的時候輸", "source": "dual_asr:breeze25+qwen4+pass2", "note": "業配語境為「結帳時輸入優惠碼」，「急漲」明顯誤聽。"}
 {"start": 132.52, "pos": 34, "before": "歡的一個", "from": "板", "to": "班", "after": "機，之前", "source": "git:bc19257"}
 {"start": 142.12, "pos": 7, "before": "所以這個", "from": "板", "to": "班", "after": "機很方便", "source": "git:bc19257"}
 {"start": 959.78, "pos": 1, "before": "他", "from": "多久", "to": "Dojo", "after": "的相關供", "source": "review", "note": "特斯拉 Dojo 供應鏈同音誤辨"}
@@ -33,6 +35,8 @@
 {"start": 2033.54, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大愛你，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2034.22, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號上次留", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2037.34, "pos": 2, "before": "謝謝", "from": "愛", "to": "癌", "after": "大每次在", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2042.28, "pos": 9, "before": "搞不清楚", "from": "", "to": "狀況", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「狀況」二字，對照聽寫明確包含此句。"}
+{"start": 2044.08, "pos": 0, "before": "", "from": "就像", "to": "差點要變成", "after": "猴子，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行「就像猴子」與對照聽寫「差點要變成猴子」不符，原音應為后者。"}
 {"start": 2044.46, "pos": 4, "before": "因為聽了", "from": "愛", "to": "癌", "after": "大才擺脫", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2067.18, "pos": 1, "before": "做", "from": "愛", "to": "癌", "after": "大健身槓", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2189.73, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大您好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

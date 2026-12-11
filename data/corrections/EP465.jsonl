@@ -1,22 +1,37 @@
 {"start": 34.04, "pos": 8, "before": "及樟腦、", "from": "殘透", "to": "蠶豆", "after": "症、孕婦", "source": "git:bc19257"}
 {"start": 66.04, "pos": 36, "before": "些專門在", "from": "抄", "to": "操 ", "after": "Fund", "source": "git:bc19257"}
+{"start": 96.02, "pos": 135, "before": "的，你是", "from": "公", "to": "工", "after": "控，你是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為非AI半導體族群（車用、工控、矽晶圓、MCU），「公控」應為「工控」（工業控制）。對照聽寫亦標註為「工控」。"}
 {"start": 126.42, "pos": 150, "before": "就是壓到", "from": "揮打", "to": "輝達", "after": "，或者說", "source": "git:bc19257"}
 {"start": 126.42, "pos": 159, "before": "說槓桿的", "from": "揮打", "to": "輝達", "after": "，然後直", "source": "git:bc19257"}
+{"start": 265.09, "pos": 0, "before": "", "from": "這下", "to": "現在", "after": "的股票市", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「現在的」，語意上「現在的股票市場」才通順。"}
 {"start": 435.29, "pos": 1, "before": "信", "from": "華", "to": "驊", "after": "嘛，做B", "source": "git:bc19257"}
 {"start": 435.29, "pos": 5, "before": "驊嘛，做", "from": "BNC", "to": "BMC", "after": "的嘛，3", "source": "git:bc19257"}
 {"start": 435.29, "pos": 15, "before": "3653", "from": "建設", "to": "健策", "after": "，下次做", "source": "git:bc19257"}
 {"start": 439.81, "pos": 8, "before": "3533", "from": "佳", "to": "嘉", "after": "澤，最新", "source": "git:bc19257"}
 {"start": 755.29, "pos": 23, "before": "下一次很", "from": "formal", "to": "FOMO", "after": "的時候，", "source": "git:bc19257"}
 {"start": 813.85, "pos": 0, "before": "", "from": "承受", "to": "成熟", "after": "製程的公", "source": "git:bc19257"}
+{"start": 891.47, "pos": 32, "before": "好奇，所", "from": "以的AIPC", "to": "謂的AI PC", "after": "到底是怎", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「謂」且AIPC分詞"}
+{"start": 962.59, "pos": 0, "before": "", "from": "不然", "to": "包含", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為列舉功能，「包含說逛網頁聽音樂打遊戲」語意通順；「不然」在此語境不合理。"}
 {"start": 1028.67, "pos": 23, "before": "然後跟像", "from": "佳時", "to": "嘉實", "after": "的XQ也", "source": "qwen:qwen/qwen3.8-27b", "note": "佳時→嘉實"}
 {"start": 1034.77, "pos": 7, "before": "早上遇到", "from": "佳時", "to": "嘉實", "after": "掛掉嘛，", "source": "git:bc19257"}
+{"start": 1060.57, "pos": 2, "before": "這個", "from": "ADRENAL", "to": "Adreno", "after": "的顯卡，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Qualcomm Adreno GPU，對照聽寫一致為 Adreno"}
 {"start": 1069.25, "pos": 13, "before": "說AZI", "from": "比", "to": "筆", "after": "電真的蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "比電→筆電"}
+{"start": 1069.25, "pos": 10, "before": "會認為說", "from": "AZI", "to": "這台", "after": "筆電真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "AZI為誤聽，注意用台"}
+{"start": 1069.25, "pos": 23, "before": "，就是說", "from": "XELETE INSIDE", "to": "X Elite Inside", "after": "跟ADR", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Qualcomm Snapdragon X Elite，對照聽寫為 XZ inside（近似），實為 X Elite"}
+{"start": 1069.25, "pos": 38, "before": "ide跟", "from": "ADRENAL", "to": "Adreno", "after": "的一個組", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，Qualcomm Adreno GPU"}
+{"start": 1153.43, "pos": 6, "before": "要原因不", "from": "僅", "to": "是因為", "after": "我裝逼，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不僅」語意不通，對照聽寫為「不是因為」，上下文邏輯為「主要原因不是我裝逼，而是家人共通語言」。"}
 {"start": 1397.51, "pos": 21, "before": "小畫家的", "from": "Code Creator", "to": "Cocreator", "after": "，這個就", "source": "git:bc19257"}
 {"start": 1524.2, "pos": 6, "before": "來就是他", "from": "recode的", "to": "Recall ", "after": "功能，我", "source": "git:bc19257"}
+{"start": 1524.2, "pos": 29, "before": "，我更新", "from": "中", "to": "之後", "after": "也沒有，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「後」，對照聽寫明確為「更新之後也沒有」"}
+{"start": 1550.16, "pos": 22, "before": "樣的一個", "from": "CodePilot", "to": "Copilot", "after": " Plu", "source": "dual_asr:breeze25+qwen4+pass2", "note": "微軟產品名稱為 Copilot Plus PC，現行稿誤拆為 CodePilot。對照聽寫亦確認為 Copilot Plus PC。"}
 {"start": 1640.22, "pos": 4, "before": "我連遊戲", "from": "網", "to": "王", "after": "卡都願意", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
 {"start": 1688.04, "pos": 31, "before": "認為他的", "from": "RAM", "to": "Ramp ", "after": "速度可能", "source": "git:bc19257"}
 {"start": 1699.22, "pos": 3, "before": "高通的", "from": "頭", "to": "投", "after": "片數字也", "source": "git:bc19257"}
 {"start": 1705.62, "pos": 20, "before": "以及可能", "from": "回答", "to": "輝達", "after": "自己的這", "source": "git:bc19257"}
+{"start": 1736.54, "pos": 0, "before": "", "from": "消息被吃掉", "to": "下面一位", "after": "，急診護", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze確認此處為「下面一位」，與前後文讀Q&A格式一致；「消息被吃掉」為幻覺。"}
+{"start": 1766.26, "pos": 28, "before": "前能夠有", "from": "辦法", "to": "八位數", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「畢業前能夠有八位數」，現行逐字稿漏聽了「八位數」。"}
+{"start": 2011.62, "pos": 10, "before": "別人眼中", "from": "撐線", "to": "稱羨", "after": "的人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「撐線」語意不通，對照聽寫為「稱羨」（被他人羡慕），與上下文完全吻合；句尾「你知道」在現行稿漏聽。"}
+{"start": 2011.62, "pos": 14, "before": "稱羨的人", "from": "", "to": "，你知道。", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「撐線」語意不通，對照聽寫為「稱羨」（被他人羡慕），與上下文完全吻合；句尾「你知道」在現行稿漏聽。"}
 {"start": 2102.6, "pos": 1, "before": "中", "from": "興", "to": "芯", "after": "營收超二", "source": "qwen:qwen/qwen3.8-27b", "note": "中興→中芯"}
 {"start": 2102.6, "pos": 28, "before": "職二哥，", "from": "掛", "to": "括", "after": "號比較涼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2102.6, "pos": 36, "before": "涼，偶爾", "from": "臺積掛", "to": "台積括", "after": "號錢多", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -29,6 +44,7 @@
 {"start": 2128.49, "pos": 40, "before": "做不到，", "from": "挨", "to": "癌", "after": "大拜託", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2274.31, "pos": 9, "before": "又是大者", "from": "橫", "to": "恆", "after": "大，大者", "source": "qwen:qwen/qwen3.8-27b", "note": "橫大→恆大"}
 {"start": 2303.56, "pos": 12, "before": "想就是，", "from": "自然", "to": "資安", "after": "你會變得", "source": "git:bc19257"}
+{"start": 2371.22, "pos": 4, "before": "他會大者", "from": "很", "to": "恆", "after": "大，會被", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語應為「大者恆大」，兩份聽寫與上下文均支持此修正。"}
 {"start": 2397.66, "pos": 5, "before": "899，", "from": "挨", "to": "癌", "after": "大好秋可", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2476.32, "pos": 4, "before": "應該是勝", "from": "利", "to": "麗", "after": "", "source": "git:bc19257"}
 {"start": 2477.66, "pos": 1, "before": "勝", "from": "利", "to": "麗", "after": "就是後來", "source": "git:bc19257"}

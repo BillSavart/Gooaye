@@ -1,6 +1,8 @@
 {"start": 72.94, "pos": 24, "before": "投資不在", "from": "骨骸", "to": "股海", "after": "茫茫。", "source": "qwen:qwen/qwen3.8-27b", "note": "骨骸→股癌"}
+{"start": 101.82, "pos": 47, "before": "過，因為", "from": "在打阿居", "to": "再打下去", "after": "的話感覺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "僅修明顯聽錯"}
 {"start": 110.92, "pos": 15, "before": "在屏東大", "from": "五", "to": "武", "after": "營做閃訊", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
 {"start": 118.52, "pos": 10, "before": "開始去大", "from": "五", "to": "武", "after": "營閃訊的", "source": "qwen:qwen/qwen3.8-27b", "note": "五營→武營"}
+{"start": 472.64, "pos": 19, "before": "什麼都要", "from": "匯", "to": "會", "after": "，但是我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「匯」為同音誤聽，語意上「什麼都要會」（什麼都會做）才合理；Breeze 亦辨識為「會」。"}
 {"start": 489.3, "pos": 34, "before": "就是證明", "from": "瞭", "to": "了", "after": "他的耳朵", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 691.8, "pos": 1, "before": "國", "from": "劇", "to": "巨", "after": "的一個對", "source": "qwen:qwen/qwen3.8-27b", "note": "國劇→國巨"}
 {"start": 707.64, "pos": 3, "before": "看一下", "from": "Vshake", "to": "Vishay", "after": "，你看一", "source": "qwen:qwen/qwen3.8-27b", "note": "Vshake→Vishay"}
@@ -14,9 +16,12 @@
 {"start": 1099.94, "pos": 22, "before": "了一下，", "from": "Holfen", "to": "Hawthorne", "after": "那邊的一", "source": "git:d43172a"}
 {"start": 1258.39, "pos": 12, "before": "經知道說", "from": "Neo", "to": "New", "after": " Sta", "source": "llm:qwen/qwen3.8-27b", "note": "Neo Starlink→New Starlink (term)"}
 {"start": 1284.69, "pos": 8, "before": "投資公司", "from": "炎掉", "to": "研調", "after": "，然後他", "source": "qwen:qwen/qwen3.8-27b", "note": "炎掉→研調"}
+{"start": 1305.59, "pos": 5, "before": "的沒有協", "from": "調", "to": "議", "after": "，感覺很", "source": "dual_asr:breeze25+qwen4+pass2", "note": "協調→協議同音錯字"}
 {"start": 1372.37, "pos": 0, "before": "", "from": "彈", "to": "鉭", "after": "電容，因", "source": "qwen:qwen/qwen3.8-27b", "note": "彈電→鉭電"}
 {"start": 1383.03, "pos": 9, "before": "可以取代", "from": "彈", "to": "鉭", "after": "電容，其", "source": "qwen:qwen/qwen3.8-27b", "note": "彈電→鉭電"}
+{"start": 1668.21, "pos": 0, "before": "", "from": "地位利", "to": "第一位", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 1669.65, "pos": 14, "before": "謝謝被動", "from": "員間", "to": "元件", "after": "，讓我更", "source": "qwen:qwen/qwen3.8-27b", "note": "被動員間→被動元件"}
+{"start": 1825.61, "pos": 0, "before": "", "from": "諾亞的一個諾亞的一個諾亞的一個諾亞", "to": "諧音字", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Whisper 幻覺重複「諾亞」，Breeze 還原為「諧音字」，上下文語意吻合。"}
 {"start": 1885.61, "pos": 0, "before": "", "from": "拍豬婆", "to": "排族譜", "after": "，不曉得", "source": "git:d43172a"}
 {"start": 2228.17, "pos": 27, "before": "右，匯入", "from": "FirstTrade", "to": "Firstrade", "after": "，開始我", "source": "qwen:qwen/qwen3.8-27b", "note": "FirstTrade→Firstrade"}
 {"start": 2228.17, "pos": 48, "before": "手的融資", "from": "賬", "to": "帳", "after": "戶，本機", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
@@ -24,10 +29,18 @@
 {"start": 2262.36, "pos": 18, "before": "，到昨天", "from": "賬", "to": "帳", "after": "戶又回到", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2262.36, "pos": 34, "before": "又把這個", "from": "賬", "to": "帳", "after": "戶的融資", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2267.09, "pos": 3, "before": "這幾年", "from": "FirstTrade", "to": "Firstrade", "after": "收到的融", "source": "qwen:qwen/qwen3.8-27b", "note": "FirstTrade→Firstrade"}
+{"start": 2274.11, "pos": 16, "before": "眾當前車", "from": "直撿，白", "to": "之鑑，擺", "after": "在林口的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "成語介詞修正德魯爸信心不足"}
 {"start": 2372.11, "pos": 26, "before": "循環，烏", "from": "鴉", "to": "俄", "after": "戰爭，關", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 2391.02, "pos": 31, "before": "享，你說", "from": "泥雞", "to": "妮姬", "after": "我還可以", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}
 {"start": 2391.02, "pos": 42, "before": "啦，雖然", "from": "泥雞", "to": "妮姬", "after": "可能蠻多", "source": "qwen:qwen/qwen3.8-27b", "note": "泥雞→妮姬"}
 {"start": 2570.96, "pos": 1, "before": "像", "from": "Monjaro", "to": "Mounjaro", "after": "他有一個", "source": "qwen:qwen/qwen3.8-27b", "note": "Monjaro→Mounjaro"}
+{"start": 2597.02, "pos": 34, "before": "係，狀態", "from": "、氣息、服務、", "to": "起起伏伏", "after": "身心跟工", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「氣息、服務」是「起起伏伏」的幻覺誤聽，對照聽寫明確為「起起伏伏」。"}
 {"start": 2617.94, "pos": 18, "before": "康平安，", "from": "PS圖斯莉亞", "to": "PSToasteria", "after": "好好吃", "source": "git:d43172a"}
 {"start": 2617.94, "pos": 2, "before": "謝謝", "from": "Aida", "to": "癌大", "after": "，那祝你", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大; 謝Aida→謝癌大"}
 {"start": 2621.66, "pos": 0, "before": "", "from": "圖斯莉亞", "to": "Toasteria", "after": "真的是一", "source": "git:d43172a"}
+{"start": 2865.39, "pos": 0, "before": "", "from": "", "to": "好像舉例來說", "after": "自己看好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字保留語氣詞啦"}
+{"start": 2892.77, "pos": 19, "before": "的粉絲，", "from": "5127", "to": "5月27", "after": "號是我的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「5127」是「5月27」的語音誤聽，日期與集數日期吻合。"}
+{"start": 2925.05, "pos": 9, "before": "到會大爆", "from": "色", "to": "射", "after": "，我指的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "股市術語「大爆射」，對照聽寫亦為同音；「色」為誤聽。"}
+{"start": 2962.46, "pos": 4, "before": "那非常感", "from": "人的", "to": "謝", "after": "推薦，我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那非常感謝推薦」，上下文是回應聽眾推薦動畫，語意為感謝而非「感人」。"}
+{"start": 2975.98, "pos": 4, "before": "你會失去", "from": "的", "to": "一些", "after": "東西", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
+{"start": 2975.98, "pos": 8, "before": "一些東西", "from": "", "to": "，要習慣你會賠一點錢", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}

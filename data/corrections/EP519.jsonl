@@ -1,5 +1,7 @@
 {"start": 14.84, "pos": 23, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 53.1, "pos": 27, "before": "帳時輸入", "from": "國外", "to": "股癌", "after": "的優惠碼", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 396.77, "pos": 2, "before": "然後", "from": "中間", "to": "最後面", "after": "這個標的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「最後面這個標的崩下來」，語意為股票標的价格崩跌；現行稿「中間」「一蹦」明顯誤聽。"}
+{"start": 396.77, "pos": 9, "before": "這個標的", "from": "一蹦", "to": "崩下來", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「最後面這個標的崩下來」，語意為股票標的价格崩跌；現行稿「中間」「一蹦」明顯誤聽。"}
 {"start": 522.44, "pos": 6, "before": "去買一些", "from": "四字", "to": "市值", "after": "型大盤E", "source": "qwen:qwen/qwen3.8-27b", "note": "四字型→市值型"}
 {"start": 643.52, "pos": 9, "before": "了像小鬼", "from": "谷", "to": "股", "after": "大概每一", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 660.76, "pos": 13, "before": "一隻小鬼", "from": "谷", "to": "股", "after": "呢，", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
@@ -15,6 +17,7 @@
 {"start": 951.37, "pos": 4, "before": "就是小鬼", "from": "谷", "to": "股", "after": "跟我們平", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 955.87, "pos": 2, "before": "小鬼", "from": "谷", "to": "股", "after": "你只要願", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1436.83, "pos": 2, "before": "然後", "from": "Kager", "to": "CAGR", "after": "什麼，", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR"}
+{"start": 1563.65, "pos": 1, "before": "有", "from": "時候", "to": "朝一日", "after": "我進一進", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「有朝一日」，語意上更符合上下文（以前都想像說→有朝一日能進入公司派），且「有時候」在此處語意不通。"}
 {"start": 1739.94, "pos": 15, "before": "在做那種", "from": "Fast", "to": "Boss", "after": " Rus", "source": "git:a4277a0"}
 {"start": 1748.84, "pos": 9, "before": "投入小鬼", "from": "谷", "to": "股", "after": "的兩年的", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
 {"start": 1783.66, "pos": 8, "before": "去做他的", "from": "逢空", "to": "風控", "after": "，", "source": "git:a4277a0"}

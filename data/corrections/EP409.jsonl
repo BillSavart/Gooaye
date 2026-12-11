@@ -3,6 +3,7 @@
 {"start": 55.26, "pos": 0, "before": "", "from": "古海", "to": "股癌", "after": "優惠價", "source": "git:bc19257"}
 {"start": 254.34, "pos": 18, "before": "太，像是", "from": "福利聯", "to": "葬送的芙莉蓮", "after": "EP14", "source": "git:bc19257"}
 {"start": 262.88, "pos": 12, "before": "是跟那個", "from": "Starks", "to": "修塔爾克", "after": "一樣，就", "source": "git:bc19257"}
+{"start": 468.46, "pos": 5, "before": "時候甚至", "from": "職業的媽媽", "to": "直接的", "after": "吃巴掌，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "職業→直接，刪多餘挨媽媽"}
 {"start": 480.04, "pos": 0, "before": "", "from": "潘忠孫歷歷", "to": "盤中飧粒粒", "after": "皆辛苦啦", "source": "git:bc19257"}
 {"start": 688.1, "pos": 7, "before": "稱為中國", "from": "嘉義", "to": "加一", "after": "，", "source": "git:bc19257"}
 {"start": 738.22, "pos": 3, "before": "什麼智", "from": "益", "to": "易", "after": "，", "source": "git:bc19257"}
@@ -42,6 +43,9 @@
 {"start": 1650.15, "pos": 5, "before": "後現在金", "from": "香店", "to": "像電", "after": "多少錢？", "source": "git:bc19257"}
 {"start": 1652.95, "pos": 3, "before": "那什麼", "from": "男店", "to": "南電", "after": "以前買5", "source": "git:bc19257"}
 {"start": 1661.23, "pos": 3, "before": "然後發", "from": "個", "to": "哥", "after": "以前30", "source": "git:bc19257"}
+{"start": 1685.83, "pos": 1, "before": "你", "from": "連", "to": "短", "after": "線怎麼賺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「連線」為「短線」誤聽，上下文在討論頻繁進出交易的績效"}
+{"start": 1685.83, "pos": 6, "before": "線怎麼賺", "from": "什", "to": "怎", "after": "麼3%5", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「連線」為「短線」誤聽，上下文在討論頻繁進出交易的績效"}
+{"start": 1685.83, "pos": 10, "before": "怎麼3%", "from": "", "to": " ", "after": "5%,", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「連線」為「短線」誤聽，上下文在討論頻繁進出交易的績效"}
 {"start": 1699.17, "pos": 7, "before": "提到那個", "from": "奇蹟", "to": "啟碁", "after": "，", "source": "git:bc19257"}
 {"start": 1703.07, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦，", "source": "git:bc19257"}
 {"start": 1703.51, "pos": 0, "before": "", "from": "志", "to": "智", "after": "邦以前也", "source": "git:bc19257"}
@@ -56,9 +60,11 @@
 {"start": 1875.48, "pos": 9, "before": "下現在大", "from": "股商品", "to": "谷翔平", "after": "就是，", "source": "git:bc19257"}
 {"start": 1896.08, "pos": 1, "before": "大", "from": "股跟祥", "to": "谷翔", "after": "平兩個人", "source": "git:bc19257"}
 {"start": 1905.44, "pos": 6, "before": "給他媽的", "from": "稻妻", "to": "道奇", "after": "隊，", "source": "git:bc19257"}
+{"start": 2116.74, "pos": 0, "before": "", "from": "就", "to": "聽朋友", "after": "說拜月老", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「聽朋友說」，現行逐字稿漏掉"}
 {"start": 2129.5, "pos": 4, "before": "那最後做", "from": "來", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2161.86, "pos": 9, "before": "些會玩鬼", "from": "谷", "to": "股", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "鬼谷→鬼股"}
 {"start": 2244.0, "pos": 2, "before": "或是", "from": "隻", "to": "只", "after": "會存錢的", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2345.42, "pos": 0, "before": "", "from": "鋼", "to": "肛", "after": "門裡面有", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鋼門」為誤聽，上下文討論隱私疾病，對照聽寫確認原音為「肛門」。"}
 {"start": 2467.88, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大祝我飛", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2509.76, "pos": 4, "before": "沒有比較", "from": "鄉親", "to": "先進", "after": "啊，", "source": "llm:qwen/qwen3.8-27b", "note": "鄉親→先進 (term)"}
 {"start": 2600.03, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大安第一", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

@@ -1,14 +1,19 @@
 {"start": 12.38, "pos": 60, "before": "園宴的彈", "from": "珠", "to": "出", "after": "式廣告。", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
 {"start": 57.32, "pos": 33, "before": "帳時輸入", "from": "骨牌", "to": "股癌", "after": "優惠碼G", "source": "qwen:qwen/qwen3.8-27b", "note": "入骨牌→入股癌; 輸入骨牌→輸入股癌"}
+{"start": 57.32, "pos": 61, "before": "年方案加", "from": "證", "to": "贈", "after": "4個月。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「加證」為「加贈」之聽錯，語意為買兩年送四個月，對照聽寫確認原音為「加贈」。"}
 {"start": 208.9, "pos": 213, "before": "DR5 ", "from": "PIMIC", "to": "PMIC", "after": "的一個發", "source": "qwen:qwen/qwen3.8-27b", "note": "PIMIC→PMIC"}
 {"start": 237.12, "pos": 8, "before": "道可能在", "from": "Aerolake", "to": "Arrow Lake", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Aerolake→Arrow Lake (term)"}
 {"start": 267.3, "pos": 3, "before": "那外加", "from": "回答", "to": "輝達", "after": "的是，", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
+{"start": 269.56, "pos": 6, "before": "說最近的", "from": "ROLEMAP", "to": "ROADMAP", "after": "一直在改", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文已出現「Roll Map」（Roadmap），此處 ROLEMAP 為同一詞的誤聽，應統一為 ROADMAP。"}
 {"start": 274.66, "pos": 2, "before": "就是", "from": "隻", "to": "只", "after": "會有這個", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 509.32, "pos": 0, "before": "", "from": "臺子旗", "to": "台指期", "after": "還有一些", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子旗→台指期"}
 {"start": 525.02, "pos": 15, "before": "維持一個", "from": "垃圾", "to": "拉積", "after": "盤的狀態", "source": "qwen:qwen/qwen3.8-27b", "note": "垃圾盤→拉積盤"}
 {"start": 577.58, "pos": 3, "before": "然後跟", "from": "Streets", "to": "Strix", "after": " Poi", "source": "llm:qwen/qwen3.8-27b", "note": "Streets Point→Strix Point (term)"}
 {"start": 599.08, "pos": 0, "before": "", "from": "然後在CPU這邊是由發哥去代操，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
+{"start": 687.6, "pos": 10, "before": "大家聊到", "from": "Hindema", "to": "Hindenburg", "after": " Res", "source": "dual_asr:breeze25+qwen4+pass2", "note": "放空報告的機構為 Hindenburg Research，現行稿拼寫錯誤。"}
+{"start": 692.24, "pos": 2, "before": "美超", "from": "委", "to": "微", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Supermicro 中文譯名為「美超微」，現行稿誤為「美超委」。"}
 {"start": 1166.63, "pos": 9, "before": "家講說這", "from": "ROBOX", "to": "Roblox", "after": "是超有問", "source": "qwen:qwen/qwen3.8-27b", "note": "ROBOX→Roblox"}
+{"start": 1219.93, "pos": 10, "before": "級典型的", "from": "Virtual Signaling", "to": "virtue signaling", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "應為virtue signaling"}
 {"start": 1233.79, "pos": 6, "before": "是希望說", "from": "ROBOX", "to": "Roblox", "after": "的股票跌", "source": "qwen:qwen/qwen3.8-27b", "note": "ROBOX→Roblox"}
 {"start": 1254.01, "pos": 5, "before": "能會在網", "from": "絡", "to": "路", "after": "上遇到一", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1813.12, "pos": 8, "before": "上還有黃", "from": "圓圈", "to": "仁勳", "after": "的簽名，", "source": "review", "note": "tier1b: Jensen Huang"}
@@ -21,3 +26,5 @@
 {"start": 2721.02, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的助理", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2733.6, "pos": 2, "before": "希望", "from": "挨", "to": "癌", "after": "大可以用", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2810.28, "pos": 9, "before": "一些什麼", "from": "頭", "to": "投", "after": "片量啊，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 2907.86, "pos": 0, "before": "", "from": "又", "to": "要", "after": "跑去找又", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「要跑去找就很麻煩」，現行逐字稿漏了「要」且「又很」應為「就很」。"}
+{"start": 2907.86, "pos": 4, "before": "要跑去找", "from": "又", "to": "就", "after": "很麻煩，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「要跑去找就很麻煩」，現行逐字稿漏了「要」且「又很」應為「就很」。"}

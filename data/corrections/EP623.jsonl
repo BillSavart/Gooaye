@@ -2,6 +2,7 @@
 {"start": 3.9, "pos": 7, "before": "上下下，", "from": "賬", "to": "帳", "after": "面天天在", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 19.06, "pos": 21, "before": "的就是大", "from": "巖", "to": "研", "after": "生醫的德", "source": "git:d43172a"}
 {"start": 51.6, "pos": 13, "before": "配置，大", "from": "巖", "to": "研", "after": "生醫的德", "source": "git:d43172a"}
+{"start": 233.57, "pos": 13, "before": "應該是很", "from": "稀反色", "to": "吸反噬", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同音誤聽修正"}
 {"start": 365.12, "pos": 9, "before": "一個可能", "from": "食", "to": "使", "after": "用空間，", "source": "llm:qwen/qwen3.8-27b", "note": "食用空間→使用空間 (term)"}
 {"start": 401.12, "pos": 18, "before": "希望有個", "from": "頂颱風", "to": "鼎泰豐", "after": "啦。", "source": "git:d43172a"}
 {"start": 404.66, "pos": 3, "before": "有一個", "from": "頂颱風", "to": "鼎泰豐", "after": "的話，那", "source": "git:d43172a"}
@@ -12,6 +13,7 @@
 {"start": 902.61, "pos": 12, "before": "實是在買", "from": "春", "to": "村", "after": "田的故事", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
 {"start": 908.83, "pos": 3, "before": "那現在", "from": "文貌", "to": "穩懋", "after": "變成一個", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 939.43, "pos": 19, "before": "謂的小鬼", "from": "谷", "to": "股", "after": "的配置之", "source": "qwen:qwen/qwen3.8-27b", "note": "小鬼谷→小鬼股; 鬼谷→鬼股"}
+{"start": 1215.68, "pos": 2, "before": "可是", "from": "覺得", "to": "舉例來", "after": "說它可能", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「舉例來說」，語音更接近且上下文邏輯更通順；現行「覺得說」明顯為誤辨識。"}
 {"start": 1218.46, "pos": 1, "before": "像", "from": "偽", "to": "緯", "after": "創就是一", "source": "qwen:qwen/qwen3.8-27b", "note": "偽創→緯創"}
 {"start": 1239.56, "pos": 6, "before": "台積電的", "from": "CPU", "to": "CPO", "after": "相關的S", "source": "git:d43172a"}
 {"start": 1359.55, "pos": 3, "before": "因為在", "from": "Navius", "to": "Nebius", "after": "的出貨上", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius→Nebius; Navius的→Nebius的"}
@@ -38,6 +40,8 @@
 {"start": 2229.31, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大一家五", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2238.17, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大想要求", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2254.37, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大一家新", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2260.69, "pos": 0, "before": "", "from": "", "to": "你媽的", "after": "不要給變", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「你媽」語助詞，現行逐字稿漏聽。"}
+{"start": 2262.63, "pos": 4, "before": "給人家摸", "from": "摸要改逼去", "to": "到該B去了", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「要改逼去」為聽錯，對照聽寫「摸到該 B 去了」與上下文語意吻合。"}
 {"start": 2428.79, "pos": 1, "before": "祝", "from": "挨", "to": "癌", "after": "大家一家", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2507.53, "pos": 4, "before": "一定要聽", "from": "骨牌", "to": "股癌", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 2658.8, "pos": 1, "before": "請", "from": "來", "to": "癌", "after": "大第一個", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}

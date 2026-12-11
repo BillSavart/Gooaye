@@ -1,8 +1,12 @@
 {"start": 78.46, "pos": 30, "before": "om//", "from": "gooay1", "to": "gooaye", "after": "或在結帳", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
 {"start": 78.46, "pos": 48, "before": "入優惠碼", "from": "gooay1", "to": "gooaye", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
+{"start": 114.34, "pos": 8, "before": "量還是有", "from": "上升", "to": "稍微的縮減一點", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講打瘦瘦針後體重下滑、胃口變大但食量其實微降；「有上升」與前後文邏輯矛盾，對照聽寫為「有稍微的縮減一點」。"}
+{"start": 147.7, "pos": 13, "before": "麼七七乳", "from": "駕", "to": "加", "after": "，或是什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「七七乳加」是正確商品名，現行逐字稿誤聽為「七七乳駕」。"}
+{"start": 291.44, "pos": 9, "before": "我老婆幹", "from": "死我", "to": "說", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「幹死我」語句不通，對照聽寫為「幹說」（被老婆唸說），符合上下文語意：老婆嫌他買一堆棒球棍。"}
 {"start": 797.49, "pos": 7, "before": "該有看到", "from": "Marvel", "to": "Marvell", "after": "的新聞出", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 892.67, "pos": 13, "before": "最該去買", "from": "Marvel", "to": "Marvell", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 895.43, "pos": 3, "before": "去投資", "from": "Marvel", "to": "Marvell", "after": "的，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
+{"start": 921.41, "pos": 9, "before": "進來對我", "from": "們", "to": "有沒有", "after": "用，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏掉「有沒有」，導致語句不完整；對照聽寫還原為「對我有沒有用」，符合口語語意。"}
 {"start": 983.49, "pos": 0, "before": "", "from": "Cohiron", "to": "Coherent", "after": ",", "source": "review", "note": "tier1c: Coherent"}
 {"start": 984.25, "pos": 0, "before": "", "from": "Lumintone", "to": "Lumentum", "after": ",", "source": "review", "note": "tier1c: Lumentum"}
 {"start": 986.35, "pos": 0, "before": "", "from": "Navius", "to": "Nebius", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "Navius,→Nebius,; Navius→Nebius"}
@@ -11,6 +15,7 @@
 {"start": 1003.41, "pos": 1, "before": "那", "from": "Cohiron跟Lumintone", "to": "Coherent跟Lumentum", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "Cohiron→Coherent (company); Lumintone→Lumentum (company)"}
 {"start": 1006.89, "pos": 1, "before": "那", "from": "Marvel", "to": "Marvell", "after": "的話，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1010.97, "pos": 2, "before": "像是", "from": "L-chip", "to": "Alchip", "after": ",", "source": "git:d43172a"}
+{"start": 1082.95, "pos": 4, "before": "它提供了", "from": "1.8TPS", "to": "1.8Tbps", "after": "的一個雙", "source": "dual_asr:breeze25+qwen4+pass2", "note": "頻寬單位應為 Tbps（terabits per second），「TPS」為誤聽。對照聽寫雖因斷句顯示為 1.8TB…PES，但結合上下文與技術常識可確認原音"}
 {"start": 1095.45, "pos": 5, "before": "或者是像", "from": "ConnexX", "to": "ConnectX", "after": "的NIC", "source": "git:d43172a"}
 {"start": 1103.59, "pos": 5, "before": "通的解方", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1110.75, "pos": 5, "before": "們要去選", "from": "MARVIA", "to": "Marvell", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "MARVIA→Marvell"}
@@ -26,6 +31,8 @@
 {"start": 1242.99, "pos": 0, "before": "", "from": "CPU", "to": "CPO", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1250.89, "pos": 16, "before": "議可以看", "from": "HUG", "to": "Hock Tan", "after": "會嘴什麼", "source": "review", "note": "tier1b: Broadcom CEO Hock Tan"}
 {"start": 1315.63, "pos": 10, "before": "天回頭看", "from": "CPU", "to": "CPO", "after": ",", "source": "git:d43172a"}
+{"start": 1465.85, "pos": 0, "before": "", "from": "就", "to": "雖然", "after": "告一段落", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「雖然告一段落」「就是說打完」，現行逐字稿的「就…不是說」明顯誤聽。"}
+{"start": 1465.85, "pos": 6, "before": "告一段落", "from": "不", "to": "，就", "after": "是說打完", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「雖然告一段落」「就是說打完」，現行逐字稿的「就…不是說」明顯誤聽。"}
 {"start": 1484.13, "pos": 3, "before": "其實烏", "from": "鴉", "to": "俄", "after": "到現在都", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1485.63, "pos": 12, "before": "你討論烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1661.17, "pos": 7, "before": "DIA與", "from": "Marvel", "to": "Marvell", "after": "結盟，", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -46,7 +53,15 @@
 {"start": 1790.6, "pos": 5, "before": "應該就是", "from": "Marvel", "to": "Marvell", "after": "的Str", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 1797.6, "pos": 15, "before": "以上什麼", "from": "REC Scale", "to": "Rack-Scale", "after": " Fab", "source": "git:d43172a"}
 {"start": 1831.6, "pos": 2, "before": "反正", "from": "SR", "to": "Astera", "after": " Lab", "source": "git:d43172a"}
+{"start": 2017.59, "pos": 1, "before": "但", "from": "Coleplay", "to": "Coldplay", "after": "其實對他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "拼字正確＋補回漏句"}
+{"start": 2017.59, "pos": 23, "before": "老人團，", "from": "", "to": "但我隨便舉例假設他是喜歡聽Coldplay的這一環，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "拼字正確＋補回漏句"}
+{"start": 2022.33, "pos": 2, "before": "等到", "from": "Coleplay", "to": "Coldplay", "after": "之後，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "修正拼寫Coleplay→Coldplay"}
+{"start": 2075.39, "pos": 1, "before": "就", "from": "時代有", "to": " style ", "after": "在變嘛，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文談遊戲風格隨時代改變，對照聽寫明確為「style」而非「時代」。"}
+{"start": 2076.45, "pos": 2, "before": "我們", "from": "肯定", "to": "可能可以", "after": "玩新的遊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「肯定」語意不通且與對照聽寫不符；應為「可能可以」，句尾「有什麼」應為「或什麼」。"}
+{"start": 2076.45, "pos": 11, "before": "新的遊戲", "from": "有", "to": "或", "after": "什麼，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「肯定」語意不通且與對照聽寫不符；應為「可能可以」，句尾「有什麼」應為「或什麼」。"}
 {"start": 2169.77, "pos": 1, "before": "愛", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2613.2, "pos": 4, "before": "就是我們", "from": "", "to": "身為家長", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含「身為家長」，現行逐字稿漏詞"}
+{"start": 2673.36, "pos": 8, "before": "找到一些", "from": "", "to": "共同的興趣", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確包含「共同的興趣」，現行逐字稿漏掉此處，前後文語意完整需要這個片語。"}
 {"start": 2755.56, "pos": 0, "before": "", "from": "Neck跟Neck", "to": "Knack 與 Knack", "after": " 2,", "source": "git:d43172a"}
 {"start": 2825.55, "pos": 4, "before": "家和萬事", "from": "心", "to": "興", "after": "，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2926.38, "pos": 4, "before": "就是那個", "from": "移密", "to": "異質", "after": "封裝的，", "source": "llm:qwen/qwen3.8-27b", "note": "移密封裝→異質封裝 (term)"}

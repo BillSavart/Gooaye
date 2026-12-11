@@ -1,6 +1,9 @@
 {"start": 24.24, "pos": 54, "before": "人厭的彈", "from": "珠", "to": "出", "after": "式廣告，", "source": "qwen:qwen/qwen3.8-27b", "note": "彈珠式→彈出式"}
+{"start": 34.4, "pos": 44, "before": "電腦用、", "from": "拼", "to": "平", "after": "板也可以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「平板」，指行動裝置，語意明確"}
 {"start": 41.62, "pos": 27, "before": "ash ", "from": "gooay1", "to": "gooaye", "after": "，或是結", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1，或→gooaye，或"}
 {"start": 41.62, "pos": 51, "before": "屬優惠碼", "from": "gooay1", "to": "gooaye", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye; gooay1，或→gooaye，或"}
+{"start": 41.62, "pos": 43, "before": "時候輸入", "from": "谷愛", "to": "股癌", "after": "的專屬優", "source": "dual_asr:breeze25+qwen4+pass2", "note": "節目名稱為「股癌」，對照聽寫亦為「股愛」（同音），現行稿誤植為「谷愛」"}
+{"start": 49.02, "pos": 8, "before": "優惠方案", "from": "想", "to": "享", "after": "贈送4個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「享贈送」（享有、享受之意），現行稿誤聽為「想」"}
 {"start": 56.14, "pos": 13, "before": "次受邀去", "from": "煙花", "to": "研華", "after": "在林口龜", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 83.7, "pos": 35, "before": "還有整個", "from": "煙花", "to": "研華", "after": "團隊喔。", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 92.96, "pos": 14, "before": "他們對於", "from": "Age", "to": "Edge", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Age→Edge"}
@@ -24,13 +27,26 @@
 {"start": 366.1, "pos": 24, "before": "OS，跟", "from": "煙", "to": "研", "after": "華一樣搞", "source": "qwen:qwen/qwen3.8-27b", "note": "煙華→研華"}
 {"start": 427.95, "pos": 1, "before": "法", "from": "術", "to": "說", "after": "上面講的", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
 {"start": 450.05, "pos": 2, "before": "所以", "from": "煙花", "to": "研華", "after": "其實就是", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
+{"start": 498.51, "pos": 0, "before": "", "from": "Jackson", "to": "Jetson", "after": "，其實就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "本集主題為 NVIDIA Jetson 平台，對照聽寫亦為 Jetson，Jackson 為誤聽。"}
+{"start": 505.05, "pos": 38, "before": "家稍微的", "from": "適宜", "to": "釋義", "after": "一下，就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "應為釋義非釋疑"}
+{"start": 550.95, "pos": 10, "before": "一點的像", "from": "Jackson", "to": "Jetson", "after": "這樣子的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "NVIDIA Edge AI 平台名稱為 Jetson，非 Jackson。對照聽寫亦為 jason（同音）。"}
+{"start": 555.87, "pos": 10, "before": "覺得其實", "from": "Jackson", "to": "Jetson", "after": "是一個很", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，NVIDIA 產品名稱為 Jetson。"}
+{"start": 555.87, "pos": 34, "before": "DIA的", "from": "Jackson", "to": "Jetson", "after": "，如果說", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，NVIDIA 產品名稱為 Jetson。"}
+{"start": 564.17, "pos": 46, "before": "以插一個", "from": "Jackson", "to": "Jetson", "after": "在上面，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，三處 Jackson 均應為 Jetson。"}
+{"start": 564.17, "pos": 61, "before": "然不一定", "from": "Jackson", "to": "Jetson", "after": "，有時候", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，三處 Jackson 均應為 Jetson。"}
+{"start": 584.01, "pos": 1, "before": "那", "from": "面", "to": "目前", "after": "在工廠端", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那目前在工廠端」，漏了「前」字。"}
 {"start": 610.03, "pos": 1, "before": "那", "from": "煙花", "to": "研華", "after": "這邊跟我", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 740.77, "pos": 3, "before": "像是在", "from": "CPU", "to": "CDU", "after": "的一些未", "source": "git:bc19257"}
 {"start": 798.5, "pos": 3, "before": "去觀察", "from": "煙花", "to": "研華", "after": "給出來的", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 909.24, "pos": 6, "before": "實觀察像", "from": "煙花", "to": "研華", "after": "這樣的一", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 931.84, "pos": 14, "before": "面討論的", "from": "煙花", "to": "研華", "after": "，我覺得", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 946.82, "pos": 10, "before": "得說像是", "from": "Quadcom", "to": "Qualcomm", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "Quadcom→Qualcomm"}
+{"start": 973.38, "pos": 15, "before": "事情，它", "from": "最後", "to": "就沒有", "after": "跟5G一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「它就沒有跟5G一樣」，語意上「就算你沒有換5G門號，可是你的手機就是5G ready」才合理；現行逐字稿「它最後跟5G一樣」語句不通。"}
 {"start": 1058.56, "pos": 24, "before": "作為一個", "from": "封孔", "to": "風控", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "封孔→風控"}
+{"start": 1219.01, "pos": 16, "before": "自己的特", "from": "紮", "to": "斯拉", "after": "車子裡面", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「特紮」為「特斯拉」的錯字，對照聽寫明確標註為「特斯拉」。"}
+{"start": 1328.33, "pos": 5, "before": "中國這邊", "from": "券", "to": "train", "after": "出來的然", "source": "dual_asr:breeze25+qwen4+pass2", "note": "AI模型訓練脈絡下，'券出來'為'train出來'的誤聽"}
+{"start": 1328.33, "pos": 19, "before": "跟在海外", "from": "券", "to": "train", "after": "出來的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "AI模型訓練脈絡下，'券出來'為'train出來'的誤聽"}
+{"start": 1349.61, "pos": 12, "before": "的算力去", "from": "創", "to": " train ", "after": "出更屌的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確辨識為英文 'train'，此處語境為訓練 AI 模型，'創出' 為誤聽。"}
 {"start": 1530.44, "pos": 5, "before": "看一下黃", "from": "榮", "to": "仁", "after": "勳", "source": "qwen:qwen/qwen3.8-27b", "note": "榮勳→仁勳; 黃榮勳→黃仁勳"}
 {"start": 1571.64, "pos": 5, "before": "可能叫黃", "from": "榮", "to": "仁", "after": "勳不要再", "source": "qwen:qwen/qwen3.8-27b", "note": "榮勳→仁勳; 黃榮勳→黃仁勳"}
 {"start": 1869.39, "pos": 4, "before": "開始收集", "from": "福利聯", "to": "芙莉蓮", "after": "卡", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
@@ -39,6 +55,7 @@
 {"start": 2091.93, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安最近", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2101.47, "pos": 2, "before": "另外", "from": "OE", "to": "All-in", "after": "買房只留", "source": "qwen:qwen/qwen3.8-27b", "note": "OE→All-in"}
 {"start": 2105.19, "pos": 3, "before": "想聽聽", "from": "挨", "to": "癌", "after": "大的見解", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2359.98, "pos": 0, "before": "", "from": "不是背著親人", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "幻覺句。對照聽寫在「也不放棄」後直接接「戰鬥的場景」，無「不是背著親人」；後文[2361.12]已有正確版本，此處多出的幻覺應刪除。"}
 {"start": 2387.86, "pos": 7, "before": "想問一下", "from": "Aida", "to": "癌大", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Aida→癌大"}
 {"start": 2388.98, "pos": 5, "before": "較少聽到", "from": "美商雲達", "to": "", "after": "ZT這家", "source": "git:bc19257"}
 {"start": 2388.98, "pos": 7, "before": "聽到ZT", "from": "", "to": " Systems", "after": "這家公司", "source": "git:bc19257"}
@@ -58,3 +75,4 @@
 {"start": 2929.54, "pos": 2, "before": "因為", "from": "煙花", "to": "研華", "after": "的東西蠻", "source": "qwen:qwen/qwen3.8-27b", "note": "煙花→研華"}
 {"start": 2950.5, "pos": 8, "before": "代不要寫", "from": "AIDA", "to": "癌大", "after": "夢攻大家", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2962.1, "pos": 2, "before": "希望", "from": "AIDA", "to": "癌大", "after": "的加持戶", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA的→癌大的; 希望AIDA→希望癌大; 望AIDA→望癌大"}
+{"start": 2978.54, "pos": 0, "before": "", "from": "美", "to": "北", "after": "美回報F", "source": "dual_asr:breeze25+qwen4+pass2", "note": "前文「之北斗」與此處相連應為聽眾ID「北美」，對照聽寫亦為「北美回報」。"}

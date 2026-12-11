@@ -1,9 +1,12 @@
 {"start": 44.62, "pos": 23, "before": "。最後為", "from": "瞭", "to": "了", "after": "解決典型", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 369.24, "pos": 8, "before": "就是不太", "from": "好", "to": "一樣", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「不太一樣」，語意上「從不對的人嘴巴講出來感覺不太一樣」更合理；「不太好」是誤聽。"}
+{"start": 445.3, "pos": 13, "before": "我們現在", "from": "把", "to": "不然", "after": "我先出去", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「不然我先出去一下」，現行逐字稿漏聽「不然」且多出無意義的「把」。"}
 {"start": 459.94, "pos": 3, "before": "或者說", "from": "Pierre老子", "to": "PA老師", "after": "不知道就", "source": "review", "note": "tier1b: concert sound engineer PA"}
 {"start": 564.24, "pos": 7, "before": "那種高中", "from": "懲罰", "to": "成發", "after": "的等級了", "source": "llm:qwen/qwen3.8-27b", "note": "高中懲罰→高中成發 (term)"}
 {"start": 597.28, "pos": 8, "before": "上去喝喝", "from": "positive", "to": "Posty", "after": "酒，", "source": "git:bc19257"}
 {"start": 599.18, "pos": 1, "before": "跟", "from": "positive", "to": "Posty", "after": "合照一下", "source": "git:bc19257"}
 {"start": 614.91, "pos": 5, "before": "是我覺得", "from": "positive", "to": "Posty", "after": "應該是我", "source": "git:bc19257"}
+{"start": 1432.36, "pos": 0, "before": "", "from": "知道", "to": "那種", "after": "供需最緊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「知道」語意不通，對照聽寫為「那種」，且上下文在描述哪種環節漲價最多，語意吻合。"}
 {"start": 1895.52, "pos": 2, "before": "他說", "from": "挨", "to": "癌", "after": "大我愛您", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1896.68, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大您在最", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 1906.22, "pos": 2, "before": "還是", "from": "挨", "to": "癌", "after": "大下次要", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
@@ -11,13 +14,17 @@
 {"start": 1960.6, "pos": 4, "before": "下面這個", "from": "openheimer", "to": "Oppenheimer", "after": "小雪人，", "source": "qwen:qwen/qwen3.8-27b", "note": "openheimer→Oppenheimer"}
 {"start": 1965.02, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1983.66, "pos": 2, "before": "這位", "from": "openheimer", "to": "Oppenheimer", "after": "就是孝子", "source": "qwen:qwen/qwen3.8-27b", "note": "openheimer→Oppenheimer"}
+{"start": 2189.18, "pos": 3, "before": "戰狼外", "from": "攻", "to": "交嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「外攻」為「外交嘛」的誤聽，對照聽寫與上下文（中國戰狼外交）均可確認。"}
 {"start": 2281.25, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大太有仙", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2423.21, "pos": 0, "before": "", "from": "他", "to": "她", "after": "說五星戰", "source": "dual_asr:breeze25+qwen4+pass2", "note": "姜姜為女性，對照聽寫亦為「她」。"}
 {"start": 2451.43, "pos": 2, "before": "他說", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2452.81, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大陪伴我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2464.63, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大祝福我", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2466.65, "pos": 2, "before": "也祝", "from": "愛", "to": "癌", "after": "大世事順", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2636.87, "pos": 18, "before": "帽的故事", "from": "上", "to": "才能", "after": "哭出來，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「上哭出來」語意不通，對照聽寫為「才能哭出來」，同音誤聽。"}
 {"start": 2833.16, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大安，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2847.44, "pos": 4, "before": "現在常聽", "from": "挨", "to": "癌", "after": "大分享投", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2850.4, "pos": 2, "before": "這個", "from": "返", "to": "反", "after": "一的各種", "source": "dual_asr:breeze25+qwen4+pass2", "note": "本集主題為反向與槓桿ETF（道瓊反一），「返一」應為「反一」（反向ETF）之誤。"}
 {"start": 3021.82, "pos": 0, "before": "", "from": "Pulse", "to": "POS ", "after": "概念國研", "source": "git:bc19257"}
 {"start": 3021.82, "pos": 6, "before": "S 概念", "from": "國", "to": "股", "after": "研究嗎？", "source": "git:bc19257"}
 {"start": 3029.24, "pos": 1, "before": "那", "from": "Pulse", "to": "POS ", "after": "機在台股", "source": "git:bc19257"}

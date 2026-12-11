@@ -1,3 +1,4 @@
+{"start": 138.72, "pos": 51, "before": "能跟那個", "from": "COSPI", "to": "KOSPI", "after": "一樣，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "本集主題提及韓國股市 KOSPI，COSPI 為語音辨識誤聽。"}
 {"start": 595.05, "pos": 6, "before": "用了那個", "from": "Proplexity", "to": "Perplexity", "after": " Com", "source": "qwen:qwen/qwen3.8-27b", "note": "Proplexity→Perplexity"}
 {"start": 599.95, "pos": 2, "before": "類似", "from": "Open Cloud", "to": "OpenClaw", "after": "的一個雲", "source": "llm:qwen/qwen3.8-27b", "note": "Open Cloud→OpenClaw (term); 雲端板→雲端版 (term)"}
 {"start": 599.95, "pos": 15, "before": "一個雲端", "from": "板", "to": "版", "after": "，", "source": "llm:qwen/qwen3.8-27b", "note": "Open Cloud→OpenClaw (term); 雲端板→雲端版 (term)"}
@@ -11,6 +12,8 @@
 {"start": 1460.23, "pos": 5, "before": "現在要拓", "from": "CPU", "to": "CPO", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1461.63, "pos": 1, "before": "那", "from": "CPU", "to": "CPO", "after": "是一個新", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
 {"start": 1463.25, "pos": 12, "before": "己也在搞", "from": "CPU", "to": "CPO", "after": "相關的一", "source": "qwen:qwen/qwen3.8-27b", "note": "CPU→CPO"}
+{"start": 1520.11, "pos": 6, "before": "家給的都", "from": "好來來來", "to": "還要來得", "after": "高，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「好來來來高」為口吃幻覺，對照聽寫還原為「還要來得高」。"}
+{"start": 1630.37, "pos": 3, "before": "簡單來", "from": "說說", "to": "講就是", "after": "搶快，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「簡單來講就是搶快」，現行逐字稿「說說搶快」明顯聽錯"}
 {"start": 1645.19, "pos": 6, "before": "你看前面", "from": "波仙部", "to": "玻纖布", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "波仙部→玻纖布"}
 {"start": 1862.71, "pos": 3, "before": "聽到陳", "from": "靜才", "to": "進財", "after": "都還我新", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 1880.33, "pos": 1, "before": "陳", "from": "靜才的文貌", "to": "進財的穩懋", "after": "真的超級", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋; 陳靜才→陳進財; 靜才→進財"}
@@ -23,11 +26,17 @@
 {"start": 2159.09, "pos": 3, "before": "你覺得", "from": "耀", "to": "燿", "after": "華更好，", "source": "qwen:qwen/qwen3.8-27b", "note": "耀華→燿華"}
 {"start": 2176.27, "pos": 5, "before": "似什麼陳", "from": "靜才", "to": "進財", "after": "的股票一", "source": "qwen:qwen/qwen3.8-27b", "note": "陳靜才→陳進財; 靜才→進財"}
 {"start": 2179.83, "pos": 11, "before": "的理由是", "from": "春", "to": "村", "after": "田，", "source": "qwen:qwen/qwen3.8-27b", "note": "春田→村田"}
+{"start": 2183.41, "pos": 1, "before": "但", "from": "都", "to": "很多人", "after": "講說早知", "source": "dual_asr:breeze25+qwen4+pass2", "note": "'但都'漏聽'很多'；'爆'應為'抱'（抱持/抱著），與後文'我就跑'形成對比語意。"}
+{"start": 2183.41, "pos": 11, "before": "知道我就", "from": "爆", "to": "抱", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "'但都'漏聽'很多'；'爆'應為'抱'（抱持/抱著），與後文'我就跑'形成對比語意。"}
+{"start": 2184.93, "pos": 5, "before": "是媽你這", "from": "隻", "to": "次", "after": "會講說早", "source": "dual_asr:breeze25+qwen4+pass2", "note": "這隻→這次有誤"}
+{"start": 2184.93, "pos": 14, "before": "知道我就", "from": "爆", "to": "抱", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "這隻→這次有誤"}
 {"start": 2228.53, "pos": 7, "before": "的絕對是", "from": "森達克", "to": "昇達科", "after": "啦，", "source": "qwen:qwen/qwen3.8-27b", "note": "森達克→昇達科"}
 {"start": 2230.21, "pos": 13, "before": "你不去買", "from": "森達克", "to": "昇達科", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "森達克→昇達科"}
 {"start": 2233.71, "pos": 5, "before": "跑來要買", "from": "奇蹟", "to": "啟碁", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "奇蹟→啟碁"}
 {"start": 2372.36, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大新年快", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
 {"start": 2408.52, "pos": 11, "before": "小心遊戲", "from": "網", "to": "王", "after": "卡，", "source": "qwen:qwen/qwen3.8-27b", "note": "遊戲網卡→遊戲王卡"}
+{"start": 2475.16, "pos": 10, "before": "買的東西", "from": "他也找", "to": "開始漲嘛", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「他也找」語意不通，對照聽寫為「開始漲嘛」，符合投資語境。"}
+{"start": 2686.32, "pos": 15, "before": "是不知道", "from": "比較", "to": "不像", "after": "那種什麼", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意上「推薦一些不知道不像少女漫畫之類的」才通順，指男生推薦非典型題材；Breeze 亦聽為「不像」。"}
 {"start": 2955.4, "pos": 6, "before": "想問你元", "from": "泰", "to": "太", "after": "跟炎華的", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}
 {"start": 2955.4, "pos": 8, "before": "你元太跟", "from": "炎", "to": "研", "after": "華的看法", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太; 炎華→研華"}
 {"start": 2978.02, "pos": 8, "before": "會去買元", "from": "泰", "to": "太", "after": "跟炎華的", "source": "qwen:qwen/qwen3.8-27b", "note": "元泰→元太"}

@@ -1,10 +1,12 @@
 {"start": 77.56, "pos": 5, "before": "入我們的", "from": "骨牌", "to": "股癌", "after": "折扣碼G", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
+{"start": 94.22, "pos": 2, "before": "我的", "from": "鏡子", "to": "淨值", "after": "已經是回", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「鏡子」為「淨值」誤聽，上下文談績效回吐至6月底，且詞彙提示明確標示本集使用「淨值」。"}
 {"start": 273.38, "pos": 6, "before": "他們針對", "from": "揮打", "to": "輝達", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 346.89, "pos": 5, "before": "們的銷售", "from": "倡望", "to": "暢旺", "after": "只是我們", "source": "git:bc19257"}
 {"start": 374.57, "pos": 1, "before": "廣", "from": "大", "to": "達", "after": "也缺", "source": "qwen:qwen/qwen3.8-27b", "note": "廣大→廣達"}
 {"start": 376.39, "pos": 0, "before": "", "from": "音樂", "to": "英業", "after": "達也缺", "source": "git:bc19257"}
 {"start": 378.93, "pos": 0, "before": "", "from": "威影", "to": "緯穎", "after": "他也缺", "source": "git:bc19257"}
 {"start": 443.95, "pos": 12, "before": "的這種做", "from": "REC", "to": "Rack", "after": "", "source": "git:bc19257"}
+{"start": 660.23, "pos": 8, "before": "少去打個", "from": "supp", "to": "sub嘛", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認原音為「打個sub嘛」，現行逐字稿的「supp」為幻覺。"}
 {"start": 939.84, "pos": 0, "before": "", "from": "PR8910", "to": "PR80、PR90", "after": "的", "source": "git:bc19257"}
 {"start": 952.1, "pos": 4, "before": "因為可能", "from": "未", "to": "胃", "after": "納量", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 956.74, "pos": 0, "before": "", "from": "未", "to": "胃", "after": "納量的問", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
@@ -43,6 +45,8 @@
 {"start": 2554.48, "pos": 6, "before": "何去計算", "from": "4P", "to": "Forward P/E", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "4P→Forward P/E"}
 {"start": 2558.26, "pos": 3, "before": "在懇請", "from": "愛", "to": "癌", "after": "大開始", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2559.32, "pos": 3, "before": "最後祝", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2637.36, "pos": 0, "before": "", "from": "就像", "to": "舉例來", "after": "說像台積", "source": "dual_asr:breeze25+qwen4+pass2", "note": "家為誤聽需修正"}
+{"start": 2637.36, "pos": 8, "before": "像台積電", "from": "家", "to": "現在要", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "家為誤聽需修正"}
 {"start": 2638.92, "pos": 14, "before": "ver的", "from": "Kager", "to": "CAGR", "after": "", "source": "git:bc19257"}
 {"start": 2641.94, "pos": 0, "before": "", "from": "IMD", "to": "AMD", "after": "也給你一", "source": "git:bc19257"}
 {"start": 2641.94, "pos": 12, "before": "50%的", "from": "Kager", "to": "CAGR", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "Kager→CAGR; 的Kager→的CAGR"}
@@ -53,3 +57,4 @@
 {"start": 2927.11, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2968.99, "pos": 0, "before": "", "from": "蛤蟆", "to": "Jamón", "after": "一定要吃", "source": "git:bc19257"}
 {"start": 2974.91, "pos": 1, "before": "那", "from": "排亞", "to": "Paella", "after": "像是燉飯", "source": "git:bc19257"}
+{"start": 2983.31, "pos": 8, "before": "ros跟", "from": "蛤蟆", "to": "Jamon", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「蛤蟆」為語音辨識誤聽，原文應為西班牙火腿 Jamón（Jamon），與前後文西班牙美食推薦脈絡一致。"}

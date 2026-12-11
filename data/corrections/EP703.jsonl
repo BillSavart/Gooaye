@@ -12,6 +12,8 @@
 {"start": 569.81, "pos": 5, "before": "是直上了", "from": "Y1RS", "to": "Y1Rs", "after": ",", "source": "git:d43172a"}
 {"start": 702.41, "pos": 6, "before": "就是那種", "from": "靜香清雀", "to": "近鄉情怯", "after": "的感覺啊", "source": "git:d43172a"}
 {"start": 934.09, "pos": 3, "before": "類似說", "from": "打抗", "to": "Dot-com ", "after": "泡沫下來", "source": "git:d43172a"}
+{"start": 1171.31, "pos": 0, "before": "", "from": "在歷史", "to": "這個敘事", "after": "上面，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "歷史確為敘事誤聽"}
+{"start": 1205.77, "pos": 5, "before": "因為我在", "from": "滿", "to": "忙", "after": "喔，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「在滿」為誤聽，對照聽寫明確為「在忙」，語意為手上忙別的事情所以不追。"}
 {"start": 1224.37, "pos": 5, "before": "個很大的", "from": "AGE", "to": "Edge", "after": "就是你有", "source": "qwen:qwen/qwen3.8-27b", "note": "AGE→Edge"}
 {"start": 1341.03, "pos": 8, "before": "開始轉貼", "from": "microbury", "to": "Michael Burry", "after": ",", "source": "git:d43172a"}
 {"start": 1345.05, "pos": 7, "before": "瘋狂轉貼", "from": "microbury", "to": "Michael Burry", "after": ",", "source": "git:d43172a"}
@@ -19,6 +21,7 @@
 {"start": 1596.33, "pos": 4, "before": "以前叫做", "from": "古來", "to": "股癌", "after": "兒任城，", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
 {"start": 1723.07, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號主觀認", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1740.81, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號你心裡", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1838.63, "pos": 17, "before": "ett,", "from": "", "to": " Jimmy Buffett,", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確含Jimmy Buffett，現行逐字稿漏句"}
 {"start": 1899.45, "pos": 2, "before": "什麼", "from": "文貌", "to": "穩懋", "after": "，", "source": "git:d43172a"}
 {"start": 1900.75, "pos": 0, "before": "", "from": "聖", "to": "昇", "after": "達科這種", "source": "git:d43172a"}
 {"start": 2077.95, "pos": 5, "before": "明年要用", "from": "Grak", "to": "Grok", "after": " Ima", "source": "git:d43172a"}
@@ -26,6 +29,7 @@
 {"start": 2099.67, "pos": 0, "before": "", "from": "臺子", "to": "台指", "after": "無限轉倉", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子→台指"}
 {"start": 2117.23, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號轉現或", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2134.45, "pos": 11, "before": "克的那個", "from": "Grak", "to": "Grok", "after": " Ima", "source": "qwen:qwen/qwen3.8-27b", "note": "Grak→Grok"}
+{"start": 2205.45, "pos": 1, "before": "那", "from": "時候", "to": "為什麼", "after": "後面都不", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「那為什麼後面都不去分享這個」，語意上承接前文逆價差轉倉話題，再帶出為何不再分享，邏輯通順。"}
 {"start": 2273.53, "pos": 6, "before": "人會用正", "from": "額", "to": "二", "after": "或什麼，", "source": "qwen:qwen/qwen3.8-27b", "note": "正額→正二"}
 {"start": 2303.87, "pos": 3, "before": "那想起", "from": "來", "to": "癌", "after": "大家分享", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2311.87, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "也健康，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

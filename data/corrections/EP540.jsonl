@@ -7,6 +7,9 @@
 {"start": 56.74, "pos": 62, "before": "專屬連結", "from": "Sally.com.gooaye", "to": "Saily.com.gooaye", "after": "，購買方", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 56.74, "pos": 95, "before": "優惠，讓", "from": "Sally", "to": "Saily", "after": "幫你解決", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 86.74, "pos": 52, "before": "碰到可能", "from": "越際", "to": "月季", "after": "線，那附", "source": "git:a4277a0"}
+{"start": 307.13, "pos": 29, "before": "要買進，", "from": "就順便", "to": "結果這邊要", "after": "跌到10", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「結果這邊要跌到100」，語意才通順；「就順便跌到100」明顯誤聽。"}
+{"start": 671.1, "pos": 13, "before": "的心態調", "from": "走", "to": "好之後", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「把自己的心態調好之後」，現行逐字稿「調走」明顯誤聽且漏掉「好之後」。"}
+{"start": 851.74, "pos": 12, "before": "價瘋狂上", "from": "秀", "to": "修", "after": "的時候，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「上秀」為「上修」（調升）之誤聽，目標價上修是標準財經用語。"}
 {"start": 889.14, "pos": 3, "before": "然後跟", "from": "變人", "to": "邊緣", "after": "運算的需", "source": "git:a4277a0"}
 {"start": 1069.22, "pos": 15, "before": "%的一個", "from": "KEG", "to": "CAGR", "after": ",", "source": "git:a4277a0"}
 {"start": 1083.36, "pos": 4, "before": "自己的小", "from": "規模", "to": "鬼股", "after": "有哪些東", "source": "git:a4277a0"}
@@ -27,6 +30,7 @@
 {"start": 2332.64, "pos": 4, "before": "內湖小巷", "from": "挨", "to": "癌", "after": "大救命，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2369.04, "pos": 3, "before": "概念愛", "from": "秋口", "to": "Choco", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2378.7, "pos": 5, "before": "沒有覺得", "from": "CC-WAY", "to": "CC Wei", "after": "比起Mo", "source": "git:a4277a0"}
+{"start": 2381.96, "pos": 2, "before": "有種", "from": "泰民", "to": "太明", "after": "哥的fe", "source": "dual_asr:breeze25+qwen4+pass2", "note": "\"泰民哥\"為誤聽，對照聽寫為\"太明哥\"，上下文指CC Wei的風格像太明哥。"}
 {"start": 2385.54, "pos": 1, "before": "以", "from": "愛", "to": "癌", "after": "大哲學，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2391.06, "pos": 4, "before": "會不會對", "from": "臺", "to": "台", "after": "積反而是", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2394.4, "pos": 9, "before": "請愛大用", "from": "CC-WAY", "to": "CC Wei", "after": "的英文，", "source": "git:a4277a0"}
@@ -39,6 +43,8 @@
 {"start": 2471.76, "pos": 2, "before": "其實", "from": "CZ會", "to": "CC Wei", "after": "在一開始", "source": "git:a4277a0"}
 {"start": 2478.34, "pos": 9, "before": "就證明說", "from": "CZ會", "to": "CC Wei", "after": "講的都是", "source": "git:a4277a0"}
 {"start": 2569.72, "pos": 0, "before": "", "from": "海", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "海大→癌大"}
+{"start": 2602.54, "pos": 7, "before": "不要後面", "from": "這", "to": "他", "after": "媽持續給", "source": "dual_asr:breeze25+qwen4+pass2", "note": "這媽→他媽；倒賬→倒帳"}
+{"start": 2602.54, "pos": 17, "before": "家到處倒", "from": "賬", "to": "帳", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "這媽→他媽；倒賬→倒帳"}
 {"start": 2658.98, "pos": 0, "before": "", "from": "2015", "to": "2025", "after": "資產配置", "source": "git:a4277a0"}
 {"start": 2746.24, "pos": 7, "before": "撼彈韓女", "from": "何志願", "to": "河智媛", "after": "來台灣應", "source": "git:a4277a0"}
 {"start": 2775.62, "pos": 10, "before": "獵陳子豪", "from": "群群", "to": "峮峮", "after": "，", "source": "git:a4277a0"}

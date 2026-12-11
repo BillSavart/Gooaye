@@ -1,6 +1,7 @@
 {"start": 54.38, "pos": 15, "before": "你手上拿", "from": "揮打", "to": "輝達", "after": "的你等於", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 54.38, "pos": 67, "before": "手上沒有", "from": "揮打", "to": "輝達", "after": "的都是白", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
 {"start": 65.16, "pos": 12, "before": "，你媽拿", "from": "揮打", "to": "輝達", "after": "的都被問", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
+{"start": 160.74, "pos": 29, "before": "在家裡做", "from": "過", "to": "股票的話", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「做過」為明顯誤聽截斷，對照聽寫還原為「做股票的話」。"}
 {"start": 174.68, "pos": 51, "before": "上，按照", "from": "Charlie Ball", "to": "Chartable", "after": "的排名，", "source": "git:bc19257"}
 {"start": 315.49, "pos": 33, "before": "，像這個", "from": "揮打", "to": "輝達", "after": "噴到爛掉", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打→輝達"}
 {"start": 321.45, "pos": 18, "before": "，有人壓", "from": "揮打", "to": "輝達", "after": "的扣，壓", "source": "qwen:qwen/qwen3.8-27b", "note": "揮打的→輝達的"}
@@ -12,6 +13,8 @@
 {"start": 532.56, "pos": 5, "before": "今天變成", "from": "獸", "to": "受", "after": "精卵的時", "source": "git:bc19257"}
 {"start": 532.56, "pos": 14, "before": "候，因為", "from": "獸", "to": "受", "after": "精卵知道", "source": "git:bc19257"}
 {"start": 630.16, "pos": 35, "before": "最主要的", "from": "頭", "to": "投", "after": "片都是在", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
+{"start": 663.34, "pos": 41, "before": "這些數字", "from": "角色", "to": "假設", "after": "是有問題", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「角色」為「假設」的誤聽；「歡迎來看」漏聽了「來信跟我講」。對照聽寫明確顯示原音為「假設是有問題的，歡迎來信跟我講」，且與後文「不過就是說假設你有一個更準確的數"}
+{"start": 663.34, "pos": 52, "before": "，歡迎來", "from": "看", "to": "信跟我講", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「角色」為「假設」的誤聽；「歡迎來看」漏聽了「來信跟我講」。對照聽寫明確顯示原音為「假設是有問題的，歡迎來信跟我講」，且與後文「不過就是說假設你有一個更準確的數"}
 {"start": 718.04, "pos": 19, "before": "到，魏哲", "from": "嘉", "to": "家", "after": "聊到說，", "source": "qwen:qwen/qwen3.8-27b", "note": "魏哲嘉→魏哲家"}
 {"start": 785.7, "pos": 16, "before": "候，就是", "from": "COWAS", "to": "CoWoS", "after": "封裝完的", "source": "git:bc19257"}
 {"start": 790.36, "pos": 16, "before": "候，就是", "from": "COWAS", "to": "CoWoS", "after": "封裝完的", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS; COWAS封→CoWoS封; COWAS封裝→CoWoS封裝"}
@@ -57,7 +60,9 @@
 {"start": 2616.82, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大身體健", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2681.59, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號PS小", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2690.13, "pos": 3, "before": "只是正", "from": "惡", "to": "二", "after": "的債券呢", "source": "qwen:qwen/qwen3.8-27b", "note": "正惡→正二"}
+{"start": 2723.88, "pos": 3, "before": "台積電", "from": "dead", "to": "debt", "after": " mon", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論債券利率與資金卡住，應為 debt money（債務貨幣），非 dead money。對照聽寫亦標記為 debt money。"}
 {"start": 2801.76, "pos": 7, "before": "我想請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "git:bc19257"}
+{"start": 2810.1, "pos": 2, "before": "然後", "from": "O-IN", "to": " all in", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「all in」，語意為全部投入 IEF 與 EWJ，「O-IN」明顯是同音誤聽。"}
 {"start": 2812.54, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA,→癌大,"}
 {"start": 2821.22, "pos": 4, "before": "最後煩請", "from": "AIDA", "to": "癌大", "after": "祝我藥師", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA祝→癌大祝"}
 {"start": 2863.8, "pos": 0, "before": "", "from": "AIDA", "to": "癌大", "after": "你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}

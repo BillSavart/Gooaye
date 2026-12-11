@@ -8,7 +8,10 @@
 {"start": 1116.92, "pos": 21, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面看到", "source": "qwen:qwen/qwen3.8-27b", "note": "Code→Call"}
 {"start": 1125.92, "pos": 21, "before": "nAI的", "from": "玻璃", "to": "剝離", "after": "，", "source": "git:a4277a0"}
 {"start": 1154.42, "pos": 19, "before": "ngs ", "from": "Code", "to": "Call", "after": "裡面，", "source": "git:a4277a0"}
+{"start": 1457.14, "pos": 13, "before": "水位80", "from": "%", "to": "", "after": "到90%", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口語說「八十到九十幾趴」，%符號位置聽錯。"}
+{"start": 1457.14, "pos": 16, "before": "0到90", "from": "%幾%", "to": "幾趴", "after": "之間去做", "source": "dual_asr:breeze25+qwen4+pass2", "note": "口語說「八十到九十幾趴」，%符號位置聽錯。"}
 {"start": 1500.34, "pos": 7, "before": "的GB的", "from": "REG", "to": "Rack", "after": "數在今年", "source": "git:a4277a0"}
+{"start": 1503.7, "pos": 16, "before": "說6萬多", "from": "REG", "to": "Rack", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文討論 GB Rack 數量，對照聽寫亦為 rack，REG 為誤聽。"}
 {"start": 1520.4, "pos": 5, "before": "意到說在", "from": "ODN", "to": "ODM", "after": "這邊的產", "source": "git:a4277a0"}
 {"start": 1542.24, "pos": 4, "before": "就是說在", "from": "Cohoss", "to": "CoWoS", "after": "這邊還是", "source": "git:a4277a0"}
 {"start": 1550.4, "pos": 7, "before": "預估今年", "from": "Cohoss", "to": "CoWoS", "after": "的量，", "source": "qwen:qwen/qwen3.8-27b", "note": "Cohoss→CoWoS"}
@@ -21,11 +24,15 @@
 {"start": 2060.99, "pos": 6, "before": "能夠透過", "from": "艾", "to": "癌", "after": "大迷人的", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2068.27, "pos": 2, "before": "謝謝", "from": "艾", "to": "癌", "after": "大最艾大", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2068.27, "pos": 5, "before": "謝癌大最", "from": "艾", "to": "癌", "after": "大的全家", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2099.59, "pos": 12, "before": "ile ", "from": "you last", "to": "it lasts", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "正確英文片語為「while it lasts」，對照聽寫一致。"}
+{"start": 2376.02, "pos": 15, "before": "真的比你", "from": "汗", "to": "憨", "after": "的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「汗」明顯誤聽，應為「憨」（笨的意思），對照聽寫同為「憨」"}
 {"start": 2429.88, "pos": 0, "before": "", "from": "艾", "to": "癌", "after": "大會在生", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
 {"start": 2440.6, "pos": 6, "before": "瘋子碰到", "from": "艾", "to": "癌", "after": "大，", "source": "qwen:qwen/qwen3.8-27b", "note": "艾大→癌大"}
+{"start": 2451.1, "pos": 4, "before": "這個我不", "from": "久", "to": "覺得我", "after": "的這個操", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「不久」為明顯誤聽；對照聽寫為「不覺得我的」，語意為「我不覺得我的操盤績效有到頂好」，前後文完全吻合。"}
 {"start": 2591.39, "pos": 13, "before": "五星吹吹", "from": "愛", "to": "癌", "after": "大你好，", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2612.61, "pos": 2, "before": "請問", "from": "愛", "to": "癌", "after": "大也會有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2686.27, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你娘阿媽", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2756.0, "pos": 6, "before": "荷爾蒙一", "from": "敲手", "to": "下", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Breeze聽寫為「一下」，荷爾蒙一下是常見口語表達；「一敲手」明顯是同音誤辨。"}
 {"start": 2904.68, "pos": 6, "before": "更覺得是", "from": "秋口", "to": "Choco", "after": "在弄你笑", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2909.94, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "也是很多", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2912.8, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "咬東西一", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}

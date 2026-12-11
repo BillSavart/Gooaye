@@ -4,6 +4,10 @@
 {"start": 58.62, "pos": 0, "before": "", "from": "Sally", "to": "Saily", "after": " App", "source": "qwen:qwen/qwen3.8-27b", "note": "Sally→Saily"}
 {"start": 61.44, "pos": 0, "before": "", "from": "gooay1", "to": "gooaye", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
 {"start": 64.64, "pos": 0, "before": "", "from": "gooay1", "to": "gooaye", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "gooay1→gooaye"}
+{"start": 238.14, "pos": 0, "before": "", "from": "真的媽", "to": "這", "after": "太有問題", "source": "dual_asr:breeze25+qwen4+pass2", "note": "真的媽太明顯誤聽"}
+{"start": 453.81, "pos": 0, "before": "", "from": "不然", "to": "包含", "after": "像是清潔", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「包含」，語意更通順且與上下文一致。"}
+{"start": 553.39, "pos": 0, "before": "", "from": "又有", "to": "喔因為我", "after": "後來醫生", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行「又有」為幻覺插入，對照聽寫還原為「喔因為我」，語意更通順且符合口語邏輯。"}
+{"start": 719.05, "pos": 4, "before": "所以就算", "from": "他家", "to": "", "after": "祁安遇到", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「他家」為幻覺插入，對照聽寫無此二字；前文已用「祁安」保持一致。"}
 {"start": 808.81, "pos": 4, "before": "特別像是", "from": "NANOBANANA", "to": "Nano Banana", "after": "", "source": "git:a4277a0"}
 {"start": 829.85, "pos": 0, "before": "", "from": "炎掉", "to": "研調", "after": "的朋友這", "source": "git:a4277a0"}
 {"start": 1134.25, "pos": 4, "before": "包含像是", "from": "VRubin的", "to": "Vera Rubin 的 ", "after": "144", "source": "git:a4277a0"}
@@ -33,14 +37,21 @@
 {"start": 1777.7, "pos": 3, "before": "這個轉", "from": "股", "to": "骨", "after": "的", "source": "git:a4277a0"}
 {"start": 1779.24, "pos": 6, "before": "注意到轉", "from": "股", "to": "骨", "after": "", "source": "git:a4277a0"}
 {"start": 1953.92, "pos": 2, "before": "然後", "from": "Astra", "to": "Astera", "after": " Lab", "source": "git:a4277a0"}
+{"start": 1974.88, "pos": 7, "before": "其實都是", "from": "爆的", "to": "抱得", "after": "蠻長的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "high_risk_override_fix"}
 {"start": 2032.46, "pos": 14, "before": "l跟新日", "from": "行", "to": "興", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "新日行→新日興"}
 {"start": 2034.1, "pos": 4, "before": "3376", "from": "跟", "to": " ", "after": "新日行", "source": "git:a4277a0"}
 {"start": 2034.1, "pos": 7, "before": "6 新日", "from": "行", "to": "興", "after": "", "source": "git:a4277a0"}
 {"start": 2061.42, "pos": 9, "before": "6跟新日", "from": "行", "to": "興", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "新日行→新日興"}
+{"start": 2107.88, "pos": 1, "before": "我", "from": "怕", "to": "不知道", "after": "這可能要", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「我不知道」，語境上「有些人可能是這樣→我不知道→這可能要找行為心理專家來做分享」更合理。"}
 {"start": 2188.04, "pos": 1, "before": "聽", "from": "古矮", "to": "股癌", "after": "長知識的", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 2226.08, "pos": 3, "before": "921", "from": "參考", "to": " 剛好", "after": "是女友妮", "source": "git:a4277a0"}
+{"start": 2245.64, "pos": 1, "before": "愛", "from": "妮優", "to": "你喔", "after": "我愛你們", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「愛你喔」，上下文是生日祝福語句"}
+{"start": 2249.08, "pos": 0, "before": "", "from": "阿", "to": "拉", "after": "塔恩的大", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「拉塔恩」，應為艾爾登法環角色名"}
+{"start": 2253.3, "pos": 11, "before": "長的語音", "from": "包座", "to": "幫助她", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「幫助她」，語意更通順且符合上下文"}
 {"start": 2285.12, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
 {"start": 2504.37, "pos": 0, "before": "", "from": "乾", "to": "幹", "after": "你啊", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2603.24, "pos": 5, "before": "般來說就", "from": "", "to": "會", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「會」字（一般來說就會類似那種品質保證），現行逐字稿漏掉。"}
+{"start": 2651.18, "pos": 3, "before": "或是要", "from": "轉", "to": "重", "after": "試過了還", "source": "dual_asr:breeze25+qwen4+pass2", "note": "要轉→要重，其他雖然不合理"}
 {"start": 2666.92, "pos": 13, "before": "的遊戲就", "from": "泥雞", "to": "妮姬", "after": "", "source": "git:a4277a0"}
 {"start": 2669.48, "pos": 1, "before": "就", "from": "泥雞", "to": "妮姬", "after": "有嗎", "source": "git:a4277a0"}
 {"start": 2674.34, "pos": 6, "before": "一定先把", "from": "泥雞", "to": "妮姬", "after": "的每日任", "source": "git:a4277a0"}

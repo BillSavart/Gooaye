@@ -1,5 +1,11 @@
 {"start": 0.0, "pos": 20, "before": "目由森歐", "from": "里昂", "to": "黎漾", "after": "、撒歐裡", "source": "review", "note": "tier2: sponsor polish"}
 {"start": 19.82, "pos": 2, "before": "森歐", "from": "里昂", "to": "黎漾", "after": "淨平衡茶", "source": "review", "note": "tier2: sponsor polish"}
+{"start": 122.44, "pos": 33, "before": "先就是幹", "from": "蝦", "to": "", "after": "林口真的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "蝦現誤聽但多刪一字"}
+{"start": 122.44, "pos": 43, "before": "扯，就是", "from": "蝦", "to": "現在", "after": "店面我覺", "source": "dual_asr:breeze25+qwen4+pass2", "note": "蝦現誤聽但多刪一字"}
+{"start": 148.74, "pos": 75, "before": "，所以我", "from": "是沒", "to": "這邊也", "after": "跟大家講", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意相反：上下文是分享經驗提醒大家，非「沒跟大家講」。"}
+{"start": 208.42, "pos": 7, "before": "他把女兒", "from": "踩", "to": "拆", "after": "掉，所以", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「踩掉」應為「拆掉」（把女兒從照片中裁掉），對照聽寫確認。"}
+{"start": 266.66, "pos": 40, "before": "趕快把錢", "from": "代報", "to": "帶爆", "after": "自己丟掉", "source": "dual_asr:breeze25+qwen4+pass2", "note": "代報→帶爆、丟掉→丟就好"}
+{"start": 266.66, "pos": 45, "before": "爆自己丟", "from": "掉", "to": "就好", "after": "，他為什", "source": "dual_asr:breeze25+qwen4+pass2", "note": "代報→帶爆、丟掉→丟就好"}
 {"start": 274.74, "pos": 44, "before": "那種策略", "from": "未", "to": "胃", "after": "納量的感", "source": "qwen:qwen/qwen3.8-27b", "note": "未納量→胃納量"}
 {"start": 320.0, "pos": 28, "before": "以我想說", "from": "臺", "to": "台", "after": "積裡面應", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 430.81, "pos": 22, "before": "說有一個", "from": "Fabulous", "to": "Fabless", "after": "，所以F", "source": "qwen:qwen/qwen3.8-27b", "note": "Fabulous→Fabless"}
@@ -25,6 +31,8 @@
 {"start": 1536.73, "pos": 3, "before": "我站在", "from": "退子", "to": "Toyz", "after": "的時候", "source": "git:bc19257"}
 {"start": 1540.53, "pos": 5, "before": "就完全反", "from": "退子", "to": "Toyz", "after": "", "source": "git:bc19257"}
 {"start": 1577.05, "pos": 0, "before": "", "from": "退職", "to": "Toyz", "after": "就是故意", "source": "git:bc19257"}
+{"start": 1642.19, "pos": 11, "before": "們帶來的", "from": "秀", "to": "show", "after": "就好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 'show'，此處為中英夾雜用法，非中文「秀」"}
+{"start": 1674.17, "pos": 6, "before": "多人可以", "from": "發文", "to": " follow", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「follow」，語音相近且上下文指跟隨話題討論，非「發文」。"}
 {"start": 1689.27, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1691.43, "pos": 4, "before": "偶爾聽著", "from": "愛", "to": "癌", "after": "大分享爸", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1708.01, "pos": 2, "before": "希望", "from": "愛", "to": "癌", "after": "大給我們", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
@@ -36,6 +44,8 @@
 {"start": 2189.98, "pos": 4, "before": "家和萬事", "from": "心", "to": "興", "after": "", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2209.1, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號Noa", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2251.38, "pos": 2, "before": "感謝", "from": "挨", "to": "癌", "after": "大的分享", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2374.78, "pos": 7, "before": "們即將公", "from": "正", "to": "證", "after": "結婚的日", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「公證結婚」為正確用法，ASR誤聽為「公正」。"}
+{"start": 2382.32, "pos": 4, "before": "謝謝你 ", "from": "求咪", "to": "救命", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "聽眾留言語境，「救命」才是正確語句。"}
 {"start": 2413.72, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號坐搖滾", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2549.8, "pos": 3, "before": "想請問", "from": "愛", "to": "癌", "after": "大在工作", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2690.2, "pos": 7, "before": "一次聽到", "from": "古埃", "to": "股癌", "after": "的頻道", "source": "qwen:qwen/qwen3.8-27b", "note": "古埃→股癌"}
@@ -50,4 +60,5 @@
 {"start": 2815.92, "pos": 6, "before": "台積電旗", "from": "掛", "to": "括", "after": "號禁越", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2836.98, "pos": 2, "before": "跪求", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2840.26, "pos": 0, "before": "", "from": "秋口", "to": "Choco", "after": "長命百歲", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2848.64, "pos": 1, "before": "你", "from": "家", "to": "現在", "after": "直接換倉", "source": "dual_asr:breeze25+qwen4+pass2", "note": "你家→你要誤聽"}
 {"start": 2951.9, "pos": 0, "before": "", "from": "愛", "to": "癌", "after": "大好", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}

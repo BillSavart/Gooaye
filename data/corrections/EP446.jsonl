@@ -1,7 +1,19 @@
 {"start": 0.02, "pos": 35, "before": " N 正", "from": "級", "to": "脊", "after": "坐墊贊助", "source": "llm:qwen/qwen3.8-27b", "note": "正級→正脊 (term)"}
 {"start": 68.16, "pos": 0, "before": "", "from": "古來", "to": "股癌", "after": "聽眾低至", "source": "qwen:qwen/qwen3.8-27b", "note": "古來→股癌"}
+{"start": 178.04, "pos": 19, "before": "上，還不", "from": "可能", "to": "含", "after": "去其他國", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在說媽媽一年三四個月以上在歐洲，「還不含去其他國家」語意才通順；「不可能」明顯是聽錯。"}
+{"start": 298.04, "pos": 15, "before": "買嘛，不", "from": "知道", "to": "然", "after": "要怎麼樣", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確有「不然」，漏字"}
 {"start": 422.61, "pos": 14, "before": "才買兩萬", "from": "枚", "to": "美", "after": "嗎，跟韭", "source": "llm:qwen/qwen3.8-27b", "note": "兩萬枚→兩萬美 (term)"}
+{"start": 682.45, "pos": 13, "before": "的要去玩", "from": "銀件", "to": "營建", "after": "股嗎這就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "銀件股→營建股（同音錯字）；沒有辦法→也沒有辦法（漏字）"}
+{"start": 682.45, "pos": 26, "before": "的專業嗎", "from": "", "to": "也", "after": "沒有辦法", "source": "dual_asr:breeze25+qwen4+pass2", "note": "銀件股→營建股（同音錯字）；沒有辦法→也沒有辦法（漏字）"}
+{"start": 686.39, "pos": 4, "before": "所以我還", "from": "最", "to": "是會", "after": "希望說科", "source": "dual_asr:breeze25+qwen4+pass2", "note": "僅修「還最」為「還是會」"}
+{"start": 751.0, "pos": 7, "before": "額就是要", "from": "扣", "to": " call ", "after": "在今天就", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「抽暈產物」為幻覺，對照聽寫與上下文確認原音為「愁雲慘霧」；定期定額語境下「扣」應為英文「call」（申購扣款）。"}
+{"start": 751.0, "pos": 33, "before": "人在那邊", "from": "抽暈產物", "to": "愁雲慘霧", "after": "的時候他", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「抽暈產物」為幻覺，對照聽寫與上下文確認原音為「愁雲慘霧」；定期定額語境下「扣」應為英文「call」（申購扣款）。"}
+{"start": 751.0, "pos": 46, "before": "想說我要", "from": "扣", "to": " call ", "after": "低一點", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「抽暈產物」為幻覺，對照聽寫與上下文確認原音為「愁雲慘霧」；定期定額語境下「扣」應為英文「call」（申購扣款）。"}
+{"start": 901.82, "pos": 0, "before": "", "from": "二維", "to": "惡意", "after": "的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為「沒有任何主觀的惡意」，對照聽寫亦為「惡意」，「二維的」明顯是同音誤聽。"}
+{"start": 936.36, "pos": 1, "before": "那", "from": "梗圖", "to": "某種", "after": "程度上來", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「梗圖」與上下文語意不符，對照聽寫為「某種程度」，且前後文在討論台積電法說資料的參考價值，語意一致。"}
 {"start": 944.18, "pos": 27, "before": "積電的法", "from": "術", "to": "說", "after": "資料除了", "source": "qwen:qwen/qwen3.8-27b", "note": "法術→法說"}
+{"start": 1035.3, "pos": 18, "before": "HPC的", "from": "Quadron Quader", "to": "QoQ", "after": "成長是3", "source": "dual_asr:breeze25+qwen4+pass2", "note": "保留原%-16%符號格式"}
+{"start": 1089.12, "pos": 2, "before": "數位", "from": "原", "to": "遠", "after": "端辦公所", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「原端」為「遠端」之誤聽，語意與上下文均指遠端辦公。"}
 {"start": 1116.58, "pos": 6, "before": "感謝一下", "from": "炎", "to": "研", "after": "華啦就之", "source": "qwen:qwen/qwen3.8-27b", "note": "炎華→研華"}
 {"start": 1298.75, "pos": 27, "before": "ts, ", "from": "Ansami", "to": "onsemi", "after": ", ST", "source": "review", "note": "tier1c: onsemi"}
 {"start": 1470.91, "pos": 15, "before": "oft的", "from": "Maya100", "to": "Maia 100", "after": "這個應該", "source": "qwen:qwen/qwen3.8-27b", "note": "Maya100→Maia"}
@@ -9,13 +21,30 @@
 {"start": 1510.79, "pos": 12, "before": "知道說他", "from": "COWAS", "to": "CoWoS", "after": "會翻倍", "source": "qwen:qwen/qwen3.8-27b", "note": "COWAS→CoWoS"}
 {"start": 1592.11, "pos": 8, "before": "講完這個", "from": "PCMB", "to": "PC/NB", "after": "我就會知", "source": "qwen:qwen/qwen3.8-27b", "note": "PCMB→PC/NB"}
 {"start": 1658.63, "pos": 6, "before": "的方向是", "from": "隻", "to": "只", "after": "會越來越", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 1781.14, "pos": 0, "before": "", "from": "Eton", "to": "Eaton", "after": "跟Ver", "source": "dual_asr:breeze25+qwen4+pass2", "note": "公司名錯誤：Eaton（美股資料中心電力管理大廠）被誤聽為 Eton。對照聽寫亦為 Eaton，且本集詞彙提示明確列出 Eaton。"}
+{"start": 1853.86, "pos": 13, "before": "每個晶片", "from": "弄個累了", "to": "累得", "after": "半死然後", "source": "dual_asr:breeze25+qwen4+pass2", "note": "了→得補語標記"}
 {"start": 1927.2, "pos": 20, "before": "的恐懼求", "from": "愛", "to": "癌", "after": "大開始", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 1949.31, "pos": 5, "before": "抓過去的", "from": "以後", "to": "一個", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「去抓過去的一個」，且下文接「一個可能某一個有盤整過的中繼點」語意通順；「以後」明顯誤聽。"}
+{"start": 1950.93, "pos": 14, "before": "過的一個", "from": "終極", "to": "中繼", "after": "點然後當", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「終極點」應為「中繼點」（技術分析術語），「停地點」應為「支撐點」（技術分析術語），對照聽寫雖分別誤為「中繼點」「聽力點」，但結合上下文與技術分析語境可確認。"}
+{"start": 1950.93, "pos": 24, "before": "成是一個", "from": "停地", "to": "支撐", "after": "點", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「終極點」應為「中繼點」（技術分析術語），「停地點」應為「支撐點」（技術分析術語），對照聽寫雖分別誤為「中繼點」「聽力點」，但結合上下文與技術分析語境可確認。"}
+{"start": 2010.93, "pos": 6, "before": "投資美股", "from": "消費", "to": "是要被", "after": "扣30%", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「消費扣」→「是要被扣」、「鼓勵」→「股利」，語意為美股股利被扣30%稅，前後文與對照聽寫一致。"}
+{"start": 2010.93, "pos": 14, "before": "30%的", "from": "鼓勵", "to": "股利", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「消費扣」→「是要被扣」、「鼓勵」→「股利」，語意為美股股利被扣30%稅，前後文與對照聽寫一致。"}
+{"start": 2013.31, "pos": 12, "before": "擇嗎像是", "from": "經常", "to": "盡量", "after": "挑選鼓勵", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「經常」→「盡量」、「鼓勵發的少」→「股利發的少」，與前句扣30%股利語境一致。"}
+{"start": 2013.31, "pos": 16, "before": "盡量挑選", "from": "鼓勵", "to": "股利", "after": "發的少的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「經常」→「盡量」、「鼓勵發的少」→「股利發的少」，與前句扣30%股利語境一致。"}
+{"start": 2159.19, "pos": 9, "before": "這種東西", "from": "", "to": "超無聊", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處有「超無聊」，現行逐字稿漏掉「超」字。"}
+{"start": 2160.93, "pos": 0, "before": "", "from": "比較無聊", "to": "", "after": "因為其實", "source": "dual_asr:breeze25+qwen4+pass2", "note": "跨段重複加正綱字"}
+{"start": 2160.93, "pos": 29, "before": "以無限上", "from": "崗", "to": "綱", "after": "所以就會", "source": "dual_asr:breeze25+qwen4+pass2", "note": "跨段重複加正綱字"}
 {"start": 2280.93, "pos": 2, "before": "測試", "from": "愛", "to": "癌", "after": "大你好第", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2280.93, "pos": 13, "before": "留言想問", "from": "愛", "to": "癌", "after": "大有沒有", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2364.2, "pos": 16, "before": "結果首力", "from": "秦雅", "to": "擎亞", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "秦雅→擎亞"}
 {"start": 2464.89, "pos": 19, "before": "來要出的", "from": "福利聯", "to": "芙莉蓮", "after": "的卡片或", "source": "qwen:qwen/qwen3.8-27b", "note": "福利聯→芙莉蓮"}
 {"start": 2550.18, "pos": 10, "before": "精闢講解", "from": "愛", "to": "癌", "after": "大好聽E", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2562.8, "pos": 2, "before": "感恩", "from": "愛", "to": "癌", "after": "大分享愛", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2785.28, "pos": 0, "before": "", "from": "古海", "to": "股癌", "after": "小水手好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「古海」為幻覺，本集主題與聽眾均為「股癌」。"}
+{"start": 2785.28, "pos": 9, "before": "好咖代表", "from": "古海", "to": "股癌", "after": "小水手的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「古海」為幻覺，本集主題與聽眾均為「股癌」。"}
+{"start": 2789.4, "pos": 19, "before": "默感謝主", "from": "", "to": "人", "after": "一直來保", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字＋聽錯：「主人」被吞、「一直來」應為「一直以來」。"}
+{"start": 2789.4, "pos": 22, "before": "主人一直", "from": "", "to": "以", "after": "來保持善", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字＋聽錯：「主人」被吞、「一直來」應為「一直以來」。"}
 {"start": 2917.82, "pos": 3, "before": "那請問", "from": "挨", "to": "癌", "after": "大有什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2919.84, "pos": 12, "before": "那另外請", "from": "來", "to": "癌", "after": "大推薦一", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 2923.54, "pos": 2, "before": "祝福", "from": "挨", "to": "癌", "after": "大全家平", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2937.62, "pos": 7, "before": "c的可玩", "from": "", "to": "性", "after": "現在是比", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字「性」，對照聽寫明確為「可玩性」。"}

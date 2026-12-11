@@ -5,26 +5,49 @@
 {"start": 583.76, "pos": 9, "before": "有在打猛", "from": "劍的", "to": "健樂", "after": "，雖然我", "source": "git:d43172a"}
 {"start": 731.94, "pos": 29, "before": "人跑去抽", "from": "汗", "to": "漢", "after": "測，就像", "source": "qwen:qwen/qwen3.8-27b", "note": "汗測→漢測"}
 {"start": 792.42, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "的Dar", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic; Enthropic的→Anthropic的"}
+{"start": 792.42, "pos": 10, "before": "pic的", "from": "Darryl Almodi", "to": "Dario Amodei", "after": "發了一個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "詞彙提示與對照聽寫均為 Dario Amodei，現行稿拼錯"}
 {"start": 813.28, "pos": 4, "before": "比較偏網", "from": "絡", "to": "路", "after": "的方向去", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 836.2, "pos": 0, "before": "", "from": "Ci", "to": "xAI", "after": "", "source": "git:d43172a"}
 {"start": 851.8, "pos": 16, "before": "其實自從", "from": "Enthropic", "to": "Anthropic", "after": "去跟他租", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 851.8, "pos": 29, "before": "去跟他租", "from": "Darryl Center", "to": "data center", "after": "之後呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為 data center，此處指資料中心而非人名"}
 {"start": 858.86, "pos": 18, "before": "意人，在", "from": "Enthropic", "to": "Anthropic", "after": "去跟他租", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 858.86, "pos": 32, "before": "跟他租借", "from": "Darryl Center", "to": "data center", "after": "之前，大", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，data center 非人名"}
+{"start": 866.2, "pos": 2, "before": "他對", "from": "Darryl", "to": "Dario", "after": "是沒有好", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處指 Anthropic 執行長 Dario Amodei，非 data center；「好生好棄」應為「好聲好氣」"}
+{"start": 866.2, "pos": 11, "before": "是沒有好", "from": "生好棄的", "to": "聲好氣的是", "after": "，他也是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "此處指 Anthropic 執行長 Dario Amodei，非 data center；「好生好棄」應為「好聲好氣」"}
 {"start": 878.2, "pos": 2, "before": "他對", "from": "Enthropic", "to": "Anthropic", "after": "也是有很", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 895.8, "pos": 10, "before": "ryl ", "from": "Moddy", "to": "Muddy", "after": "這邊，我", "source": "qwen:qwen/qwen3.8-27b", "note": "Moddy→Muddy"}
 {"start": 908.5, "pos": 14, "before": "刻意去選", "from": "Enthropic", "to": "Anthropic", "after": "，可是我", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
 {"start": 974.21, "pos": 0, "before": "", "from": "Enthropic", "to": "Anthropic", "after": "在差不多", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 986.65, "pos": 32, "before": "是怎麼樣", "from": "，但", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "段尾「但」為幻覺殘留；對照聽寫此句語意完整結束，無後續轉折詞。"}
 {"start": 1047.37, "pos": 12, "before": "者，那是", "from": "Enthropy", "to": "Anthropic", "after": "自己會先", "source": "llm:qwen/qwen3.8-27b", "note": "Enthropy→Anthropic (company)"}
+{"start": 1047.37, "pos": 42, "before": "然最近在", "from": "Agg", "to": "X", "after": "上面開始", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「Agg」為「X」（ formerly Twitter）的誤聽，對照聽寫確認為 X 平台。"}
 {"start": 1054.41, "pos": 10, "before": "些離職的", "from": "Enthropy", "to": "Anthropic", "after": "員工跑進", "source": "llm:qwen/qwen3.8-27b", "note": "Enthropy→Anthropic (company)"}
+{"start": 1183.12, "pos": 3, "before": "在這個", "from": "急谷", "to": "節骨眼", "after": "也有些人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "急谷→節骨眼，保留也有些人"}
 {"start": 1198.18, "pos": 11, "before": "是我認為", "from": "Enthropic", "to": "Anthropic", "after": "跟Ope", "source": "qwen:qwen/qwen3.8-27b", "note": "Enthropic→Anthropic"}
+{"start": 1373.31, "pos": 3, "before": "就那個", "from": "Persian", "to": "Pershing", "after": " Squ", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Bill Ackman 旗下基金為 Pershing Square，「Persian Square」為幻覺。"}
 {"start": 1406.53, "pos": 0, "before": "", "from": "Suscaver", "to": "Sutskever", "after": "，就是後", "source": "review", "note": "tier1c: Ilya Sutskever"}
 {"start": 1734.42, "pos": 14, "before": "就是最新", "from": "CloudStrike", "to": "CrowdStrike", "after": "所推出的", "source": "user", "note": "CrowdStrike 誤聽（使用者提示，2026-12-04；Claude 逐處看過上下文）"}
+{"start": 1734.42, "pos": 9, "before": "能用了不", "from": "少", "to": "知道", "after": "就是最新", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在討論算力與資安，「不少」語意不通；對照聽寫為「不知道」（口語填充詞），且後文才提到CrowdStrike的資安方案，此處應為「不知道就是最新……所推出的"}
 {"start": 1746.1, "pos": 8, "before": "前說什麼", "from": "Methos", "to": "Mythos", "after": "要把資安", "source": "llm:qwen/qwen3.8-27b", "note": "Methos→Mythos (term)"}
+{"start": 1775.6, "pos": 0, "before": "", "from": "Reach Mode Zone Consensus", "to": "reach 某種 consensus", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「reach 某種 consensus」，現行版明顯誤辨。"}
+{"start": 1778.98, "pos": 7, "before": "其實我們", "from": "招俠", "to": "知道", "after": "最卡的在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "招俠→知道，漏字"}
 {"start": 1909.42, "pos": 2, "before": "大戶", "from": "掛", "to": "括", "after": "號你們會", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1911.94, "pos": 7, "before": "知道世紀", "from": "星號", "to": "*", "after": "嗎之前還", "source": "git:d43172a"}
 {"start": 2099.14, "pos": 0, "before": "", "from": "露", "to": "陸", "after": "股然後現", "source": "qwen:qwen/qwen3.8-27b", "note": "露股→陸股"}
 {"start": 2101.2, "pos": 18, "before": "一些什麼", "from": "護身", "to": "滬深", "after": "證額之類", "source": "qwen:qwen/qwen3.8-27b", "note": "護身→滬深"}
 {"start": 2167.56, "pos": 3, "before": "親愛的", "from": "Ida", "to": "癌大", "after": "可以跟我", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 2338.84, "pos": 10, "before": "的跟就對", "from": "瞭", "to": "了", "after": "如果說表", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
+{"start": 2678.3, "pos": 2, "before": "他該", "from": "把", "to": "不要", "after": "他媽去死", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「不要」，語意完全不同；對照聽寫明確有「不要」。"}
+{"start": 2763.64, "pos": 11, "before": "小出現的", "from": "幾", "to": "機", "after": "率會低一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "繁體中文標準用法為「機率」，非「幾率」。"}
+{"start": 2784.47, "pos": 16, "before": "5號生日", "from": "", "to": "的", "after": "老婆南屯", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名及多處漏誤字"}
+{"start": 2784.47, "pos": 22, "before": "婆南屯林", "from": "坡林", "to": "波琳", "after": "生日快樂", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名及多處漏誤字"}
+{"start": 2784.47, "pos": 29, "before": "日快樂請", "from": "做", "to": "祝我", "after": "用川普的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名及多處漏誤字"}
+{"start": 2784.47, "pos": 35, "before": "用川普的", "from": "雲", "to": "語音", "after": "包送他那", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名及多處漏誤字"}
+{"start": 2784.47, "pos": 39, "before": "語音包送", "from": "他", "to": "她", "after": "那四個字", "source": "dual_asr:breeze25+qwen4+pass2", "note": "人名及多處漏誤字"}
+{"start": 2791.75, "pos": 4, "before": "離苦得樂", "from": "", "to": "不是人家要往生才會送的字嗎", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "現行逐字稿漏句，對照聽寫確認此處有完整句子「不是人家要往生才會送的字嗎」。"}
 {"start": 2884.54, "pos": 3, "before": "祝安安", "from": "掛", "to": "括", "after": "號現在還", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2892.72, "pos": 14, "before": "叫你什麼", "from": "古矮", "to": "股癌", "after": "的", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
 {"start": 2898.22, "pos": 5, "before": "信寫怪寫", "from": "古矮", "to": "股癌", "after": "的我就連", "source": "qwen:qwen/qwen3.8-27b", "note": "古矮→股癌"}
+{"start": 2948.02, "pos": 11, "before": "一次來兩", "from": "拖", "to": "趟", "after": "不知道是", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語意為「一次來兩趟」（接連兩次不幸），Breeze 亦聽為「兩趟」，「拖」為誤字。"}
+{"start": 2979.66, "pos": 10, "before": "天去沖繩", "from": "讀", "to": "獨", "after": "旅說有豔", "source": "dual_asr:breeze25+qwen4+pass2", "note": "單評應為單品"}
+{"start": 2979.66, "pos": 23, "before": "到黑人單", "from": "瓶", "to": "品", "after": "該怎麼作", "source": "dual_asr:breeze25+qwen4+pass2", "note": "單評應為單品"}

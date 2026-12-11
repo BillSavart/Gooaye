@@ -3,6 +3,8 @@
 {"start": 16.2, "pos": 24, "before": "親水棉、", "from": "去胺脂", "to": "聚氨酯", "after": "材質。", "source": "git:bc19257"}
 {"start": 16.2, "pos": 0, "before": "", "from": "旺優診", "to": "忘憂枕", "after": "為物理治", "source": "llm:qwen/qwen3.8-27b", "note": "旺優診→忘憂枕 (company)"}
 {"start": 30.8, "pos": 0, "before": "", "from": "旺優診", "to": "忘憂枕", "after": "上下兩邊", "source": "llm:qwen/qwen3.8-27b", "note": "旺優診→忘憂枕 (company)"}
+{"start": 49.36, "pos": 6, "before": "主委聽眾", "from": "無", "to": "五", "after": "二折愛您", "source": "dual_asr:breeze25+qwen4+pass2", "note": "無二折→五二折、愛您→專屬"}
+{"start": 49.36, "pos": 9, "before": "眾五二折", "from": "愛您", "to": "專屬", "after": "優惠。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "無二折→五二折、愛您→專屬"}
 {"start": 614.26, "pos": 15, "before": "然後像是", "from": "Marvel", "to": "Marvell", "after": "。", "source": "git:bc19257"}
 {"start": 627.96, "pos": 9, "before": "多嘴一下", "from": "Marvel", "to": "Marvell", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
 {"start": 661.64, "pos": 9, "before": "聊了一下", "from": "Marvel", "to": "Marvell", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "Marvel→Marvell"}
@@ -17,6 +19,7 @@
 {"start": 1117.44, "pos": 11, "before": "m's ", "from": "House", "to": "Hardware", "after": ",", "source": "review", "note": "tier1b: Tom's Hardware"}
 {"start": 1118.42, "pos": 3, "before": "這個報", "from": "道", "to": "導", "after": "看到，", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1345.4, "pos": 6, "before": "下去就是", "from": "CHAT GBT", "to": "ChatGPT", "after": "可以跟你", "source": "git:bc19257"}
+{"start": 1425.64, "pos": 5, "before": "ED轉向", "from": "FED", "to": "的時候", "after": ",", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「FED」與「時候」語音相近導致誤聽，對照聽寫及前後文均為「FED轉向的時候」。"}
 {"start": 1554.29, "pos": 6, "before": "以及就是", "from": "SARS", "to": "SaaS", "after": ",", "source": "git:bc19257"}
 {"start": 1555.19, "pos": 0, "before": "", "from": "SARS", "to": "SaaS", "after": "這個是我", "source": "git:bc19257"}
 {"start": 1587.09, "pos": 16, "before": "注意一下", "from": "SARS", "to": "SaaS", "after": ",", "source": "qwen:qwen/qwen3.8-27b", "note": "SARS,→SaaS,"}
@@ -35,6 +38,7 @@
 {"start": 1808.2, "pos": 3, "before": "可以請", "from": "Ida", "to": "癌大", "after": "拍一張，", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1838.39, "pos": 0, "before": "", "from": "Ida", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
 {"start": 1850.33, "pos": 4, "before": "最後希望", "from": "Ida", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "Ida→癌大"}
+{"start": 1897.03, "pos": 9, "before": "過去通膨", "from": "客氣", "to": "年也有影響", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補回漏字並修錯詞"}
 {"start": 1899.73, "pos": 12, "before": "看那個對", "from": "賬", "to": "帳", "after": "單很多丟", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2050.27, "pos": 0, "before": "", "from": "阿達", "to": "癌大", "after": "安，", "source": "git:bc19257"}
 {"start": 2122.13, "pos": 2, "before": "請問", "from": "古來", "to": "股癌", "after": "大大怎麼", "source": "qwen:qwen/qwen3.8-27b", "note": "古來大→股癌大"}
@@ -46,3 +50,5 @@
 {"start": 2404.04, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大今年績", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2787.14, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大出社會", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 3062.21, "pos": 12, "before": "偏向那種", "from": "圓", "to": "園", "after": "丁的個性", "source": "llm:qwen/qwen3.8-27b", "note": "圓丁→園丁 (term)"}
+{"start": 3077.89, "pos": 0, "before": "", "from": "扣得", "to": "code ", "after": "好好的，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「扣得」是「code」的誤聽；上下文談工程師不要亂改 code，對照聽寫亦為 code。"}
+{"start": 3099.17, "pos": 13, "before": "有通膨，", "from": "", "to": "通膨其實還好，很多民眾可能覺得很雞巴，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "補漏句去除換行"}

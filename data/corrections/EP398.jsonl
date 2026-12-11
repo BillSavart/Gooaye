@@ -1,6 +1,8 @@
 {"start": 12.96, "pos": 0, "before": "", "from": "髮囊", "to": "琺瑯", "after": "質是人體", "source": "git:bc19257"}
 {"start": 12.96, "pos": 28, "before": "損，導致", "from": "髮囊", "to": "琺瑯", "after": "質脫礦化", "source": "git:bc19257"}
 {"start": 156.08, "pos": 16, "before": "的，像是", "from": "Belber", "to": "Bill Burr", "after": "，可是我", "source": "git:bc19257"}
+{"start": 156.08, "pos": 57, "before": "人叫其實", "from": "那", "to": "他", "after": "媽不好笑", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「他媽」，且上下文為髒話語氣，「那媽」明顯誤聽。"}
+{"start": 199.4, "pos": 200, "before": "是我所謂", "from": "互", "to": "護", "after": "短的人啊", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「護短」，且後文語境「挺自己人」完全吻合「護短」一詞。"}
 {"start": 259.4, "pos": 111, "before": "燒，就跟", "from": "秋", "to": "邱", "after": "威傑一樣", "source": "git:bc19257"}
 {"start": 259.4, "pos": 117, "before": "傑一樣，", "from": "秋", "to": "邱", "after": "威傑，百", "source": "git:bc19257"}
 {"start": 401.4, "pos": 8, "before": "是去參加", "from": "島匾", "to": "倒扁", "after": "之後，就", "source": "git:bc19257"}
@@ -28,6 +30,8 @@
 {"start": 2436.42, "pos": 1, "before": "祝", "from": "AIDA", "to": "癌大", "after": "全家身體", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA→癌大"}
 {"start": 2494.59, "pos": 21, "before": "ghn跟", "from": "芭比莉", "to": "Bobby Lee", "after": "在講很白", "source": "llm:qwen/qwen3.8-27b", "note": "芭比莉→Bobby Lee (proper_noun)"}
 {"start": 2494.59, "pos": 10, "before": "東西就是", "from": "C.L.Vaughn", "to": "Theo Von", "after": "跟Bob", "source": "review", "note": "tier1b: Theo Von"}
+{"start": 2565.83, "pos": 9, "before": "張啊，全", "from": "包", "to": "部", "after": "列出來，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「全包列出來」語意不通，前後文為「要全部PO出來」「全部列出來」，對照聽寫同位置亦無「包」字。"}
+{"start": 2610.38, "pos": 0, "before": "", "from": "MAY", "to": "美", "after": "卡其實都", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文在講遊戲王與魔風（Magic）卡牌收藏，「MAY卡」應為「美卡」（美版英文卡），對照聽寫亦標記為同音。"}
 {"start": 2623.3, "pos": 20, "before": "聽後感，", "from": "AIDA", "to": "癌大", "after": "你好", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA你→癌大你; AIDA你好→癌大你好"}
 {"start": 2645.48, "pos": 2, "before": "請問", "from": "AIDA", "to": "癌大", "after": "可以幫我", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA可→癌大可; AIDA可以→癌大可以"}
 {"start": 2653.14, "pos": 7, "before": "較近就是", "from": "紅", "to": "鴻", "after": "海啊，郭", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}

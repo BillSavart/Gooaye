@@ -9,12 +9,15 @@
 {"start": 486.78, "pos": 0, "before": "", "from": "Palm Lockie", "to": "Palmer Luckey", "after": "在台灣發", "source": "git:a4277a0"}
 {"start": 604.05, "pos": 3, "before": "那因為", "from": "Andrew", "to": "Anduril", "after": "的這次演", "source": "git:a4277a0"}
 {"start": 606.01, "pos": 0, "before": "", "from": "Pomelaki", "to": "Palmer Luckey", "after": "他是有提", "source": "git:a4277a0"}
+{"start": 620.47, "pos": 12, "before": "am應該", "from": "有一個", "to": "也會", "after": "發展的很", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「也會發展得很大」，現行逐字稿漏了「會」且「一個」多餘。"}
+{"start": 620.47, "pos": 16, "before": "也會發展", "from": "的", "to": "得", "after": "很大，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「也會發展得很大」，現行逐字稿漏了「會」且「一個」多餘。"}
 {"start": 683.79, "pos": 3, "before": "就來說", "from": "社評", "to": "射頻", "after": "或什麼的", "source": "qwen:qwen/qwen3.8-27b", "note": "社評→射頻"}
 {"start": 772.49, "pos": 2, "before": "然後", "from": "帕曼拉克", "to": "Palmer Luckey", "after": "也有分享", "source": "git:a4277a0"}
 {"start": 942.1, "pos": 11, "before": "是在講說", "from": "Andrew", "to": "Anduril", "after": "自己去審", "source": "qwen:qwen/qwen3.8-27b", "note": "Andrew→Anduril"}
 {"start": 964.28, "pos": 2, "before": "他說", "from": "Andrew", "to": "Anduril", "after": "在決定要", "source": "git:a4277a0"}
 {"start": 1062.78, "pos": 6, "before": "一項就是", "from": "Andrew", "to": "Anduril", "after": "可不可以", "source": "qwen:qwen/qwen3.8-27b", "note": "Andrew→Anduril"}
 {"start": 1079.14, "pos": 8, "before": "大家解釋", "from": "Andrew", "to": "Anduril", "after": "是怎麼樣", "source": "qwen:qwen/qwen3.8-27b", "note": "Andrew→Anduril"}
+{"start": 1131.25, "pos": 4, "before": "那台積電", "from": "是", "to": "這次", "after": "出了這個", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫明確為「台積電這次」，現行逐字稿漏聽了「次」字。"}
 {"start": 1439.85, "pos": 1, "before": "祝", "from": "來", "to": "癌", "after": "大家都健", "source": "qwen:qwen/qwen3.8-27b", "note": "來大→癌大"}
 {"start": 1444.45, "pos": 2, "before": "愛您", "from": "掛", "to": "括", "after": "號要讀書", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 1477.37, "pos": 1, "before": "那", "from": "臺子", "to": "台指", "after": "期的時候", "source": "qwen:qwen/qwen3.8-27b", "note": "臺子期→台指期"}
@@ -35,6 +38,8 @@
 {"start": 2366.29, "pos": 3, "before": "尤其是", "from": "挨", "to": "癌", "after": "大唸完奇", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2371.15, "pos": 0, "before": "", "from": "掛", "to": "括", "after": "號像是上", "source": "review", "note": "tier2: opencc/orthography/sponsor sweep"}
 {"start": 2374.41, "pos": 5, "before": "最後想請", "from": "挨", "to": "癌", "after": "大用美國", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 2493.18, "pos": 0, "before": "", "from": "", "to": "幾乎沒有自己的空間跟時間，", "after": "興趣更別", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「但真的好累」與「興趣更別說了」之間有「幾乎沒有自己的空間跟時間」，現行逐字稿漏聽此句。"}
+{"start": 2579.17, "pos": 0, "before": "", "from": "我說", "to": "就是邊哭邊吼啊，我覺得那個是有點像是說，", "after": "我不是在", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏句補回，修正「我说」為「我說」"}
 {"start": 2852.19, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大從遠古", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2885.04, "pos": 2, "before": "安安", "from": "挨", "to": "癌", "after": "大好，", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2897.18, "pos": 0, "before": "", "from": "紅", "to": "鴻", "after": "海上三百", "source": "qwen:qwen/qwen3.8-27b", "note": "紅海→鴻海"}

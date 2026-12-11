@@ -4,9 +4,13 @@
 {"start": 65.38, "pos": 18, "before": "吉尚感謝", "from": "技", "to": "祭", "after": "，不但下", "source": "git:a4277a0"}
 {"start": 73.0, "pos": 3, "before": "還有給", "from": "骨牌", "to": "股癌", "after": "聽眾全年", "source": "qwen:qwen/qwen3.8-27b", "note": "骨牌→股癌"}
 {"start": 171.24, "pos": 53, "before": "在打那個", "from": "Mongjaro,Mongjianle", "to": "Mounjaro", "after": "，以前是", "source": "review", "note": "tier1c: Mounjaro GLP-1"}
+{"start": 181.44, "pos": 16, "before": "的都在用", "from": "Mongjaro", "to": "Mounjaro", "after": "，那Mo", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同一句前段已正確使用Mounjaro，此處Mongjaro為拼寫錯誤。"}
+{"start": 181.44, "pos": 26, "before": "ro，那", "from": "Mongjaro", "to": "Mounjaro", "after": "打下去呢", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同一句前段已正確使用Mounjaro，此處Mongjaro為拼寫錯誤。"}
+{"start": 181.44, "pos": 75, "before": "種會反對", "from": "吸", "to": "西", "after": "藥的人，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "語境為討論藥物（Mounjaro/Ozempic），「西藥」比「吸藥」合理。"}
 {"start": 360.78, "pos": 3, "before": "跟幾個", "from": "音樂", "to": "營業", "after": "員稍微的", "source": "git:a4277a0"}
 {"start": 500.96, "pos": 14, "before": "這個兩個", "from": "音樂", "to": "營業", "after": "員，", "source": "git:a4277a0"}
 {"start": 678.42, "pos": 5, "before": "在三星的", "from": "巴", "to": "八", "after": "奈，", "source": "llm:qwen/qwen3.8-27b", "note": "巴奈→八奈 (term)"}
+{"start": 690.1, "pos": 12, "before": "的某一種", "from": "Roll", "to": "Road", "after": " Map", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Roll Map → Road Map（產品路線圖），對照聽寫明確為 road map"}
 {"start": 692.48, "pos": 7, "before": "他的一個", "from": "頭", "to": "投", "after": "片數字，", "source": "qwen:qwen/qwen3.8-27b", "note": "頭片→投片"}
 {"start": 710.72, "pos": 9, "before": "持某樣的", "from": "Kegel", "to": "CAGR", "after": ",", "source": "git:a4277a0"}
 {"start": 763.16, "pos": 11, "before": "下了幾個", "from": "ME", "to": "M", "after": "這樣，", "source": "llm:qwen/qwen3.8-27b", "note": "ME→M (term)"}
@@ -21,12 +25,15 @@
 {"start": 1204.98, "pos": 1, "before": "那", "from": "Co-op", "to": "CoWoP", "after": "又是什麼", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
 {"start": 1225.7, "pos": 4, "before": "就是類載", "from": "版", "to": "板", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "載版→載板"}
 {"start": 1232.56, "pos": 9, "before": "弄到類載", "from": "版", "to": "板", "after": "上面去，", "source": "qwen:qwen/qwen3.8-27b", "note": "載版→載板"}
+{"start": 1385.6, "pos": 10, "before": "業道德，", "from": "", "to": "你把它拆掉可不可以，就一堆他媽白痴，", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在「職業道德」與「你就已經知道」之間有漏聽的語句，前後文語意連貫可確認。"}
 {"start": 1403.54, "pos": 1, "before": "這", "from": "Co-op", "to": "CoWoP", "after": "應該是煞", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
 {"start": 1406.5, "pos": 0, "before": "", "from": "Co-op", "to": "CoWoP", "after": "就是反正", "source": "qwen:qwen/qwen3.8-27b", "note": "Co-op→CoWoP"}
 {"start": 1436.04, "pos": 3, "before": "上面的", "from": "Lead", "to": "Lid", "after": "不見了啦", "source": "git:a4277a0"}
 {"start": 1437.2, "pos": 2, "before": "就是", "from": "Lead", "to": "Lid", "after": "就是，", "source": "git:a4277a0"}
 {"start": 1437.94, "pos": 1, "before": "像", "from": "建設", "to": "健策", "after": "它就是提", "source": "git:a4277a0"}
 {"start": 1448.72, "pos": 11, "before": "的有一個", "from": "Leadless", "to": "Lidless", "after": "的版本，", "source": "git:a4277a0"}
+{"start": 1466.6, "pos": 4, "before": "就是某種", "from": "", "to": "去 cost down", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫確認此處有「去 cost down」片語，現行逐字稿漏聽。"}
+{"start": 1470.82, "pos": 8, "before": "面會不會", "from": "死刑", "to": "實行", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「死刑」為誤聽，對照聽寫與上下文語意均為「實行」。"}
 {"start": 1502.14, "pos": 7, "before": "公司三井", "from": "", "to": "金屬", "after": "礦業，", "source": "llm:qwen/qwen3.8-27b", "note": "三井礦業→三井金屬礦業 (company)"}
 {"start": 1515.96, "pos": 11, "before": "它當成是", "from": "瓶蓋", "to": "蘋概", "after": "股來看，", "source": "qwen:qwen/qwen3.8-27b", "note": "瓶蓋→蘋概"}
 {"start": 1526.18, "pos": 10, "before": "這個三井", "from": "礦業", "to": "金屬", "after": "，", "source": "review", "note": "tier1b: Mitsui Kinzoku"}

@@ -1,3 +1,5 @@
+{"start": 379.97, "pos": 0, "before": "", "from": "跟他", "to": "我也覺得", "after": "沒有關係", "source": "dual_asr:breeze25+qwen4+pass2", "note": "原文「跟他」明顯誤聽"}
+{"start": 505.92, "pos": 14, "before": "我覺得很", "from": "悖然", "to": "北爛", "after": "的東西。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「悖然」非詞，對照聽寫為「北爛」（台語髒話），符合上下文語境。"}
 {"start": 696.93, "pos": 0, "before": "", "from": "回答", "to": "輝達", "after": "AMD,", "source": "qwen:qwen/qwen3.8-27b", "note": "回答→輝達"}
 {"start": 1202.57, "pos": 6, "before": "歐洲的烏", "from": "鴉", "to": "俄", "after": "戰爭，", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
 {"start": 1315.37, "pos": 7, "before": "果今天烏", "from": "鴉", "to": "俄", "after": "戰爭可以", "source": "qwen:qwen/qwen3.8-27b", "note": "烏鴉→烏俄"}
@@ -9,6 +11,8 @@
 {"start": 1737.4, "pos": 5, "before": "請教一下", "from": "AIDA", "to": "癌大", "after": "對安謀下", "source": "qwen:qwen/qwen3.8-27b", "note": "AIDA對→癌大對"}
 {"start": 1773.62, "pos": 2, "before": "創意", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1779.92, "pos": 9, "before": "能最新的", "from": "NOVATEC", "to": "Novatek", "after": ",", "source": "llm:qwen/qwen3.8-27b", "note": "NOVATEC→Novatek (company)"}
+{"start": 1803.66, "pos": 16, "before": "IO可以", "from": "RELAY", "to": "rewrite", "after": "上去又變", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「RELAY」是語音辨識錯誤，對照聽寫為「rewrite」，語意為拉高估值，前後文一致。"}
+{"start": 1803.66, "pos": 27, "before": "上去又變", "from": "", "to": "得", "after": "很貴，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「RELAY」是語音辨識錯誤，對照聽寫為「rewrite」，語意為拉高估值，前後文一致。"}
 {"start": 1814.04, "pos": 11, "before": "聊過那種", "from": "四星", "to": "世芯", "after": "，", "source": "qwen:qwen/qwen3.8-27b", "note": "四星→世芯"}
 {"start": 1819.44, "pos": 0, "before": "", "from": "然後以及可能更早跟大家聊到RISKFIDER,", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1819.6, "pos": 0, "before": "", "from": "金星", "to": "晶心", "after": "科，", "source": "qwen:qwen/qwen3.8-27b", "note": "金星科→晶心科"}

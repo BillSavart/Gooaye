@@ -12,8 +12,11 @@
 {"start": 711.74, "pos": 0, "before": "", "from": "然後我就一定有持續的把錢打進去，", "to": "", "after": "", "source": "review", "note": "tier1d: whisper duplicate echo"}
 {"start": 1102.37, "pos": 10, "before": "中在像是", "from": "電視", "to": "資料", "after": "中心這邊", "source": "git:d43172a"}
 {"start": 1109.31, "pos": 10, "before": "體這邊的", "from": "BOMB COST", "to": "BOM cost", "after": "就已經是", "source": "git:d43172a"}
+{"start": 1423.56, "pos": 4, "before": "漲價可能", "from": "在", "to": "是還 ", "after": "OK,", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏聽「是還」，原音應為「漲價可能是還 OK」。"}
 {"start": 1471.24, "pos": 16, "before": "面的一些", "from": "DI的", "to": "DEI ", "after": "言論，", "source": "git:d43172a"}
 {"start": 1570.08, "pos": 1, "before": "中", "from": "細", "to": "系", "after": "手機之類", "source": "git:d43172a"}
+{"start": 1683.12, "pos": 3, "before": "會是抱", "from": "", "to": "以", "after": "一個比較", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正式」為誤聽；對照聽寫還原為「正向的訊號」，語意完全吻合：漲價是正向訊號。另補回漏聽的「以」字（抱以）。"}
+{"start": 1683.12, "pos": 9, "before": "個比較正", "from": "式", "to": "向的訊號", "after": "，", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「正式」為誤聽；對照聽寫還原為「正向的訊號」，語意完全吻合：漲價是正向訊號。另補回漏聽的「以」字（抱以）。"}
 {"start": 1696.72, "pos": 15, "before": "看到那種", "from": "波線", "to": "玻纖", "after": "布，", "source": "git:d43172a"}
 {"start": 1794.17, "pos": 2, "before": "是中", "from": "矽的", "to": "系的 ", "after": "OEM,", "source": "git:d43172a"}
 {"start": 1795.21, "pos": 3, "before": "可是中", "from": "矽的", "to": "系的 ", "after": "OEM為", "source": "git:d43172a"}
@@ -21,7 +24,9 @@
 {"start": 1943.47, "pos": 2, "before": "關稅", "from": "地均", "to": "帝君", "after": "要開始出", "source": "git:d43172a"}
 {"start": 1957.29, "pos": 12, "before": "看到關稅", "from": "地均", "to": "帝君", "after": "的事情，", "source": "git:d43172a"}
 {"start": 1968.93, "pos": 3, "before": "我相信", "from": "九大讀書", "to": "就大多數", "after": "人，", "source": "git:d43172a"}
+{"start": 2084.78, "pos": 1, "before": "我", "from": "被人家", "to": "不小心", "after": "笑出來的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「被人家」與上下文語意不通（主持人並非被嘲笑），對照聽寫「不小心」更符合語境：主持人提到MTK時不經意笑出來。"}
 {"start": 2439.89, "pos": 5, "before": "isa和", "from": "秋口", "to": "Choco", "after": "諾亞安哥", "source": "qwen:qwen/qwen3.8-27b", "note": "秋口→Choco"}
+{"start": 2599.3, "pos": 3, "before": "有一個", "from": "歐陀拜", "to": "那個摩託車", "after": "在公車旁", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「歐陀拜」為幻覺／誤聽，對照聽寫與前後文（風災影片、滑水道）確認原音為「摩托車」。"}
 {"start": 2769.37, "pos": 0, "before": "", "from": "GodTone", "to": "Godtone", "after": ",", "source": "git:d43172a"}
 {"start": 2770.27, "pos": 0, "before": "", "from": "GodTone", "to": "Godtone", "after": "什麼，", "source": "git:d43172a"}
 {"start": 2771.15, "pos": 0, "before": "", "from": "董", "to": "統", "after": "神的ID", "source": "git:d43172a"}

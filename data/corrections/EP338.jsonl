@@ -1,15 +1,28 @@
+{"start": 107.6, "pos": 23, "before": "出來很北", "from": "蘭", "to": "爛", "after": "，就是它", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「北蘭」為「北爛」（台語髒話）的誤聽，對照聽寫正確。"}
+{"start": 837.64, "pos": 1, "before": "我", "from": "希望能力", "to": "覺得這個案例", "after": "可以讓大", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「我希望能力」與上下文不符，對照聽寫為「我覺得這個案例」，前後文正在討論投資股息案例讓听众感受市場預期交易的概念。"}
+{"start": 1073.38, "pos": 0, "before": "", "from": "他現在", "to": "像是海運它", "after": "變成是一", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏掉海運實例"}
+{"start": 1138.56, "pos": 0, "before": "", "from": "", "to": "即便這個減產其實在投資人的眼中是視為是好消息就像是", "after": "財源對我", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫在此處有完整語句「即便這個減產其實在投資人的眼中是視為是好消息就像是財源對我們來說是好消息」，現行逐字稿漏掉了前半段，導致從「減產什麼」直接跳到「財源」"}
 {"start": 1213.76, "pos": 11, "before": "聯想就是", "from": "身家", "to": "昇佳", "after": "。", "source": "llm:qwen/qwen3.8-27b", "note": "身家→昇佳 (company)"}
 {"start": 1215.46, "pos": 12, "before": "接聯想到", "from": "身家", "to": "昇佳", "after": "這家公司", "source": "llm:qwen/qwen3.8-27b", "note": "身家→昇佳 (company)"}
 {"start": 1218.3, "pos": 2, "before": "除了", "from": "身家", "to": "昇佳", "after": "之外也會", "source": "llm:qwen/qwen3.8-27b", "note": "身家→昇佳 (company)"}
 {"start": 1232.73, "pos": 8, "before": "86、宏", "from": "傑", "to": "捷", "after": "科。", "source": "qwen:qwen/qwen3.8-27b", "note": "傑科→捷科; 宏傑科→宏捷科"}
 {"start": 1235.15, "pos": 14, "before": "蠻喜歡的", "from": "表弟", "to": "標的", "after": "。", "source": "qwen:qwen/qwen3.8-27b", "note": "表弟→標的"}
+{"start": 1254.27, "pos": 14, "before": "業界領頭", "from": "一樣", "to": "羊", "after": "這樣子。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「領頭一樣」→「領頭羊」，對照聽寫與上下文均為「領頭羊」"}
+{"start": 1256.89, "pos": 9, "before": "界的領頭", "from": "一樣", "to": "羊", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "同上，「領頭一樣」→「領頭羊」"}
 {"start": 1293.39, "pos": 1, "before": "像", "from": "文貌", "to": "穩懋", "after": "它的營運", "source": "qwen:qwen/qwen3.8-27b", "note": "文貌→穩懋"}
 {"start": 1296.37, "pos": 4, "before": "他說它的", "from": "駕", "to": "稼", "after": "動率在Q", "source": "qwen:qwen/qwen3.8-27b", "note": "駕動→稼動"}
 {"start": 1315.96, "pos": 5, "before": "邊有辦法", "from": "C", "to": "Channel", "after": " Che", "source": "git:bc19257"}
+{"start": 1318.26, "pos": 1, "before": "我", "from": "", "to": "們", "after": "覺得數字", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字且句尾需修正"}
+{"start": 1318.26, "pos": 4, "before": "我們覺得", "from": "", "to": "這", "after": "數字應該", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字且句尾需修正"}
+{"start": 1318.26, "pos": 13, "before": "是更高的", "from": "", "to": "，", "after": "那搭配了", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字且句尾需修正"}
+{"start": 1318.26, "pos": 24, "before": "這個新聞", "from": "呢", "to": "是不是", "after": "。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "漏字且句尾需修正"}
 {"start": 1324.81, "pos": 13, "before": "像是面板", "from": "的", "to": "，", "after": "面板泛 ", "source": "review", "note": "tier1a: audio-verified cyrillic meltdown fix"}
 {"start": 1324.81, "pos": 16, "before": "板，面板", "from": "泛 син", "to": "是率先", "after": "打底了。", "source": "review", "note": "tier1a: audio-verified cyrillic meltdown fix"}
 {"start": 1328.13, "pos": 10, "before": "記憶體啊", "from": "機", "to": "記憶", "after": "體要打底", "source": "review", "note": "tier1a: audio-verified"}
 {"start": 1330.37, "pos": 15, "before": "能要跟著", "from": "導體", "to": "打底", "after": "。", "source": "git:bc19257"}
+{"start": 1332.09, "pos": 3, "before": "我覺得", "from": "你", "to": "這是", "after": "可以期待", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「是可以期待的東西」，語意更合理；現行逐字稿「你可以期待東西」明顯聽錯且漏了「的」。"}
+{"start": 1332.09, "pos": 9, "before": "可以期待", "from": "", "to": "的", "after": "東西。", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「是可以期待的東西」，語意更合理；現行逐字稿「你可以期待東西」明顯聽錯且漏了「的」。"}
+{"start": 1332.09, "pos": 12, "before": "待的東西", "from": "。", "to": "", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫為「是可以期待的東西」，語意更合理；現行逐字稿「你可以期待東西」明顯聽錯且漏了「的」。"}
 {"start": 1333.47, "pos": 7, "before": "當這些的", "from": "攝", "to": "射", "after": "頻原件廠", "source": "qwen:qwen/qwen3.8-27b", "note": "攝頻→射頻"}
 {"start": 1333.47, "pos": 9, "before": "些的射頻", "from": "原", "to": "元", "after": "件廠呢他", "source": "qwen:qwen/qwen3.8-27b", "note": "射頻原件→射頻元件; 攝頻→射頻"}
 {"start": 1333.47, "pos": 15, "before": "廠呢他們", "from": "加", "to": "稼", "after": "動力開始", "source": "qwen:qwen/qwen3.8-27b", "note": "加動→稼動; 射頻原件→射頻元件; 攝頻→射頻"}
@@ -44,11 +57,15 @@
 {"start": 1971.98, "pos": 2, "before": "記得", "from": "愛", "to": "癌", "after": "大說過", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1977.68, "pos": 2, "before": "感謝", "from": "愛", "to": "癌", "after": "大無私的", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 1978.72, "pos": 2, "before": "祝福", "from": "愛", "to": "癌", "after": "大一家平", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2028.68, "pos": 0, "before": "", "from": "往", "to": "網", "after": "上看的人", "source": "dual_asr:breeze25+qwen4+pass2", "note": "「往上看」語意不通；對照聽寫為「網上看的人」，後文提到猛男跟他講選股有問題，指的是網路觀眾。"}
 {"start": 2379.06, "pos": 6, "before": "llo ", "from": "愛", "to": "癌", "after": "大愛你", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
 {"start": 2385.32, "pos": 3, "before": "二想問", "from": "愛", "to": "癌", "after": "大在計算", "source": "qwen:qwen/qwen3.8-27b", "note": "愛大→癌大"}
+{"start": 2675.9, "pos": 11, "before": "伺服器是", "from": "Gameshare", "to": " gain share", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "Gameshare→gain share，產業術語"}
+{"start": 2868.4, "pos": 5, "before": "感謝大家", "from": "開始", "to": "健康", "after": "", "source": "dual_asr:breeze25+qwen4+pass2", "note": "上下文為問答結語，「祝大家一家平安、糯阿健康長大」前一句應為「感謝大家健康」，Breeze 亦聽出相同音。"}
 {"start": 2922.01, "pos": 8, "before": "家老爺聽", "from": "古來", "to": "股癌", "after": "", "source": "qwen:qwen/qwen3.8-27b", "note": "聽古來→聽股癌"}
 {"start": 2928.67, "pos": 0, "before": "", "from": "挨", "to": "癌", "after": "大的節目", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2937.53, "pos": 6, "before": "他說很愛", "from": "挨", "to": "癌", "after": "大的原因", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2941.67, "pos": 2, "before": "以及", "from": "挨", "to": "癌", "after": "大認真的", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2947.11, "pos": 3, "before": "那感謝", "from": "挨", "to": "癌", "after": "大讚嘆挨", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
 {"start": 2947.11, "pos": 7, "before": "癌大讚嘆", "from": "挨", "to": "癌", "after": "大", "source": "qwen:qwen/qwen3.8-27b", "note": "挨大→癌大"}
+{"start": 3061.2, "pos": 0, "before": "", "from": "氣慌乾乾", "to": "去給人家幹一幹", "after": "的", "source": "dual_asr:breeze25+qwen4+pass2", "note": "對照聽寫此處為「去給人家幹一幹」，與前文[3052.16]呼應；「氣慌乾乾的」明顯是同音誤聽。"}
