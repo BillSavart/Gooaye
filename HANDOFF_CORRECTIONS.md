@@ -12,7 +12,23 @@
 
 ---
 
-## 0.5 最新進度（2026-12-06）：接手先看這裡
+## 0.5 最新進度（2026-12-14）：接手先看這裡
+
+> **單集新集數標準作業流程已獨立收錄於 [`WORKFLOW_NEW_EPISODE.md`](./WORKFLOW_NEW_EPISODE.md)，並正式實作三輪本機精修工具 [`src/episode_polish.py`](./src/episode_polish.py)。**
+
+- **2026-12-10 ~ 2026-12-14 重大里程碑（全集 722 / 722 雙模型精修竣工）**：
+  - **本機模型升級**：LM Studio 更新至 Bionic 1.2.5-3（`llama.cpp` CUDA12 2.86.1+），下載並切換至 **`qwen4-35b-a3b`**（`unsloth/Qwen4-35B-A3B-GGUF` `UD-IQ4_XS`，33.82 GB，存放於 NVMe SSD `D:\Bill\LMModels\unsloth\Qwen4-35B-A3B-GGUF\`，開啟 Engram mmap + MTP，速度 10.9 tok/s 為舊版 27B 的 3.4 倍），刪除舊 `Qwen3.8-27B-GGUF` 釋放 17.74 GB；`src/qwen_judge.py` `DEFAULT_MODEL` 更新為 `"qwen4-35b-a3b"`。
+  - **全庫 720 集 Dual-ASR（選項 B）100% 完工（`f0fab26c` + `85025ea6`）**：
+    - 完成全庫 Breeze-ASR-25 轉錄（720/720）與 Qwen4 雙共識仲裁（10,921 / 10,925 塊，產出 7,158 筆候選＋人工補收最後 4 塊 error：`EP381`、`EP413`、`EP527`、`EP53`）。
+    - 分兩波完成 100% 全量嚴格二審（Wave 1：16 個分片 2,701 筆由旗艦模型精審套用 2,127 項跨 340 集；Wave 2：剩餘 27 個分片 4,285 筆由本機 Qwen4 免費二審＋168 筆 HTTP 400 與 ~100 筆高風險標記人工精審，套用 2,779 項跨 373 集），徹底過濾換行注入、簡體字、回退既有人修與跨段重複貼上。
+    - 修復 `src/dual_asr.py` 缺少 `load_hints(path)` 參數、長 prompt HTTP 400（裁切 Breeze 與上下文、`max_tokens=1024`）、Windows `Ctrl+C` 結束與同段多筆編輯未同步 `s["text"]` 衝突等問題。
+  - **新集數一條龍完成**：
+    - **`EP721 | 🌵`（2026-12-09，`f0fab26c`）**：雙模型轉錄＋266 筆精修＋Stage 4 報告＋清空音檔。
+    - **`EP722 | 🦦`（2026-12-12，`86b9ea64`）**：雙模型轉錄＋本機 Qwen4 三輪反覆精修（241 筆）＋Stage 4 報告＋清空音檔。
+  - **單集三輪精修工具正式化（2026-12-14）**：新增 `src/episode_polish.py`、`tests/test_episode_polish.py` 與 `WORKFLOW_NEW_EPISODE.md`。
+  - **最新全庫健康指標**：**722 / 722 集**逐字稿與 Stage 4 報告齊全、累計 **`34,864` 筆** overlay 紀錄、`rebuild --check` **0 conflict**、`data/audio/` **0 檔**、`site/` **0 音檔外洩**（僅既有 `EP248` 55.1s 迷因歌靜音警告）。
+
+### 歷史進度（2026-12-06 以前）
 
 - **完成**：
   - 第 1 步：修正紀錄接進主程式。
